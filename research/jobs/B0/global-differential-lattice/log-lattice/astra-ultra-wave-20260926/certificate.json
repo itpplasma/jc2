@@ -1,0 +1,84 @@
+{
+  "checks": {
+    "comaximal_unit_difference": true,
+    "complete_factorization": true,
+    "g_P_normalization": true,
+    "g_Q_normalization": true,
+    "g_adjunction": true,
+    "g_prime_parametrization": true,
+    "h_P_normalization": true,
+    "h_Q_normalization": true,
+    "h_adjunction": true,
+    "h_prime_parametrization": true,
+    "localized_full_J": true,
+    "mutation_rejected": true,
+    "toric_birational_t_inverse": true,
+    "toric_birational_v_inverse": true,
+    "toric_dt_coefficient": true,
+    "toric_dv_coefficient": true,
+    "toric_transverse_residue": true,
+    "twisted_transverse_coefficient_regular": true,
+    "untwisted_log_extension_rejected": true
+  },
+  "coefficient_field": "Q(i), exact rational functions",
+  "complete_boundary_orders": {
+    "g": [
+      {
+        "H": -2,
+        "defect": 1,
+        "eta": -1,
+        "point": "0"
+      },
+      {
+        "H": 2,
+        "defect": -2,
+        "eta": 0,
+        "point": "I"
+      },
+      {
+        "H": 2,
+        "defect": -2,
+        "eta": 0,
+        "point": "-I"
+      },
+      {
+        "H": -2,
+        "defect": 1,
+        "eta": -1,
+        "point": "oo"
+      }
+    ],
+    "h": [
+      {
+        "H": -2,
+        "defect": 1,
+        "eta": -1,
+        "point": "0"
+      },
+      {
+        "H": 2,
+        "defect": -2,
+        "eta": 0,
+        "point": "I"
+      },
+      {
+        "H": 2,
+        "defect": -2,
+        "eta": 0,
+        "point": "-I"
+      },
+      {
+        "H": -2,
+        "defect": 1,
+        "eta": -1,
+        "point": "oo"
+      }
+    ]
+  },
+  "scope": "finite controls only; not a polynomial nonbirational source",
+  "status": "PASS",
+  "toric_form": {
+    "dt": "0",
+    "dv": "-1/(6*t*v**2 - 6*t*v)"
+  }
+}

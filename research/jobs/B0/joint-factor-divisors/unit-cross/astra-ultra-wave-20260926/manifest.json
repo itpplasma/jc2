@@ -1,0 +1,85 @@
+{
+  "base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "job": "B0/joint-factor-divisors/unit-cross",
+  "mode": "REPAIR",
+  "result": "exact unit carrier criterion and scoped no-go",
+  "status": "unreviewed; no promotion",
+  "inputs": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "source": "working-tree",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/coord-20260926/idea-bank/B0.jsonl",
+      "source": "working-tree",
+      "sha256": "3bde45ac642edc223101c73b44d8cf35d787c51835a6eee170cd62a72be059c9"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/whole-source-check/low-first-20260926/result.md",
+      "source": "working-tree",
+      "sha256": "38af7c027674a6e424c4227ab45991c42263a01876e295be6c1cd22bdbac71f0"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/affine-poles/low-first-20260926/result.md",
+      "source": "working-tree",
+      "sha256": "e8599db90cbda42c4a69c657fcd2a694bc628a3065f5d91c76c6a967ab2e3825"
+    },
+    {
+      "path": "/Users/ert/.codex/skills/math-frontier/SKILL.md",
+      "source": "working-tree",
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/26-special-cancellation-gradient-ideal-and-cusp-algebra.md",
+      "source": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c51e4fa16f7c68e97effbd4d788b63fd190200d0faa93dff3020bbcf6379ae63"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md",
+      "source": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "beb847a77099ef7f1b03f844b5c1d10b9b6414be18461a09763b177a623f2625"
+    },
+    {
+      "path": "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md",
+      "source": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    },
+    {
+      "command": "python3 scripts/proof_context.py job B0/joint-factor-divisors/unit-cross",
+      "source": "working-tree-command-output",
+      "sha256": "a816fef95ca9daddd64de1b2e58fa0582c553dd7cd0fa850f711ce7a6bc028ce"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/jobs/B0/joint-factor-divisors/unit-cross/astra-ultra-wave-20260926/result.md",
+      "sha256": "1313eb02d0fb7182b12e6b4561be946555b961120940d4a09a2beb3e867c2214"
+    },
+    {
+      "path": "research/jobs/B0/joint-factor-divisors/unit-cross/astra-ultra-wave-20260926/certificate.py",
+      "sha256": "a044d2f9e52b46bfa56d273766c417d58083ac91156628e84fcf96e6c07f5262"
+    },
+    {
+      "path": "research/jobs/B0/joint-factor-divisors/unit-cross/astra-ultra-wave-20260926/certificate-output.json",
+      "sha256": "1de0a67df269699a2fcf2cdbd109d71eed35a494505196cd93ecfdf741e5d0e0"
+    }
+  ],
+  "worktree_patch_sha256": "ec517de71c59a1a3cffdf355f8d0a73df6023e39edf29a4104acf58b02d196cc",
+  "patch_recipe": "Concatenate git diff --no-index --binary -- /dev/null PATH for outputs in listed order; metadata manifest and SHA256SUMS excluded to avoid self-reference.",
+  "verification": {
+    "command": "python3 research/jobs/B0/joint-factor-divisors/unit-cross/astra-ultra-wave-20260926/certificate.py",
+    "result": "PASS",
+    "checks": 41
+  },
+  "nonclaims": [
+    "Keller counterexample",
+    "global divisor sign",
+    "positive ramification exclusion",
+    "B0 promotion",
+    "JC2 closure"
+  ],
+  "observed_head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "base_note": "Base captured before evidence reading; concurrent controller advanced HEAD before manifest creation. Worker made no Git mutations."
+}

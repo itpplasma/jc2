@@ -1,0 +1,45 @@
+{
+  "verdict": "PASS WITH SCOPE",
+  "reviewer_model": "gpt-6-luna",
+  "reviewer_agent": "/root/luna_lead_w16_integrality/review_quintic_simple_corrected_gate_slice",
+  "reviewed_at_utc": "2026-09-25 19:33 UTC",
+  "base_commit": "b0a75568590c51ad77e8bad553e75a6602b5c758",
+  "head_at_review": "4e82a9bc8116a1722db5793d1a70c1e869f1b55e",
+  "freeze_sha256": "f9cd62d492d60d9d060dbc54e27b449fa9900822429eb70fdf0e472497d382f2",
+  "candidate_patch_sha256": "a150dd13d313c0ac9bba02ace2881e9415ce7861b995c73c53bd2650ecd9da6a",
+  "result_sha256": "b3ac14225024b2edeefe67eea572bde44a3923371c4131d1220f209b928b1ee6",
+  "verifier_sha256": "81b46fbd42c64507c0e66d43f2f753ad177e0269e7e360ded88d8460c416da64",
+  "review_sha256": "d8e5fde8ff81cdba1bf527cd770bbbfec517797c42a07a540abee7d8ccf8e24c",
+  "frozen_hash_audit": {
+    "candidate_artifacts_checked": 2,
+    "input_hashes_checked": 9,
+    "all_hashes_match": true,
+    "base_commit_resolves": true,
+    "worktree_patch_digest_matches_candidate_patch": true
+  },
+  "inputs_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/two-root-compat-20260925/result.md": "6d2b991a6d5f46348ea31d0b3eb913bff4b8613fc079e5e74732a975edc9bfff",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/result.md": "456403b3e3e58c079f11918b058658830676c267bc7400f9dd54ba0535a30cf3",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r2-top-cap-20260925/verify_r2.py": "b284d53393c3e88d9eda34e56e04405f61965e48add0acb4efe4aef9d297c299",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/result.md": "e56f5f9ba8487c8a1eb7a380836624c16d4684c94d8bb1a03245520ec634e2d8",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-20260925/verify_qcap.py": "403879e0e68223b15cc030e7ba47dd114ad392f70a30b0af3ffe6b9b5e370e22",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/result.md": "f1436ebc9fc2c0d2d85d718aa2b64cb0a5611c1e5d22755e5872ce7cd4bdc3a9",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/verify_correction.py": "2c8da55410f373d8ee911b931f9c08092c5ea75b46b6bedbdfa51748b953c5eb",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/review-independent-luna-low-20260925/review.md": "04242fdb7dfd1296f997decb09b3d6e94daed1693c0ecffa0654510211eae88a",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/qcap-j2-correction-20260925/review-independent-luna-low-20260925/provenance.json": "c0f2dd81f24cc50588c3d860744090e1bda1088d5ed2f696dc79805d3b7cebbc"
+  },
+  "verifier_run": {
+    "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-forced-g2-slice-20260925/verify_gate_slice.py",
+    "exit_code": 0,
+    "reported": "R2/top P-Q caps pass; J1 gives kappa=-2; corrected F2 orders are (14,2), below (29,5); no polynomial G2 satisfies J2 for this fixed prefix."
+  },
+  "independent_exact_reconstruction": {
+    "R1": 0,
+    "R2": 0,
+    "kappa": -2,
+    "F2_order_at_s_2": 14,
+    "F2_order_at_s_5": 2,
+    "required_orders": [29, 5]
+  },
+  "scope": "One fixed nonzero-kappa first/R2/top-cap/J1 assignment in the selected quintic-simple carrier. No endpoints, remaining H rows, other assignments or profiles, source/chart admission, full pair, W16, or JC2 conclusion."
+}

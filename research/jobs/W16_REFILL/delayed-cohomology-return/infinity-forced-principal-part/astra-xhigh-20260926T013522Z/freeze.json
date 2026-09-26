@@ -1,0 +1,48 @@
+{
+  "status": "AUTHOR-LEVEL; fresh independent review required",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "capsule": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-4/worker-5-scratch/capsule.yaml",
+    "sha256": "f3aad97defb32fa399a44d6a7a5f083d6c3997b981d713300316546bf487a9e6"
+  },
+  "input_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/result.md": "c95725b85c47b1b4f42b1b0b519159e7a825a0b0189d86341b3e82ea5cf93a4a",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/review-independent-luna-low/review.md": "9316db75d236e674a28967ceacb6c86c90c51f7a15dde8bc3ef5aea454889a67",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md": "afc135d253daa7055f8e25253e005d6ce95e3224b70133537100bd99113a0375",
+    "research/jobs/W16/strict-delayed/common-root-network/result.md": "ef71071760133d0ecb0517e8a8a8a91ffd6420959cdf7d718438dae540194a4a",
+    "research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md": "ca0607aaa0424adce8d90959b1fda023c680c681928112454d7c20c4fbb1fdd4",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/result.md": "da0e3b005ec2ee17fa36f4c1cc5d7207c4ab80aba6f7652c3f354a4cebafc77a"
+  },
+  "result_sha256": {
+    "research/jobs/W16_REFILL/delayed-cohomology-return/infinity-forced-principal-part/astra-xhigh-20260926T013522Z/result.md": "a78c1a2f1e69d3d49131532806496a1872302b890d0462f07d3943edcb047401",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/infinity-forced-principal-part/astra-xhigh-20260926T013522Z/verify.py": "eae151ef3ab6a6be8cea1c9886a98d587a81095c9bc9bf7512860c0d5172294b"
+  },
+  "worktree_evidence_patch": {
+    "sha256": "76302c9a53c72413e68b3f1bba1fbbaeba0b6eb51ca79c692382ad15b255c8ce",
+    "bytes": 14747,
+    "construction": "Concatenate stdout of git --no-pager diff --no-index --src-prefix=a/ --dst-prefix=b/ -- /dev/null PATH for result_sha256 paths in lexical order, cwd=repository root. All exact bytes remain in those paths; no duplicate patch stored."
+  },
+  "oracle": {
+    "command": "timeout 120s python3 research/jobs/W16_REFILL/delayed-cohomology-return/infinity-forced-principal-part/astra-xhigh-20260926T013522Z/verify.py",
+    "result": "PASS",
+    "sample_degrees": [
+      4,
+      5
+    ],
+    "field": "Q, with symbolic specialization a^2=-4/3 over C",
+    "scope": "Behavioral controls and exact identities; universal claims rely on the proof."
+  },
+  "nonclaims": [
+    "No independent review yet",
+    "No full nonzero-J array exclusion",
+    "No actual chart admission",
+    "No q_chart>1 transfer",
+    "No W16 or JC2 conclusion"
+  ]
+}

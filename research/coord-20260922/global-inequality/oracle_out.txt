@@ -1,0 +1,83 @@
+ok   elimination ideal is principal
+ok   deg h = 6
+ok   Sing(S) = {origin}
+ok   Milnor(h,0) = 2: A_2 cusp, unibranch
+ok   surface w^2=h has Milnor 2 at 0: A_2 (k_p=2)
+ok   w^3=h: Brieskorn (2,3,3) Milnor 4
+ok   w^4=h: Brieskorn (2,3,4) Milnor 6
+ok   w^5=h: Brieskorn (2,3,5) Milnor 8
+ok   nu injective (only s=t=0 cusp)
+ok   m=2 u: disc = const * c^3 * (irreducible quartic)^1
+ok   m=2 u: critical values of W o nu = roots of disc factor
+ok   m=2 u: char 0 genus drop at c=0 is 1 (pred 1)
+ok   m=2 u: F_1013 genus drop at root 787 is 1 (pred 1)
+ok   m=2 u: F_1019 genus drop at root 397 is 1 (pred 1)
+ok   m=2 v: disc = const * c^3 * (irreducible quartic)^1
+ok   m=2 v: critical values of W o nu = roots of disc factor
+ok   m=2 v: char 0 genus drop at c=0 is 1 (pred 1)
+ok   m=2 v: F_1009 genus drop at root 995 is 1 (pred 1)
+ok   m=2 v: F_1013 genus drop at root 651 is 1 (pred 1)
+ok   m=2 v: F_1013 genus drop at root 346 is 1 (pred 1)
+ok   m=2 w=u+2v: disc = const * c^3 * (irreducible quartic)^1
+ok   m=2 w=u+2v: critical values of W o nu = roots of disc factor
+ok   m=2 w=u+2v: char 0 genus drop at c=0 is 1 (pred 1)
+ok   m=2 w=u+2v: F_1009 genus drop at root 871 is 1 (pred 1)
+ok   m=2 w=u+2v: F_1009 genus drop at root 86 is 1 (pred 1)
+ok   m=2 w=u+2v: F_1021 genus drop at root 671 is 1 (pred 1)
+ok   m=2 w=u+2v: F_1021 genus drop at root 405 is 1 (pred 1)
+ok   m=3 u: disc = const * c^3 * (irreducible quartic)^1
+ok   m=3 u: critical values of W o nu = roots of disc factor
+ok   m=3 u: char 0 genus drop at c=0 is 1 (pred 1)
+ok   m=3 u: F_1013 genus drop at root 787 is 1 (pred 1)
+ok   m=3 u: F_1019 genus drop at root 397 is 1 (pred 1)
+ok   m=3 v: disc = const * c^3 * (irreducible quartic)^1
+ok   m=3 v: critical values of W o nu = roots of disc factor
+ok   m=3 v: char 0 genus drop at c=0 is 1 (pred 1)
+ok   m=3 v: F_1009 genus drop at root 995 is 1 (pred 1)
+ok   m=3 v: F_1013 genus drop at root 651 is 1 (pred 1)
+ok   m=3 v: F_1013 genus drop at root 346 is 1 (pred 1)
+ok   m=3 w=u+2v: disc = const * c^3 * (irreducible quartic)^1
+ok   m=3 w=u+2v: critical values of W o nu = roots of disc factor
+ok   m=3 w=u+2v: char 0 genus drop at c=0 is 1 (pred 1)
+ok   m=3 w=u+2v: F_1009 genus drop at root 871 is 1 (pred 1)
+ok   m=3 w=u+2v: F_1009 genus drop at root 86 is 1 (pred 1)
+ok   m=3 w=u+2v: F_1021 genus drop at root 671 is 1 (pred 1)
+ok   m=3 w=u+2v: F_1021 genus drop at root 405 is 1 (pred 1)
+ok   m=4 u: disc = const * c^3 * (irreducible quartic)^1
+ok   m=4 u: critical values of W o nu = roots of disc factor
+ok   m=4 u: char 0 genus drop at c=0 is 2 (pred 2)
+ok   m=4 u: F_1013 genus drop at root 787 is 2 (pred 2)
+ok   m=4 u: F_1019 genus drop at root 397 is 2 (pred 2)
+ok   m=4 v: disc = const * c^3 * (irreducible quartic)^1
+ok   m=4 v: critical values of W o nu = roots of disc factor
+ok   m=4 v: char 0 genus drop at c=0 is 2 (pred 2)
+ok   m=4 v: F_1009 genus drop at root 995 is 2 (pred 2)
+ok   m=4 v: F_1013 genus drop at root 651 is 2 (pred 2)
+ok   m=4 v: F_1013 genus drop at root 346 is 2 (pred 2)
+ok   m=4 w=u+2v: disc = const * c^3 * (irreducible quartic)^1
+ok   m=4 w=u+2v: critical values of W o nu = roots of disc factor
+ok   m=4 w=u+2v: char 0 genus drop at c=0 is 2 (pred 2)
+ok   m=4 w=u+2v: F_1009 genus drop at root 871 is 2 (pred 2)
+ok   m=4 w=u+2v: F_1009 genus drop at root 86 is 2 (pred 2)
+ok   m=4 w=u+2v: F_1021 genus drop at root 671 is 2 (pred 2)
+ok   m=4 w=u+2v: F_1021 genus drop at root 405 is 2 (pred 2)
+ok   m=5 u: disc = const * c^3 * (irreducible quartic)^1
+ok   m=5 u: critical values of W o nu = roots of disc factor
+ok   m=5 u: char 0 genus drop at c=0 is 2 (pred 2)
+ok   m=5 u: F_1013 genus drop at root 787 is 2 (pred 2)
+ok   m=5 u: F_1019 genus drop at root 397 is 2 (pred 2)
+ok   m=5 v: disc = const * c^3 * (irreducible quartic)^1
+ok   m=5 v: critical values of W o nu = roots of disc factor
+ok   m=5 v: char 0 genus drop at c=0 is 2 (pred 2)
+ok   m=5 v: F_1009 genus drop at root 995 is 2 (pred 2)
+ok   m=5 v: F_1013 genus drop at root 651 is 2 (pred 2)
+ok   m=5 v: F_1013 genus drop at root 346 is 2 (pred 2)
+ok   m=5 w=u+2v: disc = const * c^3 * (irreducible quartic)^1
+ok   m=5 w=u+2v: critical values of W o nu = roots of disc factor
+ok   m=5 w=u+2v: char 0 genus drop at c=0 is 2 (pred 2)
+ok   m=5 w=u+2v: F_1009 genus drop at root 871 is 2 (pred 2)
+ok   m=5 w=u+2v: F_1009 genus drop at root 86 is 2 (pred 2)
+ok   m=5 w=u+2v: F_1021 genus drop at root 671 is 2 (pred 2)
+ok   m=5 w=u+2v: F_1021 genus drop at root 405 is 2 (pred 2)
+ALL OK
+EXIT 0

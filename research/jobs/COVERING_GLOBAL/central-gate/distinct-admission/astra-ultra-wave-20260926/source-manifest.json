@@ -1,0 +1,46 @@
+{
+  "inputs": [
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "role": "reviewed conditional common-chart gluing premise"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "role": "reviewed conditional common-chart gluing premise"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "worktree",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "role": "scope/instructions/context; author packets are not promoted premises"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "revision": "worktree",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "role": "scope/instructions/context; author packets are not promoted premises"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "worktree",
+      "sha256": "8590b21b215bb89b45385a1c713203ae81ea3ab2ee34ab8effe9c72451316881",
+      "role": "scope/instructions/context; author packets are not promoted premises"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/result.md",
+      "revision": "worktree",
+      "sha256": "6240e968ff0a77776d84c580f55794045adf10ebab35382fb1c961a5304e03f3",
+      "role": "scope/instructions/context; author packets are not promoted premises"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/literal-admission/astra-ultra-wave-20260926/result.md",
+      "revision": "worktree",
+      "sha256": "af27e499d8a415dad74b20ca870629b6d2998ff07360415790a08764d50e43ea",
+      "role": "scope/instructions/context; author packets are not promoted premises"
+    }
+  ]
+}

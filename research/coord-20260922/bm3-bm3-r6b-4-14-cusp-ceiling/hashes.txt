@@ -1,0 +1,15 @@
+e091bf90683bbd0f  caseA_sympy.py
+2120f5c8fec9dfe2  companion27.py
+240bc0d1062a9fe9  gen_m2.py
+05a5067e57542a14  gen_sing2.py
+19841395f4c308b1  gen_sing.py
+ca12a78db8002c7f  levels_h7free.py
+1a6005570717a9d5  levels_sympy.py
+efae9fc446a866a1  table.py
+f964febf04120ec4  cases.gp
+76ca109ec4dcc90f  companion27.gp
+418a5f9de952ae0e  sharp23.gp
+ab81c60d007a2c6f  table.gp
+8b9dc9fd57395c47  ceiling_levels2.sing
+29e40c2a139a7a3f  ceiling_levels.sing
+bd53462a3fae9399  ceiling_check.m2

@@ -1,0 +1,19 @@
+{
+  "task": "W16/strict-delta-one/strict-membership/residual-31-dge4/continuation",
+  "status": "corrected sign and compatible low-row prefix; full-array question open",
+  "base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "frozen_inputs": [
+    {"path":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/result.md","sha256":"73f87cdfd3e692b9b1290c5df83f9ba68ecdb961d9f0f5dbf3429ca70146fac8"},
+    {"path":"research/jobs/W16/strict-delta-one/strict-membership/result.md","sha256":"7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"},
+    {"path":"research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md","sha256":"0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"}
+  ],
+  "candidate": {
+    "result":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/continuation.md",
+    "result_sha256":"c3c14240ba95ccf889f3dc4b09908c77015bc50a92287b223717204475ed0b23",
+    "patch":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/continuation.patch",
+    "patch_sha256":"5daf486fbdb668e2ce36d2f3f804265ee8aad38443f216f90060ca2edaecfbd3"
+  },
+  "sign_erratum":"For S=sigma*(s-a)^3*(s-b), Delta=b-a, Z=eta/(sigma*Delta*(s-a)^2). This addendum explicitly supersedes the sign in the prior unaltered packet.",
+  "scope":"Conditional selected q_chart=1 carrier and reviewed [3,1] source-profile hypotheses; even d>=4. No source admission, transfer, or proof-state promotion.",
+  "first_open_bridge":"Complete R/J/H extension after the compatible M1/R2/J2 prefix; next low free coefficients A3,B3,G3 and terminal endpoint data remain uncontrolled."
+}

@@ -1,0 +1,10 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "origin_main_at_freeze": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/G03-source-qualified-ff/result.md",
+  "candidate_sha256": "e76f441f01dd94c9eef254dee55cdd6954fb117aa9c5283d2d7f069e583250b3",
+  "candidate_new_file_patch_sha256": "b07ec6001ea93f3a790d9b413ea24e593f4f4a06fbaad9f2aa3f12cc6fbfb83a",
+  "patch_hash_method": "sha256sum of `git diff --no-index --binary /dev/null research/coord-20260924/strategy-execution/G03-source-qualified-ff/result.md` output",
+  "scope": "G03 source-qualified FF scalar target and identification of the full-complement/thimble-relator gap; no FF(C) proof, action census, Keller-source exclusion, or promotion.",
+  "unrelated_worktree_state": "Pre-existing untracked research preserved; HEAD and origin/main matched at freeze."
+}

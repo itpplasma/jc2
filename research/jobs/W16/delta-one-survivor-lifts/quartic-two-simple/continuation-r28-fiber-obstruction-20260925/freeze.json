@@ -1,0 +1,44 @@
+{
+  "base_commit": "16f152f6f5e430ddeea25de90f6a3b0c50b8ffc2",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s; normalized d=4,h=2,k=5, lambda=1, kappa=-2 quartic [4,1,1] sample; x=s-a=2 at (a,s)=(0,2) and (2,4); pointwise common-power rows only",
+  "claim": "For the fixed A0,A1,A2,B0,B1,B2,G0,G1,G2 values of the reviewed prefix, no complex fiber values of A3..A8 and B3..B20 satisfy R21 through R28 at x=2. The R21-R28 ideal over Q is unit.",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/result.md",
+      "sha256": "584c2ab0b4dace3b20f24de83bf7b291dd5a97bf08e30cbfc6fd964e2f1e20f4"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "a58ab965f3e4388c49315afd44a0276b04556f960404dfa33f106324f912334e"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/result.md",
+      "sha256": "394604ee170a40a1f3bfe00ee29bf244a487486b75cd464d12720ae750533e6c"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/erratum-r2-solved-formula-20260925.md",
+      "sha256": "a3530fd53ae189daa905e58ae65c91e6bfd1ce7149ee4f52b19646000d6ca6e9"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/result.md",
+      "sha256": "78eb5077b12c5e0a27bd38cc8c11a68d2a70d218cb1c5b6004fe0e2e511f878d"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/verify_r28_fiber.py",
+      "sha256": "3fc98930e7ae81c38430465d5c0d4e99796527015630cd204aaadc76b42576aa"
+    }
+  ],
+  "worktree_patch_sha256": "fdedc08d0c1acd74151164c9bd3b2767ae5511e0be2a09c127bf1100ca6cb77b",
+  "patch_contents": "Only the result.md and verify_r28_fiber.py new-file diffs under this dated continuation directory are included in worktree_patch_sha256; freeze.json is metadata and excluded.",
+  "verification": "python3 verify_r28_fiber.py; SymPy 1.14.0 generates the eight rational equations, and Singular 4.4.1 reports GB_SIZE 1 and ONE_REMAINDER 0.",
+  "review_status": "Pending fresh independent Luna review.",
+  "first_gap": "Determine whether a different A2/B2/G2 choice compatible with R2, J2, and membership can extend the same first layer; no variation of that choice is tested here.",
+  "limits": [
+    "Pointwise at x=2 only; a=0 and a=2 are retained via s=2 and s=4",
+    "Rejects only the exact normalized A2/B2/G2 prefix in the reviewed sample",
+    "Uses R rows only and does not establish a profile-uniform obstruction",
+    "No source admission, graph promotion, W16 conclusion, or JC2 conclusion"
+  ]
+}

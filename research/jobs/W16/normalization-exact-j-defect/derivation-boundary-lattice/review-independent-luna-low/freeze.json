@@ -1,0 +1,31 @@
+{
+  "task": "W16/normalization-exact-j-defect/derivation-boundary-lattice",
+  "review": "independent audit of actual-boundary derivative lattices, commutator, and source-specific intersection",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "d9de6753627dde177fcb79b293289e8f2ed78125",
+  "author_freeze": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/freeze.json",
+    "sha256": "8594ae108a1e655e90b03edecb4b4a72c31f1d3b459d9e75304a5db2eac9a212"
+  },
+  "candidate_result": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md",
+    "sha256": "1049853fb4941e486af7fda0b81120e060ecdf11f8782b2b25b35cd5661c718a"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/candidate.patch",
+    "sha256": "e5851f801faee0c7bb20bf9a9f410d66129064d2c1a9d4cf8dbd83878f135206"
+  },
+  "inputs": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+    "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+    "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md": "efbb551e0ec17e6893bebb5e83238cc48dfeb348c0df36f5de4ed93068d8555a"
+  },
+  "review_sha256": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+  "scope": "Actual height-one lattices have Smith exponents (0,e_i-1), zero commutator, and simultaneous intersection equal to the coefficient image of Der_C(A). No individual preservation of A, source exclusion, A=S, or promotion is proved; the rational control fails the required source-ring/open adapter.",
+  "disposition": "Review artifacts only under review-independent-luna-low; no authoritative state or unrelated worktree edits"
+}

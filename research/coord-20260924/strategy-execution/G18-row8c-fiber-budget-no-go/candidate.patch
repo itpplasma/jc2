@@ -1,0 +1,575 @@
+diff --git a/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/projection-audit.md b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/projection-audit.md
+new file mode 100644
+index 00000000..639046c8
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/projection-audit.md
+@@ -0,0 +1,30 @@
++# Independent audit of the projection generators
++
++Subtask assigned to `row8c_projection_group`; no repository edits were made
++by that worker.
++
++For the full divisor, every nonvertical component is finite over `X=P` when
++its normalization is `A1` and `P` is nonconstant. Its equation is monic in
++`Y=Q`. A generic fibre meridian system for all such components, together
++with one lifted base lasso for each vertical line `{X=a}`, generates the
++full affine complement. Base lassos around finite branch values of the
++monic equation die after restoring those fibres: all roots stay bounded on
++a compact disk, so a sufficiently large constant `Y` gives a section. The
++vertical lassos cannot be dropped from the full group in general: for
++`D=V(Y^2-X^3) union V(X)`, the map `X` to `C*` detects the vertical lasso,
++while every meridian in a generic vertical fibre has zero `X`-winding.
++This is a topological control, not a Keller source.
++
++The row-8c degree gate guarantees only the active components are nonvertical;
++actual-source finiteness supplies finite projection for any other
++nonvertical divisor component. In the actual monodromy representation,
++vertical components are inactive and their meridians act trivially. The
++audit also confirms the frame boundary: a fibre arc can be selected as one
++component's tube stem for one chosen point, but no theorem aligns the whole
++fibre generating frame with all separately chosen component tubes. The
++multi-active fixed-core review explicitly leaves generation after such
++separate transport open.
++
++This audit establishes the projection generating lemma and its scope only;
++it does not evaluate any Keller-source connector correction or the G18
++cycle-budget inequality.
+
+diff --git a/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-multiactive.txt b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-multiactive.txt
+new file mode 100644
+index 00000000..78e54934
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-multiactive.txt
+@@ -0,0 +1,13 @@
++# Proof-context dependency tree
++Recorded statuses are scoped evidence, not proof closure.
++- `C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source with nonempty, possibly reducible active branch support, the same-normalizer etale saturation gives a weighted Euler budget. Any matched generating family of local groups whose repeated component cost is paid by unselected defects contradicts transitivity.
++  - source: `research/connector-20260923/multi-active-saturation/proof.md`
++  - review: `research/connector-20260923/multi-active-saturation/review-luna/review.md`
++  - `C_20260923_SOURCE_PRESERVING_ACTIVE_CORE` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source, fill every index-one missing prime in the same finite normalizer while marking the original plane. If the active branch support is irreducible and its actual common-tube local branch factors generate transitively, the resulting etale-open Euler cost contradicts the monodromy fixed-sheet budget.
++    - source: `research/connector-20260923/source-preserving-descent/01-etale-saturation.md`
++    - review: `research/connector-20260923/source-preserving-descent/review-luna/review.md`
++    - … 3 direct / 30 total dependency node(s) omitted at depth limit
++  - `C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET` [INDEPENDENT-PASS-WITH-SCOPE] — For a complete reduced union of A1-normalized components with arbitrary finite singularities, the exact global defect ledger bounds any selected based local cores. In particular, component-simple points have actual source preimages, and suitably generating cores whose weighted defect cost is at most mu-1 force a common fixed sheet.
++    - source: `research/frontier-global-20260920/C/287-intersecting-union-source-core-budget.md`
++    - review: `research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md`
++    - … 3 direct / 12 total dependency node(s) omitted at depth limit
+
+diff --git a/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-q54.txt b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-q54.txt
+new file mode 100644
+index 00000000..9d366932
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-q54.txt
+@@ -0,0 +1,5 @@
++# Proof-context dependency tree
++Recorded statuses are scoped evidence, not proof closure.
++- `C_20260923_ROW8C_TWO_LEVEL_Q_TRANSPORT_CONTROL` [INDEPENDENT-PASS-WITH-SCOPE] — The j=2 row-8c (1,2,3) marked Q-side cable-cover data, including the reviewed V meridian, inner R9/R9/M36 filling menu and pinned d=3 lattice, do not force a transport mismatch with slope (23,15).
++  - source: `research/autonomous-20260923/row8c-two-level-transport-low/proof.md`
++  - review: `research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md`
+
+diff --git a/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-split.txt b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-split.txt
+new file mode 100644
+index 00000000..5aee0730
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-split.txt
+@@ -0,0 +1,13 @@
++# Proof-context dependency tree
++Recorded statuses are scoped evidence, not proof closure.
++- `C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES` [INDEPENDENT-PASS-WITH-SCOPE] — Apply root multiplicity to the exact original-plane first-free E face with P pole two, Q pole three, and leading P coefficient [s(s-1)]^2.
++  - source: `research/autonomous-20260923/row8c-index-placement-max/application.md`
++  - review: `research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md`
++  - `C_20260923_ACTUAL_ROOT_MULTIPLICITY` [INDEPENDENT-PASS-WITH-SCOPE] — Count a leading P-root at a smooth boundary point of the original Keller plane with nonnegative source-volume order on the same finite target normalizer, retaining all residue and projection degrees.
++    - source: `research/autonomous-20260923/row8c-index-placement-max/proof.md`
++    - review: `research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md`
++    - … 1 direct / 1 total dependency node(s) omitted at depth limit
++  - `C_20260923_ROW8C_GI8_GI10_FINITE_REPAIR` [INDEPENDENT-PASS-WITH-SCOPE] — Continue the first-free original-plane GI primitive tests past GI7 and test whether original polynomiality forces termination of the inverse-Z Laurent series.
++    - source: `research/autonomous-20260923/campaign_row8c_alllayer/proof.md`
++    - review: `research/autonomous-20260923/campaign_row8c_alllayer/review-astra/review.md`
++    - … 1 direct / 9 total dependency node(s) omitted at depth limit
+
+diff --git a/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md
+new file mode 100644
+index 00000000..d7ec11c7
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md
+@@ -0,0 +1,292 @@
++# G18: the full generic fibre is a too-expensive based frame
++
++24 September 2026. **AUTHOR-PROOF; fresh independent review pending.**
++This is a route no-go on an actual-source carrier, not an exclusion of row 8c.
++No authoritative document was edited. Frozen inputs and hashes are in
++`source-manifest.json` and `freeze.json`.
++
++## Claim and exact carrier
++
++Let `F=(P,Q):A^2 -> A^2` be a hypothetical actual plane Keller source in the
++reviewed split first-free carrier: `t=xy`, `B=x^3 y^2=1+ts`, the exact
++`(2,3)` pole pair and leading `P` coefficient `[s(s-1)]^2`, and the complete
++active support has `P`-projection degree at least two in these same output
++coordinates. Let `pi:Y -> A^2` be its actual finite normalizer, `D` its
++complete reduced nonproper divisor, and `B_act` the union of all distinct
++active image components. Keep every actual missing prime over every component.
++Write `mu>1` for the source degree and `u` for the number of all
++index-one missing primes in this same normalizer.
++
++For `B_i` a distinct active component, put
++
++```text
++r_i = deg(P|B_i) >= 2,
++w_i = support size of a positive generic meridian of B_i,
++Delta_y = the reviewed nonnegative branch defect at each finite singular
++          point y of B_act.
++```
++
++The reviewed saturated source identity is
++
++```text
++sum_i w_i + sum_y Delta_y = mu - 1 - u.                 (1)
++```
++
++The **complete** target-complement meridian frame in Section 1 below generates
++the transitive action in one basepoint frame. If `T0` is the set of its
++generic-fibre punctures on `B_act`, then `c_i=r_i` in the reviewed
++multi-active local-core bound. In fact transitivity forces the strict reverse
++inequality
++
++```text
++sum_i (r_i-1) w_i >= u + sum_y Delta_y + K,              (2)
++```
++
++where `K` is the total number of nontrivial permutation cycles in the images
++of the active generic-fibre meridians. In particular `K>=2`. For distinct
++split-prime images, the reviewed third-active-component application gives
++`K>=6`; for coincident images, the two distinct `(e,f)=(3,1)` primes lie over
++one active component and give `K>=4`.
++
++Thus the full generic-fibre family can never satisfy the reviewed sufficient
++condition
++
++```text
++sum_i (c_i-1) w_i <= sum_(y notin T0) Delta_y,          (3)
++```
++
++that would make the matched local groups leave a common fixed source sheet.
++This retires the direct route “take every generic-fibre meridian and feed it
++to the affordable multi-active-core criterion.” It does not retire a smaller
++selected set with a proved connector correction, and it does not exclude an
++actual row-8c source.
++
++## 1. Complete based meridians for the full divisor
++
++Use target coordinates `X=P`, `Y=Q`. Split the actual reduced divisor as
++
++```text
++D = D_fin union V,
++V = union_(a in A) {X=a},
++```
++
++where `D_fin` is the union of its nonvertical irreducible components.
++
++The actual-source interface gives each missing source-prime normalization
++`A1` and a finite map onto its image component of `D`. For any component
++`C` of `D`, nonproperness at its generic point supplies at least one such
++prime over it. Factor that prime's finite map through the normalization
++`C^nu`. The resulting finite surjection `A1 -> C^nu` forces `C^nu=A1`: by
++Luroth its smooth completion is `P1`, and the finite extension `P1 -> Cbar`
++has preimage of `Cbar minus C^nu` contained in the single source point at
++infinity. Since the target complement is nonempty, it consists of one
++point. Thus every component of the complete `D`, active or inactive, has
++normalization `A1`. Each component of `D_fin` is finite over the `X`-line:
++its normalization is `A^1` and its nonconstant polynomial restriction of
++`P` is a finite map `A^1 -> A^1`. Its reduced equation is monic in `Y`
++after constant scaling. The product equation of `D_fin` is therefore monic.
++The vertical components in `V` are entire lines, not proper subcurves of a
++line.
++
++Choose `x0` outside the vertical values, the finite discriminant set of
++the product equation, and all singular/intersection values. Choose `y0`
++outside its roots and a noncrossing geometric arc system in the fibre
++`X=x0` from `b=(x0,y0)` to one small positive circle at each point of
++`D_fin intersect {X=x0}`. Choose it compatibly so that, after filling
++inactive punctures, the active subfamily is still a geometric meridian
++basis. For the `j`th point write the based
++meridian
++
++```text
++gamma_j = alpha_j * m_j * alpha_j^(-1).                 (4)
++```
++
++There is one `gamma_j` for every generic puncture of every nonvertical
++component, active or inactive. This includes all `r_i` punctures of each
++active `B_i`, not one representative per component.
++
++For each vertical line `{X=a}`, choose a small disk containing no other
++vertical value and a large `Y=R` avoiding every nonvertical root over its
++closure. Pick a path `delta_a` in `A^2 minus D` from `b` to `(a+epsilon,R)`
++for a small `epsilon` in that disk. Let `m_a` be the loop
++`(X,Y)=(a+epsilon*exp(2*pi*i*t),R)`, `0<=t<=1`, and set
++`lambda_a=delta_a*m_a*delta_a^(-1)`. This records the based connector and
++the positive lasso explicitly. Then
++
++```text
++{ gamma_j : j a nonvertical-divisor puncture } union
++{ lambda_a : a in A }
++```
++
++generates `pi_1(A^2 minus D)`. To see this, remove the finite branch-value
++set of the monic equation and the vertical values from the `X`-line. Over
++that punctured line the complement is a bundle with punctured-line fibre,
++so its group is generated by the chosen fibre meridians and lifts of base
++lassos. A base lasso about a nonvertical branch value dies after restoring
++that fibre: monicity bounds all roots on a compact disk, and a sufficiently
++large constant `Y=R` gives a section over the disk. A lasso about a vertical
++value cannot be filled and is represented by `lambda_a`. Van Kampen gives
++the stated generating set. This is a generation statement, not a splitting
++of the group.
++
++The split projection gate makes every vertical component inactive. Its
++generic meridian has only index-one local sheets and hence acts as the
++identity on `Omega`. Every nonvertical inactive component likewise has only
++index-one local sheets, so each of its `gamma_j` images is identity. This
++does not remove those generators from the **full** complement: a vertical
++inactive line can contribute a base-lasso generator, as the elementary
++control `D=V(Y^2-X^3) union V(X)` shows. It only says these generators vanish
++after applying the actual source monodromy representation.
++
++The actual restriction over `A^2 minus D` is a connected finite etale cover
++of degree `mu`, so its monodromy action is transitive. In the full-complement
++generating set above, every `gamma_j` over an inactive nonvertical component
++and every vertical-line lasso `lambda_a` acts as the identity: these
++components have only index-one local branches, so their complete local
++meridian action fixes every source-sheet label. Consequently the active
++`gamma_j` alone generate the same transitive monodromy image. This argument
++uses the full complement and does not fill a puncture or substitute a Q54
++piece.
++
++## 2. Pointwise action and both split-image cases
++
++At a generic smooth point of `B_i`, each missing prime `M` above it with
++normal index `e_M` and residue degree `f_M` supplies `f_M` disjoint
++`e_M`-cycles to its positive meridian. Distinct actual primes are disjoint
++source divisors, so their local cycle clusters are disjoint. All remaining
++labels, including every index-one omitted prime and every point of the
++saturated etale open over that point, are fixed pointwise. Thus
++
++```text
++w_i = sum_(M -> B_i, e_M>1) e_M f_M.
++```
++
++For (4), the local `e_M`-cycle clusters are transported to the common
++basepoint by the specified arc `alpha_j`; `rho(gamma_j)` is exactly their
++product and fixes the complement of those transported clusters pointwise.
++This statement is per meridian and its own connector. It does not identify
++the transported clusters at different generic punctures of the same curve.
++
++The two forced split primes `M,N` remain distinct throughout:
++
++- If their image components are distinct, each of the two corresponding
++  active meridians contains at least one length-three cycle. By the reviewed
++  distinct-image result, at least one third active component is also
++  present. All three components have `r_i>=2`, so their generic-fibre
++  meridians contribute at least six nontrivial cycles to `K`.
++- If their image component is the same, its one generic meridian contains
++  the two distinct length-three cycles supplied by `M,N`. Since `r_i>=2`,
++  that component alone contributes at least four nontrivial cycles to `K`.
++
++Every other active component appears in the same list and adds its actual
++`r_i`, full `w_i`, and cycle count. Each index-one missing prime contributes
++only fixed local sheet labels (with `f_M` one-cycles if its residue degree is
++`f_M`) and remains counted once in `u` in (1). The
++four-local-orbit nodal statement in G16 is not used here; that packet and its
++source-global suffix remain conditional.
++
++If `alpha_j` is compared with a separate component-tube connector `tau_j`
++to the same local meridian, their exact based correction is the loop
++`c_j=alpha_j*tau_j^(-1)` and
++
++```text
++gamma_j = c_j * (tau_j*m_j*tau_j^(-1)) * c_j^(-1).      (5)
++```
++
++Equation (5) is the actual connector correction, but the current row-8c
++data do not give its word in a source-derived presentation or its action on
++the independently transported tube cluster. To make a correction fix a
++chosen cluster `S`, every factor `a b^epsilon a^(-1)` in its word must have
++`rho(b)` fixing `rho(a)^(-1)(S)` pointwise. The reviewed six-sheet control
++shows why normal generation and linking data do not establish that test.
++
++## 3. Proof of the reverse multi-active cost
++
++For a permutation `g`, let
++
++```text
++ind(g) = mu - number_of_cycles(g),
++kappa(g) = number_of_nontrivial_cycles(g).
++```
++
++Fixed points are included in `number_of_cycles`. If `s(g)` is its support
++size, then the exact cycle identity is
++
++```text
++s(g) = ind(g) + kappa(g).                              (6)
++```
++
++The images of all active `gamma_j` generate a transitive group. Decomposing
++each cycle into transpositions gives the orbit-merging bound
++
++```text
++sum_(active j) ind(rho(gamma_j)) >= mu-1.               (7)
++```
++
++For `B_i`, the generic meridian has support `w_i` at each of its `r_i`
++punctures, so its `r_i` fiber generators contribute total support `r_i w_i`.
++Set
++
++```text
++K = sum_(active j) kappa(rho(gamma_j)).
++```
++
++Summing (6) and using (7) yields
++
++```text
++sum_i r_i w_i >= mu - 1 + K.
++```
++
++Subtract `sum_i w_i` and substitute (1):
++
++```text
++sum_i (r_i-1) w_i
++  >= (mu-1+K) - sum_i w_i
++  = u + sum_y Delta_y + K,
++```
++
++which is (2). At selected generic fibre points the local defect is zero,
++so the right side of the reviewed affordable-generator condition (3) is
++exactly `sum_y Delta_y`. Since `u>=0` and `K>=2`, condition (3) fails with
++gap at least two, or at least four/six in the two split-image cases above.
++
++This is the first impossible bridge for the generic-fibre route. It is not a
++countermodel to the actual source hypotheses: it is a necessary inequality
++for every actual source in the carrier. It shows that completing the list
++of all fibre meridians and feeding that same list to the reviewed bound
++cannot yield a contradiction. To use fewer local groups, one must prove
++that the omitted fibre meridians lie in the selected based subgroup, or
++prove their correction words pointwise trivial on every transported cluster.
++Neither follows from normal generation, linking vectors, or the Q54
++Q-side witness.
++
++## 4. Control boundary and scope
++
++The reviewed split-face application supplies both distinct actual primes
++and, under the stated complete active-projection gate, their `(e,f)=(3,1)`
++data. The reviewed distinct-image composition requires a third active
++component in that case. The coincident-image branch is retained with both
++primes in one generic meridian; G16's nodal local four-orbit package is
++treated as conditional and is not used to promote it.
++
++The reviewed same-prime nodal transport identifies the component-knot fibre
++action on its transported cluster, not an arbitrary full-link or Q54 fibre.
++The split weighted-loop control, under its additional nodality hypotheses,
++rules out direct conjugacy of that common loop with either component fibre
++when the two images are distinct. The
++correction-word control refutes the inference from normal generation to
++pointwise cluster triviality. The reviewed Q54 cable cover admits the
++pinned `(23,15)` transport but does not supply complementary marked pieces
++or an embedding in this actual source's full complement. None of those
++controls supplies the missing smaller-set connector certificate.
++
++**Exact route retired:** using the entire generic `P`-fibre meridian system
++as `T0` in the reviewed multi-active affordable-core criterion.
++
++**Still open:** a smaller `T0` with a source-derived generating presentation
++and pointwise correction certificates; an actual source-to-Q54 marked map;
++general row 8c; unrestricted JC2.
++
++No finite computation or literature import is used. The proof is conditional
++on the reviewed actual-source interface and split-face source hypotheses;
++it does not construct a Keller pair or change any authoritative status.
+
+diff --git a/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/source-manifest.json b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/source-manifest.json
+new file mode 100644
+index 00000000..d039b8b7
+--- /dev/null
++++ b/research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/source-manifest.json
+@@ -0,0 +1,181 @@
++{
++  "packet": "G18-row8c-fiber-budget-no-go",
++  "created_utc_date": "2026-09-24",
++  "base_commit": "7b3e037070d46d1ef2f7575299fb413451e6dde9",
++  "origin_main_at_freeze": "7b3e037070d46d1ef2f7575299fb413451e6dde9",
++  "source_scope": "literal row-8c split first-free actual-source carrier only",
++  "sources": [
++    {
++      "path": "docs/frontier-index.md",
++      "sha256": "4478b84234a2758a35bedfd7be3ed8c632f6c9dd09c1a5df39c852debd2157bd",
++      "role": "live task entrypoint"
++    },
++    {
++      "path": "docs/repo-atlas.md",
++      "sha256": "0e8711e54af09700c32fbaada2d77495e1bf784a9f8b49ca72cb0921e096fa27",
++      "role": "project map"
++    },
++    {
++      "path": "docs/results-registry.md",
++      "sha256": "2c237e49b095a681dfdf27949859d35426a2abcc62c4fe568a8633868ececdff",
++      "role": "status and mechanism index"
++    },
++    {
++      "path": "PLAN.md",
++      "sha256": "2023e6132f6a9aec6da2a3274477c82a3e8d9e53455296a2bf3201e039154b89",
++      "role": "current assignment and frontier"
++    },
++    {
++      "path": "docs/strategy-review-20260924-coordinator.md",
++      "sha256": "6edd1608c0ee7a36bf868a2b44391f931463d36cfdfcf3bb99537b90216bbbe7",
++      "role": "current strategy and row8c frame"
++    },
++    {
++      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
++      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
++      "role": "actual finite-normalizer/source interface"
++    },
++    {
++      "path": "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md",
++      "sha256": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
++      "role": "independent actual-source interface review"
++    },
++    {
++      "path": "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md",
++      "sha256": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065",
++      "role": "independent actual missing-prime A1 and branch review"
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-index-placement-max/proof.md",
++      "sha256": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88",
++      "role": "reviewed split-face root multiplicity theorem"
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-index-placement-max/application.md",
++      "sha256": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
++      "role": "literal split-first-free application and active projection gate"
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md",
++      "sha256": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
++      "role": "independent split-face application review"
++    },
++    {
++      "path": "research/coord-20260924/row8c-actual-adapter/proof.md",
++      "sha256": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
++      "role": "distinct-image third-active-component source application"
++    },
++    {
++      "path": "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md",
++      "sha256": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
++      "role": "independent third-component application review"
++    },
++    {
++      "path": "research/connector-20260923/multi-active-saturation/proof.md",
++      "sha256": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
++      "role": "reviewed active-support budget and affordable-core criterion"
++    },
++    {
++      "path": "research/connector-20260923/multi-active-saturation/review-luna/review.md",
++      "sha256": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
++      "role": "independent multi-active budget review"
++    },
++    {
++      "path": "research/connector-20260923/multi-active-fixed-core/proof.md",
++      "sha256": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
++      "role": "closest based-frame fixed-core criterion"
++    },
++    {
++      "path": "research/connector-20260923/multi-active-fixed-core/review-luna/review.md",
++      "sha256": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8",
++      "role": "independent fixed-core scope and frame-boundary review"
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-correction-word/result.md",
++      "sha256": "3ed472f8689f9fa7626e36aee95dd7c432c9044d87e56772d5ffc8e62ba22f78",
++      "role": "normal-generation versus pointwise correction control"
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md",
++      "sha256": "ea520f698e33ed9518f2a666857f5aca2613ba851fba207ba679f9c681b906cd",
++      "role": "independent correction-word control review"
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-fibre-adapter/proof.md",
++      "sha256": "529a3db2b1b302c046426e1cb377a4f84ae9e60f433c924f1e581ad385f005e6",
++      "role": "distinct-image weighted-loop mismatch control"
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-fibre-adapter/review-luna-low/review.md",
++      "sha256": "a8a9fa4c508efd4166c554ed338cf428a53e51e57a1dd9396e97c0be65f0a2e9",
++      "role": "independent weighted-loop control review"
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md",
++      "sha256": "f540e1c9d860b3f881e3bf353ed67fc0e4a489c848a39c876de6db264e807596",
++      "role": "same-prime nodal local transport scope"
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md",
++      "sha256": "5804e04ee2ce7f57d988dcec2858700aaaa60f867a278bb92d0f1f0185428d09",
++      "role": "independent nodal transport review"
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-two-level-transport-low/proof.md",
++      "sha256": "9a7c4f5bf5ca8ba282d405a11614533f5fcbf55b9e45af1fbb2a8fa9516867b0",
++      "role": "Q54 Q-side cover and pinned-slope witness"
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md",
++      "sha256": "f0184002170bb0edc9319cf6dc1fd74304d9dda4dee326b10aeb02b2a4a690fc",
++      "role": "independent Q54 cover review"
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-full-link-fibre-control/proof.md",
++      "sha256": "d5a9a0cdf1a32e02333fb95c85d9192bab5c1f2e6ba1b4a67e127ea87e032477",
++      "role": "hostile complete-link pointwise control"
++    },
++    {
++      "path": "research/coord-20260922/bp1-row8c-full-link-fibre-control/review-luna-low/review.md",
++      "sha256": "2f539e1200831090834ccbb790c69d092bda0145af433ee8faa47784a49e87d2",
++      "role": "independent full-link control review"
++    },
++    {
++      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/result.md",
++      "sha256": "d2289e91e9262dca5a70a2ced4f29ac3a0a19c8f553ff2f1211a785e88b8b12d",
++      "role": "conditional coincident-image packet; noninput to G18"
++    },
++    {
++      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/review-luna-max/review.md",
++      "sha256": "641e7454d206955de2c50e632e134a5daa1017bdf6097b1f7a2bfadbcdab27a7",
++      "role": "scoped G16 review; source-global suffix remains conditional"
++    }
++  ],
++  "local_context": [
++    {
++      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-multiactive.txt",
++      "sha256": "57babadcca7a87de5898440f3412d6262cf26e9ccfebcb7edcf4a1cf58b7d51a",
++      "role": "packet dependency slice or independent topology subtask"
++    },
++    {
++      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-split.txt",
++      "sha256": "64988a9782b0bcd7da4d0613894acacb06406907541baa13b9e169d4594aad31",
++      "role": "packet dependency slice or independent topology subtask"
++    },
++    {
++      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-q54.txt",
++      "sha256": "b2c88682c5ae8892933fe8962668e4c05eb4de47ed6fcd1cd5d8eef333843817",
++      "role": "packet dependency slice or independent topology subtask"
++    },
++    {
++      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/projection-audit.md",
++      "sha256": "6b39cc536c1155b744c75ebb1a974702a67101b29c1421d134a7ec60d663fbef",
++      "role": "packet dependency slice or independent topology subtask"
++    }
++  ],
++  "noninputs": [
++    "G16 four-local-orbit nodal claim is not used to prove either image case or the cycle budget; retain its conditional source-global suffix."
++  ],
++  "source_revision_commit": "7b3e037070d46d1ef2f7575299fb413451e6dde9",
++  "source_hash_basis": "SHA-256 of each source blob read from the exact base commit; packet-local context hashes are hashes of frozen packet files."
++}

@@ -1,0 +1,16 @@
+{
+  "base_commit": "7b3e037070d46d1ef2f7575299fb413451e6dde9",
+  "origin_main_at_freeze": "7b3e037070d46d1ef2f7575299fb413451e6dde9",
+  "candidate_patch": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/candidate.patch",
+  "candidate_patch_sha256": "34dfab28ebca302418298edd7bdd324cbf15cf9844d4e21540741bfeb1be2ed5",
+  "source_manifest_sha256": "71b5791b4ddcc719ef9f96ffb685c0039ea85e0f5b3a8247843ea91e9985163c",
+  "review_inputs": {
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/projection-audit.md": "6b39cc536c1155b744c75ebb1a974702a67101b29c1421d134a7ec60d663fbef",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-multiactive.txt": "57babadcca7a87de5898440f3412d6262cf26e9ccfebcb7edcf4a1cf58b7d51a",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-q54.txt": "b2c88682c5ae8892933fe8962668e4c05eb4de47ed6fcd1cd5d8eef333843817",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/proof-context-split.txt": "64988a9782b0bcd7da4d0613894acacb06406907541baa13b9e169d4594aad31",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md": "884c550906c41d8bf4e43714bb81ef985469257588cf395498756dbe548e500f",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/source-manifest.json": "71b5791b4ddcc719ef9f96ffb685c0039ea85e0f5b3a8247843ea91e9985163c"
+  },
+  "status": "frozen author proof; independent review pending"
+}

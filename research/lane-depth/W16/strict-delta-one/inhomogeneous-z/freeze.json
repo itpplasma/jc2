@@ -1,0 +1,82 @@
+{
+  "task": "W16/strict-delta-one/inhomogeneous-z",
+  "status": "AUTHOR-PROOF; independent review pending",
+  "base_commit": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+  "refill_evidence_pin": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "dispatch_capsule": {
+    "path": "docs/queue/w16.yaml",
+    "commit": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+    "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af"
+  },
+  "claim_scope": "Selected q_chart=1,n=3,beta=s W16 carrier only; analyze the exact delta=1 first-correction ODE under the reviewed strict-case coefficient hypotheses. No source admission, q_chart>1 transfer, or parent promotion.",
+  "frozen_inputs": [
+    {
+      "path": "docs/target.md",
+      "revision": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "revision": "working-tree frozen at dispatch",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/freeze.json",
+      "revision": "working-tree frozen at dispatch",
+      "sha256": "2db7aee872678d2a2ea3be0d63662c9cbdc9b02dd94dfdd644c28ae0ea886773"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna/review.md",
+      "revision": "working-tree frozen at dispatch",
+      "sha256": "8182f996bec60b2228fac73cb79ae5e6c85b409e1dcb8cbf8025a5db5c67330d"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md",
+      "revision": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+      "sha256": "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "revision": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md",
+      "revision": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+      "sha256": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/freeze.json",
+      "revision": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+      "sha256": "51bf22899ed32fe105dc05eda682750f24aeefb2927204dc6517f9cbd413fdb3"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "revision": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md",
+      "revision": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+      "sha256": "591477998e0838d248bfb89851633ce24e0c7d2de8c341e775cecb6be4040605"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json",
+      "revision": "d1e8edd9400b3640abbdb48851e6438710a6f21e",
+      "sha256": "c1e01e8af77ed7c68c0d53824ac96c96f4e5d2c70a71817e563aa1e6de9f7e87"
+    }
+  ],
+  "output": {
+    "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md",
+    "sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"
+  },
+  "nonclaims": [
+    "No full coefficient system, all exact I-membership rows, actual chart admission, q_chart>1 transfer, literal C[P,Q]-integrality, or unrestricted JC2 conclusion is claimed.",
+    "The ODE classification is only a necessary first-correction condition; coefficient-level solutions are not full P,Q pairs."
+  ]
+}

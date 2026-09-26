@@ -1,0 +1,92 @@
+{
+  "package": "W16 strict-degree common-power residual",
+  "status": "AUTHOR-PROOF",
+  "review_status": "UNREVIEWED",
+  "task_start_head": "8c323cc2c1ef730da32a274d1510796bc0b1d03d",
+  "frozen_base_commit": "8c323cc2c1ef730da32a274d1510796bc0b1d03d",
+  "base_note": "The package is uncommitted and pinned to the task-start HEAD. PLAN.md and docs/proof-graph.yaml were read as project state and their exact working-tree hashes are recorded; neither was edited.",
+  "output": {
+    "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+    "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f",
+    "worktree_patch_path": "research/coord-20260924/queue/w16/strict-residual/candidate.patch",
+    "worktree_patch_sha256": "09741307476412eeaf08f7e00aa45bfecbf12e6a57631432dcaadce0b93285c7"
+  },
+  "inputs": [
+    {
+      "path": "PLAN.md",
+      "revision": "working-tree at task start",
+      "sha256": "eaced3d072a305d9a15bcac2565eb7f37a5da7e18258f4517b1c9ec8b261f405"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "working-tree at task start",
+      "sha256": "3d4e4b2b2550302501c930b8e19828446e81c22de0ddeec9bb5decd223cf6a21"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "working-tree at task start",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md",
+      "revision": "working-tree at task start",
+      "sha256": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/freeze.json",
+      "revision": "working-tree at task start",
+      "sha256": "51bf22899ed32fe105dc05eda682750f24aeefb2927204dc6517f9cbd413fdb3"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "591477998e0838d248bfb89851633ce24e0c7d2de8c341e775cecb6be4040605"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json",
+      "revision": "working-tree at task start",
+      "sha256": "c1e01e8af77ed7c68c0d53824ac96c96f4e5d2c70a71817e563aa1e6de9f7e87"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md",
+      "revision": "working-tree at task start",
+      "sha256": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/freeze.json",
+      "revision": "working-tree at task start",
+      "sha256": "ad2e028ab08633fdcd7ecc2172b1de0c8d9ce119843b45981469ba4c68013513"
+    }
+  ],
+  "exact_result": "In the strict case, writing P=t^p A(s,1/t), Q=t^q B(s,1/t), W=t^w G(s,1/t) gives B^h-lambda*A^k=z^D G and the exact Jacobian identity A_s*(wG-zG_z)-(pA-zA_z)*G_s=h*kappa*z^delta*B^(h-1), with D+delta=d(h+k)-1. The top equation forces A_0=a*V^(p/g), G_0=b*V^(w/g), g=gcd(p,w). For delta>=2 the next homogeneous coefficient has Z=C*A_0^(-1/p), further constrained by exact I-membership.",
+  "first_gap": "Derive a contradiction from the full coupled all-degree coefficient and I-membership system, or construct a full exact pair. The common-power relation and next coefficient do not close the strict residual.",
+  "nonclaims": [
+    "No full P,Q pair is constructed and no strict-case exclusion is proved.",
+    "No actual normalizer-chart admission, literal C[P,Q]-integrality, target-only descent, q>1 transfer, or unrestricted JC2 conclusion is claimed.",
+    "No PLAN or proof-graph update, commit, or push was made."
+  ],
+  "computation": "None; exact coefficient identities only.",
+  "review_note": "Keep AUTHOR-PROOF pending an independent mathematical review.",
+  "concurrent_shared_state_note": {
+    "observation": "PLAN.md and docs/proof-graph.yaml changed after the recorded task-start hashes while this package was being prepared; the concurrent changes were not touched.",
+    "later_observed_sha256": {
+      "PLAN.md": "2a2aab8bc18b94a2dbcd4470722aad21e841593735e0a916f6e023574db97e1c",
+      "docs/proof-graph.yaml": "76da09d50a6d3042a070e0a82580dca715e0902b06c466277147e680d364a676"
+    }
+  }
+}

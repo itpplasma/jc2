@@ -1,0 +1,16 @@
+{
+  "base_commit": "bc70f47eb81bd924429686c7fdc4c50a576f1903",
+  "proof_sha256": "42b4ee2c9ccd54d553d8ffd83275eb6a656aa27d01e9e3680e9c7f3faf4c5c21",
+  "patch_sha256": "f5bcb0f9e78c7d08b0ddebcf6e0536625908866b40f8649f2b910cdf54efd5c5",
+  "files": [
+    "research/autonomous-20260923/row8c-chart-adapter-low/proof.md"
+  ],
+  "input_sha256": {
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
+    "research/autonomous-20260923/row8c-e1-face-low/proof.md": "d6a77daacbc64aa116a770dbbaa542c7d14ff9a37b7d7ee62f552775195a3413",
+    "research/autonomous-20260923/row8c-joint-mate-low/proof.md": "b4726d358805907429074c9123d016e6e24abc9b0c5269a36a74d43ca64379d7",
+    "research/autonomous-20260923/row8c-joint-mate-low/review-luna/review.md": "b4b2a329c787880173baa853d4af5a3241d72989dc5368f30462211650885f2e"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review required",
+  "scope": "Full algebraic twig (T) and specified boundary subdivisions; not every topological (N) covering leaf."
+}

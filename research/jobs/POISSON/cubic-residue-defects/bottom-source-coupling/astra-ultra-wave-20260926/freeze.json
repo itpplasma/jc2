@@ -1,0 +1,22 @@
+{
+  "base": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "initial_base": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "input_files": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+  },
+  "files": {
+    "research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/result.md": "333be9f4a6b1ac73201f904a0f8aa4fbcfb33db71644f67822ccfad6846b7dce",
+    "research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.py": "08a0bffcb70ce0139890b5969c6271c0de4e8b4bb790e9625a9d61e5aabca958",
+    "research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.json": "8ab3b3adc77f81e589f4016e9b31a9460786d8e70bf956139136b78ae80a6d75"
+  },
+  "patch_sha256": "4ce13081650b9944b874a0e81ba96c181436defdf4e8034ac11b7033f428bfa5",
+  "scope": "Author local-completion narrowing; fresh independent Luna review and controller promotion required. No candidate admission or global mate.",
+  "verification": {
+    "command": "python3 research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/certificate.py",
+    "exit_code": 0,
+    "range": "QQ specialization; N=4 with one extra lift order; native tensor oracle and negative/mutated controls"
+  }
+}

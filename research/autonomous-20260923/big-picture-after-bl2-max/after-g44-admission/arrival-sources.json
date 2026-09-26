@@ -1,0 +1,40 @@
+{
+  "kind": "Late source-pinned strategy reconciliation; not a theorem or review",
+  "base_commit": "746eb72e5f863a38c30e88fd042fc5e0032cbeab",
+  "frozen_at_utc": "2026-09-23T19:06:13.976886+00:00",
+  "arrival_note_sha256": "76b04af44eeb3207768cf7b5fde06b26b1bfe055a9cf7e77133d1abc40edee97",
+  "arrival_patch_sha256": "f11d47630b8762d8e788f55c4f821efd9e7b9449c6dbfe2cdb0150712578d1d6",
+  "arrival_inputs_patch_sha256": "d0fccaf58121c60ca6a35a82296a1e373885a9424425474bd11a70c5c76ec818",
+  "source_files": [
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-g44-admission/strategy.md",
+      "sha256": "1fdb8bfde0e0818d5c84e89a927cc96306960ea7f55e45c75caf9333d7a04c9b",
+      "in_base": false
+    },
+    {
+      "path": "research/coord-20260922/bm3-bm3-r7-nodal-e-points-ob-euler/review-opus/review.md",
+      "sha256": "6ab4d5240caf057db827c40ad20e208397448710b363c2b4653950247c6ba33d",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm3-bm3-r7v-sole-active-r3-mu8-4cycle/review-opus/review.md",
+      "sha256": "e127f0577a16543104cb4921c1d6f433babb714643435d7f68ddd3cd6d69eba0",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm3-bm3-r6a-c-minus12-census/review-opus/review.md",
+      "sha256": "c663082794a9cceff40b756c482c6c7a853f12dfd24448f9b692cfdf5e1e1ccf",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm3-bm3-r6a-genuine-e-strata-pi1/review-opus/review.md",
+      "sha256": "5664c21ab593ac5467d99ec9bc71822fa33c70232395306430e2a52a9d75cf3f",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm3-bm3-r6b-4-14-cusp-ceiling/review-opus/review.md",
+      "sha256": "84e91280b4768860d8b2320df326264b0fed93aa29dcc34ef0c924a2c5b14b16",
+      "in_base": true
+    }
+  ]
+}

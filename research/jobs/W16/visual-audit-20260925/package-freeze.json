@@ -1,0 +1,2691 @@
+{
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "frozen_utc": "2026-09-25T12:24:18.289293+00:00",
+  "scope": "Advisory visual audit and exact fixed-carrier criterion; no authoritative promotion.",
+  "source_manifest_sha256": "b07daa232122c5d0d389f848149f13372ba6628b8bb4096dc87478ee9cc5ed21",
+  "worktree_patch_sha256": "2563e16c7e4715883551fbd52d71743071009f0fd4d29d81c0cfdf73d1c67ce2",
+  "worktree_patch_bytes": 39264181,
+  "patch_convention": "Concatenate new-file git diff --no-index --binary --no-ext-diff --no-textconv --src-prefix=a/ --dst-prefix=b/ -- /dev/null RELATIVE_FILE, from repo root, sorted by package-relative path; exclude __pycache__ and package-freeze.json.",
+  "files": [
+    {
+      "path": "acluster-ff-live-summary.txt",
+      "bytes": 1483,
+      "sha256": "24abc94a6a8b0a42c2fa401ef48c4a70cf56a7f7a47b33abaf7e0e9acd7f0402"
+    },
+    {
+      "path": "check_package.py",
+      "bytes": 5327,
+      "sha256": "1b21c335be921fa8604e74aab3dd59dee74ae6fc08591c14d2fae8f2b5882e6c"
+    },
+    {
+      "path": "clue-free-coordinate/check_exact.py",
+      "bytes": 6213,
+      "sha256": "6221357c24bbc89307d1470209c480ad4531e2b89ab57d3608772a1b8a7d98c2"
+    },
+    {
+      "path": "clue-free-coordinate/freeze.json",
+      "bytes": 2258,
+      "sha256": "ef8c06f582999f28240f72bf1356c1832901a100be2035f840ce9e1f52ef9e27"
+    },
+    {
+      "path": "clue-free-coordinate/result.md",
+      "bytes": 2580,
+      "sha256": "930a252e097b7f33e37fc9cd3e1165d47973606dc38a3dba0360cf7c31d0b3f4"
+    },
+    {
+      "path": "clue-free-coordinate/review-independent-luna-low-20260925/review-freeze.json",
+      "bytes": 3656,
+      "sha256": "59683d06fe3f589d2c5e10342cd0d39acbc0fd6a2dac1dfa4e91e771dd64a546"
+    },
+    {
+      "path": "clue-free-coordinate/review-independent-luna-low-20260925/review.md",
+      "bytes": 5245,
+      "sha256": "ea7871020e81590b51f9c050be739bdf242fa0dbc28c44e70e50da023a1c7ca9"
+    },
+    {
+      "path": "clue-free-coordinate/sources/inputs/modular-certificate-20260925/unit_elimination.json",
+      "bytes": 6085,
+      "sha256": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892"
+    },
+    {
+      "path": "clue-free-coordinate/sources/radical_quotient.json",
+      "bytes": 45039,
+      "sha256": "a939baeac3e911666a04af3b62f590aacee5ee543a26eec7b8aa22805c474d5b"
+    },
+    {
+      "path": "clue-free-coordinate/sources/result.md",
+      "bytes": 3529,
+      "sha256": "1c262387af268d7fff39943e2a4721427dd03c16646827cae32717117b39d0c1"
+    },
+    {
+      "path": "clue-free-coordinate/sources/source-manifest.json",
+      "bytes": 189935,
+      "sha256": "b07daa232122c5d0d389f848149f13372ba6628b8bb4096dc87478ee9cc5ed21"
+    },
+    {
+      "path": "clue-free-coordinate/sources/unsaturated_radical_quotient.sing",
+      "bytes": 96227,
+      "sha256": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6"
+    },
+    {
+      "path": "data/algebra-chains.csv",
+      "bytes": 2445,
+      "sha256": "fc45b460e16ee3ebef49e948968099fba83dc534400b2246c59c138e029c3a2d"
+    },
+    {
+      "path": "data/algebra-fullspace.csv",
+      "bytes": 2712,
+      "sha256": "8fcdff32cc22faa64282217a36454017bd8252ef56c815f14eaf7b30ff7e29ab"
+    },
+    {
+      "path": "data/cas-presentations.csv",
+      "bytes": 1149,
+      "sha256": "fe20dcf9da219428c0193dd28d0085459fe5a23f65bf12bd4198c4d6ad3e7bcf"
+    },
+    {
+      "path": "data/cas-runs.csv",
+      "bytes": 2079,
+      "sha256": "aa74de1eabae0f25f6fc55df49de51b7853a89db7cf98535d5031256f51afc16"
+    },
+    {
+      "path": "data/ch1-flags.csv",
+      "bytes": 851,
+      "sha256": "74a48b2511007c17bea5d8e48e16e55f989f5f6d137ed7c246fd11f3f091d277"
+    },
+    {
+      "path": "data/clue-check-output.txt",
+      "bytes": 224,
+      "sha256": "d2943806b5ef5d8c8768d51e0eec10f236b4050acb453276dcbdadb0a43adfb5"
+    },
+    {
+      "path": "data/cluster-inventory.csv",
+      "bytes": 9158,
+      "sha256": "031975f5e384d36bae8da040117fe1a9facdf106ac02cbac1884bb560a66d32b"
+    },
+    {
+      "path": "data/cluster-status.csv",
+      "bytes": 2239,
+      "sha256": "4390954af14f5e78afd661041c40373f08f07cbdaf2fecf7c0b4f7f716824697"
+    },
+    {
+      "path": "data/current-graph.json",
+      "bytes": 377760,
+      "sha256": "9d905ef2e517f6b8057bca3700421d3eafb26321d0078d388e938d70889ad461"
+    },
+    {
+      "path": "data/equation-rows.csv",
+      "bytes": 20090,
+      "sha256": "11ae80c6c0f8dbfd03fa51c1c14e5ff721cf88c5112342f688f455bf943017f8"
+    },
+    {
+      "path": "data/equation-support.json",
+      "bytes": 128341,
+      "sha256": "d4ab433ce79854c57491c6a36613c1f3967157d56e5633a52c5232af51af993c"
+    },
+    {
+      "path": "data/ff-distributions.csv",
+      "bytes": 2004,
+      "sha256": "9b32807c08bfad459f5c610bb901bd18dd2a2d15cf4c8037e4ba032e4fb00529"
+    },
+    {
+      "path": "data/ff-families.csv",
+      "bytes": 1427,
+      "sha256": "fc0727ebeb0c4be3bc7b886c7ff1547f2996eff034df719d87c04611f966b5b8"
+    },
+    {
+      "path": "data/ff-flags.csv",
+      "bytes": 298,
+      "sha256": "61e3092ec42a5991190e6f8551b5052d3f6bff176e970afee7b8eab69ee9bd4a"
+    },
+    {
+      "path": "data/followup-catalog.csv",
+      "bytes": 3928,
+      "sha256": "307388815764386b6444fdf8b8fef47ccb8147ecbe8d536efc550683b938bba4"
+    },
+    {
+      "path": "data/followup-catalog.json",
+      "bytes": 5054,
+      "sha256": "3423ef6244044dd707a1d2ad89d26b126448942cd6e06685f011ee6eae0e06e4"
+    },
+    {
+      "path": "data/graph-changes.csv",
+      "bytes": 23750,
+      "sha256": "c61539f66a952656bc0c01be5899359312e05a713db523d2404a668ea1ffbf4e"
+    },
+    {
+      "path": "data/graph-edges.csv",
+      "bytes": 37979,
+      "sha256": "976d3002697614220f5f88dde41170ab7093745e98cc8b3ab38b552263ef15d4"
+    },
+    {
+      "path": "data/graph-nodes.json",
+      "bytes": 133690,
+      "sha256": "55d4df74ce24038480d4df526e5eab1ebd4fc879c44328940d1bf1da22ca13e6"
+    },
+    {
+      "path": "data/history-counts.json",
+      "bytes": 13748,
+      "sha256": "c8475a7cf90ff6949942be50fad6720dffb85303a2c85923c26407f8dadb8743"
+    },
+    {
+      "path": "data/node-history.csv",
+      "bytes": 2268850,
+      "sha256": "d08037063993d2bf1e72fff3b49246b3a65c73aa447efffa4d75867ae05ca977"
+    },
+    {
+      "path": "data/package-checks.json",
+      "bytes": 1962,
+      "sha256": "169304c3e61959311d068d641618b8ae83521af8cfd20e5912ac0d17981e396c"
+    },
+    {
+      "path": "data/queue-history.csv",
+      "bytes": 4819353,
+      "sha256": "dd9ca4d8a00d04694a1d652e73cc30d7417f389ba6d9e7971a84904240df72ee"
+    },
+    {
+      "path": "data/reviewed-worktree-overlay.json",
+      "bytes": 231,
+      "sha256": "bc230da1077db9a64ae48c24b10600bfd38b38ec5a00d56e59b81a12ba8ffbe1"
+    },
+    {
+      "path": "data/routes.json",
+      "bytes": 2647,
+      "sha256": "7ca58dc78ffba57c2a8b5c32897cd426b1e29036f5c5a758143e8503822f646b"
+    },
+    {
+      "path": "data/support-checks.json",
+      "bytes": 2884,
+      "sha256": "18fe746ef45341ee32cbca0abc185b6f04380efa2f2c72f3f9fefb74d00ee35b"
+    },
+    {
+      "path": "equation_support.py",
+      "bytes": 4074,
+      "sha256": "730d6bb6383f47ebe0bc1d8487b3212f40eab0664461fb041e01eae725cb82eb"
+    },
+    {
+      "path": "extract_data.py",
+      "bytes": 14733,
+      "sha256": "9620e443307f600b4e67ac38afd488cc019d725a079ba2c7c4c5ce760b5583d9"
+    },
+    {
+      "path": "figures/cas-runs-gray.png",
+      "bytes": 530645,
+      "sha256": "3644b50bea39a78862a81b6fb71f49cf98a5ddc241cbe19ae374598a394efd83"
+    },
+    {
+      "path": "figures/cas-runs.png",
+      "bytes": 542918,
+      "sha256": "01aafd45be7c9465b0ad9dd8c5770c8389aa906152937feee3851094a22bcedb"
+    },
+    {
+      "path": "figures/cluster-snapshots-gray.png",
+      "bytes": 852830,
+      "sha256": "a670997f63ef566e680c0bf48dadc10114e37f7af81dd89e3bcaf899a7fdb0bb"
+    },
+    {
+      "path": "figures/cluster-snapshots.png",
+      "bytes": 877953,
+      "sha256": "7661832770c0e87ece4b3822f94284457f8463f42158f7ef6a73f2f94213231f"
+    },
+    {
+      "path": "figures/equation-support-gray.png",
+      "bytes": 822066,
+      "sha256": "0a6ad02e184f7df023804d365e82310bef0cc96ef6cf2aa10e90f93564e98cdc"
+    },
+    {
+      "path": "figures/equation-support.png",
+      "bytes": 822983,
+      "sha256": "cce90dcd2252292f93b55893456b8c0fb00e308772a984ea1779f57042f66cf8"
+    },
+    {
+      "path": "figures/fresh-results-gray.png",
+      "bytes": 516592,
+      "sha256": "7d82d0cf14ed3c65ecc3af02d19be3fd74e03b99d739c96f1a3099926d95fbd9"
+    },
+    {
+      "path": "figures/fresh-results.png",
+      "bytes": 529164,
+      "sha256": "2b2caf3eb6b9fd6ee57215a5edf0760f6ca98defd3522bd59337a5c9c631023b"
+    },
+    {
+      "path": "figures/frontier-companion-gray.png",
+      "bytes": 448437,
+      "sha256": "129da77d4b4055136fbda3418710a59b0cfb6dbc1316af2ece0828e01089eade"
+    },
+    {
+      "path": "figures/frontier-companion.png",
+      "bytes": 464427,
+      "sha256": "f591983e47508e33b9670bf28f209d8e0068b0c3771f6468516c2b7015853263"
+    },
+    {
+      "path": "figures/history-gray.png",
+      "bytes": 1211415,
+      "sha256": "c6e225961c1a5cef48fa477803c97f619b45b790f4ce3e5c82b3289b349f103d"
+    },
+    {
+      "path": "figures/history.png",
+      "bytes": 1220520,
+      "sha256": "abc64e3c9430d6d7bd72ac7b921543e6581f410a9a3322d568b8ecadbbbf4372"
+    },
+    {
+      "path": "figures/proof-matrix-gray.png",
+      "bytes": 3213849,
+      "sha256": "4b50e3adf5f15a2a8a7521bff4d64d8bc7f402de37402da0ebe8e0f0f53b70ac"
+    },
+    {
+      "path": "figures/proof-matrix.png",
+      "bytes": 3290844,
+      "sha256": "bb285fa856115efcf60d7fbdb54628643ce42e1d8586370a25c27d747c9af496"
+    },
+    {
+      "path": "figures/support-companion-gray.png",
+      "bytes": 325086,
+      "sha256": "5469a6c5091aec7e8af0e00906c14e900f2f51cba0a09007a921b4ba0538c703"
+    },
+    {
+      "path": "figures/support-companion.png",
+      "bytes": 327477,
+      "sha256": "083439e1527c11a19c16d5f21b6fdf866198a550659239d60e52775a1373b646"
+    },
+    {
+      "path": "freeze_followups.py",
+      "bytes": 3880,
+      "sha256": "d59576f43c54a6680321f682e8588762c4f443340851bab72862c4e3b27af814"
+    },
+    {
+      "path": "freeze_package.py",
+      "bytes": 2754,
+      "sha256": "eef8a901b0e388d429e813f9dcf0ab70f1feaa27cc284bb9a2948067daff65d4"
+    },
+    {
+      "path": "hpc-algebra-live-summary.txt",
+      "bytes": 5962,
+      "sha256": "ea8de7569f63b6ab698662ae2de64fca0654da38488a37362bfe09aa954e7c60"
+    },
+    {
+      "path": "inspection/manifest.json",
+      "bytes": 872,
+      "sha256": "fac7bde5da8e965723f3d67fd2b42db2eff9e72d2c0046171f10932c6a343f31"
+    },
+    {
+      "path": "inspection/proof-labels.png",
+      "bytes": 288503,
+      "sha256": "e26f2ce2d92c38597ffa4888116aef393df0dc4edd62d9308683847dbd537f4a"
+    },
+    {
+      "path": "inspection/support-targets-gray.png",
+      "bytes": 22540,
+      "sha256": "b82f7a6f31942eb9f15333fe93df1f16a4324b1666e71fbb5dc8db830ae882e8"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/proof-graph.yaml",
+      "bytes": 319358,
+      "sha256": "151b7d4797cc228d82938bd96a6a9dd9455634d8ee6886a3f842319a84ecd7a1"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/covering-global.yaml",
+      "bytes": 10848,
+      "sha256": "9e163ceed7ece46c059adc694dfa84ca0ae909bb0395b7fe6b175a61cdf1737b"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/source-automorphism.yaml",
+      "bytes": 11373,
+      "sha256": "7517577d40351a61d6e058784bcc69c88e8589ef21ef02a5fd696b9922c3c638"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/ufc.yaml",
+      "bytes": 11231,
+      "sha256": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/0a966e3854fee818ac9b9163e14dfd43716571cf/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/proof-graph.yaml",
+      "bytes": 311992,
+      "sha256": "8b913b39bf29b9bc2e4a320eae4504704bc1732dd6a7881cc5b6a08452561db5"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/1c36e604b4814b49c79f66441e3394ea443f70bf/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/proof-graph.yaml",
+      "bytes": 242342,
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/29ef0948d20c5943b4067776b4044bd7fba859de/docs/queue/w16.yaml",
+      "bytes": 18360,
+      "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/proof-graph.yaml",
+      "bytes": 335617,
+      "sha256": "f964f6b3bb0765168b8f48c5cf171470e9390e5bcd411ab82c5f2b8ce2cdf095"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/covering-global.yaml",
+      "bytes": 14039,
+      "sha256": "0e4802b77296a0c5408130485806b10b7385fb60872e4b6b84b828a3724877a3"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/4d0c752042d81e814ab46f76bf0948bb2481c0e7/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/proof-graph.yaml",
+      "bytes": 314387,
+      "sha256": "ccece86d9c4de733715b2806e83cab3e02d2cac1af39eed9988e23cda2c7c384"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/covering-global.yaml",
+      "bytes": 10848,
+      "sha256": "9e163ceed7ece46c059adc694dfa84ca0ae909bb0395b7fe6b175a61cdf1737b"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/559294b3d840adee4f2121a7bf7b14e092650826/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/proof-graph.yaml",
+      "bytes": 258802,
+      "sha256": "8feb1f68750d3494bb9bb2ecc624379e9e1fcceeca7cd7e86859dc75786b2368"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/5a1877d61a98c03c7fc9576e70feede489051bda/docs/queue/w16.yaml",
+      "bytes": 17600,
+      "sha256": "6fd542886566d15e964ffee7410f30607b2db68b05602d180b4c8df44f957ec3"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/proof-graph.yaml",
+      "bytes": 262565,
+      "sha256": "b399fef6aeb9305af3e00599d71992064ba8690f0d941c0be48fa923a3f996d7"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/5cea22d7450d0efdb1246f35a277f7a2e60f47b2/docs/queue/w16.yaml",
+      "bytes": 18170,
+      "sha256": "23038762d8e3aa0a2687efabd971aeba5d2ffb8d8cc8d07f18999a8292c7658f"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/proof-graph.yaml",
+      "bytes": 290289,
+      "sha256": "03b35031aa53c03776354a384867a94b58656f04f052911f3fdaba3b261a7b38"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/5dbb226b9f7143bef11317388d5f2f844c87bd3f/docs/queue/w16.yaml",
+      "bytes": 24302,
+      "sha256": "a9288195dbb03b9815386bbe83180bfe605256a5cfa5d5171c06921345063034"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/proof-graph.yaml",
+      "bytes": 264770,
+      "sha256": "3b6049d6e0dcfc6a9ec051454c5da68f57aa8a2fb02d394c20d85c56867673cf"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/638e6689db33b17fec5a14e9947e5e32feec6b5d/docs/queue/w16.yaml",
+      "bytes": 18585,
+      "sha256": "c4d0760d75bd30b8f585fd89dff4a29070f7da6311388dceeed507813184a17a"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/proof-graph.yaml",
+      "bytes": 316664,
+      "sha256": "549bc2603af60674b7cd2cdc6b991ed909548bf096c3a38a2585fe11065a028e"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/covering-global.yaml",
+      "bytes": 10848,
+      "sha256": "9e163ceed7ece46c059adc694dfa84ca0ae909bb0395b7fe6b175a61cdf1737b"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/source-automorphism.yaml",
+      "bytes": 11373,
+      "sha256": "7517577d40351a61d6e058784bcc69c88e8589ef21ef02a5fd696b9922c3c638"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/proof-graph.yaml",
+      "bytes": 321743,
+      "sha256": "8c906cb775621984cfbf7ea2bc377e0e493fa65c4f4e3c217221565657aa5aab"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/covering-global.yaml",
+      "bytes": 11306,
+      "sha256": "f56ed01614986b3ebad36ae11f74f515130152d77a358c815bf66d87755e31ea"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/ufc.yaml",
+      "bytes": 11231,
+      "sha256": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/6f8ca69e26999ebcb016c442c5de96afbaf3fb96/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/proof-graph.yaml",
+      "bytes": 340010,
+      "sha256": "9ddb945372c689e036c80f2d8e0e3a3e4bc79003d4f2dbd76875174b6ba87451"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/770d870f66b58c6869f3ddec12554760425113af/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/proof-graph.yaml",
+      "bytes": 304124,
+      "sha256": "f40d46fec3ac6c26f4d38800133cdd675175bb422ecbe4076cd26c8f3c2e461f"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/7780bc1ca9b4e31a2990592e04a98e46a3de68cf/docs/queue/w16.yaml",
+      "bytes": 25299,
+      "sha256": "02b812fb6c0e73397f06908888763dd74582018bd2306796d10832841e262241"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/AGENTS.md",
+      "bytes": 1748,
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/PLAN.md",
+      "bytes": 779,
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/agent/mathematical-contract.md",
+      "bytes": 4381,
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/proof-graph.yaml",
+      "bytes": 343707,
+      "sha256": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/queue/w16.yaml",
+      "bytes": 45747,
+      "sha256": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250"
+    },
+    {
+      "path": "raw/7e1db32b30944d129a72fed76bbfc66fb66c661d/docs/target.md",
+      "bytes": 1360,
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/proof-graph.yaml",
+      "bytes": 343519,
+      "sha256": "3b9d3e7c1b3c4979abef13f114dd9fb51cffa908737e1277d7f32da5d5103565"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/80932048f0b64c9ab831334902cac7f1c68e458f/docs/queue/w16.yaml",
+      "bytes": 30748,
+      "sha256": "d43ee780d328f49e98b5c7492c72622d7da54c2d9166f4d4e8ee09a1e1988fb1"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/proof-graph.yaml",
+      "bytes": 324477,
+      "sha256": "31fa4a9379e75efb36349582f5e355134d2d2a41695687f2feb8521efa201d23"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/covering-global.yaml",
+      "bytes": 11833,
+      "sha256": "02b285b38c9b71d9dce864bebf17841ee9513123bf2c3a462cc4569ca0b67c00"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/ufc.yaml",
+      "bytes": 11231,
+      "sha256": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/89c38626386f21f571971dd9279c9006487d414e/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/proof-graph.yaml",
+      "bytes": 299385,
+      "sha256": "3be20e5a58c935e409542e1369ab418f218fcb7c61bbc726033f2de985b05be6"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba/docs/queue/w16.yaml",
+      "bytes": 24993,
+      "sha256": "100122a1f0fccbc0f3c41fa7b38ed9f7452f394c7d6349118c34f0a44c771240"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/lane-queue.yaml",
+      "bytes": 1232,
+      "sha256": "eeb290fa1ba1ba19cb3ecec4cfcef3949752f5e753f601eb33c15c9ce887478d"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/proof-graph.yaml",
+      "bytes": 242342,
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea/docs/queue/w16.yaml",
+      "bytes": 18360,
+      "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/proof-graph.yaml",
+      "bytes": 301997,
+      "sha256": "615d5123dfbaf46f65b634c500f08f9a2da3f1da4a232b6767ca253ee1579911"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/ufc.yaml",
+      "bytes": 10315,
+      "sha256": "aca92cd8a0bef8ff00412a53e315cff5ae45d6e2dd5d9847332478db16e00dbd"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/a9821efa126dfc16b3aedaae61f5784b6879b955/docs/queue/w16.yaml",
+      "bytes": 24993,
+      "sha256": "100122a1f0fccbc0f3c41fa7b38ed9f7452f394c7d6349118c34f0a44c771240"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/proof-graph.yaml",
+      "bytes": 342433,
+      "sha256": "6db958b0f93a57678080c111d3c73e1f932c0647100932997b1d230747570cfb"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/b4e6aa375090c58608bcbb6081209683740f0763/docs/queue/w16.yaml",
+      "bytes": 29526,
+      "sha256": "572ffeaa8fd598ecfa0cad2782e1a2e4400f0d3262374a6e4969c2c7e036a6d7"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/proof-graph.yaml",
+      "bytes": 343519,
+      "sha256": "3b9d3e7c1b3c4979abef13f114dd9fb51cffa908737e1277d7f32da5d5103565"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/covering-global.yaml",
+      "bytes": 17340,
+      "sha256": "2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/row8c-geometry.yaml",
+      "bytes": 28131,
+      "sha256": "7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/source-automorphism.yaml",
+      "bytes": 11914,
+      "sha256": "2fa94a2c9ea16136bf40bc7c83e73064bdd6e9d863ee8134567948b317d0f3d3"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/ufc.yaml",
+      "bytes": 12507,
+      "sha256": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/c28e70631f0bd829a25459084fdcfc0bed6885ff/docs/queue/w16.yaml",
+      "bytes": 45747,
+      "sha256": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/lane-queue.yaml",
+      "bytes": 1404,
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/proof-graph.yaml",
+      "bytes": 321743,
+      "sha256": "8c906cb775621984cfbf7ea2bc377e0e493fa65c4f4e3c217221565657aa5aab"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/covering-global.yaml",
+      "bytes": 11306,
+      "sha256": "f56ed01614986b3ebad36ae11f74f515130152d77a358c815bf66d87755e31ea"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/source-automorphism.yaml",
+      "bytes": 11373,
+      "sha256": "7517577d40351a61d6e058784bcc69c88e8589ef21ef02a5fd696b9922c3c638"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/ufc.yaml",
+      "bytes": 11231,
+      "sha256": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/c5fbc6e662d6436764db65e59b28d1088c023189/docs/queue/w16.yaml",
+      "bytes": 27998,
+      "sha256": "bc2d988e410fed25ddd4f044aa06de60029524f855444d0494d08f2983bfd186"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/lane-queue.yaml",
+      "bytes": 9346,
+      "sha256": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/proof-graph.yaml",
+      "bytes": 242342,
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/row8c-geometry.yaml",
+      "bytes": 48034,
+      "sha256": "a1b7597849abf7ce1b40ca74d3ca921bb4d7a1d410547f0c1796fadf2bbd1e83"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/d8e6952f4591741faedeaf6854de2a6246be9545/docs/queue/w16.yaml",
+      "bytes": 11379,
+      "sha256": "21ea3d85f5fdde5b65d4d321ae841884dd44a3898701c10fece7fe4415724898"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/lane-queue.yaml",
+      "bytes": 10861,
+      "sha256": "92b45c06ef22f1fb70212ab2182e1ff2519916787723f33ae233c9fa81898893"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/proof-graph.yaml",
+      "bytes": 242342,
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/b0.yaml",
+      "bytes": 10155,
+      "sha256": "b32ec4c05bc4b5964744ea1734c34469957d632cc7cec1ca487882d4f5c71fcd"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/covering-global.yaml",
+      "bytes": 9971,
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/g14.yaml",
+      "bytes": 9802,
+      "sha256": "1f6bfb7a52864f83600baaac18d3cc05579b884b042abf1a4f62397a8b0a2ae1"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/kaliman.yaml",
+      "bytes": 10152,
+      "sha256": "a9cfd68a6142caaedbd65b83e2aca26508b0d0b0a7abb4ef196e357be50ddb2d"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/newton-link.yaml",
+      "bytes": 9567,
+      "sha256": "acd44916cfbb040aec43f313ecb7876fbb7391e084229f8f022e66a17e63a2dc"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/open-surface.yaml",
+      "bytes": 9410,
+      "sha256": "9d7f8e78b29487af89906774bcba09437caa55bb112f8f856257136145ff5f9b"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/poisson.yaml",
+      "bytes": 10604,
+      "sha256": "8f8c4b519cb0b5351f691c7222a7a8fbddfdecaa24981083a7ec9872af543030"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/row8c-geometry.yaml",
+      "bytes": 26914,
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/row8c-topology.yaml",
+      "bytes": 9737,
+      "sha256": "a68956e3c8bfaa90f720fbc9b3ddfb0f7c77def3e7973b553794210226132e69"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/source-automorphism.yaml",
+      "bytes": 10472,
+      "sha256": "fd98517a62c26837a97345de12141724ba3381293df8baad88bea6869dada8ef"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/ufc.yaml",
+      "bytes": 10116,
+      "sha256": "9f1b0f2f8735e48bc1442c3b9b960c38fdbf72a5d4e0c5f8b03a379f32d85ac5"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/valuative-dynamics.yaml",
+      "bytes": 9654,
+      "sha256": "146c84adc88fb5fafe0ea1fafc1ba29a37b692afbc936442e10cb55cf2dc5837"
+    },
+    {
+      "path": "raw/e9e7c47435aab547c6377a7af2ab6795c1bb414e/docs/queue/w16.yaml",
+      "bytes": 18360,
+      "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/collect.py",
+      "bytes": 1631,
+      "sha256": "aab6193a9cd518e9d4949a9624d0291fb6ec65dc32eb7db3b5d71f57ce50122c"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/dev_probe.sbatch",
+      "bytes": 499,
+      "sha256": "fb1bbfcc3a45bd714f0949e2f1ab6d9ca211ee577de8016283f6c38fe12fd7d4"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/launch.sh",
+      "bytes": 620,
+      "sha256": "9e9b79a03bf0f69e6a5ccae71c511caf4ed65d6d4bf1a70531d8c6699339122b"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/layer.sh",
+      "bytes": 1294,
+      "sha256": "5313161d20b670c10f6941522567302a8227539f6d85c41ad134d3d22e54f193"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/merge.py",
+      "bytes": 4039,
+      "sha256": "e00966ff0cb89227261ba8df73d32220a27f0c58eef3b10170e754c6fee850c0"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/merge.sbatch",
+      "bytes": 1720,
+      "sha256": "c44e2f79c438ebf4d0f24581b475dd7f558faea39fb69f3ac38e7775df6c11ac"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/smoke.sbatch",
+      "bytes": 2202,
+      "sha256": "47836c5ef89dd9d2fd916bd857f3e6e311cb17d35de7fd861fa4b6c8b06b6813"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/start.sh",
+      "bytes": 858,
+      "sha256": "a2a7221a1866e7b59b4f1f5460ef18366033de9915b9506d6161ddf9cd9578d0"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/task.py",
+      "bytes": 3028,
+      "sha256": "7391a0b44c3f5368475858803b1425267b1b2bdf6e13c0d37b3443f935d7860e"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/A/task.sbatch",
+      "bytes": 257,
+      "sha256": "6cc0804254fe4d81ed0665a1841bcbfc368feb62bff2a9cafc5253fc1a426a13"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/B/launch.sh",
+      "bytes": 858,
+      "sha256": "31b60f1c06da91a181098de9fb71f27fd3e7c073ed34f4853141467703d0a8ce"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/B/shapes.tsv",
+      "bytes": 1308,
+      "sha256": "fcbcd6154983595a6c64a6747054d036943021557042007523cab960e696788b"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/C/array.sbatch",
+      "bytes": 685,
+      "sha256": "a266dae9eb17b4f4bd0822b61cac08e5670e3168609d6481459b8120cd687723"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/C/collect.py",
+      "bytes": 1615,
+      "sha256": "a66d66a6325cba284e9661a262ddda18e4b9c1676866c09be1d549f6f5033f75"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/C/dev_c.sbatch",
+      "bytes": 544,
+      "sha256": "14fe3b91d88e546821a187fe73e746d94c8a54a8da65fa97ea39e96692c784a9"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/C/fullspace.py",
+      "bytes": 15897,
+      "sha256": "8c6d074ef2218c718007b99af10fcf8d015610c7eb045daaae7b9aefaa74ffb5"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/C/launch.sh",
+      "bytes": 583,
+      "sha256": "78d0fe4cc426807b081c1edc29e370dcefee05678216a35081f4d7ce1e0578d7"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/C/oracle_c.py",
+      "bytes": 2418,
+      "sha256": "b1dc710d87ede1da3bda17868a0885401da743c3460602a300ad157eff43f7fe"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/C/smoke.sbatch",
+      "bytes": 2054,
+      "sha256": "14fbc05817c2eeffb5752077501c2589efaf1604195bbc23cc90d77ff31d9534"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/C/tasks.tsv",
+      "bytes": 444,
+      "sha256": "aaa11c34f653af8d1afd198f8ccdca8002d1285f599cb3ea7d4e6b211ef87f19"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/README.md",
+      "bytes": 8651,
+      "sha256": "fac6f57174b954a6893b9ce3de9612f08e7f8e54d78114fba73a2a7b7ac26806"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/collect_all.sh",
+      "bytes": 651,
+      "sha256": "38633d9a4d7753a4b42ea40a934af3c0d258ea6f5a22ed769d626d616a57d48d"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/env.sh",
+      "bytes": 733,
+      "sha256": "521de34cd1daf1df715c6655fcc8855fcbc01b119095e67c0efd74430f48b2c5"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/lib/families.py",
+      "bytes": 4697,
+      "sha256": "b6400b0b7c58ed98f0026f92d4738bb27cd13752809558be309ecfdbc36b86d2"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/lib/hstep.py",
+      "bytes": 7955,
+      "sha256": "29ad8a6e990d20fb1e9bd394ba8bdbe5cf3e59de3322d0ce0f116466cbd6775d"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/lib/msolve_io.py",
+      "bytes": 3958,
+      "sha256": "ef9a30390f5012a7f8334d9bad100cb21d098449ac1b200a25a2a4bbda2e5978"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/lib/oracle_hpc.py",
+      "bytes": 4568,
+      "sha256": "b78f56ab1c803fee169ca5040f9ad2a95fa7bc2142f0ab242d6584d30d7721fc"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/lib/regression.py",
+      "bytes": 1733,
+      "sha256": "9a9da6773a4f0d487166d02356e79c59b815d5d31d2301f256fa0a27919c6a92"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/lib/runner.py",
+      "bytes": 5298,
+      "sha256": "c0114b314562e9145a9fac658129951beda1285b74d21ec230473f9cf6bec03b"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/lib/wcascade.py",
+      "bytes": 3841,
+      "sha256": "1f21648b59eaa2bd2a5eada5c7207fa786e359146a2759b56a375a78a3a04057"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/manifest.tsv",
+      "bytes": 727,
+      "sha256": "a72ac7f2e5766ae9629bce7fd1cccd7ef29561698d11dbfc0b919446392c0a86"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-algebra/sync.sh",
+      "bytes": 570,
+      "sha256": "a9f7b82e8adb5d9d465ffd00f869bdd82b93b3faadfd16989399b960df99c723"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/README.md",
+      "bytes": 1358,
+      "sha256": "44d474e700154a6e9ecdd4a96a5ac8996810679bf8007d4eb69c79275b528687"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/collect.py",
+      "bytes": 2808,
+      "sha256": "ee765975f6cc10766c484933927fb342bcfd25858acfc5e48f9536c4da02595e"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/collect_ff.py",
+      "bytes": 2381,
+      "sha256": "dfb02f941648c91a18be9edb876b58e93663fa3c3b9b6288bd8588a585be7e0e"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/env.sh",
+      "bytes": 496,
+      "sha256": "ce8c2ba169c54aef27fc93c07b29b07a9d586b81291c8617a8c7898e74cfcccd"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/gap/ff.g",
+      "bytes": 3206,
+      "sha256": "bd5456653b8e87eba84750815d70dea882274314751131775dab91593c32b9f8"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/lib/arr.py",
+      "bytes": 10677,
+      "sha256": "2b841c6f5f7118c2b27ba3f2259c2ad1771a0401a76e9edda4b2c3f81a7ae3cf"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/lib/basis.py",
+      "bytes": 7878,
+      "sha256": "72437c6323345108b6e81ea5901e92fceda07b468c366a77d2cd80b74c8cdca7"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/lib/chamb.py",
+      "bytes": 2004,
+      "sha256": "0e84a8259e504567706ec7c89d89eccc51d56759a1e506b05ed9823db1d84ef1"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/lib/curves.py",
+      "bytes": 10099,
+      "sha256": "d3ccc74a2cd471702a50ecc3b7bee8e8e25d172c3805289d5518e3a74186c3fe"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/lib/ffjob.py",
+      "bytes": 5950,
+      "sha256": "9e6651a9a34f6133a957f981df5892759ebcc716fc40e10e63553f425b6cb7fa"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/lib/gapx.py",
+      "bytes": 2805,
+      "sha256": "148c7578c9d8d798e0cc4bb486bccea772e692284f8c2398e4c2bd9835e84c4b"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/lib/job.py",
+      "bytes": 5093,
+      "sha256": "ff8ca860fe2dd0f04dda3e1587d1ec5def3061222729c88e3ce3a029fec8191f"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/lib/mono.py",
+      "bytes": 12828,
+      "sha256": "d1b79d180b95abfb21e3096fb4b425bbe7e43fa575213e3f23283647e6d12f47"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/lib/paths.py",
+      "bytes": 817,
+      "sha256": "7c1f605e0bf57c68fae3cc0f6860ed4013a96d0b5602a7524d1519c14ff93c78"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/run_ff.py",
+      "bytes": 2980,
+      "sha256": "fe62ea3eac2df5478627a973245c3edb3fe36795b63473fc80470a7a6798bf76"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/run_task.py",
+      "bytes": 3056,
+      "sha256": "146835901f1cda092ef172df3542e1baa8b62a0beb156de725f899f008d985e1"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/slurm/campaign.sbatch",
+      "bytes": 335,
+      "sha256": "3302c57587b8a126c5314ed316992af1558714c4e229d7f8353248d8463a24b1"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/slurm/ff.sbatch",
+      "bytes": 402,
+      "sha256": "15a13dd1cb32efcb0d6fdaa075c99a651fef6ce9baae804cfa919bb466287d29"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/slurm/smoke.sbatch",
+      "bytes": 661,
+      "sha256": "284fc62d8d80073392595b55e34a6f51bfc63a65c41aa4f2f4f9031c8208a136"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/slurm/smoke_ff.sbatch",
+      "bytes": 291,
+      "sha256": "7119932ad2559e8b3639e731516c700fd9a65221d3a1530eb1e27e84227f5c9b"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/smoke/smoke.py",
+      "bytes": 7789,
+      "sha256": "1ce5c6c58f7014dd0cc0346103594c8c44352d1d044c8161e24f96e0b98eaf3a"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/smoke/smoke_ff.py",
+      "bytes": 1432,
+      "sha256": "b2f53ef3c84fa12bbce5d55f2376272517bd5b2728d18ba360c9f6292e19f11b"
+    },
+    {
+      "path": "raw/worktree/research/coord-20260922/hpc-generation/sync.sh",
+      "bytes": 644,
+      "sha256": "5cbacba16a2c26fcce4ce8f056db638da16138f114c6e03617e23abf2303686e"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/inverse-consumer/multichart-gluing-20260925/freeze.json",
+      "bytes": 2887,
+      "sha256": "8878049a5439625300d1b45c9acce0ccd2099849eb71cea97913f540e68fc63d"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md",
+      "bytes": 5206,
+      "sha256": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md",
+      "bytes": 4088,
+      "sha256": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strategy-astra-max-20260925/data/exactness-profiles.json",
+      "bytes": 12781,
+      "sha256": "4d787e90afd3dd4548896cd1549a3a73c479191fdc4608f9885a17eef3eb97f4"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strategy-astra-max-20260925/data/trial-metadata.json",
+      "bytes": 360,
+      "sha256": "77551f0303897d028ce54eefb844d1268189bc6f15de27c4fba3c75af35967da"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/exact-saturation-certificate/continuation-20260925/runs.json",
+      "bytes": 740,
+      "sha256": "a5b0527fb0aedbb53fe5f96cbd2762fa959a6f6ee4bd0382e2b95a7562e62316"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/freeze.json",
+      "bytes": 5727,
+      "sha256": "23c821821438ee540a180c58db5b4f6d6a13b8f9d74ddfa9ce66bd09a319b8e9"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md",
+      "bytes": 4849,
+      "sha256": "c614aa3fb3c91c04196d383d6d0bac23bb23f670c8dd29c5e11f555643056066"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md",
+      "bytes": 3641,
+      "sha256": "3430393ec308d8ad5849fe29af6c1b89ab3d8e32f49294d63779af3b34fda46d"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json",
+      "bytes": 2082,
+      "sha256": "105f0dd9f57a70a41c52d9eb03f3d3f0845fdf808251f6ebd0fe57fda0791a41"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/freeze.json",
+      "bytes": 7143,
+      "sha256": "c66bfb0fbd9d0d885329a75a64bd09c849248125e8ca3ea4c5d945e4b6f27054"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/inputs/fixed_profile_system.sing",
+      "bytes": 108746,
+      "sha256": "c7084e18116829c804047833a46dbe9954d1f7b8f9db6501c3a8d0ecefc66ed4"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/inputs/modular-certificate-20260925/unit_elimination.json",
+      "bytes": 6085,
+      "sha256": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/radical_quotient.json",
+      "bytes": 45039,
+      "sha256": "a939baeac3e911666a04af3b62f590aacee5ee543a26eec7b8aa22805c474d5b"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md",
+      "bytes": 3529,
+      "sha256": "1c262387af268d7fff39943e2a4721427dd03c16646827cae32717117b39d0c1"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md",
+      "bytes": 3562,
+      "sha256": "3c0adb1666fc05b757e7926a77fd0b9053168ba8e2288e391abf106f81dab50d"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/runs.json",
+      "bytes": 1364,
+      "sha256": "74071e0fd84934a1b516198e68c9f0c806f52f38dd6ced03527c474716b303b7"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/unsaturated_radical_quotient.sing",
+      "bytes": 96227,
+      "sha256": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/freeze.json",
+      "bytes": 1679,
+      "sha256": "5e00f1ad450064b7186b60d90ea86038d03583980de0877dd15a2d76885db205"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md",
+      "bytes": 5984,
+      "sha256": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md",
+      "bytes": 3824,
+      "sha256": "62fc765c03a0abb258d4b5c5cfd5874f39b48f888cbfa6db2e24c18728422096"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/freeze.json",
+      "bytes": 3271,
+      "sha256": "2706d84649d896d707a205e3c49a6584dd0639e89963dcf6980b363164366755"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/result.md",
+      "bytes": 4883,
+      "sha256": "63c5797317d6b07311f5a197f6a8e4b7703305ce8b72bdaf5eefa17d43738b96"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/provenance.json",
+      "bytes": 1701,
+      "sha256": "52761cf8afd89310827952a25aa9f8f86883db1f58df4f0cd7bcc78375d80361"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/review-independent-luna-low-20260925/review.md",
+      "bytes": 4241,
+      "sha256": "55eb14e9e6a8ed69812824dc22a76bdce72932d704d629c68a26f0f6edc79c19"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/freeze.json",
+      "bytes": 2057,
+      "sha256": "f144ef63e43103eccdaa0863074d1bb2f3edb217c7ed38e9ae8e1b9384eb74ff"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/result.md",
+      "bytes": 5999,
+      "sha256": "4a5c1a56ca69475d0c4a3c26a2a0a1de4192d3e5659abad16c497662a62a020c"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/review-independent-luna-low-20260925/review.md",
+      "bytes": 4844,
+      "sha256": "8392473465f852899e43ee9c2050d449d0ac43c80252f52cde00be4c9fa47a67"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/freeze.json",
+      "bytes": 2702,
+      "sha256": "a68d01c26404ea63c4c05cf08050925dbdb9cac5e674ed1c095cd917c60ae822"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/result.md",
+      "bytes": 2733,
+      "sha256": "2540fbe58d75b78d3b453a5d62ac554e8283c9e9ca63b6064bca684d7bf45d02"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review-freeze.json",
+      "bytes": 1510,
+      "sha256": "6c69c764da480e42474c4eca211ca48973b2745b9f883b978d7448d4562ac8ba"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/strict-source-obstructions/continuation-20260925/source-row-block/review-independent-luna-low-20260925/review.md",
+      "bytes": 3760,
+      "sha256": "2b5107f1995c174e73e025e9016d4d663d1e5dcbedeeca55160d5ca88c9394c0"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/freeze.json",
+      "bytes": 3384,
+      "sha256": "6a4ef8560658baaed798fccd6e82bcc4aca269f19ebd8a42cf95843c61630532"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/result.md",
+      "bytes": 3905,
+      "sha256": "00a5fe4cd8bdfa3f588074bff4cd7cd549bd121aec70596ed3cb3c816f2077d2"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/freeze-provenance.json",
+      "bytes": 1278,
+      "sha256": "547a4ca46ba11e45fcbfeda8da67d6116ae754ca3659b972d1db2deb1062593b"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/review.md",
+      "bytes": 4010,
+      "sha256": "9d82eea4d3e83817c1eba5f3b7191962cab61876c5e428e0521635c933d8ab17"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/freeze.json",
+      "bytes": 2806,
+      "sha256": "ba5df333946d5552a38f9535b7542f7766853c1c66e3592eafbd2fac910eb36c"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/result.md",
+      "bytes": 3848,
+      "sha256": "ba15fd255484a0a0c95b28a5858c01e89f8b731beb2ee5dcf2ba026f33b0658c"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/provenance.json",
+      "bytes": 683,
+      "sha256": "23019c2f8b2d8b1188df10bd862770c7da530bfefb10b8db469ba67d50285cab"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/kummer-character-forcing/review-independent-luna-low-20260925/review.md",
+      "bytes": 4381,
+      "sha256": "dd0438d8287b6701c41ed6a2308f810dc675eb0f125dce020aa4cec53f50095a"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/freeze.json",
+      "bytes": 5905,
+      "sha256": "1a646eb6490dea37bcf981a0f756a208703201a72652aee374c31e89b771a3b4"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md",
+      "bytes": 9699,
+      "sha256": "28cc4a72e61e31ed9b906e4006f3420497f9773d9f3e2015db88239d19fb9913"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/provenance.md",
+      "bytes": 841,
+      "sha256": "6824003a13f33c89a11eaf57a34d0f0be674250ec9b199b5d2d91e05f88ac267"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md",
+      "bytes": 5737,
+      "sha256": "1ab32ac4b1e6f34a9ae2447afe12514f4963dae8847c4e7bb58b321867e38192"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/visual-audit-20260925/acluster-ff-live-summary.txt",
+      "bytes": 1483,
+      "sha256": "24abc94a6a8b0a42c2fa401ef48c4a70cf56a7f7a47b33abaf7e0e9acd7f0402"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/visual-audit-20260925/hpc-algebra-live-summary.txt",
+      "bytes": 5962,
+      "sha256": "ea8de7569f63b6ab698662ae2de64fca0654da38488a37362bfe09aa954e7c60"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/visual-audit-20260925/scluster-ch1-live-summary.txt",
+      "bytes": 2974,
+      "sha256": "3b591f02b20e3dc283d1ebd59afdc3d8101865136548aa7805785e4beaa7e314"
+    },
+    {
+      "path": "raw/worktree/research/jobs/W16/visual-audit-20260925/scluster-ff-live-summary.txt",
+      "bytes": 1508,
+      "sha256": "c919534e0e2e96878cd1cf87a5811dbdd5f043b1f906a77521418a1f8317d9a7"
+    },
+    {
+      "path": "render-manifest.json",
+      "bytes": 2734,
+      "sha256": "897563aaf5ecebde67dd69d6ec0df64a7e860535778bf26ce17a9cfcb3334e71"
+    },
+    {
+      "path": "render_inspection.py",
+      "bytes": 666,
+      "sha256": "166cacc2d0cbad2d57c52d324e327d568eb978da8736104c374aba9b29732901"
+    },
+    {
+      "path": "render_plots.py",
+      "bytes": 24479,
+      "sha256": "47eb5f6c26608bc138a5559c934a958b25ed150b1533f9e30ad6f10c341a5156"
+    },
+    {
+      "path": "report.md",
+      "bytes": 19192,
+      "sha256": "d07b98182fabebdc9b8b371a578f6cb9fc087399173acbddfa66484716cddb05"
+    },
+    {
+      "path": "scluster-ch1-live-summary.txt",
+      "bytes": 2974,
+      "sha256": "3b591f02b20e3dc283d1ebd59afdc3d8101865136548aa7805785e4beaa7e314"
+    },
+    {
+      "path": "scluster-ff-live-summary.txt",
+      "bytes": 1508,
+      "sha256": "c919534e0e2e96878cd1cf87a5811dbdd5f043b1f906a77521418a1f8317d9a7"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 189935,
+      "sha256": "b07daa232122c5d0d389f848149f13372ba6628b8bb4096dc87478ee9cc5ed21"
+    }
+  ]
+}

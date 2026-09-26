@@ -1,0 +1,19 @@
+{
+  "base_commit": "b40d35e92681870a364a9853e769bdd6fec36fcc",
+  "head_at_freeze": "b40d35e92681870a364a9853e769bdd6fec36fcc",
+  "status": "AUTHOR PROOF; fresh independent Luna review required",
+  "scope": "All-degree rational first-integral and polynomial eigenpair exclusion for the exact normalized residual sextic field; source transfer conditional on euler-jumpstart; no JC2 or shared-state promotion",
+  "inputs": {
+    "research/coord-20260926/replenishment/euler-jumpstart.md": "e517b6b1b404aee89f8b21f2fc9c583a83396f27258da89cf33f8cc068c89431",
+    "research/coord-20260926/replenishment/euler-jumpstart-freeze.json": "c1076fcf2bdac299189b8360f6d30b7f44acc811fc13c3c49085d9f4fdf1041b"
+  },
+  "outputs": {
+    "research/coord-20260926/replenishment/fisher-eigenfield-audit.md": "815a1fc22cdb20e8b689644e11f408409f41eef800acbe99ebea9043af9bd373",
+    "research/coord-20260926/replenishment/fisher-eigenfield-check.py": "d59cb346ad92426c8b3147a48be317be915857ffe1cb9264b952f4699620f0c1",
+    "research/coord-20260926/replenishment/fisher-eigenfield-check.json": "ae908981b3cd3e0db13f937b3d48c8f8cfe7798319ce03cc56e5604f349fac81"
+  },
+  "scoped_patch": "research/coord-20260926/replenishment/fisher-eigenfield.patch",
+  "scoped_patch_sha256": "e0c36df28feb122c08e8f450ea9f51885493fbf4bbc0f251d1574d34767f3dfd",
+  "check_count": 42,
+  "note_lines": 155
+}

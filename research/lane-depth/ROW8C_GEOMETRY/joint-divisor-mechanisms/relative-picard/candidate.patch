@@ -1,0 +1,222 @@
+--- /dev/null
++++ result.md
+@@ -0,0 +1,219 @@
++# Relative Picard classes of the two cubic pullbacks
++
++24 September 2026. **NARROWED; no new source obstruction.** Under the
++reviewed actual-source completion, the degree-zero Picard group of every
++normalizer prime over the rational third component is zero. The full marked
++class equations therefore reduce to the already recorded complete divisor
++and degree ledgers. The global Weil-class identity on the finite normalizer
++is exactly the principal-divisor correspondence; its residual classes are
++not independently determined.
++
++## Scope and source model
++
++Fix one actual polynomial Keller pair \(F=(P,Q):\mathbb A^2\to\mathbb A^2\),
++its finite normalizer \(\pi:Y\to\mathbb A^2_{X,Y}\), and the open immersion
++\(X_0=\mathbb A^2_{x,y}\hookrightarrow Y\). Work only in the reviewed split
++row-8c m=7 or m=9 carrier, with the actual marked primes \(M_0,M_1\), the
++actual rational component \(\Gamma_3\), and every retained, missing, and
++resolution-exceptional component kept in the divisor sums.
++
++The reviewed actual-source interface gives a smooth projective completion
++\(S\) obtained by resolving the projective map from the original source
++\(\mathbb P^2\) by blowups over its line at infinity. Its full boundary is
++the total transform of that line, so every boundary component is rational.
++The Stein middle surface is the actual finite normalizer over the target
++affine plane; the proper birational map is an isomorphism over \(X_0\).
++Consequently every actual boundary prime \(B\subset Y\setminus X_0\) has a
++rational strict transform and
++\[
++\overline B\simeq\mathbb P^1.
++\]
++This is the source completion, not a replacement abstract curve. The same
++argument applies to each actual m=7 or m=9 source; the m=9 review records the
++result explicitly for primes over \(\Gamma_3\).
++
++Let \(\bar q_B:\mathbb P^1\to\mathbb P^1\) be the extension of the actual
++finite normalization map \(q_B:\widetilde B\to\widetilde\Gamma_3\simeq\mathbb A^1\),
++of degree \(\delta_B\), and set
++\[
++\Xi_B:=\bar q_B^*(\infty),\qquad \deg\Xi_B=\delta_B.
++\]
++For \(i=0,1\), write \(\varphi_i=g_i\circ\nu_3\in\mathbb C[z]\),
++\(d_i=\deg\varphi_i\), and \(h_i=\varphi_i\circ q_B\). The complete finite
++zero divisor \(D_{i,B}\) on \(\overline B\) is the restriction of the full
++resolved divisor of \(g_i\circ\pi\); its local coefficients sum every
++retained-source, missing, and exceptional intersection term. The reviewed
++ledger separates the marked coefficient-three contribution as
++\[
++D_{i,B}=3I_{i,B}+T_{i,B},
++\]
++where \(I_{i,B}\) is the actual intersection divisor with the named \(M_i\)
++and \(T_{i,B}\) contains every other term with its multiplicity.
++
++## Class calculation on each actual prime
++
++On \(\mathbb P^1_z\),
++\(\operatorname{div}(\varphi_i)=Z_i-d_i[\infty]\). Pullback by the same
++actual map \(\bar q_B\) gives the complete signed principal divisor
++\[
++\operatorname{div}_{\overline B}(h_i)=D_{i,B}-d_i\Xi_B.
++\]
++Thus
++\[
++\boxed{\;[3I_{i,B}+T_{i,B}]=d_i[\Xi_B]\quad\text{in }\operatorname{Pic}(\overline B).\;}
++\tag{1}
++\]
++Since \(\overline B\simeq\mathbb P^1\), \(\operatorname{Pic}^0(\overline B)=0\),
++and a divisor class is determined by its degree. Equation (1) is precisely
++\[
++3\deg I_{i,B}+\deg T_{i,B}=d_i\delta_B,
++\]
++the complete scalar ledger already reviewed. The affine curve
++\(\widetilde B\simeq\mathbb P^1\setminus\operatorname{supp}(\Xi_B)\) also
++has trivial Picard group. There is no degree-zero relative Picard class on
++which these two restrictions could differ.
++
++For m=9, \(g_1=g_0+\kappa\), \(\kappa\ne0\), so
++\(\varphi_1=\varphi_0+\kappa\) and \(d_1=d_0=d\). At every point over
++infinity, adding a constant preserves a pole and its order; hence both
++functions have the same pole divisor \(d\Xi_B\). In particular
++\[
++D_{1,B}-D_{0,B}=\operatorname{div}_{\overline B}(h_1/h_0),
++\qquad [D_{1,B}-D_{0,B}]=0.
++\]
++This equality follows from the target constant-difference identity even
++without the Keller hypotheses. On \(\mathbb P^1\), it is equivalent to the
++already known equality of degrees \(\deg D_{1,B}=\deg D_{0,B}=d\delta_B\).
++
++For m=7, \(g_1-g_0=c(X-x_*)\), so on \(\overline B\)
++\(h_1-h_0=c\Delta_B\), with \(\Delta_B=(p-x_*)\circ q_B\). Its degree on
++\(\Gamma_3\)'s normalization is \(2n\), and
++\[
++\operatorname{div}(\Delta_B)=D_{*,B}-2n\Xi_B,
++\qquad [D_{*,B}]=2n[\Xi_B].
++\]
++The other restrictions satisfy \([D_{i,B}]=d_i[\Xi_B]\); therefore
++\[
++3([I_{1,B}]-[I_{0,B}])+([T_{1,B}]-[T_{0,B}])
++=(d_1-d_0)[\Xi_B].
++\tag{2}
++\]
++On \(\mathbb P^1\), (2) again says only the corresponding degree equality.
++The reviewed ideal identity
++\((h_i,\Delta_B)=(R(Q_B),\Delta_B)\) gives the exact common-zero scheme
++on \(P=x_*\), but it does not identify the complete divisors. Its Picard
++image is already included in (1) and the degree ledger.
++
++## Global Weil classes on the finite normalizer
++
++There is also a short exact class-group check. The localization sequence for
++the open immersion \(X_0\subset Y\), with \(\operatorname{Cl}(X_0)=0\),
++shows that \(\operatorname{Cl}(Y)\) is generated by the boundary primes.
++There are no relations among them: if a rational function has divisor
++supported on \(Y\setminus X_0\), its restriction to \(X_0\) has divisor
++zero, hence is a unit in \(\mathbb C[x,y]\), hence constant. Thus
++\[
++\operatorname{Cl}(Y)\simeq\bigoplus_{B\subset Y\setminus X_0}\mathbb Z[B].
++\]
++For each output, the complete effective Weil divisor
++\(G_i=\operatorname{div}_Y(\pi^*g_i)\) is principal. Its decomposition is
++\[
++G_i=R_i+3M_i+\sum_{B\ne M_i}m_{i,B}B,
++\]
++where \(R_i\) includes all retained-source components and the sum retains
++every other missing prime. On the common smooth projective source resolution,
++the full principal divisor additionally records every exceptional zero
++component and every pole at target infinity with its negative sign:
++\[
++\operatorname{div}_S(g_i\circ\rho)=
++\widetilde R_i+3\widetilde M_i+
++\sum_{B\ne M_i}m_{i,B}\widetilde B+
++\sum_E e_{i,E}E-\Pi_i.
++\]
++Here \(E\) ranges over all resolution-exceptional components and \(\Pi_i\)
++is the complete polar divisor. No term is discarded. In \(\operatorname{Cl}(Y)\),
++the marked subtraction gives
++\[
++[G_i-3M_i]=-3[M_i],\qquad
++[(G_1-3M_1)-(G_0-3M_0)]=3[M_0]-3[M_1].
++\tag{3}
++\]
++Although the right side is a nonzero boundary-class vector when \(M_0\ne M_1\),
++(3) is only the two principal equations \([G_i]=0\) with the known
++coefficient-three terms removed. The unknown complete residual classes
++\(G_i-3M_i\) absorb it. The tracked data give no independent class or sign
++for those residuals; the relation supplies no contradiction or new bound.
++The exceptional and pole terms in the displayed \(S\)-divisors are exactly
++what a proposed partial-class argument would have to retain.
++
++Subtracting the complete projective divisors, not a selected subunion, gives
++the signed class equation
++\[
++\begin{aligned}
++[\widetilde R_1-\widetilde R_0]
++&+\sum_{B\subset Y\setminus X_0}(m_{1,B}-m_{0,B})[\widetilde B]\\
++&+\sum_E(e_{1,E}-e_{0,E})[E]
++= [\Pi_1-\Pi_0].
++\end{aligned}
++\tag{4}
++\]
++This is the difference of two principal-divisor equations. For m=9 the
++constant difference \(g_1-g_0=\kappa\) makes the complete pole divisors
++\(\Pi_1=\Pi_0\) on the same projective model, so (4) says the complete zero
++divisors are linearly equivalent; the ratio \(g_1/g_0\) already certifies
++that equivalence. For m=7, \(g_1-g_0=c(X-x_*)\) gives a separate principal
++divisor with its own full zero and pole terms. Neither identity supplies an
++independent value for the retained, missing, exceptional, or polar summands
++in (4).
++
++## Hostile controls and disposition
++
++The reviewed m=7 target-curve control
++\((p,q)=(z^2,z^3+z)\) has \(\deg h_0=\deg h_1=4\) and
++\(\deg(p-x_*)=2\), so its classes on \(\mathbb P^1\) are just
++\(\mathcal O(4),\mathcal O(4),\mathcal O(2)\). At the two zeros of
++\(p-x_*=z^2+1/3\), both \(h_i=-1/9\); the line divisor is disjoint from
++both cubic zero divisors there. Thus no Picard argument from the target
++equations can promote the common-line ideal identity to containment or
++triplicity.
++
++The reviewed m=9 curve control has \(\varphi_1=\varphi_0+1/16\), with both
++degrees four, and its degree-three rational cover triples two selected root
++terms while leaving other roots unramified. All its curve divisor classes
++are still determined by degree. This tests the proposed class argument
++against the non-Keller cover control: the class identity does not fill the
++all-root incidence gap. The m=7 abstract DVR control likewise realizes
++arbitrarily large marked contact/residuals with the local difference and
++truncated-valuation identities fixed; its local Picard group is trivial.
++These controls are not actual Keller sources and do not refute a stronger
++source-specific relation.
++
++**Result:** NARROWED. The natural m=7/m=9 relative Picard class is either
++principal or determined by the scalar degree ledger; on each actual
++normalizer prime, \(\operatorname{Pic}^0=0\). The global boundary-class
++relation (3) is an exact restatement of the principal-divisor correspondence,
++with the residual class uncontrolled. No new source obstruction is proved.
++
++**First remaining gap:** an independently computed class, intersection
++vector, or sign restriction for the complete residual divisor (including
++retained, other missing, exceptional, and pole terms) is absent. Without it,
++subtracting the marked coefficient-three classes only rewrites the known
++principal equations.
++
++**Next falsifier:** compute the full residual class vector in
++\(\operatorname{Cl}(Y)\) or the full marked intersection vector in the
++source-resolution Picard lattice for one actual m=7 or m=9 source adapter,
++including every component and signed pole. A candidate class is useful only
++if this independent vector contradicts (1) or (3); another degree or
++principal-divisor identity is not enough.
++
++**Non-claims:** no actual m=7/m=9 source is constructed or excluded; no
++universal row-8c admission or exclusion, parent-node promotion, or JC2 result
++follows. The target-curve and abstract DVR controls are not Keller sources.
++
++## Frozen inputs
++
++The exact base commit and SHA-256 digests of the graph, job bank, reviewed
++source correspondence, controls, and this result are recorded in
++freeze.json. Historical source-completion inputs are pinned to their exact
++commit there.

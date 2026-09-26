@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "counts": {
+    "Euler_stratification_identity": 1500,
+    "exhaustive_partition_merger": 6635,
+    "fixed_core_bound": 1220,
+    "independent_word_fixed_sets": 80,
+    "independent_word_orbits": 80,
+    "mutation_false_Euler_value_rejected": 1,
+    "mutation_misaligned_support_rejected": 1,
+    "mutation_normal_generation_not_generation": 1,
+    "nontrivial_core_orbit_count": 1220,
+    "orbit_graph_identity": 1220,
+    "sharp_connected_control": 20,
+    "sharp_index_control": 20,
+    "transitive_transport_cost": 123,
+    "transport_rank_bound": 1220
+  },
+  "total_assertions": 13341,
+  "scope": "Finite-action checks only; no source or topology certification",
+  "sharp_multi_active_example": {
+    "sheets": 7,
+    "inactive_primes": 2,
+    "fixed_sheets": [
+      4,
+      5,
+      6
+    ],
+    "core_orbits": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "transport_index": 4,
+    "completed_transitive": true
+  }
+}

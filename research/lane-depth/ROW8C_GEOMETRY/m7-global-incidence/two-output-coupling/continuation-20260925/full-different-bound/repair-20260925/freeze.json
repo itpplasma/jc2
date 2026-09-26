@@ -1,0 +1,49 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/full-different-bound/repair-20260925",
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "scope": "Registered distinct-image literal split-chart m=7 sector; one hypothetical original polynomial Keller pair, its full finite normalizer, the active Gamma_3, and every actual prime B above it. This packet derives the normalized curve-different/incidence decomposition and tests whether it bounds the complete cubic residual.",
+  "parent_packet": {
+    "result": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/result.md",
+    "sha256": "6a258cd47c11842e87a648028182d2f87d6dcc528924b5a79f13cbfc54e941ca",
+    "freeze": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/freeze.json",
+    "sha256_freeze": "63528e3fb4a166a28ef5939b317c561877cd8697fc0e46e5935c14616b32355e",
+    "independent_review": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/review-independent-luna-max/review.md",
+    "sha256_review": "7a5b814ca6680d38d947e0f7370c6ab466ec4a5dc19b92c2bf8fd0175d7a3aff",
+    "review_freeze": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/review-independent-luna-max/review-freeze.json",
+    "sha256_review_freeze": "9badd5b80dd1637a55d94782c22045fe672ad272860ab6a1667abadd06a9fac8"
+  },
+  "capsule": {
+    "job_id": "ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling",
+    "source": "docs/queue/row8c-geometry.yaml",
+    "sha256": "fef61583d10ab885f22bb111419dbc53e0ad13fa60a69a592845b1f6817a7fe9",
+    "proof_graph": "docs/proof-graph.yaml",
+    "sha256_proof_graph": "392293b8178c80312cc864e72d4013df7c144702af38a1ed551baaf0742fb3bb"
+  },
+  "source_inputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/freeze.json": "95a50995c14362e891f67ee7159878a34affc214c5f161f546b18928ac21a850",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md": "3020b0f7a1da512c8d8ba3c0b60d40ba56cd42096dd2be1f2c60a5a6c90659dd",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md": "f386219903cf448fb99f0f6448cac6a39543350617c3e915fc848313fc09017b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md": "e1a9a1ee1765e28012e49d1db5e7ef0279ee73e13c8a84d7bdb02c7f0d6f2a99",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md": "1f6d5d721cb1275d72b8aaf5ebcae026383c60aa5d1083a916f45fb17ba725e9",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/review.md": "973592e70b40edebd5e72e0272eb5293842439b1a841714e0312511a2fb2d164",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-packet.md": "edc45ca9a4c84125b66ed4ae4e7f9ede67c1ecd54840f63e09b85e45990847b1",
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "PLAN.md": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+    "docs/queue/row8c-geometry.yaml": "fef61583d10ab885f22bb111419dbc53e0ad13fa60a69a592845b1f6817a7fe9",
+    "docs/proof-graph.yaml": "392293b8178c80312cc864e72d4013df7c144702af38a1ed551baaf0742fb3bb",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/freeze.json": "63528e3fb4a166a28ef5939b317c561877cd8697fc0e46e5935c14616b32355e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/result.md": "6a258cd47c11842e87a648028182d2f87d6dcc528924b5a79f13cbfc54e941ca",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/review-independent-luna-max/review.md": "7a5b814ca6680d38d947e0f7370c6ab466ec4a5dc19b92c2bf8fd0175d7a3aff",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/review-independent-luna-max/review-freeze.json": "9badd5b80dd1637a55d94782c22045fe672ad272860ab6a1667abadd06a9fac8"
+  },
+  "outputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/result.md": "f012c10aef419c05dc63fbc772b5e6f56fbc0eccb4fa780ee5f6dadeeb12bc7e"
+  },
+  "change": "Restrict order and tau decompositions/subset sums to the affine finite-zero divisor; display the signed projective pole divisor separately. Retain full Riemann-Hurwitz including infinity and keep Wronskian, exceptional, bad-locus, and conductor terms distinct.",
+  "review_status": "corrected candidate; pending fresh independent Luna review",
+  "disposition": "NARROWED; no-go only for a different-only bound on T_iB in the reviewed m=7 distinct-image literal split-chart incidence scope"
+}

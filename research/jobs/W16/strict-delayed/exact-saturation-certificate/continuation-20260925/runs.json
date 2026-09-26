@@ -1,0 +1,16 @@
+{
+  "base_commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+  "coefficient_field": "Q",
+  "maple_version": "Maple 2023.0, X86 64 LINUX, Build ID 1689885",
+  "algorithm": "Groebner[Basis](J,T,method=maplef4); exact non-modular Maple F4",
+  "monomial_order": "tdeg on the 50 aliased variables",
+  "target": "F^N for N=1..8, where F is the exact image of gamma*kappa",
+  "command": "timeout 120 /usr/local/bin/maple -q < maple_exact_membership.mpl > maple_exact_membership.log 2>&1",
+  "limit_seconds": 120,
+  "exit_status": 124,
+  "stdout_markers": ["VARIABLES=50 GENERATORS=177"],
+  "basis_size": null,
+  "power_remainders": null,
+  "q_certificate": null,
+  "verdict": "basis construction timed out; no membership or emptiness verdict"
+}

@@ -1,0 +1,64 @@
+blocker,source,relation,meaning
+Whole-source admission,S04,H,Adverse / limiting control
+Whole-source admission,S05,I,Reviewed structural input
+Whole-source admission,S06,H,Adverse / limiting control
+Whole-source admission,S07,G,Unproved interface to this row
+Whole-source admission,S08,G,Unproved interface to this row
+Whole-source admission,S10,G,Unproved interface to this row
+Whole-source admission,UFC,I,Reviewed structural input
+Whole-source admission,T03,H,Adverse / limiting control
+Simultaneous marked caps,S05,I,Reviewed structural input
+Simultaneous marked caps,S07,G,Unproved interface to this row
+Simultaneous marked caps,S14,G,Unproved interface to this row
+Simultaneous marked caps,UFC,G,Unproved interface to this row
+Noncoprime degree carrier,S08,G,Unproved interface to this row
+Noncoprime degree carrier,S10,G,Unproved interface to this row
+Noncoprime degree carrier,S13,C,Reviewed narrower consumer
+Noncoprime degree carrier,T03,H,Adverse / limiting control
+R4 rational four poles,S05,I,Reviewed structural input
+R4 rational four poles,S11,C,Reviewed narrower consumer
+R4 rational four poles,S12,I,Reviewed structural input
+R4 rational four poles,T01,?,New unreviewed checkpoint
+R4 rational four poles,UFC,G,Unproved interface to this row
+R4 elliptic two poles,S05,I,Reviewed structural input
+R4 elliptic two poles,S06,H,Adverse / limiting control
+R4 elliptic two poles,S12,I,Reviewed structural input
+R4 elliptic two poles,UFC,G,Unproved interface to this row
+Unequal / repeated end union,S07,G,Unproved interface to this row
+Unequal / repeated end union,S09,C,Reviewed narrower consumer
+Unequal / repeated end union,S10,C,Reviewed narrower consumer
+Unequal / repeated end union,S19,H,Adverse / limiting control
+Quartic profile admission,S08,G,Unproved interface to this row
+Quartic profile admission,S10,I,Reviewed structural input
+Quartic profile admission,T05,C,Reviewed narrower consumer
+Quartic profile admission,T03,H,Adverse / limiting control
+Coincident target images,S14,I,Reviewed structural input
+Coincident target images,S15,I,Reviewed structural input
+Coincident target images,S07,G,Unproved interface to this row
+Coincident target images,S10,G,Unproved interface to this row
+Full marked source orbit,S14,I,Reviewed structural input
+Full marked source orbit,S16,G,Unproved interface to this row
+Full marked source orbit,S17,H,Adverse / limiting control
+Full marked source orbit,S18,I,Reviewed structural input
+Full marked source orbit,NF,I,Reviewed structural input
+All-prime signed polar data,S14,I,Reviewed structural input
+All-prime signed polar data,S15,I,Reviewed structural input
+All-prime signed polar data,S16,I,Reviewed structural input
+All-prime signed polar data,S17,H,Adverse / limiting control
+All-prime signed polar data,S20,H,Adverse / limiting control
+All-prime signed polar data,UFC,G,Unproved interface to this row
+Actual based Q54 fibre,S14,G,Unproved interface to this row
+Actual based Q54 fibre,S19,H,Adverse / limiting control
+Actual based Q54 fibre,S20,H,Adverse / limiting control
+Singular normalizer gluing,S04,H,Adverse / limiting control
+Singular normalizer gluing,S05,I,Reviewed structural input
+Singular normalizer gluing,UFC,I,Reviewed structural input
+Singular normalizer gluing,S06,G,Unproved interface to this row
+Global genus-drop producer,S04,H,Adverse / limiting control
+Global genus-drop producer,S05,I,Reviewed structural input
+Global genus-drop producer,S06,H,Adverse / limiting control
+Global genus-drop producer,S12,G,Unproved interface to this row
+Residual R6 source carrier,S13,C,Reviewed narrower consumer
+Residual R6 source carrier,S19,G,Unproved interface to this row
+Residual R6 source carrier,S20,H,Adverse / limiting control
+Residual R6 source carrier,UFC,G,Unproved interface to this row

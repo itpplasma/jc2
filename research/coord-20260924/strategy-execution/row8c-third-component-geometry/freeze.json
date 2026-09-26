@@ -1,0 +1,37 @@
+{
+  "task": "row8c-third-component-geometry",
+  "date": "2026-09-24",
+  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "branch": "main",
+  "candidate": {
+    "path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md",
+    "sha256": "73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364",
+    "patch_path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/candidate.patch",
+    "patch_sha256": "16bfbeef2b81771dfa73e3bf0c849ac18c5728ab0047796966dede55dd83c54e",
+    "patch_scope": "new result.md only, generated against /dev/null"
+  },
+  "inputs": {
+    "primary_literature": {
+      "literature/chau-2004.pdf": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af"
+    },
+    "chau_application_and_review": {
+      "research/coord-20260924/strategy-round2/chau-frame-gate.md": "5693b4758d6458d171de6fd32419ed643415fd2606a568154a05debcc43fb1d7",
+      "research/coord-20260924/strategy-round2/review-luna-max/review.md": "217dfb4a3002c73534bc97e324384ca97c9ad69a425bb4eaf74acf27386a225f"
+    },
+    "actual_split_and_third_active_source": {
+      "research/autonomous-20260923/row8c-index-placement-max/application.md": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+      "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
+      "research/coord-20260924/row8c-actual-adapter/proof.md": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+      "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+      "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+      "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134"
+    },
+    "closest_control": {
+      "research/coord-20260924/strategy-execution/G17-joint-source-link/result.md": "952e8e08d1a98f90d9ec0c7f0ef984d7d0aeae786e24f44eda5d8bf6ff0342ac",
+      "research/coord-20260924/strategy-execution/G17-joint-source-link/review-luna-low/review.md": "119f0c8c944ae288b617908ef5cd9e8b254c6ac4594cd650b18d3ee81c75aecb",
+      "research/autonomous-20260924/r7-cubic-pair-omega-transport-low/composition.md": "d199b52a9937c58ebe2ab6bad73cb74b8f7c8f4722f70b1805de25cf28cea31a",
+      "research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/addendum-v2.md": "699d8beaec169089405a5e299e5555d273a69cd28498852d39541ae3d11f71ab"
+    }
+  },
+  "status": "AUTHOR-PROOF; fresh independent review required; no authority files changed"
+}

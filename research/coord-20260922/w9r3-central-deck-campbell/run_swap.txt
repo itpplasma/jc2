@@ -1,0 +1,8 @@
+phi = [p + 1/w, -w]
+Jac phi = -1
+phi o phi = [p, w]
+swap^* omega0 / omega0 = -1
+omega0|X = c dp^dw with c = -1
+Jac phi at (3/7, -5/2) = -1
+Jac phi at (-11/3, 4/9) = -1
+ALL PASS

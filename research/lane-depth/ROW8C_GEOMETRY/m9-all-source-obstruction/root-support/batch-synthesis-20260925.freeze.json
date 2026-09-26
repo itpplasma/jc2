@@ -1,0 +1,38 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/batch-synthesis-20260925",
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "status": "scoped synthesis; no parent promotion, no commit",
+  "scope": "Synthesize only reviewed results and identify the exact retained-prime source adapter still needed; keep all author-only continuations and curve controls scoped.",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/batch-synthesis-20260925.md",
+    "sha256": "e1a6a03349f9305466ee439a70ff9bb9dd6c8757e8a1d1cc120bb0ab3743380a",
+    "lines": 24
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/batch-synthesis-20260925.patch",
+    "sha256": "f1b07bd2047cd3c29705cb32c646087b6e67fd8314801fa5fe8ae3deffaf1f44",
+    "scope": "synthesis markdown only"
+  },
+  "input_policy": "Exact byte hashes of files read and cited; child author work is not treated as reviewed evidence.",
+  "inputs": [
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md", "sha256": "899fc321d7779126727c3c77a285642bcb4352ac3f94abe209b327d7d87a0cfe", "status": "reviewed result"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review.md", "sha256": "998896bf77bd43fbbfd2287ed19a65945413e2ef1f6bcb688b8081743d971d56", "status": "independent review"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/partition-coupling-20260925/result.md", "sha256": "9c7228965d07f8788b4dc6974a64e8514a269cb3a3eb17d5a7cce3480fa9b694", "status": "author continuation"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/result.md", "sha256": "513c17804a49014db3c13403eda65105ec77e83c4cbcc9149926b7eccd432722", "status": "reviewed result"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/review-luna-max/review.md", "sha256": "d0d384d68da432283a45876a86fadab7f25027f6056458237b98382ff924fa49", "status": "independent review"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/result.md", "sha256": "b9855f3d012a65a246abc8b2dce1c74cf7cfa2ce8b527fdabe12ef4005765083", "status": "author continuation; review pending"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/freeze.json", "sha256": "743a43a8544130c7d6f58af7ec3cc04b6b7ce005d2be81c29cd151d7b248625c", "status": "child freeze"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/result.md", "sha256": "8fd9085d726e5b144368933e65916969594779ea54eace9bdeea623a0ac37670", "status": "reviewed result"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-luna/review.md", "sha256": "58b06da9ecacb5bbafc11e4ccbee86b693036afb9797e945b749b76c053c885f", "status": "independent review"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/result.md", "sha256": "df171344bc2f54aa1f27a61ae38ebc3318434e929c47ad5733edf5d45c1a351e", "status": "hostile curve profile; not used as source evidence"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/freeze.json", "sha256": "326dc34cac20106566e8426e9246c6330bdc885955f2c6b74012acb778ee564b", "status": "control scope and provenance"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/review-independent-luna-max/review.md", "sha256": "f481670e076a1f1bf8030a9dae3cae1d793b1abf542a6e2bbdaabda99d7ffc19", "status": "concurrent independent control review; not used to upgrade source scope"}
+  ],
+  "nonclaims": [
+    "No partition is excluded or selected by this batch.",
+    "No actual marked residue degree modulo three is determined.",
+    "No curve/valuation profile is an actual Keller source.",
+    "No sibling nodal-monodromy work is repeated.",
+    "The nonlinear-RH source-adapter child was not dispatched because the shared agent cap was full."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "field": "Q",
+  "scaling_alpha": "1/(Y*s)",
+  "connection": "-1/(6*Y*s**7)",
+  "special_residue": "2",
+  "mutations_rejected": [
+    "opposite connection sign",
+    "1/5 coefficient",
+    "opposite residue sign"
+  ]
+}

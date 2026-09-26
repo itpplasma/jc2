@@ -1,0 +1,25 @@
+--- reviewed/proof.md
++++ corrected/proof.md
+@@ -1,7 +1,8 @@
+ # Full projective-pair transport on the generic nodal III* locus
+ 
+-Status: AUTHOR-PROOF, awaiting independent review. Base
+-`0ca981ca5228eb4310b478a2107fa0f99d3c490f`. Owner: r7_cubic_pair_omega_transport_low.
++Status: AUTHOR-PROOF, awaiting independent review.
++Theorem source snapshot: `0ca981ca5228eb4310b478a2107fa0f99d3c490f`.
++Exact patch/freeze base: `008ccc7c5b396f4910d3e938f1f2c3f15261c4b1`. Owner: r7_cubic_pair_omega_transport_low.
+ No authority files changed. The separate composition.md is not a premise.
+ 
+ Let C1:y²=x(x+1)² and C2:(y-e)²=(x-b)(x+1+b/2)². Put
+--- reviewed/composition.md
++++ corrected/composition.md
+@@ -1,7 +1,8 @@
+ # Separate composition: complete literal shared-end cubic-pair class
+ 
+ Status: AUTHOR-PROOF composition, independently reviewable from Theorem Ω.
+-Base: 0ca981ca5228eb4310b478a2107fa0f99d3c490f.
++Theorem source snapshot: `0ca981ca5228eb4310b478a2107fa0f99d3c490f`.
++Exact patch/freeze base: `008ccc7c5b396f4910d3e938f1f2c3f15261c4b1`.
+ This file is not a premise of proof.md. Its conclusion requires Theorem Ω
+ and the exact reviewed exclusions named below. Complete active support and
+ arbitrary inactive decorations are retained throughout.

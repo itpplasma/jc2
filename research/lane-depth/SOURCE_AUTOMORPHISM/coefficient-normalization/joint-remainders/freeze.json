@@ -1,0 +1,69 @@
+{
+  "base_commit": "69dce916f1e872fe61059446686550cb1ce9d60f",
+  "candidate": "result.md",
+  "candidate_sha256": "2ae28471de0abc6244c54426df7dfcdfb15ec0284f3f8264c4a6ad2c134c1efe",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "41b08c08c09ed914063ead051a758980f3492150cb1a87b9ffa9ee834c5093ea",
+  "worktree_patch_sha256": "41b08c08c09ed914063ead051a758980f3492150cb1a87b9ffa9ee834c5093ea",
+  "patch_files": [
+    "result.md"
+  ],
+  "input_manifest": "inputs/SHA256SUMS",
+  "input_manifest_sha256": "59d9effc2b5dfd9f7486fe6c48278ea1ce0b8de6a579b89db5f04aad9f01661a",
+  "input_sha256": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "research/AGENTS.md": "c28e0f72c451d3a419e796e94aae21461b33663e816d64cc56e1531ed291a321",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/repo-safety.md": "e902832fd67aa4f8fde702481733b41c7c5fa44db00e51642a01f593a2908b2b",
+    "scripts/proof_context.py": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842",
+    "docs/proof-graph.yaml": "cfa2c15319a5c11fd495a2d7ffb7f8556e795f8c0db571ccc7ef91a93763fa02",
+    "docs/lane-queue.yaml": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690",
+    "research/connector-20260924/marked-shear-normal-form/proof.md": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+    "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+    "research/coord-20260924/queue/source-normalization/global-shear-selection/result.md": "500d05eb4f938d85055cf8c6b4ab71d997048070600791f40fd364a04d12cfb8",
+    "research/coord-20260924/queue/source-normalization/global-shear-selection/freeze.json": "0e148a63f86a3f2a93c20c6cfd6785a815e1e1c760af852339bcf7676413e2aa",
+    "research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/inputs/job-context.yaml": "10471a0f8d01106c1766f3443aeb6186f30c59f7a6998e3d3e71fb1e1698a611",
+    "research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/inputs/node-context.txt": "5d8a3e8dda1ef97ec07d6e1edfea8a549d1eb70777f301fb4803d82e067046c8"
+  },
+  "scope": "Common high-tail quotient normalization for both outputs of a polynomial constant-Jacobian pair, conditional on the finite-jet-preserving shear subgroup; cutoff-one exception handled.",
+  "status": "AUTHOR-PROOF; independent review recorded",
+  "review": {
+    "record_status": "INDEPENDENT-PASS-WITH-SCOPE",
+    "verdict": "PASS-WITH-SCOPE",
+    "model": "gpt-5.6-luna",
+    "reasoning": "max",
+    "runner": "/home/ert/code/prompts/scripts/gpt-delegate.sh via codex exec --ephemeral",
+    "prompt": "review-luna-max/prompt.md",
+    "prompt_sha256": "09adc59937d182ec44353ca78e0e9885c6016d251075373d76b32569062b3b77",
+    "artifact": "review-luna-max/review.md",
+    "artifact_sha256": "10e0fb6d363b02ae7f31609d433ec2686fa51d64dfd005c25b7c9cd4318ddfc2",
+    "events": "review-luna-max/events.jsonl",
+    "events_sha256": "7a8e4d570454a11dfa386e5c7762660cfb3fbac85d8d50fa2b2cddd11433d985",
+    "stream": "review-luna-max/stream.log",
+    "stream_sha256": "197f18d27a4ab2e747ae57745ad42a280ba4a90add431b09d15387e90ed299ab",
+    "first_bad_bridge": "none",
+    "candidate_reviewed_sha256": "2ae28471de0abc6244c54426df7dfcdfb15ec0284f3f8264c4a6ad2c134c1efe"
+  },
+  "nonclaims": [
+    "No legality under unspecified coordinate-bound global marks.",
+    "No termination or full marked-stabilizer classification.",
+    "No actual noninvertible Keller pair or unrestricted JC2 conclusion."
+  ],
+  "unused_route_attempt": {
+    "model": "openai/gpt-5.6-luna via OpenCode",
+    "was_review": false,
+    "error_log": "review-luna-max/run.log",
+    "error": "provider.no-route: Model unavailable: openai/gpt-5.6-luna"
+  },
+  "post_review_refresh": {
+    "head": "99b75cc7fe0b3c1fa65f90432b37968971fa4a5c",
+    "job_context_sha256": "10471a0f8d01106c1766f3443aeb6186f30c59f7a6998e3d3e71fb1e1698a611",
+    "job_context_unchanged_since_dispatch": true,
+    "node_context_sha256": "5d8a3e8dda1ef97ec07d6e1edfea8a549d1eb70777f301fb4803d82e067046c8",
+    "node_context_unchanged_since_dispatch": true,
+    "proof_graph_dispatch_sha256": "cfa2c15319a5c11fd495a2d7ffb7f8556e795f8c0db571ccc7ef91a93763fa02",
+    "proof_graph_current_sha256": "ead2740d6a304a769073bf88ab8c42267aa30c7062fb708f4b2b3c56209ad97a",
+    "graph_change_relevance": "The intervening commits changed ROW8C entries only; the SOURCE_AUTOMORPHISM graph context and this capsule output remain unchanged."
+  }
+}

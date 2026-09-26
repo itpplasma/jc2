@@ -1,0 +1,9 @@
+{
+  "intake_base": "9f978f7a148acc15d3d644db056768df38f4ac76",
+  "author_base": "abd26e9aa9fcd5307e6dcbdd0e12f73a166cf45c",
+  "sha256": {
+    "research/autonomous-20260922/a1-literal-integrality-low/escalation.md": "3a44984360b3b470ee22f3d5469619f7cb1844d464a7f1110909d47f0f26a605",
+    "research/autonomous-20260922/singular-chart/review-luna/review.md": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  }
+}

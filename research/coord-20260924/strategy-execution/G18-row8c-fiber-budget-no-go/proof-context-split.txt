@@ -1,0 +1,13 @@
+# Proof-context dependency tree
+Recorded statuses are scoped evidence, not proof closure.
+- `C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES` [INDEPENDENT-PASS-WITH-SCOPE] — Apply root multiplicity to the exact original-plane first-free E face with P pole two, Q pole three, and leading P coefficient [s(s-1)]^2.
+  - source: `research/autonomous-20260923/row8c-index-placement-max/application.md`
+  - review: `research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md`
+  - `C_20260923_ACTUAL_ROOT_MULTIPLICITY` [INDEPENDENT-PASS-WITH-SCOPE] — Count a leading P-root at a smooth boundary point of the original Keller plane with nonnegative source-volume order on the same finite target normalizer, retaining all residue and projection degrees.
+    - source: `research/autonomous-20260923/row8c-index-placement-max/proof.md`
+    - review: `research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md`
+    - … 1 direct / 1 total dependency node(s) omitted at depth limit
+  - `C_20260923_ROW8C_GI8_GI10_FINITE_REPAIR` [INDEPENDENT-PASS-WITH-SCOPE] — Continue the first-free original-plane GI primitive tests past GI7 and test whether original polynomiality forces termination of the inverse-Z Laurent series.
+    - source: `research/autonomous-20260923/campaign_row8c_alllayer/proof.md`
+    - review: `research/autonomous-20260923/campaign_row8c_alllayer/review-astra/review.md`
+    - … 1 direct / 9 total dependency node(s) omitted at depth limit

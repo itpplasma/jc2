@@ -1,0 +1,517 @@
+id: POISSON
+parents:
+- POISSON_CANDIDATE_ADMISSION
+- POISSON_PAIR
+- POISSON_DECODE_VERIFY
+goal: EXACT_COUNTEREXAMPLE
+scope: Exact characteristic-zero negative-witness search in an admitted native ring, with a polynomial decoder and
+  rigorous noninvertibility check.
+baseline: Known two-layer, critical and certain Danielewski/time-form families are excluded; no finite genuinely
+  mixed new ansatz has been admitted.
+boundary: A native bracket-one pair is not a plane polynomial pair until decoding is verified. Bounded failures
+  exclude only their ansatz; no dimension or characteristic transfer.
+packages:
+- id: native-candidate-admission
+  target: Specify genuinely new mixed native families outside the recorded exclusions.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: A proposed family is a renamed excluded two-layer or rational-time family.
+  jobs:
+    excluded-family-map:
+      task: Reconstruct exact algebraic membership tests for the archived excluded native families before proposing
+        a new mixed ansatz.
+      state: done
+      result: research/jobs/POISSON/native-candidate-admission/excluded-family-map/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+    three-way-mixing:
+      task: Test the three-weight B2 ansatz with its complete coefficient locus, exact Laurent bracket equations, and explicit plane decoder.
+      state: done
+      result: research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/result.md
+      freeze: research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/freeze.json
+      review: research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/review-luna-corner/review.md
+      evidence_refs: [POISSON_THREE_WAY_MIXING_CRITICAL_POINT]
+      next_test: The full nonzero-profile locus is excluded by a decoded critical point. Continue only with a genuinely different nonlinear cross-coupled native family, not coefficient variants or larger support boxes of this ansatz.
+    nonlinear-cross:
+      task: Test a nonlinear cross-coupled native ansatz against the known critical-locus exclusions and isolate a surviving
+        finite family.
+      state: done
+      result: research/jobs/POISSON/native-candidate-admission/nonlinear-cross/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+    chart-asymmetric:
+      task: Construct a chart-asymmetric ansatz whose asymmetry survives legal native automorphisms and is not an omitted
+        affine pole.
+      state: done
+      result: research/jobs/POISSON/native-candidate-admission/chart-asymmetric/low-first-20260926/result.md
+      review: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/review.md
+      evidence_refs:
+      - POISSON_CUBIC_TOP_QUADRATIC_NO_MATE
+      next_test: The displayed asymmetric q-cubed family has no finite native mate. Reopen only with a changed top-root
+        resonance or another mechanism escaping this exact obstruction; sparse-orbit asymmetry alone is not admission.
+    parameter-admission:
+      task: Derive a finite parameter admission system for one new family, including the nondegeneracy conditions distinguishing
+        it from excluded cases.
+      state: done
+      result: research/jobs/POISSON/native-candidate-admission/parameter-admission/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+    decoder-precheck:
+      task: Write an explicit symbolic polynomial decoder and membership test for each shortlisted native family before
+        bracket solving.
+      state: done
+      result: research/jobs/POISSON/native-candidate-admission/decoder-precheck/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+    new-family-control:
+      task: Exhibit exact allowed and excluded parameter controls for the admission test and state its finite search
+        scope.
+      state: done
+      result: research/jobs/POISSON/native-candidate-admission/new-family-control/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+- id: native-bracket-structure
+  target: Derive exact bracket constraints rather than testing arbitrary coefficient boxes.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: The bracket condition is checked only to a finite jet or after unauthorized localization.
+  jobs:
+    poisson-generators:
+      task: Reconstruct the native Poisson bracket on a fixed presentation and verify that it respects the full defining
+        ideal.
+      state: done
+      result: research/jobs/POISSON/native-bracket-structure/poisson-generators/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+    leading-bracket:
+      task: Determine the leading mixed bracket conditions of a new candidate without assuming that leading cancellation
+        extends to lower orders.
+      state: done
+      result: research/jobs/POISSON/native-bracket-structure/leading-bracket/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+    syzygy-bracket:
+      task: Compute exact syzygies among native bracket coefficients and identify structurally forced obstructions for
+        the admitted family.
+      state: done
+      result: research/jobs/POISSON/native-bracket-structure/syzygy-bracket/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+    normal-form-bracket:
+      task: Reduce the full bracket equation in a certified normal form for the native coordinate ring.
+      state: done
+      result: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/bracket-one-no-go.md
+      freeze: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/freeze.json
+      review: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/review.md
+      evidence_refs:
+      - POISSON_CUBIC_TOP_QUADRATIC_NO_MATE
+      next_test: Seek a new resonant top class; do not extend finite Laurent support in the excluded q-cubed quadratic-top
+        family.
+    parameter-strata:
+      task: Split the exact coefficient solution set by nondegeneracy strata so that denominator divisions do not lose
+        candidate branches.
+      state: done
+      result: research/jobs/POISSON/native-bracket-structure/parameter-strata/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+    bracket-invariant:
+      task: Seek an all-degree structural invariant for a genuinely new mixed class, retaining the decoder hypotheses
+        throughout.
+      state: done
+      result: research/jobs/POISSON/native-bracket-structure/bracket-invariant/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+    bracket-falsifier:
+      task: Produce exact native parameter examples demonstrating where a proposed bracket simplification loses lower-order
+        or relation-ideal terms.
+      state: done
+      result: research/jobs/POISSON/native-bracket-structure/bracket-falsifier/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+- id: polynomial-decoder
+  target: Analyze full plane-polynomial membership of new native candidates.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: The decoded expressions are rational or regular only on a punctured plane.
+  jobs:
+    all-chart-membership:
+      task: Derive membership conditions across every decoder chart, not merely the native chart where the bracket is
+        simplest.
+      state: done
+      result: research/jobs/POISSON/polynomial-decoder/all-chart-membership/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    affine-denominators:
+      task: Track each affine denominator in the decoded outputs and express exact cancellation as polynomial divisibility
+        conditions.
+      state: done
+      result: research/jobs/POISSON/polynomial-decoder/affine-denominators/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    exceptional-decoder:
+      task: Check decoder behaviour at exceptional and singular loci omitted by the generic rational parametrization.
+      state: done
+      result: research/jobs/POISSON/polynomial-decoder/exceptional-decoder/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    ring-injection:
+      task: Establish the exact injection or quotient relation between the native presentation and the decoded source
+        ring.
+      state: done
+      result: research/jobs/POISSON/polynomial-decoder/ring-injection/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    jacobian-transfer:
+      task: Derive the full constant-Jacobian transfer formula including the decoder determinant and every possible
+        vanishing factor.
+      state: done
+      result: research/jobs/POISSON/polynomial-decoder/jacobian-transfer/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    source-domain:
+      task: Verify that the decoded source is the entire affine plane rather than a different affine surface or open
+        subset.
+      state: done
+      result: research/jobs/POISSON/polynomial-decoder/source-domain/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    decoder-controls:
+      task: Test the decoder on a known polynomial case and a native bracket-one control with an uncancelled affine
+        pole.
+      state: done
+      result: research/jobs/POISSON/polynomial-decoder/decoder-controls/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+- id: exact-search-certificates
+  target: Prepare finite exact solvers and independent replay for admitted candidate families.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: Numerical convergence or a bounded unsuccessful search is presented as an exact universal result.
+  jobs:
+    coefficient-system: Derive one complete rational coefficient system for a shortlisted native family with explicit
+      parameter bounds and denominators cleared safely.
+    ideal-saturation: Saturate the search ideal by exactly the required nondegeneracy factors and preserve all excluded
+      strata for separate analysis.
+    groebner-certificate: Obtain a verifiable elimination or inconsistency certificate for the finite system rather
+      than relying on a solver status message.
+    rational-reconstruction: Convert a candidate numerical hint into exact rational or algebraic coefficients and
+      replay all defining equations symbolically.
+    independent-normal-form: Implement an independent reduction order or evaluation oracle for the native relation
+      and decoded Jacobian identities.
+    mutation-check: Deliberately perturb a coefficient or decoder term to verify that the exact checker rejects
+      broken candidates.
+    search-scope:
+      task: Produce a machine-readable finite search contract distinguishing ansatz exclusion, candidate existence and
+        unrestricted mathematical claims.
+      state: done
+      result: research/jobs/POISSON/exact-search-certificates/search-scope/low-first-20260926/result.md
+      next_test: This packet completes the named calculation or scoped control for the rejected family. It is author-level
+        unless a review is explicitly cited; use a changed endpoint that escapes the reviewed family exclusion before
+        further candidate search.
+- id: noninvertibility-design
+  target: Specify rigorous negative certificates before accepting a constructed pair.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: A complicated or high-degree map is called noninvertible without an exact witness.
+  jobs:
+    collision-design:
+      task: Derive exact collision equations for two distinct affine points in a decoded candidate family, with distinctness
+        certified algebraically.
+      state: done
+      result: research/jobs/POISSON/noninvertibility-design/collision-design/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    field-degree-design:
+      task: Formulate an exact field-degree computation for a finite candidate and distinguish it from its total polynomial
+        degree.
+      state: done
+      result: research/jobs/POISSON/noninvertibility-design/field-degree-design/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    nonproperness-design:
+      task: Specify an algebraic nonproperness certificate for a candidate, with the entire map still polynomial and
+        constant-Jacobian.
+      state: done
+      result: research/jobs/POISSON/noninvertibility-design/nonproperness-design/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    inverse-obstruction:
+      task: Identify an exact obstruction to polynomial inversion that is independently checkable and does not merely
+        reflect a bad coordinate choice.
+      state: done
+      result: research/jobs/POISSON/noninvertibility-design/inverse-obstruction/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    algebraic-points:
+      task: Design certificate formats for collisions over algebraic extensions, including minimal polynomials and nonzero
+        separation witnesses.
+      state: done
+      result: research/jobs/POISSON/noninvertibility-design/algebraic-points/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    certificate-compatibility:
+      task: Couple the negative certificate equations to the full bracket and decoder equations rather than solving
+        them on unrelated parameter branches.
+      state: done
+      result: research/jobs/POISSON/noninvertibility-design/certificate-compatibility/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    negative-controls:
+      task: Replay the certificate design on known invertible polynomial maps and noninvertible maps whose Jacobian
+        is not constant.
+      state: done
+      result: research/jobs/POISSON/noninvertibility-design/negative-controls/low-first-20260926/result.md
+      next_test: The fixed decoder, its exact collision and its scope are settled. A new native bracket-one pair is
+        the missing input; do not repeat decoder or negative-witness scaffolding.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+- id: witness-scope-audit
+  target: Ensure a proposed native witness would genuinely settle the immutable plane target.
+  consumer: POISSON_CANDIDATE_ADMISSION
+  falsifier: The witness changes dimension, characteristic, ring, or source domain.
+  jobs:
+    characteristic-zero:
+      task: Verify the exact coefficient field and reject a positive-characteristic construction offered as a characteristic-zero
+        witness.
+      state: done
+      result: research/jobs/POISSON/witness-scope-audit/poisson-gate/low-first-20260926/result.md
+      next_test: The supplied first coordinate and decoder pass this audit at its exact scope; repeat only for a genuinely
+        new candidate, not the excluded cubic-top family.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    plane-dimension:
+      task: Check that the decoder yields exactly two polynomial coordinates on A2 without an extra relation or hidden
+        variable.
+      state: done
+      result: research/jobs/POISSON/witness-scope-audit/poisson-gate/low-first-20260926/result.md
+      next_test: The supplied first coordinate and decoder pass this audit at its exact scope; repeat only for a genuinely
+        new candidate, not the excluded cubic-top family.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    full-jacobian:
+      task: Specify independent verification of every coefficient of the decoded Jacobian minus its claimed nonzero
+        constant.
+      state: blocked
+      result: research/jobs/POISSON/witness-scope-audit/poisson-gate/low-first-20260926/result.md
+      next_test: Requires a genuinely new native pair after the reviewed current-family exclusion, with both native
+        membership and nonzero constant bracket verified; conditional decoder identities do not supply a mate.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    nonzero-constant:
+      task: Prove the claimed Jacobian constant is nonzero on the entire selected parameter stratum.
+      state: blocked
+      result: research/jobs/POISSON/witness-scope-audit/poisson-gate/low-first-20260926/result.md
+      next_test: Requires a genuinely new native pair after the reviewed current-family exclusion, with both native
+        membership and nonzero constant bracket verified; conditional decoder identities do not supply a mate.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    source-integrity:
+      task: Check every coordinate change and localization used in construction and reject any loss of whole-plane polynomiality.
+      state: done
+      result: research/jobs/POISSON/witness-scope-audit/poisson-gate/low-first-20260926/result.md
+      next_test: The supplied first coordinate and decoder pass this audit at its exact scope; repeat only for a genuinely
+        new candidate, not the excluded cubic-top family.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    family-novelty-scope:
+      task: Compare the exact proposed native family against archived no-go proofs without claiming external novelty
+        from a failed search.
+      state: done
+      result: research/jobs/POISSON/witness-scope-audit/poisson-gate/low-first-20260926/result.md
+      next_test: The supplied first coordinate and decoder pass this audit at its exact scope; repeat only for a genuinely
+        new candidate, not the excluded cubic-top family.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+    poisson-gate:
+      task: State an independently auditable admission theorem for one finite new family and its explicit decoder before
+        launching the gated application package.
+      state: blocked
+      result: research/jobs/POISSON/witness-scope-audit/poisson-gate/low-first-20260926/result.md
+      next_test: Requires a genuinely new native pair after the reviewed current-family exclusion, with both native
+        membership and nonzero constant bracket verified; conditional decoder identities do not supply a mate.
+      review: research/coord-20260926/low-first-integration/poisson/review.md
+- id: witness-verification
+  target: Construct and independently verify an exact witness within an accepted new family.
+  consumer: POISSON_DECODE_VERIFY
+  falsifier: Any defining equation, polynomial-membership test, constant-Jacobian coefficient or noninvertibility
+    witness fails.
+  role: application
+  requires:
+  - POISSON_CANDIDATE_ADMISSION
+  jobs:
+    native-solve: Solve the full exact bracket-one system of the accepted finite native family with all nondegeneracy
+      conditions enforced.
+    decode-solve: Decode a resulting native pair and prove polynomial membership of both outputs on the entire affine
+      plane.
+    jacobian-replay: Independently expand and verify the full decoded constant-Jacobian identity over the exact
+      coefficient field.
+    negative-replay: Verify an exact collision, field-degree or nonproperness certificate proving noninvertibility
+      of the same decoded pair.
+    parameter-replay: Check that every certificate refers to the identical algebraic parameter branch and not incompatible
+      conjugate solutions.
+    independent-witness: Reconstruct the complete witness using an independent checker and reject any hidden localization
+      or dimension change.
+    target-negative: Assemble a self-contained characteristic-zero plane counterexample dossier with exact coefficients
+      and independently replayable identities.
+- id: completed-square-defect
+  consumer: POISSON_CANDIDATE_ADMISSION
+  inputs:
+  - ASTRA_POISSON_PIVOT_PROPOSAL_20260926
+  - POISSON_BOTTOM_NONRESONANT_NO_MATE
+  - POISSON_BOUNDARY_LINEAR_NO_MATE
+  target: Retired at the proposed family scope by independently reviewed bottom and boundary exclusions; preserve
+    author calculations without treating them as a new admission.
+  falsifier: The family has an unavoidable native critical point or a formal approximate-root obstruction; no critical-free
+    or native mate claim is presumed.
+  jobs:
+    critical-strata:
+      task: For the exact section 4A completed-square family, eliminate both critical equations saturated by q and
+        retain every parameter and leading-coefficient stratum; prove emptiness or exhibit an exact critical-free
+        parameter.
+      state: retired
+      result: research/jobs/POISSON/completed-square-defect/critical-strata/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    root-residues:
+      task: For arbitrary odd leading mate weight in the section 4A family, derive the first noncancellable principal
+        parts of the formal square root at w=v, retaining the independent C(w) row.
+      state: retired
+      result: research/jobs/POISSON/completed-square-defect/root-residues/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    bottom-coupling:
+      task: Couple the exact negative Laurent recurrence of section 4A to native divisibility at both roots of T=w(w-1),
+        preserving C(w), and test a uniform termination obstruction.
+      state: retired
+      result: research/jobs/POISSON/completed-square-defect/bottom-coupling/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    fiber-differential:
+      task: On the normalized generic fiber of the exact section 4A family, compute the time differential and its
+        residues or rational exactness obstruction; residue-free does not mean exact.
+      state: retired
+      result: research/jobs/POISSON/completed-square-defect/fiber-differential/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    orbit-control:
+      task: Determine by exact forward and inverse recorded shears whether the section 4A zero-row defect is absorbed
+        into an already-excluded native class; retain every Laurent row.
+      state: retired
+      result: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    support-bound:
+      task: Prove or falsify a uniform mate-support bound after subtracting F powers for the section 4A odd residue
+        class; give a surviving formal chain if the proposed bound fails.
+      state: retired
+      result: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    square-resonance-review:
+      task: Independently audit sections 1 and 2 of the frozen Astra Poisson proposal, especially formal q-zero
+        coefficient extraction and all exceptional parameter strata, without treating author claims as accepted.
+      state: retired
+      result: research/jobs/POISSON/completed-square-defect/square-resonance-review/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+
+- id: cubic-residue-defects
+  consumer: POISSON_CANDIDATE_ADMISSION
+  inputs:
+  - ASTRA_POISSON_PIVOT_PROPOSAL_20260926
+  - POISSON_BOTTOM_NONRESONANT_NO_MATE
+  - POISSON_BOUNDARY_LINEAR_NO_MATE
+  target: Retired at the proposed family scope by independently reviewed bottom and boundary exclusions; preserve
+    author calculations without treating them as a new admission.
+  falsifier: Both residue classes collapse, the critical-free locus is empty, or the profile is a previously excluded
+    polynomial in one positive generator.
+  jobs:
+    critical-elimination:
+      task: Derive and saturate both critical equations of section 4B across all boundary-regular parameter strata,
+        retaining degree drops and exceptional roots in elimination.
+      state: retired
+      result: research/jobs/POISSON/cubic-residue-defects/critical-elimination/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    residue-module:
+      task: Construct simultaneous normal forms for the section 4B mate classes one and two modulo three under subtraction
+        of C[F], and find the exact obstruction module at w=v.
+      state: retired
+      result: research/jobs/POISSON/cubic-residue-defects/residue-module/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    bottom-source-coupling:
+      task: Couple both cubic residue classes from section 4B to divisibility by T to the ceiling of minus j over
+        two for every negative Laurent coefficient and test finite termination.
+      state: retired
+      result: research/jobs/POISSON/cubic-residue-defects/bottom-source-coupling/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    depressed-form:
+      task: Complete the formal cube in section 4B, compute both defect polynomials, and prove or refute that mate
+        existence forces the excluded one-generator form without assuming the rational shift is a native automorphism.
+      state: retired
+      result: research/jobs/POISSON/cubic-residue-defects/depressed-form/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    fiber-infinity:
+      task: Normalize the generic section 4B fiber at all infinity branches and compute residues of its time differential
+        with ramification index three and exceptional parameter loci.
+      state: retired
+      result: research/jobs/POISSON/cubic-residue-defects/fiber-infinity/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    orbit-membership:
+      task: Test exact native membership and recorded shear equivalence of the section 4B family against reviewed
+        exclusions, exhibiting complete forward and inverse maps for any claimed equivalence.
+      state: retired
+      result: research/jobs/POISSON/cubic-residue-defects/orbit-membership/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.
+    semigroup-termination:
+      task: Seek a uniform recurrence or valuation-semigroup obstruction coupling top weight three and bottom weight
+        minus two in section 4B; explicitly distinguish a nonterminating formal chain from a native mate.
+      state: retired
+      result: research/jobs/POISSON/cubic-residue-defects/semigroup-termination/astra-ultra-wave-20260926/result.md
+      review: research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md
+      next_test: This proposal family is uniformly excluded. The cited review certifies that exclusion only; additional
+        author lemmas need their own fresh review. Do not repeat top-row or finite-prefix searches with this fixed
+        bottom and affine-linear boundary.

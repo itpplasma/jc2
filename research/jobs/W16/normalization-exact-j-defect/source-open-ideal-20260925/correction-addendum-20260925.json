@@ -1,0 +1,94 @@
+{
+  "task": "W16/normalization-exact-j-defect/source-open-denominator-ideal",
+  "correction_scope": "Replace only the decisive-consumer sentence to narrow the claimed consumer; all other result text is preserved.",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "head_verified": true,
+  "original_freeze_path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/freeze.json",
+  "original_freeze_sha256": "825a252fb8dbc9b628d259bc8ea1b116b9c364e198dbe0a3ba2b877992f4abfe",
+  "original_result_sha256": "70418ff4ccb9a8ba268c69126d488d4eafdfe79bd43ea061dfa0f721b8238a24",
+  "corrected_result_sha256": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+  "original_candidate_patch_sha256": "c495c3b449893f2fd9f05f19b6d1e40458302fef4a629fcb1c6177e14730c410",
+  "corrected_candidate_patch_sha256": "2228d4599bae1a33572190e8d8837db424112a12e202837eb1eb0fee66ce7ac1",
+  "candidate_patch_method": "SHA-256 of `git diff --binary --no-index /dev/null <result.md>` output, matching the original freeze method.",
+  "frozen_input_manifest": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md",
+      "sha256": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md",
+      "sha256": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/finite-normalizer-map/result.md",
+      "sha256": "f8c6a99e7223754efa00296eb1fcf98b3ebc10c1fe538cdd6df2f5b3a0e3e955",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/finite-normalizer-map/freeze.json",
+      "sha256": "da0832ef39238dbaaf51e691f800ba3d19cc520613226f9058405e5ad76d7863",
+      "status": "uncommitted input"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/result.md",
+      "sha256": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/singular-points/result.md",
+      "sha256": "5f440de433ab8b62252c697b61effa3158e87a3af009a192c99bd4178c0c1830",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md",
+      "sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md",
+      "sha256": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md",
+      "sha256": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+      "status": "committed at HEAD"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md",
+      "sha256": "efbb551e0ec17e6893bebb5e83238cc48dfeb348c0df36f5de4ed93068d8555a",
+      "status": "committed at HEAD"
+    }
+  ],
+  "workspace_tracked_patch_sha256_at_correction": "50a425b248a63ce8fbce802c8fdfedf621e6be3d82ecd0f971aeead56534d5d1",
+  "workspace_index_patch_sha256_at_correction": "4ae5780c2e8bdb670789bb4fac0a58d28e43ccce5310c44096076987ffee778e",
+  "authoritative_state_changes": false,
+  "graph_queue_plan_edits_by_reviewer": false
+}

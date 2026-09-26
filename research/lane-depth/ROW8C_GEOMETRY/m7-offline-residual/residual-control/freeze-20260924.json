@@ -1,0 +1,29 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-offline-residual/residual-control",
+  "date": "2026-09-24",
+  "disposition": "EQUATION_LEVEL_FAMILY; SOURCE_GAP_REMAINS",
+  "base_commit_expected": "69ce424fd15f57d70d0a0bcc4891309ba116a653",
+  "base_commit_used": "1ff40d382b9ffa295d94fac0f0531bd9b5b7d024",
+  "expected_base_is_ancestor": true,
+  "head_at_freeze": "1ff40d382b9ffa295d94fac0f0531bd9b5b7d024",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/continuation-20260924.md",
+    "sha256": "755e85a81f0b4bafc73d6184560c4838a89bdcf24960f4f5a794ee2ea3df18c9"
+  },
+  "preserved_prior_result": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/residual-control/result.md",
+    "sha256": "fe4fe7c1831102198c70885b96b5d71dfb302fde51e697207837dbc15fceb9fe"
+  },
+  "inputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/source-packet.md": "cf4f6e0104ea4e7b03a7bf4ccb4777fa58c602f5f8cbd9834d7073b96f6ca30d",
+    "research/coord-20260924/queue/contact/m7-full-residual-bound/result.md": "5241801143dbcb5e8eb4e9851b3a35f353a006c1a4e12a43f63866683d9c83c4",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md": "5d648242ed8a42b962a16d17c450d4aa92dc6752b687106a263dfa4a0ee08032"
+  },
+  "claim": "For every k>=1, the fixed m=7 equation-level target normalization with a finite degree-k cover has off-line zero-divisor degree 4k for each individual cubic restriction.",
+  "method": "Exact substitutions and divisor factorization over Q(sqrt(17)); no finite experiment used.",
+  "scope": "Common-frame target equations, (2,3) Chau degree and leading ratio, birational target normalization, and finite q_B covers only.",
+  "source_boundary": "No Keller pair, actual finite normalizer, actual B, marked-prime incidence, T_iB ledger assignment, or signed a_B data is constructed.",
+  "independent_review": null,
+  "next_step": "Fresh independent Luna audit of the frozen family; then seek a same-source incidence/degree estimate controlling every actual T_iB term and every sign of a_B."
+}

@@ -1,0 +1,37 @@
+{
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "source_manifest": "sources/source-manifest.json",
+  "source_manifest_sha256": "b07daa232122c5d0d389f848149f13372ba6628b8bb4096dc87478ee9cc5ed21",
+  "raw_root": "raw/worktree",
+  "sources": [
+    {
+      "source_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/unsaturated_radical_quotient.sing",
+      "raw_manifest_path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/unsaturated_radical_quotient.sing",
+      "frozen_copy": "sources/unsaturated_radical_quotient.sing",
+      "bytes": 96227,
+      "sha256": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6"
+    },
+    {
+      "source_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/radical_quotient.json",
+      "raw_manifest_path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/radical_quotient.json",
+      "frozen_copy": "sources/radical_quotient.json",
+      "bytes": 45039,
+      "sha256": "a939baeac3e911666a04af3b62f590aacee5ee543a26eec7b8aa22805c474d5b"
+    },
+    {
+      "source_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/inputs/modular-certificate-20260925/unit_elimination.json",
+      "raw_manifest_path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/inputs/modular-certificate-20260925/unit_elimination.json",
+      "frozen_copy": "sources/inputs/modular-certificate-20260925/unit_elimination.json",
+      "bytes": 6085,
+      "sha256": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892"
+    },
+    {
+      "source_path": "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md",
+      "raw_manifest_path": "raw/worktree/research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md",
+      "frozen_copy": "sources/result.md",
+      "bytes": 3529,
+      "sha256": "1c262387af268d7fff39943e2a4721427dd03c16646827cae32717117b39d0c1"
+    }
+  ],
+  "prior_parent_manifest_sha256": "4bb1c9a6dcd3672312690081a284ef2200a820904cce0dd705ff6802cd29ee2b"
+}

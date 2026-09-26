@@ -1,0 +1,275 @@
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/strategy.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/strategy.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/strategy.md
+@@ -0,0 +1,210 @@
++23 September 2026. Astra Max strategy and unreviewed calculations for the
++controller. No result below is independently reviewed or promoted unless
++an existing scoped review is explicitly linked. The exact base and source
++hashes are in `sources.json`.
++
++**Use exact CAS to test a global polar-curve support bound, after recording
++the repair freedom in GI4–GI7.** A larger finite residue search is unlikely
++to exclude this carrier: three previously unrestricted polynomial
++coefficients can cancel its three new residues. The proposed global test
++instead treats one entire unbounded family of original polynomial tails
++and has a precise geometric falsifier. Its success would bound that
++family, not establish unrestricted row8c admission.
++
++The [GI2 review](../../row8c-second-leading-integral-low/review-luna/review.md)
++now passes both the all-inverse-coefficient primitive necessity and the
++second-layer equation. The
++[original lower-edge filter](../../common-chart-lower-power-pole-low/review-luna/review.md)
++also passes; its original-edge producer remains open. The
++[frozen GI3 author packet](../../row8c-third-leading-integral-max/proof.md) gives
++
++`v3=j/(6B)-h^2/(24B^3)`,
++`GI3: 4j'(0)=[B^3]h^2`.
++
++The corrected `h=-(B+3)/2`, `j=1` passes. No separate GI3 scoped review
++is imported here. The [R6 small-G composition](../../r6-414-glemma-source-low/review-luna/review.md)
++has now passed fresh Luna and was pushed at `a6901027`: actual `(4,14),I=1`
++with `gcd(e,17-j)<=2`, including `(j,e)=(17,2)`, is closed. Its higher-G
++residual is separate from row8c.
++
++The following general GI4–GI7 residue-ideal diagnosis is an unreviewed
++derivation for independent reconstruction. The author's separate
++[exact oracle log](../../row8c-third-leading-integral-max/oracle-results.txt)
++now confirms the concrete triangular repair below. That is AUTHOR-PROOF
++and EXACT-COMPUTATION-SCOPED evidence, pending fresh review; I did not
++duplicate the CAS run.
++
++Use the SAME original ring `C[x,y]`, with
++
++`t=xy`, `B=x^3y^2`, `x=B/t^2`, `y=t^3/B`,
++`E: B=1+ts`, `M: s=tw`.
++
++For clarity use `z` for the cubic normalization parameter, `z^3=B-1`,
++and reserve `w` for the coordinate on M. The
++[reviewed original-support and E/M conditions](../../row8c-multichart-support-low/review-luna/review.md)
++give the six negative t-layers
++
++```text
++P=t^-6 a+t^-5 b+t^-4 c+t^-3 d+t^-2 e+t^-1 f+a0(B)+positive t layers,
++a=B^6(B-1)^4,        b=B^3(B-1)^3 h,
++c=B^2(B-1)^2 j,      d=B^2(B-1)^2 k,
++e=B(B-1) l,          f=B(B-1) m,
++h=-(B+3)/2,          j=1,
++k,l,m,a0 in C[B].
++```
++
++Lagrange inversion provides a finite specification, not an assumed support
++cutoff:
++
++`v_n=(1/n)[T^(n-1)](a+bT+cT^2+dT^3+eT^4+fT^5+a0T^6+...)^(n/6)`.
++
++Put `omega_n=v_n dB/B`. On `C(z)`, the deck transformation acts on this
++differential by the character `zeta^(2n)`. For `n=4,5,7`, this is
++nontrivial, so residues at the fixed places `z=0,infinity` vanish.
++The only other possible finite poles are the three points over B=0;
++their residues are scalar multiples of one another. Each n therefore
++gives one scalar equation R_n. GI6 is automatic, because `v6=f/6` and
++`omega6=(B-1)m dB/6` is polynomial.
++
++With a nonzero cubic-root factor divided out, the remaining equations have
++the triangular form
++
++```text
++R4 = k(0)/6 + an expression in the fixed h,j,
++R5 = l(0)/6 + an expression in h,j and k mod B^3,
++R7 = h(0)m'(0)/36
++     + an expression in h,j,k mod B^7,l mod B^5,m(0).
++```
++
++Thus the exact residue ideal is `(R4,R5,R7)` in the fourteen coefficients
++of `k mod B^7`, `l mod B^5`, `m mod B^2`. These separate jet bounds are
++forced by the maximal B=0 pole orders: the terms `b^3 d`, `b^2 e`, `bf`
++in v7 respectively require jets through orders 6, 4, 1. Their top
++coefficients are nonzero since h(0) is nonzero. The a0 contribution to
++omega7 is `a0(B) z^2 dB/6`, a polynomial differential in z; every positive
++t-layer enters later. No degree of a0 or of either output has been bounded.
++
++Since h(0)=-3/2, the coefficient of m'(0) is -1/24. First choose k(0),
++then l(0), then m'(0). In particular the choices
++
++`k=k0`, `l=l0(1-B)`, `m=m1 B`, `a0=0`
++
++can solve all three equations. They preserve `P|M=w^2` and the E leading
++quartic `s^2(s-1)^2`. The author's exact solution is
++`K=29/729`, `L=15883/839808`, `mu=-69853933/2754990144` for
++`k=K`, `l=L(1-B)`, `m=mu B`. Independent review should reconstruct
++the higher coefficients by recursive sixth-root reversion and direct
++rational z-line residues. A contradiction found only after setting k,l,m
++to zero would exclude that ansatz alone.
++
++**One next global test: the complete polar boundary for A+H(y).**
++
++Use the following literal original polynomial, with the exact constants
++above and `B=x^3y^2`:
++
++```text
++A = x^12 y^6 (B-1)^4 - x^4 y (B-1)^3(B+3)/2 + x^2(B-1)^2
++    + K x^3 y(B-1)^2 - L x(B-1)^2 + mu x^5 y^3(B-1) - y.
++```
++
++The final `-y` retains the old positive layer. Consider EVERY
++`H in y^2 C[y]`, without a degree bound, and `P_H=A(x,y)+H(y)` on the
++original plane. These tails leave the negative
++D0 layers and marked E/M leading data unchanged. Their degree is not
++controlled by the local charts. A Keller mate, of any degree, nevertheless
++requires P_H to have no affine critical point.
++
++The polar equation `P_H,x=A_x=0` is fixed throughout this infinite family.
++Take one irreducible component C on which y is nonconstant, normalize its
++entire affine curve, and let `Cbar` be the smooth projective completion. Put
++`g=A_y|C`, assumed nonzero. The proposed sufficient source-bound theorem is:
++
++> If g has a pole at every boundary place where y is finite, set
++> `M0=max(0,max_{p:ord_p(y)<0} (-ord_p(g))/(-ord_p(y)))`.
++> Then existence of any polynomial Keller mate for P_H forces
++> `deg H <= floor(M0)+1`.
++
++The proof obligation is short and global. If `n=deg H'>M0`, at each
++y-pole H'(y) dominates g strictly. At every other boundary place g has
++a pole by hypothesis. Therefore `g+H'(y)` has a pole at every boundary
++place and cannot have a zero there. Its nonzero principal divisor on the
++complete curve must have an affine zero. Its image satisfies
++`P_H,x=P_H,y=0`, contradicting any constant nonzero Jacobian. Affine
++singularities cause no loss: a zero on the normalization maps to an actual
++affine point. A polar component on which y is constant should be handled
++directly before this test; it is not silently discarded.
++
++This is a conditional complete-boundary bound, not an observed bound for
++A. Its dimension-two step is that these two partial derivatives exhaust
++the gradient; the same polar equation in three variables leaves another
++partial derivative uncontrolled. It uses every place of one global polar curve, beyond any fixed E/M
++jet. It also supplies an exact stopping rule for a later coefficient
++calculation: only after the boundary hypothesis passes may one restrict
++H to degree at most `floor(M0)+1`. That bound would cover all H and all
++mate degrees in the specified family.
++
++**First checkpoint and cheapest falsifier:** factor A_x and compute y and
++g orders at every infinity place of each candidate component. One place
++with y finite and g regular falsifies the required hypothesis on that
++component. Report its exact place and orders; do not infer a bound from
++only the D0/E/M places. If every component has such a place, stop this
++support-bound attempt. A zero of `g+H'` at that omitted place can absorb
++the divisor degree used by the argument.
++
++One hand check makes the first checkpoint concrete. On the marked M chart,
++`A=w^2+t(-2w^3+K w^2+mu w)+O(t^2)`. The polar equation there is
++`t^3 A_t+(B+2)A_w=0`, so its branch through w=0 has
++`w=-mu t/2+O(t^2)`. On this branch
++`A_y=B^2 A_t/(t^2(B+2))=-mu^2/(6t)+O(1)` has a pole. Thus this
++obvious marked end does not refute the hypothesis. This unreviewed local
++check leaves the complete place census to the assigned tail-bound worker.
++
++**Independent oracle:** compare a projective normalization and divisor
++calculation with Newton–Puiseux expansions of the literal A_x factor at
++each finite-y and infinite-y end, substituting directly into A_y. Preserve
++exact algebraic coefficients and multiplicities. The calibration
++`A=x+x^2 y` has polar curve `1+2xy=0`, with `g=x^2`; it forces every
++nonlinear H(y) to create a critical point, which can also be verified by
++the elementary one-variable critical equations. A resultant alone must
++not merge distinct places or omit a branch going to infinity above a
++finite y-value. This task does not ask the GI3 author to repeat its CAS.
++
++The closest hostile controls are the reviewed arbitrary positive-tail
++family and Briancon's critical-point-free single polynomial. The former
++proves that local support does not bound degree; this test adds a complete
++global polar divisor. The latter prevents turning a P-only critical-point
++argument into a universal Keller theorem without checking the stated
++boundary hypothesis. Mixed x-dependent positive tails alter A_x and are
++outside the proposed bound. Extending it to those tails or showing that
++an actual source reduces to this family is a further admission producer.
++
++Exact CAS and historical methods can therefore help in a concrete way:
++they can compute and verify this missing global boundary hypothesis.
++[Orevkov's Sections 4.1–4.2](https://www.math.univ-toulouse.fr/~orevkov/jci-e.pdf)
++likewise obtain support bounds from complete resolved-fibre data before
++coefficient elimination. His bounded-polygon Lemma 4.2 does not bound the
++present local carrier. Numerics can identify likely branches or critical
++points, but the negative certificate or bound requires exact replay.
++The [reviewed literature audit](../../../autonomous-20260922/closed-image-literature-low/audit.md)
++also explains why an entire-function primitive or formal completion cannot
++be substituted for polynomial mate termination.
++
++Covering remains the more established source-exclusion programme after
++the R6 and local-generation results. Row8c remains a serious parallel
++route with two separate open producers: arbitrary original chart admission
++and complete consumption of admitted charts. The reviewed common-chart
++`d>=24` and same-morphism NQ `h_N>=80` remain exact scoped bounds. The
++GI4–GI7 repair diagnosis lowers the priority of successive residue checks;
++it does not refute a full global Jacobian attack. The proposed global test
++can settle one unbounded tail direction with a clear success/failure
++certificate. It gives no basis yet to forecast unrestricted row8c closure.
++
++The [current coverage refresh](../../../final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md)
++adds no reviewed universal producer. Its bn1 multi-root calculation leaves
++growing coefficient freedom, consistent with the GI repair above. The
++proposed d=24 list has seven chart chains, all still OPEN; their missing
++original-frame edge transfers cannot be replaced by a G44-shaped ansatz.
++The A1-fibre/AMS route now has an explicit wrong-pole control, so a repaired
++entrance must use the global Jacobian away from that fibre. The
++[campaign matrix](campaign-checkpoints.md) assigns these remaining bridges
++without reopening the already excluded scopes.
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/campaign-checkpoints.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/campaign-checkpoints.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/campaign-checkpoints.md
+@@ -0,0 +1,55 @@
++23 September 2026. Astra Max allocation proposal for the controller's
++authorized Luna Max campaign. These are assignments and escalation tests,
++not evidence promotions. Read together with [the global row8c test](strategy.md)
++and the [latest reviewed arrival corrections](../after-g44-admission/arrival-note.md).
++The [coverage refresh 22](../../../final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md)
++supplies the current residual list; its bn1 results retain their stated
++author, computation or review scopes.
++Late controller report: a Luna author excludes the three e=3 cells
++`j=5,11,17` using the actual S3 cap and companion degree/parity. Its packet
++is being frozen and fresh review is pending; no theorem from it is imported
++here. The reviewed residual count below remains twenty.
++
++Prioritize work that turns a reviewed source producer into a contradiction
++on its actual carrier. The common principle is to retain the same original
++plane: in covering problems this means the original S3, complete companion
++star and every retained torus; in row8c it means the full polynomial
++Jacobian and every relevant source boundary place. Numerical records,
++local formal mates and independently convenient coordinate frames each
++omit part of that information.
++
++The priority bands below compare proof opportunities, not probabilities.
++Finish a surviving derivation before reallocating its author. Sol can
++remove a concrete implementation or oracle obstacle; Astra can reconstruct
++a failed geometric adapter or devise a replacement implication. A new
++theorem still needs a fresh independent Luna review after freezing.
++
++| Priority / campaign | First unsupported bridge | Decisive deliverable and nearest control | Useful escalation |
++|---|---|---|---|
++| 1 / R6 `(4,14),G>=3` | The surviving signed-cap records have not been excluded using the whole actual covering and filling. The source bridge and G<=2 cases are finished. | Finish independent review of the reported e=3 proof. If it passes, move to e=4, especially `(j,e)=(13,4),(17,4),(21,4)`, preserving the B=0 and negative-B cases. Reconcile the chosen cell with all actual companion equations, then give a complete marked-cover contradiction or an explicit filling surviving them. The earlier six-record list used additional filters and is not the reviewed twenty-cell residual census. | Sol: independent finite cover or homology calculation on the exact signed data. Astra: a new whole-source inequality when the existing arithmetic genuinely survives; do not transplant the false 5/3 bound. |
++| 1 / R7 residual Delta | A remaining stratum needs actual local meridians generating enough of the global action. The two reviewed MT∩N1/MT∩N2 points are closed. | At one remaining artefact or exceptional stratum, certify the local subgroup and connectors, then apply LG/OB/Euler. A nontrivial subgroup index or a marked surviving action is the useful falsifier. Preserve inactive components at their purity scope. | Sol: a different projection and certified words. Astra: a source argument beyond local generation if the group map is demonstrably insufficient. Never extrapolate sampled Z² across a degeneration. |
++| 1 / Row8c tail bound | Local D0/E/M support does not bound the original polynomial degree. | Run the complete polar-boundary test for the fixed repaired A and all H(y). Return either the exact pole-ratio bound or a finite-y infinity place where A_y is regular. Both outcomes decide the proposed global mechanism without a degree scan. Mixed x-dependent tails remain outside scope. | Sol: exact normalization and an independent Puiseux oracle. Astra: repair the failed boundary implication using actual marked-source data, or stop that implication with the explicit place. |
++| 2 / R4 f2, high r | The two-polar argument stops after r3; the full source at r4 has different generic-fibre types. | At r4, treat the actual alternatives `2g+k=3`, or the complete f2 cap and its other source pieces. Require a whole-source contradiction. The reviewed local eleven-sheet action is not such a source; the reviewed f2 peripheral lattice alone is not a full filling. | Sol: all marked actions for the specified support. Astra: the first global genus/pole or complete-cap adapter that fails; retain singular partner contacts. |
++| 2 / R7 SA9 | The remaining `(6a,6a)/(6a,6b)` data need all-n link information and actual placement on missing curves. | Derive the 6a link formula, then combine it with the componentwise lattice and full Hurwitz/Euler constraints. SA8 and `(6b,6b)` are closed. Do not generalize the zero-discriminant smooth mu6 carrier into this case. | Sol: Fox/Smith calculation independent of a plumbing calculation. Astra: the placement or global-action implication if local groups survive. |
++| 2 / R6a id7 | The old generic anchor c=1 lies on another degeneration; its pass is only one orbit. | Give the complete exceptional set, a true generic anchor, and constancy of the actual embedded-curve complement on each admitted stratum. Then consume F1 on that curve. c=-12 is already closed. | Sol: independent resultant/projection computation. Astra: the stratified constancy proof if finite and infinite singularities change. A pointwise Z computation is not the deliverable. |
++| 2 / R6c class | Sound orbit representatives do not yet give certified complement groups with the required markings. | Freeze one exact embedding, polynomial curve, projection and peripheral words; prove the actual-source consumer, then the marked Galois transfer. A floating braid or unmarked finite quotient is insufficient. | Sol: independent braid/oracle route. Astra: only the failed geometric transfer, not another numerical sweep. |
++| 2 / Row8c nodal residual | An unramified normalization need not be complete over the target line. | Compute all omitted places using the actual polynomial source and E1/M data, and prove the missing-place restriction needed by the consumer. The reviewed C*×A1 example realizes the nodal curve/Euler data and must be defeated at a named original-source step. | Sol: exact function-field/place computation. Astra: the complete-source implication if curve data still allow the control. |
++| 2 / Row8c admitted d=24 | The proposed C42/C45/C48a–e list does not supply the upper-edge transfer used in G44. C42 and C48 have longer lower chains; C45 has a different E1 top form. | For C45, reconstruct the original auxiliary and the precise Corollary 7.4 interval. Test whether its sixth-power propagation actually reaches and constrains the squared linear factor in the proposed top form. A shorter interval or permitted nonmonomial top face stops this transfer; no d>=26 conclusion follows. | Sol: independent original-support and auxiliary calculation. Astra: the first failed source theorem or interval adapter, not a larger G44-shaped ansatz. |
++| 3 / R7 E0 | Numerical canonical/degree data have not produced the needed full marked action or source filling at `(3,9,3)`. | Supply that actual producer first, with every adjacent piece and same-morphism map. A further inequality conditional on the missing producer adds no coverage. | Astra after one concrete producer failure; Sol only for a well-defined graph/group calculation. |
++| Scope check / G44 original-support ansatz | The actual G44 cell is already reviewed closed; a new ansatz may omit permitted original coefficients or change the source. | Check the ansatz's exact equivalence to original support against the reviewed E1 return. A useful extension must produce an original edge at other admitted degrees or an actual row8c entrance. Stop if it only re-excludes a restricted G44 completion. | Sol for support-map verification; Astra for a genuinely new original-edge producer. Preserve the bracket-x face control and the closed G44 theorem simultaneously. |
++
++Require each campaign to return its exact implication, original carrier,
++the first failed bridge or complete proof, and one decisive oracle/control.
++An exact surviving model should retire only the weakened implication it
++realizes. An unproved idea is not refuted. Do not create a new authoritative
++conditional node merely because a calculation succeeded downstream of an
++unchanged missing source producer.
++
++The reviewed R6 source bridge, LG, R4 directional theorem and GI2 show the
++productive pattern: global original-source information removes a control
++that local numbers could not remove. That supports the covering priority.
++The row8c global polar test is worthwhile because its hypothesis is
++falsifiable on one fixed algebraic curve and its conclusion bounds an
++entire tail family. Universal row8c admission, mixed tails and later
++nonmonomial stages remain open until their own actual-source producers
++are supplied.

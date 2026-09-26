@@ -1,0 +1,81 @@
+{
+  "package": "W16 strict-delayed common-root network",
+  "status": "AUTHOR-CANDIDATE",
+  "review_status": "UNREVIEWED",
+  "proof_certificate": false,
+  "task_start_head": "13e9475e0559624a7f0b8c7684cb8c14caa5e6a9",
+  "frozen_base_commit": "13e9475e0559624a7f0b8c7684cb8c14caa5e6a9",
+  "input_revision_note": "Tracked inputs are pinned to task-start HEAD; untracked review material is pinned by its exact content hash. A concurrent staged proof-graph edit appeared after task start and was not used or touched.",
+  "inputs": [
+    {
+      "path": "docs/queue/w16.yaml",
+      "revision": "HEAD at task start",
+      "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "HEAD at task start",
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "HEAD at task start",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/agent/repo-safety.md",
+      "revision": "HEAD at task start",
+      "sha256": "e902832fd67aa4f8fde702481733b41c7c5fa44db00e51642a01f593a2908b2b"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "revision": "task-start working tree",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/freeze.json",
+      "revision": "task-start working tree",
+      "sha256": "2db7aee872678d2a2ea3be0d63662c9cbdc9b02dd94dfdd644c28ae0ea886773"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna/review.md",
+      "revision": "task-start working tree",
+      "sha256": "8182f996bec60b2228fac73cb79ae5e6c85b409e1dcb8cbf8025a5db5c67330d"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md",
+      "revision": "task-start working tree",
+      "sha256": "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "revision": "task-start working tree",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md",
+      "revision": "task-start working tree",
+      "sha256": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/freeze.json",
+      "revision": "task-start working tree",
+      "sha256": "51bf22899ed32fe105dc05eda682750f24aeefb2927204dc6517f9cbd413fdb3"
+    }
+  ],
+  "output": {
+    "path": "research/lane-depth/W16/strict-delayed/common-root-network/result.md",
+    "sha256": "7686e2fc4951b9e53ed21b62fb56acb6afd0df985af36b08df6022c967754fb0",
+    "worktree_patch_path": "research/lane-depth/W16/strict-delayed/common-root-network/candidate.patch",
+    "worktree_patch_sha256": "001f18056c0f5333a69b79f9ac67c449c40e40b8e08a4797ebb65dcdc17d67a7"
+  },
+  "exact_result": "For every coefficient ell, the exact strict Jacobian identity yields a rational log-ratio recurrence with forcing from the same lower A,B,G coefficients. Rational solvability is equivalent to exactness of a differential on the associated cyclic Kummer curve; all residues above every common root and infinity must vanish, and in positive genus residue vanishing alone is insufficient. The first forced-order source term is a nonzero scalar multiple of the shared radical V^(-1/rho), which lower convolution terms may cancel.",
+  "first_gap": "No argument shows that every full coefficient array satisfying the power identity and all literal I-membership rows has a nonzero residue or non-exact Kummer differential; no full array is constructed.",
+  "nonclaims": [
+    "No strict-residual exclusion or full P,Q pair.",
+    "No independent local-root constants are promoted to a global solution.",
+    "No actual chart admission, q>1 transfer, literal C[P,Q]-integrality, or unrestricted JC2 conclusion.",
+    "No shared authority edit, commit, push, or reviewer claim."
+  ],
+  "computation": "Exact symbolic derivation only; no numerical search or external model run."
+}

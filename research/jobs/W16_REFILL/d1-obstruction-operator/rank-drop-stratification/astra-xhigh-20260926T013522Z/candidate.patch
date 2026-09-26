@@ -1,0 +1,345 @@
+diff --git a/research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/astra-xhigh-20260926T013522Z/result.md b/research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/astra-xhigh-20260926T013522Z/result.md
+new file mode 100644
+index 00000000..03872b1f
+--- /dev/null
++++ b/research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/astra-xhigh-20260926T013522Z/result.md
+@@ -0,0 +1,193 @@
++# Uniform second-layer normal form and exact rank strata
++
++26 September 2026. **AUTHOR-LEVEL; independent review required.**
++Mode/result: genuine narrowing of W16_INTEGRALITY, not a profile exclusion.
++Base: `8d79d4c75b1371c08145689836c485408e20c8ab`.
++
++The reviewed two-cubic arbitrary-A1 primitive dominates another rank study on
++that profile. The new delta is its extension to **every delta-one leading
++profile**, an exact simultaneous R2/J2 polynomial-solvability test, and the
++rank formula below. In particular A1=0 and first-row resonance values are
++forcing strata, not rank drops of this linear operator. All cancellations
++are retained, including the reviewed quintic-simple cancellation stratum.
++
++## Scope and normal form
++
++Work over C in the unchanged selected carrier
++`I=C[t,st,s^2*t,s^3*t+s]`, with the same finite P,Q,W arrays and every R/J/H
++row of the reviewed strict-membership system. Keep kappa nonzero. This lemma
++characterizes only their necessary second layer; it never changes s or
++constructs a source pair. Put
++
++```
++p=dh, q=dk, L=hk-h-k, w=dL+2, D=d(h+k)-2>2,
++h,k>=2, gcd(h,k)=1,
++a=A0=alpha*r^h, b=B0=beta*r^k, g=G0=gamma*r^L*S,
++S^d=r^2, r,S monic, alpha*beta*gamma != 0,
++beta^h=lambda*alpha^k, tau=k/h, rho=w/p,
++x=A1, y=A2, j=G1, Z=j/g-rho*x/a.
++```
++
++Here the polynomial S and g are the actual J0 leading data; r=1 is allowed.
++All coefficient polynomials use the marked coordinate. Assume R1 and J1,
++so B1=tau*b*x/a is polynomial and the exact nonzero J1 forcing is retained.
++For **arbitrary polynomial y**, every rational solution of corrected J2 is
++
++```
++G2 = F(y)+C*r^L,                 C in C,
++F(y)=rho*(g/a)*y + (w-1)/p*(x*j/a)
++                    - w*(w+p-2)/(2*p^2)*(g*x^2/a^2).       (1)
++```
++
++Equivalently F/g is
++`rho*y/a + (w-1)/p*(x/a)*Z + rho*(rho-1)/2*(x/a)^2`.
++There is no assumed rational primitive, residue condition, or division by
++A1, Z, a resonance constant, or rho-1. Since r^L is polynomial, adding C
++cannot cancel a finite pole of F. Thus polynomial J2 solvability for fixed y
++is exactly `F(y) in C[s]`.
++
++**Proof.** Write u=a'/a. J0 gives g'/g=rho*u. R1/J1 and
++`q(h-1)=p+w-2` give the J2 forcing as
++`((p+w-2)/p)*(x/a)*E1`, where
++`E1=(w-1)*a'*j-p*a*j'+w*x'*g-(p-1)*x*g'`.
++Insert (1) in the raw z^2 coefficient of
++`A_s*(wG-zG_z)-(pA-zA_z)*G_s`: expansion gives exactly that forcing.
++Subtracting this particular solution leaves
++`(w-2)*a'*H-p*a*H'=0`, or `H'/H=L*r'/r` when H is nonzero.
++Thus `(H/r^L)'=0` and H=C*r^L, including H=0. This proves completeness.
++The executable independently extracts both coefficients before simplifying
++with g'/g=rho*u; its abstract identity leaves p,w,a,x,y,j arbitrary.
++
++## Polynomial invariant over the parameter ring
++
++Equation (1) is equivalently the single cleared relation
++
++```
++2*p^2*a^2*G2 - 2*p*w*a*g*A2 - 2*p*(w-1)*a*A1*G1
++ + w*(w+p-2)*g*A1^2 = 2*p^2*C*a^2*r^L.             (2)
++```
++
++This relation is polynomial in all profile and first-row parameters. Together
++with R1/J1 it is equivalent to J2 with the auxiliary scalar C, at every
++admissible complex specialization. It requires no generic maximal minor.
++Keep `alpha,beta,gamma,kappa` inverted (and any root differences defining a
++distinct-root stratum). A polynomial-ideal implementation may instead add
++`v*alpha*beta*gamma*kappa-1=0`, also including the defining nonzero root
++differences in that product. Do not divide by a root difference on its zero
++locus: if a collision remains admissible it is treated with its actual S and
++multiplicities. No scheme-theoretic elimination or reducedness claim is made.
++
++## Complete simultaneous R2/J2 polynomial gate
++
++R2 forces
++`B2=tau*(b/a)*y+tau*(tau-1)/2*(b*x^2/a^2)`.
++Define
++
++```
++TB=-tau*(tau-1)/2*b*x^2,
++TG=w*(w+p-2)/(2*p^2)*g*x^2-(w-1)/p*a*x*j,
++db=gcd(a,b), dg=gcd(a,g), Mb=a/db, Mg=a/dg.
++```
++
++Gcds/moduli are taken up to nonzero scalar. Existence of polynomial
++`A2,B2,G2` is equivalent to these three exact tests:
++
++1. `a*db divides TB` and `a*dg divides TG`.
++2. Form residues `yb mod Mb` and `yg mod Mg` by solving
++   `tau*(b/db)*yb = TB/(a*db) mod Mb` and
++   `rho*(g/dg)*yg = TG/(a*dg) mod Mg`.
++   Each multiplier is a unit modulo its modulus; modulus 1 imposes nothing.
++3. `yb-yg=0 mod gcd(Mb,Mg)`.
++
++If these pass, the generalized polynomial CRT gives one residue T modulo
++`M=lcm(Mb,Mg)` and **all** solutions are
++
++```
++A2=T+M*V,                           V in C[s],
++B2=B2(T)+tau*(b*M/a)*V,
++G2=F(T)+rho*(g*M/a)*V+C*r^L.                     (3)
++```
++
++All displayed coefficients of V are polynomial. Proof: clearing a^2 in the
++two formulas gives `tau*a*b*y=TB mod a^2` and
++`rho*a*g*y=TG mod a^2`. Solvability of each congruence is precisely its
++gcd divisibility test; division then gives test 2, and CRT gives test 3.
++This proves necessity, sufficiency, and completeness, without discarding any
++zero coefficient or possible cancellation in TG.
++
++At a root of r of multiplicity m put
++`e=h*m, f=k*m, v=(L+2/d)*m`, all integers. The two tests in step 1 are
++exactly `ord(TB)>=e+min(e,f)` and `ord(TG)>=e+min(e,v)`.
++These test the full sums; equality of orders never licenses deleting a term.
++The local exponent of M is `max(0,e-f,e-v)`. In this same-r carrier Mb and
++Mg are comparable because their exponents have the same ordering at every
++root. The CRT compatibility is still retained explicitly.
++
++More precisely, the map
++`C[s]/(a) -> (C[s]/(a^2))^2`,
++`y -> (tau*a*b*y, rho*a*g*y)`, has kernel `(M)/(a)` and rank
++
++```
++deg(M)=sum_roots max(0,e-f,e-v)
++      =deg(r)*max(0,h-k,h-L-2/d).                 (4)
++```
++
++Thus at fixed d,h,k and deg(r), its rank is independent of A1, G1, and all
++first-row resonance constants. A1=0 gives TB=TG=0 and T=0, with the same
++kernel. For a constant profile a,b,g are units and M=1. These include the
++potentially exceptional strata rather than inverting a chosen minor.
++
++## Membership at infinity is an exact affine remainder
++
++Assume the top two literal H rows of P,Q,W. Substitute (3), on the same
++arrays, into
++
++```
++KP=s^4*A2-(p-1)*s^2*A1+binom(p,2)*a, deg(KP)<=3p-2,
++KQ=s^4*B2-(q-1)*s^2*B1+binom(q,2)*b, deg(KQ)<=3q-2,
++KW=s^4*G2-(w-1)*s^2*G1+binom(w,2)*g, deg(KW)<=3w-2.
++```
++
++These are exactly H_(p-2), H_(q-2), H_(w-2), not separate informal degree
++caps. The W row is necessary for the actual W=Q^h-lambda*P^k; imposing it
++at this layer does not assert that high power equality. The first two P rows
++give deg(a)<=3p and deg(A1)<=3p-2, so the next one forces
++deg(A2)<=3p-4. Choose deg(T)<deg(M) (T=0 if M=1). It suffices and is
++necessary to take deg(V)<=3p-4-deg(M), with V=0 when this is negative;
++if deg(T)>3p-4 there is no solution. Testing the displayed three degree
++inequalities is therefore an exact finite affine linear system in V's
++coefficients. Its consistency is `rank(matrix)=rank(augmented matrix)`,
++with every rank stratum retained. C is invisible to these rows because
++`deg(s^4*r^L)<=3dL+4=3w-2`. No root regularity argument replaces infinity.
++
++## Controls, first gap, and next action
++
++The exact oracle checks the raw universal identity; square e=0,2,3 with
++arbitrary first resonance and the A1=0 case; the reviewed two-cubic bad jet
++and polynomial survivor; its A2=0 membership failure; and quintic-simple
++cancellation, including a mutation preserving R2 but breaking J2. The old
++incorrect J2 weights fail the square control. The abstract proof above, not
++these finite controls, supplies the uniform conclusion.
++
++**First unresolved implication:** polynomial solutions (3), even after the
++displayed membership rows, need not equal the same-array coefficient
++`G2=[z^(D+2)](B^h-lambda*A^k)`. All intervening/later R/J rows, all lower
++H rows, and both actual endpoints remain mandatory:
++`B_q^h-lambda*A_p^k=G_w`,
++`A_p'*G_(w-1)-A_(p-1)*G_w'=h*kappa*B_q^(h-1)`, and in ordinary-t
++coefficients `a_0'*b_1-a_1*b_0'=kappa`. This packet does not close them.
++
++**Surviving conditional suffix:** once a full same-pair array meets those
++equations, the reviewed reconstruction/selected-carrier conclusions apply
++unchanged. No chart admission, integrality, W16 closure, or JC2 proof follows.
++
++**Strongest next discriminator:** insert the actual shifted power coefficient
++for G2 in (2), and eliminate the single scalar C while retaining (3), all
++membership rows, and both endpoints. A nonzero obstruction in this saturated
++full-array ideal would be new; another rootwise J2 residue or A1-rank search
++cannot supply it. Transfer (1)-(4) to other W16 delta-one profiles before
++running new profile solvers. The existing reviewed two-cubic and quintic
++gates are required controls, not fresh exclusions.
++
++Reproduce: `timeout 120 python3 verify.py` from this directory.
++`freeze.json` records exact input/output hashes and the scoped patch digest.
+diff --git a/research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/astra-xhigh-20260926T013522Z/verify.py b/research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/astra-xhigh-20260926T013522Z/verify.py
+new file mode 100644
+index 00000000..1a4eef68
+--- /dev/null
++++ b/research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/astra-xhigh-20260926T013522Z/verify.py
+@@ -0,0 +1,140 @@
++#!/usr/bin/env python3
++"""Independent exact row extraction for the universal second-layer normal form.
++
++Run under timeout 120. Samples are hostile controls, not universal evidence.
++The symbolic identity and the result's PID proof supply the uniform claims.
++"""
++import sympy as S
++
++s, z = S.symbols("s z")
++
++
++def zero(f):
++    return S.cancel(f) == 0
++
++
++def polynomial(f):
++    return S.Poly(S.denom(S.cancel(f)), s).degree() == 0
++
++
++def primitive(a, g, x, g1, y, p, w):
++    return S.cancel(S.Rational(w, p)*g*y/a
++                    + S.Rational(w-1, p)*x*g1/a
++                    - S.Rational(w*(w+p-2), 2*p*p)*g*x*x/a**2)
++
++
++def abstract_identity():
++    p, w = S.symbols("p w", nonzero=True)
++    a, g, x, y, j = [S.Function(n)(s) for n in ("a", "g", "x", "y", "j")]
++    F = w/p*g*y/a + (w-1)/p*x*j/a-w*(w+p-2)/(2*p*p)*g*x*x/a**2
++    A, G = a+x*z+y*z*z, g+j*z+F*z*z
++    raw = S.diff(A, s)*(w*G-z*S.diff(G, z))-(p*A-z*S.diff(A, z))*S.diff(G, s)
++    e1, e2 = [S.expand(raw).coeff(z, i) for i in (1, 2)]
++    residual = e2-(p+w-2)/p*x/a*e1
++    assert zero(residual.subs(S.diff(g, s), w/p*g*S.diff(a, s)/a))
++    print("PASS symbolic raw-J coefficient identity, arbitrary p,w,A0,A1,A2,G1")
++
++
++def raw_rows(d, h, k, a, b, g, x, y, g1, kap, extra=0):
++    p, q, w = d*h, d*k, d*(h*k-h-k)+2
++    tau = S.Rational(k, h)
++    b1 = S.cancel(tau*b*x/a)
++    b2 = S.cancel(tau*b*y/a+tau*(tau-1)/2*b*x*x/a**2)
++    g2 = primitive(a, g, x, g1, y, p, w)+extra
++    A, B, G = a+x*z+y*z*z, b+b1*z+b2*z*z, g+g1*z+g2*z*z
++    # Taylor extraction from full expressions, not the proposed row formula.
++    r = B**h-A**k
++    j = S.diff(A, s)*(w*G-z*S.diff(G, z))-(p*A-z*S.diff(A, z))*S.diff(G, s)-h*kap*z*B**(h-1)
++    for i in range(3):
++        assert zero(S.diff(r, z, i).subs(z, 0))
++        assert zero(S.diff(j, z, i).subs(z, 0))
++    return b1, b2, S.cancel(g2)
++
++
++def residue(a, c, target, scalar):
++    common = S.gcd(a, c)
++    quotient = S.cancel(target/(a*common))
++    if not polynomial(quotient):
++        return None
++    modulus = S.Poly(S.cancel(a/common), s).monic().as_expr()
++    if S.degree(modulus, s) == 0:
++        return S.Integer(0), modulus
++    unit = S.cancel(scalar*c/common)
++    return S.rem(S.invert(unit, modulus, s)*quotient, modulus, s), modulus
++
++
++def gate(a, b, g, x, g1, p, w, h, k):
++    tau, rho = S.Rational(k, h), S.Rational(w, p)
++    rb = residue(a, b, -tau*(tau-1)/2*b*x*x, tau)
++    rg = residue(a, g, w*(w+p-2)/S.Integer(2*p*p)*g*x*x-(w-1)/S.Integer(p)*a*x*g1, rho)
++    if rb is None or rg is None:
++        return False
++    return zero(S.rem(rb[0]-rg[0], S.gcd(rb[1], rg[1]), s))
++
++
++def square_controls():
++    C = S.symbols("C")
++    for e in (0, 2, 3):
++        d, h, k, p, q, w = 3, 2, 3, 6, 9, 5
++        a, b, g = s**(e*p), s**(e*q), s**(e*w)
++        x = 0 if e == 0 else p*s**(e*p-2)
++        y = 0 if e == 0 else S.binomial(p, 2)*s**(e*p-4)
++        Z = -s/3+C if e == 0 else S.Rational(1, 3*(e-1))*s**(1-2*e)+C*s**(-e)
++        g1 = S.cancel(g*Z+S.Rational(w,p)*g*x/a)
++        b1, b2, g2 = raw_rows(d,h,k,a,b,g,x,y,g1,1,7*s**(e*d))
++        assert all(polynomial(f) for f in (b1,b2,g1,g2))
++        assert gate(a,b,g,x,g1,p,w,h,k)
++        for lead, first, second, degree in ((a,x,y,p),(b,b1,b2,q),(g,g1,g2,w)):
++            cap=s**4*second-(degree-1)*s**2*first+S.binomial(degree,2)*lead
++            assert S.degree(S.cancel(cap),s)<=3*degree-2
++        if e:
++            old_weight_error=2*S.diff(a,s)*g2-2*S.diff(y,s)*g
++            assert not zero(old_weight_error)
++    print("PASS square e=0,2,3; arbitrary resonance C, A1=0, homogeneous C2; old-weight mutation fails")
++
++
++def cubic_controls():
++    R = (s-2)**3*(s-5)**3
++    a,b,g=R**4,R**10,R**7
++    Z=-4*(s-S.Rational(7,2))/(9*(s-2)**2*(s-5)**2)
++    bad=8*S.div(a,s*s,s)[0]
++    badg1=S.cancel(g*Z+S.Rational(7,4)*R**3*bad)
++    assert not gate(a,b,g,bad,badg1,8,14,2,5)
++    x=8*(s-2)**2*(s-5)**2*s**18
++    g1=S.cancel(g*Z+S.Rational(7,4)*R**3*x)
++    assert gate(a,b,g,x,g1,8,14,2,5)
++    b1,b2,g2=raw_rows(4,2,5,a,b,g,x,0,g1,-4)
++    assert all(polynomial(f) for f in (b1,b2,g2))
++    cap=s**4*0-7*s*s*x+28*a
++    assert S.degree(cap,s)==24 and S.LC(S.Poly(cap,s))==-28
++    print("PASS reviewed cubic bad jet rejected; good J2 jet retained; A2=0 membership failure retained")
++
++
++def quintic_controls():
++    r=(s-2)**5*(s-5)
++    a,b,g=r**6,r**4,r**3
++    Z=(2*(s-2)+3)/(27*(s-2)**4)
++    # Small polynomial H suffices to test the local gate, not membership.
++    for H, accepted in ((S.Integer(1),False),(r,True)):
++        x=12*r**3*H
++        g1=S.cancel(6*H+g*Z)
++        assert gate(a,b,g,x,g1,12,6,3,2)==accepted
++    H=r
++    x=12*r**3*H
++    g1=S.cancel(6*H+g*Z)
++    K=12+r*5
++    y=24*H**2+r*r*K
++    b1,b2,g2=raw_rows(4,3,2,a,b,g,x,y,g1,-2)
++    assert all(polynomial(f) for f in (b1,b2,g2))
++    assert zero(g2-(S.Rational(5,2)+5*r*Z))
++    # Constant mutation preserves R2 but breaks the remaining congruence.
++    assert not polynomial(primitive(a,g,x,g1,y+r*r,12,6))
++    print("PASS quintic cancellation stratum retained; insufficient H and R2-preserving mutation rejected")
++
++
++if __name__ == "__main__":
++    abstract_identity()
++    square_controls()
++    cubic_controls()
++    quintic_controls()
++    print("LIMIT: finite controls do not test later power/J/H rows or endpoints")

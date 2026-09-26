@@ -1,0 +1,41 @@
+{
+  "task": "W16/delta-one-survivor-lifts/cubic-root: lower-H boundary jet",
+  "base_commit": "b0a75568590c51ad77e8bad553e75a6602b5c758",
+  "scope": "Selected q_chart=1,n=3,beta=s cubic-root carrier; fixed d=6,h=2,k=3; exact chart transport, u^0/u^1 boundary slices, no full-array verdict",
+  "result": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/result.md",
+  "result_sha256": "6d9b1467b46ea6f0b0c2c1ef78cc7cf3244cc5074a3e0ba8f926c5459cc0ba8a",
+  "verifier": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/verify_boundary.py",
+  "verifier_sha256": "e7a39fb0f1daab8d5201548f5991a417dea5560b9d10d1df3c52422c3b0b58fc",
+  "worktree_patch": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/worktree.patch",
+  "worktree_patch_sha256": "10fa9afc25ea6114251466f3036b5ebd9ba675130cd20ecded09152ff99aaa26",
+  "patch_contents": [
+    "continuation-lower-H-boundary-jet-20260925/result.md",
+    "continuation-lower-H-boundary-jet-20260925/verify_boundary.py"
+  ],
+  "inputs": {
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/freeze.json": "fddb2833ce94e03da3455d42b4aa51d2cc294a160857f845c585b1b452b071a3",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-20260925-z3.md": "a63a99655b348ccededff2174604ea025375cf24b7abe935b0aabcf156df8e8a",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/result.md": "11c63211d2a7a3702c9bce58dcf420ee0bbbc94fb3629fe8efa0455b20d5ee1e",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/freeze.json": "ff12a020ee1549e1e4279a3fd2d0ce07af83ea6f70c0af3d5eefb72a1380a77c",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md": "62fc765c03a0abb258d4b5c5cfd5874f39b48f888cbfa6db2e24c18728422096"
+  },
+  "coefficient_field": "C with alpha,beta,c0,kappa nonzero and lambda=beta^2/alpha^3; exact polynomial identities",
+  "variable_order": ["u", "c"],
+  "notation": "Original z-array coefficients use uppercase A_i,B_i,G_i; chart u-slice coefficients use lowercase f_i,g_i,k_i.",
+  "denominators": "Only the chart coordinate u=1/s and the inherited nonzero constants; transformed F,G are polynomials by literal membership",
+  "localization_or_saturation": "No algebraic saturation; work in C[u,c] after the exact chart substitution",
+  "verifier_run": "python3 research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/verify_boundary.py",
+  "verifier_result": "PASS: chart Jacobian sign, fixed endpoint coefficients, u-slice K/J identities, exact-power factorization, and mutated J_u0 control",
+  "hostile_control": "The reviewed exact-profile delta-one zero-J control has a different profile and kappa=0; it cannot satisfy the nonzero-kappa chart boundary equation J_u1.",
+  "limits": [
+    "Does not solve k_2,...,k_11 or later boundary jets",
+    "Does not solve R_0,...,R_36, all Jacobian rows, or every lower H row simultaneously",
+    "Does not exclude the balanced k_0!=0 or low-degree k_0=0 boundary cases",
+    "No chart admission, source transfer, promotion, or JC2 conclusion"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "infinity_initial_equation": "3*U*c**2 + 8*c - 3",
+  "valuations": [
+    {
+      "point": "P",
+      "multiplicity": 1,
+      "ramification": 2,
+      "x": 3,
+      "alpha": -2,
+      "missing": true
+    },
+    {
+      "point": "R",
+      "multiplicity": 1,
+      "ramification": 2,
+      "x": 1,
+      "alpha": 0,
+      "missing": false
+    },
+    {
+      "point": "I+",
+      "multiplicity": 2,
+      "ramification": 1,
+      "x": -1,
+      "alpha": 1,
+      "missing": true
+    },
+    {
+      "point": "I-",
+      "multiplicity": 2,
+      "ramification": 1,
+      "x": -1,
+      "alpha": 1,
+      "missing": true
+    }
+  ],
+  "mutation_rejected": "order-one zero at P"
+}

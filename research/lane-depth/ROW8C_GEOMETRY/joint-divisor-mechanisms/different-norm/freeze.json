@@ -1,0 +1,60 @@
+{
+  "job": "ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm",
+  "disposition": "NARROWED_NO_NEW_SOURCE_BOUND",
+  "base_commit": "69dce916f1e872fe61059446686550cb1ce9d60f",
+  "source_ref": "base commit 69dce916f1e872fe61059446686550cb1ce9d60f; every listed input hash is computed from its exact git blob at this commit",
+  "inputs_sha256": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "docs/lane-queue.yaml": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690",
+    "docs/proof-graph.yaml": "cfa2c15319a5c11fd495a2d7ffb7f8556e795f8c0db571ccc7ef91a93763fa02",
+    "docs/queue/row8c-geometry.yaml": "74ed517f5b73a4b7a1bf3b3058185b38328cc776e4cf8cda443b5c21d043078d",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "docs/agent/blocker-sharpness.md": "1378f05b9c8b01ca2cbe7475191607c88da6daafacda8682a9db6cfb9c8745f4",
+    "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/result.md": "4cffc20a759f97a71b98feadcb565e7e248121a9e35efb3ae7b50ace2da7ab56",
+    "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md": "0a3d2eb495aa13a1e5a9dbdfdb8b51a6ab2cb2335ed21c70d91b7c5853bd68be",
+    "research/coord-20260924/normalizer-residue-budget/result.md": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213",
+    "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d",
+    "research/coord-20260924/queue/contact/m9-split-prime/result.md": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30",
+    "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f"
+  },
+  "candidate_path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/result.md",
+  "candidate_sha256": "8888e9892a86fa2f37d073a596c6ee7001b5a3831e6a10e0a66befe1714d51e3",
+  "candidate_patch_path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/candidate.patch",
+  "candidate_patch_sha256": "37bd262ab55df719a32054a7adb459bfd5d3d42caab73b48c9caa43533e5534d",
+  "external_primary_sources": [
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0BT3",
+      "scope": "finite dualizing module base change"
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0BVV",
+      "scope": "definition of Kähler different as Fitt_0(Omega)"
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0BVX",
+      "scope": "Kähler different commutes with base change"
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0BWB",
+      "scope": "comparison with duality different under flat lci hypotheses"
+    }
+  ],
+  "independent_derivation": "A direct gpt-5.6-luna Max derivation confirmed the codimension-one norm formula, the good-locus component coefficients, and the absence of a new bound; this is not a review of the frozen candidate.",
+  "base_commit_inputs": [
+    "docs/proof-graph.yaml",
+    "docs/queue/row8c-geometry.yaml"
+  ]
+}

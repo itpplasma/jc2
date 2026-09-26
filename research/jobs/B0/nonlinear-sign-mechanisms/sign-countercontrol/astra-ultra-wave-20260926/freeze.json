@@ -1,0 +1,31 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "archive_input_sha256": {
+    "research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd",
+    "research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1",
+    "research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md": "7d6f92297f260e4f8f6684613577c4f40ba37a9234d3b25981c8762ff390c2b1",
+    "research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md": "883590e8b3768af60732c160b1d9b1ce693f2990e99c4ffaef884f8ce8a935a7",
+    "research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md": "c72521bc037147938dc13873ccb64b10297d63944afa5c11a2eeba94a5402c1f",
+    "research/frontier-parallel-20260920/B0/50-sol-cross-review-localized-adjunction-sign-control.md": "ecba8f44f0a21dbefd43c03c104415043d41f5d48619a22097810b58f1b3a5d0",
+    "research/frontier-parallel-20260920/B0/51-luna-review-period-multiplace-classification.md": "db8abff2b84e74126693a2df9c801a263f5323936a570eb1325947dfc12272e1",
+    "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+  },
+  "local_input_sha256": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260926/idea-bank/B0.jsonl": "3bde45ac642edc223101c73b44d8cf35d787c51835a6eee170cd62a72be059c9",
+    "research/jobs/B0/rns-polynomial-extension/whole-source-check/low-first-20260926/result.md": "38af7c027674a6e424c4227ab45991c42263a01876e295be6c1cd22bdbac71f0",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/low-first-20260926/result.md": "21ed618703793747c0348287f8d2adfb490f79231ac91631fcabc7d910ad9742",
+    "research/jobs/B0/rns-new-input-comparison/minimal-gate/low-first-20260926/result.md": "d4a015f61ea1a0f66b5d5911e1c1f418b67f6e378a68688e9dd6386f9e2811ba"
+  },
+  "skill_sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6",
+  "artifact_sha256": {
+    "result.md": "10817aad6fb9d424f82c1520ecbbfc4d26a0b9ae555dc759a9b10d50577262c7",
+    "check.py": "6fe9d9724b0877113a9899b80733921f7aff258db04740bd4445ee13271d3f49",
+    "check-output.json": "f4de1cbaf5a9ce293d56d58a87d79a912371b698a47d2b13690df6d76e96e09a"
+  },
+  "review_patch_sha256": "fbb4aed83abd4511574c88c313740a24f42f5202e54615424b4703c2448da209",
+  "review_status": "worker proof; fresh independent Luna review pending",
+  "scope": "All n>=1 by written proof; exact executable spot checks n=1,2,3,5; no promotion",
+  "initial_read_base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7"
+}

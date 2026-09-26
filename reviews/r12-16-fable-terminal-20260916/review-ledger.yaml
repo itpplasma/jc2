@@ -1,0 +1,423 @@
+schema: 1
+review: R12-16
+source_commit: 4e547206fa4cb54efb3dbe521851959da1bd8575
+reviewer: GPT-6 Astra Pro
+controller_promotion: false
+kernel_verified: false
+status_semantics:
+  PASS: Independently reconstructed proof at exact stated scope.
+  REPAIRED: Use replacement statement/proof only.
+  FAIL: Advertised assertion or step rejected; any replacement is separately scoped in prose.
+  CONDITIONAL: Unmet hypothesis, missing interface, or explicitly unpromoted claim.
+foundations:
+  BASIC: Complex polynomial algebra, UFD, Nullstellensatz, derivations, finite-type dimension theory.
+  ETALE: Constant Jacobian criterion, quasi-finiteness, local/formal inverse coordinates.
+  NORM: Finite normalization over a field; Stacks 0335/032E.
+  ZMT: Zariski main and birational quasi-finite open immersion; Stacks 02LQ.
+  HARTOGS: Normal-domain height-one intersection; Stacks 0AVB.
+  DVR: Finite separable DVR degree formula and tame characteristic-zero order; Stacks 09E8/0BRL.
+  RH: Riemann-Hurwitz and different e-1 in characteristic zero; Stacks 0C1B.
+  GEOM: Relative algebraic closure and geometric irreducibility in characteristic zero; Stacks 0364.
+  RES: Point-blowup resolution for surfaces; Stacks 0BBR, Lemmas 54.5.3-4.
+  COVER: Proper local biholomorphism covering theorem; simple connectivity of C and C^2.
+  AMS: Palka arXiv:1405.5391 Theorem B, Abhyankar-Moh-Suzuki.
+  EULER: Constructible Euler pushforward; Joyce math/0403305 Section 3.2.
+entries:
+- id: F01
+  verdict: PASS
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/01-global-euler-frame.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/12-constraint-sheet.md
+  claim: Keller frame, zero scheme, nondegenerate local spectrum
+  depends_on:
+  - BASIC
+  - ETALE
+  exact_scope: Positive integer weights; no global completeness or local finiteness conclusion.
+  proof_location: 'review-ledger.md: F01'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F02
+  verdict: PASS
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/02-darboux-rigidity-and-termination-nogo.md
+  claim: Polynomial constant-cofactor eigenfunctions; locally finite subalgebra
+  depends_on:
+  - F01
+  - BASIC
+  exact_scope: Fixed pair with nonempty zero fibre; polynomial functions and constant cofactor only.
+  proof_location: 'review-ledger.md: F02'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F03
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/02-darboux-rigidity-and-termination-nogo.md
+  claim: Locally finite iff specified algebraic C* action iff ring equality iff four inverse identities
+  depends_on:
+  - F02
+  - BASIC
+  exact_scope: Use finite coaction support, not finite-dimensional arbitrary weight spaces.
+  proof_location: 'review-ledger.md: F03'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F04
+  verdict: FAIL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/01-global-euler-frame.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/02-darboux-rigidity-and-termination-nogo.md
+  claim: Reject wrong cofactor sign and universal marked-translation transport
+  depends_on:
+  - F02
+  exact_scope: Repair sign to -c outside semigroup. Target translation changes V and requires literal-mark transport.
+  proof_location: 'review-ledger.md: F04'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: F05
+  verdict: PASS
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/03-dicritical-identities.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/04-h9-h10-bridge-davenport-zannier.md
+  claim: Polynomial constant Wronskian iff extremal residual degree; exact DZ passport
+  depends_on:
+  - BASIC
+  exact_scope: C coefficients; coprime m,n>1; deg(h)=mE, deg(k)=nE; C!=0; polynomial angular marks.
+  proof_location: 'review-ledger.md: F05'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F06
+  verdict: CONDITIONAL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/04-h9-h10-bridge-davenport-zannier.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/12-constraint-sheet.md
+  claim: Angular H9/H10 sign identity only
+  depends_on:
+  - F05
+  exact_scope: Missing complete coefficient-ring/module/source-class transport, including nilpotents and endpoints.
+  proof_location: 'review-ledger.md: F06'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: F07
+  verdict: PASS
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/07-unified-source-row.md
+  claim: Full source-row identity at exact prescribed index
+  depends_on:
+  - BASIC
+  exact_scope: All coefficient rows retained. One constant row without index is insufficient.
+  proof_location: 'review-ledger.md: F07'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F08
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/03-dicritical-identities.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/05-canonical-class-and-escape-divisor-exclusion.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/13-contact-condition-is-automatic.md
+  claim: Normalized positive infinity contact has canonical order -(m+n)D-1
+  depends_on:
+  - F12
+  - BASIC
+  exact_scope: R-horizontal divisor over original line at infinity; rational nonzero residue bracket, not necessarily
+    constant.
+  proof_location: 'review-ledger.md: F08'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F09
+  verdict: FAIL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/13-contact-condition-is-automatic.md
+  claim: Reject universal polynomial DZ consequence of numerical contact equality
+  depends_on:
+  - BASIC
+  exact_scope: Identity-map birational chart x=z/u^2,y=z/u^3 refutes it.
+  proof_location: 'review-ledger.md: F09'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: F10
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/03-dicritical-identities.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/08-dicritical-escape-and-sheet-loss.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/11-explicit-bound-on-the-h9-mark-H.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/12-constraint-sheet.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/15-escape-divisors-are-deep.md
+  claim: Track ramification r and residue degree delta independently
+  depends_on:
+  - DVR
+  - BASIC
+  exact_scope: Raw kappa=r*kappa_E+r-1; D_raw=rD; d_raw=delta*d; divide raw budget by r*delta.
+  proof_location: 'review-ledger.md: F10'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F11
+  verdict: FAIL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/07-unified-source-row.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/12-constraint-sheet.md
+  claim: Reject canonical-order automorphism equivalence
+  depends_on:
+  - BASIC
+  exact_scope: Identity chart x=1/u,y=z*u^3 has kappa_E=1 without escape.
+  proof_location: 'review-ledger.md: F11'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: F12
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/08-dicritical-escape-and-sheet-loss.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/12-constraint-sheet.md
+  claim: Purity and rationality of nonproperness; horizontal escape after proper-centre translation
+  depends_on:
+  - BASIC
+  - NORM
+  - ZMT
+  - HARTOGS
+  - RES
+  - RH
+  - COVER
+  exact_scope: Use finite normalization and affine-open purity proof; no global flow input.
+  proof_location: 'review-ledger.md: F12'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F13
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/08-dicritical-escape-and-sheet-loss.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/15-escape-divisors-are-deep.md
+  claim: At least one generic affine sheet survives over each nonproperness curve
+  depends_on:
+  - BASIC
+  - ETALE
+  exact_scope: Does not assert every target point is reached.
+  proof_location: 'review-ledger.md: F13'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F14
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/08-dicritical-escape-and-sheet-loss.md
+  claim: Normalized generic sheet loss lambda=sum(e*f), 1<=lambda<=mu-1, kappa_E=e-1
+  depends_on:
+  - F12
+  - F13
+  - DVR
+  - BASIC
+  exact_scope: Boundary primes dominating the target curve; avoid singular/crossing/residue-branch points.
+  proof_location: 'review-ledger.md: F14'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F15
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/15-escape-divisors-are-deep.md
+  claim: Generic fibre of a polynomial submersion is geometrically irreducible
+  depends_on:
+  - BASIC
+  - NORM
+  - RH
+  - GEOM
+  exact_scope: Generic fibres only; no connectedness or irreducibility theorem for every special fibre.
+  proof_location: 'review-ledger.md: F15'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F16
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/15-escape-divisors-are-deep.md
+  claim: Nonautomorphism forces an intrinsic deep escape divisor and mu>=3
+  depends_on:
+  - F01
+  - F10
+  - F14
+  - F15
+  - L01
+  - RES
+  - RH
+  exact_scope: Use exact derivative J/P_z on generic P-fibre; existential, not every escape deep.
+  proof_location: 'review-ledger.md: F16'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F17
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/04-h9-h10-bridge-davenport-zannier.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/06-terminal-status-and-handoff.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/12-constraint-sheet.md
+  claim: Finite generic-P different supported precisely at ramified finite boundary places
+  depends_on:
+  - F14
+  - F15
+  - F16
+  - RH
+  exact_scope: Shallow escapes have zero different; P-constant components absent; no literal H10 cokernel bridge.
+  proof_location: 'review-ledger.md: F17'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F18
+  verdict: FAIL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/15-escape-divisors-are-deep.md
+  claim: Reject all-coefficient W_nu/(nu*p0prime) formula
+  depends_on:
+  - BASIC
+  exact_scope: Replacement exact derivative is proved in F16; counterexample J=u but fourth coefficient 1/32.
+  proof_location: 'review-ledger.md: F18'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: F19
+  verdict: CONDITIONAL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/19-one-variable-suffices.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
+  claim: An entire affine target line avoiding S forces mu=1 and four inverse identities
+  depends_on:
+  - BASIC
+  - ETALE
+  - COVER
+  - AMS
+  - L01
+  exact_scope: Implication proved; existence of avoiding line remains an explicit unmet hypothesis.
+  proof_location: 'review-ledger.md: F19'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F20
+  verdict: FAIL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/14-strategy-and-fallbacks.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
+  claim: Reject one-place-at-infinity iff avoiding-line geometry
+  depends_on:
+  - BASIC
+  exact_scope: Hyperbola pq=1 has two infinity places and avoids p=0. Use total intersection multiplicity criterion.
+  proof_location: 'review-ledger.md: F20'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: F21
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/18-euler-characteristic-criterion.md
+  claim: Generic orbit Euler characteristic equals negative degree-weighted sheet loss
+  depends_on:
+  - F12
+  - F14
+  - EULER
+  exact_scope: Generic transverse orbit, full disjoint stratification, no favorable atypical sign.
+  proof_location: 'review-ledger.md: F21'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F22
+  verdict: FAIL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/18-euler-characteristic-criterion.md
+  claim: Reject componentwise Euler sum at intersections
+  depends_on:
+  - EULER
+  exact_scope: Replacement disjoint-stratum formula and signed intersection correction given in ledger.
+  proof_location: 'review-ledger.md: F22'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: F23
+  verdict: FAIL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/09-escape-side-first-descent-step.md
+  claim: Reject distinguished y-free Newton coefficient formula without maximum-weight hypothesis
+  depends_on:
+  - BASIC
+  exact_scope: Replacement initial-face formula requires the y-free weight to be maximal among all rows.
+  proof_location: 'review-ledger.md: F23'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: F24
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/17-escape-normal-form.md
+  claim: Formal generic-point jet straightening and first nonzero bracket
+  depends_on:
+  - F07
+  - BASIC
+  exact_scope: Not a global polynomial coordinate change; higher rows transform; image one-place condition insufficient.
+  proof_location: 'review-ledger.md: F24'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F25
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/05-canonical-class-and-escape-divisor-exclusion.md
+  claim: True monomial-valuation escape exclusion
+  depends_on:
+  - BASIC
+  exact_scope: Minimum formula for every polynomial, not just additivity on monomials; no propagation through cancellation.
+  proof_location: 'review-ledger.md: F25'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F26
+  verdict: REPAIRED
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/11-explicit-bound-on-the-h9-mark-H.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/14-strategy-and-fallbacks.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/16-cross-lane-and-degree-bound.md
+  claim: Normalized coordinate-degree budgets and rectangle bound
+  depends_on:
+  - F08
+  - F10
+  - F14
+  - BASIC
+  exact_scope: Explicit genericity and chart normalization; rectangle bound not Keller-only; no Delta_y=0.
+  proof_location: 'review-ledger.md: F26'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+- id: F27
+  verdict: CONDITIONAL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/10-b16-m0-zero-single-divisibility.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/12-constraint-sheet.md
+  claim: B16 reductions not promoted; equation-count claims are not independence results
+  depends_on:
+  - BASIC
+  exact_scope: Only low-coefficient redundancy tested by this review; no B16 emptiness theorem.
+  proof_location: 'review-ledger.md: F27'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: F28
+  verdict: CONDITIONAL
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/04-h9-h10-bridge-davenport-zannier.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/08-dicritical-escape-and-sheet-loss.md
+  claim: Global flow/basin package not frozen
+  depends_on:
+  - F01
+  exact_scope: No completeness, basin coverage, or measure theorem inferred from local Euler data.
+  proof_location: 'review-ledger.md: F28'
+  freeze_eligible_at_exact_scope: false
+  full_jc2_promotion: false
+- id: L01
+  verdict: PASS
+  source_files:
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/04-h9-h10-bridge-davenport-zannier.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/19-one-variable-suffices.md
+  - research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
+  claim: Degree-one Keller map has polynomial inverse with all four identities
+  depends_on:
+  - BASIC
+  - ETALE
+  - ZMT
+  - HARTOGS
+  exact_scope: Separate lemma proved in F19, independent of line existence and AMS.
+  proof_location: 'review-ledger.md: L01'
+  freeze_eligible_at_exact_scope: true
+  full_jc2_promotion: false
+terminal_nodes_unchanged:
+- H9_FULL_SOURCE
+- H10_ALL_STRATA
+- STABLE_LATTICE_BRIDGE
+- FORMAL_TO_RATIONAL_EIGENFUNCTION
+- NONPROPERNESS_LINE
+- B16
+- INVERSE_THEOREM
+- LEAN_FULL_JC2
+prohibited_resurrections:
+- Delta_y=0
+- fixed formal correction termination
+- local escape exclusion
+- contact-only selection
+- simple scalar divisorial budget

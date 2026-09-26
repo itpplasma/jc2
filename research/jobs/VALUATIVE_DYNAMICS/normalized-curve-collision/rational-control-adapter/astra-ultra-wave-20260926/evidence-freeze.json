@@ -1,0 +1,28 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "candidate_sha256": {
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/rational-control-adapter/astra-ultra-wave-20260926/certificate.json": "510a53aaf8effeb09e020b03940bccbc6573a23a90ada266e3e07613670466a0",
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/rational-control-adapter/astra-ultra-wave-20260926/certificate.py": "627b78d7a01327c96c9dd0d781555584d04633408a0b52ee7545cdc8e54fe85a",
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/rational-control-adapter/astra-ultra-wave-20260926/result.md": "a52bc793a5a3aa61ae05dc3dfe3172315d84664bd04c45551de0d8f33c8bddd6"
+  },
+  "coefficient_field": "Q, with geometric conclusions over C",
+  "head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "patch_contains": "Differences from the exact base for source inputs, plus complete untracked candidate additions. This manifest and patch itself are excluded to avoid recursive hashing.",
+  "scope": "Only listed evidence inputs and candidate artifacts; no repository-wide or promoted status claim.",
+  "software": {
+    "python": "Python 3.14.6",
+    "sympy": "1.14.0"
+  },
+  "source_sha256": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/proof-graph.yaml": "8590b21b215bb89b45385a1c713203ae81ea3ab2ee34ab8effe9c72451316881",
+    "research/coord-20260925/strategy-round/admission-card.md": "150e710ef6ddabfcd0cafadd44eb57ba8a04692df496f86746730596847486cc",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "research/coord-20260926/replenishment/normalized-curves-proposal.md": "4b039cc4ae0f7f52e331ba9b447234ddb59ffa3fc3f20861ce8382ded0c6ed89"
+  },
+  "status": "Worker evidence awaiting fresh independent Luna review; no shared state changes.",
+  "verification": "Exact Jacobians, denominators, substitutions, irreducibility, discriminants, local orders, tangent obstruction, positive and deliberately mutated controls all passed.",
+  "verification_command": "python3 research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/rational-control-adapter/astra-ultra-wave-20260926/certificate.py",
+  "worktree_patch": "review-input.patch",
+  "worktree_patch_sha256": "be2e2f77a6fe0315f0940e1da4e4b5f17d0a67db4fc033fdf5ec9302598aabd1"
+}

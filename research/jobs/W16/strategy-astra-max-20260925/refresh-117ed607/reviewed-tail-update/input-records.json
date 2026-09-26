@@ -1,0 +1,216 @@
+{
+  "schema": "strategy-update-inputs-v1",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "mode": "base-commit",
+      "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+      "bytes": 1748
+    },
+    {
+      "path": "research/AGENTS.md",
+      "mode": "base-commit",
+      "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "bytes": 583
+    },
+    {
+      "path": "PLAN.md",
+      "mode": "base-commit",
+      "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+      "bytes": 779
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "mode": "base-commit",
+      "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "7bae849fb3f324daf07a19838b3da0c7abaadeda04ff8a2ade9212d88e4b81e6",
+      "bytes": 390263
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "mode": "base-commit",
+      "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "9d4adae9bb781d796f7a2426c782e4267b48adb2180e04f81e6d85fecfce7998",
+      "bytes": 1404
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "mode": "base-commit",
+      "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "425133a2e210a3adfd181cd7de3ba5be538a264190c900b7ab3ccdda4043bf24",
+      "bytes": 72029
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "mode": "base-commit",
+      "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "bytes": 4381
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md",
+      "mode": "base-commit",
+      "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+      "bytes": 6847
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md",
+      "mode": "base-commit",
+      "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+      "sha256": "9e69e8fd7951c1f501f497ef539cc6caa9715f0f8eb07bcd7a7f14682be0e6b1",
+      "bytes": 5503
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "73b79c0e493de7619df5c0af53261652fc3f003f90ea7a48f8da91eb2330af0f",
+      "bytes": 3692,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/freeze.json",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "8d63cf3e54b50e3c5da73a0e2676990b96f3f11a88f11af05b79b5cdca473764",
+      "bytes": 1812,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/q2-beta-w4-intersection-20260925/review-independent-luna-low/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "882d2c02bc944a687ee169955c040135dbd6c952dcd669f672c6bb1c538ddfb0",
+      "bytes": 3329,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56",
+      "bytes": 5931,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/freeze.json",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "9852792ed85352040eb65b701a786c121c89b77369339f771a52b330b450b917",
+      "bytes": 1791,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "5c51071014f95c6928248cf784c7114fde52f43d494744799433ec22c3d4d0f1",
+      "bytes": 2271,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
+      "bytes": 5006,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d",
+      "bytes": 3466,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026",
+      "bytes": 5179,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490",
+      "bytes": 5065,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/freeze.json",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "189afa306fc8d0707e52aef0034ca782a6b204460027622e3f0e8c3fd7b32cc1",
+      "bytes": 1605,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/review-independent-luna-low/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "2f0fec46820cf7417e034f1e83225e7cc0cbcbbf85a13e762b3c229604e5fa7b",
+      "bytes": 3507,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "4c261b7f68df93ab2de876762dfce789eef0ce1ffa30f31c72502e578cd5a8a6",
+      "bytes": 4522,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/review-independent-luna-low/review.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "f37aa44d43ffad29d03ae917cef08fbec47e2d2017f65f694974c76b71f92dde",
+      "bytes": 3809,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/freeze.json",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "c272d795727915a82ff9f5be0c3acde7729682154c38ae53250c4a8b0bb1c8d7",
+      "bytes": 5083,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/strategy-memo.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "afecb6f3825a6b45ca7fdfb4d7b65effa5db036de699b082f80e8757661d58cb",
+      "bytes": 8991,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/visual-report.md",
+      "mode": "supplemental-text-snapshot",
+      "sha256": "19db9b815db09bccd3204e5b22c4275653ee82bdca4a67b16607a91f018f0afa",
+      "bytes": 6119,
+      "base_sha256": null
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-residual-map.png",
+      "mode": "unchanged-prior-visual-artifact",
+      "sha256": "33b9de434acaf4ae2c935a221fdd1f6e9ce54403a4db5df0d70eb8b87d549157",
+      "bytes": 1089900,
+      "prior_freeze": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/freeze.json"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-residual-map-gray.png",
+      "mode": "unchanged-prior-visual-artifact",
+      "sha256": "b405f4b43f03cd0410d27e1e88f4a66bdf8d13a42ad8e993a1f66c4689097526",
+      "bytes": 1075074,
+      "prior_freeze": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/freeze.json"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-residual-table.csv",
+      "mode": "unchanged-prior-visual-artifact",
+      "sha256": "47fea552a8e115f4da277674562f32daf3b2977f0b0d53c5f5bec7d74ff4be33",
+      "bytes": 112330,
+      "prior_freeze": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/freeze.json"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/render_q2_residual.py",
+      "mode": "unchanged-prior-visual-artifact",
+      "sha256": "98d8c6d11d36cd8b75dd3954ea9b9456623f92b7e077c575e687a647acd1d69e",
+      "bytes": 8182,
+      "prior_freeze": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/freeze.json"
+    }
+  ]
+}

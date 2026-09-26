@@ -1,0 +1,39 @@
+{
+  "kind": "independent_same_factor_restriction_review",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+  "base_tree": "60643d575971220857f9c185f88a35cc4e20b166",
+  "candidate": {
+    "result": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+    "sha256": "15794eb5576fa221865fadd223ad26ebc842467fd4d3ec829fb5a8fc9f8ee879"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/candidate.patch",
+    "sha256": "f55022e97e6ac5ab248b77035ab3097111339c42ef80eb3cfbb006ec2d2daf44",
+    "worktree_patch_sha256": "f55022e97e6ac5ab248b77035ab3097111339c42ef80eb3cfbb006ec2d2daf44",
+    "scope": "add-only result.md; content matches the reviewed result"
+  },
+  "candidate_freeze": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/freeze.json",
+    "sha256": "8d54285959acb52b53637e51b5f076a3cecfe326bb232b43d9854f964b37c338"
+  },
+  "review": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-independent-luna/review.md",
+    "sha256": "2536578936fb8ffac133a375d99cc816b59e111eb2ca5b827179a673a7ad8108"
+  },
+  "verified_inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/continuation-exact-jacobian.md",
+      "sha256": "e015cdee4db0f37add50600651f0c599fda3b0c810c39022fdfdb657618f2940"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md",
+      "sha256": "899fc321d7779126727c3c77a285642bcb4352ac3f94abe209b327d7d87a0cfe"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review.md",
+      "sha256": "998896bf77bd43fbbfd2287ed19a65945413e2ef1f6bcb688b8081743d971d56"
+    }
+  ],
+  "scope": "Audit of the factorization, signed initial terms in both actual substitutions, and whether the frozen scalar identities select a cross-chart factor pairing. No source construction, factor realization, root partition, or JC2 conclusion."
+}

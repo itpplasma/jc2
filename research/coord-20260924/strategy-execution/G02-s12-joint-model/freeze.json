@@ -1,0 +1,18 @@
+{
+  "status": "AUTHOR-PROOF / ADAPTER AUDIT; independent review required",
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "patch_sha256": "dea62e72aed7a249826aa46c04485b468e7040e3e6927a736a8528ec4782ca4b",
+  "patch_format": "sha256 of git diff --no-index /dev/null result.md; excludes this freeze.json",
+  "files": {
+    "research/coord-20260924/strategy-execution/G02-s12-joint-model/result.md": "76cf8db44cc177ccc73971c9d4593d9a813bbb898a36bfc744cfe6bd3df0761c"
+  },
+  "dependencies": {
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/review-luna-low.md": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+    "research/coord-20260924/r4-r5-coverage/dependencies.md": "0c0af46bcac96608865c6d105512f4fc976a09a35228c89c4aad202fc6b3d28f",
+    "research/coord-20260924/strategy-execution/T01/result.md": "6d43d4c5a6720c7cf584cc3edea7ccaf1655350d00921f7b174e3989f678b51b",
+    "research/coord-20260924/strategy-execution/global-contact-pilot/result.md": "b3d35636be806391c05f7a76da34982e50c46e98ac114da9268771cc7fc5a0b9",
+    "research/coord-20260924/strategy-execution/global-contact-pilot/review-luna-low/review.md": "7b0eab8081493c04bf9b30f436919b40f1ff5fb7487606c36e032fed766ec243"
+  },
+  "scope": "Rational S12 fork only: common generic ruled map and exact missing source incidence/infinity contact data; no source realization/exclusion and no JC2 claim."
+}

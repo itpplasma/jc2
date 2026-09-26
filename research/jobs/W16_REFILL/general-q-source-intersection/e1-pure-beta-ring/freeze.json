@@ -1,0 +1,28 @@
+{
+  "base_commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+  "claim": "For q>=3, e=1, beta=w^q, X=w^q and Y=w^(-(q+1))(c-w^q), the exact source/chart intersection is C[Y,Z,B], where Z=XY^q and B=X(Z-(-1)^q), with sole relation Y^q B=Z(Z-(-1)^q).",
+  "scope": "Exact all-degree ring equality in the specified chart embedding; conditional chart geometry only, with no admission or JC2 claim.",
+  "candidate_patch": "research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/candidate.patch",
+  "candidate_patch_sha256": "d21bd14f82a88c9ea39cdf89a9bd2e13407dfc5feedf6585c3724d941fe08f7f",
+  "result": "research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/result.md",
+  "result_sha256": "002b528d9f4aae3bcb4f51235881e76633f4171ad5f443bf7e6e0c39113807a3",
+  "verifier": "research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/verify_e1_pure_beta.py",
+  "verifier_sha256": "a8bb90541070caf32e0ebd5f318c646dd433b31784fcb1178bfeec1d9564f5ab",
+  "verifier_command": "python3 research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/verify_e1_pure_beta.py",
+  "verifier_output": "PASS: exact embedding, relation, and all q weight classes for q=[3, 4, 5, 6, 7, 8]",
+  "verifier_scope": "Finite exact SymPy checks of chart substitutions and each congruence-class family for q=3,...,8. Universal generation and relation-kernel claims are proved in result.md, not inferred from this cutoff.",
+  "inputs": {
+    "research/lane-depth/W16/chart-coverage/q-greater-one/result.md": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+    "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1",
+    "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490",
+    "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/review-independent-luna-low/review.md": "2f0fec46820cf7417e034f1e83225e7cc0cbcbbf85a13e762b3c229604e5fa7b",
+    "docs/proof-graph.yaml": "36c8b8df21436eb2eeee6538f2458c8df252fd32c7fd67dbdb139f74893f66fa",
+    "docs/queue/w16-refill.yaml": "cb04059e157d63fc2525db3ddcd1e6a5ce63a3052f7979048cce0f92ea39c156"
+  },
+  "nonclaims": [
+    "No actual chart admission",
+    "No source-wide chart coverage or literal-integrality result",
+    "No arbitrary bracket-one exclusion or full Keller pair",
+    "No W16 or JC2 conclusion"
+  ]
+}

@@ -1,0 +1,5 @@
+(r1,s1,r2,s2)=(2,3,2,3) degRes=9 sqfree=True s1s2=9 gaussLk12=9.000 lk(K1,x=0)=2.000 lk(K1,y=0)=3.000 Delta=s1s2-r1r2=5 PASS
+(r1,s1,r2,s2)=(2,3,2,5) degRes=15 sqfree=True s1s2=15 gaussLk12=15.000 lk(K1,x=0)=2.000 lk(K1,y=0)=3.000 Delta=s1s2-r1r2=11 PASS
+(r1,s1,r2,s2)=(3,4,2,3) degRes=12 sqfree=True s1s2=12 gaussLk12=12.000 lk(K1,x=0)=3.000 lk(K1,y=0)=4.000 Delta=s1s2-r1r2=6 PASS
+(r1,s1,r2,s2)=(2,5,3,5) degRes=25 sqfree=True s1s2=25 gaussLk12=25.000 lk(K1,x=0)=2.000 lk(K1,y=0)=5.000 Delta=s1s2-r1r2=19 PASS
+ALL PASS

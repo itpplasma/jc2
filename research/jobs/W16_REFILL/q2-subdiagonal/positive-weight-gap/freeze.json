@@ -1,0 +1,23 @@
+{
+  "base_commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+  "scope": "q=2,e=1,beta=w^2 positive-weight subrange d/2<R<d; exact per-weight row-deficit formula and lowest-J-coefficient repair only",
+  "candidate_patch": "research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/candidate.patch",
+  "candidate_patch_sha256": "c757ea6a726569dba1d13f55e0479832a5a3f004494e3a2606019046e69b9414",
+  "result_sha256": "dccebf41f9b616a6d5025e7e09d18b7f53550bc585ad83147088c0010c10b40c",
+  "verifier": "research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/verify_positive_gap.py",
+  "verifier_sha256": "a6707a963224422b0e7432205bb6e8ac79b6eba7cece95bcffa527e3a9fceea2",
+  "verifier_command": "python3 research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/verify_positive_gap.py",
+  "verifier_output": "PASS (18, 27)",
+  "verifier_scope": "One exact direct-substitution sample (d,R,h,k)=(9,6,2,3), kappa=5; confirms chart membership by Laurent substitution, top Y-degrees and leading coefficients, and the constant-in-Y Jacobian coefficient. Not a full Jacobian check.",
+  "inputs": {
+    "research/jobs/W16/q2-weight-degree-family-20260925/result.md": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
+    "research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md": "fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d",
+    "research/jobs/W16/q2-weight-residual-control-20260925/result.md": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56",
+    "research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md": "5c51071014f95c6928248cf784c7114fde52f43d494744799433ec22c3d4d0f1"
+  },
+  "nonclaims": [
+    "No full bracket-one/Keller pair",
+    "No actual chart admission or source realization",
+    "No W16 or JC2 conclusion"
+  ]
+}

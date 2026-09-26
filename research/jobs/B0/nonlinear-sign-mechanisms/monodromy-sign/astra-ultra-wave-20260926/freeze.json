@@ -1,0 +1,90 @@
+{
+  "status": "author evidence; independent review required",
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "initial_base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "input_sha256": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "8590b21b215bb89b45385a1c713203ae81ea3ab2ee34ab8effe9c72451316881"
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "sha256": "a4cdbd9aa1456824c94ab48e2b3f8dd3f5bb56c647e047a70d3d0f97d581907e"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b"
+    },
+    {
+      "path": "research/jobs/B0/rns-new-input-comparison/topology-compare/low-first-20260926/result.md",
+      "sha256": "d0d9eacee903ce2a70e6d830ce0cfecf1a2418c6f533614547596aba658d5e6f"
+    },
+    {
+      "path": "/Users/ert/.codex/skills/math-frontier/SKILL.md",
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6"
+    },
+    {
+      "path": "/Users/ert/.codex/skills/writing/SKILL.md",
+      "sha256": "f42555beee550898611aa28115c2c9fa93453698345c97d87de660467f5aef8e"
+    },
+    {
+      "path": "/tmp/jc2-low-first-20260926/B0-archived-review.md",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    },
+    {
+      "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md",
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
+    },
+    {
+      "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md",
+      "sha256": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1"
+    },
+    {
+      "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md",
+      "sha256": "7d6f92297f260e4f8f6684613577c4f40ba37a9234d3b25981c8762ff390c2b1"
+    },
+    {
+      "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md",
+      "sha256": "c72521bc037147938dc13873ccb64b10297d63944afa5c11a2eeba94a5402c1f"
+    },
+    {
+      "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    }
+  ],
+  "artifact_sha256": {
+    "result.md": "39999d357772825ae5507e0923ab8b915457fe59a7b26985e223f7a28ac7eb86",
+    "check.py": "63101b32e1dcb7b731a95384fde970c49b8648c795d7c46e87937514543e9de1",
+    "certificate.json": "c2fdb9b8424a9cae2a5beee34bca5fb4501ad684c6252a866520c60901bb484f",
+    "job-context.yaml": "02912692ab590a6a823688f39cb0e7767b67e1883b2e7623f3f2c721204e3af1"
+  },
+  "patch_sha256": "30f87a8e67c947884e184b02a60bfa3876d40a0fb4467a3b21000f36b3865f42",
+  "patch_scope": [
+    "result.md",
+    "check.py",
+    "certificate.json",
+    "job-context.yaml"
+  ],
+  "patch_note": "Untracked additions only; git diff --no-index /dev/null each path, concatenated in listed order. freeze.json and frozen.patch intentionally outside patch to avoid self-reference.",
+  "verification": {
+    "command": "python3 research/jobs/B0/nonlinear-sign-mechanisms/monodromy-sign/astra-ultra-wave-20260926/check.py",
+    "result": "PASS",
+    "python": "3.14.6",
+    "sympy": "1.14.0",
+    "prose_check": "PASS"
+  }
+}

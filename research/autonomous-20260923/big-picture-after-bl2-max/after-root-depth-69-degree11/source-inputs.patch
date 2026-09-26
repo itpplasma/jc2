@@ -1,0 +1,837 @@
+diff --git a/research/autonomous-20260923/astra-row8c-global-bridge/placement-q54/certificate.md b/research/autonomous-20260923/astra-row8c-global-bridge/placement-q54/certificate.md
+new file mode 100644
+index 00000000..fe301bc7
+--- /dev/null
++++ b/research/autonomous-20260923/astra-row8c-global-bridge/placement-q54/certificate.md
+@@ -0,0 +1,187 @@
++# The extra-root prime and the marked 54-sheet companion piece
++
++23 September 2026. AUTHOR-PROOF for the scoped arithmetic below;
++source-placement diagnosis, not a complete-cover counterexample.
++Owner: astra_row8c_global_bridge. No authority files are changed.
++
++The proposed exclusion is that the extra prime produced from a visible
++GI1 face must attach to the selected companion piece of fibre degree
++nine, while the prime has ramification index two. The reviewed
++54-sheet control does not establish either premise. Its exact data
++give the restrictions below, and leave the actual placement open.
++
++## Carrier and the implication being tested
++
++The intended carrier is one original polynomial Keller map
++`F=(P,Q):A2->A2`, its finite normalization Y, and its complete marked
++cover in the live row-8c `(N)/(1,9), j=2, mu>54` sector. On the SAME
++source let
++
++    t=xy, B=x^(m+1)y^m, E: B=c+ts, M: s=ell+tw.
++
++The frozen author-level Theorem R in `../positive/proof.md` produces
++a distinct actual missing prime Z_d above a distinct nonzero leading
++root d. It gives `e_d>=2`; it does not give its target component,
++residue degree, attaching cap, or depth in the covering decomposition.
++
++The extra-root corollary applies only to a VISIBLE leading face:
++`r=mD`, `ord_0(a)=D`, and fractional multiplicity at c. The repaired
++GI1--GI7 face `m=2,r=6,a=B^6(B-1)^4` is not visible: its visible B
++exponent would be 3, whereas `ord_0(a)=6`. It has only the one nonzero
++root c=1. Nothing in this packet assigns it a second prime.
++
++The exact proposed implication is
++
++    same-source visible GI1 extra root d
++      + actual row-8c complete cover with selected o=9 companion Qtilde
++    ==> Z_d is one of Qtilde's inner missing caps.        (PLACE)
++
++To obtain the proposed contradiction one would separately need
++
++    Z_d is the ordinary first blowup at (t=0,B=d),
++    maps nonconstantly to the affine target, and hence e_d=2.  (FIRST)
++
++Both (PLACE) and (FIRST) remain unproved. A primitive root multiplicity
++ratio of one does not assert the all-layer regularity in (FIRST).
++
++## The reviewed cover used as the first hostile control
++
++Retain the EXACT witness in
++`../../row8c-two-level-transport-low/{proof.md,witness.json}` and its
++fresh Luna review. Its selected connected P2 cable cover Qtilde has
++54 sheets, fibre degree nine and inner menu
++
++    R9, R9, M36.                                        (1)
++
++Its three outer torus lattices, in the same target (x,y) marking, are
++
++    Lambda_T = <(9,0),(3,1)>,
++    Lambda_2 = <(18,0),(14,1)>,
++    Lambda_3 = <(9,0),(1,3)>.
++
++The target fibres are `h1=(3,2)` and `h2=(2,3)`.
++The witness retains the V meridian, the corrected boundary-2 filling,
++and the pinned `(23,15)` transport. In particular M36 is present and
++is not replaced by M2 or by an anonymous extra component.
++
++The control supplies a genuine finite cover of this one cable piece
++and topological S3 completions. Its complementary P1/P2 covers are
++explicitly **not constructed**. Their absence is the recorded scope
++limit of the reviewed result, not evidence that they are empty.
++
++## Exact cap and neighbour restrictions
++
++For a missing cap in the literal residue-one `(2,3)` contract, the
++reviewed relation is `m^4=h` on its e-cycle. Therefore its source fibre
++degree is
++
++    o=e/gcd(e,4).                                       (2)
++
++If o=9, write g=gcd(e,4), with g in {1,2,4}. Equation (2) gives
++`e=9g`, and all three values pass their gcd check. Thus every missing
++cap on an o=9 piece has index in `{9,18,36}`. The actual witness (1)
++chooses 36. Theorem R's output `e_d>=2` is compatible with this index.
++Neither the lower bound nor the existence of a second prime excludes
++the selected piece.
++
++The orders of the transverse fibre h1 on the SAME outer lattices are
++
++| outer torus | index of its lattice | order of h2 | order of h1 |
++| --- | ---: | ---: | ---: |
++| T | 9 | 9 | 3 |
++| 2 | 18 | 9 | 18 |
++| 3 | 27 | 9 | 27 |
++
++For example, membership in `<(a,0),(b,c)>` is exactly
++`c | v_y` and `a | v_x-b v_y/c`. Applying it to n h1 gives the
++three orders 3,18,27. The independent witness oracle obtains the same
++orders by following h1 cycles on the three marked sheet orbits.
++
++In any complete cover extending this literal Q restriction, a connected
++P1 piece immediately across these tori has respective fibre degree
++3,18,27. Centrality of the fibre and transitivity on each connected
++piece make the degree constant on that whole piece. In particular these
++three degrees cannot be replaced by nine just because their pieces are
++adjacent to Qtilde. The corresponding residue-one cap menus from (2)
++are `{3,6,12}`, `{72}`, and `{27,54,108}`.
++
++Consequently, **if** a distinct ordinary first-blowup prime of index
++two is produced in a complete extension with the stated residue-one
++two-cubic cap contract, it is attached neither to Qtilde nor to any
++of those immediately adjacent P1 pieces. Its fibre degree would be
++`2/gcd(2,4)=1`. It must occur on a deeper piece, at graph distance at
++least two from Qtilde, inside an as-yet-unconstructed complementary
++region. This is a conditional placement restriction; it does not
++construct such a region or prove that it can be filled in the same S3.
++
++The conclusion is restricted to the literal reviewed lattices above.
++It does not classify other two-level patterns, all U0/Kc completions,
++or all possible companion restrictions in the j=2 sector.
++
++## The first-blowup premise needs all output layers
++
++Write the exact source Laurent expansions
++
++    P=sum_k t^k a_k(B),     Q=sum_l t^l b_l(B).
++
++The first free blowup at d has chart `B=d+tz`. The reviewed multichart
++criterion with pole budget zero states that P and Q are both regular
++there if and only if
++
++    ord_d(a_k)>=max(0,-k) for EVERY k,
++    ord_d(b_l)>=max(0,-l) for EVERY l.                    (3)
++
++If the leading P coefficient has `ord_d(a_-r)=r`, it contributes a
++nonzero z^r term to the restriction. Lower t-layers can only contribute
++smaller powers of z to that same coefficient, so (3) then makes the
++restriction nonconstant. The first exceptional divisor has source
++two-form order one; under full Keller its normal index is e=2.
++
++Theorem R and GI1 do not prove (3). Theorem R uses a finite resolution
++above the root and leaves the eventual affine dicritical unspecified.
++The earlier frozen polynomial family in `../proof.md` is a countermodel
++to deriving (3) from GI1/GI2 and marked E/M data alone, but it is not
++Keller. It therefore does not refute a future full-J proof of (3).
++
++Even if (3) is proved in an actual source, identifying the resulting
++prime's cap with the selected Qtilde is an additional global step.
++The common source point on D0 does not by itself identify a node of
++the marked JSJ decomposition or either target nonproper component.
++
++## Falsifier outcome and stopping point
++
++The first falsifier was the reviewed Q54 control. It defeats the
++numerical shortcut `additional prime with e>=2 => incompatible with
++o=9`: M36 is an allowed existing cap. It does not refute the full
++actual-source assertion (PLACE), because it carries no original
++polynomial valuation Z_d and lacks its complementary finite covers.
++
++For an e=2 prime, the same control yields an exact exclusion from the
++selected piece and its immediate neighbours. It leaves a possible
++location deeper in the missing complementary data; **possible here
++means not ruled out by these restrictions**, not a realized cover.
++Attaching an arbitrary M2 cap to the existing topological completion
++would not supply the required covering map. No such synthetic source
++is used.
++
++There is therefore no full-source no-go or row-8c exclusion in this
++packet. The next producer would have to prove (3) from the full Keller
++identity and identify its prime in the actual complete cover, or give
++a different index/placement theorem. Following the controller's
++checkpoint, this branch stops here pending the positive theorem's
++independent review. No broad complementary-cover search was started.
++
++This is a surface-covering scope statement. It gives no dimension-free
++inversion argument and has no JSJ analogue on the three-variable
++control's source link S5.
++
++## Evidence
++
++`check.py` independently reads the frozen permutation witness, verifies
++the marked cable relation and inner menu, and computes h1/h2 orders by
++sheet orbits. A second exact calculation computes the same orders
++directly from the integer lattice membership conditions. Cap menus are
++derived from the three possible gcd values, without an index cutoff.
++The provenance file pins both the reviewed Q inputs and the separate
++author-level positive root theorem. No fresh independent mathematical
++review is claimed.
+diff --git a/research/autonomous-20260923/campaign-r6c-class/proof.md b/research/autonomous-20260923/campaign-r6c-class/proof.md
+new file mode 100644
+index 00000000..c96d7288
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r6c-class/proof.md
+@@ -0,0 +1,105 @@
++# Exact obstruction to the second-projection shortcut at R6(c) Q3
++
++23 September 2026. AUTHOR-PROOF of a scoped route obstruction; no R6 closure.
++Owner: campaign-r6c-class. The exact inputs and oracle code are frozen here.
++
++## Claim and carrier
++
++Let `a` be any root of
++
++```text
++a^6 - (113480/1971)a^5 + (73045600/53217)a^4
++    - (307424000/17739)a^3 + (2166400000/17739)a^2
++    - (24217600000/53217)a + 12416000000/17739.
++```
++
++This polynomial is irreducible over `Q`. Its two real roots are approximately
++`6.48359861020500` and `11.7094413064989`; the selected root is the unique
++one in `(6.48,6.49)`. The original affine curve `C_a` is the image of
++
++```text
++p(t) = t^4+4t,
++q_a(t) = t^14+14t^11+70t^8+140t^5+70t^2
++         -(3a/10)(t^10+10t^7+30t^4+20t)
++         +a(t^6+6t^3+6)+(70-6a)t^2.
++```
++
++This is the exact protected-rigid `(4,14)`, `s=7` family. Its two fixed
++normalization points over `t^2-t+1=0` have branch multiplicity at least two,
++so its intrinsic excess is at least two. Its protected coefficient is
++`nu_1=112-12a`; at the selected root, `nu_1>34.12`, so the member is not the
++unprotected value `a=28/3`.
++
++The mechanism tested is the proposed second-projection repair of Lemma LC:
++replace `x` by `x'+3y`, then use the discriminant root count of the resulting
++`y`-projection to transport the generic complement-group verdict through the
++exceptional parameter. The tested sheared normalization is
++`(x',y)=(p(t)-3q_a(t),q_a(t))`.
++
++## Exact computation
++
++Set `F_a(x',y)` to the implicit equation of that sheared curve and
++`D_a(x')=disc_y(F_a)`. In characteristic zero the number of distinct roots
++of `D_a` is `deg(D_a)-deg(gcd(D_a,D_a'))`.
++
++For the Q3 number field `K=Q[a]/(Q3(a))`, `q3_shear_singular.sing` builds
++`F_a` directly from the normalization by a resultant, then computes the
++discriminant resultant and the exact gcd in Singular. The result is
++`deg(D_a)=37` and squarefree degree `21`. An independent Sage calculation
++in `check_second_projection.sage` starts with the unsheared implicit
++resultant and makes the coordinate substitution; it gives the same degree
++37 and squarefree degree 21. The leading coefficient in `y` is a nonzero
++constant: `p-3q_a` and `q_a` both have degree 14 and leading coefficients
++`-3` and `1`, so the resultant is a constant multiple of the monic product
++over the 14 roots of `p-3q_a-x'`.
++
++At the generic reference `a=2`, exact direct construction in Singular gives
++`deg(D_2)=37` and squarefree degree `23`. The existing bb5 packet records
++`a=2` outside its bad set and proves `pi_1(A^2 minus C_2)=Z` by its reviewed
++Lemma LC and two-oracle sample. The mismatch `21 != 23` therefore shows that
++the sheared discriminant retains a genuine collision at Q3. The second
++projection does not satisfy the constant-root-count hypothesis needed to
++extend the generic Z verdict across Q3.
++
++Because the calculation is over the irreducible Q3 number field, applying
++any of its six `Q`-embeddings preserves the polynomial gcd degree. Thus the
++same failure holds for all six Q3 conjugates; it does not depend on a
++floating-point root sample. The local exact checks and exit codes are in
++`computation_receipt.md`; the independent Singular outputs are saved beside
++their source scripts.
++
++## Cheapest source-transfer falsifier and source scope
++
++The separate scalar shortcut from the reviewed I=1 SP1/SP3 producer is
++already blocked at I=2 by the exact reviewed ledger
++`e=4,c=2,J=2,L=0,mu=9`. It satisfies the scalar counts with separately
++realizable local germs and chart-tail congruences. That control constructs
++neither a complete cover nor a protected-rigid Keller source, so it retires
++only the scalar one-prime implication. No SP1/SP3 theorem reviewed at I=1 is
++used here.
++
++For a future Q3 computation that proves the *whole* complement group
++abelian, the existing Luna-reviewed abelian-complement consumer applies to
++an actual plane Keller source with this complete divisor: it uses the
++connected finite-etale complement cover, transfer of meridians, retained
++sheets and normal generation. It requires no I=1 source producer. The full
++complement group remains the necessary input; local branch groups alone do
++not suffice.
++
++## Scope and first unresolved step
++
++This is a no-go theorem for one proposed bridge: the `lambda=3`
++second-projection Lemma-LC shortcut cannot close the Q3 orbit. It is not a
++counterexample to JC2, does not compute `pi_1(A^2 minus C_a)` at Q3, and
++constructs no Keller map or full source normalizer. The exact local
++all-at-once ZVK attempt exceeded 120 seconds after reporting the original
++x-discriminant pattern; the geometric stage isolated 11 critical
++values and 34 segments. The next useful step is the frozen segmented
++number-field monodromy job, first validating its segment braids before any
++group conclusion. Q4, the other `(4,14)` exceptional values, other degree frames,
++I>=3, and the unrestricted R6(c) class stay open.
++
++Dimension-specific scope: this computation concerns complements of actual
++plane curves and its potential Keller consumer is specific to a plane
++Keller map. The smooth finite C3 normalization control has a surface as its
++nonproper set, so this calculation and consumer do not transfer to it.
+diff --git a/research/autonomous-20260923/campaign-r6c-class/frontier.md b/research/autonomous-20260923/campaign-r6c-class/frontier.md
+new file mode 100644
+index 00000000..a6b3024a
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r6c-class/frontier.md
+@@ -0,0 +1,72 @@
++# R6(c) Q3 orbit closure packet
++
++## Frozen target and current boundary
++
++Target: exclude the full Q3 Galois orbit (six parameters) in the protected-rigid
++`(4,14)`, `s=7`, `I>=2` family. The parameter `a` is a root of
++
++```text
++a^6 - (113480/1971)a^5 + (73045600/53217)a^4
++    - (307424000/17739)a^3 + (2166400000/17739)a^2
++    - (24217600000/53217)a + 12416000000/17739.
++```
++
++Use only this family's actual curve complement and the reviewed actual-plane
++abelian-complement consumer. Do not invoke the SP1/SP3 source producers: their
++reviewed contracts have `I=1`, while this family has two persistent bad
++normalization points and `I>=2`.
++
++## Cheapest falsifier of the producer shortcut
++
++The proposed extension of the I=1 scalar one-prime squeeze to I=2 fails at
++the exact ledger `e=4, c=2, J=2, L=0, mu=9`; separate local germs and tail
++congruences satisfy its scalar constraints. The reviewed control does not
++construct a full Keller cover, so it retires only that scalar implication.
++This is the first gate: any Q3 exclusion must use the actual full complement
++group and the reviewed Keller consumer, not the I=1 source bridge.
++
++## Intended theorem-sized sector
++
++1. At one exact real Q3 root, certify the affine complement group is `Z` by a
++   source-pinned Zariski--van Kampen computation and an independent group/oracle
++   check. Finite root-approximation samples alone do not imply a family result.
++2. Prove Q3 irreducible over `Q`; its six roots form one Galois orbit. The
++   reviewed finite-quotient transfer F6 then gives the same finite quotients
++   as `Z` at every conjugate. The reviewed abelian-complement consumer excludes
++   an actual Keller map of degree `mu>1` with any of these complete divisors.
++3. The construction has `deg(p,q)=(4,14)`, two persistent normalization bad
++   points, and protected coefficient `nu_1=112-12a != 0` at every Q3 root.
++
++No implication is drawn for Q4, the remaining (4,14) exceptional values, other
++degree frames, or the unrestricted R6(c) class.
++
++## Carrier, data, and first computational checkpoint
++
++Original carrier: the affine plane curve parameterized by `p=t^4+4t` and
++
++```text
++q_a(t) = t^14+14t^11+70t^8+140t^5+70t^2
++         -(3a/10)(t^10+10t^7+30t^4+20t)
++         +a(t^6+6t^3+6)+(70-6a)t^2.
++```
++
++This is the exact Laurent-truncation polynomial in bb5's `(4,14)`, `s=7`
++family. Its complement is `A^2_C minus C_a`; the Keller
++normalizer is used only conditionally through the reviewed actual-source
++consumer if `C_a` were a complete nonproper divisor.
++
++Exact input: irreducible Q3 polynomial above; selected root is the unique real
++root in `(6.48,6.49)`. First checkpoint: compute `pi_1(A^2\C_a)` from the full
++x-projection braid monodromy and independently replay the group relations.
++
++Verifier plan: retain exact defining polynomial, algebraic-root enclosure,
++all discriminant points and braids, source script hash, and GAP transcript.
++The exact sheared-projection control gives degree 37 and squarefree degree 21
++at Q3, versus degree 37 and squarefree degree 23 at generic `a=2`; Singular
++independently reproduces both directly from the normalization. The all-at-once
++local ZVK attempt timed out at 120 seconds after reporting the exact x-
++discriminant pattern `[(1,1),(1,6),(2,3),(7,2)]`. A separate certified
++geometry phase completed in 107.5 seconds and produced 11 critical values
++and 34 segments. The segment-level primary pipeline and independent
++normalization tracker are frozen in this directory for a Slurm array; no Q3
++complement-group verdict is claimed yet.
+diff --git a/research/autonomous-20260923/campaign-r7-e0/proof.md b/research/autonomous-20260923/campaign-r7-e0/proof.md
+new file mode 100644
+index 00000000..6feac2f7
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r7-e0/proof.md
+@@ -0,0 +1,130 @@
++# R7 E=0 chain (3,9,3): reduced exact square system and source-transfer audit
++
++23 September 2026. **OPEN.** This packet does not exclude the chain and does not
++construct an actual Keller source. It records a smaller exact necessary system
++for the old Lemma-R polynomial family, and identifies the first missing
++original-source implication for the currently reviewed R7 tools.
++
++## Exact chain model
++
++The assigned residual is the length-three monic cubic chain from
++`research/coord-20260922/bb4-r7-chain-3-9-3-henon/proof.md`:
++
++```text
++E(s) = s^3 + e2*s^2 + e1*s + e0
++B(u) = u^3 + b2*u^2 + b1*u + b0
++A(x) = x^3 + a2*x^2 + a1*x + a0
++X(s) = s + B(E(s))
++Y(s) = A(X(s)) + E(s)
++```
++
++It parametrizes a coordinate line before the Lemma-R intersection condition.
++The condition is `Y(s)=c(s-a)H(s)^2`, with `deg H=13`, `H` squarefree,
++and `H(a)!=0`. Since `Y` is monic of degree 27, absorb the nonzero scalar in
++`H` and take `c=1`, `H` monic.
++
++The equation system can be reduced without losing any candidate:
++
++1. Translate the line parameter so its distinguished simple root is `s=0`.
++2. Translate the intermediate variable `u=E(s)` to set `e0=0`, compensating
++   in `A` and `B`; this leaves the polynomial `Y(s)` unchanged.
++3. Translate `x` to set `b0=0`, again compensating in `A` and preserving
++   `Y(s)`.
++4. Now `E(0)=B(0)=X(0)=0`; the root equation `Y(0)=0` forces `a0=0`.
++
++Thus every candidate is represented in the six-parameter family
++
++```text
++E = s^3 + e2*s^2 + e1*s
++B = E^3 + b2*E^2 + b1*E
++X = s + B
++A = X^3 + a2*X^2 + a1*X
++Y = A + E
++```
++
++and `D=Y/s` is monic of degree 26. The top 13 coefficients of a monic square
++`H^2` determine the coefficients of monic `H` recursively. The remaining
++coefficients in degrees 0 through 12 give 13 polynomial equations in
++`(a2,a1,b2,b1,e2,e1)`. This is a necessary system only; it deliberately omits
++the open conditions that `H` be squarefree and `H(0)!=0`. A unit ideal over
++`Q` would therefore exclude the candidate; a nonunit ideal would need those
++conditions checked.
++
++## Computation
++
++`square_system.sing` constructs the quotient and recursive equations directly
++in Singular over `Q`. `recurrence_control.sing` independently checks the
++square-recursion behavior on an exact monic square and on its `+1` mutation;
++it reports remainders 0 and 1, while an independent gcd check gives degrees
++13 and 0.
++
++The six-variable rational `std(I)` and `slimgb(I)` runs both reached the
++two-minute timeout after constructing 13 equations. No unit-ideal or
++nonunit-ideal result was obtained. These timeouts are not evidence for either
++emptiness or existence. The earlier 22-variable formulation in the bb4 packet
++also did not finish. Each basis choice has a frozen executable:
++
++```sh
++timeout 120 Singular -q research/autonomous-20260923/campaign-r7-e0/square_system_std.sing
++timeout 120 Singular -q research/autonomous-20260923/campaign-r7-e0/square_system.sing
++timeout 20 Singular -q research/autonomous-20260923/campaign-r7-e0/recurrence_control.sing
++```
++
++## Transfer audit against reviewed R7 results
++
++The original-source zero-excess theorem `C_20260922_ZERO_EXCESS_OREVKOV_EXCLUSION`
++excludes an actual Keller source if its Orevkov quotient `O(W)` is abelian.
++Theorem 1' also gives a weighted meridional-rank necessary condition. Neither
++theorem identifies `O(W)` for the (18,27) chain carrier. The closest reflected
++one-component result, Lemma R / Theorem P in
++`research/coord-20260922/bb1-r7-u1star-uniform/proof.md`, closes the `e=1`
++chain and explicitly leaves `e>=3` to an orbit-coordinate argument. Its
++remaining `U1*` complement-group question for the (18,27) profile is still
++open; the exact (6,9) computation cannot be transferred to this degree.
++
++The source-preserving active-core theorem is a valid consumer once a
++source-labelled set of local branch factors generates transitively in one
++common tube frame. The chain supplies 13 nodal points in its reflected
++component, so reviewed Orevkov branch separation applies locally. It does not
++supply ordinary generation by those local factors. The reviewed hostile
++control `C_20260923_R7_FIXED_CORE_SETWISE_LOCAL_CONTROL` shows that coherent
++local tubes, disjoint branch factors, and the saturated Euler ledger alone
++need not preserve their common fixed-sheet core under an unacquired
++cross-branch longitude. `C_20260923_R7_TUBE_LONGITUDE_CONTROL` further requires
++acquisition of the full local groups at every puncture encircled by a
++connector. This is the first unsupported bridge for a retained-sheet
++exclusion of this chain.
++
++The reviewed retained-fibre exclusions have a different exact support:
++the nodal cubic `y^2=x(x+1)^2`, the cusp cubic
++`(y-1)^2=(x+2/3)^3`, and specified active vertical lines. Their marked
++presentations and branch corridors do not apply to a single reflected
++(18,27) component with 13 self-nodes. No presentation or source-labelled
++peripheral comparison for the latter is supplied by those results.
++
++The reviewed R5 whole-boundary Stein argument requires an irreducible,
++non-special, coprime `T(r,s)` marked end and specified singular missing-prime
++quotient caps. The R6 prime-companion bridge requires the literal
++`(4,2s)`, intrinsic `I=1` end. The (18,27) chain has neither admitted marked
++end, and its proposed R7 support is reducible; importing a cap, framing, or
++Stein trace from either contract would create data absent from this source.
++The C3 smooth-normalizer control also supplies no plane-source boundary or
++marked cap.
++
++Accordingly, the reviewed principles do not exclude the actual reducible R7
++`(3,9,3)` cell on their current hypotheses. A theorem-sized next step would
++need one of: (i) a characteristic-zero certificate for the 13-equation
++necessary ideal, (ii) a source-specific proof that the common-tube factors
++generate and hence activate the fixed-sheet consumer, or (iii) a literal
++original-source cap/Stein construction whose marked clauses are derived for
++this non-coprime reducible support. The task-relevant proof dependency remains
++OPEN.
++
++## Freeze
++
++Initial source-read commit: `074c19167d450cd768108b2b6c9b96eec5ab729c`.
++Freeze base: `d23f3842787691667a51614eedc15eee6fb96887`. The checkout and
++`origin/main` advanced after that source cutoff; the 21 tracked proof inputs in
++`freeze.json` are byte-identical at the freeze base, observed checkout, and
++observed `origin/main`. This packet owns only this directory; no authority
++document, index, plan, graph, or ledger was changed by this packet.
+diff --git a/research/autonomous-20260923/campaign-r7-delta/proof.md b/research/autonomous-20260923/campaign-r7-delta/proof.md
+new file mode 100644
+index 00000000..37d175e3
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r7-delta/proof.md
+@@ -0,0 +1,313 @@
++# Actual-source exclusion of the nodal III* Delta pair
++
++**Status:** AUTHOR-PROOF + EXACT-COMPUTATION-SCOPED, pending fresh Astra Low review.
++**Base:** `4da77022870789282966614411f775bd970e53a6` (fetched `origin/main` agrees).
++**Owner:** `/root/campaign_r7_delta`; only this research directory is owned here.
++No authoritative status, graph, plan, index, or registry file was changed.
++
++## Claim and exact scope
++
++Let
++
++\[
++ C_1: y^2=x(x+1)^2,\qquad
++ C_2: (y-e)^2=(x-b)(x+1+b/2)^2.
++\]
++
++Put `z=e^2` and define the three nodal III* Delta components
++
++\[
++ A:b^3+b^2+4z=0,\quad
++ B:b^3+2b^2+8z=0,\quad
++ T:(3b+4)^3+108z=0.
++\]
++
++**Theorem.** No plane Keller map of any degree \(\mu>1\) has complete ramified
++nonproper support exactly \(C_1\cup C_2\) at a point of \(A\cup B\cup T\),
++up to affine equivalence. Arbitrary inactive nonproper components are allowed
++at the cited purity/OB/Euler scopes. The whole auxiliary line `b=-2/3` and the
++order-four point `(-4/3,0)` are included through their already reviewed
++exclusions. At `(0,0)`, where the two displayed cubics coincide, the support
++is the single nodal cubic and is treated as such.
++
++The plane-specific inputs are the exact affine complement group, the local
++branch disjoint-support rule (OB) for a source `C^2`, and at the exceptional
++local-generation points the reviewed finite-normalizer source Euler budget.
++This packet proves neither unrestricted JC2 nor a dimension-free statement.
++
++## 1. The three connected true strata
++
++The normalizations used below are exact:
++
++\[
++\begin{array}{c|c|c}
++\text{locus}&(b,e)&\text{open parameter set}\\
++\hline
++A&(-1-4u^2,\;u(-1-4u^2))&u(4u^2+1)(12u^2+1)(36u^2+1)\ne0\\
++B&(-2-2s^2,\;-s(1+s^2))&s(1+s^2)(3s^2+2)(3s^2-1)\ne0\\
++T&(-36t^2-4/3,\;108t^3)&t(54t^2+1)(81t^2+1)(27t^2-1)\ne0.
++\end{array}
++\]
++
++Each open parameter set is `C` with finitely many points removed, hence
++path-connected. The parametrizations are one-to-one on these opens; the
++double points of the `A`/`B` normalizations map to `(b,e)=(0,0)`, and the
++cusp parameter of `T` is `t=0`, all of which are removed.
++
++For `A`, use the normalization `x=w^2, y=w^3+w` of `C1`. Substituting it
++into `C2` gives the exact factorization
++
++\[
++ (w^3+w-e)^2-(w^2-b)(w^2+1+b/2)^2
++ =\frac{(4u^2+1)(w^2+1)(12u^2+8uw-1)}4.
++\]
++
++The two roots `w=±i` are the two branches of the `C1` node `(-1,0)`; the
++third root is finite because `u!=0`. It is distinct from `±i` because the
++product of the last factor at `i` and `-i` is
++`(4u^2+1)(36u^2+1)`, nonzero on the open. Thus at `(-1,0)` the two `C1`
++branches and the smooth `C2` branch have pairwise distinct tangents, and the
++third finite intersection is a separate smooth transverse crossing. The
++`C2` node is free: its point lies on `C1` exactly when `B=0`, while
++`Res_z(A,B)=-4b^3` makes `A∩B` only `(0,0)`. Also `b!=-2/3`, so `C2` is
++nodal rather than cuspidal. The second `C1` tangent could coincide with a
++node branch only when
++`b^2(4+3b)^2+64e^2=b^3(9b+8)=0` on `A`; the two possibilities are precisely
++the removed origin and the `A∩T` node-tangency point.
++
++For `T`, the same normalization gives
++
++\[
++ (w^3+w-e)^2-(w^2-b)(w^2+1+b/2)^2
++ =\frac4{27}(9tw-1)^2(81t^2-18tw-1).
++\]
++
++There is one finite intersection of multiplicity two at `w=1/(9t)` and one
++simple transverse intersection at `w=(81t^2-1)/(18t)`. They are distinct
++unless `27t^2=1` (`B∩T` at `b=-8/3`); the double point is a `C1` node branch
++only if `81t^2+1=0` (`A∩T` at `b=-8/9`). The `C2` node meets `C1` only on
++`B∩T` or the removed cusp line. The factors `54t^2+1` remove exactly the
++cuspidal members `b=-2/3`. Thus on `T`-open there are two free ordinary nodes,
++one smooth order-two tangency, and one separate smooth transverse crossing.
++
++The `B` stratum is the component-swapped image of `A`. Explicitly, when
++`c=1+3b/2 != 0`, choose `lambda` with `lambda^2=c^3` and set
++`X=(x-b)/c`, `Y=(y-e)/lambda`. Then the old `C2` becomes the fixed `C1`,
++and the old `C1` becomes a member with
++`b'=-b/c`, `e'=-e/lambda`. Exact substitution gives
++`A(b',e'^2)=B(b,e^2)/(2c^3)` and
++`B(b',e'^2)=2A(b,e^2)/c^3`; hence `B=0` maps to `A=0`. The excluded `B`
++points map to the excluded `A` points: `b=-2,e=0` to `b'=-1,e'=0`, the
++origin to itself, `b=-2/3` is the `c=0` case, and `b=-8/3` to `b'=-8/9`.
++The sign choice of `lambda` is absorbed by `Y\mapsto-Y`, which preserves the
++fixed `C1` and the open `A` stratum.
++
++At infinity use `u_inf=X/Y`, `v=Z/Y`; the line at infinity is `v=0` and the
++unique point of either cubic there is `(0,0)`. Each component is smooth there
++and has contact order three with the line. Solving the two branch equations
++gives
++
++\[
++ v_1=u_{\rm inf}^3+2u_{\rm inf}^5+5u_{\rm inf}^7+O(u_{\rm inf}^8),\quad
++ v_2=u_{\rm inf}^3+2u_{\rm inf}^5+2e u_{\rm inf}^6
++       -\frac{b(3b+4)}4u_{\rm inf}^7+O(u_{\rm inf}^8).
++\]
++
++Thus `v2-v1=2e*u_inf^6+O(u_inf^7)`: on every open stratum `e!=0`, so the
++two branches have contact exactly six. This explicitly includes the boundary
++pair; it prevents losing or gaining a fibre at infinity during transport.
++
++These finite and infinite data give a simultaneous embedded resolution over
++each parameter open. All local branches are smooth; the contact trees are
++fixed (ordinary nodes/crossings, an ordinary triple point on `A`/`B`, an
++order-two tangency on `T`, and the three-branch infinity germ with pairwise
++contacts `3,3,6`). The points are sections: on `A`, the extra point is
++`w=(1-12u^2)/(8u)`; on `T`, the tangency and transverse point are
++`w=1/(9t)` and `w=(81t^2-1)/(18t)`; the nodes and the infinity point are
++given by their displayed formulas. The exclusions proved above make all
++these sections disjoint and keep the leading contact coefficients nonzero.
++Blow up the singular sections and then the successive infinitely-near
++sections dictated by the contact trees. At an ordinary node or triple point
++the first blow-up separates the distinct tangent branches; at the order-two
++tangency one further blow-up separates the two smooth transforms; at
++infinity the contacts `3,3,6` prescribe the same finite sequence of centers
++throughout the base, with the C1/C2 separation coefficient `2e` nonzero.
++Thus the total transform plus exceptional divisors is relative normal
++crossings after a fixed sequence of blow-ups. This is a simultaneous
++embedded resolution, not an inference from constant discriminant degree or
++from sampled fibres. The resolved family is proper over a compact parameter
++path and its strata are submersive; Thom's first isotopy lemma gives a local
++ambient isotopy, and isotopy extension descends it through the blow-downs to
++`(P^2, C1 ∪ C2 ∪ L_infinity)`. Along a path these local isotopies patch.
++Since
++`C^2 \ (C1 ∪ C2)=P^2 \ (C1 ∪ C2 ∪ L_infinity)`, the full affine complement
++group and every labeled component meridian are preserved. This is the global
++transport step; the x-projection discriminant is not used to define the
++strata.
++
++In particular, the old x-projection exceptional loci `b=0,-1,-2` and the
++other vertical-critical-value collisions are not automatically removed.
++Whenever the projective pair above has the stated fixed local contact tree,
++those parameter values stay inside the same open and inherit its group.
++Only the true exceptional points listed in Section 4 are treated separately.
++
++## 2. Exact anchor groups, with an independent oracle
++
++The anchor for `A` is `u=-1`, `(b,e)=(-5,5)`; the anchor for `T` is
++`t=1/3`, `(b,e)=(-16/3,4)`. Both are exact rational points. The copied
++`zvk_gen.sage` uses Sage/Sirocco's exact affine Zariski--van Kampen routine
++on the corresponding degree-four polynomials. In the x-projection the raw
++presentation has generators `x0,x1,x2,x3`; the component meridian dictionary
++is `C1:{x0,x2}`, `C2:{x1,x3}` at both anchors.
++
++At `A`, the printed raw relators numbered zero-based `12,14,15` are
++
++\[
++ x_0x_2^{-1},\qquad
++ x_1x_2x_1^{-1}x_2^{-1},\qquad
++ x_2^{-1}x_0x_1x_0^{-1}x_2x_3^{-1}.
++\]
++
++They give `x2=x0`, `[x1,x0]=1`, `x3=x1`. At `T`, raw relators `13,17,18,2`
++are
++
++\[
++ [x_0,x_2],\quad [x_1,x_2],\quad
++ x_2^{-1}x_0x_1x_0^{-1}x_2x_3^{-1},\quad
++ x_0x_3^{-1}x_2x_3x_0^{-2}.
++\]
++
++The first two make `x2` commute with `x0,x1`; the third gives
++`x3=x0*x1*x0^-1`, which also commutes with `x2`; the last then gives
++`x2=x0`. Thus again `x3=x1` and `[x0,x1]=1`. In both cases the full
++presentation is generated by the two component meridians and is a quotient
++of `Z^2`. Alexander duality for two distinct irreducible affine components
++gives `H1(C^2-(C1∪C2);Z)=Z^2`, with these meridians as a basis. Therefore no
++additional relation is possible and the full group is exactly `Z^2`.
++
++`group_reduction.g` independently feeds just these selected exact relators
++to GAP's Tietze simplifier; it returns two generators and the single
++commutator relator in both cases. The distinct sheared affine projection
++`X=x+y/5`, run through Sirocco, also returns a two-generator commutator
++presentation at both anchors. Its extra projection meridian entry is not
++used as a component meridian. Finally, `bm_own.py` is an independent
++no-Sage/no-Sirocco numerical root-tracking and Hurwitz implementation; its
++x and sheared presentations at both anchors reduce in GAP to the same
++commutator group, with low-index profile `[1,4,8,15,21]`. This last check is
++behavioral corroboration only. The proof uses the exact Sirocco presentations,
++the hand Tietze reductions, and `H1=Z^2`, not numerical root tracking or
++finite subgroup census.
++
++By connectedness and the equisingular isotopy above, these exact anchor
++groups give
++
++\[
++ \pi_1(C^2-(C_1\cup C_2))\cong Z^2
++\]
++
++at every point of `A-open`, `T-open`, and, by component swap, `B-open`.
++
++## 3. Actual-source consumer on the open strata
++
++Suppose an actual plane Keller map had complete ramified support `C1∪C2`
++at a point in one of these opens. Purity gives the transitive source action
++of the full complement group; inactive nonproper components do not alter
++this factorization. Since the group is abelian, the two branch meridians of
++either nodal component, which are conjugate in the complement, have equal
++permutation images. At that node Theorem A/OB makes the supports of these
++two distinct branch meridians disjoint. Equal disjoint supports force the
++component meridian to be trivial on the entire source sheet set. That
++contradicts that the component is ramified. This is the reviewed Lemma N
++consumer (the free-node convenience condition is unnecessary because OB
++also applies when the other component passes through the node).
++
++No retained sheet is discarded in this step: equality and disjointness are
++statements about the full permutation action on all `mu` source sheets.
++Inactive decorations are covered by the reviewed purity/OB scope. This is
++where the original plane source enters; a non-Keller topological cover of
++the same complement does not receive OB.
++
++## 4. Complete pointwise exception coverage
++
++The exact resultants are
++
++\[
++ \operatorname{Res}_z(A,B)=-4b^3,\quad
++ \operatorname{Res}_z(A,T)=4(9b+8)^2,\quad
++ \operatorname{Res}_z(B,T)=4(3b+2)(3b+8)^2.
++\]
++
++On `e=0`, the three loci have respectively `b=0,-1`; `b=0,-2`; and
++`b=-4/3`. Hence the only points removed from the three open normalizations
++are covered as follows:
++
++| Exception | Actual support/local type | Actual-source exclusion |
++|---|---|---|
++| `A`: `(-1,0)`; `B`: `(-2,0)` | Ordinary triple point: a node of one cubic plus a smooth branch of the other, with three distinct tangents | In this packet, exact Sirocco marked braid presentations plus GAP prove the local meridians at the triple point have index one in the full affine complement (`b-1-generation.log`, `b-2-generation.log`). All branches at the point are smooth. The reviewed Lemma LG then excludes every transitive actual-source action using the owning-branch OB rule and the `mu-1 >= m_K` source Euler budget. |
++| `(0,0)` on `A∩B` | `C1=C2`, a single irreducible nodal cubic | Its exact affine complement group is `Z` (`origin-group.log`; also van Kampen gives the half-twist equality and node commutator). The two node-branch meridians are equal and OB-disjoint, so Lemma N forces the only component unramified. |
++| `A∩T`: `b=-8/9`, `e^2=-16/729` | C2 tangent to one branch at the C1 node; this includes the nonabelian A4 complement control | Reviewed Lemma LG excludes both signs. The A4 quotient is only an unmarked complement control and fails source OB at the triple point; it is not promoted to a source action. |
++| `B∩T`: `b=-8/3`, `e^2=16/27` | C1 passes through the C2 node with one tangency | Reviewed Lemma LG excludes both signs. |
++| `T`: `(-4/3,0)` | Isolated order-four pair | Theorem O4, independently Luna-reviewed, excludes all degrees and arbitrary inactive decorations. |
++| `b=-2/3` | C2 is cuspidal; this line intersects the Delta loci | Reviewed Theorems L, M and M* cover the entire line (`e=0`, generic `e`, and `27e^2∈{-1,-2}` respectively). |
++
++For the two fresh LG computations, the exact local marked data are:
++`b=-1,e=0`: the local fibre at `x=-1` has curve labels `[C1,C1,C2]` and
++GAP gives local-meridian subgroup index `1`; `b=-2,e=0`: the local fibre at
++`x=0` has labels `[C2,C1,C2]` and the same exact index `1`. The tangent lines
++are respectively `dy=±i dx` and `dx=0`, and `dy=±sqrt(2)dx` and `dx=0`;
++thus the local branches are smooth and pairwise transverse as required by
++LG. No sampled group is used at the A4 point or the N2 tangency point.
++
++These cases exhaust the three resultants, the `e=0` intersections, the cusp
++line and the order-four parameter. In particular, b-values `0,-1,-2` that
++are only x-projection meetings lie in the already treated open strata; the
++two actual e=0 meetings are instead certified by LG. This fills the full
++residual nodal III* Delta support after the reviewed O4 and b=-2/3 results.
++
++## 5. Hostile controls, first gap, and reproduction
++
++The required N1 node-tangency control is retained without overclaim: at
++`b=-8/9,e=4i/27`, the exact unmarked affine complement has a nonabelian A4
++quotient, so unstratified Z2 constancy is false. The source exclusion there
++comes from the separately reviewed local-generation Lemma LG, not from
++abelianity. The packet also keeps the complete source action and retained
++fibres in the O4/LG adapters; it never identifies fixed sheets with retained
++sheets.
++
++The load-bearing bridge is the projective pair equisingularity in Section 1.
++It reconstructs all finite and infinite contact trees, shows the local
++blow-up centers stay disjoint sections on each connected parameter open,
++and constructs a simultaneous embedded resolution before invoking isotopy.
++Fresh review should focus there,
++then reconstruct the raw-anchor Tietze reductions and the exception
++composition. If the isotopy application fails, the exact residual is the
++family-to-complement-group transport; the two exact anchors alone would
++remain only scoped controls.
++
++Reproduction, each local run bounded by 120 seconds, from this directory:
++
++```
++timeout 120 sage -python strata_oracle.py
++timeout 120 sage zvk_gen.sage '-5' '5' '0' raw
++timeout 120 sage zvk_gen.sage '-5' '5' '1/5'
++timeout 120 sage zvk_gen.sage '-16/3' '4' '0' raw
++timeout 120 sage zvk_gen.sage '-16/3' '4' '1/5'
++timeout 120 sage -python bm_own.py -5 5 0 > A-own-x.g
++timeout 120 sage -python bm_own.py -5 5 1/5 > A-own-shear.g
++timeout 120 sage -python bm_own.py -16/3 4 0 > T-own-x.g
++timeout 120 sage -python bm_own.py -16/3 4 1/5 > T-own-shear.g
++timeout 120 /var/tmp/sage-10.9-current/local/bin/gap -q -m 512m < group_reduction.g
++timeout 120 sage origin_group.sage
++timeout 120 sage bm_marked.sage '-1' '0' '0'
++timeout 120 sage bm_marked.sage '-2' '0' '0'
++```
++
++The four `A/T-own-*.g` files were separately run through GAP 4.14; the two
++local-generation presentations `bm_b-1_e0_eps0.g` and
++`bm_b-2_e0_eps0.g` were separately run through `gen.g` in GAP. The exact
++outputs are kept beside this proof. No Slurm job or protected host was used.
++
++**Dimension-three control.** `docs/control-normalization.md` has a smooth
++three-dimensional target and a discriminant surface; it has no pair of
++plane curve components, no plane complement presentation, and no
++source-C2 nodal OB/Euler interface. No step here applies to that control.

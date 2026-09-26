@@ -1,0 +1,8 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "files": {
+    "lead-constant-profile.md": "826b3ba415ca912534692b4635730e0732664096a6c29a669ce11f1489156543",
+    "lead-euler-residue.md": "0079f764770ca5f4d63e8820d22ef0852b758d394a805622c69dd2ffdc06248f"
+  },
+  "patch_sha256": "a4bdf06991f3db84d78634225411b720d02f18630a43b9cc27caedff9549874a"
+}

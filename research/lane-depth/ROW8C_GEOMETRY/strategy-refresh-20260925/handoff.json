@@ -1,0 +1,412 @@
+{
+  "packet": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925",
+  "task_base": "2bbc15bc041e8fed4a4b961c449d4336924e81e5",
+  "plot_source_base": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+  "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "disposition": "Strategy refresh finished; unrestricted JC2, row-8c exclusions and source adapters remain open.",
+  "recommendation": "Keep ROW8C_GEOMETRY primary. Couple the actual seven-root partition to each retained prime degree, genus and complete ramification divisor for one unchanged P,Q.",
+  "ready_first": [
+    "01 signed factor valuations",
+    "04 complete cross-factor contact",
+    "07 global polynomial critical ideal",
+    "15 H infinity-atypical values"
+  ],
+  "not_dispatched": [
+    "Active based monodromy",
+    "Active local m7 incidence"
+  ],
+  "controller_authority": "No authority edits, staging, commits or pushes by this worker. Later controller integration is outside the frozen visual snapshot.",
+  "children": [
+    {
+      "agent": "/root/astra_strategy_refresh/source_polynomial_jets",
+      "execution": "completed",
+      "status": "Fresh independent PASS for the triangular repair, finite-order scope only",
+      "result": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/corrected-result.md",
+        "sha256": "1075bfb0487b3a900f1a758ea3e923b76109b82d58540ad7d82fd069c61b778c",
+        "bytes": 10083
+      },
+      "repair": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/repair.md",
+        "sha256": "ded5c4fafe4398499937685c8dc6fcc01869e1fd9bfc645348fd4445af386157",
+        "bytes": 3494
+      },
+      "freeze": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/freeze.json",
+        "sha256": "2983856983a85294699c6b399278afcd8b1071bdb9be4447737dea8886a72f52",
+        "bytes": 5826
+      },
+      "patch": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/candidate.patch",
+        "sha256": "40ed414c52012fe62b917a3fbadd6783bff406f3078fef48b4562e97e4dd7670",
+        "bytes": 4709
+      },
+      "review": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/review-fresh-luna-low/review.md",
+        "sha256": "f33a7a14923f56929e7afd57ea52107519a8d9af77a9b2d447fa68df38264341",
+        "bytes": 6064
+      },
+      "reviewer": "/root/review_source_jets_repair",
+      "scope": "For every finite N, embedded-source jets and finite Jacobian corrections; N-dependent pairs and degree bounds.",
+      "limit": "No single exact global Keller pair, formal-limit source membership, or full normalizer inventory.",
+      "superseded": "The original direct coefficient sum was invalid despite the initial scoped PASS. The original result, patch and review are preserved; only the independently reviewed triangular repair is consumed."
+    },
+    {
+      "agent": "/root/astra_strategy_refresh/canonical_incidence_adapter",
+      "execution": "completed",
+      "status": "Fresh independent PASS WITH SCOPE",
+      "result": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/result.md",
+        "sha256": "a52e6858b47d424e62aaeae176b8710b3b4a54dafefebc4928a302f08a8fcc04",
+        "bytes": 7340
+      },
+      "freeze": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/freeze.json",
+        "sha256": "65ca6ec6c52411a438e26c0899330a7e2bbf14603e03b3f30856b2b1a7653299",
+        "bytes": 4057
+      },
+      "patch": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/candidate.patch",
+        "sha256": "73e6e12e6ad9676a3c21b65d631dc4169c9b2e669d48c8e72cdb21444092e1e0",
+        "bytes": 7902
+      },
+      "review": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/review-luna-low-20260925/review.md",
+        "sha256": "1c133e8080d45d793ed5e3490ff94a3a7e6ccfa29fe8ae7726fdb40240fe7c5e",
+        "bytes": 6380
+      },
+      "reviewer": "/root/review_canonical_incidence",
+      "scope": "Same-source retained-prime cofactor, residue and divisor identities; corrected m7 residue orientation.",
+      "limit": "The degree identity is RH; no genus, degree, incidence or cross-factor bound. Missing boundary rationality is not retained rationality."
+    },
+    {
+      "agent": "/root/astra_strategy_refresh/critical_level_fibration",
+      "execution": "completed",
+      "status": "AUTHOR ANALYSIS; independent mathematical review pending",
+      "result": {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/critical-level-fibration/result.md",
+        "sha256": "d468814a6534df398060ef4600ff5154a13ee56e7c6c7e7e880ce17e62c7aa1b",
+        "bytes": 11089
+      },
+      "scope": "Local primary-literature hypothesis checks and proposed full Euler/omitted-place/node-preimage ledger.",
+      "limit": "No source exclusion or accepted new Euler adapter; all other active components and infinity data remain open.",
+      "editorial": "Only the setup paragraph was subsequently repaired for malformed mathematical escape sequences; theorem content was not changed."
+    }
+  ],
+  "external_reviewed_conductor": {
+    "owner": "controller; outside this strategy packet",
+    "status": "Fresh independent PASS at exactly two selected m9 source adapter points",
+    "result": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/repair-after-review/repair.md",
+      "sha256": "69958beafaa4056f4b8d46aeb55d028578ba6ba72be4cedce4489a1730bfbb9d",
+      "bytes": 6698
+    },
+    "freeze": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/repair-after-review/freeze.json",
+      "sha256": "7f0864b49e3fe8d8e09559364e95396d08ce6506560eba900a9bb646b2d7f4d5",
+      "bytes": 4369
+    },
+    "review": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/repair-after-review/review-fresh-luna-low/review.md",
+      "sha256": "5ec2c6af93df7f629eea3f559a0b9c044e55adc5bc7937b164de7e0171db4fe2",
+      "bytes": 4604
+    },
+    "scope": "Separate target conductor from actual-prime conductor; actual conductor is the unit ideal at the two selected smooth points.",
+    "limit": "Actual conductors elsewhere and m7 correction lengths remain open; no complete incidence bound."
+  },
+  "visual_validation": {
+    "figures": 5,
+    "rendered_files": 20,
+    "color_and_grayscale_inspected": true,
+    "finite_checks": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/data/checks.json",
+      "sha256": "c5a89d4f8a2e086ea9d532311fd2e08c51da236e91579aaf19d501749eff3f2f",
+      "bytes": 485
+    },
+    "deterministic_second_render": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/reproducibility.json",
+      "sha256": "f22c2972c5dc11128849bda7aeb26ad8af0192b4cb7f7c2a171af78ad8a11d78",
+      "bytes": 2364
+    },
+    "inference": "No new contradiction. Known equation-level flexibility sharpens the need for a source coupling theorem."
+  },
+  "artifact_manifest": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/README.md",
+      "sha256": "27444fcef77c19345d0225c74894462f76e36f2d2284172ff7219b0c56d9631c",
+      "bytes": 3376
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/build_data.py",
+      "sha256": "5d55df585b9ae398bee714733ed88134ab355fb8db1c01e98e8284d4b2da48cb",
+      "bytes": 5044
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/check_render_reproducibility.py",
+      "sha256": "69146a7ce3ed4841b65a4e8e87cf48c6ddae598e57cd41fbece612b933637b86",
+      "bytes": 1447
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/candidate.patch",
+      "sha256": "73e6e12e6ad9676a3c21b65d631dc4169c9b2e669d48c8e72cdb21444092e1e0",
+      "bytes": 7902
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/freeze.json",
+      "sha256": "65ca6ec6c52411a438e26c0899330a7e2bbf14603e03b3f30856b2b1a7653299",
+      "bytes": 4057
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/result.md",
+      "sha256": "a52e6858b47d424e62aaeae176b8710b3b4a54dafefebc4928a302f08a8fcc04",
+      "bytes": 7340
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/review-luna-low-20260925/review.md",
+      "sha256": "1c133e8080d45d793ed5e3490ff94a3a7e6ccfa29fe8ae7726fdb40240fe7c5e",
+      "bytes": 6380
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/critical-level-fibration/result.md",
+      "sha256": "d468814a6534df398060ef4600ff5154a13ee56e7c6c7e7e880ce17e62c7aa1b",
+      "bytes": 11089
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/candidate.patch",
+      "sha256": "48ecc31cc25d8e3540c40efc1fdf825f255be6bad9b66df57b80e6251217276e",
+      "bytes": 9150
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/freeze.json",
+      "sha256": "4e992ec52d355fb98a52d57ac3256779d628ac4bf63c6969f74ad32bc5cfc2b2",
+      "bytes": 4678
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/candidate.patch",
+      "sha256": "40ed414c52012fe62b917a3fbadd6783bff406f3078fef48b4562e97e4dd7670",
+      "bytes": 4709
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/corrected-result.md",
+      "sha256": "1075bfb0487b3a900f1a758ea3e923b76109b82d58540ad7d82fd069c61b778c",
+      "bytes": 10083
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/freeze.json",
+      "sha256": "2983856983a85294699c6b399278afcd8b1071bdb9be4447737dea8886a72f52",
+      "bytes": 5826
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/repair.md",
+      "sha256": "ded5c4fafe4398499937685c8dc6fcc01869e1fd9bfc645348fd4445af386157",
+      "bytes": 3494
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/review-fresh-luna-low/review.md",
+      "sha256": "f33a7a14923f56929e7afd57ea52107519a8d9af77a9b2d447fa68df38264341",
+      "bytes": 6064
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md",
+      "sha256": "f2a832e2b44074cba0031be8938e6c49231f4fc6f1e9c79368897f0a06fbbcc8",
+      "bytes": 8549
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/review-independent-luna-low/review-freeze.json",
+      "sha256": "4a3f230c7c6ad2628f14678f1aa6e31322825e614835c13e7716524c3e1fe50e",
+      "bytes": 2393
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/review-independent-luna-low/review.md",
+      "sha256": "d0474f7c4623fbfbab918197eed5788d9cb5854eb9e547727b68afb788a7f12c",
+      "bytes": 3954
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/data/checks.json",
+      "sha256": "c5a89d4f8a2e086ea9d532311fd2e08c51da236e91579aaf19d501749eff3f2f",
+      "bytes": 485
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/data/graph.json",
+      "sha256": "331ab446db58287331a9c87305dfc45b779732241b832f31cc52211e20240108",
+      "bytes": 51034
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/data/ledgers.json",
+      "sha256": "c3a492725aae4f0586b18af0e6fffcb325b0ed7153b500c7a20c4bda7b47cbc2",
+      "bytes": 157584
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/data/uncommitted-inputs.patch",
+      "sha256": "8e42e501accdfb92cc26a58962ced46570437636dd11a7a3b3b02062d224aca7",
+      "bytes": 7485
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/evidence-index.md",
+      "sha256": "80ea263689f416407710d96c7b478ee1fbb1718d0ed9d73aa03251d4952b7d9a",
+      "bytes": 8663
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figure-specs.md",
+      "sha256": "e36ac0bf6d3b83e1ce77d860b29bedb5cffada24f259ac241a06c7eadac3de1a",
+      "bytes": 7191
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/00-overview-gray.png",
+      "sha256": "89c5c7bdc632090206d3377e4be19c2ae710eab6f9d2c15410377d71e781d341",
+      "bytes": 88896
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/00-overview.pdf",
+      "sha256": "8af3ab135ec1a672b00a6f8daa6ffc270e374638a51da46ef467e6175018bed3",
+      "bytes": 32915
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/00-overview.png",
+      "sha256": "d5ceef820a6c72fb4a4ecc77d8d3a18db9d1a3b0f0d8be2c82825f1c604be27e",
+      "bytes": 170336
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/00-overview.svg",
+      "sha256": "244551761281b5abbf44b2e783afc099837cc45e7727658445753e709ca61aaf",
+      "bytes": 15426
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/01-live-structure-gray.png",
+      "sha256": "d1cc390dd8f95a23f8151fc24dd7dc97ca0f7934f6f8027c57d864838d5e5812",
+      "bytes": 296534
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/01-live-structure.pdf",
+      "sha256": "b1426385596fd451aa3b804d24c53ada04e4b00a2ccca982ae30a1fe992674c9",
+      "bytes": 67169
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/01-live-structure.png",
+      "sha256": "8030718656022d10189bc2b58c76806f62c25b7217f20f2db2876d694917c0e9",
+      "bytes": 609254
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/01-live-structure.svg",
+      "sha256": "6f3ef15c128b82bf08a0f80d95ab4a94f491de51404e78563f85d6df4b8e520d",
+      "bytes": 150724
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/02-m9-root-ledgers-gray.png",
+      "sha256": "58447080fce3cd065304ad4d00cf64fd5b3c2d4052b6d4620611ee7bbd943b1d",
+      "bytes": 151542
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/02-m9-root-ledgers.pdf",
+      "sha256": "1779f6de04f8144c4d7bcf64c1de3c923190bb9b76e4490b68c5f722ba3e05b1",
+      "bytes": 38271
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/02-m9-root-ledgers.png",
+      "sha256": "f92895fe0b47c963f045adc2bb59c5204ed8482bff9da92025a8dab049e94fc5",
+      "bytes": 328739
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/02-m9-root-ledgers.svg",
+      "sha256": "9753df437a7743a06a1c321f85282165df831f788fa971dbb0f816f35911a3b7",
+      "bytes": 130060
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/03-m7-different-incidence-gray.png",
+      "sha256": "8134e85ff446246ac58aaf86bbbdd8a3b2424c645b86fb5ae2cf7a42d07754dc",
+      "bytes": 207119
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/03-m7-different-incidence.pdf",
+      "sha256": "99b542cf4613541818b1e273f66a1d67b3dacef462b103a8ecd9631f8832cefd",
+      "bytes": 39883
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/03-m7-different-incidence.png",
+      "sha256": "68ebd2e6e34cf374115c02a6c01b27e0fd3f6f0f3aaa5dc6fae38257c6482349",
+      "bytes": 471553
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/03-m7-different-incidence.svg",
+      "sha256": "b57d526299e800aff2f78e8e2675429c01006560fc02595b15cba39d76bfe557",
+      "bytes": 205206
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/04-d0-contact-strata-gray.png",
+      "sha256": "8cb0b84bf3489e5bd2604b30c3f585b44c5fc7af240a633d1f072a3e925d7142",
+      "bytes": 133345
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/04-d0-contact-strata.pdf",
+      "sha256": "3d5659d3822481b7b281eb57f98a9f29fcb2e8a72b2d08d58ff677d0fe305f1d",
+      "bytes": 59015
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/04-d0-contact-strata.png",
+      "sha256": "80199614788b1593fb501361b04b71a7387cefadd517c3d460a13db455ea7a9a",
+      "bytes": 277805
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/figures/04-d0-contact-strata.svg",
+      "sha256": "de1738a1192c8fa0cd0026899147dbfd8dbf0eaab24940b5b0f26da10fea27ac",
+      "bytes": 198413
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/freeze_handoff.py",
+      "sha256": "d15fb93dd30a20e8489b9607fe9dbcbbe4baec4ced96ca994c90a40335c2d525",
+      "bytes": 6342
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/freeze_inputs.py",
+      "sha256": "bf16fb74daaa5f300ecc58c66d4bd1fe2c805fbaa38cdd080cbb5637175a3342",
+      "bytes": 7169
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/integration-notes.md",
+      "sha256": "26b82afe0e304960276ccf94285ef01b264c05652bf69ad422011b15d87c5bc1",
+      "bytes": 2324
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/plot_common.py",
+      "sha256": "ba559ad76d4c99e671618ecf5b8ebc19f45b6e0f781f205e34e5e7405229df2c",
+      "bytes": 1209
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/plot_ledgers.py",
+      "sha256": "d48ccbe505c249728ed09992a7e449da62c4ae482f7f97d6673c5837617cdddc",
+      "bytes": 10924
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/plot_structure.py",
+      "sha256": "55fd6f749ea96af2964799089cee3758220c2b2beaf1376abcb46d26e3fbfeed",
+      "bytes": 5616
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/reproducibility.json",
+      "sha256": "f22c2972c5dc11128849bda7aeb26ad8af0192b4cb7f7c2a171af78ad8a11d78",
+      "bytes": 2364
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/sources.json",
+      "sha256": "e50eaf7b1023fbc6983a50b044195b33c4b26a64481a4e9092293954115801a7",
+      "bytes": 9656
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/strategy-memo.md",
+      "sha256": "96ed9e80202be6b839cfcbcb933e5ad1049ba6723e6c42157d470dc68f1ba217",
+      "bytes": 11439
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/theorem-shortlist.md",
+      "sha256": "2150ef5a216000b0d82027ccc07379163473be08a4ed47a475f5cc10ef79495a",
+      "bytes": 18029
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/visual-findings.md",
+      "sha256": "9d6da858e08cffb842de21328d55b8b6ebf54352f2f3030f65af174db9599706",
+      "bytes": 5757
+    }
+  ],
+  "packet_digest_sha256": "5cafe43d1b7dcfaaec57011cc3a6b27c12d98e212daef7ae317dd9ea6715769c",
+  "packet_digest_recipe": "SHA-256 of sorted manifest lines: lowercase SHA-256, two ASCII spaces, repo-relative POSIX path, newline. Excludes handoff.json itself and caches; includes all other owned files."
+}

@@ -1,0 +1,15 @@
+{
+  "base_commit": "c06ec320ddceb6a1fda3d56d0889cf1467cd7fab",
+  "observed_head": "c76bcfdf61768dd3c3949064718015ee6571f37d",
+  "patch_sha256": "1194e79b32d9d5fc5181683f5e92fcca18b1a936d5b3f2ccf9fcf73ff41eb505",
+  "files": {
+    "research/coord-20260924/higher-r-folds/proof.md": "e075d5f233cd74d3d8e5f5ed7bd6fb1025f9a68fc71920e357a8411c12f9bb22",
+    "research/coord-20260924/higher-r-folds/check_anchor.py": "e93985065feae9bce18e80d7e4bf42f12b930920dcef0c413e539f078879184c",
+    "research/coord-20260924/higher-r-folds/check_anchor.log": "37922f95d698b67a577d7731fdef8833dd41160469b6c3bbe487ea21baa8c380"
+  },
+  "dependencies": {
+    "research/coord-20260924/higher-projection-cusp-frame/proof.md": "64609102d8865b746fae33116b4fdd14eb2b739f1a2f7b5692c765878d8f6c6d",
+    "research/coord-20260924/higher-projection-cusp-frame/review-luna-low.md": "143a2a22c6d483d38e57fd862ffeb844206d811f14a60756b70a136979b9f394"
+  },
+  "evidence": "AUTHOR-PROOF; exact mixed anchor check passed; fresh independent review pending"
+}

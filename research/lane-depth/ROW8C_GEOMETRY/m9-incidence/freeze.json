@@ -1,0 +1,55 @@
+{
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "synthesis_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/synthesis.md",
+  "synthesis_sha256": "b601eb197739704386b5948a722abafc20f5f70b14f2f263e8279a6b90a8428e",
+  "source_pin_manifest": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-pins.json",
+  "source_pin_manifest_sha256": "d9b320c092269a48b626eaeb1844cea2fa2312dedecb04a0370feec26085812f",
+  "job_outputs": [
+    {
+      "job": "local-rings",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md",
+      "sha256": "c2f1a4345d216e363c011b9b2730212a64a54149f57c0a8a52d389321e746f82"
+    },
+    {
+      "job": "residue-extensions",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result.md",
+      "sha256": "a1f89575f4ae09fd4fc228c4ff9eeabe0db2e7b164dc1fea1bcaabd945740fa6"
+    },
+    {
+      "job": "source-tree",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-tree/result.md",
+      "sha256": "ce54ebf6f2e71d5ec3efad5ebb1d7945e89b2ba929d3b26b3fb0ed618a133018"
+    },
+    {
+      "job": "intersection-matrix",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/result.md",
+      "sha256": "9276e60177e6461afe7106aa42f8946a40b6fb0bda8468234507a5fcd8b33400"
+    },
+    {
+      "job": "conductor-contact",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/result.md",
+      "sha256": "b022b40dbe1043b11d472607d7f92cc2af6bd90336edb04a4e104fafab521d2e"
+    },
+    {
+      "job": "blowdown-invariance",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result.md",
+      "sha256": "15f6414b4b36b56da404e66392f73b1a1789a83de97b59e02dc9f2c4f5c81c91"
+    },
+    {
+      "job": "realization-certificate",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/result.md",
+      "sha256": "ffa72c4f31773bffd6d44070ea0b7951d8ad263a706b23a76ffc2f1e1e0fe646"
+    },
+    {
+      "job": "realization-certificate-review",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/review-luna/review.md",
+      "sha256": "4440acc1ae319adecaae0a766edaba264d9bca7066185bfede5264e2e1fc7a34"
+    },
+    {
+      "job": "local-rings-review",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-low/review.md",
+      "sha256": "24908a63fc1ce50d6171123b95fcddabebed0d2b48514caa1d0123a2fcd827df"
+    }
+  ],
+  "status": "NARROWED; local-rings INDEPENDENT-PASS-WITH-SCOPE; realization-certificate INDEPENDENT-PASS-WITH-SCOPE"
+}

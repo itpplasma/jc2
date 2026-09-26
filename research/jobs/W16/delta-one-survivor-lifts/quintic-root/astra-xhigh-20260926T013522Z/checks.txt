@@ -1,0 +1,6 @@
+PASS: universal coefficient elimination and raw equilibrium determinant
+PASS: outside-scope spectral positive, negative, and derivative mutation controls
+PASS: raw pullback, divergence, and equilibrium spectrum on a polynomial automorphism
+PASS: hostile control satisfies every E row but fails full power/Wronskian input
+PASS: zero-J full power/membership control is excluded at the inverse-Jacobian step
+ALL EXACT ORACLES PASS; independent mathematical review remains required

@@ -1,0 +1,74 @@
+{
+  "schema": "advisory-strategy-freeze-v1",
+  "created_utc": "2026-09-25T15:54:19.771076+00:00",
+  "base_commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+  "head_at_freeze": "117ed60745402fe6964669866bd2287c9da192d9",
+  "scope": "Targeted W16 strategy refresh; reviewed d9fd0002 batch with separately captured provisional continuations; no promotion",
+  "head_scope_note": "HEAD advanced during work. Later authoritative state is not substituted for the pinned assessment base.",
+  "plan_path_note": "docs/PLAN.md absent; authoritative PLAN.md at repository root used.",
+  "input_manifest": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-d9fd0002/input-records.json",
+    "sha256": "134cf0c16d7610c5b0a2cf25c5c5a2628b35ac6f7eac08f26b843d18e96807fb",
+    "base_inputs": 27,
+    "supplemental_inputs": 6,
+    "primary_literature_inputs": 1
+  },
+  "worktree_input_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-d9fd0002/worktree-inputs.patch",
+    "sha256": "05374289abc428f2b34c2edfb4e93192272d21a37e04009aa0802eb3b68a2153",
+    "semantics": "Exact supplemental text bytes relative to the pinned base, regardless of later HEAD commitment or edits; only selected inputs included."
+  },
+  "primary_source": {
+    "path": "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf",
+    "mode": "primary-literature",
+    "url": "https://arxiv.org/pdf/alg-geom/9305008v1",
+    "sha256": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a",
+    "bytes": 68186,
+    "scope": "Theorem 1.1, page 1; two-page primary proof read; registered GWOZDZIEWICZ93-INJECTIVE-LINE"
+  },
+  "memo_outputs": [
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-d9fd0002/strategy-memo.md",
+      "sha256": "c6547283b47c6259f0dff96177e0494429c46e4041caaf2f5e90601433e6cd0a",
+      "bytes": 8175
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-d9fd0002/task-context.md",
+      "sha256": "c769cf4891df88da1325dac815c711076c35375a4f6caee839358726716c7d0f",
+      "bytes": 1438
+    }
+  ],
+  "candidate_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-d9fd0002/candidate.patch",
+    "sha256": "7f33e4ce1c1f4abce0ca6221f1aa0082881797ab421efac7478c01d7c732f2b2",
+    "semantics": "Exact memo and task-context bytes; excludes manifest and freeze to avoid circularity."
+  },
+  "provisional_scope": {
+    "one_bottom_zero_line_adapter": "Controller reported fresh review running; treat as scoped closure pending review. Review not part of this input snapshot.",
+    "unweighted_primitive": "Keep provisional in this d9fd0002 assessment despite a later scoped review.",
+    "nonzero_c2": "Author-level continuation only.",
+    "simple_root_line_extension": "Suggested separately; actual restriction adapter not reconstructed or promoted here."
+  },
+  "recommendation": "Next new mechanism: actual-source q>1 all-row consumer after G>=3. Finish pending selected one-bottom-zero line adapter; keep existing nonzero-c2 effort at full termination; reopen primitive/integrality only with an independent source restriction.",
+  "verification": {
+    "kind": "Artifact integrity and prose only",
+    "patch_reconstruction": "Selected supplemental inputs and both memo outputs reconstructed byte-for-byte in a temporary directory.",
+    "base_inputs": "All recorded base bytes obtained directly from the pinned commit.",
+    "prose_checks": [
+      {
+        "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-d9fd0002/strategy-memo.md",
+        "exit_code": 0,
+        "output": "PASS"
+      },
+      {
+        "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-d9fd0002/task-context.md",
+        "exit_code": 0,
+        "output": "PASS"
+      }
+    ],
+    "mathematical_re_review": false,
+    "authoritative_files_edited": false,
+    "workers_launched": false,
+    "committed_or_pushed": false
+  }
+}

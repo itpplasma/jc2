@@ -1,0 +1,117 @@
+{
+  "review_file": "review.md",
+  "review_sha256": "14c4984b93d748b9f6ded3086a743adfe923171198695f8f0c5130528b291137",
+  "reviewer_model": "gpt-5.6-luna",
+  "reasoning_effort": "low",
+  "run_thread_id": "01a0d5da-c5e0-72a3-a54b-c90e84da8b3c",
+  "base_commit": "69dce916f1e872fe61059446686550cb1ce9d60f",
+  "candidate_path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/result.md",
+  "candidate_sha256": "8888e9892a86fa2f37d073a596c6ee7001b5a3831e6a10e0a66befe1714d51e3",
+  "candidate_patch_path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/candidate.patch",
+  "candidate_patch_sha256": "37bd262ab55df719a32054a7adb459bfd5d3d42caab73b48c9caa43533e5534d",
+  "freeze_sha256": "9d8ceae6dc1f4e66ceb36e4f1acf3fd76e9a0abf8c8154d2b7cf934275972563",
+  "frozen_inputs_verified_against_base_commit": true,
+  "frozen_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531"
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "sha256": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "cfa2c15319a5c11fd495a2d7ffb7f8556e795f8c0db571ccc7ef91a93763fa02"
+    },
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "74ed517f5b73a4b7a1bf3b3058185b38328cc776e4cf8cda443b5c21d043078d"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3"
+    },
+    {
+      "path": "docs/agent/blocker-sharpness.md",
+      "sha256": "1378f05b9c8b01ca2cbe7475191607c88da6daafacda8682a9db6cfb9c8745f4"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/result.md",
+      "sha256": "4cffc20a759f97a71b98feadcb565e7e248121a9e35efb3ae7b50ace2da7ab56"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md",
+      "sha256": "0a3d2eb495aa13a1e5a9dbdfdb8b51a6ab2cb2335ed21c70d91b7c5853bd68be"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/result.md",
+      "sha256": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md",
+      "sha256": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md",
+      "sha256": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa"
+    },
+    {
+      "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md",
+      "sha256": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md",
+      "sha256": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md",
+      "sha256": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md",
+      "sha256": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md",
+      "sha256": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+      "sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md",
+      "sha256": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f"
+    }
+  ],
+  "prior_reviews_and_audits_used_as_evidence": false
+}

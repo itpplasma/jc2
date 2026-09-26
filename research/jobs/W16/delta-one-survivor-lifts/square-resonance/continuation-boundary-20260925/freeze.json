@@ -1,0 +1,49 @@
+{
+  "task": "W16/delta-one-survivor-lifts/square-resonance",
+  "date": "2026-09-25",
+  "status": "PRECISE BLOCK; NO THEOREM-SIZED EXTENSION FOUND",
+  "base_commit": "16f152f6f5e430ddeea25de90f6a3b0c50b8ffc2",
+  "scope": "Selected q_chart=1,n=3,beta=s carrier; one same P,Q in I with kappa!=0; square ODE profiles c, c*(s-a)^4, c*(s-a)^6; source-relevant d>=3. Boundary handoff only.",
+  "inputs": [
+    {"path": "PLAN.md", "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf"},
+    {"path": "docs/frontier-index.md", "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9"},
+    {"path": "docs/agent/mathematical-contract.md", "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"},
+    {"path": "research/AGENTS.md", "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e"},
+    {"path": "docs/lane-queue.yaml", "sha256": "4cd29eeb7af8a4465ca636a300cf3ac30dbe6588beaac99c79b6e3f8c45d61c9"},
+    {"path": "docs/queue/w16.yaml", "sha256": "25b943191489073ac7bfc24240d2a2d9cb7e2200af4c5dcff808c196714a9e1c"},
+    {"path": "docs/proof-graph.yaml", "sha256": "cf0e8867e17be921853e24ffcedf0d7d3b241ab957fdfac1c8483b603d1c45e6"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/result.md", "sha256": "5ab559b475f32e88b3527ca7358498d050ee0eee04a4a856de6e505b0f70fc60"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/freeze.json", "sha256": "2a617029d9113ad093f8f7757dc7467adf4d52d3ad4c9d836f18e06bf2e615a3"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/review-independent-luna-low/review.md", "sha256": "8f3d8001a02927d5b232112c61e0ba85681d93dba9161bfd3c757e573f48853a"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md", "sha256": "a89a27918ef6b9e576b020a7e1eba6ab4353903bb1853aadde8a426132b3e2cd"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/freeze.json", "sha256": "bc1df5e7d5437bbd061e1b222e150e857f8791b4ffc9bf2e633fca0916820c26"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/review-independent-luna-low/review.md", "sha256": "8978f687c608eb2d4b36132c9785afaf3c37abc9155eda2e9b8c17ec9213a8ce"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md", "sha256": "352799ad3140c3868e95c5698e3579bdd44722070ae95365dfe19cb871eb2f6a"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/freeze.json", "sha256": "60d3b1c2f878ce73b43ceae17e27f6a3c7a5ae9696139d026b7c60a7e5561538"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/reproduce.py", "sha256": "67cbafa1b4aa15fe28fc496d3fc26a7091b442c6431d2bc2a93fc8824bdfbf21"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md", "sha256": "ff11d498f57a23f8f483c932d43e6a27368a26c5f6a608d8d9d2a444806eb9b0"},
+    {"path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md", "sha256": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748"},
+    {"path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/freeze.json", "sha256": "5e00f1ad450064b7186b60d90ea86038d03583980de0877dd15a2d76885db205"},
+    {"path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py", "sha256": "cb66bee558c2ccd0f5fb67f737ce3b249aad8878b846b444c5b80095ad9078eb"},
+    {"path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md", "sha256": "62fc765c03a0abb258d4b5c5cfd5874f39b48f888cbfa6db2e24c18728422096"},
+    {"path": "research/lane-depth/W16/all-row-algebra/intersection-syzygies/result.md", "sha256": "4a5df339a14df27cf4f4e15768c85ccad3f6e84806303a0b1da5330654c1dd85"},
+    {"path": "research/lane-depth/W16/all-row-algebra/intersection-syzygies/freeze.json", "sha256": "9f4f3a95564014d7be7a9c42dcb8c4b1a1f2492ec37258bdbb41ffdb95113fed"},
+    {"path": "research/lane-depth/W16/all-row-algebra/resultant-integrality/review-independent-luna-max/review.md", "sha256": "d8433a27adbdf6d09ad6ae2da85937755056c9b1426358065d3f47938c686f7e"}
+  ],
+  "source_worktree_patch": {
+    "base_commit": "16f152f6f5e430ddeea25de90f6a3b0c50b8ffc2",
+    "scope": "git diff --binary HEAD for tracked inputs listed above; relevant tracked diff is empty. Untracked hostile-control source is pinned by its input hashes.",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "candidate": {
+    "result": {"path": "result.md", "sha256": "9a0cfb3648cfbce68055d327c1788f9cc3f16c03005c9e808f4d263778d8fa26"},
+    "patch": {"path": "candidate.patch", "sha256": "cc8cd5ab51885773e82cb9b5988f47492772fbbc8feaf30cabd67bbdce821728"}
+  },
+  "result": "No theorem-sized same-array mechanism beyond the reviewed aligned J2 prefixes was obtained. Later R/J rows, all H membership rows, and both actual endpoints remain coupled and unresolved across the three profiles and retained parameters.",
+  "review_request": "Audit the scope boundary and frozen inputs for a known all-row mechanism or common exact obstruction. No decisive result or promotion is claimed.",
+  "nonclaims": [
+    "No full-array nonzero-kappa survivor or exclusion.",
+    "No uniform result for the constant profile, arbitrary d>=3, or unaligned roots.",
+    "No source admission, W16 closure, or JC2 conclusion."
+  ]
+}

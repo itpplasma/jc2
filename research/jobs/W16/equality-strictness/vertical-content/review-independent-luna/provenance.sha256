@@ -1,0 +1,12 @@
+# Frozen packet and review provenance
+afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47  research/jobs/W16/equality-strictness/vertical-content/result.md
+8aaaaab27fd6a9082f5d990c339fc810bf07817b3752bee24e80443dc6f5f1a5  research/jobs/W16/equality-strictness/vertical-content/candidate.patch
+31fb4d7ff374a9552fb4bc3308d8612bed0fc19842e8a790664efe5b3d25efec  research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md
+bc684b0404a95068a39320fdd4724ab635b2dbd1173ad7e97c2109c583c54382  research/controller-20260925/w16-equality-strictness/candidate.md
+874cf187b5b93a4902dc60c0fd8a08e2864ad886f88d3706438dd0ceb4574a5f  research/controller-20260925/w16-equality-strictness/freeze.json
+7f48d60ab64b47cd3899fa766ae46e338fb2b4598adf668b037c89f34aa8aca8  research/lane-depth/W16/equality-strictness/independent-proof-2/review.md
+862f9aa6bfd4ca071915b21489efc27db97b6348c1ef5c52106e5287c724e148  research/controller-20260925/w16-equality-strictness/review-resolution.md
+62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05  research/coord-20260924/queue/w16/terminal-keyform/result.md
+4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479  research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md
+57e1c3edaf6a8babf6fe0077ba98321183378696f24c378b51a0daa24b272aa7  research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md
+53c46fd0de8666bdb078f7f520d85dfca3c2a8678cd74ef0d5cdc8ccccc830fa  research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-max/review.md

@@ -1,0 +1,119 @@
+{
+  "target": "kappa",
+  "source_row_coefficients": [],
+  "residual": [
+    {
+      "monomial": [
+        [
+          "a1_0",
+          1
+        ],
+        [
+          "b1_3",
+          1
+        ]
+      ],
+      "num": -1,
+      "den": 1
+    },
+    {
+      "monomial": [
+        [
+          "a1_0",
+          1
+        ],
+        [
+          "b2_5",
+          1
+        ]
+      ],
+      "num": 1,
+      "den": 1
+    },
+    {
+      "monomial": [
+        [
+          "a1_0",
+          1
+        ],
+        [
+          "b3_7",
+          1
+        ]
+      ],
+      "num": -1,
+      "den": 1
+    },
+    {
+      "monomial": [
+        [
+          "a1_0",
+          1
+        ],
+        [
+          "b4_9",
+          1
+        ]
+      ],
+      "num": 1,
+      "den": 1
+    },
+    {
+      "monomial": [
+        [
+          "a1_0",
+          1
+        ],
+        [
+          "b5_11",
+          1
+        ]
+      ],
+      "num": -1,
+      "den": 1
+    },
+    {
+      "monomial": [
+        [
+          "a1_3",
+          1
+        ],
+        [
+          "b1_0",
+          1
+        ]
+      ],
+      "num": 1,
+      "den": 1
+    },
+    {
+      "monomial": [
+        [
+          "a2_5",
+          1
+        ],
+        [
+          "b1_0",
+          1
+        ]
+      ],
+      "num": -1,
+      "den": 1
+    },
+    {
+      "monomial": [
+        [
+          "b1_0",
+          1
+        ],
+        [
+          "b5_11",
+          1
+        ]
+      ],
+      "num": 2,
+      "den": 3
+    }
+  ],
+  "interpretation": "kappa - residual is the listed Q-linear combination of the 177 generators"
+}

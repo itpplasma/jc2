@@ -1,0 +1,16 @@
+{
+  "base": "a0e9639ee5278ca8d550477c7e6b098dbde3d757",
+  "proof_sha256": "b5a2fd2bb6d64aae3f0a07b274d421d5c486dc25096b653bb23941d75c3dbc5d",
+  "patch_sha256": "e60c5205a72dd71ce066c4116c4657681ac570d24087119f195e5a77edd3ffcc",
+  "sources": {
+    "research/coord-20260924/coprime-union-contacts/proof.md": "ad928330d846cdd1d989a3ef4855a2f524c131381d9258dc7cc195116fe08273",
+    "research/coord-20260924/coprime-union-contacts/review-luna-low/review.md": "417578934be927597e12cde6919ef81af5d2af40f0d5ecbf2303e75aa9967180",
+    "research/coord-20260924/r7-nodal-quotient-gate/proof.md": "d1ada349b903a29f4111b323d74453bdce589ec247346c59b9472db91675bb78",
+    "research/coord-20260924/r7-nodal-quotient-gate/review-luna-algebra/review.md": "c0653e1f2c780acca434fa8f47203f4a1535b14157f3e850343dcc5c967701ff",
+    "research/coord-20260924/r7-nodal-quotient-gate/review-luna-topology/review.md": "1da004f9a5a05a3b7b34fb284a607e0a8064d65d33222f5ed407e44574c6db0d",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+    "research/connector-20260923/multi-active-fixed-core/proof.md": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
+    "research/connector-20260923/multi-active-fixed-core/review-luna/review.md": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8"
+  }
+}

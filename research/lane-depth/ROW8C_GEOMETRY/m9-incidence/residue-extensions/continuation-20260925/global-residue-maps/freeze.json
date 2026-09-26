@@ -1,0 +1,19 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/residue-extensions",
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "result": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/result.md",
+  "result_sha256": "df171344bc2f54aa1f27a61ae38ebc3318434e929c47ad5733edf5d45c1a351e",
+  "status": "NARROWED; same-prime curve-and-source-valuation control survives; actual source-polynomial bridge open",
+  "scope": "Literal distinct-image split-chart m=9 sector; simultaneous residue map and source chart valuations only. No JC2 or carrier exclusion.",
+  "inputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+  },
+  "first_gap": "No common actual-source divisor/degree identity relates x,y pole divisors on one retained normalization to q_B and transports the full surface Jacobian across both marked charts and all infinity points.",
+  "consumer": "NORMALIZER_DIVISOR_BRIDGE",
+  "review_status": "author derivation; no independent review claimed"
+}

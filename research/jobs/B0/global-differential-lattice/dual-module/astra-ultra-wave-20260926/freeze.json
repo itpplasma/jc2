@@ -1,0 +1,26 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "HEAD_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "inputs_sha256": {
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec",
+    "/Users/ert/.codex/skills/math-frontier/SKILL.md": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "research/jobs/B0/global-differential-lattice/module-falsifier/astra-ultra-wave-20260926/result.md": "d71681cc4ea47e51eaf55e5de0be53497bfcc52e6107e44c6db257b718314164",
+    "research/jobs/B0/global-differential-lattice/residue-extension/astra-ultra-wave-20260926/result.md": "1676d2ffeef8d8a7e0a44035d3176f638665414e477aabfd0e392cfaa41a4537",
+    "research/jobs/B0/global-differential-lattice/connection-cross/astra-ultra-wave-20260926/result.md": "2eb6549fc8557a2f7c2593a5e53d7f7d4fe3715e57d8bc8c12034fc780d26da3",
+    "research/jobs/B0/global-differential-lattice/log-lattice/astra-ultra-wave-20260926/result.md": "b0ad445b1c578871ad41a98d41628ee9637a4dc2954b8a31d0730e2efacfec9d"
+  },
+  "outputs_sha256": {
+    "result.md": "4deaa2b9a60b77c60e29e3c9ed1c7f55d7e4c650c6d6413095cb3b74e61b9648",
+    "certificate.py": "0441970571da6a8eb94df8d40f72fe895999651b95ddcc7415374215d897345e",
+    "certificate.json": "5232728cb0308222f69f0f714138d20dabe287b060cecd17056236ece712c608",
+    "frozen.patch": "823fd1e74fa0f64a1f0a418f2b1734bfb30014fec9f15bff703ba98011cf853d"
+  },
+  "patch_scope": "Only result.md, certificate.py and certificate.json in assigned dual-module capsule. Unrelated worktree edits excluded.",
+  "review_status": "Author checked; fresh independent mathematical review required.",
+  "volume_identity": "dx wedge dy = 4*x*(x*x+1) dx wedge dQ",
+  "oracle_check_count": 37
+}

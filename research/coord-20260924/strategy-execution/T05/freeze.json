@@ -1,0 +1,11 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/T05/result.md",
+  "candidate_sha256": "727da6835ed4a1a58d45563e42cf4c0be92c05b70c0fac07a8b6a9a67a8dc715",
+  "purpose": "Freeze the uncommitted T05 source-application packet for an independent scope and hypothesis-closure review.",
+  "source_freezes": {
+    "S10": "22ab5f66124dcb48d133a94acf256a33e9284522; proof 37012be8aac1e9a784cc537e80b6a4306224def139c3f4884866d355876e1b56; patch e5beb11ff439be57d1d8fcfae94a1e897ab1a852b3a593c466fa7ab49e9350a5",
+    "quartic_arbitrary_cusp_profile": "35d8834cee42a01a10e16f4c198dce18e12fa219; proof af8ed03720348af4e548d2b843382986cdf0196a4b9f142ffcdb0b495629f77e; patch d933dc1afd67aecad1ba0db2dfe30af6cc7daa1ae8bbc5ea48e2052dc2184cf2",
+    "quartic_high_cusp_strips": "0df867a136eb4ff95f2f330bd777eaf9b320e15d"
+  }
+}

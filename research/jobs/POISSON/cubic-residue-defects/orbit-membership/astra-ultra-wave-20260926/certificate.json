@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "checks": [
+    "native normal form, independent monic remainder",
+    "native Laurent realization",
+    "negative row has both endpoint factors",
+    "mutated negative row fails native endpoint test",
+    "decoder relation",
+    "decoder q,w Jacobian",
+    "decoder q,r Jacobian",
+    "decoder w,r Jacobian",
+    "fixed collision at distinct plane points",
+    "decoded boundary restriction",
+    "mutated decoder relation rejected",
+    "shear relation",
+    "inverse w composition",
+    "inverse r composition",
+    "reverse r composition",
+    "reflection relation",
+    "reflection conjugates shear sign on r",
+    "mutated shear relation rejected",
+    "complete finite Taylor row transform",
+    "all logical shear-leading branches reject one-generator and balanced forms",
+    "exceptional cancellation retains exact q3w3 and q8w2 witnesses",
+    "positive one-generator corner control",
+    "nonconstant E defeats same direct polynomial"
+  ],
+  "shear_controls": [
+    {
+      "degree_h": 0,
+      "leading_coefficient": "2",
+      "max_positive_weight": 9,
+      "top_w_degree": 0,
+      "max_positive_w_degree": 3
+    },
+    {
+      "degree_h": 1,
+      "leading_coefficient": "2",
+      "max_positive_weight": 12,
+      "top_w_degree": 0,
+      "max_positive_w_degree": 3
+    },
+    {
+      "degree_h": 2,
+      "leading_coefficient": "2",
+      "max_positive_weight": 15,
+      "top_w_degree": 0,
+      "max_positive_w_degree": 3
+    },
+    {
+      "degree_h": 3,
+      "leading_coefficient": "2",
+      "max_positive_weight": 18,
+      "top_w_degree": 0,
+      "max_positive_w_degree": 3
+    },
+    {
+      "degree_h": 3,
+      "leading_coefficient": "-1/2",
+      "max_positive_weight": 17,
+      "top_w_degree": 0,
+      "max_positive_w_degree": 3
+    },
+    {
+      "degree_h": 3,
+      "leading_coefficient": "-1/8",
+      "max_positive_weight": 18,
+      "top_w_degree": 0,
+      "max_positive_w_degree": 3
+    },
+    {
+      "degree_h": 4,
+      "leading_coefficient": "2",
+      "max_positive_weight": 22,
+      "top_w_degree": 0,
+      "max_positive_w_degree": 3
+    }
+  ],
+  "field": "Q(parameters), polynomial identities after clearing displayed q powers",
+  "scope": "identities and finite controls only; universal degree proof is in result.md",
+  "elapsed_seconds": 0.24
+}

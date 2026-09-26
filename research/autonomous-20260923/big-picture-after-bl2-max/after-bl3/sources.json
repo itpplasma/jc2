@@ -1,0 +1,327 @@
+{
+  "kind": "strategy refresh; proposals are not evidence; no independent review",
+  "base_commit": "f64d2345a44326655ef3c262a30a1fcd062b2c77",
+  "frozen_at_utc": "2026-09-23T17:08:59.398521+00:00",
+  "strategy_sha256": "b1a76d6a2b1b9980a7abde6553e8d382503770253bb697751516d62807b19af1",
+  "strategy_patch_sha256": "327961612d65a92d828dc88345c6eab37a926f23635924321989cfa24f39a958",
+  "source_inputs_patch_sha256": "57f646e85d1d5defc80d3c69545aedccccacdb3b1f13c9b1b62a30139f87d712",
+  "source_files": [
+    {
+      "path": "docs/control-normalization.md",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "in_base": true
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/freeze.json",
+      "sha256": "bba59e3687fafd64a550cb52ef8e9ea8082bdd84cd6a28cf8b30cba2dccf8d25",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md",
+      "sha256": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1406.0886v3.pdf",
+      "sha256": "503bfa2366c4459849360b826239dcda2c1275a33449f62a18b979f7d0cd9335",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf",
+      "sha256": "c3828c7911619aff1c3ffa86bdb00f3822ab30c4f4af23f6abdb2baff6a4afab",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/sources.json",
+      "sha256": "cbc17333a974f8c4555d30c5ee036bd720edb94bfb645f7d151f1100317f034a",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/strategy.md",
+      "sha256": "0ecb36df7a0cd4e85815579d4c689262c3ab5e8c1e1070cc07e29d295b98e19f",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md",
+      "sha256": "db25a62559c785bb03986fb1d1e949a084cc66a14b31798df55f4f7fef9e9a5d",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md",
+      "sha256": "3bae0b34d2ae9cf1b909147b0063f8e38f21164546d38a53813fb3bc11ea2acf",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md",
+      "sha256": "8774fc0c9600aa8dde90865846b3afc03a9494938d3ed3a3c0dcb2219b67776e",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md",
+      "sha256": "6664e8e7cbc25465824964b3de342171da351c2d883cd9f740ec513de6086c34",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/review-luna/review.md",
+      "sha256": "e6a924f62ed4549363526229f809ba2ab5e34d6192895d2f60e994e7e40d83f7",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
+      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf",
+      "sha256": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf",
+      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-u-degree-transport-low/proof.md",
+      "sha256": "37c60dd88838afdeaa3a282c595ad5d15fceea4f96b4748adcd52517360db5b6",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md",
+      "sha256": "f8dd96106fe51f23ec2192a53bfa45f9bbb98db60ff0053c228f1e605b6ff8e3",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/n3-certified-topology-low/proof.md",
+      "sha256": "82f59fff88ac07bc125de7e5db94b2e08fdfb4a088ca9437deef3ba348aa64db",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/n3-certified-topology-low/review-luna/review.md",
+      "sha256": "82d4e64e4ffd48d6ff86c2f8fc0ac65a49205053db09e5668cecac02c5c016fa",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/proof.md",
+      "sha256": "a1f616d2ca6ab8824af9fc0307fda2cdcbaff0876f39af77e0ffa7469d7218ba",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md",
+      "sha256": "e5051adc47b4128eb8b25d81e3419afceb240000aef4e796eea821f1159a0366",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md",
+      "sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md",
+      "sha256": "f95a907e081ba115467bb03535c0a7826073a7de1ce158659dbfff9eea14440a",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-generic-410-cap-low/composition/proof.md",
+      "sha256": "268db971a196132245ad8d16b9f1bf56f34c50d5810f1accb436eb3bd4fb3ad5",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-generic-410-cap-low/composition/review-luna/review.md",
+      "sha256": "e98794d3f3bc9a6c4590bcde7ce76b6c8442dddc5cf345687a64d7cf9102c894",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-generic-410-cap-low/proof.md",
+      "sha256": "78bdb3ec6f657b2d8d6dc37a52b91b4c5790a4bc91a1ddde2ffe010ddf454931",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-generic-410-cap-low/review-luna/review.md",
+      "sha256": "d6232736e005a6b80197ec48b1b6789ba861042e8f6171215faa905e3b01aa3a",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/composition/proof.md",
+      "sha256": "fa38042df9e2501e8a3bb60f3ec060baca7eb3ce03e6affc31a8e4fea2d51928",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/composition/review-luna/review.md",
+      "sha256": "18a191c3de2c9d6f7bf3ca1b0797fe0917eaad3586b0c23f36d446c1c71402d7",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/proof.md",
+      "sha256": "2c56cc1e0931f2f8388947ab6460d52ade295b10ae9b4ef95fe4f07e2c2c6f9b",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/review-luna/review.md",
+      "sha256": "3fd2bbef1a43d558db3c1e335bbaf006dcf80531f237d5e1dbb37e10bfa7d3b8",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j7-cap-low/freeze.json",
+      "sha256": "fd4a82d0689e2ee677858dc86f990d01c5721eabc921f37b2c7ca67f8cb4a093",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j7-cap-low/proof.md",
+      "sha256": "1603b0aefbd02b5c351bad9b00ac525c8f2399c35e4b07272ba036c761bdfc61",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/r7-a6-all-n-link-low/proof.md",
+      "sha256": "4c01aacc7f4d332dcf8220f29be66f2091a2ba6ae07a51a0b7d95de21cd96673",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md",
+      "sha256": "64d73e444bd968092cfdd7dab2164f5071dfabd7cf73d6bd5a68ca68bdbb3cc1",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-connector-producer-low/proof.md",
+      "sha256": "18d0900d7d81871e50e6c3b040cd490218a7fbac0b689022578edc5208650361",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md",
+      "sha256": "45aea42b7b26e07ffac432573fe1626eb67a66226099bf3ca252ad362fefb479",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md",
+      "sha256": "4ba472c104dc33e811391921de2f7f16e951247c8fe3ea706388cd35d085dd40",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md",
+      "sha256": "0d3e3188421204b3a82ce628334ca55a6dbbb4430dc376af958b2f7f4e5c29ae",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md",
+      "sha256": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md",
+      "sha256": "f332f8511d762192267bf2cc6dfd53fa216863b58dfdef69d97ccdcfa3578e1b",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md",
+      "sha256": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md",
+      "sha256": "fca347ff5847200fbf7d5d95f4671822cc0d89a35e5683c050ff2a8678d1874a",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-stub-producer-low/proof.md",
+      "sha256": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md",
+      "sha256": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
+      "in_base": true
+    },
+    {
+      "path": "research/connector-20260923/r6-c25-a17-e5/extension.md",
+      "sha256": "a9d31b2a73ab74b55376af42c43957dd7d9bd83c54ed4318ec337214f995306c",
+      "in_base": true
+    },
+    {
+      "path": "research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md",
+      "sha256": "0ba1334c479935494d2b133d71c8ef71ec53c6766bcb0b0b5f1dd6568cae37a0",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md",
+      "sha256": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md",
+      "sha256": "730745bc339eba4c51f7a879a63a6d53ac132f13c5098f95ef3cc81456029e96",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r6a-u12-independent-check/proof.md",
+      "sha256": "efc12a81037e6ad945e34c37049253f86b0f96ecd47992c1cfa52227ee9d0af5",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/proof.md",
+      "sha256": "aa943e779f5370ca82b6b55e138414f345234c504468b0f9c6c0e6d6a6774cc1",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/review-opus/review.md",
+      "sha256": "c9a11b2954558becc634defa607732e6935b57612bcfcd52b01dd3414bfb890c",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r7v-a6-d10-dual-tree/proof.md",
+      "sha256": "e237a2011a6a6cbe73b3276a6ab989c7a44626b013567818f30972e807d5487e",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r7v-a6-d10-dual-tree/review-opus/review.md",
+      "sha256": "943350ea57a2947e9dd1e3b653509f07d63b847f0645cdea7a7721d7a410f910",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r8c-b1-keyroot-hN8/proof.md",
+      "sha256": "82f4e50b8dbffce8c26659d8e730416a8a2d7c277de4d02df7404a0a25ad3de0",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r8c-b1-keyroot-hN8/review-opus/review.md",
+      "sha256": "aa526527c8c0a4fb6ce973826fa84088a63dc9e1f6ae52c241ae5b43450da84a",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/proof.md",
+      "sha256": "d39bd4513de727ab01847f72b879c275458286a87e32ecf749e98ac40aa3e08d",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/review-opus/review.md",
+      "sha256": "8e178101209f041187df48e978704e04611bab430f498417ac45736c627e27e8",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-review-c410-cusp-ceiling/review.md",
+      "sha256": "a9926b64e06f42e6656474dc601238104c622525b294f84f3db1291a5a467a25",
+      "in_base": true
+    },
+    {
+      "path": "research/final-assembly-20260921/18-coverage-refresh-20260923-loop3.md",
+      "sha256": "95e93e39d0ec05ea727dbfb417f326bd6ba05b918aa824bbe79558d93ff39ac9",
+      "in_base": true
+    },
+    {
+      "path": "research/final-assembly-20260921/adjudication-20260923/review-r-nm/review.md",
+      "sha256": "28568a370961ab5197770422d85e78c0fd722e875eb1995b58bd53c2a8eb2856",
+      "in_base": true
+    }
+  ],
+  "primary_pdf_urls": {
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "https://arxiv.org/pdf/2204.14178v1",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1406.0886v3.pdf": "https://arxiv.org/pdf/1406.0886v3",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "https://arxiv.org/pdf/1401.1784v3",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "https://arxiv.org/pdf/1708.07936v1",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf": "https://arxiv.org/pdf/1605.09430v2"
+  }
+}

@@ -1,0 +1,25 @@
+== Part A: exact counts
+PASS (2,3) param lies on implicit C
+PASS (2,3) #(B n C) = rs = 6, transverse : (6, True)
+PASS (2,3) B-cusp and C-node not on B n C
+PASS (2,3) fibre framing #(C n C'') = rs = 6 : (6, True)
+PASS (2,3) Sing C = one node (delta=1) : [{x: 3/7, y: 2/5}]
+PASS (2,3) ordered double-point pairs = 2 delta = 2 : 2*t1**2 - 2
+PASS (2,3) translate route: 2delta = #(C n C_v) - #tangencies = 4-2 : (4, True, 2)
+   (2,3): a_M = rs - 2delta = 6 - 2 = 4 = r+s-1
+PASS (3,4) fibre framing #(C n C'') = rs = 12 : (12, True)
+PASS (3,4) immersed, 2delta = 6 ordered pairs, all distinct : (0, 6, True)
+   (3,4): a_M = rs - 2delta = 12 - 6 = 6 = r+s-1
+== Part B: numerical Gauss linking (independent oracle)
+   (2,3) lk(K_C,K_B), lk(K_C,K_fib), lk(K_C,K_disk) = [np.float64(6.0), np.float64(6.0), np.float64(2.0)] pole margin 0.825 push sep 0.998
+PASS (2,3) numeric |lk| = (6, 6, 2), common sign, near-integer
+PASS (2,3) numeric a_M = |lk_fib - lk_disk| = 4 = r+s-1
+   (3,4) lk(K_C,K_fib), lk(K_C,K_disk) = [np.float64(12.0), np.float64(6.0)] pole margin 0.693
+PASS (3,4) numeric |lk| = (12, 6), a_M = 6 = r+s-1
+== Part C: census, B-caps a_j=(L0-1)/e_j, inactive caps a_M=L0-1 (e_M:=1, c_M=0)
+    {'patterns': 423696, 'fail_4.2': 422408, 'fail_4.4': 1269, 'fail_int': 0, 'annulus': 0, 'axis_sphere': 19, 'survive': 0}
+    (4.4') survivors: [(2, 3, 1, 1, (), (1,)), (2, 5, 1, 1, (), (1,)), (2, 7, 1, 1, (), (1,)), (2, 9, 1, 1, (), (1,)), (3, 4, 1, 1, (), (1,)), (3, 5, 1, 1, (), (1,)), (3, 7, 1, 1, (), (1,)), (3, 8, 1, 1, (), (1,)), (4, 5, 1, 1, (), (1,)), (4, 7, 1, 1, (), (1,)), (4, 9, 1, 1, (), (1,)), (5, 6, 1, 1, (), (1,))] ... total 19
+PASS (4.4') survivors are exactly hM=1,u_C=1,t=0,a_B=1 (one per (r,s))
+PASS census: no pattern survives (4.2'),(4.4'),(H.3),(S), axis sphere
+ALL PASS
+exit 0

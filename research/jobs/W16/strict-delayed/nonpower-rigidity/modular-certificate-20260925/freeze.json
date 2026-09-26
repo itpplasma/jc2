@@ -1,0 +1,41 @@
+{
+  "packet": "W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925",
+  "task_anchor_commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+  "base_commit": "4d0c752042d81e814ab46f76bf0948bb2481c0e7",
+  "worktree_patch_digest": "sha256:f0df1911e79c6ac87f51e7e77f958821ae6d7e819b8ff964af2328ca29619d58",
+  "patch_digest_method": "SHA-256 of concatenated sorted git diff --no-index --binary /dev/null <candidate> patches; freeze.json excluded.",
+  "candidate_files": {
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/eliminate_unit_coefficients.py": "8ac2f74043e940b20f4abd8d033e404ba23bb4b02790587575a53036653df65c",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/freeze_packet.py": "bc6b91a847b15ea41b53e953b26598fa27d8c65d9cbd07dd110fddeb503c24b2",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/iterated_linear_modstd.sing": "edd8cdae6d43e341aa7d08be5eb07c523609bc5dd652f4638a7c5f238490c66a",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/iterated_linear_modstd_lp.sing": "52257b010921f47974008eb692310b79661504e9b81eedf8cdbbe7a6604b6c7a",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/iterated_linear_slimgb.sing": "ab43185b2468a97543dcce0a0851ee48261e200955ce31c53728e332a73d4efa",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/iterative_linear_reduce.py": "c19e08e57603c10f7b9c3ee4d2dc1381cc8bac68c55bd1ec182003ee7968c606",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/iterative_linear_reduction.json": "ce325b0594d8d75a3d2d76212a95ca8fe8b93724c7dd9549dc22ab098399dd35",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/linear_eliminate.py": "037528ed89351e0d3e1ec8be83cf4e75ab591871c4fd9069da5f97b28e2d8161",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/linear_quotient_modstd.sing": "97faa879cdbb93a2b4f849bce43a76b131bc42dd6da4b1115a19fe484421121a",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/linear_reduction.json": "3a7484a81e4f688796a59990c2e8d70f3bece1c3e4c04a77eea6bf736effe56b",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/make_lex_variant.py": "7334db4f9d95cabba2c37d47959624d0224fdd0f7a4784f16b3fa71d7679d339",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/make_rabinowitsch.py": "e4417c5fadfa687b8974ae2f0a5fe1cdea2a2e30cbea30cc4062deb861fdc07e",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/make_slimgb_variant.py": "ce9ada4f9e385ee4584337a9b1c02304a0276e4acbe60a148f7956497b20d2cb",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/nilpotent_quotient.py": "cb8d8283807104ec1d884ee8bc03b6c34f5410d9951cf02bf0ab09acd1c586b1",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/nilpotent_quotient_modstd.sing": "37b4ee5472f655a82d0e8aebcba5ac9509f2c0c7e90dd6ad28c91dda4b10a538",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/nilpotent_reduction.json": "eb0e7dea6c45c31a65a5f060eba62cd0b82258fbc8d9cfeff9edcdee4dffae17",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/rabinowitsch_modstd.sing": "612e97a63b936ad7888a701bff8e6f1e049841b1a60b36982e60e51ae13511ef",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md": "c614aa3fb3c91c04196d383d6d0bac23bb23f670c8dd29c5e11f555643056066",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/runs.json": "105f0dd9f57a70a41c52d9eb03f3d3f0845fdf808251f6ebd0fe57fda0791a41",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/unit_eliminated_modstd.sing": "11862796850ac9b49acc13654cee0e249d7fff078203190c37b1a2c806674423",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/unit_elimination.json": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892"
+  },
+  "input_hashes": {
+    "research/jobs/W16/strategy-astra-max-20260925/data/fixed-profile-membership.json": "d646f0d132552f5b1780ea14dee3694515e8a327d10409de165f6db608c4b348",
+    "research/jobs/W16/strategy-astra-max-20260925/membership_parameterization.py": "21b9ebed41aca158e22b3d800e023141d3c7896e459e553355528ae550d75ce4",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/fixed_profile_system.py": "fc0747c03f7f2f83c3a29d4ffb6567a75e7541ef6d2dde0996eec73d0790a29c",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/fixed_profile_system.sing": "c7084e18116829c804047833a46dbe9954d1f7b8f9db6501c3a8d0ecefc66ed4",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/fixed_profile_system_reduced.sing": "e5ffef34f31e88c7f7380b08cfec96cd0c04d76caec350cc2ffc7d89d9813d48",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/result.md": "35b6c62b19c0008ee54e01ab21439e526cbe817d6510cf372703dc57f76db767",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/freeze.json": "e5d75ad4bd5e8b221cff1372feda1617e10a1ce829bd4651a61a4d7d518b9089",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/review-independent-luna-low-20260925/review.md": "d7f4b80439205f2f32d7b3aff2c1ac0f377ab60d747e91ad4bf470c64d7bef89"
+  },
+  "status": "exact 51-variable, 178-generator Rabinowitsch ideal; characteristic-zero runs timed out; no verdict"
+}

@@ -1,0 +1,19 @@
+{
+  "assertions": 274,
+  "checker_sha256": "45a8441a0d8dcf4af9ba620e35d4963361dfc5c366f9563e0e9dd6513c56d599",
+  "groups": {
+    "bound": 24,
+    "elliptic": 9,
+    "gauge": 2,
+    "mutation": 3,
+    "negative": 46,
+    "source": 16,
+    "taylor": 90,
+    "trace": 84
+  },
+  "independent_review": false,
+  "scope": "Exact source identities and independent matrix/flow controls only",
+  "status": "PASS",
+  "sympy": "1.14.0",
+  "universal_detection_proved": false
+}

@@ -1,0 +1,3 @@
+# h_13_3_4-2.txt mu=13 r=3 type=[4, 2] s=6 c=2 MG/HS=True umax=0 DONE classes=6656 orbits=1 nodes=83732993 missing_moves=0 secs=16
+PRE-LAT SEED orbit=5973 size=6656 P=13 cinf=1 budget-admissible cusp pairs (U.o.nmin)=['9.9.9+9.9.9'] minper=13 |G|=3113510400 rep=0,1,2,3,4,5,6,8,7,10,12,9,11|0,1,2,4,6,3,5,7,9,8,10,11,12|1,3,0,2,4,5,7,6,8,9,10,11,12
+# orbits=1 pass(type+CUSP+B+COL+GEN+INF)=1 F1pass=1 PRE-LAT-SEEDS=1

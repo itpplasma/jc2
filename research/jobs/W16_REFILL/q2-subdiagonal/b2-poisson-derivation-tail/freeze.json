@@ -1,0 +1,56 @@
+{
+  "base_commit": "7c1b7343e39c3637c1c32b4f28975fa543085701",
+  "claim": "Exact source Hamiltonian derivations and mixed-weight recurrence on the conditional q=2 B2 intersection; grading endpoints alone do not exclude the subdiagonal sector.",
+  "result": "research/jobs/W16_REFILL/q2-subdiagonal/b2-poisson-derivation-tail/result.md",
+  "result_sha256": "28efe0fd06523659721f568f7610dfe45907e849a6ba2269f704a65261f9f808",
+  "verifier": "research/jobs/W16_REFILL/q2-subdiagonal/b2-poisson-derivation-tail/verify_controls.py",
+  "verifier_sha256": "7604416cda53baad41c2fd6658c32e3bc8f4ba5040086dbc1e395275c42d742a",
+  "candidate_patch": "research/jobs/W16_REFILL/q2-subdiagonal/b2-poisson-derivation-tail/candidate.patch",
+  "candidate_patch_sha256": "c19274bfec5d7f0f4eaceba252064ba74bac890e0c35eb82436518b65c3474f1",
+  "inputs": {
+    "docs/queue/w16-refill.yaml": {
+      "sha256": "7d6f513cf4f090b3a9006e7cfda0a0e2db295e7412dfd5d0d462a72fc5687a50"
+    },
+    "research/jobs/W16/q2-weight-residual-control-20260925/result.md": {
+      "sha256": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56"
+    },
+    "research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md": {
+      "sha256": "5c51071014f95c6928248cf784c7114fde52f43d494744799433ec22c3d4d0f1"
+    },
+    "research/jobs/W16/q2-exact-all-rows-20260925/result.md": {
+      "sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2"
+    },
+    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md": {
+      "sha256": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219"
+    },
+    "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md": {
+      "sha256": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490"
+    },
+    "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/review-independent-luna-low/review.md": {
+      "sha256": "2f0fec46820cf7417e034f1e83225e7cc0cbcbbf85a13e762b3c229604e5fa7b"
+    },
+    "research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/result.md": {
+      "sha256": "45fd294567815b24c92b5f88b0621af0c562a28b584825e861144d90e9e961a5"
+    },
+    "research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/freeze.json": {
+      "sha256": "8e84f1c2902c5e44fd3785a8ed0406a38248c37075163a454bb6a0b03f3c5768"
+    },
+    "research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/candidate.patch": {
+      "sha256": "4748314b4c91333daa1a9c4e9e6d66c9242a6c5a9e0207e39bc737de4792c7be"
+    },
+    "research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/review-independent-luna-low/review.md": {
+      "sha256": "9a15525db9b9b679f26b50be3db7d150bd43a44ad48b551d4ed088ba7fd67e94"
+    },
+    "research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/result.md": {
+      "sha256": "dccebf41f9b616a6d5025e7e09d18b7f53550bc585ad83147088c0010c10b40c"
+    },
+    "research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/verify_positive_gap.py": {
+      "sha256": "a6707a963224422b0e7432205bb6e8ac79b6eba7cece95bcffa527e3a9fceea2"
+    }
+  },
+  "verification": {
+    "command": "python3 research/jobs/W16_REFILL/q2-subdiagonal/b2-poisson-derivation-tail/verify_controls.py",
+    "result": "PASS; 8 component brackets compared with direct source differentiation; exact d=6,R=3 and d=9,R=6 zero-J and nonzero-J row controls."
+  },
+  "status": "AUTHOR-PROOF; independent review pending; no queue or graph promotion"
+}

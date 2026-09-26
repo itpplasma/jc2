@@ -1,0 +1,50 @@
+{
+  "kind": "technical strategy; column adapter and face test proposed, not independently reviewed",
+  "base_commit": "d6673f415d599404a02e7cc53dd2f18ef7ca069e",
+  "frozen_at_utc": "2026-09-23T17:45:42.911339+00:00",
+  "strategy_sha256": "9477c8dd6c7f9d6cd639e8801233a055a0597bb8a2a64e9a48c40e2c8300f81a",
+  "patch_sha256": "2e52d9f9182bde4a4eaf1d4ed38528203d8184a4c0d6dada909969df717c19c9",
+  "source_inputs_patch_sha256": "b879ccc033e948ac395e70d54bfd42ea85a3098ae0b00bcfea79e069c279dc43",
+  "sources": [
+    {
+      "path": "research/autonomous-20260923/row8c-g44-original-frame-low/proof.md",
+      "sha256": "023699db74877ef11a2464bc1bfa3de591567f0e5e586ee02982aee37fdfb3a5",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md",
+      "sha256": "0754758c0c2030124be629473413dd41c46279c4c014d37b2ac95c36d3895ed1",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-original-frame-low/freeze.json",
+      "sha256": "1dd191486603fd00eeb98411371383937f43fca2acd59d441ad5934099aad6ea",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md",
+      "sha256": "0233b4666d06241cae4d8bb55ec81e361bb4afd2c87a1e573f58cc981a7958cb",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/freeze.json",
+      "sha256": "a030b57c1a24ecaf55c020c60d8eb03a7b278c1f9ceef580031b634bc1d1ed94",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
+      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf",
+      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf",
+      "sha256": "c3828c7911619aff1c3ffa86bdb00f3822ab30c4f4af23f6abdb2baff6a4afab",
+      "in_base": true
+    }
+  ]
+}

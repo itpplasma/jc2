@@ -1,0 +1,35 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling",
+  "date": "2026-09-24",
+  "disposition": "NARROWED",
+  "review_status": "AUTHOR-PROOF; independent review pending",
+  "base_commit": "974dd77dece8c7d1638de65bab22acd3eb865cf1",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md",
+    "sha256": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef"
+  },
+  "worktree_patch": {
+    "scope": [
+      "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md"
+    ],
+    "sha256": "5a69630f4d38bc29201c32a635c6b66229d1f12f7338319122f66464812712ef"
+  },
+  "inputs": {
+    "docs/proof-graph.yaml": "1a818dccfc695c4a5845cea81a2a55add39960a38412dcdf34e99b472c26d49d",
+    "docs/queue/row8c-geometry.yaml": "254d027bf940eee489fcfd7f48cc2e19342868a40f7ebfd3535665d198a35c71",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md": "0ce1eb1b0c3be542e109b037a18dabe6e184faefeef4a7413e58a38e80231031",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md": "0e1302f438a14abadde1cde98e311ac8b818c888d4364799a6be0795d6ada94d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md": "b0322f178c10a946094c0c39175b10a9768e196839c59115f2609d0fe4d0fa4e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md": "8c4145e32495477139a469504c13cde64cd73c7c3f35894ace198f64e8fff185",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md": "c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md": "5d648242ed8a42b962a16d17c450d4aa92dc6752b687106a263dfa4a0ee08032",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/source-packet.md": "cf4f6e0104ea4e7b03a7bf4ccb4777fa58c602f5f8cbd9834d7073b96f6ca30d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-packet.md": "edc45ca9a4c84125b66ed4ae4e7f9ede67c1ecd54840f63e09b85e45990847b1"
+  },
+  "scope_note": "Actual m=7 Keller carrier. Derives a codimension-one normal-ramification/Wronskian identity, pointwise target/source resolution corrections, and mu-dependent aggregate capacities. Does not bound mu or complete T_iB independently, admit arbitrary row-8c data, or conclude JC2."
+}

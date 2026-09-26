@@ -1,0 +1,49 @@
+{
+  "initial_base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "task": "B0/global-differential-lattice/fitting-global",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "review_status": "AUTHOR: fresh independent review pending",
+  "inputs": {
+    "/Users/ert/.codex/skills/math-frontier/SKILL.md": {
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6"
+    },
+    "/Users/ert/proj/jc2/docs/agent/mathematical-contract.md": {
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "/Users/ert/proj/jc2/research/jobs/B0/global-differential-lattice/log-lattice/astra-ultra-wave-20260926/result.md": {
+      "sha256": "b0ad445b1c578871ad41a98d41628ee9637a4dc2954b8a31d0730e2efacfec9d"
+    },
+    "/Users/ert/proj/jc2/research/jobs/B0/global-differential-lattice/connection-cross/astra-ultra-wave-20260926/result.md": {
+      "sha256": "2eb6549fc8557a2f7c2593a5e53d7f7d4fe3715e57d8bc8c12034fc780d26da3"
+    },
+    "/tmp/jc2-low-first-20260926/B0-42.md": {
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
+    },
+    "/tmp/jc2-low-first-20260926/B0-52.md": {
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    },
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md": {
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
+    },
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md": {
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    },
+    "job_snapshot": {
+      "sha256": "a9d66f070cd80c310e6fa12da4f7682831d75127f05b15b318b836d1ba0cd108",
+      "file": "job.txt"
+    }
+  },
+  "outputs_sha256": {
+    "result.md": "9a6188e30efc6f00228ee8f19aa0ed73b2aedec304165a2c66bce672b275102b",
+    "certificate.py": "3033eb132be8d58a684578b8fca1f4ab12fc733efc5984a2152ad3d42623ca45",
+    "certificate.json": "e5019f9d62abd507d573984450a1c031c121c1e6dda528296113206ba8f54d4c",
+    "job.txt": "a9d66f070cd80c310e6fa12da4f7682831d75127f05b15b318b836d1ba0cd108",
+    "candidate.patch": "7a6ef718f81d4e2a2ef2b017f4800ee938cca4aa6a13f0eee05df6b1abdedff9"
+  },
+  "patch_scope": "Four new owned files only; exact uncommitted evidence. freeze.json excluded to avoid self-reference.",
+  "worktree_patch_sha256": "7a6ef718f81d4e2a2ef2b017f4800ee938cca4aa6a13f0eee05df6b1abdedff9",
+  "certificate_command": "python3 research/jobs/B0/global-differential-lattice/fitting-global/astra-ultra-wave-20260926/certificate.py",
+  "restrictions": "No shared state, staging, commit, push, host access, or claim promotion."
+}

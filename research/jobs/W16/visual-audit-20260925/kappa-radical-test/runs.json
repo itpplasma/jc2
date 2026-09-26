@@ -1,0 +1,84 @@
+{
+  "runs": [
+    {
+      "name": "exact_block_elimination_to_active_subring",
+      "command": "/usr/bin/timeout -s TERM 110s Singular -q eliminate_active.sing",
+      "version": "Singular for x86_64-Linux version 4.4.1 (44105, 64 bit) Jun 30 2026 11:57:00",
+      "exit_code": 124,
+      "time_limit_seconds": 110,
+      "input_sha256": {
+        "eliminate_active.sing": "9d475f3d097619906be579ac813d3dedb5514a432fc3c437ce5884ad5add1c86",
+        "frozen_unsaturated_source.sing": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6"
+      },
+      "stdout_log": "elimination-run.log",
+      "stdout_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 0,
+      "result": "No basis or contraction output; timed out."
+    },
+    {
+      "name": "real_point_candidate_search_unweighted",
+      "command": "/usr/bin/timeout -s TERM 110s python3 point_search.py",
+      "version": "Python 3.14.7; numpy 2.5.3; scipy 1.18.1",
+      "exit_code": 0,
+      "time_limit_seconds": 110,
+      "input_sha256": {
+        "point_search.py": "e5ca64460d9352206de25246e6266143e92f327017cc9440164f89ad153be3ee",
+        "frozen_unsaturated_source.sing": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6",
+        "unit_elimination.json": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892"
+      },
+      "stdout_log": "point-search-run.log",
+      "stdout_log_sha256": "301f7647b6dc6d3445f6743f2a57a857fa3c36810fee8f42548cdbb04744f080",
+      "result": "Four bounded starts; best normalized residual norm 0.1598725744; no point."
+    },
+    {
+      "name": "real_point_candidate_search_kappa_weight_100",
+      "command": "/usr/bin/timeout -s TERM 110s python3 point_search_weighted.py",
+      "version": "Python 3.14.7; numpy 2.5.3; scipy 1.18.1",
+      "exit_code": 0,
+      "time_limit_seconds": 110,
+      "input_sha256": {
+        "point_search_weighted.py": "f744aeaed34b169ce0db2bc5f34e5fc40bd271615afbbf71fc5a3900a2f371fc",
+        "frozen_unsaturated_source.sing": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6",
+        "unit_elimination.json": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892"
+      },
+      "stdout_log": "point-search-weighted-run.log",
+      "stdout_log_sha256": "da814b51480cdd2fec8e301a2a3a8c47d5c78af0a69b02c75e6fe37c29578bb9",
+      "progress_output": "point-search-progress.json",
+      "progress_output_sha256": "b2c043e2072aa30f0c54fa1ab97b632b65eb9ab48e2e29bb2725c3012659271b",
+      "result": "Four bounded starts of 1000 evaluations; best normalized residual norm 0.1409893299; numerical kappa 0.99983691; no point."
+    },
+    {
+      "name": "exact_active_only_constant_row_span",
+      "command": "/usr/bin/timeout -s TERM 110s python3 active_row_span.py",
+      "version": "Python 3.14.7",
+      "exit_code": 0,
+      "time_limit_seconds": 110,
+      "input_sha256": {
+        "active_row_span.py": "1f9f749c540558bd214556f77cabfc05cf93eacada934924b58613da1e18adc9",
+        "frozen_unsaturated_source.sing": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6"
+      },
+      "stdout_log": "active-row-span-run.log",
+      "stdout_log_sha256": "50560a21bf32e1ee3953292c218ff0deca1d0a3f5415dc05c9040b5d6cad2311",
+      "result_json": "active-row-span.json",
+      "result_json_sha256": "3e52b0e4a70abab3c8a7b355361154b971dbd54437f6dad6c7b69932ff4b922a",
+      "result": "Exact Q row projection rank 152, kernel dimension 25, no nonzero active-only combination."
+    },
+    {
+      "name": "exact_rational_affine_slice_point_search",
+      "command": "/usr/bin/timeout -s TERM 110s python3 linear_slice_search.py",
+      "version": "Python 3.14.7",
+      "exit_code": 0,
+      "time_limit_seconds": 110,
+      "input_sha256": {
+        "linear_slice_search.py": "edeb8bc688ebbaa999a328354e3aee79e34a7fd076c841a60fb2c073fd510960",
+        "frozen_unsaturated_source.sing": "84787867cb59aaa99102d71ee7a301ad49f041fa7c1e3ec2f0b87c9baf34e8a6",
+        "unit_elimination.json": "9b522bae5ed95ebf976f77426b65f168be6167cc10469af6cfdfe27fc93f1892"
+      },
+      "stdout_log": "linear-slice-search-run.log",
+      "stdout_log_sha256": "36794103b0daef425cd5f450238aa050dd45fdda3131ac15c5a28242825d6009",
+      "result_json": "linear-slice-search-summary.json",
+      "result_json_sha256": "388b1b5ef831863f2973623933bfb8de94c31898336efc9ad80aeed8a41045e3",
+      "result": "320 restricted affine slices; at most 9 unknowns; no exact nonzero-kappa point."
+    }
+  ]
+}

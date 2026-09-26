@@ -1,0 +1,47 @@
+{
+  "status": "AUTHOR-LEVEL; independent review required",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "input_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/result.md": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/review-independent-luna-low-20260925/review.md": "25270d888f313ea9d1db53d49f239183a34335ad25e0bec8eca2b48f469ec354",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/result.md": "be9977830bce77c808379002de4e56d9c7366afbcce6ae01a742f3f8193770a6",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/review-independent-luna-low-20260925/review.md": "d5fbf531ed10f377201aa4ea53f9534593d1f4047196d308206d5d1b6ba1cffc",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+    "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+    "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md": "0d3fcf1da2d8466f23eed0aabcf990acea3063451be2d26d5b0190418a2cc3d4",
+    "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md": "15d45e4f31eb15199ab4baa5611fbfa4bbd325a320d1e05ee31b31aa5d68d361"
+  },
+  "input_worktree_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "input_worktree_patch_bytes": 0,
+  "capsule": {
+    "command": "python3 scripts/proof_context.py job W16_REFILL/boundary-prime-count/single-prime-norm-divisor",
+    "snapshot": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/worker-2-scratch/capsule.yaml",
+    "sha256": "5d61029d428410d3f127cc725328f3732a8f834f0a90218aa40718a1bf7aaa8b"
+  },
+  "result_sha256": {
+    "result.md": "2b3bf5cfe768f1ed4e4917266372ceb0b3cbf8f22ebc30190577047520561a89",
+    "reproduce.py": "9a5421599bfacc8b12502ef9628ee6af240edb27d417f12cae88011cccd3175d",
+    "control-output.txt": "30f671e7f7e14026469a8b2f80c0cbbbae25040c48c9c37c72ad3cba62d75736"
+  },
+  "candidate_patch_sha256": "93aa2c4f193a52b6b9881c14dfc86bcf7c7ecfca82590954f5ce4afa983116e5",
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/W16_REFILL/boundary-prime-count/single-prime-norm-divisor/astra-xhigh-20260926T013522Z/reproduce.py",
+    "exit_status": 0,
+    "scope": "Exact explicit-map and formal-ledger controls only; universal claim rests on the proof."
+  },
+  "external_read": {
+    "url": "https://stacks.math.columbia.edu/tag/09E9",
+    "depth": "Definition 15.113.7; terminology only, not a load-bearing external theorem"
+  },
+  "review_priority": [
+    "Generic source frame retaining the actual source and complete boundary",
+    "Infinity volume order and closed source-center argument",
+    "Retained-line degree and complete norm pushforward"
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "recorded_at_utc": "2026-09-25T08:41:39.605156+00:00",
+  "scope": "research/jobs/W16/strategy-astra-max-20260925",
+  "status": "JC2 and W16 consumers OPEN; no promotion",
+  "intake": {
+    "head": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+    "worktree_diff_sha256": "f4917bcfcb4621bb14ef8646b6601414b7e4e258b2db4a9d727791036d411934",
+    "diff_bytes": 25719
+  },
+  "observed_shared_state_at_finish": {
+    "head_before": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+    "head_after": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+    "head_stable_during_read": true,
+    "tracked_diff_sha256": "50a425b248a63ce8fbce802c8fdfedf621e6be3d82ecd0f971aeead56534d5d1",
+    "tracked_diff_bytes": 8856,
+    "note": "Concurrent controller/other-worker changes are recorded, not attributed to this capsule. Intake remains the review base."
+  },
+  "input_manifest_sha256": "75edbebb51400df5da0e9312b8e3c57c20aa8e1c45990a18ae8bdadb4999a247",
+  "shared_input_drift": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "frozen_sha256": "10aea97e7a5a21b5b1e1d5366885b06293a4100e2739ba2c1a4c2c8818b0f3a9",
+      "observed_sha256": "f40d46fec3ac6c26f4d38800133cdd675175bb422ecbe4076cd26c8f3c2e461f"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "frozen_sha256": "100122a1f0fccbc0f3c41fa7b38ed9f7452f394c7d6349118c34f0a44c771240",
+      "observed_sha256": "02b812fb6c0e73397f06908888763dd74582018bd2306796d10832841e262241"
+    }
+  ],
+  "children": {
+    "derivation-finiteness": {
+      "result_sha256": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+      "freeze_sha256": "65f5f555cd9161170fb6068e8b235f3bbc3b3e67eaef1197d28b0ef869feb8fd",
+      "result_matches_child_freeze": true,
+      "shared_input_drift": [],
+      "status": "author packet; fresh independent review required"
+    },
+    "kummer-common-cover": {
+      "result_sha256": "58b52732de6d61558b634de7d0f5ecb61f0c7148a9196f912b6d21909187268b",
+      "freeze_sha256": "4afa2968844aa75855f71cf299fd2d101e0e9f59ccb7bea188395e659750cf90",
+      "result_matches_child_freeze": true,
+      "shared_input_drift": [],
+      "status": "author packet; fresh independent review required"
+    },
+    "pair-stabilizer": {
+      "result_sha256": "e50fe7d04e16e496bcb479a75452a83c309d8349d29f91f731ead04e0bc2adef",
+      "freeze_sha256": "b7e79989335fa1a86bbd7726c431ef0958fcec39cf879552cf93ea0525f9f495",
+      "result_matches_child_freeze": true,
+      "shared_input_drift": [
+        {
+          "path": "docs/proof-graph.yaml",
+          "frozen_sha256": "2fcf67dd97d1a01f5ff4c10e27b921f7a35ebda187c570564b8ce6a46e298aa9",
+          "observed_sha256": "f40d46fec3ac6c26f4d38800133cdd675175bb422ecbe4076cd26c8f3c2e461f"
+        },
+        {
+          "path": "docs/literature.md",
+          "frozen_sha256": "d50a6f8ce4d91f5ff8b3c36c679259af301f01ca111c5820e693fecfd5e28ad4",
+          "observed_sha256": "4bbcc7479e2707b76674ac16ae916b494d810d2dd364280d37e229939489d8bd"
+        },
+        {
+          "path": "docs/literature-statements.yaml",
+          "frozen_sha256": "ce8c3b4e6651e3f828ab602882f1838614c4d9da14615438e8e6b91871a9bb7a",
+          "observed_sha256": "67259e41863497d43a97c7127be00c738ec6956ab09689a8911d016d670b97d7"
+        }
+      ],
+      "status": "author packet; fresh independent review required"
+    },
+    "shared-linear-frame": {
+      "result_sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+      "freeze_sha256": "9017dc8356a4aafaba03d980c93ecb305180865ff623645dad76876b7d0bc0a8",
+      "result_matches_child_freeze": true,
+      "shared_input_drift": [],
+      "status": "author packet; fresh independent review required"
+    }
+  },
+  "figures": {
+    "01-dependency-grayscale.png": {
+      "width_px": 13240,
+      "height_px": 3493,
+      "sha256": "645adc3760038a49c77d735cefe085382699662419882a0e607dc01f5f9b0937",
+      "mode": "RGB"
+    },
+    "01-dependency.png": {
+      "width_px": 13240,
+      "height_px": 3493,
+      "sha256": "33c2a39150df32e78fc0b69c9e4921b9541569474eb0838abf4d79c8e2bfe3c2",
+      "mode": "RGB"
+    },
+    "02-chart-admission-grayscale.png": {
+      "width_px": 5872,
+      "height_px": 2409,
+      "sha256": "84ad529537b027c0c95c3b10342a6c2d5f8ce5b9c6f612dc3f0d4be27992e4d9",
+      "mode": "RGBA"
+    },
+    "02-chart-admission.png": {
+      "width_px": 5872,
+      "height_px": 2409,
+      "sha256": "c338e46c331ba62e48dfdca9a512482c64c5e4b2b71645fac09e4160b051870c",
+      "mode": "RGBA"
+    },
+    "03-exactness-delay-roots-grayscale.png": {
+      "width_px": 5332,
+      "height_px": 4962,
+      "sha256": "c78243ec2fcda32b23aee9d6a9904aaa112583702e835139636d24ebd075faba",
+      "mode": "RGBA"
+    },
+    "03-exactness-delay-roots.png": {
+      "width_px": 5332,
+      "height_px": 4962,
+      "sha256": "7754de473530ccb3132fb745915262006216493e19e427103ca95bce77834cd1",
+      "mode": "RGBA"
+    },
+    "04-coefficient-support-grayscale.png": {
+      "width_px": 5633,
+      "height_px": 3551,
+      "sha256": "45ed33a8f1df78050ec0f0e2364d028c9ee208293531ca90b495e2917112a163",
+      "mode": "RGBA"
+    },
+    "04-coefficient-support.png": {
+      "width_px": 5633,
+      "height_px": 3551,
+      "sha256": "41b458e498a8600c67fb094f5f7ed478ddfc3600a9005df7bac8358ea00e3497",
+      "mode": "RGBA"
+    },
+    "05-literature-mechanisms-grayscale.png": {
+      "width_px": 7147,
+      "height_px": 3974,
+      "sha256": "5e52173c61a82d054232f9ae84fca3ff77deebd21fa4e61bb2f3bb4382656730",
+      "mode": "RGBA"
+    },
+    "05-literature-mechanisms.png": {
+      "width_px": 7147,
+      "height_px": 3974,
+      "sha256": "fa533b07c18fda7904177b0ff9b701255634a1fe7e509cdbe325427516d6967f",
+      "mode": "RGBA"
+    }
+  },
+  "verification": {
+    "exactness_trials": "29 specified degree-1..6 polynomials; 8 rational ODE witnesses; exact QQ ranks; root positions fixed",
+    "coefficient_controls": "m=2..6 exact resultants, direct source Jacobian and eliminant substitution; not an all-m proof",
+    "fixed_membership": "32 P unknowns minus rank 10, 72 Q unknowns minus rank 21; 73 free parameters; direct source substitution oracle",
+    "full_nonzero_j_system": "not solved; no nonlinear elimination or saturation performed",
+    "visual_inspection": "All five color and grayscale outputs opened; revised 1,2,5 and final color 4 reinspected",
+    "independent_review": "Four new child packets unreviewed; no author result promoted",
+    "authority_actions": "No authority edits, commit, push, OpenCode run, or protected-host operation by this capsule"
+  },
+  "versions": {
+    "python": "3.14.7",
+    "sympy": "1.14.0",
+    "matplotlib": "3.11.2"
+  },
+  "artifact_hashes": {
+    "README.md": {
+      "sha256": "40ad0e92fc64fda09314e21792576e1fba95f62fa166322ffb106cdd793d698f",
+      "bytes": 1657
+    },
+    "children/derivation-finiteness/freeze.json": {
+      "sha256": "65f5f555cd9161170fb6068e8b235f3bbc3b3e67eaef1197d28b0ef869feb8fd",
+      "bytes": 2166
+    },
+    "children/derivation-finiteness/result.md": {
+      "sha256": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+      "bytes": 6001
+    },
+    "children/kummer-common-cover/freeze.json": {
+      "sha256": "4afa2968844aa75855f71cf299fd2d101e0e9f59ccb7bea188395e659750cf90",
+      "bytes": 2432
+    },
+    "children/kummer-common-cover/result.md": {
+      "sha256": "58b52732de6d61558b634de7d0f5ecb61f0c7148a9196f912b6d21909187268b",
+      "bytes": 9526
+    },
+    "children/pair-stabilizer/freeze.json": {
+      "sha256": "b7e79989335fa1a86bbd7726c431ef0958fcec39cf879552cf93ea0525f9f495",
+      "bytes": 2948
+    },
+    "children/pair-stabilizer/result.md": {
+      "sha256": "e50fe7d04e16e496bcb479a75452a83c309d8349d29f91f731ead04e0bc2adef",
+      "bytes": 8949
+    },
+    "children/shared-linear-frame/freeze.json": {
+      "sha256": "9017dc8356a4aafaba03d980c93ecb305180865ff623645dad76876b7d0bc0a8",
+      "bytes": 1792
+    },
+    "children/shared-linear-frame/result.md": {
+      "sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+      "bytes": 13815
+    },
+    "children/shared-linear-frame/review-independent-luna-low/review.md": {
+      "sha256": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+      "bytes": 9888
+    },
+    "data/chart-admission.json": {
+      "sha256": "6ef13255364162db9774ae44043d2492d1a15845dbfc0133e82dd65d7b1593ea",
+      "bytes": 1249
+    },
+    "data/coefficient-controls.json": {
+      "sha256": "0ea14b7f7937c98a7261394bf2cf70e725f19e65903bd68f1c82a0aea7daf612",
+      "bytes": 12481
+    },
+    "data/dependency-map.json": {
+      "sha256": "aa2424bb3e844b361097d81276665c234a805f495821ec7b989eda0c61c37d42",
+      "bytes": 6410
+    },
+    "data/exactness-profiles.json": {
+      "sha256": "4d787e90afd3dd4548896cd1549a3a73c479191fdc4608f9885a17eef3eb97f4",
+      "bytes": 12781
+    },
+    "data/fixed-profile-membership.json": {
+      "sha256": "d646f0d132552f5b1780ea14dee3694515e8a327d10409de165f6db608c4b348",
+      "bytes": 3559
+    },
+    "data/literature-mechanisms.json": {
+      "sha256": "e5675de6518408aa138eeec3076d93684348b79c99c8a4acf7a37528199aa620",
+      "bytes": 3690
+    },
+    "data/trial-metadata.json": {
+      "sha256": "77551f0303897d028ce54eefb844d1268189bc6f15de27c4fba3c75af35967da",
+      "bytes": 360
+    },
+    "exact-methods.md": {
+      "sha256": "2b06985d9873c93cd483986d1a052ecb4b9b799c10dc5a1dfc31ddeece25666d",
+      "bytes": 4375
+    },
+    "exact_trials.py": {
+      "sha256": "95351221d31f490b3155facf7ae15538e4336203981cad121f451eb62f3ed932",
+      "bytes": 5234
+    },
+    "figure-specifications.md": {
+      "sha256": "65b7670c9f647b9cdca8f699262222be3bfd78d7c5b758e92aec5893dbbedb45",
+      "bytes": 5825
+    },
+    "figures/01-dependency-grayscale.dot": {
+      "sha256": "58c47ada4b4fad821e1a5814b5fdc72c9fcbcb334d7d8d24fed03b52eaf96a7a",
+      "bytes": 6024
+    },
+    "figures/01-dependency-grayscale.png": {
+      "sha256": "645adc3760038a49c77d735cefe085382699662419882a0e607dc01f5f9b0937",
+      "bytes": 1600134
+    },
+    "figures/01-dependency.dot": {
+      "sha256": "dee5423eddc0632af8fe282e6549511d20741b020551096c505cd614297c53c1",
+      "bytes": 6024
+    },
+    "figures/01-dependency.pdf": {
+      "sha256": "d65c3fc2bb2b419eabb6c13655df2ef8e51ab940736e78c3658930f0d3a3ffea",
+      "bytes": 27879
+    },
+    "figures/01-dependency.png": {
+      "sha256": "33c2a39150df32e78fc0b69c9e4921b9541569474eb0838abf4d79c8e2bfe3c2",
+      "bytes": 1685219
+    },
+    "figures/01-dependency.svg": {
+      "sha256": "761d93959fd87943da0a33b5ec5bcafed3eda414d286b6a326572615935c3ca1",
+      "bytes": 33620
+    },
+    "figures/02-chart-admission-grayscale.png": {
+      "sha256": "84ad529537b027c0c95c3b10342a6c2d5f8ce5b9c6f612dc3f0d4be27992e4d9",
+      "bytes": 516600
+    },
+    "figures/02-chart-admission.pdf": {
+      "sha256": "a08230d6ce4936e8c54b86deb77e354485c9f041a20098f407839b03bca8c735",
+      "bytes": 39066
+    },
+    "figures/02-chart-admission.png": {
+      "sha256": "c338e46c331ba62e48dfdca9a512482c64c5e4b2b71645fac09e4160b051870c",
+      "bytes": 539035
+    },
+    "figures/02-chart-admission.svg": {
+      "sha256": "b46d11ed1a0a1441df8d25ba05719fe671123e6b24ba1fd924ce8ac7b28b141f",
+      "bytes": 23006
+    },
+    "figures/03-exactness-delay-roots-grayscale.png": {
+      "sha256": "c78243ec2fcda32b23aee9d6a9904aaa112583702e835139636d24ebd075faba",
+      "bytes": 739978
+    },
+    "figures/03-exactness-delay-roots.pdf": {
+      "sha256": "2ebf381db0e8d2b0dcff40f840c6a98cfb2ac884fc11817df7b9e707341c8648",
+      "bytes": 45326
+    },
+    "figures/03-exactness-delay-roots.png": {
+      "sha256": "7754de473530ccb3132fb745915262006216493e19e427103ca95bce77834cd1",
+      "bytes": 769499
+    },
+    "figures/03-exactness-delay-roots.svg": {
+      "sha256": "8493c5f0541931cd6c72735cb5c2ac9851cc544b2df3d11c3d26a1d700a74cb3",
+      "bytes": 162153
+    },
+    "figures/04-coefficient-support-grayscale.png": {
+      "sha256": "45ed33a8f1df78050ec0f0e2364d028c9ee208293531ca90b495e2917112a163",
+      "bytes": 693080
+    },
+    "figures/04-coefficient-support.pdf": {
+      "sha256": "79b122fe05789d662b4a32ca0c4dc68bd6bc2020826ba93eb8e28bea20d191a3",
+      "bytes": 31150
+    },
+    "figures/04-coefficient-support.png": {
+      "sha256": "41b458e498a8600c67fb094f5f7ed478ddfc3600a9005df7bac8358ea00e3497",
+      "bytes": 703440
+    },
+    "figures/04-coefficient-support.svg": {
+      "sha256": "2eaa308bcacdc5125feecdbcc8ddaafda04e4e6c847cc3e7d081086c8661dcd7",
+      "bytes": 106350
+    },
+    "figures/05-literature-mechanisms-grayscale.png": {
+      "sha256": "5e52173c61a82d054232f9ae84fca3ff77deebd21fa4e61bb2f3bb4382656730",
+      "bytes": 875876
+    },
+    "figures/05-literature-mechanisms.pdf": {
+      "sha256": "8506283a270704952c96bd6253aaa178dae2bd67c785e2890a956aefc5d9175f",
+      "bytes": 36986
+    },
+    "figures/05-literature-mechanisms.png": {
+      "sha256": "fa533b07c18fda7904177b0ff9b701255634a1fe7e509cdbe325427516d6967f",
+      "bytes": 888128
+    },
+    "figures/05-literature-mechanisms.svg": {
+      "sha256": "5704eac695896c905db96efca92f82a67609d712a4c43f356e764d99610d01fc",
+      "bytes": 51571
+    },
+    "finalize_provenance.py": {
+      "sha256": "e1c34e22f93f3e306506af9facd1a9160deb0b70ab71eab0822f19d8837a5796",
+      "bytes": 5226
+    },
+    "freeze.json": {
+      "sha256": "be7354f15d1e0f0e3bf198d48fbf2dd699cec2688fbfe818e9e6f13ff83846fd",
+      "bytes": 66337
+    },
+    "frozen-worktree.patch": {
+      "sha256": "f4917bcfcb4621bb14ef8646b6601414b7e4e258b2db4a9d727791036d411934",
+      "bytes": 25719
+    },
+    "inspection.md": {
+      "sha256": "7021a0274cc93d8c6b2d6d4a270daca6f52e23cc211e6815fa66c52c23959a26",
+      "bytes": 4160
+    },
+    "membership_parameterization.py": {
+      "sha256": "21b9ebed41aca158e22b3d800e023141d3c7896e459e553355528ae550d75ce4",
+      "bytes": 2397
+    },
+    "render_figures.py": {
+      "sha256": "579ae3c7c715c21948636f4d565f1950783f959f0c7399551e23affa5d06ed4f",
+      "bytes": 19445
+    },
+    "sources/archive-ledger-W16-excerpt.txt": {
+      "sha256": "3a63d8dde8cb060dda8efef0112cce152c9889ace5ad21d5f9ffd5e177cd41a4",
+      "bytes": 4817
+    },
+    "sources/bgv-local.txt": {
+      "sha256": "5c6289400332d114d8adfade5535ffc71d677026ba85b28610545428071c8dfa",
+      "bytes": 684261
+    },
+    "sources/gurjar-miyanishi-local.txt": {
+      "sha256": "89d192d5fb12e8361bf35fd8b466ac3cebb7470cca1f04cec1fda515ed67436e",
+      "bytes": 73329
+    },
+    "sources/input-hashes.json": {
+      "sha256": "75edbebb51400df5da0e9312b8e3c57c20aa8e1c45990a18ae8bdadb4999a247",
+      "bytes": 10164
+    },
+    "sources/w16-graph-snapshot.json": {
+      "sha256": "e290283d7586a21e9a0f294f7d8f12501047e0dcbf8c9175c2a27f90798aa983",
+      "bytes": 75446
+    },
+    "strategy.md": {
+      "sha256": "faed2c7527beec037415a511b50a8644d0bc113169a03fcb4bef9d2d275127e4",
+      "bytes": 38398
+    }
+  }
+}

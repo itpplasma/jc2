@@ -1,0 +1,18 @@
+{
+  "job": "UFC/relative-picard/picard-countercontrol",
+  "base": "89c38626386f21f571971dd9279c9006487d414e",
+  "source_ref": "working-tree; base is checkout HEAD at task start",
+  "result": "research/jobs/UFC/relative-picard/picard-countercontrol/result.md",
+  "result_sha256": "8f7300a2b444c984e31d9a43a77a970fc90578f3a93fa832ac9afb8fbe981476",
+  "candidate_patch": "research/jobs/UFC/relative-picard/picard-countercontrol/candidate.patch",
+  "candidate_patch_sha256": "2fa6d5aec69354d3a303f50e3ab3f8fc3f40898a953821ba994e49ab820ef9a0",
+  "input_hashes_worktree": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "165335561f62f03896dc7cb58f3674a92dfccdb574215c57eba5213c58937304",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0",
+    "research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md": "164f7a299546004a0d1c56c0471f8d584d44cb55ad970ff1c76f22fd58a9d9a3"
+  },
+  "review_status": "No new independent review claimed; packet reuses the independently reviewed evidence named above."
+}

@@ -1,0 +1,11 @@
+Read("R_same23.g");
+iso := IsomorphismSimplifiedFpGroup(G);; S := Range(iso);;
+Print("H1 ", AbelianInvariants(G), " gens ", Length(GeneratorsOfGroup(S)), " comp ", comp, "\n");
+Print("strand images ", List(GeneratorsOfGroup(G), g -> Image(iso, g)), "\n");
+Print("rels ", RelatorsOfFpGroup(S), "\n");
+F := FreeGroup(4);; x:=GeneratorsOfGroup(F);;
+H := F/[x[1]*x[2]*x[1]/(x[2]*x[1]*x[2]), x[3]*x[4]*x[3]/(x[4]*x[3]*x[4]), Comm(x[1],x[3]),Comm(x[1],x[4]),Comm(x[2],x[3]),Comm(x[2],x[4])];;
+cnt := function(K) local L; L := LowIndexSubgroupsFpGroup(K, 5);
+  return List([1..5], i -> Number(L, U -> Index(K, U) = i)); end;;
+cG := cnt(S);; cH := cnt(H);; Print("LI ", cG, " T23^2 ", cH, " equal ", cG = cH, "\n");
+QUIT;

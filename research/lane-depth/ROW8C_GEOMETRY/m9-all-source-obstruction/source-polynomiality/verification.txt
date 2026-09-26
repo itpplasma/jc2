@@ -1,0 +1,1 @@
+PASS: both restrictions, both component coefficient pairs, both unit identities, and the one-curve Jacobian control

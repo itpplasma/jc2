@@ -1,0 +1,182 @@
+{
+  "package": "ROW8C_GEOMETRY/m9-degree-ceiling/end-degree",
+  "created": "2026-09-25",
+  "base_commit": "3b455ae1cb7dda56aad4e6fce8a3cca7a5420094",
+  "continuation": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/continuation-20260925.md",
+    "sha256": "e3227d99d6f91746aa1924290a9d84b5afb1c7aa8f5b6d4a180d26e92744c1d3"
+  },
+  "preserved_candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/result.md",
+    "sha256": "3a4c9c866c67fc5eb8da237986f68ac5d890ed5eda9b74e90c865c2530183a3e"
+  },
+  "preserved_prior_freeze": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/freeze.json",
+    "sha256": "753355721257ad30c8df1499cd283c5485c355cf8ab695a16dac0589353b2ebe"
+  },
+  "disposition": "End-degree derivation unchanged; the conditional marked-prime source interpretation is narrowed by reviewed actual-prime separation.",
+  "stale_input_comparison": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-pins.json",
+      "frozen_sha256": "695bd7e5b5ab99b059ecbae98970b93a9b8ef382716abd7c24ab4766219b86fe",
+      "current_sha256": "f05ee9444c35b3a0768d8b9614cde0f270107d573317690c70c8b657733c4ed2"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/result.md",
+      "frozen_sha256": "5b5c52630de62ecfe21ad8ae730d73c608532bcec4f6d451d5b557d951b1e672",
+      "current_sha256": "cf1ea67b79a7bb01cd689f1c8db0412ffd0b12901a3658ba7441fa3b252a2cde"
+    }
+  ],
+  "original_direct_inputs_current": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-pins.json",
+      "sha256": "f05ee9444c35b3a0768d8b9614cde0f270107d573317690c70c8b657733c4ed2",
+      "frozen_sha256": "695bd7e5b5ab99b059ecbae98970b93a9b8ef382716abd7c24ab4766219b86fe"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/result.md",
+      "sha256": "cf1ea67b79a7bb01cd689f1c8db0412ffd0b12901a3658ba7441fa3b252a2cde",
+      "frozen_sha256": "5b5c52630de62ecfe21ad8ae730d73c608532bcec4f6d451d5b557d951b1e672"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/result.md",
+      "sha256": "7f5abb82833145cdd05c662726f5191bd4f57ac94bad90f926e31ae4525f8ee1",
+      "frozen_sha256": "7f5abb82833145cdd05c662726f5191bd4f57ac94bad90f926e31ae4525f8ee1"
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "frozen_sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66",
+      "frozen_sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8",
+      "frozen_sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G07-open-surface-pair/result.md",
+      "sha256": "f8efc0ac675f9684f49f044104e8982f49077f2ce085079240389cbbac0b27ca",
+      "frozen_sha256": "f8efc0ac675f9684f49f044104e8982f49077f2ce085079240389cbbac0b27ca"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G07-open-surface-pair/review-luna-low/review.md",
+      "sha256": "d428650c2b93b8c63679ec9921ff48c634a719d05ecc3bdbf125562d62957fc5",
+      "frozen_sha256": "d428650c2b93b8c63679ec9921ff48c634a719d05ecc3bdbf125562d62957fc5"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G07-open-surface-pair/input-freeze.json",
+      "sha256": "5280c947a017b77c161d5e1d28b6aa963f9601ba45ff79763b28259d8edd62c3",
+      "frozen_sha256": "5280c947a017b77c161d5e1d28b6aa963f9601ba45ff79763b28259d8edd62c3"
+    }
+  ],
+  "current_source_pins": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-pins.json",
+    "sha256": "f05ee9444c35b3a0768d8b9614cde0f270107d573317690c70c8b657733c4ed2",
+    "verified_input_count": 21,
+    "inputs": [
+      {
+        "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+        "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+      },
+      {
+        "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json",
+        "sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd"
+      },
+      {
+        "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+        "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+      },
+      {
+        "path": "research/coord-20260924/normalizer-residue-budget/result.md",
+        "sha256": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213"
+      },
+      {
+        "path": "research/coord-20260924/normalizer-residue-budget/freeze.json",
+        "sha256": "84c365f10288dc225fecfe2b5fccdc4f672b9bcbeb4b0e4a5da0d2732ec4bdcf"
+      },
+      {
+        "path": "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md",
+        "sha256": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d"
+      },
+      {
+        "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+        "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1"
+      },
+      {
+        "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+        "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+        "sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md",
+        "sha256": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md",
+        "sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/freeze.json",
+        "sha256": "35d3f212610724d5a97207571a1a55c6575e03c6e88a424e3ea2ac483d9d9856"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md",
+        "sha256": "227bdb083c7457458e5870731cd22b6883dfcbbf6ec90bfe1847103af00cfb8c"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+        "sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md",
+        "sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-tree/result.md",
+        "sha256": "ce54ebf6f2e71d5ec3efad5ebb1d7945e89b2ba929d3b26b3fb0ed618a133018"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/result.md",
+        "sha256": "ffa72c4f31773bffd6d44070ea0b7951d8ad263a706b23a76ffc2f1e1e0fe646"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/review-luna/review.md",
+        "sha256": "4440acc1ae319adecaae0a766edaba264d9bca7066185bfede5264e2e1fc7a34"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+        "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json",
+        "sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+        "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+      }
+    ]
+  },
+  "newly_added_source_evidence": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json",
+      "sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+    }
+  ]
+}

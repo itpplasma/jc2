@@ -1,0 +1,122 @@
+{
+  "task": "W16/normalization-exact-j-defect/integral-generator-derivative",
+  "packet": "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "head_verified_expected": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "context_command": "python3 scripts/proof_context.py job W16/normalization-exact-j-defect/integral-generator-derivative",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "scope_graph_ids": [
+    "W16_SCOPE_ASSEMBLY",
+    "W16_ALL_CHARTS_NORMALIZATION_IDENTITY",
+    "W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION",
+    "W16_RETAINED_POLE_DERIVATION_MODULE_NOGO",
+    "W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP"
+  ],
+  "frozen_source_inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md",
+      "sha256": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/freeze.json",
+      "sha256": "8878049a5439625300d1b45c9acce0ccd2099849eb71cea97913f540e68fc63d",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md",
+      "sha256": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md",
+      "sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/freeze.json",
+      "sha256": "9017dc8356a4aafaba03d980c93ecb305180865ff623645dad76876b7d0bc0a8",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md",
+      "sha256": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md",
+      "sha256": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/freeze.json",
+      "sha256": "65f5f555cd9161170fb6068e8b235f3bbc3b3e67eaef1197d28b0ef869feb8fd",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md",
+      "sha256": "efbb551e0ec17e6893bebb5e83238cc48dfeb348c0df36f5de4ed93068d8555a",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    }
+  ],
+  "source_hash_manifest": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/inputs/SHA256SUMS",
+    "sha256": "8b4b2e3af7715a7e9739798d8354667c6e689bc791436d88c2fa89afc8c6b79f",
+    "all_inputs_tracked_and_clean_at_freeze": true
+  },
+  "review_artifact_files": {
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/result.md": "da1f9669dfaaba7e65404641821fd75aa24a746100d747cd50d1fc530a9b3b82",
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/reproduce_controls.py": "6fc117d517a334da60e1da03c0b95d1afd9d9676f14aadc0c69eeab773dfa5cb",
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/control-output.txt": "603424b0dada690479681d99def3af30abe393a28a731d9df6822c5fc0c128aa"
+  },
+  "uncommitted_review_patch": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/candidate.patch",
+    "sha256": "70ae8b56d4ccfccaa71db7b3ef5a92bdc9d554d0e1d2039d870bfeb1360aa33d",
+    "scope": "new result.md, reproduce_controls.py, and control-output.txt only"
+  },
+  "computation": {
+    "command": "python3 research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/reproduce_controls.py",
+    "runtime_seconds_observed": 0.2,
+    "output": "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/control-output.txt"
+  },
+  "disposition": "scoped diagnostic; no graph, queue, PLAN, status, push, or promotion changes"
+}

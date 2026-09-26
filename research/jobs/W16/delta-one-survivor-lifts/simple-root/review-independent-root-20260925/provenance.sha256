@@ -1,0 +1,5 @@
+base_commit a49fa8585de6c2513b23cbd4e6d954533e34fe73
+observed_head bb3bd1a3ab9a2deb78917c37715110999ae7828f
+candidate_patch 2ae4af554f0288d88550d2e15bddb6038f1a433bfd10ecefecda1ed1f3cbb994  research/jobs/W16/delta-one-survivor-lifts/simple-root/candidate.patch
+result bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f  research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md
+review_scope direct independent algebra reconstruction; no shared-state edits

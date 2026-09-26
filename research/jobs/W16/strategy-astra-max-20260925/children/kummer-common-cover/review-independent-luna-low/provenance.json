@@ -1,0 +1,24 @@
+{
+  "review": "review-independent-luna-low/review.md",
+  "verdict": "PASS WITH SCOPE",
+  "task_start_head_recorded_in_child_freeze": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+  "checked_out_head_at_review": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+  "head_note": "The intake head is older than the checked-out head. The parent final-provenance.json pins the candidate result and freeze hashes and records the later shared state; review targets those exact bytes.",
+  "result_sha256": "58b52732de6d61558b634de7d0f5ecb61f0c7148a9196f912b6d21909187268b",
+  "child_freeze_sha256": "4afa2968844aa75855f71cf299fd2d101e0e9f59ccb7bea188395e659750cf90",
+  "parent_final_provenance_sha256": "75826d3f19e8592a0974b7cedd65ac53e2da54fa9af8a218a9e75c2b18d6e721",
+  "parent_recorded_result_sha256": "58b52732de6d61558b634de7d0f5ecb61f0c7148a9196f912b6d21909187268b",
+  "parent_recorded_freeze_sha256": "4afa2968844aa75855f71cf299fd2d101e0e9f59ccb7bea188395e659750cf90",
+  "parent_result_matches_child_freeze": true,
+  "parent_shared_input_drift_for_child": [],
+  "input_sha256": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/chart-coverage/actual-overlap/result.md": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6",
+    "research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md": "1afdb5c24ab505c7c89c99cbab5ed4ac937893f5de69c41e8e96df8ff3cdb12c",
+    "research/jobs/W16/chart-coverage/actual-overlap/freeze.json": "9d6a6865b640a4fe67508767ff7358aa4b25c3aecd4b10ee231712a3868bf67d",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/result.md": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/freeze.json": "74c6af4327311ed576858cadc431205b771881d87e76d7322748506297225ae1"
+  }
+}

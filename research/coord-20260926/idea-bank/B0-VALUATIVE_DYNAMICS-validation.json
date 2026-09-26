@@ -1,0 +1,20 @@
+{
+  "status": "partial bank handed off at controller stop instruction",
+  "schema_checks": [
+    {
+      "lane": "B0",
+      "records": 200,
+      "families": 20,
+      "candidates": 200,
+      "sha256": "3bde45ac642edc223101c73b44d8cf35d787c51835a6eee170cd62a72be059c9"
+    },
+    {
+      "lane": "VALUATIVE_DYNAMICS",
+      "records": 80,
+      "families": 8,
+      "candidates": 80,
+      "sha256": "5bd59ada0497dcd484222e599e1625c7f7161e1511be2fb77dac3160aeb79590"
+    }
+  ],
+  "mathematics": "Unreviewed hypotheses; structural validation is not mathematical validation."
+}

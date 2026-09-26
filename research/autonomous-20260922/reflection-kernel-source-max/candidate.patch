@@ -1,0 +1,331 @@
+diff --git a/research/autonomous-20260922/reflection-kernel-source-max/proof.md b/research/autonomous-20260922/reflection-kernel-source-max/proof.md
+new file mode 100644
+index 00000000..87a01ef0
+--- /dev/null
++++ b/research/autonomous-20260922/reflection-kernel-source-max/proof.md
+@@ -0,0 +1,226 @@
++# Polynomial plane sources do not force reflected field conjugacy
++
++22 September 2026. AUTHOR-PROOF; no independent review or promotion.
++
++This note addresses the proposed reflection adapter for the reviewed
++degree-six Keller profile. Its reader is an independent reviewer deciding
++which hypotheses a new adapter must use. The exact control below shows
++that a polynomial plane source, reflection-invariant branching, and matching
++local sheet partitions do not themselves identify a cover with its
++reflection. The control is ramified on its source and has five branch
++components. It does not satisfy, or exclude, the residual Keller profile.
++
++The surviving target remains the same degree-six Keller normalization with
++the complete marked divisor `C1 union C2`, including the two unramified
++missing primes over C2. In the reviewed reflection coordinates its
++asymmetric sector still permits odd `m>=5`, odd `k>=3`, and at least seven
++C1 nodes. None of those cases is removed here.
++
++## An exact finite polynomial control
++
++Let `a` be the unique positive real root of
++
++    M(a)=27a^6-90a^2-40=0,
++
++and put
++
++    p(z)=z^6/6-a z^5/5-z^4/3+a z^3/3+z^2/6.
++
++The uniqueness follows because M initially decreases on the positive real
++axis and then increases strictly to infinity. Moreover,
++
++    M(7/5)=-204727/15625<0,    M(3/2)=4163/64>0,
++
++so `7/5<a<3/2`. Define the polynomial map of complex planes
++
++    F0:A2_(u,z) -> A2_(u,v),        F0(u,z)=(u,p(z)),
++
++and the target reflection `r(u,v)=(u,-v)`.
++
++**Theorem.** The map F0 is finite flat of degree six and has normalizer
++equal to its original polynomial plane. Its branch divisor is invariant
++under r, and r preserves every local ramification partition after pairing
++the reflected branch components. Nevertheless, no automorphism of
++`C(u,z)` extending `u->u, v->-v` exists.
++
++Its monodromy is S6. After choosing any base-point path for the reflection,
++the joint monodromy with its reflection is `S6 x_sign S6`; the reflected
++fibre product is integral and has degree 36 over the target. Thus these
++same group-theoretic signatures can occur with a polynomial plane source
++when ramification on that plane is allowed.
++
++### The branch divisor and its local partitions
++
++Differentiation gives the exact factorization
++
++    p'(z)=z(z^2-1)(z^2-a z-1/3).
++
++Write c and d for the positive and negative roots of the last factor.
++Since `a>7/5`, one has `c>1` and `-1/3<d<0`. Hence the five critical
++points `-1,d,0,1,c` are distinct. Put `alpha=2a/15`. Direct evaluation gives
++
++    p(0)=0,          p(1)=alpha,          p(-1)=-alpha,
++
++and reduction modulo `z^2-a z-1/3` gives
++
++    p(c)+p(d)=-(27a^6-90a^2-40)/810=0.
++
++Set `beta=p(d)`. On `(d,0)`, p' is negative, so `beta>p(0)=0`.
++For `-1/3<d<0`, the terms `-d^4/3` and
++`a(d^3/3-d^5/5)` are negative. Therefore
++
++    0<beta<d^2/6+d^6/6<1/27<14/75<alpha.
++
++The five critical values are consequently exactly
++
++    0, alpha, -alpha, beta, -beta,
++
++and are distinct. The branch divisor of F0 is the union of the five
++parallel lines at these v-values. Over each such line precisely one point
++has index two; the other four points have index one. All branch partitions
++are `(2,1,1,1,1)`, and reflection pairs the nonzero branch lines while
++fixing the zero branch line.
++
++The equation `6p(z)-6v=0` is monic of degree six in z. It makes
++`C[u,z]` a free module of rank six over `C[u,v]`, with basis
++`1,z,...,z^5`. Its normality and integrality show that it is the entire
++integral closure of `C[u,v]` in `C(u,z)`.
++
++### The field lift is impossible
++
++Suppose an extension sigma existed. It fixes `C(u)`. An automorphism of
++the rational function field `C(u)(z)` sends z to a fractional linear
++function over `C(u)`: the degrees of the rational function and of its
++compositional inverse multiply to one. The equation
++
++    p(sigma(z))=-p(z)
++
++forces sigma to preserve the unique pole at z-infinity. Thus
++`sigma(z)=A z+B` with `A!=0` in `C(u)`.
++
++Translate to the centre `z=w+a/5`. The polynomial
++`q(w)=p(w+a/5)` has coefficients
++
++    [w^6]q=1/6,       [w^5]q=0,
++    [w^4]q=-a^2/10-1/3 != 0.
++
++Comparison of the degree-five coefficient forces the affine map to fix
++this centre. In the w-coordinate it is multiplication by A. The degree-six
++and degree-four coefficients of `q(Aw)=-q(w)` then give simultaneously
++
++    A^6=-1,           A^4=-1.
++
++Their quotient gives `A^2=1`, contradicting `A^4=-1`. This proves
++nonexistence of a lift even to the source field.
++
++### The full monodromy signatures
++
++The unbranched restriction of p has connected source, and its five finite
++branch meridians are transpositions. They generate a transitive subgroup
++of S6. A group generated by transpositions is the product of the symmetric
++groups on the connected components of its edge graph; transitivity
++therefore gives S6.
++
++Reflection permutes these meridians, so the original and reflected sign
++characters agree. Their kernels cannot agree: equality would give an
++automorphism of S6 preserving transpositions, which is inner, and hence an
++isomorphism of the reflected covers. The isomorphism extends to their
++normalizations and produces the field lift already excluded. This uses
++exactly the transposition-star reconstruction and finite-cover extension
++at the scope of the existing reflection-source review.
++
++The two projection kernels of the joint image are normal subgroups of S6
++contained in A6. Simplicity of A6 and equality of their orders leave either
++the graph case or `A6 x A6`. The graph case would give equal kernels.
++Thus the joint image is `S6 x_sign S6`. Its action on the 36 ordered pairs
++is transitive, since each S6 point stabilizer contains an odd permutation.
++
++The reflected fibre product is finite free over the target. Its generic
++algebra is a field by this transitivity, and freeness injects the whole
++algebra into that field. Therefore the fibre product itself is integral;
++no vertical component is discarded.
++
++## The actual quotient retains twelve sheets
++
++For the actual Keller profile, the joint quadratic theorem supplies
++
++    G:T -> W,       G=(c1,c2),       C[c1,c2]=C[x,y^2].
++
++Let B be the image of the reflection line in W. Delete B and both labelled
++coordinate axes from W, and delete their full inverse image from T and
++the original source. This keeps C1 and C2 in the construction. The
++composite `G o F` is then a twelve-sheet covering with two six-sheet
++blocks. The index-two subgroup preserving the blocks acts as the original
++cover and its reflection. Removing the extra reflection line only adds
++meridians whose action in these two covers is trivial, so its image is the
++reviewed group `J=S6 x_sign S6`.
++
++A small meridian of B away from the axes swaps the blocks and has order
++two: above its centre, all six points of the Keller cover are unramified,
++and the quadratic quotient has simple ramification. Label the two blocks
++using this meridian. The composite monodromy is then exactly
++
++    J semidirect C2,
++
++where C2 swaps the two factors. The first-axis meridian acts by one
++transposition in each block; the second-axis meridian acts trivially; the
++B-meridian swaps six pairs. This constructs the automatic action supplied
++by the actual quotient. It does not identify the two six-sheet actions.
++
++Indeed `A6 x A6` has two distinct factors exchanged by the block swap.
++The kernel of the first six-sheet action contains the second factor and
++not the first, and is therefore not invariant under this swap. Extension
++of that action would require precisely the conjugacy prohibited by the
++reviewed non-lift theorem. The polynomial composite is simply `(P,Q^2)`
++after the displayed quotient-coordinate isomorphism; its Jacobian is a
++nonzero constant times Q. Its existence supplies no extra source symmetry.
++
++## Remaining source obligation
++
++In the exact control, `det(dF0)=p'(z)` is nonconstant: its ramification
++lies on the original plane. Its reflection axis is itself a branch
++component, and its five branch lines do not satisfy the joint two-curve
++embedding hypothesis. In the actual Keller profile, all ramification lies
++on a missing prime, the reflection axis meets the target components only
++at the reviewed finite points, and four marked missing lines remain.
++
++Consequently the control defeats only an adapter that uses polynomial-ring
++source structure and symmetric branch data while omitting these further
++conditions. The desired implication from the full Keller source and its
++complete marked boundary to reflected covering conjugacy is still open.
++No new constraint on its asymmetric degree-six sector was obtained. The
++reviewed contradiction after a genuine lift remains available unchanged.
++
++## Reproduction and provenance
++
++Observed base before writing:
++`abd26e9aa9fcd5307e6dcbdd0e12f73a166cf45c`.
++Only this worker directory was written; no authoritative state, index,
++commit, push, or host service was changed.
++
++Run `python3 research/autonomous-20260922/reflection-kernel-source-max/check_exact.py`.
++Its independent eliminations compute the critical-value resultant directly
++from p and p', verify reflection and distinctness, and obtain the unit
++ideal from the complete coefficient equations for an affine lift. A
++monomial positive control retains a lift, and a coefficient mutation loses
++reflection invariance. These exact computations supplement the proof and
++do not constitute an independent review.
++
++The actual-source statements reuse these unchanged dossiers:
++
++- `../mu6-joint-quadratic/proof.md` and `review-astra/review.md`;
++- `../mu6-reflection-source/proof.md` and `review-astra/review.md`;
++- `../c-joint-embedding-max/proof.md` and `review-astra/review.md`.
++
++Their SHA-256 values, in the same proof/review order, are:
++
++```text
++joint proof   a5a660541fbb4f13fbc3ae3cb150dd15429bedff8af919e7b2760b28abd1c0f1
++joint review  b2712796ae3b3dc56eee68e2316915a395e26cac581f9cc8662032b8f94acb15
++source proof  bb87ab746839de56e034d2453afb3750aac83dfb516fb2fd1a8c7cf4cad7d0b6
++source review 6dd7459210cb8b860fbf83080eb213446a6b001100dfdd22061455b5c0ff2863
++centre proof  2c32fc1093748b44d415c0de05bd98b86148284df69c2383d6f7b0599560a36f
++centre review a79b49cde035fa4ade08bdb1f839a54a32bff023f51aadf16c96550ffece4d3b
++```
++
++The reflected source-field conjugacy remains the first unsupported bridge.
+diff --git a/research/autonomous-20260922/reflection-kernel-source-max/check_exact.py b/research/autonomous-20260922/reflection-kernel-source-max/check_exact.py
+new file mode 100644
+index 00000000..bd43f713
+--- /dev/null
++++ b/research/autonomous-20260922/reflection-kernel-source-max/check_exact.py
+@@ -0,0 +1,93 @@
++#!/usr/bin/env python3
++"""Exact eliminations for one finite ramified plane-map control.
++
++Field: Q[a]/(27*a**6-90*a**2-40), with the positive root selected in prose.
++All eliminations are over Q. No localization or denominator saturation is
++needed: denominators are nonzero rational constants, and the degree-six
++lift equation already forces the proposed affine multiplier to be nonzero.
++"""
++
++import sys
++
++import sympy as sp
++
++
++def require(condition, message):
++    if not condition:
++        raise AssertionError(message)
++    print(f"PASS {message}")
++
++
++z, a, v, affine_a, affine_b = sp.symbols("z a v affine_a affine_b")
++relation = 27 * a**6 - 90 * a**2 - 40
++p = (
++    z**6 / sp.Integer(6)
++    - a * z**5 / sp.Integer(5)
++    - z**4 / sp.Integer(3)
++    + a * z**3 / sp.Integer(3)
++    + z**2 / sp.Integer(6)
++)
++
++
++def reduce_parameter(expression):
++    return sp.rem(sp.expand(expression), relation, a)
++
++
++print(f"Python {sys.version.split()[0]}; SymPy {sp.__version__}")
++require(
++    relation.subs(a, sp.Rational(7, 5)) < 0
++    and relation.subs(a, sp.Rational(3, 2)) > 0,
++    "the stated rational interval brackets a positive parameter root",
++)
++require(sp.gcd(relation, sp.diff(relation, a)) == 1, "parameter roots are simple")
++
++# This uses elimination from the original polynomial, rather than the
++# proof's list of five critical points or its paired-value calculation.
++raw_resultant = sp.resultant(sp.diff(p, z), p - v, z)
++critical_values = reduce_parameter(raw_resultant)
++require(sp.degree(critical_values, v) == 5, "five finite critical values counted")
++require(
++    reduce_parameter(critical_values + critical_values.subs(v, -v)) == 0,
++    "the critical-value divisor is reflection invariant",
++)
++require(
++    sp.gcd(relation, sp.discriminant(critical_values, v)) == 1,
++    "all five critical values are distinct at every parameter root",
++)
++require(
++    sp.gcd(relation, sp.discriminant(sp.diff(p, z), z)) == 1,
++    "all five critical points are simple at every parameter root",
++)
++
++# A separate elimination uses all original affine-lift coefficient
++# equations; it does not import the centred-coefficient proof.
++lift_equations = sp.Poly(p.subs(z, affine_a * z + affine_b) + p, z).all_coeffs()
++lift_ideal = sp.groebner(
++    [relation, *lift_equations], affine_b, affine_a, a, domain=sp.QQ
++)
++require(list(lift_ideal) == [1], "the complete affine-lift equations have no solution")
++
++# Positive mutation: a polynomial source and symmetric branching can also
++# admit a lift. Work over the exact algebra Q[A]/(A**6+1).
++monomial = z**6
++require(
++    sp.rem(monomial.subs(z, affine_a * z) + monomial, affine_a**6 + 1, affine_a)
++    == 0,
++    "the monomial positive control has its expected reflected lift",
++)
++monomial_ideal = sp.groebner(
++    sp.Poly(monomial.subs(z, affine_a * z + affine_b) + monomial, z).all_coeffs(),
++    affine_b,
++    affine_a,
++    domain=sp.QQ,
++)
++require(list(monomial_ideal) != [1], "the no-lift elimination accepts the positive control")
++
++# Mutate the original coefficients before imposing the parameter relation.
++mutated = raw_resultant.subs(a, 2)
++require(
++    sp.expand(mutated + mutated.subs(v, -v)) != 0,
++    "the unconstrained coefficient mutation loses branch reflection symmetry",
++)
++require(sp.degree(sp.diff(p, z), z) == 5, "the control is ramified and is not Keller")
++print("PASS exact finite polynomial-source control; no Keller-profile exclusion claimed")

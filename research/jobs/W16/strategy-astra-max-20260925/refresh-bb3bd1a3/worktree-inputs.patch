@@ -1,0 +1,753 @@
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/continuation-batch-refresh-20260925/strategy-memo.md b/research/jobs/W16/strategy-astra-max-20260925/continuation-batch-refresh-20260925/strategy-memo.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/continuation-batch-refresh-20260925/strategy-memo.md
+@@ -0,0 +1,98 @@
++# Strategy after the W16 batch
++
++25 September 2026. Advisory memo for the JC2 controller. Base: `c28e70631f0bd829a25459084fdcfc0bed6885ff`, fetched before assessment. The four W16 packets below were already committed at `80932048f0b64c9ab831334902cac7f1c68e458f`; the later commit changes the W16 queue only. No mathematical status is promoted here.
++
++**Pivot the dominant method toward complete polynomial equations and implications using the whole source. Keep W16 as a concrete algebraic experiment.** The batch supplies neither a fixed-profile nonzero-J exclusion nor a universal source obstruction. It does remove chart gluing as an unexplored integrality producer. Expanding ODE survivor lists, repeating terminal consumers, or increasing an unchanged basis timeout should not dominate the next round. The evidence gives no reason to replace these problems with abstract finite covering searches.
++
++The terminal problem remains every `P,Q in C[x,y]` with `J(P,Q)=kappa!=0`, with all four polynomial inverse identities, or an exact counterexample. Use the target's notation `R=C[P,Q]`, `S=C[x,y]`, `K=Frac(R)`, `L=Frac(S)`, and `A=Norm_R(L)`. Several packets call the source field `K`; their conclusions must be translated before combining them.
++
++## Evidence and first gaps
++
++| Input | Supported conclusion | First remaining implication |
++|---|---|---|
++| Reviewed all-chart gluing [G] | The source-field intersection is exactly `A`. With the stipulated nonempty missing boundary, `A` is strictly smaller than `S`. | A new consequence of the complete Keller equations must contradict that boundary or establish source finiteness. Regularity of `P,Q` in every chart is automatic. |
++| Reviewed delta-three reductions [M,N] | The full 296-row ideal reduces to a 51-variable, 178-generator Rabinowitsch ideal. A 50-variable, 177-generator unsaturated quotient carries the image `F` of `gamma*kappa`; `F^m` membership would lift to exponent `11m`. | Produce the membership/unit certificate or a complete nonzero-J solution. Exponent 11 applies to the eliminated coordinate ideal; it does not prove `F^11=0`. |
++| Reviewed delta-one profile [D] | For `d=2,h=2,k=3,r=s^3(s-1),delta=1`, the full zero-J control and the stated nonzero-kappa first rows pass. The control has no first-order constant-J perturbation. | Solve or exclude the full nonzero-J system, including other components and higher-order deformations. This has `D=8,w=4`, unlike the delta-three profile's `D=6,w=6`. |
++| Fresh R4 review [R4] | Conditional on the complete degree-11 carrier, inertia `(2,1^9)` forces `S_11`; the other inertia is `(3,3,1^5)`. | Derive the same-carrier hypotheses of a competing consumer or another incompatible consequence. `S_11` itself is consistent. |
++| Fresh m=9 review [F9] | Each original source factor has one coefficient table governing both chart initial forms; signed factor/cofactor orders are retained. | The full exact-J equations must constrain an actual factor beyond squarefreeness and the two product ledgers. No root partition has been selected. |
++| Covering terminal synthesis [C] | It identifies the unreconciled source-to-cover implication and preserves the conditional inverse suffix. | A complete source-derived cover with applicable consumers. This synthesis is unreviewed and does not complete its seven nominal jobs. |
++
++The two fresh review files arrived during this assessment. They support scoped claims but are not graph promotions at the frozen base. The Singular and controller-reported Maple F4 timeouts produced no verdict. The old acluster/scluster node-rule candidates remain abstract controls; this memo did not access those hosts or inspect new cluster output.
++
++Three scope corrections matter. First, `x=t^(-L)` is excluded from the chart intersection by its pole on a **missing** boundary `t=0`; the **retained** source divisor `x=0` obstructs `1/x`. The frozen `W16_SCOPE_ASSEMBLY` boundary conflates these poles; the controller corrected the wording in `7e1db32b` during drafting. Second, proving a contradiction for a hypothetical source requires a source-to-carrier theorem, not construction of an actual noninvertible Keller witness. The R4 result and review overstate “no witness” as the first gap; the useful open implication is applicability and incompatibility. Third, a covering family need not form a disjoint partition: an exhaustive overlapping cover with every consumer's hypotheses checked would suffice.
++
++## Jobs to retain, combine, or gate
++
++These are controller recommendations, not queue edits.
++
++| Jobs or mechanism | Disposition after the batch |
++|---|---|
++| `strict-delayed/exact-saturation-certificate`, `nilpotence-power-transfer`, and the two new fixed-ideal methods | One mathematical target and one integration owner. Keep `source-row-elimination-block` and `sparse-product-power` as distinct methods with explicit assigned row/support sets. Do not count the two older certificate IDs as two independent open theorems. |
++| `first-forcing`, `nonpower-rigidity`, `delay-bound`, `strict-tail-control` | Still open only at their sharpened structural or uniform scope. A return to the identical fixed-profile basis computation duplicates the certificate task. |
++| `strict-delta-one/exact-profile-delta1` and `strict-membership` | Both open, at fixed and unbounded scope respectively. The latter should consume the former, not rerun it. `strict-one-certificate` now asks a second-order question; keep it subordinate to a named component, since finite-order deformation cannot decide unrelated components. |
++| Admission, common frame, quotient-point maps, normalization identity, reciprocal consumer, and the finite derivative-stable reciprocal module | Completed or defeated at their reviewed scopes. The new queue correctly gates arbitrary-preselected-frame overlap and coefficient valuation tests, retires two consumer audits, and replaces the broad normalization-gap job with concrete producers. Do not reopen these through renamed tasks. |
++| Seven `delta-one-survivor-lifts` | Genuinely unsolved full-system questions. Their distinct ODE shapes do not yet supply seven distinct mechanisms. Share elimination of the full R/J/H arrays; dispatch a shape only with a new same-pair compatibility claim. ODE classification is already a control. |
++| m=9 `root-support` and `factorwise-valuation-control` | Combine their next common factor/cofactor bridge. Separate work is justified only for distinct coefficient and complete-divisor obligations. `source-polynomiality` needs a support theorem or new obstruction, since expanding exact J coefficientwise is completed. |
++| m=9 `nonlinear-rh`, `pencil-sections`, `nodal-monodromy` | Open at the existing non-degree/genus/source-complement adapters. Retained curves need not be rational; the abstract degree-216 action defeats a target-relator-only exclusion. Do not repeat those controls. |
++| Covering terminal degree-one, properness, inverse, and identity transport jobs | Preserve their valid conditional suffix and gate execution until a new producer or transformation needs composition. One source-coverage audit should own the shared gap; seven reiterations add no information. R4-to-R6/R7 applicability remains open. |
++
++The new source packages are useful formulations, with different risks. `normalization-exact-j-defect` must distinguish full polynomial-source extension from ordinary different, trace-dual, Fitting, and divisor identities; local commutation or vanishing after restriction to the source is insufficient. `uniform-chart-exact-j` addresses the genuine scope gap, but character bookkeeping and traces alone cannot remove a retained pole or identify the cover with the original source. `strict-source-obstructions` offers new coefficient methods; Xi transport, vertical content, and the first Kummer exactness test are already inputs. None of these newly written tasks is evidence that its proposed constraint exists.
++
++## Five next tests
++
++1. **One fixed delta-three certificate.** Owner: `strict-delayed/nilpotence-power-transfer`, using the two distinct methods in `strict-source-obstructions`. In the pinned 50-variable ideal `I_red`, prove `F^m in I_red` with explicit rational multipliers, then verify the lifted identity in the original 296 rows; alternatively certify a complete point with `gamma*kappa!=0`. This crosses the present full-system gap. A failed sparse support, finite-field unit test, or another unchanged global-basis timeout is no verdict. The next attempt must change the certificate method, not only the time limit.
++
++2. **The complete fixed delta-one locus.** Owner: `strict-delta-one/exact-profile-delta1`. Form the same finite pair with all power, Jacobian, and membership rows, saturating the nonzero leading parameter and `kappa`. Seek an exact exclusion certificate or full solution, retaining all components. The nearest controls are the complete zero-J pair and the compatible first rows; the new test must include every remaining row. A second-order lift is a component diagnostic, not this test's success criterion.
++
++3. **A finite normalization defect with an actual source discriminator.** Pilot owner: `normalization-exact-j-defect/integral-generator-derivative`, coordinating `trace-dual-defect`. For the two target derivations on `S`, examine the finite image of `A -> (S/A)^2`, `a -> (delta_P(a),delta_Q(a)) mod A`, using actual monic generators and all discriminant denominators. Determine whether its relations impose a restriction beyond the ordinary ramification/different data, or prove a scoped no-go for that proposed restriction. The closest control is the impossible finite reciprocal module; this image assumes no derivative stability and contains no reciprocal by fiat. Admission requires a named extra relation using polynomial extension across the entire original plane. If only ordinary local ramification is recovered, stop this pilot before duplicating it across seven presentations. This is a proposed discriminator, not an asserted vanishing theorem.
++
++4. **One exact-J factor/cofactor constraint for m=9.** Owner: `m9-all-source-obstruction/factorwise-valuation-control`, incorporating `root-support`. Fix one actual irreducible factor `h` and its complete cofactor in `Q^2-P(P+1)^2`; couple their two common coefficient tables using the full Keller equations. Require a proved restriction on signed valuation pairs or on a seven-root partition that does not follow from squarefreeness, sum-zero, boundary interpolation, or Riemann-Hurwitz. A complete-divisor proof must retain the double-root cusp, both node fibers, infinity, and every exceptional term. A new formula for the same product ledger fails the information test.
++
++5. **One R4-to-consumer implication.** Owner: `COVERING_GLOBAL/source-geometry-imports/two-output-geometry`, with the covering coverage audit. Starting from the conditional complete degree-11 carrier, match its actual inertia, retained/missing sheets, residue degrees, depth and connector marks to one named R6/R7 consumer. Prove that consumer's hypotheses from the same carrier, or isolate a precise independent predicate still needed. The fresh `S_11` theorem provides a discriminator: any proper-subgroup conclusion must use those very sheets and meridians. An abstract permutation action or demand for an explicit Keller counterexample cannot supply the adapter.
++
++Tests 1 and 2 address different finite loci; test 3 screens a source-global mechanism; test 4 concerns the narrower distinct-image m=9 sector; test 5 repairs applicability in the covering route. None substitutes for all admitted `q,e,beta`, unbounded coefficient degrees, the m=7 residual, or full covering completeness. Decisive results still require fresh independent review before controller promotion.
++
++## Scheduling and provenance
++
++At `c28e7063`, a dry `proof_context.py dispatch` proposes 49 jobs: 21 W16 integrality, 14 W16 scope, seven UFC sign, and seven row-8c geometry jobs. It reports `runtime_observed: false` and `agents_launched: 0`. The previous 80932048 dispatch had a different portfolio. Neither output measures mathematical progress or actual running capacity. Reconcile duplicates before reassessing the one permitted `leverage_prior`; do not infer probabilities from queue size, prior values, or timeout counts. No agent was launched for this memo.
++
++Committed inputs are resolved at the full base commit above. Mutable continuation results and fresh reviews are pinned below. The prior strategy's reviewed common-frame and module conclusions remain available through [its integration note](../integration-20260925.md); its 73-parameter snapshot is superseded by the later exact reductions for computation, not by a solved ideal.
++
++[G]: ../../inverse-consumer/multichart-gluing-20260925/result.md
++[M]: ../../strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md
++[N]: ../../strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md
++[D]: ../../strict-delta-one/exact-profile-delta1-20260925/result.md
++[R4]: ../../../COVERING_GLOBAL/source-geometry-imports/continuation-20260925/result.md
++[F9]: ../../../../lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/continuation-20260925-lead3/result.md
++[C]: ../../../COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/result.md
++
++### Source hashes
++
++SHA-256 of the exact source bytes read. “Committed” means `git show c28e70631f0bd829a25459084fdcfc0bed6885ff:PATH`; “worktree” means the frozen continuation bytes, without assuming promotion.
++
++| Source | Revision | SHA-256 |
++|---|---|---|
++| [target](../../../../../docs/target.md) | committed | `046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab` |
++| [capacity](../../../../../PLAN.md) | committed | `c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf` |
++| [graph](../../../../../docs/proof-graph.yaml) | committed | `3b9d3e7c1b3c4979abef13f114dd9fb51cffa908737e1277d7f32da5d5103565` |
++| [consumer priors](../../../../../docs/lane-queue.yaml) | committed | `4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5` |
++| [W16 queue](../../../../../docs/queue/w16.yaml) | committed | `ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250` |
++| [row-8c queue](../../../../../docs/queue/row8c-geometry.yaml) | committed | `7eda267c4e785461b11163aaf98974342a5e23002142bcbe2745794a540a54ba` |
++| [covering queue](../../../../../docs/queue/covering-global.yaml) | committed | `2cc14d6ab7aaf1634c47e622e9fe0404548976e53756667c57ea8c8d9059183e` |
++| [UFC queue](../../../../../docs/queue/ufc.yaml) | committed | `ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de` |
++| [prior integration](../integration-20260925.md) | committed | `adac41974330190bcb30f38a4f8b5f2de07bdd733e926d0108954d26cdeb6c6f` |
++| [G result](../../inverse-consumer/multichart-gluing-20260925/result.md) | committed | `39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb` |
++| [G review](../../inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md) | committed | `ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c` |
++| [M result](../../strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md) | committed | `c614aa3fb3c91c04196d383d6d0bac23bb23f670c8dd29c5e11f555643056066` |
++| [M review](../../strict-delayed/nonpower-rigidity/modular-certificate-20260925/review-independent-luna-low/review.md) | committed | `3430393ec308d8ad5849fe29af6c1b89ab3d8e32f49294d63779af3b34fda46d` |
++| [N result](../../strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md) | committed | `1c262387af268d7fff39943e2a4721427dd03c16646827cae32717117b39d0c1` |
++| [N review](../../strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/review-independent-luna-low/review.md) | committed | `3c0adb1666fc05b757e7926a77fd0b9053168ba8e2288e391abf106f81dab50d` |
++| [D result](../../strict-delta-one/exact-profile-delta1-20260925/result.md) | committed | `0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748` |
++| [D review](../../strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md) | committed | `62fc765c03a0abb258d4b5c5cfd5874f39b48f888cbfa6db2e24c18728422096` |
++| [R4 result](../../../COVERING_GLOBAL/source-geometry-imports/continuation-20260925/result.md) | worktree | `25db3646ca6a3e244c1e90dc0cb4ca5adb6f3534a5aea1f103d019f3edbf207d` |
++| [R4 review](../../../COVERING_GLOBAL/source-geometry-imports/continuation-20260925/review-independent-luna-low/review.md) | worktree | `3b73449bbc185d095d351981e8463fdc4fb9ea9bcd41c9ae2e5bc54e65fd0790` |
++| [F9 result](../../../../lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/continuation-20260925-lead3/result.md) | worktree | `306190bb55c33a0f4087d5eb54e91a8dee0f6d16fc615668c21882acfd7e7051` |
++| [F9 review](../../../../lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/continuation-20260925-lead3/review-independent-luna-low/review.md) | worktree | `41cf21c5d21074643d15d187497d4fded993c3dcc7281790a3d8b373c2f0af68` |
++| [C synthesis](../../../COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/result.md) | worktree | `aaf9f207c259d0c52463d88772234b75ab2f832326189603bdc0d9c7deeb756e` |
++
++The two uncommitted result patches are also frozen at base `80932048f0b64c9ab831334902cac7f1c68e458f`: R4 `087f9b968944e8f5adc6e8b70f9c2c73efb48f5ee95beab8267d8291c2b5ced8`; F9 `798f675b006af3d2ac99c91d8863262bd4c2457537dde570aaa1508aa1d5eff6`. Their reviews check those candidate freezes. The terminal synthesis is used only as an unreviewed gap audit.
+diff --git a/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md b/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md
+@@ -0,0 +1,92 @@
++# W16 two-prime coefficient stack: source-coverage gap
++
++25 September 2026. Scoped continuation from base `a49fa8585de6c2513b23cbd4e6d954533e34fe73`.
++The requested all-row cross-prime discriminator has no eligible source stratum
++in the reviewed inputs. This is a coverage gap, not a proof that two-prime
++sources are impossible.
++
++## Scope checked
++
++The target system is one unchanged pair `P,Q in C[x,y]` with
++`J_(x,y)(P,Q)=kappa in C*`, expressed in the common linear source frame. For
++each actual missing prime `M_i`, the chart data must come from that same source
++and satisfy `x=w_i^(q_i)`, `u_i=w_i^(-1)`,
++`c_i=w_i^(n_i)y+beta_i(w_i)`, `n_i=q_i+e_i`, with the exact membership rows
++for the same coefficient arrays of `P,Q`. If a common Kummer compositum is
++used, write `m=lcm_i(q_i)` and `E=K_source(z)`, `z^m=x`. For `m>1`, `E` is
++an auxiliary extension of the source field `L=K_source=Frac(C[x,y])`; for
++`q_i>1`, the individual chart field is likewise an extension, not an
++identification with `K_source`.
++
++For `F=P,Q`, write the unchanged source polynomial as
++`F(X,Y)=sum_(j=0)^D f_j(X)Y^j`. Every actual prime imposes, on these same
++`f_j`, the exact rows
++
++```text
++H_(i,ell,F)(w) = sum_(j=ell)^D binom(j,ell)
++                  f_j(w^(q_i))*(-beta_i(w))^(j-ell)*w^(n_i*(D-j)),
++deg_w H_(i,ell,F) <= n_i*D,       0 <= ell <= D,
++```
++
++alongside the one source equation `J_(x,y)(P,Q)=kappa in C*`.
++
++## Admission finding
++
++The reviewed source-to-chart coverage proves a chart separately for every
++actual boundary prime of a hypothetical source. Write `r` for the number of
++those primes. Each chart has `q_i,e_i>=1`,
++`n_i=q_i+e_i`, and `beta_i in w_i C[w_i]` with some nonzero coefficient in
++degrees `1,...,n_i-1` and no universal degree cap;
++`q_i,e_i,beta_i` are witnesses attached to that actual prime and frame, not
++freely selectable source invariants. For `q_i>1`, the chart is in an auxiliary
++degree-`q_i` Kummer extension; only `u_i^(q_i)=1/x` is assured in the source
++field.
++
++The reviewed common-frame theorem takes the finite set of actual missing
++primes as input. It chooses one linear coordinate with a pole at each member
++and embeds their admitted charts into one common Kummer normalization. It does
++not establish that the set has at least two members, nor that arbitrary
++tuples `(q_i,e_i,beta_i)` can occur together. The reviewed actual-overlap
++result likewise proves `V_i intersect V_j = X` only after distinct actual
++primes are given. None of these source theorems supplies the missing
++`r>=2` premise for a hypothetical W16 source.
++
++## Coefficient-system disposition
++
++The reviewed `W16_MULTIPRIME_COMMON_LEADING_FORM_BOUNDS` result correctly
++stacks every membership row on the same source arrays and derives one common
++leading factor `rho`, with each actual prime contributing top-row and
++off-residue beta bounds. Its scope explicitly assumes at least two distinct
++actual primes. It leaves the lower membership rows and remaining exact-J
++coefficient equations uneliminated; constant `rho` can satisfy the displayed
++bounds. I derived no further all-row obstruction and no complete control
++satisfying the nonzero exact-J system.
++
++The closest reviewed controls do not fill the gate: the general-`n` exact-row
++interface is restricted to `q=1` and leaves the full system open; the low-beta
++exclusion handles only its `q=1,e=2,beta=s+lambda*s^2` with `lambda!=0`,
++partial-degree `(2,3)` profile;
++the q>1 intersection result gives the source-image membership criterion but
++does not create a multi-prime source; the Moskowicz filter applies only to
++literal q=1 terminal profiles; and the full-tail integrality control proves
++nonintegrality for a hypothetical selected-carrier pair without excluding
++the full coefficient system. Zero-J controls do not meet `kappa!=0`.
++
++## Result and first remaining implication
++
++No source-admissible two-prime profile is established by the reviewed source
++theorems available to this continuation. Choosing chart tuples by hand would
++invent their joint realization; replacing the shared source arrays by
++prime-specific arrays would also change the problem. The continuation
++therefore returns the precise admission gap and makes no claim about
++existence or nonexistence of a multi-prime Keller source.
++
++The first remaining implication for this route is a source theorem proving
++`r>=2` conditional on a hypothetical W16 source. A useful obstruction would
++then also need restrictions on the actual two-prime tuples that leave a
++profile not already eliminated by the applicable source-degree theorems;
++the common-frame theorem only realizes the tuples supplied by the source.
++Another route would need a source-valid all-row theorem that does not require
++`r>=2`.
++
++No queue, graph, `PLAN.md`, or promotion state was changed.
+diff --git a/research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md b/research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md
+@@ -0,0 +1,163 @@
++# Trace dual is the reflexive hull of the exact-J derivative values
++
++**Disposition: scoped no-go for a new cross-prime restriction from this comparison.**
++The two exact-J source derivations generate the trace-dual pole allowance at
++every height-one point. Their comparison records the ordinary different, with
++no further relation among distinct missing primes.
++
++## Claim and carrier
++
++Fix one hypothetical Keller pair
++\[
++ R=\mathbb C[P,Q]\subset S=\mathbb C[x,y],\qquad
++ J(P,Q)=\kappa\in\mathbb C^*.
++\]
++Put \(K=\operatorname{Frac}(R)\), \(L=\operatorname{Frac}(S)\), and let
++\(A\) be the actual finite integral closure of \(R\) in \(L\). Use the
++reviewed source open \(X=\operatorname{Spec}(S)\subset Y=\operatorname{Spec}(A)\)
++and its complete set of actual missing height-one primes. No Kummer field
++replaces \(L\), and no equality \(A=S\) is assumed.
++
++Define
++\[
++ \delta_P=\kappa^{-1}J(-,Q),\qquad
++ \delta_Q=\kappa^{-1}J(P,-),\qquad
++ \mathfrak C=A^\vee=\operatorname{Hom}_R(A,R)
++ =\{z\in L:\operatorname{Tr}_{L/K}(zA)\subset R\}.
++\]
++The trace identifies \(\operatorname{Hom}_R(A,R)\) with a fractional
++rank-one \(A\)-module; this does not assert self-duality of \(A\).
++Let
++\[
++ J_\delta=A\,\delta_P(A)+A\,\delta_Q(A)\subset L.
++\]
++Here the right side means the `A`-module generated by the two derivative
++images. Since `delta_P(P)=1`, it contains `A`; the inclusion in
++`mathfrak C` below also makes it a finite module.
++Then
++\[
++ \boxed{J_\delta\subseteq\mathfrak C,\qquad
++        (J_\delta)^{**}=\mathfrak C.}
++\]
++Here \(**\) is the reflexive hull as an \(A\)-module. The equality is a
++codimension-one statement; it does not claim \(J_\delta=\mathfrak C\) at
++closed points.
++
++## Proof at every height-one prime
++
++For a height-one prime \(\mathfrak q\subset A\), let \(\mathfrak p\subset R\)
++be its image, \(e_\mathfrak q\) its ramification index, and \(\pi_\mathfrak q\)
++a uniformizer of \(A_\mathfrak q\). Since the residue fields have
++characteristic zero, the codifferent of the corresponding DVR extension is
++the inverse different, with tame different exponent \(e_\mathfrak q-1\):
++\[
++ \mathfrak C_\mathfrak q
++   =\pi_\mathfrak q^{-(e_\mathfrak q-1)}A_\mathfrak q.
++\]
++This is the local trace-dual module, not an identification with \(A_\mathfrak q\)
++at ramified primes.
++
++Whenever \(e_\mathfrak q=1\), the local DVR extension is étale and
++\(\mathfrak C_\mathfrak q=A_\mathfrak q\). The unique extensions of the
++base derivations preserve this local algebra, while \(\delta_P(P)=1\) puts
++\(1\) in \(J_\delta\); hence \((J_\delta)_\mathfrak q=A_\mathfrak q\).
++This includes every point of \(X\), where the original source map is étale,
++and any unramified missing prime.
++
++At an actual missing prime, use the already reviewed derivation-boundary
++lattice calculation. It gives a unit entry and determinant valuation
++\(e_\mathfrak q-1\) for the local differential matrix; its inverse has all
++entries of valuation at least \(-(e_\mathfrak q-1)\), with at least one entry
++of exactly that valuation. Those inverse entries are the values of
++\(\delta_P,\delta_Q\) on a local uniformizer and a separating residue
++parameter. Differentials of elements of the local ring have regular
++coefficients in this frame, so the inverse-entry bound applies to every
++derivative value. Thus every derivative value lies in
++\(\mathfrak C_\mathfrak q\), and, when \(e_\mathfrak q>1\), their
++\(A_\mathfrak q\)-span attains its lowest allowed valuation. If
++\(e_\mathfrak q=1\), the preceding unramified argument applies even though
++the prime is missing. In all cases,
++\[
++ (J_\delta)_\mathfrak q=\mathfrak C_\mathfrak q.
++\]
++For the ramified case, approximate the completed local parameter attaining
++valuation \(-(e_\mathfrak q-1)\) by an element of \(A_\mathfrak q\) closely
++enough that its derivative has the same leading term; the local derivations
++have pole order at most \(e_\mathfrak q-1\), so this requires only a
++sufficiently high t-adic approximation. Write that element as \(a/s\) with
++\(a,s\in A\) and \(s\notin\mathfrak q\). The quotient rule shows that at
++least one of \(\delta_P(a),\delta_Q(a),\delta_P(s),\delta_Q(s)\) attains
++the same lowest valuation. Thus the span uses derivatives of elements of the
++actual \(A\), not an enlarged carrier.
++
++At a target height-one prime \(\mathfrak p\), the ring \(A_\mathfrak p\) is
++finite torsion-free, hence free, over the DVR \(R_\mathfrak p\); it is a
++semilocal Dedekind ring. After completion it splits into the DVR extensions
++above \(\mathfrak p\), and the trace pairing and its dual split into their
++codifferent lattices. Normality of \(R\) then shows that trace integrality
++can be checked at height one, so \(\mathfrak C\) is the intersection of its
++height-one localizations in \(L\), hence reflexive. Also
++\(A\subseteq\mathfrak C\), since traces of elements integral over the
++normal ring \(R\) lie in \(R\). Since the localizations of \(J_\delta\)
++equal those of \(\mathfrak C\), taking the reflexive hull gives
++\((J_\delta)^{**}=\mathfrak C\). In particular,
++\[
++ \operatorname{cyc}_1(J_\delta/A)
++ =\operatorname{cyc}_1(\mathfrak C/A)
++ =\sum_{\mathfrak q}(e_\mathfrak q-1)[\mathfrak q],
++\]
++with nonzero terms only at ramified missing primes. Pushing this cycle to a
++target prime \(\mathfrak p\) gives the usual height-one discriminant exponent
++\(\sum_{\mathfrak q\mid\mathfrak p} f_\mathfrak q(e_\mathfrak q-1)\), where
++\(f_\mathfrak q\) is the residue degree. The derivative comparison recovers
++this same different/discriminant ledger component by component; it does not
++couple different \(\mathfrak q\)'s. Passing to the trace-dual ideal retains
++these determinant orders and discards the local matrix orientations and
++cancellations that carry the remaining source-specific data.
++
++## Source-open consequence and limit
++
++At every height-one point of \(X\), \(\mathfrak C\) localizes to \(A\),
++because the source map is étale there. Hence every element of
++\(\mathfrak C\) is regular on \(X\). Since \(X=\operatorname{Spec}(S)\) is
++normal affine,
++\[
++ \mathfrak C\subseteq
++ \bigcap_{\xi\in X^{(1)}}\mathcal O_{X,\xi}=S.
++\]
++This is compatible with negative valuations along missing boundary primes:
++those primes are absent from \(X\). In particular it supplies no reciprocal
++membership: the retained divisor \(x=0\) lies in \(X\), so \(1/x\notin S\)
++and therefore \(1/x\notin\mathfrak C\).
++
++Thus the natural trace-dual comparison has a precise endpoint: exact-J
++derivative values fill the codifferent in codimension one, and the codifferent
++is a finite fractional module of source polynomials. This is compatible with
++the reviewed generic-integral-generator derivative pole and its retained
++\(F_T(\theta)\) denominator: the pole is exactly within the expected
++codifferent allowance. Nothing here makes \(A\) stable under either
++derivation, makes \(\mathfrak C\) derivation-stable, identifies \(A\) with
++\(S\), or places \(1/x\) in a finite module. Codimension-two generation and
++any further same-source equation coupling distinct missing primes remain
++outside this comparison.
++
++## Evidence and scope
++
++- The actual-normalization result and review establish the carrier \(A\), the
++  source open \(X\), and the complete actual boundary, while explicitly
++  retaining \(A\subsetneq S\).
++- The independently reviewed derivation-boundary lattice supplies the local
++  inverse-matrix pole bound and its exact order at every ramified missing
++  prime. Its rational local control is not used as an actual Keller source.
++- The reviewed integral-generator continuation shows that a generic primitive
++  integral element can have an exact-J derivative pole at an actual boundary
++  prime, retaining the numerator and minimal-polynomial derivative
++  denominator. The present calculation explains why that defect is
++  compatible with the codifferent; it adds no numerator inequality.
++- The retained-pole module no-go remains separate: this result neither
++  contains \(1/x\) nor constructs a finite module stable under the two
++  derivations.
++
++**Mode / result:** FALSIFY, scoped no-go for a trace-dual-only cross-prime
++obstruction. The exact comparison is already forced by the tame different at
++each actual height-one prime. No source exclusion or W16 promotion follows.
+diff --git a/research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md b/research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md
+@@ -0,0 +1,226 @@
++# Supplement: the local valuation bound is the trace-dual criterion
++
++25 September 2026. This supplement resolves the trace-membership bridge
++challenged in the fresh review of `result.md`. The frozen original result,
++freeze, and candidate patch are unchanged. The original argument stated the
++codifferent valuation and compared derivative poles to it; the proof below
++makes explicit why that valuation condition is equivalent to the trace
++criterion, including residue extensions and the semilocal localization.
++
++## Trace-dual calculation over one target DVR
++
++Let \(V\) be a complete equal-characteristic-zero DVR, with fraction field
++\(K_0\), residue field \(k\), and uniformizer \(s\). Let \(E/K_0\) be a
++finite separable field extension, with valuation ring \(O\), ramification
++index \(e\), and residue extension \(\ell/k\). The residue fields have
++characteristic zero, so \(\ell/k\) is finite separable.
++
++Choose a primitive element \(\bar u\) of \(\ell/k\), and let
++\(\bar g\in k[T]\) be its monic minimal polynomial. Lift \(\bar g\) to a
++monic polynomial \(g\in V[T]\). A lift of \(\bar u\) to \(O\) is an
++approximate root of \(g\), and \(g'(\bar u)\ne0\); Hensel's lemma in the
++complete DVR \(O\) gives a root \(u\in O\) reducing to \(\bar u\). Put
++\(K'=K_0(u)\), and let \(V'\) be its valuation ring. Since
++\(\bar g\) is irreducible and separable, \(g\) is irreducible over \(K_0\)
++and \(g'(u)\) is a unit. Thus \(V[u]\simeq V[T]/(g)\) is a finite étale
++local DVR over \(V\), with residue field \(\ell\); it is the full valuation
++ring \(V'\) of \(K'\). Hence \(V'/V\) is unramified of degree
++\([\ell:k]\). Complete DVR extensions with residue characteristic zero are
++defectless, so \([E:K_0]=e[\ell:k]\). It follows that \(E/K'\) is totally
++ramified of degree \(e\).
++
++Choose a uniformizer \(t\) of \(O\). Its minimal polynomial \(F(T)\) over
++\(K'\) belongs to \(V'[T]\) and is Eisenstein of degree \(e\). It generates
++the whole valuation ring: \(1,t,\ldots,t^{e-1}\) are a field basis, and the
++valuations of terms \(a_i t^i\), for \(a_i\in K'\), are pairwise distinct
++modulo \(e\). Thus a sum \(\sum_i a_i t^i\) is integral exactly when every
++\(a_i\) lies in \(V'\): if \(v_{V'}(a_i)\le -1\), then
++\(v_O(a_i t^i)=e v_{V'}(a_i)+i<0\) for \(0\le i<e\). Hence
++\(O=V'[t]\).
++
++For this monogenic extension, the trace-dual lattice is
++\[
++ \{z\in E:\operatorname{Tr}_{E/K'}(zO)\subseteq V'\}
++   =F'(t)^{-1}O.
++\]
++To verify this directly, if \(\alpha_1,\ldots,\alpha_e\) are the roots of
++\(F\), Lagrange interpolation gives, for every polynomial \(h\) of degree
++less than \(e\),
++\[
++ \operatorname{Tr}_{E/K'}\!\left(\frac{h(t)}{F'(t)}\right)
++   =\sum_j\frac{h(\alpha_j)}{F'(\alpha_j)}
++   =[T^{e-1}]h(T).
++\]
++For \(0\le m\le 2e-2\), reduce \(T^m\) modulo \(F\); the remainder belongs
++to \(V'[T]\) and has degree less than \(e\). The identity therefore shows
++that \(\operatorname{Tr}_{E/K'}(t^m/F'(t))\in V'\), that it is zero for
++\(m<e-1\), and that it is one for \(m=e-1\). Consequently the pairing of
++the bases \(1,t,\ldots,t^{e-1}\) and
++\(1/F'(t),t/F'(t),\ldots,t^{e-1}/F'(t)\) has an anti-triangular matrix with
++unit anti-diagonal and all entries in \(V'\). Its determinant is a unit,
++so the pairing is perfect and the displayed lattice is exactly the dual.
++
++Write \(F(T)=T^e+\sum_{i<e}c_iT^i\), with \(c_i\) in the maximal ideal of
++\(V'\). Its maximal ideal has \(O\)-valuation \(e\), and every nonzero
++integer is a unit because the residue characteristic is zero. Thus
++\[
++ F'(t)=e t^{e-1}+\sum_{1\le i<e}i c_i t^{i-1},
++ \qquad v_O(F'(t))=e-1.
++\]
++The leading term has valuation \(e-1\); every remaining term has valuation
++at least \(e\). So the trace dual for \(O/V'\) is
++\(t^{-(e-1)}O\).
++
++The unramified extension \(V'/V\) has perfect trace pairing: reduction
++modulo the maximal ideal is the nondegenerate trace pairing of the
++separable field extension \(\ell/k\), so the determinant is a unit. For
++\(z\in E\) and \(a\in O\), set \(b=\operatorname{Tr}_{E/K'}(za)\).
++If \(\operatorname{Tr}_{E/K_0}(zO)\subseteq V\), testing the trace on \(ca\)
++for every \(c\in V'\) gives
++\(\operatorname{Tr}_{K'/K_0}(cb)\in V\) for every \(c\in V'\). Since the
++unramified trace dual is exactly \(V'\), this implies \(b\in V'\).
++Conversely, if every such inner trace lies in \(V'\), its outer trace lies
++in \(V\). Therefore the trace dual for \(O/V\) is the same as for \(O/V'\).
++
++This proves the local criterion
++\[
++ \operatorname{Tr}_{E/K_0}(zO)\subseteq V
++ \quad\Longleftrightarrow\quad v_O(z)\ge -(e-1).
++\]
++The residue degree contributes no extra valuation term; it is handled by
++the unramified trace pairing.
++
++## Several primes above one target divisor
++
++Let \(R=\mathbb C[P,Q]\), \(K=\operatorname{Frac}(R)\), and let
++\(\mathfrak p\subset R\) have height one. In the fixed Keller carrier,
++\(L=\operatorname{Frac}(S)\) is finite separable over \(K\), so trace
++identifies each \(\operatorname{Hom}\) lattice with a fractional lattice in
++\(L\). Put \(V=R_\mathfrak p\), a DVR with fraction field \(K\). The actual
++finite normalization \(A\) is a normal surface, so \(A_\mathfrak q\) is a
++DVR for every height-one \(\mathfrak q\); any quotient or other singular
++points have codimension two and are outside this codimension-one trace test.
++Since \(A\) is finite over \(R\), \(A_\mathfrak p\) is finite
++torsion-free, hence free over \(V\). It is a one-dimensional
++normal semilocal ring, so it is Dedekind; its maximal ideals are precisely
++the primes \(\mathfrak q\) of \(A\) above \(\mathfrak p\). The completion
++\(\widehat V\) is faithfully flat over \(V\), and
++\[
++ A_\mathfrak p\otimes_V\widehat V
++   \simeq \prod_{\mathfrak q\mid\mathfrak p}\widehat{A_\mathfrak q},
++\]
++the product of the completed DVRs. This is the usual decomposition of a
++finite semilocal algebra over a complete DVR; the fraction algebra
++\(L\otimes_K\widehat K\) decomposes into the corresponding completed fields.
++
++The trace on this product is the sum of the component field traces. Its
++dual is the product of the component duals: the idempotent supported on any
++one factor lets the trace test that factor alone, so no cancellation between
++distinct \(\mathfrak q\)'s can weaken the criterion. Applying the complete
++DVR calculation above to each factor, the completed trace dual consists
++exactly of tuples satisfying
++\[
++ v_\mathfrak q(z_\mathfrak q)\ge -(e_\mathfrak q-1)
++ \quad\text{for every }\mathfrak q\mid\mathfrak p.
++\]
++
++Let \(\mathfrak C_\mathfrak p=\operatorname{Hom}_V(A_\mathfrak p,V)\),
++embedded in \(L\) by the trace pairing. Finite presentation and flat
++completion identify
++\(\mathfrak C_\mathfrak p\otimes_V\widehat V\) with the just-computed
++product dual. For \(z\in L\), membership in that product dual says that
++for every \(a\in A_\mathfrak p\), the trace \(\operatorname{Tr}_{L/K}(za)\)
++maps into \(\widehat V\). This trace is in \(K\), and
++\(K\cap\widehat V=V\) inside \(\widehat K\), because the completed valuation
++restricts to the original DVR valuation. Hence the trace lies in \(V\).
++The converse follows by completion. This proves localization descent:
++\(\mathfrak C_\mathfrak p\) is exactly the intersection, inside \(L\), of
++the local codifferent lattices for all \(\mathfrak q\mid\mathfrak p\).
++In particular,
++\[
++ \mathfrak C_\mathfrak q
++   =\pi_\mathfrak q^{-(e_\mathfrak q-1)}A_\mathfrak q.
++\]
++Finally, \(z\in\mathfrak C\) iff
++\(\operatorname{Tr}_{L/K}(zA)\subseteq R\). If this trace condition holds
++after localization at every target height-one \(\mathfrak p\), then for each
++\(a\in A\) the trace \(\operatorname{Tr}_{L/K}(za)\) lies in every
++\(R_\mathfrak p\). Since \(R\) is normal,
++\(\bigcap_{\operatorname{ht}\mathfrak p=1}R_\mathfrak p=R\); this descends
++the trace condition globally.
++
++## Applying the criterion to the two source derivations
++
++At an actual missing prime \(\mathfrak q\), choose the reviewed completed
++frame \(O=\ell[[t]]\) with separating residue parameter \(u\). The
++derivation-boundary matrix has determinant valuation \(e_\mathfrak q-1\)
++and a unit entry. Its inverse expresses \(\delta_P,\delta_Q\) in the frame
++\((\partial_t,\partial_u)\): every coefficient has valuation at least
++\(-(e_\mathfrak q-1)\), and one coefficient has exactly that valuation.
++Both frame derivations send \(O\) into \(O\), so the values of
++\(\delta_P,\delta_Q\) on every element of \(O\) have valuation at least
++\(-(e_\mathfrak q-1)\). Applying the derivation with the exact coefficient
++to \(t\) or \(u\) attains the bound.
++
++To realize the equality with an element of the actual localization
++\(A_\mathfrak q\), use its density in the completion. If \(h\in t^N O\),
++the inverse-matrix coefficient bound and the frame derivations give
++\(v(\delta_i(h))\ge N-e_\mathfrak q\); hence an approximation of \(t\) or
++\(u\) to sufficiently high \(t\)-adic order preserves the leading pole.
++Write that approximant as \(a/s\), with \(a,s\in A\) and
++\(s\notin\mathfrak q\). The quotient rule shows that at least one of
++\(\delta_P(a),\delta_Q(a),\delta_P(s),\delta_Q(s)\) attains the same
++valuation: otherwise both terms in the quotient-rule numerator would have
++strictly larger valuation. For \(e_\mathfrak q=1\), the local map is étale,
++both derivations preserve \(A_\mathfrak q\), and
++\(\delta_P(P)=1\) supplies a unit in the derivative span. These statements
++also hold at every height-one prime in the source open, where the map is
++étale.
++
++For any \(z\in J_\delta=A\delta_P(A)+A\delta_Q(A)\), multiplication by
++elements of \(A\) and addition preserve the lower bound at every
++\(\mathfrak q\). The just-proved local trace criterion then puts each
++component of \(z\) in the local trace dual. The product decomposition above
++gives
++\(\operatorname{Tr}_{L/K}(zA_\mathfrak p)\subseteq R_\mathfrak p\) for
++every height-one \(\mathfrak p\subset R\). For every \(a\in A\), the
++element \(\operatorname{Tr}_{L/K}(za)\in K\) therefore lies in all
++height-one localizations \(R_\mathfrak p\). Since \(R\) is normal,
++\(\bigcap_{\operatorname{ht}\mathfrak p=1}R_\mathfrak p=R\), proving
++\[
++ J_\delta\subseteq\{z:\operatorname{Tr}_{L/K}(zA)\subseteq R\}
++ =\mathfrak C.
++\]
++
++The same local trace criterion turns the exact derivative pole at each
++ramified \(\mathfrak q\) into equality
++\((J_\delta)_\mathfrak q=\mathfrak C_\mathfrak q\). At unramified primes
++both localizations equal \(A_\mathfrak q\). Since \(\delta_P(P)=1\),
++\(J_\delta\) contains \(A\); together with the proved inclusion in the finite
++module \(\mathfrak C\), it is a finite rank-one \(A\)-module. For a normal
++noetherian domain its reflexive hull is the intersection of its height-one
++localizations. Moreover,
++\(\mathfrak C=\bigcap_{\operatorname{ht}\mathfrak q=1}\mathfrak C_\mathfrak q\):
++one inclusion follows by localization, and the reverse follows by the same
++local trace criterion followed by normality of \(R\). Thus \(\mathfrak C\)
++is reflexive over \(A\), and
++\[
++ (J_\delta)^{**}
++ =\bigcap_{\operatorname{ht}\mathfrak q=1}(J_\delta)_\mathfrak q
++ =\bigcap_{\operatorname{ht}\mathfrak q=1}\mathfrak C_\mathfrak q
++ =\mathfrak C.
++\]
++
++## Disposition
++
++The review identified a missing written bridge, not a counterexample: the
++valuation statement alone had not displayed the componentwise trace test.
++The complete-DVR trace calculation and the idempotent decomposition above
++prove that bridge for the actual two-dimensional finite normalization,
++including arbitrary finite separable residue extensions and all actual
++primes over each target divisor. The original scoped no-go disposition
++stands: the trace-dual comparison is still exactly the ordinary different
++ledger and supplies no new relation between distinct missing primes. The
++source-open conclusion \(\mathfrak C\subseteq S\) remains the one stated in
++the frozen result; neither \(A=S\), derivation stability, nor reciprocal
++membership is asserted.
+diff --git a/research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md b/research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md
+@@ -0,0 +1,149 @@
++# q>1 beta admission after the exact-J residue
++
++Disposition: **AUTHOR PROOF / CONDITIONAL**. This is a sharpened necessary
++condition on an already admitted source chart, not a source-class exclusion
++or a W16 promotion. The inputs and this uncommitted result are frozen at
++base `bb3bd1a3ab9a2deb78917c37715110999ae7828f`.
++
++## Admitted frame and inputs
++
++Assume an actual Keller pair \((P,Q)\in\mathbb C[x,y]^2\),
++\(J_{x,y}(P,Q)=\kappa\ne0\), and an actual admitted chart supplied by the
++reviewed BGV adapter. Its hypotheses are a connected affine normal surface
++\(V\) containing the open source \(\mathbb A^2\), with irreducible reduced
++boundary \(\mathbb A^1\), in characteristic zero. BGV Theorem 11.2(1),(3.a),(3.c)
++gives the retained chart after the degree-\(q\) Kummer base change; it does
++not assume \(V\) is smooth. Write
++\[
++ q>1,\quad e\ge1,\quad n=q+e,\qquad
++ x=u^{-q}=w^q,\quad y=u^n(c-\beta(u^{-1})),\quad
++ \beta(w)=\sum_{j\ge1}b_jw^j\in w\mathbb C[w].
++\]
++For \(A=P\circ\lambda, B=Q\circ\lambda\), actual admission gives
++\(A,B\in\mathbb C[u,c]\) and
++\(J_{u,c}(A,B)=-q\kappa u^{e-1}\).
++
++The fields remain distinct:
++\[
++ K_{\rm source}=\mathbb C(x,y)=\mathbb C(w^q,y)
++ \subsetneq K_{\rm cover}=\mathbb C(w,y)=\mathbb C(u,c),
++ \qquad [K_{\rm cover}:K_{\rm source}]=q.
++\]
++In particular \(u\notin K_{\rm source}\), while \(u^q=1/x\in K_{\rm source}\).
++
++The exact-J residue adapter is independently reviewed PASS WITH EXACT SCOPE.
++On the common chart field, the coefficient of \(u^{-1}du\) in \(x\,dy\)
++is \(-q b_e\); \(A\,dB\) has no pole there, and the pulled-back exact
++polynomial differential contributes no such residue. Therefore
++\[
++                              b_e=0.                 \tag{1}
++\]
++This use for \(q>1\) is valid in the separable common extension; it does not
++identify the cover field with the source field.
++
++The repaired BGV chart adapter also proves that at least one interior beta
++coefficient is nonzero: \(b_k\ne0\) for some \(1\le k<n\). Its reductio
++uses a cover-coordinate change to contradict affineness if all these
++coefficients vanish. That change is not an original-source coordinate
++change and is not used below to normalize \(\beta\). The admission result
++places no upper bound on \(\deg\beta\).
++
++## Uniform sharpened necessary condition
++
++Let
++\[
++ S_{\rm int}=\{k:1\le k<n,\ b_k\ne0\},\qquad
++ g=\gcd\bigl(q,\{n-k:b_k\ne0\}\bigr),
++\]
++where the gcd uses every nonzero coefficient, including terms of degree at
++least \(n\). Combining the reviewed admission conditions with (1) gives
++\[
++ \boxed{\ \varnothing\ne S_{\rm int}\subseteq
++      \{1,\ldots,n-1\}\setminus\{e\},\quad
++      \gcd(g,e)=1,\quad
++      g=1\ \text{or}\ e\ge g+1.\ }                 \tag{2}
++\]
++The middle condition is generic normal etaleness
++\(\gcd(g,n)=1\), using \(g\mid q\) and \(n=q+e\). The last condition is
++the reviewed invariant-monomial consequence of the exact chart Jacobian,
++and is required only when \(g>1\). Thus for \(e=1\), every actual admitted
++chart has \(g=1\). Condition (2) sharpens the BGV nonzero-interior
++requirement by forbidding the single interior index \(k=e\); it is
++necessary, not a sufficient source-admission test.
++
++## The two q=2 cells
++
++For \(q=2,e=1\), \(n=3\). Admission initially requires \(b_1\ne0\) or
++\(b_2\ne0\); (1) kills \(b_1\), so it forces \(b_2\ne0\). This term has
++\(n-2=1\), hence \(g=\gcd(2,1)=1\), regardless of any higher terms.
++The profile \(\beta(w)=w^2\) meets every condition in (2). No legal marked
++coordinate change can turn it into \(w\), because it preserves the zero /
++nonzero pattern below degree \(n\).
++
++For \(q=2,e=2\), \(n=4\). Equation (1) kills \(b_2\), so the nonzero
++interior condition forces \(b_1\ne0\) or \(b_3\ne0\). Either supported
++index contributes an odd number \(n-k\), so \(g=1\), including in the
++presence of higher terms. Both \(\beta=w\) and \(\beta=w^3\) satisfy the
++beta and stabilizer conditions. If \(b_3\ne0\), a legal marked change
++cannot normalize that chart to \(w\).
++
++## Legal changes and surviving profiles for all q,e
++
++The reviewed marked source automorphisms preserving \(\mathbb C[x]\) and
++the chart have the form \(x\mapsto ax, y\mapsto d y+h(x)\), with
++\(a,d\ne0\). Choose \(\alpha^q=a\) and put \(W=\alpha w\). Their exact beta
++action is
++\[
++ \beta_{\rm new}(W)=\alpha^n d\,\beta(W/\alpha)
++                    -W^n h(W^q/a).
++\]
++Thus the shear increments are exactly \(W^n\mathbb C[W^q]\), and for
++\(j<n\), \(b_{j,\rm new}=d\alpha^{n-j}b_j\). Every zero/nonzero status
++below \(n\), in particular (1), is invariant. Requiring the literal target
++ring \(\mathbb C[P,Q]\) to be preserved within this marked group only takes
++a pair-dependent subgroup and cannot enlarge this orbit. No arbitrary
++degree-\(\ge n\) tail is removed unless its exponents lie in
++\(n+q\mathbb Z_{\ge0}\).
++
++There are beta profiles satisfying all the named beta, stabilizer, and
++exact-J necessary conditions for every \(q>1,e\ge1\):
++
++* If \(e>1\), take \(\beta=w\). Then \(b_e=0\), \(S_{\rm int}=\{1\}\),
++  and \(g=\gcd(q,n-1)=\gcd(q,e-1)\). This is coprime to \(e\); if \(g>1\),
++  it also has \(e\ge g+1\).
++* If \(e=1\), take \(\beta=w^2\). Since \(q\ge2\), degree 2 is interior;
++  \(b_1=0\) and \(g=\gcd(q,n-2)=\gcd(q,q-1)=1\).
++
++Nontrivial stabilizers are not uniformly eliminated: for example
++\(q=4,e=3,n=7,\beta=w\) gives \(b_3=0\) and \(g=\gcd(4,6)=2\), with
++\(\gcd(g,e)=1\) and \(e=g+1\). The reviewed isolated quotient point is
++therefore compatible with these necessary conditions.
++
++These are profile-level compatibility witnesses only. They are not
++constructed pullbacks of any polynomial Keller pair.
++
++## Exact limitation
++
++For \(q>1\), the source/chart intersection is
++\[
++ I_{\rm source}=\Phi_q(\mathbb C[X,Y])\cap\mathbb C[u,c],\qquad
++ \Phi_q(F)=F\bigl(w^q,w^{-n}(c-\beta(w))\bigr),
++\]
++inside \(K_{\rm cover}\). The reviewed q>1 result gives an all-coefficient
++criterion for this intersection. Neither (1) nor (2) verifies it for
++candidate chart functions, constructs \(P,Q\), or proves any literal source
++ring equality. The precise missing premise for a source-class exclusion is
++a source-side argument showing that no actual \(P,Q\) can realize a
++profile satisfying (2) while their pullbacks pass every
++\(I_{\rm source}\) coefficient predicate and the exact Jacobian identity.
++No source-wide q>1 exclusion, universal frame selector, or classification
++of unmarked automorphisms of \((\mathbb C[x,y],\mathbb C[P,Q])\) follows.
++
++## Evidence record
++
++The residue theorem, q>1 chart algebra/quotient consequences, and marked
++beta orbit were each independently reviewed with scope. This package's
++additional implication is direct support arithmetic from those inputs; it
++has not received its own independent review. No CAS or finite scan is used.
++BGV was read locally: Theorem 11.2(1),(3.a),(3.c), printed pp. 52--54, in
++`literature/borisov-gabber-vasiu-2026-endomorphisms.pdf`.

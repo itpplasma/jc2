@@ -1,0 +1,17 @@
+{
+  "base_commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+  "candidate": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md",
+  "candidate_sha256": "aaacf5c55ec2de9814b872154b98f1a6a2e355973882e093911b018597b15ca0",
+  "inputs": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md",
+      "sha256": "ae42573acc610f467e7117c3a65eb21babbd74c779fd8b96ae7d18073c43bc42"
+    }
+  ],
+  "classification": "scoped-no-go",
+  "note": "Working tree already contained unrelated edits and untracked research artifacts. Candidate and its freeze are the only files added under this assigned job output."
+}

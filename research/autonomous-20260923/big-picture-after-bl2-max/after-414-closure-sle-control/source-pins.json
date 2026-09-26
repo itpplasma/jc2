@@ -1,0 +1,195 @@
+{
+  "base": "4edf680f0c966e006a8fd3df58eb631b01931c05",
+  "sources": [
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "f9bd16be691317e4663fa17caa7e38f7ad1c740a8dea1d478e776d4d7cdfa5b3",
+      "base_blob": "67968f1c54f93c58453778722ecb524fddb8a64d"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "af75eafb814eb246ecba528fb8b1596e110923558e90cda71e30ec93200c47cc",
+      "base_blob": "44320c147146a1d55c4b22c0b037c9cd3a4db781"
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "3bb84988fb4e5ad9afe7b5f1842711ea7e69f41bbd489269324d41dffdba9123",
+      "base_blob": "17495109347922129287a3ac36d6399be52aa9df"
+    },
+    {
+      "path": "research/final-assembly-20260921/24-coverage-refresh-20260923-loopC3.md",
+      "sha256": "0c5f134508c5dcd27a93940d0419fe8619efd74a9a4161c494d9ac03a02f283d",
+      "base_blob": "92b0f8a5ab5bfc49b2752386905497dae001ab41"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-r6-414-ege5-uniform/proof.md",
+      "sha256": "e4dff32fc1f0cba1c6a35c499d2b72efcc47d471bb51040e529602dc65981a2e",
+      "base_blob": "09a59af4cbf4148515a3e791338da3312c250148"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-r6-414-ege5-uniform/review-astra/review.md",
+      "sha256": "285e2b25fbda135cd8514be6215041452aa95d9227dfecfe25bc295da6921d72",
+      "base_blob": "b023a8bef8b33c1789ef1ea1d6ad023a700710c3"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-ffc-id7/result.md",
+      "sha256": "0e7a8c4ec8fb401c7bdd63cf89d7913c37addb462d75e940c558fb253bd08127",
+      "base_blob": "ca5419926a9214d0778f0431a6e6861ab623886f"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-review-ffc-id7-q1/review.md",
+      "sha256": "556db48525437f1d4462e62af155da47429c86562f2f43150182318222f1b020",
+      "base_blob": "af4ac09dd120274770dc49e8231e54377926abde"
+    },
+    {
+      "path": "research/autonomous-20260923/ffc-c25-all-index-low/proof.md",
+      "sha256": "8163e137543cf8ef844df94efe2b9e6282abbd7d743b7bdbd3428c1fdb8e65dd",
+      "base_blob": "cd792dc69e3f381585029dadf9e2524d37e9a978"
+    },
+    {
+      "path": "research/autonomous-20260923/ffc-c25-all-index-low/review-astra/review.md",
+      "sha256": "f53d4e4ee2d6f1a8712f00f29d99d764bc96e8c16553096d5938ef82ce99bec5",
+      "base_blob": "7d081ec900168549c50f0ff3e64f272b2c1823ae"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-r7-trigonal-marked/proof.md",
+      "sha256": "e1fba164c7a0fc234bb7f0d8a251af1a1192f3651a9a1b18269a73feede7bcf7",
+      "base_blob": "95cb7af6385d692e58817e58a1d740ea4b7720f4"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-r7-trigonal-marked/review-astra/review.md",
+      "sha256": "94b02c7cbb1a6132192600a5549ac4c35931bbb9f7aa6171290b18639d846eda",
+      "base_blob": "0c247e10e0183082256760c40e20b5f0e433e1f5"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/proof.md",
+      "sha256": "107060333a9cf640f956ddff45c9551c9687b9f4fe36a8f2b47f38e4953ebc45",
+      "base_blob": "2bf5fe82617dadfa8c4fd05aa8576887fec4aa68"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/review.md",
+      "sha256": "953fca2551734eaeeea41e1ce5f2e5b336168f76912d9efc2fbe89638a3f143d",
+      "base_blob": "d6bba2a24bdd6e5a908f1768910e09ef4067c715"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-row8c-nodal/proof.md",
+      "sha256": "049a1d2ef94c0b0301409e75584d2bd9d7d8128465cbfa254cdbb254bd35cd8e",
+      "base_blob": null
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-row8c-nodal/review-astra/review.md",
+      "sha256": "b8741b51b969b8d759f9e0eb2ff47778d2f61287bad644a474dbcd99f8365a4a",
+      "base_blob": null
+    },
+    {
+      "path": "research/connector-20260923/r7-mu9-infinity-obstruction/review-luna/review.md",
+      "sha256": "45327823b6d4ecb147d9d959a07a4d3228b4d240d2b8ab4aba952fff36c5808d",
+      "base_blob": "f0580e7dd32075892c1f11023314e0aa243b3499"
+    },
+    {
+      "path": "research/connector-20260923/r7-mu9-infinity-obstruction/review-luna/sa9-composition-review.md",
+      "sha256": "6b471db714adde2ed02867cb801dc91ca30d2b3d1064310d35ffa74d24975b36",
+      "base_blob": "a701fb6bc25e6604b525955fe14e7cc7971a94ad"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md",
+      "sha256": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06",
+      "base_blob": "167591d89dde726a6790e091c45d7c1710f3a2d9"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md",
+      "sha256": "ba29e05c10395a95249ae09e266e95e28464bde231c93be8b5cc9d37e0367aa2",
+      "base_blob": "c2483d0f2c2815bd479912e130ae6ef1a3b5a302"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r4-f2-highr/proof.md",
+      "sha256": "fc0182c40f934bf03e576ed0b545891a61e7c98616877762b52e2272a1178564",
+      "base_blob": "8a3c7aedd5c88ce837d84d0dc4bce46874501bcb"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r4-f2-highr/review-luna/review.md",
+      "sha256": "7d4ca13a27137185de627f5411ef10c72e0d8f2f0d41994e0b95f0251bae3c88",
+      "base_blob": "c978cdcd535a2ab0ca3511dfdb8da90a52eb46e7"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md",
+      "sha256": "5475210e4623e5d75538d038c66aa852841208350eafed203b144bd0dd36ee1e",
+      "base_blob": "159030ae06b82f9368a89fb7b4bb955526f08118"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/review.md",
+      "sha256": "b82239615e7a86849f6ec7e4dde542298a606806bdc4e6991c7802089887c4c5",
+      "base_blob": "3594bd7ee27701cf031281ce9d93e3385e5be78e"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-row8c-global-bridge/placement-q54/certificate.md",
+      "sha256": "563590acded1aa8cf510b89f60384ced5fa1b478140565fef14f7c31bb85fec0",
+      "base_blob": null
+    },
+    {
+      "path": "research/autonomous-20260923/r4-root-prime-crosslane-low/review-astra/review.md",
+      "sha256": "50c53dc2b2c9e1d40f524d6f72cd855d511952cd14e0506a29d1d06a8f8780d6",
+      "base_blob": "8970ad66b8ddb1c6615f40623186169c29b4f066"
+    },
+    {
+      "path": "research/autonomous-20260923/astra-root-prime-r7-soleactive/review-astra/review.md",
+      "sha256": "7ca65328a9dfa7bd57aa98ff13e04a2482e76acc5370d8de0fb48548a6abff77",
+      "base_blob": "ee1d253f9be4dcb16938eb79eebb2a91e5dc1461"
+    },
+    {
+      "path": "research/coord-20260922/existential-generation/review-astra/review.md",
+      "sha256": "7476ff13635cc3593813d8cb809b760db72f60f9a42334aec4cb2467fe91b693",
+      "base_blob": "058ee4acc2a187722e4d0f5b97338980dc4cbbf6"
+    },
+    {
+      "path": "research/coord-20260922/bn3-chart-c42-swapped-edge-return/review-opus/review.md",
+      "sha256": "b0158ec07058fb0cdcc9d944350377df6a9a815105efd231efe65849f0404dd9",
+      "base_blob": "1b8b208546310b8fb0e3fda992505acd353f8fbd"
+    },
+    {
+      "path": "research/coord-20260922/bn3-chart-c48-lower-corner-return/review-opus/review.md",
+      "sha256": "bf9a1355bf8ac2a8e35b99c991e0af5be7e88b3e1721b53768a3f99ae223992d",
+      "base_blob": "6bdc74336510ac5a85b6d0f45986e73d3bca06ba"
+    },
+    {
+      "path": "research/coord-20260922/hpc-monodromy/README.md",
+      "sha256": "8b425efdf9a6eba57054146e1eed1ce53c12378e0121b18edbb528040e006561",
+      "base_blob": "cbf1a8f527c36184b3aae02ccc65bf7706fa304b"
+    },
+    {
+      "path": "research/coord-20260922/hpc-monodromy/item4/postfilter_r6.g",
+      "sha256": "0e3cb34a041f392e70abf957d829184905d92438b043682a2f2d2f6128a757bb",
+      "base_blob": "bcf22bb338327eadcc01d8bf7c9b8d20ebd1aa64"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r6a-id7/zvk_algebraic.sage",
+      "sha256": "b1151f3b68aa7fdf534f1a6e1b04e29bcd40ec07f29b84f4728357a08362fc9f",
+      "base_blob": "802eac8976e1ef64645669fb7675727334fb307a"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r6c-class/proof.md",
+      "sha256": "a51f0b09f4b9ec297f20882fc49dbbe713751c0ba22360a98b302068aab1553f",
+      "base_blob": null
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r6c-class/frontier.md",
+      "sha256": "e0f6c6092a5a94e1d2545ed58c4cb94fd380dcd563021a4fa3bfd3d0d0677874",
+      "base_blob": null
+    },
+    {
+      "path": "research/coord-20260922/bm3-r6c-414-orbit-representatives/proof.md",
+      "sha256": "3c5815abd49a0279d412345e4726cde37cde88dd9b594e60602d661566ffa995",
+      "base_blob": "da1cb67a3934e3ff11414896e4cdbc3e41b17dc0"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-e0/proof.md",
+      "sha256": "0725841f7c3ef8c9476b45628ecbe4cdff00371a6d49e87cebb4c513bbf4d882",
+      "base_blob": null
+    },
+    {
+      "path": "research/coord-20260922/bn3-adm-step-e-embedded-a1-fibre/proof.md",
+      "sha256": "60fdd1ebab523b956d19bfe3e9f9c144d4b1ea75be5d4b748506428b93c93ed7",
+      "base_blob": "fd6dc3c396641c6c990806abc19c6e1aa1d4794a"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "base": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "files": {
+    "/tmp/jc2-low-first-20260926/review-boundary-and-bottom/boundary-gate.md": "6d7322025b57f17fe882142e14d8dbbb3bef9be84a0fb4b37f54911d33b96773",
+    "/tmp/jc2-low-first-20260926/review-boundary-and-bottom/bottom-mirror.md": "4199a385a800204cc43813fccb4dcbedd9eb6d6d781bee19c6ceef1508d58f2e"
+  },
+  "patch_sha256": "20dc50ca65f73a548340d416bf49ab12c950d35777cbb39df269f0501e690478",
+  "scope": "Two independent author exclusion mechanisms; boundary theorem primary-source applicability and elementary bottom Laurent theorem only."
+}

@@ -1,0 +1,44 @@
+{
+  "status": "AUTHOR-LEVEL; independent review pending",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "capsule": "W16_REFILL/delayed-cohomology-return/next-class-mod-exacts",
+  "input_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/result.md": "c95725b85c47b1b4f42b1b0b519159e7a825a0b0189d86341b3e82ea5cf93a4a",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/verify.py": "66af44ff284475e8e49a0b870b76a24b29b283bbe41492f001f618901358468a",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/review-independent-luna-low/review.md": "9316db75d236e674a28967ceacb6c86c90c51f7a15dde8bc3ef5aea454889a67",
+    "research/jobs/W16/strict-delayed/first-forcing/result.md": "1499598e8b7403b348ae0ce3689b780787bb88af7f1540f168a644fbaf276c90",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md": "afc135d253daa7055f8e25253e005d6ce95e3224b70133537100bd99113a0375",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md": "7f7ba1fa0a334159660acf2f67977dd0ae2387e8221151cfcdd0285dfab3ea07",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md": "e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1",
+    "research/jobs/W16/strict-delayed/common-root-network/result.md": "ef71071760133d0ecb0517e8a8a8a91ffd6420959cdf7d718438dae540194a4a",
+    "research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md": "ca0607aaa0424adce8d90959b1fda023c680c681928112454d7c20c4fbb1fdd4"
+  },
+  "capsule_snapshot": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-4/worker-4-scratch/capsule.yaml",
+    "sha256": "a14b43fea3ede9628ed2e7749081a125bd6b17f8368ac2daed722a936547caa1"
+  },
+  "output_sha256": {
+    "result.md": "911ef81813b35e81f7d0e71ce618825204f4ebe9152327a209933c51cb9524ff",
+    "verify.py": "395347b28a4c83e74f5beddfe836e0861dcd24ab4e411b797d780c9b71f29e0d",
+    "candidate.patch": "c75f568bd1d1ec567c3b16ff6eeb09c3e81dadd9f6a62b873c40c4e1b9c26d3c"
+  },
+  "check": {
+    "command": "timeout 120s python3 verify.py",
+    "exit_code": 0,
+    "log_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-4/worker-4-scratch/verification.txt",
+    "log_sha256": "ab32d03b50e748f159c58d1126d22d891d7589cd0fc81f04db68cb9bfc38c3ea",
+    "summary": [
+      "d=4: direct full J, power, chart, primitive, residue, inverse PASS",
+      "d=5: direct full J, power, chart, primitive, residue, inverse PASS",
+      "d=7: direct full J, power, chart, primitive, residue, inverse PASS",
+      "symbolic inverse through L2; wrong forcing and primitive controls PASS"
+    ]
+  },
+  "non_claim": "Finite checks verify displayed algebra only; universal claims have proofs in result.md. No full polynomial source, integrality, or W16 promotion."
+}

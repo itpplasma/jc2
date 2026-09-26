@@ -1,0 +1,135 @@
+{
+  "base_commit": "ca3d5445fa1ca4485d09759a49c2c08c4c94a628",
+  "capture_head": "ca3d5445fa1ca4485d09759a49c2c08c4c94a628",
+  "claim_id": "campaign-row8c-tail-fixed-A-polar-bound",
+  "engines": {
+    "sage": "SageMath 10.9",
+    "singular": "Singular 4.4.1 arm64-Darwin",
+    "sympy": "Python 3.14.6 / SymPy 1.14.0"
+  },
+  "exact_computation": {
+    "M0": 0,
+    "coefficient_field": "Q for A and every coefficient computation; Puiseux roots interpreted over algebraic closure C.",
+    "component_result": "Singular absFactorize returns one absolute factor of multiplicity one; Ax has degree 37 and top form 24*X^23*Y^14.",
+    "exceptional_cases": "Both points on the line at infinity; repeated V=+/-1 branches; the V=0 multiplicity-six root and both descendants; the simple affine y=0 zero; absolute factor multiplicity.",
+    "finite_y_place_orders_Ay": [
+      -9,
+      -4,
+      -5,
+      -1,
+      -20,
+      -4
+    ],
+    "mutated_control": "M -> M+1 changes the marked Newton-face residual by exactly +3; the old coefficient fails.",
+    "projective_chart_denominators": "z=1/x and z=1/y; exact Laurent substitutions; M-place chart t0=xy, B=x^3*y^2 with local unit B=1+t0^2*w.",
+    "saturation_or_localization": "No saturation. Laurent divisions are only in the displayed nonzero chart coordinates; the M-place has B a unit.",
+    "source_rational_denominators": [
+      2,
+      729,
+      839808,
+      2754990144
+    ],
+    "source_variable_order": [
+      "x",
+      "y"
+    ],
+    "y_pole_places": [
+      {
+        "ord_Ay": 0,
+        "ord_y": -16,
+        "ramification_index": 16
+      },
+      {
+        "ord_Ay": 0,
+        "ord_y": -3,
+        "ramification_index": 3
+      },
+      {
+        "ord_Ay": 0,
+        "ord_y": -4,
+        "ramification_index": 4
+      }
+    ]
+  },
+  "freeze_date": "2026-09-23",
+  "frontier_context": {
+    "closest_controls": [
+      "bn1-adm-multiroot-second-layer: layers 1-3 underdetermined without a support bound",
+      "C_20260923_ROW8C_MULTICHART_SUPPORT_BOUND_CONTROL: fixed local data do not bound original degree",
+      "c3 admission no-go: uncorrected polar curve has a finite-y boundary place with regular P0_y"
+    ],
+    "node_status": "INDEPENDENT-PASS-WITH-SCOPE",
+    "proof_context_command": "python3 scripts/proof_context.py --node C_20260923_ROW8C_SECOND_LEADING_INTEGRAL_OBSTRUCTION --tree 4"
+  },
+  "packet_sha256": {
+    "research/autonomous-20260923/campaign-row8c-tail/absolute-factor.out": "0194acc7b09f1238b042f38c03802c8ea921c34202be93b499bf73f746be2c9f",
+    "research/autonomous-20260923/campaign-row8c-tail/absolute-factor.sing": "2ccfdec0294236e567337b71c3901cd8c518646f57a6bc5276691beb110485a0",
+    "research/autonomous-20260923/campaign-row8c-tail/candidate.patch": "38feaab1f5057a8330f19a7d0baba19fbece87f87b8915c851179f5b5de1a93a",
+    "research/autonomous-20260923/campaign-row8c-tail/newton_puiseux_oracle.py": "8c371183e8b6b5387d15aa2848b2d77147ad9540e8757d162aa89133a5150047",
+    "research/autonomous-20260923/campaign-row8c-tail/projective_oracle.sage.py": "5c9317c85c5b3b29086bd5be58125574bff1f2615f490a88ff190933e53ea462",
+    "research/autonomous-20260923/campaign-row8c-tail/proof.md": "b45561dca4569ee0f5ebb999d3c127ac0582960947c0194cafe9dfb075b6666f",
+    "research/autonomous-20260923/campaign-row8c-tail/python-oracle.out": "bbd94103106e6de991d10809c73e0456271496c0295ea224796106bb0c6b72c3",
+    "research/autonomous-20260923/campaign-row8c-tail/sage-oracle.out": "43688279755c566d10c80343a0510840bfad99640ff1e3b0393b9ace53202e9e"
+  },
+  "review_status": "Independent review of this new polar-bound theorem is outstanding.",
+  "runs": [
+    {
+      "command": "timeout 120 python3 research/autonomous-20260923/campaign-row8c-tail/newton_puiseux_oracle.py",
+      "result": "PASS; output in python-oracle.out"
+    },
+    {
+      "command": "timeout 120 sage -python research/autonomous-20260923/campaign-row8c-tail/projective_oracle.sage.py",
+      "result": "PASS; output in sage-oracle.out"
+    },
+    {
+      "command": "timeout 120 Singular --quiet research/autonomous-20260923/campaign-row8c-tail/absolute-factor.sing",
+      "result": "PASS; output in absolute-factor.out"
+    }
+  ],
+  "scope": "For the one fixed corrected original-plane polynomial A shown in proof.md and every H in y^2 C[y], P_H=A+H(y) has an affine critical point; no row-8c admission or unrestricted JC2 conclusion.",
+  "source_hash_origin": {
+    "PLAN.md": "base",
+    "docs/frontier-index.md": "base",
+    "docs/proof-graph.yaml": "base",
+    "docs/repo-atlas.md": "base",
+    "docs/results-registry.md": "base",
+    "research/autonomous-20260923/row8c-multichart-support-low/proof.md": "base",
+    "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md": "base",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md": "base",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md": "base",
+    "research/autonomous-20260923/row8c-second-leading-integral-low/proof.md": "base",
+    "research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/review.md": "base",
+    "research/autonomous-20260923/row8c-third-leading-integral-max/proof.md": "base",
+    "research/autonomous-20260923/row8c-third-leading-integral-max/review-luna/review.md": "base",
+    "research/coord-20260922/bn1-adm-a1-fibre-coordinate/check_c3.py": "base",
+    "research/coord-20260922/bn1-adm-a1-fibre-coordinate/proof.md": "base",
+    "research/coord-20260922/bn1-adm-multiroot-second-layer/README.md": "base",
+    "research/coord-20260922/bn1-adm-multiroot-second-layer/proof.md": "base",
+    "research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md": "base"
+  },
+  "source_sha256": {
+    "PLAN.md": "e195b9bcda266876615677901843c995599481a2ae002eb6c52bcfb6f209b0db",
+    "docs/frontier-index.md": "15e2d74240b6d170a5674d9fbc614fc7d99e8ec395c82c7c124cf82855fba4e7",
+    "docs/proof-graph.yaml": "09fe7a67f45d3cfae8209b43141247499e6765683d8f8e7baa33425c3e0aa9a1",
+    "docs/repo-atlas.md": "5dccc8e081a74f1f59fa9f48bca6e7fe1a18259ed99ffa4ed67043d595b95065",
+    "docs/results-registry.md": "811a1577ef558ac2df31031077be46cbef83ac4990327f9cf898daf61642eb36",
+    "research/autonomous-20260923/row8c-multichart-support-low/proof.md": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
+    "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
+    "research/autonomous-20260923/row8c-second-leading-integral-low/proof.md": "c5c710ff56dfb97cb99b176c489c1a963163431beec419e5c073f6e9f2d81c4c",
+    "research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/review.md": "b39207dacf39a9e27afb16c190a468bad83326322ba4cd8b74400fa01c62c293",
+    "research/autonomous-20260923/row8c-third-leading-integral-max/proof.md": "4adb9c74615957399abb06adb461ea5321fb68524860c6a7269a739152d4d8cb",
+    "research/autonomous-20260923/row8c-third-leading-integral-max/review-luna/review.md": "15355e3e72a28e6860902c4100ee466dd0ce9bebf2e4abfa93be8238c5beb43d",
+    "research/coord-20260922/bn1-adm-a1-fibre-coordinate/check_c3.py": "ae5c2ae60f3b23d39c2202cf187a1d06f7631cd45eccbd4456313793284794bb",
+    "research/coord-20260922/bn1-adm-a1-fibre-coordinate/proof.md": "665c56b0fe197781f79f9fcfcadfd184e59b2c80b3a7cb9fd5b923b9c687e12d",
+    "research/coord-20260922/bn1-adm-multiroot-second-layer/README.md": "0327bf5257cd6ae138864c5dd7e1749946de58a995580736f6cff15385d351aa",
+    "research/coord-20260922/bn1-adm-multiroot-second-layer/proof.md": "1b752eb4b73642d4adb161f07fe864833351c6b15747b41ae10196cebb44c800",
+    "research/final-assembly-20260921/23-coverage-refresh-20260923-loopC2.md": "3aab085c9a07ccebb56941f3a31e4fe391f019ab74efe333fbf63ed8cb24f918"
+  },
+  "worktree_patch": {
+    "contents": "Deterministic git --no-index --binary diff of the seven packet evidence files listed below against /dev/null; excludes this manifest and itself.",
+    "path": "research/autonomous-20260923/campaign-row8c-tail/candidate.patch",
+    "sha256": "38feaab1f5057a8330f19a7d0baba19fbece87f87b8915c851179f5b5de1a93a"
+  }
+}

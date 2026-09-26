@@ -1,0 +1,12 @@
+{
+  "reviewer_agent": "/root/w16_c2_full_array_review",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "date": "2026-09-25",
+  "base_commit": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "result_sha256": "a2d4dfaea56e392d5e8f1f3c4c09ee92b15151e4283700c7ae94a448f952b98c",
+  "candidate_patch_sha256": "af44000b7ef2cb0f6395c2d3f4c9b5112215f961c4a888e5edb7cf4d9d3df815",
+  "review_sha256": "eb451dc2efadf46d7baa24ff7fbe47f8081654a138ab376d4bc5bb5dd354435c",
+  "disposition": "PASS WITH SCOPE",
+  "graph_or_queue_changed_by_reviewer": false
+}

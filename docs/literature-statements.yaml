@@ -1,0 +1,1168 @@
+# Imported literature statements, in our notation, for reuse and for later
+# formalization. One entry per usable statement.
+#
+# RULES.  Statements only: mathematical facts and theorem statements are
+# imported, proofs are NOT reproduced here (docs/external-source-and-copyright-
+# policy.md).  `read` records how the statement was obtained - `primary-text`
+# means the paper itself was read at the cited location, `secondary` means a
+# citing paper.  `status` is QUOTED-CHECKED for a statement read in the primary
+# text, SECONDARY otherwise, UNPROVED-IN-SOURCE when the source itself declines
+# to prove it.  `our_notation` translates into the repository's RNS variables:
+# P,Q the pair, kappa the Jacobian, g = gcd(deg P, deg Q), (r,s) = (deg P,
+# deg Q)/g coprime, H the ordinary leading form with P_top = H^r, and for RNS
+# H = x^u y^v with u+v = g.
+# Nothing here is PROVED HERE; an imported statement is an interface, and its
+# applicability to our survivor is a separate, explicit check.
+
+statements:
+
+- id: AX69-INJECTIVE-ENDOMORPHISM
+  paper: ax-1969-injective-endomorphisms
+  cite: "Theorem and Corollary 1, p.1"
+  url: https://msp.org/pjm/1969/31-1/pjm-v31-n1-p01-p.pdf
+  read: primary-statement
+  status: QUOTED-CHECKED
+  hypotheses: "For the theorem, an endomorphism of a scheme of finite type over a base scheme; for Corollary 1, a morphism of a variety over an algebraically closed field that is injective on rational points."
+  statement: "An injective endomorphism of a finite-type scheme is surjective; in particular, injectivity on rational points of a variety over an algebraically closed field implies surjectivity on those points."
+  caveats: "The theorem supplies surjectivity. The terminal JC2 lemma's polynomial inverse additionally uses its reviewed source-specific argument and must not be read as a general inverse theorem for arbitrary injective morphisms."
+  uses: [UFC_MU_ONE_TERMINAL_INVERSE]
+
+- id: STACKS-CONNECTED-BOUNDARY-RESIDUE-TOOLS
+  paper: stacks-project
+  cite: "Lemma 54.4.3; Lemma 50.17.1; Theorems 37.53.4 and 37.53.5; Lemma 48.27.1 and Remark 48.27.6; Lemma 30.5.2"
+  url: https://stacks.math.columbia.edu/tag/0FVU
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Point blowups resolving polynomial pencils on a smooth projective rational surface, proper morphisms to P1 with geometrically integral generic fibre, an invertible sheaf on the surface, and a flat field extension."
+  statement: "Resolution preserves the regular domain; smooth point blowups preserve H1(O). Stein factorization gives connected fibres and the finite normalization factor. Surface Serre duality pairs H1(O(-R)) with H1(omega(R)). Coherent cohomology commutes with a flat field extension."
+  caveats: "Primary tags 0C5H, 0FUC, 03H0/03H2, 0FVU and 02KH. Connectedness of the particular pole union, the exact mate marking, fixed polynomial numerator identification and source saturation are separately reviewed project arguments. No affine-map properness or JC2 theorem is imported."
+  uses: [C_20260922_CONNECTED_POLYNOMIAL_POLE_BOUNDARY, C_20260922_MARKED_ADJOINT_CONSTANT_DESCENT]
+
+- id: DIMCA-STICLARU24-BRIANCON-FIBRES
+  paper: dimca-sticlaru-2024-briancon
+  cite: "arXiv:2406.19795v4, formula (1.5) and Theorem 1.7(1),(2),(5)"
+  url: https://arxiv.org/html/2406.19795v4
+  read: primary-statement
+  status: QUOTED-CHECKED
+  hypotheses: "The exact Briancon polynomial g=p^2*(s^2+y)-5*p*s/3-s/3, s=x*y+1 and p=x*s+1, over C; their auxiliary variable u denotes s^2+y."
+  statement: "Every fibre is smooth and irreducible, and the generic first Betti number is four."
+  caveats: "The all-fibre assertions are attributed there to ACL1994 and were not reconstructed here. The project's exact generic curve, three punctures, source volume and full lattice calculation are independently reviewed and do not need these special-fibre assertions."
+  uses: [C_20260922_BRIANCON_FULL_LOG_LATTICE_CONTROL]
+
+- id: STACKS-FINITE-DUALITY-PLANE-ADJUNCTION
+  paper: stacks-project
+  cite: "Section 48.11 Lemma 48.11.4 and Remark 48.11.5; Lemma 48.15.5; Section 53.9 Lemma 53.9.3 proof; Lemma 30.8.1"
+  url: https://stacks.math.columbia.edu/tag/0AWZ
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Finite normalization of an integral projective plane hypersurface over a characteristic-zero field; the normalization is a smooth curve and the hypersurface is Gorenstein. The regular immersion has codimension one."
+  statement: "Finite duality identifies pushed-forward canonical forms with Hom of the normalization algebra into the dualizing module; its counit is evaluation at one. Koszul adjunction gives the degree-d plane hypersurface dualizing sheaf O(d-3), and projective cohomology gives H1(P2,O(-2))=0."
+  caveats: "Adjunction source https://stacks.math.columbia.edu/tag/0BQZ; restriction sequence https://stacks.math.columbia.edu/tag/0BYA; exact cohomology vanishing https://stacks.math.columbia.edu/tag/01XS. The conductor direction, marked-divisor containment, literal coefficient normalization and source saturation are separate reviewed project arguments, not an imported JC2 theorem."
+  uses: [C_20260922_FINITE_ADJOINT_CARRIER]
+
+- id: GWOZDZIEWICZ93-INJECTIVE-LINE
+  paper: gwozdziewicz-injectivity-one-line-1993
+  cite: "Injectivity on one line, arXiv:alg-geom/9305008v1, Theorem 1.1 and proof, pp.1--2"
+  url: https://arxiv.org/pdf/alg-geom/9305008
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "A polynomial self-map of the affine plane over an algebraically closed field of characteristic zero, constant nonzero Jacobian, injective on one actual source affine line."
+  statement: "The map is a polynomial automorphism."
+  caveats: "The injective source line must be produced. This is plane-specific; generic lines avoid collisions even for a higher-dimensional counterexample."
+  uses: [W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION]
+
+- id: GBP12-ONE-PLACE-PENCIL-AND-EMBEDDING
+  paper: garcia-barroso-ploski-2012-branches
+  cite: "An approach to plane algebroid branches, arXiv:1208.0913v1, Theorem 2.2, pp.9--11; Theorem 6.9, p.24; Theorem 8.4 and Remark 8.5, p.32"
+  url: https://arxiv.org/pdf/1208.0913v1
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Plane branches relative to a smooth branch; permissible one-place-at-infinity curves; polynomial line embeddings. Characteristic zero suffices for permissibility."
+  statement: "Normalized branch contact has the strong triangle inequality. Translates of a one-place polynomial remain irreducible and equisingular at infinity. The two nonzero coordinate degrees of a polynomial line embedding divide one another."
+  caveats: "The contact denominators are intersections with the chosen smooth branch, not branch multiplicities. The embedding theorem requires actual ring generation. Neither finiteness of a joint map nor an ambient coordinate on a nodal curve is imported."
+  uses: [C_20260922_MU6_JOINT_QUADRATIC_REFLECTION]
+
+- id: LAMY-JUNG-AMALGAM
+  paper: lamy-geometric-jung
+  cite: "A geometric proof of Jung's Theorem, author's English translation, Theorem 2, p.1, and Section 4.2, p.15"
+  url: https://www.math.univ-toulouse.fr/~slamy/stock/jung_translation.pdf
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Polynomial automorphisms of the affine plane over C."
+  statement: "The automorphism group is the amalgamated product of the affine and triangular subgroups over their intersection."
+  caveats: "The finite-order shortening and involution linearization are supplied in the project proof. No symmetry of a Keller source is supplied by this group structure."
+  uses: [C_20260922_MU6_JOINT_QUADRATIC_REFLECTION]
+
+- id: STACKS-03GS-00R3-FINITE-SURFACE
+  paper: stacks-project
+  cite: "Theorem 29.57.1 and Lemma 29.57.3, tag 03GS; Lemma 10.128.1, tag 00R3"
+  url: https://stacks.math.columbia.edu/tag/03GS
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "Separated quasi-finite finite-type morphisms for Zariski's Main Theorem; regular local base, Cohen--Macaulay source and the dimension formula for miracle flatness."
+  statement: "The quasi-finite morphism factors through an open immersion into a finite scheme. Miracle flatness applies under the stated local hypotheses."
+  caveats: "The application uses the actual finite normalization, normal-surface S2 and closed-fibre scheme lengths to prove finiteness. A single length-two fibre does not suffice. The flatness source is https://stacks.math.columbia.edu/tag/00R3."
+  uses: [C_20260922_MU6_JOINT_QUADRATIC_REFLECTION, C_20260922_MU6_REFLECTION_NONLIFT]
+
+- id: CHAU04-JUNG-GENERATION
+  paper: chau-2004-jung
+  cite: "A Simple Proof of Jung's Theorem on Polynomial Automorphisms of C2, arXiv:math/0408077v1, Automorphism Theorem, p.1; Section 4, p.5"
+  url: https://arxiv.org/pdf/math/0408077v1
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "Polynomial automorphisms of the complex affine plane."
+  statement: "Every such automorphism is generated by affine maps and triangular polynomial shears."
+  caveats: "The statement and its division-lemma proof were read. The alternating normal form and restriction-degree lower bound for the nodal control are separate project arguments, not conclusions about arbitrary plane curves."
+  uses: [C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND, F_20260922_ALL_WORDS_SUBMERSION_SEED_EXCLUSION]
+
+- id: SS09-ELLIPTIC-RANK-FIBRES
+  paper: schutt-shioda-2009-elliptic-surfaces
+  cite: "Elliptic Surfaces, arXiv:0907.0298v3, Table 1, p.14; Theorem 6.3, p.23; Corollary 6.13, p.29; Sections 8.4 and 8.8, pp.39 and 41"
+  url: https://arxiv.org/pdf/0907.0298v3
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "Relatively minimal elliptic surface with a section over C; local minimal Weierstrass equations for fibre classification; rationality for Picard number ten."
+  statement: "Shioda--Tate gives Mordell--Weil rank rho-2-sum(m_v-1). Rational elliptic surfaces have rho=10. The coefficient-valuation table determines the cited I1, I2 and IV* fibre types."
+  caveats: "Primary statements, valuation table and rational Picard calculation read, not a reconstruction of their foundations. A polynomial-section degree bound requires the separate global model and local logarithm argument; rank alone is insufficient."
+  uses: []
+
+- id: GBP12-AM-CONDUCTOR
+  paper: garcia-barroso-ploski-2012-branches
+  cite: "An approach to plane algebroid branches, arXiv:1208.0913v1, Theorem 6.4 and Corollary 6.5, printed pp.22--23; Theorem 3.2, p.12"
+  url: https://arxiv.org/pdf/1208.0913v1
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "An irreducible projective plane curve of degree n>1 with one branch at infinity of multiplicity n'; characteristic zero (or the stated permissibility condition on gcd(n,n'))."
+  statement: "The infinity-branch conductor satisfies c <= (n-1)^2-(n/d-1)(n-n'), where d=gcd(n,n'). The proof expresses the omitted terms as positive contributions from further characteristic generators."
+  caveats: "Statements and conductor-bound proof read, including the semigroup inequalities used for strictness; not an independent reconstruction of the entire paper. Affine smoothness is not assumed. Application to nodal-curve descent and to an actual Keller source is a separate local proof, not the embedding-line theorem."
+  uses: [C_20260922_MU6_LOW_NODE_AMBIENT_DESCENT, C_20260922_MU6_HYPERELLIPTIC_SECTION_BOUND]
+
+- id: FORSTN03-STEIN-ADJUNCTION
+  paper: forstneric-stein-domains-complex-surfaces
+  cite: "Forstneric, Stein domains in complex surfaces, J. Geom. Anal. 13 (2003), 77--94, Appendix Theorem II, pp. 91--92"
+  doi: 10.1007/BF02930998
+  url: https://users.fmf.uni-lj.si/forstneric/papers/2003J.Geom.Anal.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: A closed connected oriented surface is smoothly embedded in a Stein surface.
+  statement: "Sigma^2+|<c1(TY),Sigma>| <= 2g(Sigma)-2, except for a homologically trivial sphere."
+  caveats: The application must construct the embedded representative and prove its class is nonzero in the actual Stein core; a lattice vector alone is insufficient.
+  uses: [C_20260921_R1_SMOOTH_TWO_PRIME_STEIN_TRACE_EXCLUSION]
+
+- id: MPV17-STEIN-TRACE-TAU
+  paper: mark-piccirillo-vafaee-stein-framing
+  cite: "Mark--Piccirillo--Vafaee, On the Stein framing number of a knot, arXiv:1710.08346v1, Section 3, Theorem 3.1"
+  url: https://arxiv.org/abs/1710.08346
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: The smooth integer knot trace cobordism W_n(K) from S3 carries a Spin-c structure whose hat-Heegaard-Floer cobordism map is nonzero; in particular this holds for the canonical Spin-c structure of a Stein cobordism with incoming standard S3.
+  statement: "|<c1(s),[Sigma]>| + n <= 2 tau(K)."
+  caveats: The application must construct the actual smooth trace and inherited Stein structure; it does not follow from the outgoing boundary or from a numerical surgery determinant alone.
+  uses: [C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION]
+
+- id: OS03-TORUS-TAU-MIRROR
+  paper: ozsvath-szabo-four-ball-genus
+  cite: "Ozsvath--Szabo, Knot Floer homology and the four-ball genus, Geom. Topol. 7 (2003), Corollary 1.7 and Lemma 3.3"
+  doi: 10.2140/gt.2003.7.615
+  url: https://msp.org/gt/2003/7-2/gt-v7-n2-p02-p.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Coprime positive integers A,B and the standard torus-knot/mirror conventions.
+  statement: "tau(T(A,B))=(A-1)(B-1)/2; orientation reversal preserves tau and reflection changes its sign."
+  caveats: The repository application separately proves that the actual attaching knot is the negative or mirrored torus knot in the marked source orientation.
+  uses: [C_20260921_R1_SMOOTH_ONE_PRIME_STEIN_TRACE_EXCLUSION]
+
+- id: HATTORI75-GENERAL-POSITION-LINES
+  paper: hattori-1975-affine-hyperplanes
+  cite: "Topology of C^n minus a finite number of affine hyperplanes in general position, J. Fac. Sci. Univ. Tokyo 22 (1975), 205-219, Theorems 1 and 3, p.205"
+  url: https://repository.dl.itc.u-tokyo.ac.jp/records/39761
+  read: primary-statement-visual-inspection
+  status: QUOTED-CHECKED
+  hypotheses: At least three complex affine lines in C2, with no parallel pair and no triple intersection.
+  statement: The complement fundamental group is free abelian of rank the number of lines.
+  caveats: Primary statement and general-position definition read; not a new proof or a Lean import. Two lines are handled directly in C/124.
+  source_sha256: 0cb677461d1963644615d2848eb43890303339b3a665a57b437ed3c6fce3a570
+  uses: [C_20260921_UNIVERSAL_AFFINE_CUSP_GROUPS]
+
+- id: SIROCCO16-CERTIFIED-CONTINUATION
+  paper: marco-buzunariz-rodriguez-2016-sirocco
+  cite: "ICMS 2016, LNCS 9725, pp. 191-197, Sections 2 and 3.1"
+  doi: 10.1007/978-3-319-42432-3_24
+  url: https://zaguan.unizar.es/record/131386/files/texto_completo.pdf
+  read: primary-text-and-implementation
+  status: QUOTED-CHECKED
+  hypotheses: Validated polynomial continuation along a specified path avoiding the discriminant.
+  statement: Returned root paths lie in certified disjoint tubes and give the same braid as the actual continuation.
+  caveats: >-
+    Page 194 prints an erroneous plus sign in interval Newton and an
+    erroneous zero in the exclusion clause. Import the corrected subtraction
+    and nonzero exclusion, checked against Sage and SIROCCO 2.1.1 in C/115,
+    not those literal printed formulas. This is an explicit external-library
+    trust boundary, not a Lean proof or reproducible source-to-binary build.
+  uses: [C_20260921_DEGREE_FIVE_E6_EXCLUSION]
+
+- id: STACKS-0BCV
+  paper: stacks-project
+  cite: "Lemma 31.17.5, tag 0BCV"
+  url: https://stacks.math.columbia.edu/tag/0BCV
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: Dense affine open in a separated locally Noetherian scheme.
+  statement: Every irreducible component of the omitted closed subset has codimension one.
+  caveats: Used on the normal finite surface containing the affine Keller source.
+  uses: [C_20260920_NORMALIZATION_FILLED_END]
+
+- id: STACKS-0C5Q
+  paper: stacks-project
+  cite: "Section 54.17, Lemmas 54.17.1 and 54.17.2; tags 0C5R and 0C5Q"
+  url: https://stacks.math.columbia.edu/tag/0C5Q
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: Proper birational morphism between regular integral Noetherian surfaces;
+    for a common resolution, proper birational regular surfaces.
+  statement: Such morphisms factor into point blowups; proper birational regular surfaces
+    admit a common resolution obtained by point blowups on both sides.
+  caveats: Neighborhood-boundary preservation and the missing labels are proved in the application.
+  uses: [C_20260920_NORMALIZATION_FILLED_END]
+
+- id: MILNE-LEC210-RET
+  paper: milne-lectures-etale-2008
+  cite: "Lectures on Etale Cohomology, version 2.10, Theorems 3.4 and 21.3, pp. 28 and 125-126"
+  url: https://www.jmilne.org/math/CourseNotes/LEC210.pdf
+  read: primary-statement-and-proof-sketch
+  status: QUOTED-CHECKED
+  hypotheses: Nonsingular complex algebraic variety.
+  statement: Analytification identifies finite etale algebraic covers with finite topological covers.
+  caveats: Does not assert that the normalized retained open is affine, smooth, or a plane.
+  uses: [C_20260920_NORMALIZATION_FILLED_END, C_20260922_MU6_REFLECTION_NONLIFT]
+
+- id: JEL93-T15
+  paper: jelonek-1993-nonproper
+  cite: "Jelonek, Ann. Polon. Math. 58 (1993) 259-266, Theorem 15"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f=(f_1,...,f_n):C^n->C^n dominant polynomial"
+  statement: "The set S of points at which f is not proper is empty or a uniruled hypersurface of degree at most (prod deg f_i - mu(f))/min_i deg f_i; moreover deg f^{-1}(S) <= prod deg f_i - mu(f)."
+  our_notation: "For a plane Keller pair, A_f is empty or a curve of degree at most (deg P deg Q - mu)/min(deg P,deg Q) = (r s g^2 - mu)/(r g), every component rational."
+  uses: [R19_NONPROPER_PRIMARY]
+
+- id: CHAU07-EQ
+  paper: chau-arxiv-0710
+  cite: "Nguyen Van Chau, arXiv:0710.5212v1, Introduction"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "f has a polynomial inverse if and only if f has no singularity and A_f is empty."
+  our_notation: "For a Keller pair, JC2 is equivalent to A_f = empty. This is a terminal reformulation, not a sub-case."
+  uses: [R19_NONPROPER_PRIMARY, ORIGINAL_DEGREE_ONE]
+
+- id: CHAU04-T1
+  paper: chau-2004
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 84 (2004) 203-210, Theorem 1"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "J(P,Q)=const!=0, deg P = deg_y P = Kd, deg Q = deg_y Q = Ke, gcd(d,e)=1"
+  statement: "If A_f is non-empty then every irreducible component of A_f is parameterized by xi -> (A xi^{md} + lower, B xi^{me} + lower) for some m in N."
+  our_notation: "With K=g and (d,e)=(r,s): every component of A_f admits a polynomial parameterization whose two coordinate degrees are exactly (m r, m s) for one integer m>=1."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+  caveats: "Stated in a frame with deg = deg_y; Chau notes A_f, d, e, B^d/A^e and R_0 are invariant under right automorphisms, so the conclusion is coordinate-free, but the frame change must be carried explicitly for the RNS monomial leading form."
+
+- id: CHAU04-C1
+  paper: chau-2004
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 84 (2004), Corollary 1"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "R_0(u,v) = C(A^e u^e - B^d v^d)^M + sum_{id+je<Mde} c_ij u^i v^j, C!=0, M>=0, where Res_y(P-u,Q-v)=R_0(u,v)x^N+...+R_N(u,v) and A_f={R_0=0}."
+  our_notation: "Substitution of Theorem 1 equation (2) gives the corrected (r,s)-weighted leading factor (B^r u^s - A^s v^r)^M, where (r,s)=(d,e)."
+  uses: [R19_NONPROPER_PRIMARY]
+  caveats: "The printed Corollary 1 factor A^e u^e - B^d v^d is inconsistent with the leading terms in equation (2). It is retained above as a transcription only; use the corrected factor derived from Theorem 1, not the printed coefficient direction."
+
+- id: CHAU04-C2
+  paper: chau-2004
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 84 (2004), Corollary 2"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "If A_f is non-empty it is a curve with ONE point at infinity, and its branches at infinity have Newton-Puiseux series u = c v^{d/e} + lower, c^d = B^d/A^e."
+  our_notation: "Equation (2) gives one point at infinity and branch slope d/e; if u=c v^(d/e), then c^e=A^e/B^d."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+  caveats: "The printed Corollary 2 coefficient statement c^d=B^d/A^e is inconsistent with equation (2), which gives c^e=A^e/B^d. Preserve the printed text as a quotation only; use the equation-(2) consequence."
+
+- id: CHAU04-LEAD
+  paper: chau-2004
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 84 (2004), p. 204"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "When deg P>1 and deg Q>1 the Jacobian condition forces P_+^e = (B^d/A^e) Q_+^d for the leading homogeneous components."
+  our_notation: "The equation-(2)-consistent relation is P_+^e = (A^e/B^d) Q_+^d when deg P,deg Q>1."
+  uses: []
+  caveats: "The printed p. 204 coefficient B^d/A^e is reversed relative to equation (2). R17's shared signed-face theorem is an independent weighted common-power result; this entry is prior-art analogy, not a proof dependency."
+
+- id: LANG91-SIM
+  paper: lang-1991-newton-polygons
+  cite: "Lang, J. Pure Appl. Algebra 72 (1991) 39-51, Abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "The Newton polygons of a jacobian pair are similar (attributed to Abhyankar, early 1970s)."
+  our_notation: "N(P) = r P_0 and N(Q) = s P_0 for one primitive polygon P_0 - the same statement as Heitmann Proposition 1.14."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+- id: LANG91-EQ
+  paper: lang-1991-newton-polygons
+  cite: "Lang, J. Pure Appl. Algebra 72 (1991), Abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "An affirmative answer to the Jacobian problem is equivalent to eliminating the possibility of edges of positive slope in the Newton polygons of jacobian pairs."
+  our_notation: "Excluding positive-slope edges IS JC2. The U5/RNS positive-face target is therefore equivalent to the whole conjecture, not a sub-case of it."
+  uses: [RNS_RECTANGULAR_RESIDUAL]
+
+- id: ABH77-TRI
+  paper: lang-1991-newton-polygons
+  cite: "Abhyankar 1977 Tata notes, as reported by Lang 1991, Theorem 1.9"
+  read: secondary
+  status: SECONDARY
+  statement: "Every jacobian pair is an automorphic pair if and only if the Newton polygons of every jacobian pair are triangles with vertices on the coordinate axes."
+  our_notation: "A second equivalent terminal form, in the same family as LANG91-EQ."
+  uses: [RNS_RECTANGULAR_RESIDUAL]
+
+- id: HEIT90-T223
+  paper: heitmann-1990
+  cite: "Heitmann, J. Pure Appl. Algebra 64 (1990) 35-72, abstract and Theorem 2.23"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f,g in C[x,y], unit Jacobian, C[f,g] != C[x,y]"
+  statement: "gcd(deg f, deg g) >= 16."
+  our_notation: "u+v = g >= 16 for every RNS survivor. No minimality hypothesis is used."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: HEIT90-P114
+  paper: heitmann-1990
+  cite: "Heitmann (1990), Proposition 1.14 and the discussion on p. 65"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "For a counterexample with deg f = p*gcd, deg g = q*gcd there is a polygon P with N(f) = pP and N(g) = qP; the upper right vertex of P is denoted (D,E) and deg f = p(D+E)."
+  our_notation: "(u,v) = (D,E) and (r,s) = (p,q); u+v = g."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+- id: HEIT90-T225
+  paper: heitmann-1990
+  cite: "Heitmann (1990), Theorem 2.25 and Corollary 2.26"
+  read: primary-text
+  status: UNPROVED-IN-SOURCE
+  statement: "For corners (12,4), (15,6), (20,5), (21,7), (21,9), (24,8), (24,9) the possible (p,q) are listed as arithmetic families; and if both degrees are below 100 the pair is one of (64,48), (75,50), (84,56), (99,66)."
+  our_notation: "A ranked target list for the search lane. NOT a constraint."
+  caveats: "The source says verbatim 'We submit without proof the possibilities for some of the smaller cases', and the introduction says everything after Theorem 2.23 needs a computer search. GGV cite 2.25 as a theorem."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+- id: HEIT93-CORR
+  paper: heitmann-1993-corrigendum
+  cite: "Heitmann, J. Pure Appl. Algebra 90 (1993) 199-200"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "The proof of Theorem 2.5 is flawed; the corrected statement adds the hypothesis that f - gamma is irreducible for all gamma. Theorem 2.5 is not used to prove any other result, so the remainder of the article is unaffected."
+  our_notation: "The gcd bound stands. The corrected 2.5: with all fibres irreducible, JC2 is equivalent to 'dx/f_x exact implies genus zero'."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: KAL93-T1
+  paper: kaliman-1993
+  cite: "Kaliman, Proc. Amer. Math. Soc. 117 (1993) 45-51, main Theorem"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "If the Weak Jacobian Conjecture - JC2 restricted to pairs where every fibre of P is irreducible - is true, then the Jacobian Conjecture is true."
+  our_notation: "P - c may be assumed prime for every c in C, for free."
+  uses: [R18_KALIMAN_IRREDUCIBLE_FIBRES]
+  caveats: "The reduction composes with a target automorphism and changes degrees, so it is not simultaneously compatible with the RNS normalization or degree minimality without a proved bridge."
+
+- id: KAL93-NOMULT
+  paper: kaliman-1993
+  cite: "Kaliman (1993), Introduction"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "Under the Jacobian hypothesis P_x = P_y = 0 has no solution; hence distinct components of a reducible fibre of P are disjoint and P has no multiple fibre."
+  our_notation: "Free structural facts about the fibration of P for any Keller pair."
+  uses: [R18_KALIMAN_IRREDUCIBLE_FIBRES]
+
+- id: FRIEDLAND99-C52
+  paper: friedland-1999-monodromy
+  cite: "Friedland, Ann. Polon. Math. 72 (1999) 219-249, Corollary 5.2, p.243 in the scanned text; DOI 10.4064/ap-72-3-219-249"
+  read: primary-text
+  status: QUOTED-CHECKED
+  novelty: CLASSICAL-IMPORTED
+  hypotheses: "F=(f,g) is a plane Jacobian pair and every fibre V_t of f is irreducible."
+  statement: "The monodromy action on H^1(V_t) of a regular affine fibre has no nontrivial fixed element. In particular, the genus of the projective closure Sigma_t of a regular fibre is at least two."
+  our_notation: "After the Kaliman irreducible-fibre target reduction, genus 0 and genus 1 are already excluded in the literature; the repository R30 genus filter is an independent rederivation/consumer, not a novelty claim."
+  uses: [R30_IRREDUCIBLE_FIBER_GENUS_FILTER]
+  caveats: "Friedland explicitly credits earlier genus inequalities to Razar, Heitmann and Le--Weber. The theorem does not settle the genus>=2 case."
+
+- id: CHAU08-SIMPLE
+  paper: chau-2008-simple-polynomials
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 93 (2008) 247-251, DOI 10.4064/ap93-3-5; publisher abstract/theorem statement"
+  read: publisher-primary-abstract
+  status: QUOTED-CHECKED
+  novelty: CLASSICAL-IMPORTED
+  hypotheses: "F=(P,Q):C^2->C^2 has nonzero constant Jacobian and P is simple: on a regular compactification p:X->P^1, p restricted to every irreducible boundary component has degree 0 or 1."
+  statement: "F has a polynomial inverse."
+  our_notation: "Any boundary-degree argument that reaches the simple-polynomial hypothesis closes by Chau's theorem; the missing work is proving simplicity from the actual Keller source."
+  uses: []
+
+- id: CHAU12-SAMEGENUS
+  paper: chau-2012-same-genus
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 105 (2012) 13-19, DOI 10.4064/ap105-1-2; publisher/Mathdoc abstract"
+  read: publisher-primary-abstract
+  status: QUOTED-CHECKED
+  novelty: CLASSICAL-IMPORTED
+  hypotheses: "P:C^2->C is a polynomial whose fibres are irreducible curves of one constant genus."
+  statement: "P is a coordinate. Consequently no plane Jacobian counterexample can have all fibres of P irreducible of the same genus."
+  our_notation: "After Kaliman's irreducible-fibre reduction, a hypothetical counterexample must have varying fibre topology; this is prior art. A high-genus/infinity route must prove a new Keller-specific implication beyond this."
+  uses: [R30_IRREDUCIBLE_FIBER_GENUS_FILTER]
+
+- id: NGUYEN25-DEG104
+  paper: nguyen-2025-degree104
+  cite: "Thuy Nguyen, Quaestiones Mathematicae 48(9) (2025) 1291-1305, DOI 10.2989/16073606.2025.2482655; publisher abstract"
+  read: publisher-primary-abstract
+  status: QUOTED-CHECKED
+  novelty: CLASSICAL-IMPORTED
+  statement: "The paper proves specified classes of the two-dimensional Jacobian conjecture and states that the complex conjecture holds through degree 104 by Newton-polygon methods."
+  our_notation: "Peer-reviewed published degree-104 frontier. It is numerically weaker than the GGHV arXiv:2204.14178 degree-108 preprint bound, so publication status and strongest public numerical claim must be tracked separately."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+  caveats: "Only the publisher abstract was audited in this update; do not import proof details without reading the paper."
+
+- id: GGV17-B16
+  paper: ggv-2017-shape
+  cite: "Guccione, Guccione, Valqui, J. Algebra 471 (2017) 13-74, sections 6-7 and abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "B := min gcd(v_{1,1}(P), v_{1,1}(Q)) over counterexamples satisfies B >= 16 (elementary reproof of Heitmann); gcd(deg P, deg Q) != 2p for any prime p; and B = 16 or B > 20."
+  our_notation: "u+v >= 16 and u+v != 2p. The sharper 'B=16 or B>20' constrains the minimum only, not each pair."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: GGHV22-125
+  paper: gghv-2022-degree
+  cite: "Guccione, Guccione, Horruitiner, Valqui, arXiv:2204.14178v1, Theorem 2.1, printed p. 2"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "Every pair (deg P, deg Q) with max < 125 is discarded for a hypothetical counterexample, except (72,108) and (108,72)."
+  review: "Astra Low and fresh Luna independently read the primary v1 PDF Theorem 2.1 and checked the exact-chart d=8 adapter in research/autonomous-20260923/d8-g16-gghv-bound-low/. The whole published proof was not re-audited."
+  our_notation: "max(r,s)(u+v) >= 125 unless (deg P,deg Q)=(72,108), which is exactly (u+v,r,s)=(36,2,3)."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: MOH83-100
+  paper: moh-1983-configurations
+  cite: "Moh, J. reine angew. Math. 340 (1983), as reported by Heitmann (1990) p. 36 and GGHV (2022) section 1"
+  read: secondary
+  status: SECONDARY
+  statement: "For a counterexample, max(deg P, deg Q) > 100; obtained using approximate roots of polynomials in two variables."
+  our_notation: "Superseded by GGHV22-125. Its method is the ansatz's method."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: MOH82-ORD
+  paper: moh-1982-two-fundamental-theorems
+  cite: "Moh, J. Math. Soc. Japan 34 (1982) 637-652, Introduction (central theorem of Abhyankar-Moh)"
+  read: primary-text-first-page-only
+  status: QUOTED-CHECKED
+  statement: "For monic irreducible f(y,x) over K((x)) with characteristic d_r, p not dividing d_r, and g_{d_r} the d_r-th approximate root, ord_T g_{d_r}(y(T),T^n) = lambda_r/d_r, where x=T^n and y(T) solves f."
+  our_notation: "The approximate root's order along a Puiseux branch is computed exactly by the characteristic data. This is the quantitative tool the approximate-root ansatz needs."
+  uses: [R18_ANSATZ_ALGEBRA]
+  caveats: "Only the first page of this paper is in literature/; Theorems 1 and 2 themselves have not been read."
+
+- id: AM73-DEF
+  paper: abhyankar-moh-1973-I
+  cite: "Abhyankar, Moh, J. reine angew. Math. 260 (1973) 47-83; II, 261 (1973) 29-54"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "Newton-Puiseux expansion and the generalized Tschirnhausen transformation; approximate roots and G-adic expansion of a polynomial as a polynomial in other polynomials."
+  our_notation: "The source of delta_r(P) and of the degree bound deg_y(P - delta_r(P)^r) < deg_y P - deg_y P / r used by the ansatz."
+  uses: [R18_ANSATZ_ALGEBRA]
+  caveats: "The exact numbered statement of the degree bound has not yet been located in the scan; the ansatz still carries it as an obligation."
+
+- id: BV08-LEAD
+  paper: bonnet-venereau-2008
+  cite: "Bonnet, Venereau, arXiv:0808.1821v1, abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "the pair defines an AUTOMORPHISM of K^n"
+  statement: "The ideal of relations between the leading terms is preserved by a locally nilpotent derivation; when principal, deg_2 of its generator is bounded."
+  our_notation: "Used by U5 note 02 only as a falsifier contract. Its hypothesis is automorphism, never Keller; applying it to a Keller pair would assume the conclusion."
+  uses: [R16_U5_STRUCTURAL_REDUCTION]
+
+- id: OKA83-BND
+  paper: oka-1983-boundary
+  cite: "Oka, Kodai Math. J. 6 (1983) 419-433, Cor. 6.2, Rem. 6.4 and the question on p. 432"
+  read: secondary
+  status: SECONDARY
+  statement: "Boundary obstructions to the Jacobian problem: a support constraint (6.2) and a critical-point filter (6.4); the closing question asks whether certain critical-point-free polynomials exist."
+  our_notation: "The repository's retired gradient route rediscovered 6.2 and 6.4; Briancon 1985 answered the closing question affirmatively, against the direction the route needed."
+  uses: []
+
+- id: MOH80-DEF
+  paper: moh-1980-approximate-roots-algebra
+  cite: "Moh, J. Algebra 65 (1980) 347-360, Introduction (definition, referring to Abhyankar-Moh [2, section 6])"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f(y) monic of degree n*d over a ring R, d a unit in R"
+  statement: "The d-th approximate root of f is the UNIQUE monic polynomial g of degree n with deg(f - g^d) < n(d-1). Equivalently, g is the principal part plus constant of the d-th root of f at infinity."
+  our_notation: "With deg_y P = r*v and d = r, n = v: D = delta_r(P) exists, is unique, is monic of y-degree v, and R := P - D^r satisfies deg_y R < v(r-1) = deg_y P - v. This is the ansatz's first degree bound, and it holds BY DEFINITION - no theorem needed."
+  uses: [R18_ANSATZ_ALGEBRA, R19_APPROXIMATE_ROOT_FRAME]
+
+- id: MOH80-ORD
+  paper: moh-1980-approximate-roots-algebra
+  cite: "Moh, J. Algebra 65 (1980), Introduction (central theorem of Abhyankar-Moh [1,2, section 7]); same statement in Moh, J. Math. Soc. Japan 34 (1982), Introduction"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f(y,x) monic irreducible in y over K((x)), K algebraically closed of characteristic p, d_r a characteristic gcd with p not dividing d_r"
+  statement: "ord_T g_{d_r}(y(T), T^n) = lambda_r / d_r, where x = T^n and y(T) solves f."
+  our_notation: "The order of an approximate root along a Puiseux branch is computed exactly by the characteristic data. This is the quantitative control the ansatz needs when it evaluates D = delta_r(P) along escaping branches."
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+
+- id: MOH75-POWER
+  paper: moh-1975-approximate-roots
+  cite: "Moh, J. reine angew. Math. 278/279 (1975) 301-306, Definition 2.4 (Power Condition) and Theorems I, II"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "For a weight sigma, collect the coefficients of f of extremal weighted value into g(y) = y^w + sum c_i y^i. The POWER CONDITION holds iff g(y) = (y + b)^p with b nonzero. Moh analyses all approximate d-th roots and deduces a necessary and sufficient condition for analytic irreducibility at infinity."
+  our_notation: "The power condition is the classical form of our shared perfect-power face: the weighted leading form being H_E^r IS a power condition. Moh ties this family of conditions to having one place at infinity, which is the same invariant Chau 2004 Corollary 2 constrains for A_f."
+  uses: [R17_RNS_SHARED_SIGNED_FACE, R19_NONPROPER_PRIMARY]
+  caveats: "Theorem I was later transcribed from the primary text by the R20 transfer worker: one place at infinity holds iff SOME factorization satisfies the Power Condition, and the proof forces that factorization, up to relabeling, to be the intrinsic characteristic ladder. Theorem II is still untranscribed."
+
+- id: DERIVED-NOGRAPH
+  paper: chau-2004
+  cite: "Derived here from CHAU04-T1; see research/literature/01-nonproper-value-set.md"
+  read: derived
+  status: AUTHOR-PROOF
+  hypotheses: "(P,Q) a plane Keller counterexample with gcd(r,s)=1 and r,s>1"
+  statement: "No irreducible component of A_f is the graph {(t, h(t)) : t in C} of a polynomial h. More generally, if a component is properly parameterized by xi -> (a(xi), b(xi)) then r divides deg a and s divides deg b, with the same quotient m."
+  our_notation: "Any construction that produces escaping arcs whose target limits sweep out a graph over the P-value contradicts the Jacobian hypothesis. The R17 first-face argument becomes a special case, and its simple-root hypothesis is not needed for this step."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+  caveats: "Uses that Chau's parameterization is the proper one, unique up to affine reparameterization. That uniqueness step is elementary but must be written out."
+
+# --- statements returned by a parallel reader (Sonnet), 17 September 2026.
+# `reader: parallel-reader` records that the controller did not read these
+# locations itself; they are QUOTED-CHECKED at the reader's report and must be
+# spot-checked before any of them becomes load-bearing.
+
+- id: CHAU99-THMA
+  paper: chau-1999
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 71 (1999), Theorem A, p. 288"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "JC2 is equivalent to: whenever J(P,Q) is a nonzero constant, the restriction of Q to the curve P=0 has only one pole - exactly one branch at infinity of {P=0} along which Q tends to infinity."
+  our_notation: "A counterexample forces {P=0} to have AT LEAST TWO BRANCHES at infinity along which Q -> infinity. The RNS leading form gives two POINTS at infinity, [1:0] and [0:1]; that does NOT bound the number of normalized branches over each point, and does not show Q blows up along any of them (corrected by R16-C0 checkpoint 14). Counting branches and their pole behaviour is an open computation."
+  uses: [R19_FIBRE_AT_INFINITY]
+  caveats: "An equivalence for the whole conjecture; usable here only in the negative direction, applied to the assumed counterexample."
+
+- id: CHAU99-THMC
+  paper: chau-1999
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 71 (1999), Theorem C, p. 288"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "J(P,Q) a nonzero constant"
+  statement: "deg P * (chi_Q - deg_geo f) = deg Q * (chi_P - deg_geo f), with chi_P, chi_Q the Euler characteristics of the generic fibres; hence if deg P != deg Q then f is an automorphism whenever chi_P = chi_Q."
+  our_notation: "With deg P = g r, deg Q = g s and N = deg_geo f = mu: r(chi_Q - N) = s(chi_P - N), so gcd(r,s)=1 gives chi_P = N + r t and chi_Q = N + s t for ONE integer t, and a counterexample needs t != 0. The same (m r, m s) shape as the A_f parameterization, now in topology."
+  uses: [R19_EULER_ARITHMETIC]
+
+- id: CHAU99-T46
+  paper: chau-1999
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 71 (1999), Theorem 4.6 and Proposition 4.7, p. 307"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "f is an automorphism if {Q=0} has at most two punctures, or if the generic fibre of Q has at most three punctures; and the number of exceptional values of Q is never exactly one."
+  our_notation: "A counterexample needs a generic Q-fibre with at least four punctures, hence chi_Q <= -2 when that fibre has genus zero. Combined with CHAU99-THMC this forces t < 0."
+  uses: [R19_EULER_ARITHMETIC]
+
+- id: CHAU07-LINECOMP
+  paper: chau-arxiv-0710
+  cite: "Nguyen Van Chau, arXiv:0710.5212, corollary preceding Theorem 1.2, p. 3"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "If A_f has an irreducible component isomorphic to the affine line C, then f must have singular points."
+  our_notation: "A Keller pair has no singular point at all, so NO component of A_f is isomorphic to C. This is the published form of the line-component input that U2 and the R17 first-face argument already consume, and it is independent of the degree-ratio corollary DERIVED-NOGRAPH."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+  caveats: "Confirm that 'singularity of f' in this paper means a point where J(P,Q)=0; the introduction's characterisation supports that reading."
+
+- id: CHAU07-DICRIT
+  paper: chau-arxiv-0710
+  cite: "Nguyen Van Chau, arXiv:0710.5212, Introduction relations (i)-(iii), p. 2"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "A Newton-Puiseux series phi is dicritical for f when it is horizontal for P or Q with both exponents zero; then f along phi has a nonconstant leading map f_phi whose image is a component of A_f, and A_f is exactly the union of the images f_phi(C) over dicritical series."
+  our_notation: "The branches-at-infinity to components-of-A_f dictionary. This is the precise mechanism our escaping-branch construction needs: a face of the Newton polygon that yields a dicritical series yields a component of A_f, whose parameterization degrees are then constrained by CHAU04-T1."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION, R19_NONPROPER_PRIMARY]
+
+- id: LEWEBER94-HYP
+  paper: le-weber-1994
+  cite: "Le, Weber, Kodai Math. J. 17 (1994), standing hypothesis p. 375 and Main Theorem pp. 378-379"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "Under the standing hypothesis that f has no critical point, and with A(f) non-empty and a second critical-point-free g, dicritical/bamboo data of the minimal compactification obstruct (f,g) from being a Jacobian pair in the two stated cases."
+  our_notation: "For a Keller pair, both P and Q have no critical point because dP and dQ are nowhere zero. The standing hypothesis therefore applies; only the paper's two specific bamboo/dicritical obstruction cases may be imported, not a general exclusion."
+  uses: []
+  caveats: "The hypothesis is standing for the whole paper. Keller supplies it for each coordinate, but applicability still requires the exact minimal-compactification cases stated in the paper."
+
+- id: LANG91-T19-IV
+  paper: lang-1991-newton-polygons
+  cite: "Lang, JPAA 72 (1991), Theorem 1.9, restating Abhyankar's Tata notes p. 143"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "Equivalent: (i) JC2; (ii) a Jacobian pair's f has exactly one point at infinity; (iii) N(f) is the triangle with vertices (0,0),(m,0),(0,n); (iv) for every Jacobian pair, deg f divides deg g or deg g divides deg f."
+  our_notation: "Form (iv) is EXACTLY U5 note 02's statement (D). The equivalence (D) <=> JC2 is Abhyankar's, not ours; U5 proved the direction it needed and the divisibility equivalence itself is classical."
+  uses: [R16_U5_STRUCTURAL_REDUCTION]
+
+- id: LANG91-P43
+  paper: lang-1991-newton-polygons
+  cite: "Lang, JPAA 72 (1991), Proposition 4.3 and Remark 4.4, pp. 49-50"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "J(f,g) a nonzero constant; omega=(omega1,omega2) with omega1*omega2 < 0"
+  statement: "There are omega-homogeneous H,G and an integer d>0 with in_omega(f) = theta H^d and J(H,G) = theta' H^s, s in {0,1}. Remark 4.4 raises, and calls too optimistic, the possibility that H must reduce to a monomial x^u y^v."
+  our_notation: "The signed-weight perfect-power face is Lang's Proposition 4.3; our R17 shared signed face is the native adapter of it. Crucially, H being a MONOMIAL at signed weights is Lang's Remark 4.4 - an open question he himself doubted, NOT a theorem. Our RNS H = x^u y^v is the ORDINARY leading form, a different object; the signed-face H_E is only known to be a polynomial with northeast monomial x^u y^v."
+  uses: [R17_RNS_SHARED_SIGNED_FACE, RNS_RECTANGULAR_RESIDUAL]
+  caveats: "Do not let the two H's merge. Anyone asserting a monomial signed-face H is asserting Lang's Remark 4.4."
+
+- id: HEIT90-L12
+  paper: heitmann-1990
+  cite: "Heitmann, JPAA 64 (1990), Lemma 1.2, p. 37"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(u,z,w) a monomial valuation; F,G nonzero u-homogeneous with J(F,G)=0"
+  statement: "F^{u(G)} = a G^{u(F)} for a scalar a."
+  our_notation: "The foundational power relation behind every leading-form-is-H^r statement, including ours. Our shared signed face reproduces it at a signed weight."
+  uses: [R17_RNS_SHARED_SIGNED_FACE]
+
+- id: HEIT90-T112
+  paper: heitmann-1990
+  cite: "Heitmann, JPAA 64 (1990), Theorem 1.12, pp. 45-46"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "monomial valuation with u(x)<0 and u(y)<0; f,g in C[x,y] with J(f,g)=1 exactly"
+  statement: "The u-leading form F is one of: a*Alpha^m*Beta^n with Alpha,Beta linear and m!=n; a*x^M*(y+zeta x^{u(y)/u(x)})^n with integral exponent; or its mirror. In all cases m != n, and J(F,H)=1 forces H = x^{1-m} y^{1-n}/(m-n), with no solution when m=n."
+  our_notation: "This is U5's 'leading form has at most two distinct linear factors, with unequal multiplicities in the two-factor case' - a classical theorem of Heitmann, reproved in the repository. Cite Heitmann, claim only the native adapter."
+  uses: [R16_U5_STRUCTURAL_REDUCTION]
+  caveats: "Needs J = 1 exactly and both u(x),u(y) negative; check our normalization before reuse."
+
+- id: HEIT90-P113
+  paper: heitmann-1990
+  cite: "Heitmann, JPAA 64 (1990), Proposition 1.13, pp. 47-48"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(f,g) a MINIMAL counterexample to JC2; N(f) meets the axes at (D,0),(0,E) with D>E"
+  statement: "Up to affine change of variables N(f) lies in the quadrangle (0,0),(0,E),(D,E),(D-E,0), and every edge of N(f) to the right of the vertex (D,E) has slope at most 1."
+  our_notation: "A polygon shape constraint on the survivor. Read against the R17 residue method - which closes slope exactly one and is vacuous above it - this says the surviving edges are precisely the slope-below-one ones, i.e. the A<B case where the method's next target is the later coefficient [tau^{B-A}]X. The slope conventions must be matched before this is used."
+  uses: [R17_RESIDUE_METHOD_BOUNDARY]
+  caveats: "Conditional on the minimal-counterexample hypothesis. Slope convention not yet reconciled with the branch exponents (A,B)."
+
+- id: HEIT90-P114-POLY
+  paper: heitmann-1990
+  cite: "Heitmann, JPAA 64 (1990), Proposition 1.14, p. 48"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(f,g) a minimal counterexample as in Proposition 1.13"
+  statement: "N(g) is a positive-rational, never positive-integer, multiple of N(f); hence both are positive-integer multiples of one common smaller polygon P."
+  our_notation: "The polygon similarity we use as N(P)=rP_0, N(Q)=sP_0. Heitmann's P is a POLYGON; our g is an integer. The correspondence g = D+E was verified separately in R18; do not assume it from this statement."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+- id: GGV17-DEFB
+  paper: ggv-2017-shape
+  cite: "GGV 2017, Introduction, definition of B"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "B is infinity if JC2 holds, and otherwise the MINIMUM of gcd(deg P, deg Q) over ALL counterexamples. Every later B statement bounds that single global minimum."
+  our_notation: "B >= 16 therefore does give g >= 16 for every counterexample, since the minimum is bounded below. 'B = 16 or B > 20' does NOT exclude g in {17,...,20} for an individual pair."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: GGV17-C79
+  paper: ggv-2017-shape
+  cite: "GGV 2017, Corollary 7.9, p. 45"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(P,Q) a standard (m,n)-pair; (a,b) := (1/m) en_{1,0}(P)"
+  statement: "(a,b) lies in N x N and gcd(a,b) > 2. Separately, B != p and B != 2p for every prime p."
+  our_notation: "The gcd(a,b) > 2 half holds for EVERY standard pair, not only for the minimum. IF (a,b) is our corner (u,v) then gcd(u,v) >= 3 is a new per-survivor constraint, on top of u+v >= 16 and u != v. The identification (a,b) = (u,v) is NOT yet made."
+  uses: [R19_CORNER_GCD_CONSTRAINT]
+  caveats: "Two conclusions of different scope in one corollary; keep them apart. The identification of (a,b) with our (u,v) is the open step."
+
+- id: GGV17-T76
+  paper: ggv-2017-shape
+  cite: "GGV 2017, Theorem 7.6, pp. 42-43"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(P,Q) any (m,n)-pair; regular corners A_0..A_k with data d_j, (p_j,q_j), D_j = gcd(a_j,b_j,a_{j-1},b_{j-1})"
+  statement: "A cross-corner divisibility pattern along successive Newton-polygon corners: q_i never divides d_i; for i>j>0, q_j divides d_i while q_i never divides q_j; d_j divides D_j with Omega(D_j) >= Omega(d_j) >= j-1; strengthened when the first corner has type II."
+  our_notation: "A per-pair divisibility criterion on the corner sequence, the main input to the B statements. It applies to an arbitrary Jacobian pair, so it is usable on our survivor once our corner data are matched to their (a_j,b_j,d_j,q_j)."
+  uses: [R19_CORNER_GCD_CONSTRAINT]
+  caveats: "Regular corner, type II and starting triple are their technical terms; the matching to our edge data has not been done."
+
+- id: GGV17-C72
+  paper: ggv-2017-shape
+  cite: "GGV 2017, Corollary 7.2, p. 40, and its mirror Corollary 7.4, pp. 41-42"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "Under explicit corner hypotheses, for every direction in a stated range the leading form of P is an exact qm-th power of a homogeneous polynomial."
+  our_notation: "The perfect-power leading form over a RANGE of directions, not just one face - a stronger form of what our shared signed face gives at one weight. The exponent is qm, corner-dependent, and is not automatically our r."
+  uses: [R17_RNS_SHARED_SIGNED_FACE]
+  caveats: "Do not substitute qm for r without tracking the specific corner."
+
+- id: MOH83-DEG100
+  paper: moh-1983-configurations
+  cite: "Moh, Crelle 340 (1983), end of section 6 with Appendices I and II, pp. 201-207"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "A search over the characteristic/tree-data constraints leaves only four degree pairs below 100, and Appendix II verifies by direct computation that none satisfies the Jacobian condition; hence any counterexample has max(deg P, deg Q) > 100."
+  our_notation: "Superseded by GGHV 2022 (max >= 125 unless (72,108)), but this is the primary source of the classical bound, and its method is approximate roots."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+  caveats: "The reader's transcription of the four pairs gave (64,68), which has gcd 4 and is therefore inconsistent with gcd >= 16; the controller read Heitmann's Corollary 2.26 directly, where the pair is (64,48) with gcd 16. Treat (64,48) as correct and the reader's digit as an OCR slip. The computation is not reproducible from the paper."
+
+- id: MOH83-C61
+  paper: moh-1983-configurations
+  cite: "Moh, Crelle 340 (1983), Corollary 6.1, p. 199"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(f,g) a Jacobian pair monic in y with characteristic data M_s = n-2, d_s = 3 and delta_s = -1"
+  statement: "An explicit polynomial change of variables carries f, g and the approximate-root sequence to a new pair, monic in a new variable, with rescaled characteristic data, and the transformed Jacobian is again a nonzero constant."
+  our_notation: "A DESCENT in the literature: under stated characteristic data a Jacobian pair maps to a smaller Jacobian pair. The approximate-root ansatz is looking for exactly this kind of move, and this is the published precedent to compare against."
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+  caveats: "Hypotheses are specific characteristic data, not general. Propositions 5.4 and 6.1 themselves were too OCR-damaged for the reader to quote."
+
+- id: MOH83-APPROX
+  paper: moh-1983-configurations
+  cite: "Moh, Crelle 340 (1983), Propositions 2.1-2.2, pp. 152-153"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "The d_r-th approximate root of the defining equation of f over k[x][f,g] specializes correctly under x -> 0, and its y-degree behaviour is determined by comparing M_r with a fixed integer e."
+  our_notation: "The specialization compatibility our ansatz needs when it evaluates D = delta_r(P) on edges and fibres."
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+
+- id: AM73-APPROXROOT-DEF
+  paper: abhyankar-moh-1973-II
+  cite: "Abhyankar, Moh, J. reine angew. Math. 261 (1973), Proposition (6.2), pp. 44-45"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "S a ring, F(Y) monic of degree n, d | n, d a unit in S"
+  statement: "There is a UNIQUE monic G of degree n/d with deg(F - G^d) < n - n/d; and G has coefficients in any subring containing F's."
+  our_notation: "With deg_y P = r v and d = r: D = delta_r(P) is this G, and deg_y(P - D^r) < r v - v = v(r-1). The ansatz's first degree obligation is a DEFINITION, not a theorem."
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+
+- id: AM73-GADIC
+  paper: abhyankar-moh-1973-II
+  cite: "Abhyankar, Moh, J. reine angew. Math. 261 (1973), Lemma (5.7) p. 32, with Remark (5.12) p. 41 and Lemma (5.2) p. 30"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "For a tower G_1=Y, G_2, ..., G_e of monic polynomials of degrees n/d_j, every D in S[Y] has a UNIQUE expansion as a polynomial in the G_j with exponents confined to a mixed-radix digit range with radices d_i/d_{i+1}; coefficients stay in any subring containing the data."
+  our_notation: "Single generator D = delta_r(P): every Q has a unique G-adic expansion Q = sum_{i<=s} E_i(x,y) D^i with deg_y E_i < deg_y D = v. Comparing top y-degrees, deg_y Q = s v forces E_s to be a CONSTANT beta, so S = Q - beta D^s = sum_{i<s} E_i D^i with deg_y S <= s v - 1. The ansatz's second obligation is therefore not an abstract degree bound but the sharp finite question: does the Jacobian condition force E_{s-1} = 0?"
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+  caveats: "The exact edge convention of the digit range is the most OCR-damaged part of the scan and should be re-read if a boundary case becomes load-bearing."
+
+- id: AM73-VALBOUND
+  paper: abhyankar-moh-1973-II
+  cite: "Abhyankar, Moh, J. reine angew. Math. 261 (1973), Lemma (5.8), pp. 32-35"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "Under a valuation-compatibility hypothesis there is a monic H of degree n/d with both deg(F - H^d) < n - n/d and V[H(zeta)] = (d_e/d) V[G_e(zeta)]."
+  our_notation: "The bridge from a degree bound on R to an order-of-contact statement along a chosen branch - exactly what is needed to evaluate D on the escaping branches that the residue method and Chau's dicritical dictionary use."
+  uses: [R19_APPROXIMATE_ROOT_FRAME, R17_RESIDUE_METHOD_BOUNDARY]
+  caveats: "One hypothesis of the lemma is OCR-blank in the scan; treat the hypothesis as unverified until re-read."
+
+- id: AM73-CHARPAIRS
+  paper: abhyankar-moh-1973-II
+  cite: "Abhyankar, Moh, J. reine angew. Math. 261 (1973), Theorem (7.1), pp. 50-51, previewed in Part I section 1 p. 49"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "K algebraically closed, char K not dividing n, f monic irreducible of degree n in K((X))[Y] with characteristic exponents m_1<...<m_h and d_{j+1} = gcd(n, m_1, ..., m_j)"
+  statement: "For each r, g_r = delta_{d_r}(f) is irreducible, has exactly r-1 characteristic pairs, and these coincide with the first r-1 characteristic pairs of f."
+  our_notation: "The approximate roots of P are themselves IRREDUCIBLE and carry P's characteristic data up to their order. Irreducibility connects directly to Kaliman's reduction, where every fibre of P may be assumed prime."
+  uses: [R19_APPROXIMATE_ROOT_FRAME, R18_KALIMAN_IRREDUCIBLE_FIBRES]
+
+- id: ABH94-T36
+  paper: abhyankar-vdput-heinzer-sathaye-1994
+  cite: "Abhyankar, van der Put, Heinzer, Sathaye, Proc. Indian Acad. Sci. Math. Sci. 104 (1994), Theorem 3.6, p. 530"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "k algebraically closed of characteristic zero; df ^ dg = theta dx ^ dy with theta nonzero; deg f = n, deg g = m; n does not divide m AND m does not divide n"
+  statement: "gcd(n,m) cannot be 1, a prime, or 4."
+  our_notation: "A PER-PAIR constraint, not a statement about the minimum. Our survivor has deg P = r g, deg Q = s g with gcd(r,s)=1 and r,s>1, so neither degree divides the other and the hypothesis holds: g is composite. With g >= 16 this excludes 17, 19, 23, 29, 31, ... on top of GGV's g != 2p."
+  review: "R16-C0 checkpoint 14 checked arithmetic only. On 23 September an independent Astra Low source reader and fresh Luna reviewer both read printed pp. 523-524, 530 of the publisher scan and passed the exact d=8 G=17 application in research/autonomous-20260923/d8-g17-prime-gcd-source-low/. The whole published proof was not re-audited."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: ABH94-L35
+  paper: abhyankar-vdput-heinzer-sathaye-1994
+  cite: "Abhyankar et al. 1994, Lemma 3.5 and Remark (1), p. 529"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "C,D nonzero (a,b)-homogeneous with dC ^ dD = theta C dx ^ dy, and a>0, b>0"
+  statement: "C has at most two points at infinity: in suitable homogeneous coordinates C = const x1^i y1^j with i != j and D = const x1 y1. Remark (1): at weight (1,0) the conclusion fails, witnessed by C = x^2 y (y+1)^3, D = x y (y+1)."
+  our_notation: "The repository's standing weight-(1,0) hostile control is the authors' own counterexample to dropping b>0. Note its Jacobian is C, not a nonzero constant, so it is a stress test for weighted-form machinery and never a candidate counterexample."
+  uses: []
+
+- id: BCW82-PTSINF
+  paper: bass-connell-wright-1982
+  cite: "Bass, Connell, Wright, Bull. AMS 7 (1982), p. 294, reporting Abhyankar's Tata notes and Makar-Limanov"
+  read: primary-text
+  reader: parallel-reader
+  status: SECONDARY
+  statement: "For n=2, JC2 is equivalent to each curve {F_i=0} having only ONE point at infinity in P^2; and the curves always have AT MOST TWO points at infinity."
+  our_notation: "A counterexample therefore has a component curve with EXACTLY two points at infinity. The RNS survivor's ordinary leading form is the monomial H^r = x^{ru} y^{rv}, so {P=0} meets infinity exactly at [1:0] and [0:1] - precisely two, with no slack. This is the same two-direction picture that Chau 1999 Theorem A then requires to carry Q-poles in BOTH directions."
+  uses: [R19_FIBRE_AT_INFINITY]
+  caveats: "Reported by BCW from Abhyankar and Makar-Limanov; the primary sources have not been read here."
+
+- id: BCW82-T21
+  paper: bass-connell-wright-1982
+  cite: "Bass, Connell, Wright, Bull. AMS 7 (1982), Theorem 2.1, pp. 294-295"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "For F with invertible Jacobian over a characteristic-zero field, invertibility, birationality, injectivity, unramified integral closure, module finiteness, properness, projectivity and the Galois condition are all equivalent."
+  our_notation: "mu = 1 is equivalent to invertibility, so a genuine plane counterexample has mu >= 2. This is the classical source for the consumer our graph calls DEGREE_ONE_FOUR_IDENTITIES."
+  uses: [DEGREE_ONE_FOUR_IDENTITIES]
+
+- id: FRIED01-MOD
+  paper: friedland-2001
+  cite: "Friedland, Ann. Polon. Math. 76 (2001), Introduction, (0.1) and (0.4), pp. 101-103, attributing the equivalences to Stein, Kaliman-Sathaye and Kaliman"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "With L(u) = -f_y u_x + f_x u_y and M = C[C^2]/L(C[C^2]) as a C[f]-module: F is a diffeomorphism iff M is trivial, and JC2 is equivalent to M being a finitely generated C[f]-module for every Jacobian pair."
+  our_notation: "A fourth terminal reformulation, alongside A_f empty, no positive-slope edge, degree divisibility and one point at infinity. A counterexample gives a non-finitely-generated M."
+  uses: [ORIGINAL_DEGREE_ONE]
+  caveats: "Equivalences are attributed by Friedland, not verified against the original sources here."
+
+- id: DO98-T1
+  paper: domrina-orevkov-1998
+  cite: "Domrina, Orevkov, Mat. Zametki 64:6 (1998) 847-862, Theorem 1, p. 848 (Russian original, read on Math-Net.Ru)"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "There is no four-sheeted locally invertible polynomial map of C^2 having exactly ONE dicritical component."
+  our_notation: "Excludes mu = 4 only under the single-dicritical-component restriction. The general mu = 4 exclusion is deferred by the authors to a companion paper we do not have."
+  uses: [ORIGINAL_DEGREE_ONE]
+  caveats: "The local file literature/domrina-orevkov-1998.pdf is DEFECTIVE - it holds only the paper's one-page bibliography. The statement was read from the genuine article on Math-Net.Ru. Replace the local file."
+
+- id: GGV16-LOWERSIDE
+  paper: ggv-2016-standard-pairs
+  cite: "Guccione, Guccione, Valqui, arXiv:1605.09430v2, abstract and introduction"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "JC2 false and (P,Q) a standard minimal pair"
+  statement: "The Newton polygon H(P) satisfies several previously unknown restrictions, which discard some of the corners of Heitmann's Remark 7.9 and some of the infinite families of his Theorem 2.25. The paper also confirms the four small-degree pairs (64,48), (50,75), (56,84), (66,99)."
+  our_notation: "Directly narrows the corner target list we imported from Heitmann, whose Theorem 2.25 is unproved in its own source. It concerns the LOWER SIDE of the polygon, the region adjacent to our slope analysis, so it is the likeliest published collision with the slope-one closure and must be read in full before any novelty claim."
+  uses: [R18_CORNER_IDENTIFICATION, R17_SLOPE_ONE_SECTOR_CLOSED]
+  caveats: "Only the abstract and the opening of the introduction were read. The restrictions themselves are not yet extracted."
+
+- id: ML21-POLYTOPE
+  paper: makar-limanov-2021-polytope
+  cite: "Makar-Limanov, On the Newton polytope of a Jacobian pair, arXiv:2106.06869v1, abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "The Newton polytope attached to a minimal counterexample is introduced and described, giving a sharper estimate for the geometric degree of a Jacobian pair and a new proof of Abhyankar's two-characteristic-pair case."
+  our_notation: "A 2021 treatment of exactly our object. The geometric degree is Chau's deg_geo = mu, which enters our Euler arithmetic chi_P = mu + r t, so a sharper estimate feeds R19_EULER_ARITHMETIC directly."
+  uses: [R19_EULER_ARITHMETIC, R18_CORNER_IDENTIFICATION]
+  caveats: "Abstract only. Attribution corrected: this is Makar-Limanov, not GGV as the audit reported."
+
+# --- merged from research/r21-ggv-lowerside/, 18 September 2026 ---
+
+- id: GGV16-C16-SLOPE1
+  paper: ggv-2016-standard-pairs
+  cite: "Guccione, Guccione, Valqui, arXiv:1605.09430v2, Corollary 1.6, p.5 (building on Theorem 1.5, Lemma 1.1, Proposition 1.4, pp.3-5)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "P,Q in L=K[x,y], K a characteristic-zero field, [P,Q]=mu in K^x. No minimality or standard-pair hypothesis."
+  statement: "There is no edge of the Newton polygon of P with slope 1. Proved via an exact-differential / formal-residue argument in the Laurent-Puiseux ring (Lemma 1.1: an exact form g dx+f dy on K((x^{-1/l}))[y] with g in Im(Dx) admits a Laurent primitive; Theorem 1.5 evaluates the resulting exactness along a Puiseux root branch eta of P). GGV attribute the bare statement (without this proof) to Cassou-Nogues [ref 4, 2011], reproved via a method of Makar-Limanov [ref 14, 2014]."
+  our_notation: "For a polynomial Keller pair P,Q with kappa=[P,Q]!=0, no edge of H(P) has slope exactly 1. Under standard Newton-Puiseux-at-infinity duality (an edge of direction (B,A) <-> branches x=tau^A X(tau), y=tau^{-B}), this is the same conclusion as checkpoint-13's Part 1 slope-one closure (research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md), obtained there via dR=Q dP+kappa x dy exact => Res_gamma(x dy)=0 on any branch of {P=c}, contradicting the direct A=B computation Res(x dy)=-B X(0)!=0. See research/r21-ggv-lowerside/01-collision-verdict.md for the full argument-by-argument correspondence. VERDICT: COLLIDES - checkpoint-13's headline slope-one result is prior art, traceable at least to GGV 2016 and, per GGV's own citation, to Cassou-Nogues 2011 / Makar-Limanov 2014."
+  caveats: "The edge<->branch duality used to connect GGV's polygon-edge language to our (A,B)-branch language is standard and used implicitly by GGV themselves (their Proposition 1.4 constructs exactly such a branch from an edge direction), but was not independently re-derived symbol-by-symbol here. Cassou-Nogues 2011 and Makar-Limanov 2014 are NOT in literature/ and were not read directly; the priority claim rests on GGV's citation of them, not on independent verification. Does not touch checkpoint-13 Part 2 (automorphism invariance of the branch residue) or Part 3 (the A<B / A>B case split and equation (3), [tau^(B-A)]X target) - those are not found in GGV 2016."
+  uses: [R17_SLOPE_ONE_SECTOR_CLOSED, R18_CORNER_IDENTIFICATION]
+
+- id: GGV16-CORNERS-DISCARDED
+  paper: ggv-2016-standard-pairs
+  cite: "Guccione, Guccione, Valqui, arXiv:1605.09430v2, Remark 3.31 (p.16) and the closing paragraph before Outlook (p.17)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "JC2 false, (P,Q) a standard minimal (m,n)-pair; A_0, A'_0, B_0, B_1 as in the paper's introduction and in [7, Remark 7.9]/[10, Theorem 2.24-2.25]."
+  statement: "Proposition 3.29 (no possible A'_0 of the form wp(n'+1,n')) directly excludes A'_0 in {(2,1),(3,2),(6,3),(8,4)}. Consequently the corners A_0=(10,25) [-> A'_0=(2,1)], A_0=(14,35) [-> A'_0 in {(6,3),(3,2)}], and A_0=(8,32) [-> A'_0=(8,4)] are discarded from Heitmann's Theorem 2.24 corner list. The two infinite families (5k+3,3k+2) and (4k+3,k+1) of Heitmann's Theorem 2.25 (both from A_0=(7,21) -> A'_0=(2,1)) are discarded - the first infinite family ever discarded from Heitmann's list. Three further corners from GGV's own [7, Remark 7.9] extension of Heitmann's list (not found by Heitmann himself) are also discarded: B_0=(6,15) with B_1=(6,18+6k), 18+6k not a multiple of 30 [-> A'_0=(6,3)]; B_0=(8,28),B_1=(8,40) [-> A'_0=(8,4)]; B_0=(9,21),B_1=(9,27) [-> A'_0=(9,6)]."
+  our_notation: "Directly narrows the corner target list imported from Heitmann (HEIT90-T225, whose Theorem 2.25 is UNPROVED-IN-SOURCE). Before applying: the (a,b)/(A_0,A'_0,B_0,B_1) coordinates here are GGV's own frame (endpoints of the diagonal-crossing edge of H(P), normalized by 1/m=deg(P)/gcd(deg P,deg Q)), NOT yet mapped to this repository's (u,v) RNS corner labels (u+v=g). Full corner-list details in research/r21-ggv-lowerside/00-restrictions.md."
+  caveats: "The numeric identity of e.g. GGV's '(10,25)' with any repository corner of the same digits must NOT be assumed without doing the coordinate translation (GGV [7, Section 1] conventions) first - same caveat pattern as HEIT90-P113 for slope conventions. Definition 3.17 ('possible last lower corner') and Propositions 3.12/3.26 (the quadratic bound b'<=(a'-b'-1)^2) were read but only the results used in the discard ledger are restated in full here; the full admissible-chain machinery (Section 3.1) was read for verification but not extracted statement-by-statement."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+- id: GGV16-PROP28-NONOBSTRUCTION
+  paper: ggv-2016-standard-pairs
+  cite: "Guccione, Guccione, Valqui, arXiv:1605.09430v2, Proposition 2.8, p.7"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "(a0,b0) in N0 x N0 with (a0,b0)=(k,0)+j(2,1), k>0, j>0 (i.e. any point on or below the line 2y=x, in the relevant lower-right region)."
+  statement: "R := x^k(1+x^2y)^j and G := -(1/(j+k)) x^{k-1}(1+x^2y)^{j+1} are explicit (1,-2)-homogeneous polynomials with st_{1,-2}(R)=(k,0), en_{1,-2}(R)=(a0,b0), [G,R]=R^2, and R is not a monomial. Consequently no point below the line 2y=x can be discarded as a possible A'_0 by this paper's method (Proposition 2.8's positive existence witness)."
+  our_notation: "A non-restriction / boundary marker for GGV's method: below 2y=x, GGV's own technique produces no obstruction. Relevant if the repository's monomial-short-edge / first-mixed-face corner (research/r17-rns-terminal-solver-20260917/11-two-edge-coupling.md, research/r20-dicritical/01-degrees-and-comparison.md) falls in this region - GGV would supply no help there, and this explicit R,G pair is a ready-made test family."
+  caveats: "This is a marker of where GGV's own necessary conditions have no force, not a claim about JC2 or about our RNS survivor set directly."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+
+- id: GP02-T4
+  paper: gwozdziewicz-ploski-2002-infinity
+  cite: "Gwozdziewicz and Ploski, Rocky Mountain J. Math. 32 (2002) 139-148, Theorem 4"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f in C[X,Y], deg_Y f = deg f = d"
+  statement: "Writing Delta_f = disc_Y f(X,Y), f is a coordinate polynomial if and only if f is a Jacobian polynomial and deg Delta_f = d-1."
+  our_notation: "For a component P in the frame deg_y P=deg P=d, plane JC is equivalent to proving discriminant degree d-1 for every Jacobian P."
+  uses: [R30_POLAR_PRIOR_ART_AUDIT]
+  caveats: "Prior-art comparison only. R30 does not derive its shared-band/Hermite compatibility from this theorem; the coordinate frame must be transported explicitly."
+
+# --- P2 critical-values-at-infinity candidates, 19 September 2026 ---
+# Resolved and read per docs/literature.md "Critical values at infinity and
+# Newton data" section. Only the two items actually read to theorem-statement
+# depth are entered; the rest of that section's candidates are bibliographic
+# records only or secondary-review depth and are NOT entered here.
+
+- id: PAR95-T14
+  paper: parusinski-1995-bifurcation-isolated-infinity
+  cite: "Parusinski, Compositio Math. 97 (1995) 369-384, Theorem 1.4 (read via Numdam, http://www.numdam.org/item/CM_1995__97_3_369_0/)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f: C^n -> C a polynomial function with isolated singularities at infinity, A={a_1,...,a_p} (Definition 1.1: the singular locus of the family of projective closures of the fibres of f is a finite set); t_0 a regular value of f."
+  statement: "TFAE: (i) f is C^infty trivial over a neighbourhood of t_0, i.e. t_0 not in B_f; (ii) grad f(x) satisfies condition (1.1), a stated lower bound relative to the distance ||x|| as x->infinity with f(x)->t_0; (iii) the families of isolated singularities (X_t, a_i x t) are mu-constant for t near t_0; (iv) the Euler characteristic chi(X_t) of the fibres is constant for t near t_0. Moreover, if t_0 IS a bifurcation point, a generic fibre X_t is obtained from X_{t_0}, up to homotopy, by attaching a finite number of n-handles."
+  our_notation: "mu here is the sum of local Milnor numbers of the isolated fibre singularities at infinity, not this repository's native residual scalar and not an arithmetic-genus or local-delta count; the closing handle-attachment clause is a vanishing-cycle statement, a fourth distinct quantity. chi(X_t) is the ordinary affine Euler characteristic of the fibre."
+  applicability: unverified for RNS family
+  caveats: "Definition 1.1's isolated-singularities-at-infinity hypothesis is not established for any RNS corner; a repeated-root leading form H=x^u y^v is exactly the kind of degeneracy that can violate it. No repository consumer node exists yet: this is a candidate interface only, entered for future P3/P4 use once (a) isolatedness is checked at the relevant corner and (b) a source-to-instance bridge from RNS fibre data to this theorem's f is constructed."
+
+- id: HALE84-FIB
+  paper: ha-le-1984-topologie-polynomes
+  cite: "Ha Huy Vui, Le Dung Trang, Acta Math. Vietnam. 9 (1984) 21-32 (no DOI recorded); statement as reported in Parusinski, Compositio Math. 97 (1995) 369-384, p.370 (\"the Ha-Le Theorem\"), and independently in zbMATH review Zbl 0597.32005 (S. Tajima)"
+  read: secondary
+  status: SECONDARY
+  hypotheses: "f: C^{n+1} -> C a polynomial map; z_0 in C."
+  statement: "f: C^{n+1} \\ f^{-1}(z_0) -> C \\ {z_0} is a locally trivial C^infty fibration in a neighbourhood of z_0 if and only if (1) z_0 is not a critical value of f, and (2) the Euler-Poincare characteristic of the fibre f^{-1}(z_0) equals that of a nearby generic fibre f^{-1}(z)."
+  our_notation: "The Euler characteristic here is the same chi(X_t) as in PAR95-T14; this entry is the un-generalized (no isolated-singularities-at-infinity hypothesis needed) ancestor of PAR95-T14's (i)<=>(iv) equivalence for n=1."
+  applicability: unverified for RNS family
+  caveats: "Not read in the 1984 primary text; both citing sources agree exactly, but neither is the paper itself, so this remains SECONDARY. No repository consumer node exists yet."
+
+- id: AUDIT-BKK-DIM
+  paper: belov-kanel-kontsevich-2007
+  cite: "BKK, arXiv math/0512171, introduction, printed pp.1–2"
+  url: https://arxiv.org/pdf/math/0512171
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Characteristic zero; n counts Weyl algebra pairs / polynomial variables as specified in
+    the paper.
+  statement: DC_n implies JC_n and JC_(2n) implies DC_n; the conjectures are stably equivalent.
+  caveats: Not fixed-n equivalence or strict separation. Statement/dimension read, not an independent
+    reconstruction of the full proof.
+  uses: []
+- id: AUDIT-NN98-T2
+  paper: neumann-norbury-1998
+  cite: Nontrivial rational polynomials in two variables have reducible fibres, Theorem 2
+  url: https://arxiv.org/pdf/math/9805093
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: A rational polynomial in two complex variables with every fibre irreducible.
+  statement: The polynomial is a coordinate.
+  caveats: Rational generic fibre alone is insufficient; a Kaliman target change must be transported explicitly.
+  uses: []
+- id: AUDIT-OREV87-T11
+  paper: orevkov-1987
+  cite: On three-sheeted polynomial mappings of C2, Theorem 1.1, printed p.587
+  url: https://www.mathnet.ru/eng/im1571
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: A polynomial map of C2 of geometric degree 2 or 3.
+  statement: A nonsingular such map is bijective; in particular a noninvertible Keller plane map does
+    not have geometric degree 2 or 3.
+  caveats: Geometric degree is not polynomial total degree; read the original formulation before reuse.
+  uses:
+  - AUDIT_20260920_MONODROMY_UNCOVERED_SOURCE
+- id: AUDIT-OREV87-L42
+  paper: orevkov-1987
+  cite: Same paper, Lemma 4.2 and Corollary 4.3, printed p.593
+  url: https://www.mathnet.ru/eng/im1571
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "The finite-fibre, nonzero constant-Jacobian map and regular extension/contraction constructed in Sections 2–4."
+  statement: N-1 equals the sum over nonconstant finite boundary components of their generic local degrees
+    plus the finite-point excess local degrees; hence the sum of generic local degrees is at most N-1.
+  caveats: 'This identity precedes the degree-three case analysis. Local degree is not automatically e*f:
+    prove the source-compactification to normalization dictionary including tangential ramification. Only
+    the stated portions were read.'
+  uses:
+  - AUDIT_20260920_MONODROMY_UNCOVERED_SOURCE
+- id: AUDIT-DOM00-T1
+  paper: domrina-2000
+  cite: Four-sheeted polynomial mappings of C2. II. The general case, opening theorem
+  url: https://www.mathnet.ru/eng/im273
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Polynomial map of the complex plane of geometric degree 4.
+  statement: Such a map has a critical point; hence no Keller counterexample has geometric degree 4.
+  caveats: Primary theorem page read; the complete 33-page proof was not independently audited here.
+  uses: []
+- id: AUDIT-CHAU99-VIT-T11
+  paper: chau-1999-vitushkin
+  cite: "A remark on Vitushkin’s covering, Acta Math. Vietnam. 24 (1999), 109–115, Theorem 1.1"
+  url: https://math.ac.vn/uploads/files/9901109.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Polynomial Keller map C2->C2; a curve Gamma homeomorphic to C; the map over C2 minus Gamma
+    is an unbranched covering.
+  statement: The map is bijective.
+  caveats: The entire nonproper locus being a cusp meets this condition. Not a statement about arbitrary
+    finite permutation representations, all irreducible polynomial curves, or multiple-component loci.
+  uses:
+  - AUDIT_20260920_MONODROMY_UNCOVERED_SOURCE
+- id: AUDIT-KALLSTROM-LIFT
+  paper: kallstrom-liftable-derivations
+  cite: "arXiv math/0604559v3, Theorem 2.2.1 (L2–L3)"
+  url: https://arxiv.org/pdf/math/0604559
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Normal/Krull finite tame generically separably algebraic setting with the residue-field
+    hypotheses in Theorem 2.2.1.
+  statement: "Under the theorem’s hypotheses, target derivations tangent to the reduced discriminant lift to the normal source, with the stated equality in the algebraic-residue case."
+  caveats: 'The complete missing locus can strictly exceed the discriminant: missing e=1 components need
+    additional ideal-tangency arguments. The repository LS adapter remains separately reviewable.'
+  uses: []
+- id: AUDIT-MIY-PSEUDO-GALOIS
+  paper: miyanishi-2015-lectures
+  cite: arXiv 1504.07179v1, Section 2.5, Lemma 2.5.1 and immediately following Galois paragraph
+  url: https://arxiv.org/html/1504.07179v1
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Affine pseudo-covering as defined there; for the Galois assertion its function-field extension
+    is Galois.
+  statement: The Galois normalization over the target is finite etale. Lemma 2.5.1 supplies pseudo-covering
+    under its target Picard and source-unit assumptions.
+  caveats: Application to D0 uses the separately reviewed decoder, units and pseudo-covering interface.
+    Do not confuse L/K with K/E or import a different pseudo-plane parametrization.
+  uses: []
+
+- id: BG22-CLASSICAL-RANK3-FPR
+  paper: burness-guralnick-2022
+  cite: "Adv. Math. 411 (2022), 108778, Theorem 4.5 and Lemma 4.11; DOI 10.1016/j.aim.2022.108778"
+  url: https://seis.bristol.ac.uk/~tb13602/docs/BG_fpr_final.pdf
+  read: primary-statements-and-lemma-proof
+  status: QUOTED-CHECKED
+  statement: The rank-three prime-order fixed-point bounds used in C/40 hold for primitive non-subspace actions.
+  caveats: C/40 separately treats subspace actions and small-field strictness. Its applicability awaits independent review.
+  uses:
+  - C_20260921_FULL_CLASSICAL_ALL_ACTIONS
+
+- id: ATLAS-RANK3-SMALL-FPR
+  paper: atlas-character-table-library
+  cite: "ATLAS-origin GAP Character Table Library records U3(7), L3(9), U3(3), L3(3)"
+  url: https://www.math.rwth-aachen.de/~Thomas.Breuer/ctbllib/ctbltoc/data/L3(9).html
+  read: complete-maximal-lists-and-class-data
+  status: QUOTED-CHECKED
+  statement: The two complete maximal-subgroup lists and four involution counts used in C/40.
+  caveats: Local GAP replay checks numerical class data, not a new proof of maximal-subgroup classification.
+  uses:
+  - C_20260921_FULL_CLASSICAL_ALL_ACTIONS
+
+- id: CLT26-BURAU-FINITE-IMAGE
+  paper: chen-lubotzky-tiep-2026
+  cite: "Comment. Math. Helv. 101 (2026), 305-344, Definition 2.7, Lemma 4.1, Theorem 4.3, Proposition 4.4; DOI 10.4171/CMH/600"
+  url: https://ems.press/content/serial-article-files/52481
+  read: primary-statements-and-generator-matrices
+  status: QUOTED-CHECKED
+  statement: Finite Burau specializations supply the full classical images used in C/39.
+  caveats: Existential parameters; no all-parameter claim. C/39's source applicability awaits independent review.
+  uses:
+  - C_20260921_BURAU_FINITE_IMAGE_CONSUMER
+
+- id: NORI83-P327
+  paper: nori-1983-zariski
+  cite: "Zariski's conjecture and related problems, Ann. Sci. ENS (4) 16 (1983), 305-344, Proposition 3.27, p. 331"
+  url: https://www.numdam.org/article/ASENS_1983_4_16_2_305_0.pdf
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: Smooth projective surface X; nodal curve D transverse to a second curve E;
+    every irreducible component C of D has C^2 greater than twice its number of nodes.
+  statement: The kernel of pi_1(X minus (D union E)) to pi_1(X minus E) is abelian,
+    and its centralizer has finite index.
+  caveats: The application requires the actual intersection numbers after resolving infinity.
+    Coprime parametrization degrees and nodality give an explicit adapter; additional
+    components or Puiseux pairs change that calculation. No universal JC2 conclusion.
+  uses:
+  - C_20260920_NORI_COPRIME_NODAL_EXCLUSION
+
+- id: CGL05-PLANE-CURVE-EQUISINGULARITY
+  paper: campillo-greuel-lossen-2005
+  cite: "Equisingular Calculations for Plane Curve Singularities, arXiv:math/0511407v2, Section 1, pp. 1-2, conditions (1)-(5)"
+  url: https://arxiv.org/pdf/math/0511407v2
+  read: primary-statement
+  status: QUOTED-CHECKED
+  hypotheses: A flat family of reduced complex plane curve germs with section.
+  statement: Equisingularity, constant embedded topological type, constant branch Puiseux pairs and pairwise intersection multiplicities, constant delta plus branch count, and constant Milnor number are equivalent.
+  caveats: Applying this local theorem to a global projective family, the infinity line, and a complete normal-tube connector diagram requires a separate adapter.
+  uses:
+  - C_20260921_SIX_SHEET_MARKED_CONTINUATION
+
+- id: MATHER70-FIRST-ISOTOPY
+  paper: mather-1970-topological-stability
+  cite: "Notes on Topological Stability, July 1970, Propositions 7.1 and 11.1, printed pp. 14 and 26"
+  url: https://webhomes.maths.ed.ac.uk/~v1ranick/surgery/mather.pdf
+  read: primary-statement-and-proof-interface
+  status: QUOTED-CHECKED
+  hypotheses: A closed Whitney pre-stratified set whose proper map restricts to a submersion on every stratum; Proposition 7.1 assumes the ambient map is a submersion for compatible control data.
+  statement: The proper stratified submersion is locally trivial; compatible control data exist under the stated submersion hypothesis.
+  caveats: The author packet must construct the required compatible stratification and verify properness and all stratumwise submersion conditions; local triviality alone does not certify the source tube diagram.
+  uses:
+  - C_20260921_SIX_SHEET_MARKED_CONTINUATION
+
+- id: HN23-FLAG-WHITNEY
+  paper: helmer-nanda-2023
+  cite: "Conormal Spaces and Whitney Stratifications, Found. Comput. Math. 23 (2023), 1745-1780, Theorem 6.2"
+  doi: 10.1007/s10208-022-09574-8
+  url: https://link.springer.com/article/10.1007/s10208-022-09574-8
+  read: primary-statement
+  status: QUOTED-CHECKED
+  hypotheses: A pure-dimensional complex projective variety X and a flag on X.
+  statement: The WhitStratFlag algorithm terminates and outputs a flag-subordinate Whitney stratification of X.
+  caveats: This gives existence through the stated algorithm for a projective variety and flag; the family projection must still be made stratumwise submersive away from an explicitly controlled parameter set.
+  uses:
+  - C_20260921_SIX_SHEET_MARKED_CONTINUATION
+
+- id: MOSKOWICZ18-T27-PARTIAL-DEGREE
+  paper: moskowicz-2018-variation-on-magnus
+  cite: "A variation on Magnus' theorem and its generalizations, arXiv:1810.08202v2, Theorem 2.7, pp. 5-6"
+  url: https://arxiv.org/pdf/1810.08202v2
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "A field k of characteristic zero; a k-algebra endomorphism f=(p,q) of k[x,y] with Jac(p,q) in k*; p has y-degree n and leading coefficient a_n in k[x], q has y-degree r and leading coefficient c_r in k[x]; A=gcd(n,deg_x(a_n)) and C=gcd(r,deg_x(c_r)); at least one of A,C belongs to {1,4} union the prime numbers."
+  statement: "Then f is an automorphism of k[x,y]. In particular, if either component has exact y-degree 2, 3, or 4, its corresponding invariant A or C divides that degree and lies in {1,4} union primes, so the theorem applies independently of the other component and of the leading-coefficient degree."
+  caveats: "This is a prior result, not a new JC2 proof. It screens only exact partial degrees in the named coordinates; do not confuse partial degree with total degree or transfer it through a rational chart map."
+
+- id: MOSKOWICZ18-T11-TOTAL-DEGREE
+  paper: moskowicz-2018-variation-on-magnus
+  cite: "A variation on Magnus' theorem and its generalizations, arXiv:1810.08202v2, Theorem 1.1, p. 1"
+  url: https://arxiv.org/pdf/1810.08202v2
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "A field k of characteristic zero; a k-algebra endomorphism f=(p,q) of k[x,y] with Jac(p,q) in k*."
+  statement: "If gcd(deg(p),deg(q)) belongs to {1,8} union the prime numbers union twice the prime numbers, then f is an automorphism of k[x,y]."
+  caveats: "This is a total-degree criterion for the named polynomial coordinates. To apply after a source shear, verify the resulting total degrees exactly; the theorem is not a bound on partial degrees."
+
+- id: MOSKOWICZ18-T26-MATCHED-PARTIAL-DEGREES
+  paper: moskowicz-2018-variation-on-magnus
+  cite: "A variation on Magnus' theorem and its generalizations, arXiv:1810.08202v2, Theorem 2.6, p. 5"
+  url: https://arxiv.org/pdf/1810.08202v2
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: "A field k of characteristic zero; a k-algebra endomorphism f=(p,q) with Jac(p,q) in k*; n=deg_y(p), r=deg_y(q), u=deg_x(lc_y(p)), v=deg_x(lc_y(q)), A=gcd(n,u), C=gcd(r,v), uv!=0; writing n=A*n_tilde, u=A*u_tilde, r=C*r_tilde, v=C*v_tilde, assume u_tilde=v_tilde and n_tilde=r_tilde."
+  statement: "If at least one of A,C belongs to {1,4} union the prime numbers, or gcd(A,C) belongs to {1,2}, then f is an automorphism of k[x,y]."
+  caveats: "The normalized matching and uv!=0 hypotheses are essential to this stated result. Apply it to the actual polynomial pair in one fixed source coordinate frame; chart or normalization degrees alone do not establish these hypotheses."

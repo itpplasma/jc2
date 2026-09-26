@@ -1,0 +1,19 @@
+{
+  "review": "review.md",
+  "review_sha256": "c0c742a1dca926d69723e82ca2af74620a8a864a16b6caaffafe2a51d89dcbce",
+  "candidate": "../result.md",
+  "candidate_sha256": "e50fe7d04e16e496bcb479a75452a83c309d8349d29f91f731ead04e0bc2adef",
+  "candidate_hash_matches_child_freeze": true,
+  "frozen_base": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+  "live_main": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+  "live_main_equals_origin_main": true,
+  "commits_after_frozen_base": 3,
+  "frozen_base_is_ancestor_of_live_main": true,
+  "frozen_inputs_now_drifted": [
+    "docs/proof-graph.yaml",
+    "docs/literature.md",
+    "docs/literature-statements.yaml"
+  ],
+  "literature_recheck": "Lamy, A geometric proof of Jung's Theorem, author's English translation, Theorem 2 p.1 and section 4.2 pp.15-16, freshly reopened from the primary source during this review",
+  "scope": "Independent mathematics review only; no author or authority edits"
+}

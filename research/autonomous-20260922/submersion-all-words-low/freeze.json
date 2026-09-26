@@ -1,0 +1,8 @@
+{
+  "base": "bd4c254e5d3f308c486f79cba26493db8985df54",
+  "proof": "research/autonomous-20260922/submersion-all-words-low/checkpoint.md",
+  "proof_sha256": "10e257df9e1e9c9280e8f355dfb4fa8300ad131bf19e9b82ea9bcd833173ca4b",
+  "patch_sha256": "8b090ee3c516565ef93cd4f572a796c6f643c9459fb1e2bcd5b7ed886d5547df",
+  "patch_command": "git diff --no-index --binary -- /dev/null research/autonomous-20260922/submersion-all-words-low/checkpoint.md",
+  "expected_patch_exit": 1
+}

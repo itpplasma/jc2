@@ -1,0 +1,32 @@
+{
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "package": "ROW8C_GEOMETRY/m7-global-incidence",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "disposition": "NARROWED",
+  "result_path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/result.md",
+  "result_sha256": "5e084978554cf5c8f5224bf266df8248b68eaadec4ec52965aa7be8f66dfdf82",
+  "source_packet_path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-packet.md",
+  "source_packet_sha256": "edc45ca9a4c84125b66ed4ae4e7f9ede67c1ecd54840f63e09b85e45990847b1",
+  "inputs": {
+    "docs/queue/row8c-geometry.yaml": "c884af58cf39c7d1e5769e95d4dc3647adc6e73808443df70c12a6d5599f1b1f",
+    "docs/proof-graph.yaml": "5e87f81174ccda8a8f49550e166cdc0dd7b095a9de126b711a3678ecf5c672f5",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/source-packet.md": "cf4f6e0104ea4e7b03a7bf4ccb4777fa58c602f5f8cbd9834d7073b96f6ca30d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md": "c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md": "5d648242ed8a42b962a16d17c450d4aa92dc6752b687106a263dfa4a0ee08032",
+    "research/coord-20260924/queue/contact/m7-full-residual-bound/result.md": "5241801143dbcb5e8eb4e9851b3a35f353a006c1a4e12a43f63866683d9c83c4",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "2186f2bcf947b063a784de45258faa5988f8d8e5306dad85ccda5abc3fae9f4e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/freeze.json": "2c6958732d9b94b0c42590d3998162775b56c76d3e1de4390715f27a1f28b262"
+  },
+  "review_status": "author result; source nodes reused only at their recorded scoped review status",
+  "limitations": [
+    "No actual-source branch adapter is established from every B-line point to completed affine-fibre components.",
+    "Individual off-line cubic zeros and the complete T_iB residual remain unbounded by the reviewed identities.",
+    "Target-curve and smooth-fibre controls are not actual Keller sources."
+  ]
+}

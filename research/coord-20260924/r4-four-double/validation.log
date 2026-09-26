@@ -1,0 +1,6 @@
+Development: one exit-1 structural-expression assertion corrected to an expanded polynomial identity; no source equation changed.
+Final command: timeout 120 python3 research/coord-20260924/r4-four-double/check.py
+Final exit code: 0
+PASS: complete positive-pole census, 14 labelled survivors, 8 symmetry classes.
+PASS: 6 infinity-order contradictions; row A exact intersections; row F incompatible coefficients.
+PASS: independent local intersection, excess and parametrization controls.

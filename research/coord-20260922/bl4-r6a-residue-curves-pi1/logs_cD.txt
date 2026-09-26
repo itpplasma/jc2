@@ -1,0 +1,5 @@
+[cD_32s2m_small] F built in 0.0s, deg_y=4, deg_x=6
+[cD_32s2m_small] default(y-proj): 6.4s, ngens=1, nrels=0, abinv=[0]
+[cD_32s2m_small] default(y-proj): rels=[]
+[cD_32s2m_small] shear X->X-1/3*Y: 7.6s, ngens=1, nrels=0, abinv=[0]
+[cD_32s2m_small] shear X->X-1/3*Y: rels=[]

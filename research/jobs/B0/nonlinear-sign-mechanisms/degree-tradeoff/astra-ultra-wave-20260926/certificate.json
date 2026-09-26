@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "field": "QQ",
+  "variable_orders": [
+    "s,t",
+    "x,y"
+  ],
+  "cusp": {
+    "normal_index_e": 3,
+    "residue_degree_f": 2,
+    "local_residue_index_b": 2,
+    "conductor": 2,
+    "residual_equation_order_a": 3,
+    "adjacent_weight_w": 0,
+    "source_J": "3/4",
+    "P_polynomial": true,
+    "Q_polynomial": false
+  },
+  "mutant_J": "-s*(s+t**3)",
+  "smooth_controls": [
+    {
+      "normal_index_e": 1,
+      "residue_degree_f": 2,
+      "adjacent_discrepancy": 1,
+      "source_J": 2
+    },
+    {
+      "normal_index_e": 1,
+      "residue_degree_f": 3,
+      "adjacent_discrepancy": 2,
+      "source_J": 3
+    },
+    {
+      "normal_index_e": 1,
+      "residue_degree_f": 7,
+      "adjacent_discrepancy": 6,
+      "source_J": 7
+    }
+  ],
+  "nonclaim": "No polynomial Keller pair, degree ceiling, or B0 sign proof."
+}

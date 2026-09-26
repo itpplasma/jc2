@@ -1,0 +1,27 @@
+{
+  "task": "W16 pair stabilizer bridge",
+  "base_commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+  "initial_git_diff_binary_head_sha256": "f4917bcfcb4621bb14ef8646b6601414b7e4e258b2db4a9d727791036d411934",
+  "disposition": "PROVED injectivity of actual pair-stabilizer descent; NARROWED selected fibration bridge",
+  "carrier": "actual F=(P,Q): A2_C -> A2_C with constant nonzero Jacobian; S=C[x,y], R=C[P,Q] subset S, K=Frac(R), L=Frac(S)",
+  "inputs": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/proof-graph.yaml": "2fcf67dd97d1a01f5ff4c10e27b921f7a35ebda187c570564b8ce6a46e298aa9",
+    "docs/lane-queue.yaml": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0",
+    "docs/literature.md": "d50a6f8ce4d91f5ff8b3c36c679259af301f01ca111c5820e693fecfd5e28ad4",
+    "docs/literature-statements.yaml": "ce8c3b4e6651e3f828ab602882f1838614c4d9da14615438e8e6b91871a9bb7a",
+    "research/jobs/W16/chart-coverage/unmarked-stabilizer/result.md": "3c4c9a492b538798a2fc3c91fa43c0b7f33b37b511be174c1a965fc82aba97b6",
+    "research/jobs/W16/chart-coverage/unmarked-stabilizer/review-independent-luna/review.md": "1e59b0bd455dff193c4a55391d6de754bfc23cbf1322d8e578dbbe6cdc079cb7",
+    "research/jobs/W16/chart-coverage/general-beta/result.md": "aab6f2fe4368d6875e3db3d879d115d4b5e1de3e18bdb8090ad6723404256d4f",
+    "research/jobs/W16/chart-coverage/general-beta/review-independent-luna/review.md": "1d7a81c4914c8ce17ab2d5c10e88585387305f60f3875f859cf6359b0ef15ac7",
+    "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626",
+    "research/jobs/W16/chart-coverage/unmarked-stabilizer/freeze.json": "81f2b16293c7e6982d0e3e82ea0fa669d4e7943ffb556076a95e70742ee4b163"
+  },
+  "literature_input": "Registry-only input: docs/literature-statements.yaml entry LAMY-JUNG-AMALGAM cites Lamy, A geometric proof of Jung's Theorem, Theorem 2 p.1 and Section 4.2 p.15, and records primary statement/proof checked. No local PDF was found in literature/ and this capsule did not reopen the primary source; treat the amalgam premise as inherited registry evidence pending fresh primary recheck. Used only amalgam structure and elementary Bass-Serre/fixed-point arguments; no target involution linearization imported.",
+  "result": "result.md",
+  "result_sha256": "e50fe7d04e16e496bcb479a75452a83c309d8349d29f91f731ead04e0bc2adef",
+  "scope": "No actual admitted F or tau constructed/excluded; no fibration-preservation or JC2 conclusion.",
+  "actions": "Only this assigned child directory written; no tests, CAS, downloads, push, commit, authority edits, or protected-host use.",
+  "correction": "Clarified A subset S and actual factorization through Spec(A); made literature read-depth limitation explicit."
+}

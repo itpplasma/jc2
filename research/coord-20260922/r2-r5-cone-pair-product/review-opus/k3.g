@@ -1,0 +1,15 @@
+Read("R_k3c23.g");
+iso := IsomorphismSimplifiedFpGroup(G);; S := Range(iso);;
+Print("H1 ", AbelianInvariants(G), " gens ", Length(GeneratorsOfGroup(S)), "\n");
+Print("strand images ", List(GeneratorsOfGroup(G), g -> Image(iso, g)), " comp ", comp, "\n");
+Print("G simplified: ", Length(GeneratorsOfGroup(S)), " gens, rels ", RelatorsOfFpGroup(S), "\n");
+Print("G1 simplified\n");
+F := FreeGroup(6);; x:=GeneratorsOfGroup(F);;
+tr := function(a, b) return a*b*a/(b*a*b); end;;
+rl := [tr(x[1],x[2]), tr(x[3],x[4]), tr(x[5],x[6])];;
+for i in [1..6] do for j in [1..6] do if Int((i+1)/2) < Int((j+1)/2) then Add(rl, Comm(x[i],x[j])); fi; od; od;
+H := F/rl;;
+cnt := function(K) local L; L := LowIndexSubgroupsFpGroup(K, 4);
+  return List([1..4], i -> Number(L, U -> Index(K, U) = i)); end;;
+cG := cnt(S);; cH := cnt(H);; Print("LI ", cG, " T23^3 ", cH, " equal ", cG = cH, "\n");
+QUIT;

@@ -1,0 +1,57 @@
+{
+  "task": "W16/normalization-exact-j-defect/weighted-residue-tower-20260925",
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "head_at_freeze": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "candidate": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/result.md",
+    "sha256": "da0e3b005ec2ee17fa36f4c1cc5d7207c4ab80aba6f7652c3f354a4cebafc77a"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/candidate.patch",
+    "sha256": "5adbc7b48f4aeb3a592e2c6635fef0c8d5f42a825a3d54624b874a4c608034fb",
+    "scope": "adds result.md only"
+  },
+  "review_status": "author packet; fresh independent review pending",
+  "frozen_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/result.md",
+      "sha256": "d3fbc4883523595a76377b049f7eb61b933b657ff6587387f51644d21e1c2bf7"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/review-independent-luna-low-20260925/review.md",
+      "sha256": "d58fae57f28723efd9da0a689d5d228205fd3fe52c62646a4c89eeb4a5889e72"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/result.md",
+      "sha256": "4b1d2150e8c25db92a7ba0aae66902ead2136a1439361820871818addcb2fbf3"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/review-independent-luna-low-20260925/review.md",
+      "sha256": "4e3d49355f43208f17811228674afcba20854929b5084cd9a0cb1e118489e7e2"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-one-admission/result.md",
+      "sha256": "775a1af92ee1f472d9dd1718123128915638fb4ba260cd1176188fff2a84fbd9"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-one-admission/review-independent/review.md",
+      "sha256": "888596cc218d5c6d6af72c841c5e2e2de439c8f873863ba8bf825652fb2e8ce9"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "a7421dd08c930350a297f11d10c93887534a2736227a6d818b029f31b11df588"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "b68bee1563cd244d966a13a3a3fda6a90286cf4ace2eaa2c82fab4478ac66dfedf"
+    }
+  ],
+  "notes": [
+    "Frozen inputs were read from the exact base commit above.",
+    "No tracked project state, graph, queue, PLAN, or promotion state was edited."
+  ]
+}

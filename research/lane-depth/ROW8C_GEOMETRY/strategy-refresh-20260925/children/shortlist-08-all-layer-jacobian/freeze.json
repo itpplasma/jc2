@@ -1,0 +1,68 @@
+{
+  "task": "ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian",
+  "base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "startup_tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "worktree_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/candidate.patch",
+    "sha256": "7d6fbc205683c2cb0cf50bccac7e531e9cea9f797e58327ef2fa6df3f00862cc"
+  },
+  "inputs": {
+    "mathematical_contract": {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "theorem_shortlist": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/theorem-shortlist.md",
+      "sha256": "2150ef5a216000b0d82027ccc07379163473be08a4ed47a475f5cc10ef79495a"
+    },
+    "evidence_index": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/evidence-index.md",
+      "sha256": "80ea263689f416407710d96c7b478ee1fbb1718d0ed9d73aa03251d4952b7d9a"
+    },
+    "sources_json": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/sources.json",
+      "sha256": "e50eaf7b1023fbc6983a50b044195b33c4b26a64481a4e9092293954115801a7"
+    },
+    "unbounded_support": {
+      "path": "research/autonomous-20260923/row8c-multichart-support-low/proof.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
+      "validated": true
+    },
+    "unbounded_support_review": {
+      "path": "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d",
+      "validated": true
+    },
+    "source_jets": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md",
+      "sha256": "f2a832e2b44074cba0031be8938e6c49231f4fc6f1e9c79368897f0a06fbbcc8"
+    },
+    "source_jets_review": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/review-independent-luna-low/review.md",
+      "sha256": "d0474f7c4623fbfbab918197eed5788d9cb5854eb9e547727b68afb788a7f12c"
+    },
+    "shortlist_01": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/result.md",
+      "sha256": "2b3578521083513c8c635e0a6ab2c4e58502b77f552f0029a5f4631cd115607f"
+    },
+    "shortlist_01_review": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/review.md",
+      "sha256": "19995686281ec3517c5d0c76d7c8a7b583becd9287537d7164056d74b76531eb"
+    },
+    "shortlist_01_control": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/verify_control.py",
+      "sha256": "4ae1470fd8753a97eca97832a2f740cf9c9e0d5b9e57c2e4b609f781394a1753"
+    },
+    "source_atlas_and_results": {
+      "note": "Current base has no docs/repo-atlas.md or docs/results-registry.md; historical lookup files from sources.json are archived at c63b7036. Relevant source packets and graph context were searched directly."
+    }
+  },
+  "outputs": {
+    "result.md": "d173bdc76c775551ff750b6cb2d38a0488f8dc10aeac229f6860feef83b82e06",
+    "verify_residue.py": "4452562bf8737ac9d2a1b8bd9479e4bed8ed6db3bd28088f092388961bbdb9f3",
+    "candidate.patch": "7d6fbc205683c2cb0cf50bccac7e531e9cea9f797e58327ef2fa6df3f00862cc"
+  },
+  "status": "AUTHOR-PROOF plus exact QQ control check; independent review pending; no promotion"
+}

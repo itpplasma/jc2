@@ -1,0 +1,36 @@
+{
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "scope": "Conditional all-row exclusion for q=2,e=1,beta=w^2 terminal profiles with R>d or R=d odd; no chart admission claim.",
+  "result": "research/jobs/W16/q2-weight-degree-family-20260925/result.md",
+  "result_sha256": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
+  "candidate_patch": "research/jobs/W16/q2-weight-degree-family-20260925/candidate.patch",
+  "candidate_patch_sha256": "93f8c8bd28bdef54907dde91cad8c55257b03287dd21bb46fd00461a973a3398",
+  "inputs": {
+    "research/jobs/W16/q2-exact-all-rows-20260925/result.md": {
+      "description": "prior exact weight/all-row derivation; fixed-profile result",
+      "sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2"
+    },
+    "research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md": {
+      "description": "independent PASS WITH SCOPE for exact membership and weight divisibility",
+      "sha256": "205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026"
+    },
+    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md": {
+      "description": "terminal source profile and top-row source bound",
+      "sha256": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219"
+    },
+    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md": {
+      "description": "scoped review of source terminal adapter",
+      "sha256": "f4ab8ed997b7f5b706b93d62a14d171e133cff8aa9a21f3d1b4926b77e53c634"
+    },
+    "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md": {
+      "description": "q>1 beta admission constraints; exact beta remains a conditional profile",
+      "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556"
+    },
+    "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/result.md": {
+      "description": "scalar infinite-family compatibility only",
+      "sha256": "0fcd420ea86edf114c7c28bf7d2c528b4017bef2494f738bd7b4ada9d8036eac"
+    }
+  },
+  "method": "Exact weight-polynomial divisibility and parity; no CAS.",
+  "status": "AUTHOR-DERIVATION / CONDITIONAL; independent review required."
+}

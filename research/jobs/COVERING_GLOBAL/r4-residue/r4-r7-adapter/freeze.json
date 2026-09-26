@@ -1,0 +1,36 @@
+{
+  "job_id": "COVERING_GLOBAL/r4-residue/r4-r7-adapter",
+  "consumer": "COVERING_R4_RESIDUAL",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "base_was_HEAD_at_task_start": true,
+  "frozen_at": "2026-09-25",
+  "state": "scoped-adapter-no-go",
+  "result_path": "research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/result.md",
+  "inputs": [
+    {
+      "path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md",
+      "sha256": "cb28d677a67e43b0474cb0c002d7dc1d53b9e222f66fbb1c8b7432e25fbe6a89",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md",
+      "sha256": "f4ba20f5f0f68e700287fe03190139662f70f0cb41ed51fdacc702d14478e78f",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md",
+      "sha256": "3936c9b09e027e4f87798e8c421236aa321f070bd5714e6d17a124e7f798a584",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md",
+      "sha256": "1175eebc0ba6ff4f571e469cfb6123ac6561772b054ddb03fef660812e8ac0ff",
+      "source_ref": "worktree"
+    }
+  ],
+  "review_status": "No fresh independent review of this capsule synthesis; cited input reviews retain their stated scopes.",
+  "result_sha256": "3bcbbc7a8865649b8a7114a36ee56f4026fcfe395f25a92c1933bfd5399a440b",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/candidate.patch",
+  "candidate_patch_format": "git diff --no-index --binary /dev/null result.md; one-file result artifact",
+  "candidate_patch_sha256": "086593017b5a5f8db138a3417075953d3bf3e0337dec55481563c1954d6c17e6"
+}

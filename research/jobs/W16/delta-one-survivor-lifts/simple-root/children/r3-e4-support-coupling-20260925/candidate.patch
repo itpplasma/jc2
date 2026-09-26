@@ -1,0 +1,290 @@
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/result.md b/research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/result.md
+new file mode 100644
+index 00000000..ee6aeb0a
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/result.md
+@@ -0,0 +1,141 @@
++# Simple-root R3/E4 coupling at the nonzero top-support row
++
++25 September 2026. **Scoped root-Taylor continuation; the full array remains
++open.** This packet couples the exact R3 and E4 rows to the reviewed support
++coefficient in the same polynomial arrays. It preserves the selected
++`q_chart=1,n=3,beta=s` simple-root carrier, arbitrary marked root `a`, and
++even source-surviving `d=2m>=6`; `x=s-a` is used only for local Taylor
++coefficients. Membership remains in the original coordinate `s`.
++
++## Fixed rows and notation
++
++Specialize to the resonant `(h,k)=(2,3)` case. Then
++
++```text
++p=4m, q=6m, w=2m+2, D=10m-2,
++A0=alpha*x^(2m), B0=beta*x^(3m), G0=gamma*x^(m+1),
++alpha*beta*gamma != 0.
++```
++
++Write `c_{i,r}=[x^r]A_i(a+x)` and `g_{j,r}=[x^r]G_j(a+x)`. Since
++`D>=28`, R1--R3 are exact zero power rows. Their lambda-cancelled formulas
++through R3 are
++
++```text
++B1 = (3/2)(B0/A0) A1,
++B2 = (3/2)(B0/A0) A2 + (3/8)(B0/A0^2) A1^2,
++B3 = (3/2)(B0/A0) A3 + (3/4)(B0/A0^2) A1*A2
++     - (1/16)(B0/A0^3) A1^3.
++```
++
++The reviewed first-row identity is
++`G1=G0*((m+1)/(2m))*A1/A0+(eta/sigma)*G0`.
++The nonzero support row is exactly
++`g_{0,m+1}=gamma`, since `L=1` and `[t^w]W=G0`.
++
++## The exceptional `m=3, ord(A1)=4` branch is locally compatible
++
++Let `A1=c1*x^4+O(x^5)`, `c1!=0`. Then
++`G1=g2*x^2+O(x^3)`, where `g2=2*gamma*c1/(3*alpha)`. Put
++`c2=c_{2,2}`, `g20=G2(a)`, and `a30=A3(a)`. Extracting the exact
++coefficients `x^5` of E2, `x^3` of E3, and `x` of E4 gives
++
++```text
++36*alpha*g20 + 4*gamma*c1^2/alpha - 24*gamma*c2 = 0,
++24*c1*g20 - 4*gamma*c1*c2/alpha - 36*gamma*a30 = 0,
++12*c2*g20 - 12*gamma*c1*a30/alpha = 0.
++```
++
++R2/R3 make the corresponding right sides vanish to these orders. The
++three equations have the unique solution
++
++```text
++c2  = c1^2/(3*alpha),
++g20 = gamma*c1^2/(9*alpha^2),
++a30 = c1^3/(27*alpha^2).
++```
++
++All three coefficients are nonzero. R3 then gives
++`[x^3]B3=35*beta*c1^3/(144*alpha^3)`. At the support order `x^3`, E4 has
++the term `-32*gamma*[x^0]A4`; its other terms and this R3 right side only
++set a value for `[x^0]A4`. For example, setting the other not-yet-used
++Taylor coefficients in E4's `x^3` coefficient to zero gives
++
++```text
++[x^0]A4 = -35*kappa*beta*c1^3/(2304*gamma*alpha^3).
++```
++
++Thus the selected R2/R3 and E2/E3/E4 root coefficients admit a nonzero
++support coefficient in this branch. This is a root-Taylor compatibility
++control only; it is not a full coefficient array or membership control.
++
++For the other `m=3` survivor, `ord(A1)>=5` or `A1=0`, the exact rows E2 at
++`x^5` and E4 at `x` give
++`36*alpha*G2(a)-24*gamma*c_{2,2}=0` and
++`12*c_{2,2}*G2(a)=0`. Hence `c_{2,2}=G2(a)=0`; E3 at `x^3` then gives
++`A3(a)=0`. R3 still leaves the E4 support-order equation to determine
++`A4(a)`.
++
++## Additional valuation narrowing for `m>=4`
++
++Use the reviewed survivor `ord(A1)>=m+2` or `A1=0`, together with
++`ord(A2)>=2`. E2 at `x^(m+2)` has the sole possible coefficient
++`-2*(2m-3)*(m+1)*gamma*c_{2,2}`, so `c_{2,2}=0`.
++
++For `m=4`, E2 at `x^7` and E4 at `x^2` reduce to
++`64*alpha*g20-40*gamma*c_{2,3}=0` and `24*c_{2,3}*g20=0`, hence
++`c_{2,3}=g20=0`. For every `m>=5`, E2 at `x^(m+3)` has sole coefficient
++`-4*(m-2)*(m+1)*gamma*c_{2,3}`, hence `c_{2,3}=0`.
++
++If `m>=6` and the remaining valuation is exactly `ord(A1)=m+2`, set
++`c1=[x^(m+2)]A1!=0` and `g3=[x^3]G1=gamma*(m+1)*c1/(2m*alpha)`. E2 at
++`x^(m+4)` and E3 at `x^6` give
++
++```text
++(2m-5)*(-2*(m+1)*gamma*c_{2,4} + (m-1)*c1*g3) = 0,
++2*(5-2m)*c_{2,4}*g3 = 0.
++```
++
++The first forces `c_{2,4}=(m-1)*c1^2/(4m*alpha)!=0`; the second is
++impossible. Therefore, for every integer `m>=6`, every marked `a`, and
++every same-array candidate in the stated carrier with the reviewed leading
++forms and nonzero constant Jacobian, the subbranch
++`ord_a(A1)=m+2` is excluded. The remaining cases there have
++`ord_a(A1)>=m+3` or `A1=0`. This is a necessary-row exclusion, not an
++exclusion of the full simple-root branch.
++
++## Why the support row does not separate the remaining arrays
++
++For every `m>=3`, R3 gives
++
++```text
++[x^m]B3 = beta*(3*A3(a)/(2*alpha)
++          + 3*[x^(2m)](A1*A2)/(4*alpha^2)
++          - [x^(4m)]A1^3/(16*alpha^3)).
++```
++
++In E4's `x^m` coefficient, the `(i,j)=(4,0)` term contributes exactly
++`-(p-4)*(m+1)*gamma*[x^0]A4`; its `A4'*G0` part starts at `x^(m+1)`.
++Writing `C_m` for the `x^m` coefficient of the other E4 left-hand terms,
++the exact row is
++
++```text
++C_m - (p-4)*(m+1)*gamma*[x^0]A4 = 2*kappa*[x^m]B3.
++```
++
++The denominator `(p-4)*(m+1)*gamma` is nonzero, so this row determines
++`A4(a)` from the other coefficients. It does not force the reviewed
++nonzero support coefficient `gamma` to vanish. R3/E4 therefore leave the
++first gap at extending these local coefficients through the remaining
++power rows, all Jacobian rows, and the literal `H^P_j,H^Q_j` membership
++rows for the same pair. No chart/source admission or W16 conclusion follows.
++
++## Verification and provenance
++
++`verify_coupling.py` reconstructs the stated Taylor coefficients from the
++exact E and R formulas, solves the `m=3,v=4` system over rationals in its
++parameters, checks the `m=4` split and samples the uniform integer factors
++and support coefficient for `m=3,...,12`. This is an exact arithmetic
++cross-check of the coefficient extraction; the uniform factors are proved
++in the displayed formulas. Frozen inputs, hashes, and base commit are in
++`freeze.json`. This continuation has not received independent review.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/verify_coupling.py b/research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/verify_coupling.py
+new file mode 100644
+index 00000000..2b13e861
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/verify_coupling.py
+@@ -0,0 +1,137 @@
++#!/usr/bin/env python3
++"""Exact coefficient oracle for the simple-root R3/E4 continuation."""
++
++import sympy as sp
++
++x = sp.symbols("x")
++
++
++def E(A, G, p, w, n):
++    return sp.expand(sum(
++        (w - j) * sp.diff(A[i], x) * G[j]
++        - (p - i) * A[i] * sp.diff(G[j], x)
++        for i in range(n + 1)
++        for j in (n - i,)
++        if i < len(A) and j < len(G)
++    ))
++
++
++def B_rows(A, B0):
++    return [
++        B0,
++        sp.Rational(3, 2) * (B0 / A[0]) * A[1],
++        sp.Rational(3, 2) * (B0 / A[0]) * A[2]
++        + sp.Rational(3, 8) * (B0 / A[0] ** 2) * A[1] ** 2,
++        sp.Rational(3, 2) * (B0 / A[0]) * A[3]
++        + sp.Rational(3, 4) * (B0 / A[0] ** 2) * A[1] * A[2]
++        - sp.Rational(1, 16) * (B0 / A[0] ** 3) * A[1] ** 3,
++    ]
++
++
++def coefficient(expr, degree):
++    return sp.Poly(sp.expand(expr), x).coeff_monomial(x**degree)
++
++
++alpha, beta, gamma, c1, kappa = sp.symbols(
++    "alpha beta gamma c1 kappa", nonzero=True
++)
++c2, g20, a30 = sp.symbols("c2 g20 a30")
++g2 = 2 * gamma * c1 / (3 * alpha)
++A = [alpha * x**6, c1 * x**4, c2 * x**2, a30, 0]
++G = [gamma * x**4, g2 * x**2, g20, 0, 0]
++B = B_rows(A, beta * x**9)
++eqs = [
++    coefficient(E(A, G, 12, 8, 2) - 2 * kappa * B[1], 5),
++    coefficient(E(A, G, 12, 8, 3) - 2 * kappa * B[2], 3),
++    coefficient(E(A, G, 12, 8, 4) - 2 * kappa * B[3], 1),
++]
++expected = [
++    36 * alpha * g20 + 4 * gamma * c1**2 / alpha - 24 * gamma * c2,
++    24 * c1 * g20 - 4 * gamma * c1 * c2 / alpha - 36 * gamma * a30,
++    12 * c2 * g20 - 12 * gamma * c1 * a30 / alpha,
++]
++assert all(sp.factor(e - q) == 0 for e, q in zip(eqs, expected))
++solutions = sp.solve(eqs, [c2, g20, a30], dict=True)
++assert solutions == [{
++    c2: c1**2 / (3 * alpha),
++    g20: gamma * c1**2 / (9 * alpha**2),
++    a30: c1**3 / (27 * alpha**2),
++}]
++solution = solutions[0]
++assert sp.factor(coefficient(B[3], 3).subs(solution)
++                 - 35 * beta * c1**3 / (144 * alpha**3)) == 0
++
++# For m=3, the support-order E4 coefficient has the asserted A4(a) multiplier.
++a40, a41 = sp.symbols("a40 a41")
++A_with_A4 = A[:4] + [a40 + a41 * x]
++own_A4 = E(A_with_A4, G, 12, 8, 4) - E(A, G, 12, 8, 4)
++assert sp.factor(coefficient(own_A4, 3) + 32 * gamma * a40) == 0
++
++# The m=3, v>=5 branch forces A2's quadratic coefficient and G2(a) to zero.
++g3 = sp.symbols("g3", nonzero=True)
++A_hi = [alpha * x**6, c1 * x**5, c2 * x**2, a30, 0]
++G_hi = [gamma * x**4, g3 * x**3, g20, 0, 0]
++B_hi = B_rows(A_hi, beta * x**9)
++eq2 = coefficient(E(A_hi, G_hi, 12, 8, 2) - 2 * kappa * B_hi[1], 5)
++eq4 = coefficient(E(A_hi, G_hi, 12, 8, 4) - 2 * kappa * B_hi[3], 1)
++assert sp.factor(eq2 - (36 * alpha * g20 - 24 * gamma * c2)) == 0
++assert sp.factor(eq4 - 12 * c2 * g20) == 0
++assert sp.solve([eq2, eq4], [c2, g20], dict=True) == [{c2: 0, g20: 0}]
++
++# The m=4 exceptional A2 cubic coefficient couples to G2(a) and vanishes.
++c3 = sp.symbols("c3")
++g3_4 = 5 * gamma * c1 / (8 * alpha)
++A4case = [alpha * x**8, c1 * x**6, c2 * x**2 + c3 * x**3, 0, 0]
++G4case = [gamma * x**5, g3_4 * x**3, g20, 0, 0]
++B4case = B_rows(A4case, beta * x**12)
++r2_6 = coefficient(E(A4case, G4case, 16, 10, 2)
++                    - 2 * kappa * B4case[1], 6)
++r2_7 = coefficient(E(A4case, G4case, 16, 10, 2)
++                    - 2 * kappa * B4case[1], 7)
++r4_2 = coefficient(E(A4case, G4case, 16, 10, 4)
++                    - 2 * kappa * B4case[3], 2)
++assert sp.factor(r2_6 + 50 * gamma * c2) == 0
++assert sp.factor(r2_7 - 64 * alpha * g20 + 40 * gamma * c3) == 0
++assert sp.factor(r4_2 - 24 * c3 * g20) == 0
++assert sp.solve([r2_6, r2_7, r4_2], [c2, c3, g20], dict=True) == [
++    {c2: 0, c3: 0, g20: 0}
++]
++
++# Exact generic factors for m>=5 and for the m>=6 v=m+2 contradiction.
++for m in (5, 6, 8, 12):
++    p, w = 4 * m, 2 * m + 2
++    c23 = sp.symbols(f"c23_{m}")
++    Atest = [alpha * x**(2*m), c1 * x**(m+2), c23 * x**3, 0, 0]
++    Gtest = [gamma * x**(m+1),
++             gamma * (m+1) * c1 / (2*m*alpha) * x**3, 0, 0, 0]
++    Bt = B_rows(Atest, beta * x**(3*m))
++    got = coefficient(E(Atest, Gtest, p, w, 2) - 2*kappa*Bt[1], m+3)
++    assert sp.factor(got + 4*(m-2)*(m+1)*gamma*c23) == 0
++
++for m in (6, 7, 9, 12):
++    p, w = 4 * m, 2 * m + 2
++    c24 = sp.symbols(f"c24_{m}")
++    g3m = gamma * (m+1) * c1 / (2*m*alpha)
++    Atest = [alpha * x**(2*m), c1*x**(m+2), c24*x**4, 0, 0]
++    Gtest = [gamma*x**(m+1), g3m*x**3, 0, 0, 0]
++    Bt = B_rows(Atest, beta*x**(3*m))
++    e2 = coefficient(E(Atest, Gtest, p, w, 2)-2*kappa*Bt[1], m+4)
++    e3 = coefficient(E(Atest, Gtest, p, w, 3)-2*kappa*Bt[2], 6)
++    expected_e2 = (2*m-5) * (-2*(m+1)*gamma*c24
++                              + (m-1)*c1*g3m)
++    expected_e3 = 2*(5-2*m)*c24*g3m
++    assert sp.factor(e2 - expected_e2) == 0
++    assert sp.factor(e3 - expected_e3) == 0
++
++# The support coefficient gamma multiplies A4(a) invertibly at x^m.
++for m in range(3, 13):
++    p, w = 4*m, 2*m+2
++    a4 = sp.symbols(f"a4_{m}")
++    Atest = [0, 0, 0, 0, a4]
++    Gtest = [gamma*x**(m+1), 0, 0, 0, 0]
++    own = E(Atest, Gtest, p, w, 4)
++    assert sp.factor(coefficient(own, m)
++                     + (p-4)*(m+1)*gamma*a4) == 0
++
++print("PASS: exact R3/E2/E3/E4 Taylor coefficients, m=3 compatible branch, "
++      "m>=6 valuation cut, and support-row A4 multiplier.")

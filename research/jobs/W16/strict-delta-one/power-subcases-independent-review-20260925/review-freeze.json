@@ -1,0 +1,40 @@
+{
+  "task": "independent audit of W16/strict-delta-one/power-subcases",
+  "verdict": "PASS WITH SCOPE",
+  "review": {
+    "path": "research/jobs/W16/strict-delta-one/power-subcases-independent-review-20260925/review.md",
+    "sha256": "f2c37662345d39c26382264efb724ee62e0e01cf33c2b039cf6a2f43c4bdc07d"
+  },
+  "base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+  "candidate": {
+    "result": "research/jobs/W16/strict-delta-one/power-subcases/result.md",
+    "result_sha256": "d0221ae7dd9ad6c3cd126835dd4e8b47f1f60722fced31d970692f836ad5b758",
+    "candidate_patch": "research/jobs/W16/strict-delta-one/power-subcases/candidate.patch",
+    "candidate_patch_sha256": "90bf09d74088999a0a8c85c54158a790c557969e1370c0834df697be31a1b417",
+    "candidate_freeze_sha256": "78a12f4ff8048bbe70a8ad75530657555ff687eec4d160d62dec648c441d4810"
+  },
+  "source_worktree_patch": {
+    "expected_sha256": "4086acc620876394c32d599ba75fd1a12cee988acf46ebe636eee41cabb49c51",
+    "expected_bytes": 57466,
+    "reconstruction": "git diff --binary 7c5a216578e7f41fe57226079e6d3c55d95c809a -- <13 source_inputs paths>",
+    "reconstructed_bytes": 57466,
+    "reconstructed_sha256": "4086acc620876394c32d599ba75fd1a12cee988acf46ebe636eee41cabb49c51",
+    "status": "verified against pinned base"
+  },
+  "source_inputs": [
+    ["docs/queue/w16.yaml", "6fd542886566d15e964ffee7410f30607b2db68b05602d180b4c8df44f957ec3"],
+    ["research/coord-20260924/queue/w16/strict-residual/result.md", "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"],
+    ["research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md", "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246"],
+    ["research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md", "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"],
+    ["research/lane-depth/W16/strict-delta-one/inhomogeneous-z/review-independent-luna-low/review.md", "1bf43a61530a3e4d5befe2996284dafe6bd8f72cf73c0a84dd5c4a340a5084b6"],
+    ["research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md", "169155d82882f7b069f45585166cc37ba524f7493d90d5c3cc1cdb6a0e3436dc"],
+    ["research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md", "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9"],
+    ["research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md", "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9"],
+    ["research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review-freeze.json", "29782abbdca728401b001a10bd6a8936b2d0939b445ad44baeea6fcc8b042f36"],
+    ["research/jobs/W16/strict-delta-one/strict-membership/result.md", "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"],
+    ["research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md", "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"],
+    ["research/a1-20260922/frontier-max/proof.md", "4b825d72d9144b3ac3ef0bf9496d0ed1fe551e4d5fc6f9575cd29df716dea605"],
+    ["research/a1-20260922/frontier-max/review-luna-20260922/review.md", "c694a9d975f3305e76bfb94c03cc1e7a17458150b7e0d3b87d3dbbb6d0b6301f"]
+  ],
+  "nonclaims": ["no full-pair exclusion", "no full-pair construction", "no promotion"]
+}

@@ -1,0 +1,172 @@
+{
+  "repair_id": "m7-m9-cover/repair-20260925",
+  "purpose": "Correct only the m=7 CAP index; preserve all other reviewed claims and residuals.",
+  "original_freeze": {
+    "capsule_id": "ROW8C_GEOMETRY/geometry-scope/m7-m9-cover",
+    "disposition": "NARROWED",
+    "base_commit": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+    "tracked_worktree_patch_sha256_at_freeze": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dispatch_untracked_manifest_sha256": "1cd9e876a6c81782de60012d10690be9f5f7a032e088574d7a216ed028fd9db2",
+    "dispatch_untracked_file_count": 241,
+    "input_manifest_sha256": "4f59a01481e57dbe0154f6f93c4aef34cd527b01cb4f9048b19c2fed5ab8e77e",
+    "input_files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531"
+      },
+      {
+        "path": "PLAN.md",
+        "sha256": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8"
+      },
+      {
+        "path": "docs/agent/queue-lifecycle.md",
+        "sha256": "c7bb06d646f92328c73fd7fa10795c890c981773ff2469fd01a9335ea0b597e4"
+      },
+      {
+        "path": "docs/agent/repo-safety.md",
+        "sha256": "e902832fd67aa4f8fde702481733b41c7c5fa44db00e51642a01f593a2908b2b"
+      },
+      {
+        "path": "docs/agent/mathematical-contract.md",
+        "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+      },
+      {
+        "path": "docs/agent/review-and-evidence.md",
+        "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3"
+      },
+      {
+        "path": "docs/agent/blocker-sharpness.md",
+        "sha256": "1378f05b9c8b01ca2cbe7475191607c88da6daafacda8682a9db6cfb9c8745f4"
+      },
+      {
+        "path": "docs/proof-graph.yaml",
+        "sha256": "cd100c67cde63dbb9eb15db24e03711c5bd7bbd7f99e964ca2c54922b53fccd7"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+        "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+        "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md",
+        "sha256": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md",
+        "sha256": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md",
+        "sha256": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md",
+        "sha256": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/result.md",
+        "sha256": "c3e5da076c446836b34e49f80a45c0fb8bff0b4a134e262b80e8a91aba27ee63"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/resultant-support/review-luna-low/review.md",
+        "sha256": "5d648242ed8a42b962a16d17c450d4aa92dc6752b687106a263dfa4a0ee08032"
+      },
+      {
+        "path": "research/coord-20260924/normalizer-residue-budget/result.md",
+        "sha256": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213"
+      },
+      {
+        "path": "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md",
+        "sha256": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d"
+      },
+      {
+        "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+        "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1"
+      },
+      {
+        "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+        "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1"
+      },
+      {
+        "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+        "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+      },
+      {
+        "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+        "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md",
+        "sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md",
+        "sha256": "227bdb083c7457458e5870731cd22b6883dfcbbf6ec90bfe1847103af00cfb8c"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+        "sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074"
+      },
+      {
+        "path": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md",
+        "sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+        "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+        "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md",
+        "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md",
+        "sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md",
+        "sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md",
+        "sha256": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md",
+        "sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md",
+        "sha256": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/after-separation-synthesis-20260924.md",
+        "sha256": "8145d680e8384c42754827ea834f0c0607f49421cc8cfdc95f6ca80a72ee2f4b"
+      },
+      {
+        "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md",
+        "sha256": "f1da15eb2192e1c303d17c927b5a0a3b23c7c970813c8acac09ab72b6bca38d5"
+      }
+    ],
+    "result_sha256": "a36d3cb565234d0a2fb892081059f6a6a647a87ca047072e468120a1424febdc",
+    "candidate_patch_sha256": "79135f6a488d543acbbe1006175fb6c4361893ecf44343e5383c304eff147b73",
+    "candidate_patch_scope": "Add-only patch for result.md in this capsule directory; no shared authority or sibling output changed."
+  },
+  "unchanged_review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/review-luna-max/review.md",
+    "sha256": "2934e7ce14633917bab54c412e984aea1a1112cef62a9802f71b4829435135ca"
+  },
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/result-v2.md",
+    "sha256": "19117306e947c4c02004f78b0e546c8f882d10cc52eff1a65156f40e22d9e69b"
+  },
+  "verified_original_input_pin_count": 36,
+  "note": "The original result.md, review.md, freeze.json, and candidate.patch are unchanged."
+}

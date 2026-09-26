@@ -1,0 +1,1 @@
+TIMEOUT: 28-way partitioned run of own oracle at index 9 on the shear(-1/5) presentation exceeded 115s in every part; no result (profile to index 7 from GAP in logs_gap_SH9.txt).

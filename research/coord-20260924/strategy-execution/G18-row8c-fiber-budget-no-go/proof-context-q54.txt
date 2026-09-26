@@ -1,0 +1,5 @@
+# Proof-context dependency tree
+Recorded statuses are scoped evidence, not proof closure.
+- `C_20260923_ROW8C_TWO_LEVEL_Q_TRANSPORT_CONTROL` [INDEPENDENT-PASS-WITH-SCOPE] — The j=2 row-8c (1,2,3) marked Q-side cable-cover data, including the reviewed V meridian, inner R9/R9/M36 filling menu and pinned d=3 lattice, do not force a transport mismatch with slope (23,15).
+  - source: `research/autonomous-20260923/row8c-two-level-transport-low/proof.md`
+  - review: `research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md`

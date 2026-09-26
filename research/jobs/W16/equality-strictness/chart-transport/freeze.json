@@ -1,0 +1,58 @@
+{
+  "task": "W16/equality-strictness/chart-transport",
+  "status": "CORRECTED-SCOPED-EXACT-CHART-TRANSPORT",
+  "base_commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+  "scope": "Only research/jobs/W16/equality-strictness/chart-transport/** is authored. No graph, queue, PLAN, status, or promotion changes.",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md",
+      "sha256": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2"
+    },
+    {
+      "path": "research/jobs/W16/equality-strictness/strict-wronskian-divisor/review-independent-luna/review.md",
+      "sha256": "7243d2dbcaee0d543bb568a702ad844f1502ec6ddbdc56a1d2b73b12cf10c23d"
+    },
+    {
+      "path": "research/jobs/W16/equality-strictness/vertical-content/result.md",
+      "sha256": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47"
+    },
+    {
+      "path": "research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md",
+      "sha256": "31fb4d7ff374a9552fb4bc3308d8612bed0fc19842e8a790664efe5b3d25efec"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "57cec741e715cb84cff862d4d50a13e1d9c7923da47f44105dad1841e69d8632"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "8fe6b9942ad89580e2497f99c1189791622e8ff28c7280248708e16e09c3e98d"
+    }
+  ],
+  "result": {
+    "path": "research/jobs/W16/equality-strictness/chart-transport/result.md",
+    "sha256": "ceaea7a96161b309065c832fc57e4949ba16bbf679df1177d1ce0655eae8f86b"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/equality-strictness/chart-transport/candidate.patch",
+    "sha256": "504d9c8c4e9349da4d14a095018670658a87867e33dc7d632364b108f93f368a",
+    "scope": "Additive result.md only."
+  },
+  "claim": "Under s=1/u, t=u^2(uc-1), Xi pulls back as -u^(-3)*t^(-epsilon)*(k*P_c*Q-h*P*Q_c), with exact affine divisor formula and c=infinity pole bound.",
+  "nonclaims": [
+    "No strict-pair construction or exclusion.",
+    "No assertion that every possible chart-boundary pole survives cancellation by H.",
+    "No global line-bundle or compactification section is identified.",
+    "No chart admission, q_chart>1 transfer, literal-integrality, W16, or JC2 conclusion.",
+    "The one-output-zero vertical fibres and full coefficient system remain unresolved."
+  ],
+  "computation": "Exact chain-rule and divisor derivation; no finite search or tests.",
+  "revision_history": {
+    "superseded_result_sha256": "db534d543742ac10fcdf346e52ea203a0bd26268f244d8081e74a125d71296d7",
+    "correction": "The superseded chain rule multiplied by dz/dc; corrected conversion uses A_z=A_c/(dz/dc). See erratum.md.",
+    "erratum": {
+      "path": "research/jobs/W16/equality-strictness/chart-transport/erratum.md",
+      "sha256": "1b1e09f5f2fe9c563dd51500723d63ae903314978fa7c0f010db4bf6e4926a25"
+    }
+  }
+}

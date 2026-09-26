@@ -1,0 +1,12 @@
+{
+  "base_commit": "d9de6753627dde177fcb79b293289e8f2ed78125",
+  "patch_sha256": "6f07a6aaae81cd0f080e60c8f52332e695335959aaa09906ca1a253980a65523",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.md": "0bafd3583e325d8d56b1014f3b30acd203a612030ead7a4c45d92cf9925024e0",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/continuation.md": "c3c14240ba95ccf889f3dc4b09908c77015bc50a92287b223717204475ed0b23",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/review-independent-luna-low-dplus1/review.md": "381d51b5da30b60e994a98d3de42ecdace5a84977bf0d5b4e9c0a9471702c4ea"
+  },
+  "status": "first-pass unreviewed; exact compression with unresolved elimination",
+  "output_sha256": "7b5bbff9cf4804d2187ebf53b0682c2ed0df0ff601984f36a1d854ed87594fa4"
+}

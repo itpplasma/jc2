@@ -1,0 +1,60 @@
+{
+  "base_commit": "a99d5e72bc0ca305f18965869800ec6827d91f5d",
+  "candidate": "research/coord-20260924/row8c-m9-endpoint/source-divisor/delta-map/result.md",
+  "candidate_sha256": "bccdaf7edeef3f53064c0fbb35b7986e65fa1fa7161edabbec63cc23d2cc9953",
+  "candidate_patch_sha256": "4850ad9a5b6876fc282309efd1f42c24585bac423a686ab7954e9f6c1ecdb0f6",
+  "status": "AUTHOR-PROOF; scoped finite-normalizer control; actual-source delta remains OPEN",
+  "independent_review": "NOT RUN",
+  "inputs": [
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md",
+      "sha256": "73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md",
+      "sha256": "0cd88995106692784482d23efaad7dba5d1efd8684bbda6bc20a1b64b9fe6af7"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md",
+      "sha256": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-freeze.json",
+      "sha256": "9bf5d471befa2026c9751e4a7bdf634aae2d83250732d312f1fe47be4a0c0d8a"
+    }
+  ],
+  "control": "Normalize C[x,y,w]/(w^3-H(H+kappa)); over Gamma0,Gamma1 the generic data are (e,f)=(3,1), while over the normalized Gamma3=(z^2,z^3+z), the restriction is irreducible of degree 3 and gives (e,delta)=(1,3).",
+  "limits": [
+    "The finite-normalizer control does not supply an open source plane, the frozen source chart, or a constant Jacobian.",
+    "It does not show that the actual Keller source hypotheses fail to constrain delta_B.",
+    "No source realization, triplicity transfer, m=9 exclusion, or JC2 conclusion is claimed."
+  ]
+}

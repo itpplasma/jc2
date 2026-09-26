@@ -1,0 +1,44 @@
+{
+  "task": "W16/chart-coverage/general-n",
+  "status": "AUTHOR-DERIVATION",
+  "task_start_head": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "base_note": "The cited inputs below match their bytes at task_start_head. The shared worktree contained unrelated edits; this task wrote only this capsule's result.md and freeze.json.",
+  "inputs": [
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md",
+      "sha256": "591477998e0838d248bfb89851633ce24e0c7d2de8c341e775cecb6be4040605"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/review-luna/review.md",
+      "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-one-admission/result.md",
+      "sha256": "775a1af92ee1f472d9dd1718123128915638fb4ba260cd1176188fff2a84fbd9"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-one-admission/review-independent/review.md",
+      "sha256": "888596cc218d5c6d6af72c841c5e2e2de439c8f873863ba8bf825652fb2e8ce9"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    }
+  ],
+  "candidate": {
+    "result_path": "research/jobs/W16/chart-coverage/general-n/result.md",
+    "result_sha256": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "result_bytes": 6803,
+    "result_only_worktree_patch_sha256": "3fc273d4ecfa2b8c1b6cafa4eeab7c954b37721078c83f1e9808ceebf206ee6e",
+    "independent_review": "not obtained for the general-n extension; cited Luna review covers n=3 specialization"
+  },
+  "claim_scope": "For the fixed q=1 same-field embedding and exact constant source Jacobian, the leading coefficient/shear proof extends from n=3 to arbitrary n>=2 and beta(s) in s*C[s], replacing deg_s(r)<=3d with deg_s(r)<=n*d. The terminal coprime nondividing key form remains open. No actual source entrance or W16 promotion is claimed."
+}

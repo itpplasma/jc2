@@ -1,0 +1,62 @@
+{
+  "date": "2026-09-26",
+  "task": "W16_REFILL/q2-subdiagonal/negative-weight-bracket",
+  "base_commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+  "evidence_status": "AUTHOR-PROOF",
+  "scope": "Conditional q=2,e=1,beta=w^2 intersection; 0<R<d, 2R<=d, gcd(d,R)>=3. Exact support/compatibility only; no actual source admission or full bracket-one pair.",
+  "result": "research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/result.md",
+  "result_sha256": "45fd294567815b24c92b5f88b0621af0c562a28b584825e861144d90e9e961a5",
+  "candidate_patch": "research/jobs/W16_REFILL/q2-subdiagonal/negative-weight-bracket/candidate.patch",
+  "candidate_patch_sha256": "4748314b4c91333daa1a9c4e9e6d66c9242a6c5a9e0207e39bc737de4792c7be",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/q2-exact-all-rows-20260925/result.md",
+      "sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2"
+    },
+    {
+      "path": "research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md",
+      "sha256": "205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026"
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/result.md",
+      "sha256": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297"
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md",
+      "sha256": "fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d"
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/result.md",
+      "sha256": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md",
+      "sha256": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/review-independent-luna-low/review.md",
+      "sha256": "2f0fec46820cf7417e034f1e83225e7cc0cbcbbf85a13e762b3c229604e5fa7b"
+    },
+    {
+      "path": "research/a1-20260922/surface-scope-crosswalk/README.md",
+      "sha256": "61ac761f2e27a520838b038aaee1f5cbc03a333f5905ea17e520e8ccb74d798e"
+    },
+    {
+      "path": "research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md",
+      "sha256": "70e31b39ff2777e0eff3986e67c4b04b942d90bbfe204dfd0c857092a9a71db4"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-even-diagonal/b2-class-entry-diagonal/result.md",
+      "sha256": "509eb368fcf150846b02e48d0c5b5136dd14bad7c2110d207850e3a7f5a9deba"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-even-diagonal/b2-class-entry-diagonal/review-independent-luna-low/audit.md",
+      "sha256": "5e23a7c7d77a51d5660607303ca0c3f490d3d4e99933c3c4c84f50c1702091ab"
+    }
+  ],
+  "verification": {
+    "type": "direct symbolic derivation",
+    "executable_verifier": null,
+    "reason": "The normal-form bounds and displayed coefficient identities are proved algebraically; no finite search or numerical computation is used."
+  }
+}

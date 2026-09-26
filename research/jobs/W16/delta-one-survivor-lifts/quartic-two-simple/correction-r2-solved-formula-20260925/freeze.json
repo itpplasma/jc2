@@ -1,0 +1,18 @@
+{
+  "base_commit": "c8d7a6242c18bb60aed82d528b612e6ab1519f2f",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s carrier; [4,1,1] profile; audit of the general-scalar R2 solution only",
+  "claim": "Under lambda*A0^k=B0^h, the solved R2 bracket has no lambda factor. The frozen formula fails for an exact non-unit lambda sample; raw R2/J2 coefficient extraction is unchanged.",
+  "inputs": [
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/result.md", "sha256": "a31d9be0f1e51d0354595d76f624b39afff6670733fdc15104e98013ba47016b"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/verify_r2_j2.py", "sha256": "974633cbac99f7caace3c2cae38f993e0599eec207c0aa8b3805cef357dac74e"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/freeze.json", "sha256": "5b521724b6aab12a774a081155d266fe3bfba201727c64bd7b10df5922e2974b"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/review-independent-luna-low-20260925/review.md", "sha256": "6f8c25c8f9f5d60f15baf724026733944018dc990fd180c5a4cb680cd6040a12"}
+  ],
+  "artifacts": [
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/result.md", "sha256": "394604ee170a40a1f3bfe00ee29bf244a487486b75cd464d12720ae750533e6c"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/verify_r2_scalar_correction.py", "sha256": "a3e3e131103c497aaa96cb68752b7eaf3d92116046d31779c1ed1a60d75b4803"}
+  ],
+  "verification": "python3 verify_r2_scalar_correction.py passed exact rational polynomial checks: corrected formula gives zero R2 residual; frozen formula gives -4140*x^76*(x-1)^20*(x+1)^20 at lambda=9/32.",
+  "review_status": "Fresh independent Luna review requested; prior review must be re-scoped to raw extraction and J2 only until correction is reviewed.",
+  "limits": ["No membership or endpoint solve", "No same-array existence or exclusion", "No source admission", "No status or graph promotion"]
+}

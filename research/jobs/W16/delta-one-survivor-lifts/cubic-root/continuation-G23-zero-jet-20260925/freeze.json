@@ -1,0 +1,54 @@
+{
+  "task": "W16/delta-one-survivor-lifts/cubic-root: inherited G2=G3=0 J2/J3 narrowing",
+  "base_commit": "b16ccaa51b28fce3bd21aa82c21215c774082b1b",
+  "scope": "Fixed d=6,h=2,k=3 selected cubic-root profile; A1=B1=0; G2=G3=0; exact R2/R3/J2/J3 and contributions to H^P_0..8,H^Q_0..8 only.",
+  "result": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-G23-zero-jet-20260925/result.md",
+  "result_sha256": "b82bc20841e28ef46d9be5dc378c681a388471d52950c5d0a83cd351c02119f2",
+  "verifier": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-G23-zero-jet-20260925/verify_g23_zero.py",
+  "verifier_sha256": "a12df1370f354aab512684ab9c6bc61883040b5bfedb48f85ca56a94e10e8765",
+  "worktree_patch": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-G23-zero-jet-20260925/worktree.patch",
+  "worktree_patch_sha256": "41fe965a8f12f5646c7fe6794e3f87094cd8645a4f9579ffa113c47c1e951a38",
+  "patch_contents": [
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-G23-zero-jet-20260925/result.md",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-G23-zero-jet-20260925/verify_g23_zero.py"
+  ],
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/queue/w16.yaml": "56711e1272fa58a7c86ab12e9556636eef29b42244008e80a1384bf5ad9626d6",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/freeze.json": "fddb2833ce94e03da3455d42b4aa51d2cc294a160857f845c585b1b452b071a3",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-20260925-z3.md": "a63a99655b348ccededff2174604ea025375cf24b7abe935b0aabcf156df8e8a",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-continuation-luna-low-20260925/review.md": "468baef5afe3c6dfe573ad3b78a1e26ead8c0bd46d286070d9f3e9534a0f31a8",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/result.md": "11c63211d2a7a3702c9bce58dcf420ee0bbbc94fb3629fe8efa0455b20d5ee1e",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/freeze.json": "ff12a020ee1549e1e4279a3fd2d0ce07af83ea6f70c0af3d5eefb72a1380a77c",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/result.md": "6d9b1467b46ea6f0b0c2c1ef78cc7cf3244cc5074a3e0ba8f926c5459cc0ba8a",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/freeze.json": "983643804816b102bee54092623bf7e26d0d11c4e0370ba469cf2579a8a89db5",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-lower-H-boundary-jet-independent-luna-max-20260925/review.md": "aeb4be65e0df6481bc441c84c0a084d4b6443744847e800f29589d6a784a03d3",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748"
+  },
+  "coefficient_field": "C with alpha,beta,c0,kappa nonzero and lambda=beta^2/alpha^3; exact polynomial identities.",
+  "variable_order": [
+    "x",
+    "u",
+    "z",
+    "alpha",
+    "beta",
+    "c0",
+    "kappa",
+    "C2"
+  ],
+  "denominators": "Only inherited nonzero alpha and c0 in the displayed coefficients.",
+  "localization_or_saturation": "None.",
+  "verifier_run": "python3 research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-G23-zero-jet-20260925/verify_g23_zero.py",
+  "verifier_result": "PASS: direct R2/R3 and J2/J3 extraction, mutated B2 controls, and polynomiality of the forced coefficient contributions to H^P_0..8/H^Q_0..8. R30/R31 not solved.",
+  "hostile_control": "The reviewed exact-profile delta-one control has kappa=0 and a different fixed profile; it is not a control for this nonzero-kappa slice.",
+  "limits": [
+    "Does not solve R30/R31 or any full power/J/H system.",
+    "Does not decide whether C2 is eliminated by later same-array rows.",
+    "No revised nonzero G2/G3, source transfer, promotion, or JC2 conclusion."
+  ]
+}

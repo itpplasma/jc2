@@ -1,0 +1,606 @@
+diff --git a/research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md b/research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
+new file mode 100644
+index 00000000..bf76f37e
+--- /dev/null
++++ b/research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
+@@ -0,0 +1,224 @@
++# Exact source forms: one obstruction and its symplectic repair
++
++2026-09-26. **Scoped no-go / genuine narrowing; independent review required.**
++Capsule `B0/global-differential-lattice/exact-forms`, consumer
++`B0_NEW_GLOBAL_INPUT`. Base HEAD `ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3`.
++No shared-state promotion, staging, commit, or push.
++
++## Frozen frontier and result
++
++For the intended source retain `R=C[P,Q]⊂S=C[x,y]`, `J(P,Q)=κ≠0`,
++the complete actual factorization of `T=Q^r−β^rP^s`, and every normalized
++boundary mark. The archived identity is `H_i dz_i=κβ^(r−1)z_i^Mη_i`,
++`M=(r−1)(s−1)`. Its clean finite defect is `Δ=e/gcd(e,I)−1`.
++The proposed step is that global exactness of canonical source forms supplies
++the missing exclusion of positive finite defects.
++
++The original full-J localized control has a genuine nonzero exactness
++obstruction. A volume-preserving shear removes it on the SAME localized
++surface, while preserving the full two-factor divisor and positive finite
++defects. All polynomial Liouville primitives give the same single class.
++Requiring polynomial primitives for three translated versions is equivalent
++to requiring polynomiality of the pair itself, and supplies no new implication
++from that hypothesis to the missing defect sign.
++
++## 1. The precise obstruction for an actual source
++
++For any rational pair with `dP∧dQ=κ dx∧dy`, define
++
++    λ=P dQ−κx dy,
++    α_(r,s)=rP dQ−sQ dP−(r+s)κx dy.
++
++Both are closed, and the exact identity
++
++    α_(r,s)=(r+s)λ−s d(PQ)                              (1)
++
++shows that their de Rham classes are proportional. For a polynomial Keller
++source they are polynomial and exact in `S`. This assertion needs no
++topological theorem: integrate the `dy` coefficient polynomially in `y`;
++closedness makes the remaining `dx` coefficient independent of `y`, so it
++has a polynomial primitive in `x`.
++
++Let `θ` be ANY polynomial target one-form with `dθ=du∧dv`, and `ψ` any
++polynomial source one-form with `dψ=κdx∧dy`. The same integration proves
++`θ=u dv+dG(u,v)`, `ψ=κxdy+dH(x,y)`. Consequently
++
++    [f*θ−ψ]=[λ].                                       (2)
++
++Thus varying polynomial volume primitives, Euler weights, or target centres
++does not produce independent classes. Pullbacks of closed polynomial target
++one-forms are already exact because those forms have polynomial primitives.
++This is not a claim about arbitrary meromorphic forms with new pole sets.
++
++For a cusp factor, `P=z_i^r,Q=βz_i^s` gives
++`rP dQ−sQ dP=0`. Exactness therefore forces `x dy` to be exact on each
++normalized affine factor. We test this necessary condition on complete
++carriers, rather than declaring every one-form on a curve exact.
++
++## 2. First test: a genuine logarithmic obstruction
++
++Use `B=C[x,y,1/(xz)]`, `z=x²+1`, `h=xy−1`, and
++
++    P=z², Q_old=z³+h/(4x²z), J(P,Q_old)=1,
++    T_old=Q_old²−P³=h(h+8x²z⁴)/(16x⁴z²).
++
++Both prime quotients equal `C[x,1/(xz)]`; the factors are comaximal since
++their difference is the unit `8x²z⁴`. The normalized graphs are
++`y=1/x` and `y=1/x−8xz⁴`, with cusp parameters `z_i=+z,−z`.
++Every missing point on each `P¹_x` is exactly `0,+i,−i,∞`; all other
++points are retained. For the displayed prime equations,
++
++    η_i=dx/x,  H_i=±z²/(2x²),  H_i dz_i=z_i²η_i.
++
++In the ordered four marks, `ord η=(-1,0,0,-1)`,
++`ord H=(-2,2,2,-2)`, and `Δ=(1,-2,-2,1)` on BOTH factors.
++At zero the finite nonzero cusp value is `±1` and ramification is two.
++
++Put `A(x)=2P/P_x−5x=z/(2x)−5x`. Direct differentiation gives
++
++    α_old=2P dQ_old−3Q_old dP−5xdy
++         =d(yA−z/(2x²))+5 dx/x.                        (3)
++
++This class is nonzero in `H¹_dR(B)`. Indeed, integrating the `dy`
++coefficient of any closed form reduces it to `a(x)dx`; partial fractions
++show that exactness is equivalent to zero residues at `0,+i,−i`.
++The three classes `dx/x, dx/(x−i), dx/(x+i)` form a basis. Restriction
++to either displayed graph identifies this same cohomology with that of
++`C[x,1/(xz)]`, so (3) is nonexact factorwise as well as globally.
++The original control alone therefore does NOT falsify an exactness test.
++
++## 3. Second test: exact symplectic repair with all factors retained
++
++Apply the automorphism of B `old y=new y+1/x`, then name the new coordinate
++`y`. It preserves the original volume: `dx∧d(old y)=dx∧dy`. On THIS source,
++
++    P=z², Q=z³+y/(4xz), J(P,Q)=1,
++    T=Q²−P³=y(y+8xz⁴)/(16x²z²).                        (4)
++
++The rational unit is part of T. The actual primes are `T_1=y`,
++`T_2=y+8xz⁴`; their difference is a unit of B, and both quotients are
++`C[x,1/(xz)]`. Their normalized graphs are `y=0,−8xz⁴`, with `z_i=+z,−z`.
++No factor or point is removed. The same four missing marks occur on each,
++and the exact prime-frame data now are
++
++    η_1=η_2=dx,  H_1=z²/(2x), H_2=−z²/(2x),
++    H_i dz_i=z_i²η_i.
++
++| mark, on each factor | ord η_i | ord H_i | Δ | cusp stratum/index |
++|---|---:|---:|---:|---|
++| 0 | 0 | −1 | +1 | finite nonzero ±1 / 2 |
++| +i | 0 | 2 | −2 | zero / 1 |
++| −i | 0 | 2 | −2 | zero / 1 |
++| ∞ | −2 | −3 | +1 | infinity / 2 |
++
++Nevertheless
++
++    α=2P dQ−3Q dP−5xdy=d(yA).                          (5)
++
++Thus exactness holds globally and on both complete affine factors, while
++the positive finite defects persist. No primitive is claimed to extend
++across the deleted original-source divisors; `yA` has a pole at `x=0`.
++The shear is symplectic but not exact symplectic relative to the chosen
++Liouville primitive: `α_old` pulls back to `α+5 dx/x`. There is no
++contradiction with preservation of the volume or with (3).
++
++The finite normalization of the target in the SAME function field is
++`A_control=C[x,Q]`: x satisfies the monic quartic `z²=P`, this ring is
++normal with fraction field `C(x,Q)=Frac B`, and
++`B=A_control[1/(xz)]`. Its degree over `C[P,Q]` is four. This certifies
++that `x=0,+i,−i` are actual missing divisors. It does not replace the source:
++in coordinates `(x,Q)` the original volume is `4xz dx∧dQ`, whereas the
++map's determinant relative to `dx∧dQ` is `4xz`, not one.
++
++This repair is structural. For polynomials F,G, on the localization where
++`F'` is a unit, the pair `P=F(x),Q=G(x)+y/F'(x)` has J=1. If
++`C'(x)=F'(x)G(x)`, then
++
++    P dQ−xdy=d(PQ−xy−C(x)).                            (6)
++
++Hence every such rational cotangent lift has vanishing class (1)-(2).
++Our F=z²,G=z³ has `C=(2/5)z⁵`. This proves an entire exact family and is
++not extrapolation from bounded computations.
++
++## 4. Target recentering retains exactness and every cusp point
++
++This is a translation consequence of (5), not a third attempted mechanism.
++For the SAME repaired pair put `U=P−2,V=Q`. Then
++
++    2U dV−3V dU−5xdy=d(y(2U/P_x−5x)−4z³).             (7)
++
++The complete divisor has one prime equation
++
++    F_*=(4xz⁴+y)²−16x²z²(z²−2)³, T_*=F_* /(16x²z²).
++
++Its quadratic discriminant is `64x²z²(z²−2)³`; `z²−2` has four simple
++roots, so F_* is irreducible over the base fraction field and in B.
++The whole normalization is `t²=z²−2`, `y=4xz(t³−z³)`,
++with `U=t²,V=t³`. All four points `t=0` are retained since `xz≠0` there.
++The finite integral normal extension by t is smooth, and has the same
++fraction field because `t=V/U`; thus no hidden factor or branch is omitted.
++Its projective completion has genus one (four simple branch values of the
++degree-two x-map), with two points at infinity and `t~±x²`.
++
++For this exact prime generator,
++
++    η_F=dx/(8xz t³), H_F=1/(16x²z²), H_F dt=t²η_F.
++
++All missing marks and orders are:
++
++| missing locus | number | ord η_F | ord H_F | Δ |
++|---|---:|---:|---:|---:|
++| x=0, t=±i | 2 | −1 | −2 | +1 |
++| x=±i, t=±sqrt(−2) | 4 | −1 | −2 | +1 |
++| x=∞ | 2 | 7 | 6 | +1 |
++
++At each retained cusp `ord η_F=−2,ord H_F=0`. Both displayed divisors
++have degree zero. The six finite missing points are ramification-two
++points of t, as are the two infinite points; the t-map has degree four
++and total ramification eight. Exactness therefore survives even after all
++cusp-zero points and their ordinary cusp conductors have been retained.
++
++## 5. What a stronger exactness condition really asks
++
++For rational P,Q with J=κ, define
++`α_(a,b)=r(P−a)dQ−s(Q−b)dP−(r+s)κxdy`, with r,s nonzero.
++If these forms have primitives in `C[x,y]` for the three centres
++`(0,0),(1,0),(0,1)`, subtraction gives polynomial primitives of dQ and dP.
++A rational function with zero differential over C is constant; hence P,Q
++are polynomials. Conversely polynomial P,Q make every α_(a,b)
++polynomial and closed, hence polynomially exact by section 1.
++Thus this strengthened translated-primitive requirement is EQUIVALENT to
++the original polynomial-source hypothesis. It is a precise possible
++encoding of that hypothesis, not an additional established sign theorem.
++
++The full assertion `H¹_dR(S)=0` is likewise genuine and absent from B,
++whose H¹ has dimension three. Neither the tested Liouville class nor its
++factor restrictions exhausts it. No argument here deduces a nonzero source
++class from a positive Δ: (4)-(7) refute that implication for the canonical
++family. Declaring all closed B-forms exact would merely rule out B by its
++known holes, without constructing the required source-to-boundary theorem.
++
++## Disposition
++
++**First gap:** polynomial regularity of the common source pair and its
++primitives has not been converted into a boundary condition excluding the
++positive finite defects. Exactness in the actual localized coordinate ring
++does not supply this bridge, even with the complete joint factorization.
++
++**Surviving suffix:** a separately proved source theorem giving
++`ord_p η_i≤ord_p H_i` at every relevant clean finite missing point makes
++`Δ=e/gcd(e,I)−1` vanish and contradicts the reviewed positive ramification
++bound in its exact scope. No source finiteness or perfect pairing is assumed.
++
++**Next distinct test:** exploit simultaneous regular extension of the SAME
++pair and inverse differential frame at every original-source finite prime;
++the repaired control has `Q_y=1/(4xz)` and fails this precise condition.
++Another polynomial choice of Liouville primitive cannot change (2).
++**Nonclaims:** no polynomial Keller counterexample, literal-RNS construction,
++global defect inequality, B0 closure, or parent promotion. The mechanism is
++stopped after the obstruction and its repair, pending genuinely new input.
++
++`certificate.py` directly differentiates the formulas and checks complete
++factors, marks, residues, translated normalization, a polynomial triangular
++positive calibration, and a deliberately nonconstant-J mutation.
++`certificate.json` and `freeze.json` retain the exact bounded evidence.
+diff --git a/research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/certificate.py b/research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/certificate.py
+new file mode 100644
+index 00000000..b2437ec8
+--- /dev/null
++++ b/research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/certificate.py
+@@ -0,0 +1,131 @@
++#!/usr/bin/env python3
++"""Exact Q(x,y) identities; i-valuations use Q(i). No universal inference."""
++import json
++from pathlib import Path
++import sympy as s
++
++x, y, t = s.symbols('x y t')
++z = x*x + 1
++P = z*z
++Q0 = z**3 + (x*y-1)/(4*x*x*z)
++Q1 = z**3 + y/(4*x*z)
++A = 2*P/s.diff(P, x)-5*x
++checks = {}
++
++def zero(name, expr):
++    residual = s.cancel(expr)
++    checks[name] = residual == 0
++    assert checks[name], (name, residual)
++
++def equal(name, value, expected):
++    checks[name] = value == expected
++    assert checks[name], (name, value, expected)
++
++def jac(p, q):
++    return s.diff(p,x)*s.diff(q,y)-s.diff(p,y)*s.diff(q,x)
++
++def alpha(p, q):
++    return [2*p*s.diff(q,x)-3*q*s.diff(p,x),
++            2*p*s.diff(q,y)-3*q*s.diff(p,y)-5*x]
++
++def differential(name, p, q, primitive, dx_extra=0):
++    a,b = alpha(p,q)
++    zero(name+'_dx', a-s.diff(primitive,x)-dx_extra)
++    zero(name+'_dy', b-s.diff(primitive,y))
++    zero(name+'_closed', s.diff(b,x)-s.diff(a,y))
++
++def order_function(expr, point):
++    num,den = s.fraction(s.cancel(expr))
++    if point == s.oo:
++        return s.degree(den,x)-s.degree(num,x)
++    def multiplicity(poly):
++        n = 0
++        while s.simplify(poly.subs(x,point)) == 0:
++            poly = s.diff(poly,x)
++            n += 1
++        return n
++    return multiplicity(num)-multiplicity(den)
++
++def order_form(coeff, point):
++    return order_function(coeff,point) - (2 if point == s.oo else 0)
++
++zero('old_full_J', jac(P,Q0)-1)
++zero('repair_full_J', jac(P,Q1)-1)
++zero('same_surface_shear', Q0.subs(y,y+1/x)-Q1)
++zero('shear_volume', s.diff(y+1/x,y)-1)
++zero('original_volume_in_xQ', 4*x*z*s.diff(Q1,y)-1)
++differential('old_log_class',P,Q0,y*A-z/(2*x*x),5/x)
++differential('repair_exact',P,Q1,y*A)
++differential('repair_shift_exact',P-2,Q1,y*(2*(P-2)/s.diff(P,x)-5*x)-4*z**3)
++zero('sheared_old_primitive', (y*A-z/(2*x*x)).subs(y,y+1/x)-(y*A-5))
++equal('nonzero_log_residue',s.residue(5/x,x,0),5)
++zero('liouville_primitive_dx',P*s.diff(Q1,x)-s.diff(P*Q1-x*y-s.Rational(2,5)*z**5,x))
++zero('liouville_primitive_dy',P*s.diff(Q1,y)-x-s.diff(P*Q1-x*y-s.Rational(2,5)*z**5,y))
++
++marks = [0,s.I,-s.I,s.oo]
++data = {}
++for name,q,factors,graphs,etas,hs in [
++    ('old',Q0,[x*y-1,x*y-1+8*x*x*z**4],
++     [1/x,1/x-8*x*z**4],[1/x,1/x],[z*z/(2*x*x),-z*z/(2*x*x)]),
++    ('repair',Q1,[y,y+8*x*z**4],
++     [0,-8*x*z**4],[1,1],[z*z/(2*x),-z*z/(2*x)])]:
++    T = q*q-P**3
++    denominator = 16*x**(4 if name=='old' else 2)*z*z
++    zero(name+'_complete_factorization',T-factors[0]*factors[1]/denominator)
++    unit_difference = 8*x**(2 if name=='old' else 1)*z**4
++    zero(name+'_comaximal_unit',factors[1]-factors[0]-unit_difference)
++    records=[]
++    for j in range(2):
++        zi = (-1)**j*z
++        zero(f'{name}_{j}_graph',factors[j].subs(y,graphs[j]))
++        zero(f'{name}_{j}_P',P-zi**2)
++        zero(f'{name}_{j}_Q',q.subs(y,graphs[j])-zi**3)
++        zero(f'{name}_{j}_eta',1/s.diff(factors[j],y)-etas[j])
++        zero(f'{name}_{j}_H',s.cancel(T/factors[j]).subs(y,graphs[j])-hs[j])
++        zero(f'{name}_{j}_adjunction',hs[j]*s.diff(zi,x)-zi**2*etas[j])
++        orders=[[int(order_form(s.sympify(etas[j]),p)),int(order_function(hs[j],p))] for p in marks]
++        defects=[a-b for a,b in orders]
++        equal(f'{name}_{j}_all_defects',defects,[1,-2,-2,1])
++        records.append({'prime':str(factors[j]),'marks':['0','i','-i','infinity'],
++                        'eta_H_orders':orders,'defects':defects})
++    data[name]=records
++
++f = z*z-2
++F = (4*x*z**4+y)**2-16*x*x*z*z*f**3
++yn = 4*x*z*(t**3-z**3)
++def curve_zero(name,expr):
++    num=s.fraction(s.cancel(expr))[0]
++    zero(name,s.rem(num,t*t-f,t))
++zero('shift_complete_factorization',Q1**2-(P-2)**3-F/(16*x*x*z*z))
++zero('shift_discriminant',s.discriminant(F,y)-64*x*x*z*z*f**3)
++equal('shift_squarefree_quartic',s.gcd(f,s.diff(f,x)),1)
++equal('shift_four_cusps_retained',s.gcd(f,x*z),1)
++curve_zero('shift_normalization_equation',F.subs(y,yn))
++curve_zero('shift_normalization_U',P-2-t*t)
++curve_zero('shift_normalization_V',Q1.subs(y,yn)-t**3)
++curve_zero('shift_prime_eta',1/s.diff(F,y).subs(y,yn)-1/(8*x*z*t**3))
++zero('shift_adjunction',s.Rational(1,16)/(x*x*z*z)*(2*x*z/t)-t*t/(8*x*z*t**3))
++# Smooth x-local parameters at all punctures; t is a nonzero unit at finite marks.
++shift_orders=[[order_form(1/(8*x*z),p),order_function(1/(16*x*x*z*z),p)] for p in marks[:3]]
++shift_orders.append([order_form(1/(8*x*z),s.oo)+6,order_function(1/(16*x*x*z*z),s.oo)])
++equal('shift_all_missing_orders',shift_orders,[[-1,-2],[-1,-2],[-1,-2],[7,6]])
++equal('shift_eta_degree',2*(-1)+4*(-1)+2*7+4*(-2),0)
++equal('shift_H_degree',2*(-2)+4*(-2)+2*6,0)
++
++# Independent positive calibration on a polynomial triangular automorphism.
++pcal,qcal=x,y+x*x
++zero('polynomial_calibration_J',jac(pcal,qcal)-1)
++differential('polynomial_calibration_exact',pcal,qcal,x**3/3-3*x*y)
++zero('calibration_complete_cusp',(qcal*qcal-pcal**3).subs({x:t*t,y:t**3-t**4},simultaneous=True))
++# Deliberately break full J. Closure must detect the mutation.
++bad=Q1+y
++zero('mutation_J_signature',jac(P,bad)-(1+4*x*z))
++ba,bb=alpha(P,bad)
++zero('mutation_nonclosed_signature',s.diff(bb,x)-s.diff(ba,y)-20*x*z)
++equal('mutation_is_rejected',s.cancel(s.diff(bb,x)-s.diff(ba,y)) != 0,True)
++
++out={'scope':'Exact identities over Q(x,y); complete point valuations over Q(i); no universal sign proof',
++     'checks_passed':len(checks),'all_passed':all(checks.values()),'checks':checks,
++     'complete_two_factor_data':data,'shift_missing_orders':[[int(a),int(b)] for a,b in shift_orders]}
++Path(__file__).with_name('certificate.json').write_text(json.dumps(out,indent=2)+'\n')
++print(json.dumps({'checks_passed':len(checks),'all_passed':all(checks.values())}))
+diff --git a/research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/certificate.json b/research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/certificate.json
+new file mode 100644
+index 00000000..58267240
+--- /dev/null
++++ b/research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/certificate.json
+@@ -0,0 +1,233 @@
++{
++  "scope": "Exact identities over Q(x,y); complete point valuations over Q(i); no universal sign proof",
++  "checks_passed": 70,
++  "all_passed": true,
++  "checks": {
++    "old_full_J": true,
++    "repair_full_J": true,
++    "same_surface_shear": true,
++    "shear_volume": true,
++    "original_volume_in_xQ": true,
++    "old_log_class_dx": true,
++    "old_log_class_dy": true,
++    "old_log_class_closed": true,
++    "repair_exact_dx": true,
++    "repair_exact_dy": true,
++    "repair_exact_closed": true,
++    "repair_shift_exact_dx": true,
++    "repair_shift_exact_dy": true,
++    "repair_shift_exact_closed": true,
++    "sheared_old_primitive": true,
++    "nonzero_log_residue": true,
++    "liouville_primitive_dx": true,
++    "liouville_primitive_dy": true,
++    "old_complete_factorization": true,
++    "old_comaximal_unit": true,
++    "old_0_graph": true,
++    "old_0_P": true,
++    "old_0_Q": true,
++    "old_0_eta": true,
++    "old_0_H": true,
++    "old_0_adjunction": true,
++    "old_0_all_defects": true,
++    "old_1_graph": true,
++    "old_1_P": true,
++    "old_1_Q": true,
++    "old_1_eta": true,
++    "old_1_H": true,
++    "old_1_adjunction": true,
++    "old_1_all_defects": true,
++    "repair_complete_factorization": true,
++    "repair_comaximal_unit": true,
++    "repair_0_graph": true,
++    "repair_0_P": true,
++    "repair_0_Q": true,
++    "repair_0_eta": true,
++    "repair_0_H": true,
++    "repair_0_adjunction": true,
++    "repair_0_all_defects": true,
++    "repair_1_graph": true,
++    "repair_1_P": true,
++    "repair_1_Q": true,
++    "repair_1_eta": true,
++    "repair_1_H": true,
++    "repair_1_adjunction": true,
++    "repair_1_all_defects": true,
++    "shift_complete_factorization": true,
++    "shift_discriminant": true,
++    "shift_squarefree_quartic": true,
++    "shift_four_cusps_retained": true,
++    "shift_normalization_equation": true,
++    "shift_normalization_U": true,
++    "shift_normalization_V": true,
++    "shift_prime_eta": true,
++    "shift_adjunction": true,
++    "shift_all_missing_orders": true,
++    "shift_eta_degree": true,
++    "shift_H_degree": true,
++    "polynomial_calibration_J": true,
++    "polynomial_calibration_exact_dx": true,
++    "polynomial_calibration_exact_dy": true,
++    "polynomial_calibration_exact_closed": true,
++    "calibration_complete_cusp": true,
++    "mutation_J_signature": true,
++    "mutation_nonclosed_signature": true,
++    "mutation_is_rejected": true
++  },
++  "complete_two_factor_data": {
++    "old": [
++      {
++        "prime": "x*y - 1",
++        "marks": [
++          "0",
++          "i",
++          "-i",
++          "infinity"
++        ],
++        "eta_H_orders": [
++          [
++            -1,
++            -2
++          ],
++          [
++            0,
++            2
++          ],
++          [
++            0,
++            2
++          ],
++          [
++            -1,
++            -2
++          ]
++        ],
++        "defects": [
++          1,
++          -2,
++          -2,
++          1
++        ]
++      },
++      {
++        "prime": "8*x**2*(x**2 + 1)**4 + x*y - 1",
++        "marks": [
++          "0",
++          "i",
++          "-i",
++          "infinity"
++        ],
++        "eta_H_orders": [
++          [
++            -1,
++            -2
++          ],
++          [
++            0,
++            2
++          ],
++          [
++            0,
++            2
++          ],
++          [
++            -1,
++            -2
++          ]
++        ],
++        "defects": [
++          1,
++          -2,
++          -2,
++          1
++        ]
++      }
++    ],
++    "repair": [
++      {
++        "prime": "y",
++        "marks": [
++          "0",
++          "i",
++          "-i",
++          "infinity"
++        ],
++        "eta_H_orders": [
++          [
++            0,
++            -1
++          ],
++          [
++            0,
++            2
++          ],
++          [
++            0,
++            2
++          ],
++          [
++            -2,
++            -3
++          ]
++        ],
++        "defects": [
++          1,
++          -2,
++          -2,
++          1
++        ]
++      },
++      {
++        "prime": "8*x*(x**2 + 1)**4 + y",
++        "marks": [
++          "0",
++          "i",
++          "-i",
++          "infinity"
++        ],
++        "eta_H_orders": [
++          [
++            0,
++            -1
++          ],
++          [
++            0,
++            2
++          ],
++          [
++            0,
++            2
++          ],
++          [
++            -2,
++            -3
++          ]
++        ],
++        "defects": [
++          1,
++          -2,
++          -2,
++          1
++        ]
++      }
++    ]
++  },
++  "shift_missing_orders": [
++    [
++      -1,
++      -2
++    ],
++    [
++      -1,
++      -2
++    ],
++    [
++      -1,
++      -2
++    ],
++    [
++      7,
++      6
++    ]
++  ]
++}

@@ -1,0 +1,34 @@
+{
+  "task": "W16/delta-one-survivor-lifts/control-review-luna-low",
+  "reviewer": "independent-luna-low",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "audit_checkout_head": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "worktree_patch_sha256": "5daf486fbdb668e2ce36d2f3f804265ee8aad38443f216f90060ca2edaecfbd3",
+  "reviewed_continuation_sha256": "c3c14240ba95ccf889f3dc4b09908c77015bc50a92287b223717204475ed0b23",
+  "review_sha256": "51400dc396ff24570c417b7fe0b89f6282195bba9ac7bc05aab66907ba264ba6",
+  "frozen_inputs": [
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/result.md",
+      "sha256": "73f87cdfd3e692b9b1290c5df83f9ba68ecdb961d9f0f5dbf3429ca70146fac8"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/candidate.patch",
+      "sha256": "432b3c8a1f829fea11ee0ea143c3890edd262c4907e09a09213acac1ae80ed82"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+      "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md",
+      "sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"
+    }
+  ],
+  "first_invalid_implication": null,
+  "scope": "Corrected [3,1] ODE sign; compatibility of the stated M1/R1/R2/J1/J2 and top-three H prefix; G1's first appearance at R-row D+1; D>=18 for even d>=4. No full-array completion, polynomial pair, source admission, transfer, or JC2 conclusion."
+}

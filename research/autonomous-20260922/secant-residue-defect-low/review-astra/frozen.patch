@@ -1,0 +1,657 @@
+diff --git a/research/autonomous-20260922/secant-residue-defect-low/checkpoint.md b/research/autonomous-20260922/secant-residue-defect-low/checkpoint.md
+new file mode 100644
+index 00000000..85a94acf
+--- /dev/null
++++ b/research/autonomous-20260922/secant-residue-defect-low/checkpoint.md
+@@ -0,0 +1,233 @@
++# Generic secant residue defect of the sheared surface control
++
++2026-09-22, Astra Low. **AUTHOR-PROOF**, not independently reviewed.
++Base read: `dd6f65e5a781ef523952dc18635db448064e4171`.
++Inputs: `sheared-coboundary-secants/proof.md` and its scoped Astra review;
++`collision-boundary-max/checkpoint.md` (author-level boundary discussion).
++The proof below needs only the reviewed explicit source map, local
++injectivity and generic finite collision fibres.
++
++## Exact claim and carrier
++
++Work over K=C(m,b), with z,w the ordered endpoint X-coordinates on
++Y=mX+b. Put t(z)=-z²+mz+b, s(z)=z-t(z)², k(z)=1+s(z)²t(z),
++P=s k(3k-2), v=k²(k-1), W=t(3k+1)/27. For each output A put
++D_A=(A(z)-A(w))/(z-w), and set h=z-w. In K[z,w,h^-1], let
++
++    I=(D_P,D_v),     J=(D_P,D_v,D_W).
++
++Then
++
++    J = I:P(z)^infinity,
++    length(K[z,w,h^-1]/I) - length(K[z,w,h^-1]/J) = 544.
++
++The removed support consists of 272 geometric ordered points, each of
++length two. Consequently the sum of local Grothendieck residues of the
++Jacobian weight det(d(D_P,D_v)/d(z,w)) loses exactly 544 upon restricting
++to the full-output collision support. Equivalently, ordinary algebra
++trace of the identity loses 544. This is a nonzero exact correction term,
++not a symmetric-weight involution cancellation. It is only a dimension
++trace identity, not a new degree bound for a Keller secant correspondence.
++
++## Structural factorization and local saturation
++
++P has degree 24 and, generically, 24 distinct roots. They split as follows:
++
++* s=0: four roots; k=1 and v=0.
++* k=0: ten roots; v=0.
++* k=2/3: ten roots; v=-4/27.
++
++The three source divisors are reduced and pairwise disjoint; generic
++lines meet them transversally. Their degrees follow immediately from
++s~-z^4 and k~-z^10. Distinct ordered pairs with P=0 and equal v therefore
++number 14*13+10*9=272. No other support is removed by P-localization.
++
++Generically none of these pairs has equal W. One geometric justification
++avoids a large resultant: on P=0, the explicit reviewed full fibres are
++finite, so the full distinct-collision relation over P=0 has dimension
++at most one. Sending an ordered pair to its unique secant line gives a
++constructible subset of dimension at most one in the two-dimensional
++line parameter space. The generic line avoids it. This argument concerns
++the full relation, including cross-k and same-k exceptional sheets.
++
++At such a pair (a,c), h is a unit and P'(a),P'(c) are nonzero. Use local
++coordinates u=P(z), q=P(w). The surface identity is
++
++    v(v+4/27)=P²W.
++
++If the shared value is v0 in {0,-4/27}, set d=2v0+4/27, a nonzero number.
++On each endpoint branch this identity gives
++
++    v(z)=v0+u² W(a)/d+O(u³),
++    v(w)=v0+q² W(c)/d+O(q³).
++
++Modulo D_P, u=q. Hence D_v has order exactly two, because W(a)!=W(c).
++The completed local I-algebra is C[[u]]/(u²), of length two, whereas
++D_W is a unit. Thus J deletes the entire length-two local algebra.
++Away from P=0 the surface identity implies D_W belongs to I after
++localization: modulo D_P and D_v, P²(W(z)-W(w))=0. This proves the
++asserted saturation and support statements once finiteness is known.
++
++For finiteness, the polynomial line map (P,v) is generically injective:
++any positive-dimensional distinct-collision locus would, away from its
++finite P=0 set, also be a positive-dimensional full-output collision
++locus. The latter is finite by the reviewed immersion argument for the
++line map. Thus I and J are zero-dimensional over K. Their local lengths
++add, giving 544 without any large elimination.
++
++At every isolated complete-intersection zero, the local residue of its
++Jacobian is its intersection multiplicity. Apply this to the same two
++functions D_P,D_v at all support points; the removed contribution is
++272*2. At retained support, P is invertible and the ideals agree, so
++there is no extra change of local equations or normalization of residue
++in this comparison. J need not be assigned a new global pair of generators.
++No Euler-Jacobi vanishing claim or low-degree numerator bound is asserted.
++
++## Independent direct-fibre oracle
++
++Take source points (s,t)=(0,0) and (1,-1). They have sheared coordinates
++(X,Y)=(0,0),(2,3), hence lie on Y=3X/2. Direct substitution gives
++(P,v,W)=(0,0,0),(0,0,-1/27), so they are a spurious two-output pair.
++Along that line the derivatives at z=0 and z=2 are respectively
++
++    (P',v',v'')=(1,0,0), (-11,0,-121/2).
++
++Thus, imposing P(z)=P(w)=u, the v difference has quadratic coefficient
+++1/4, exactly (0-(-1/27))/(4/27). This verifies the nonzero length-two
++local defect directly from original polynomials, independently of the
++factor-count argument. Exact SymPy differentiation/substitution produced
++these six rational values; no numerical approximation or elimination was
++used. The full-sheet oracle is the exceptional fibre formula, rather than
++an invalid generic residual-sheet formula with P in its denominator.
++
++## Exceptional lines and nonclaims
++
++The count is over C(m,b), not every specialization. Tangencies can merge
++roots. Moreover genuine P=0 full collisions occur on special lines:
++(s,t)=(1,-1/3),(-1,-1/3) both have
++(P,v,W)=(0,-4/27,-1/27), and both lie on
++
++    Y=(2/9)X+53/81.
++
++Consequently J=I:P^infinity must NOT be asserted fibrewise on that line:
++saturating by P there also deletes these genuine collisions. Global
++closure and specialization of saturation need not commute. Slope zero
++and vertical lines also require their own counts; none is supplied here.
++The direct defective pair above is a local oracle, not certification that
++its entire parameter fibre lies in the generic open set.
++
++Consumer: a proposed global complete-intersection residue mechanism must
++retain this 544 contribution, or justify an actual Keller-specific rule
++that removes its analogue. The control does NOT make all two-equation
++finite-part residue identities survive saturation. Conversely the basic
++residue-Jacobian identity is tautologically a length formula on each
++remaining support; its change alone supplies no contradiction and no
++universal inverse identity. Any stronger global numerator/degree identity
++requires a new theorem. No authority files, commits or pushes changed.
++
++## Continuation: the canonical Keller weight 1/h has nonzero correction
++
++This bounded continuation is also **AUTHOR-PROOF / EXACT-COMPUTATION-SCOPED**.
++It establishes nonvanishing, not a universal secant-degree theorem.
++
++First check the geometric sign independently. For an actual pair (P,Q)
++with constant bracket kappa, put f=D_P, g=D_Q and
++J0=det(d(f,g)/d(z,w)). On their off-diagonal common zero locus, implicit
++differentiation with respect to m,b gives
++
++    pr_z^*(dx wedge dy) = -kappa/(h J0) dm wedge db.
++
++Indeed f_z=P_line'(z)/h, f_w=-P_line'(w)/h, and similarly for g;
++f_m-z f_b=P_y(w), g_m-z g_b=Q_y(w). Cramer's rule shows that the
++coefficient of dz wedge (z dm+db) is
++[P_y(w)Q_line'(w)-P_line'(w)Q_y(w)]/(h J0)=-kappa/(h J0).
++This calculation is on the unramified locus of the secant projection.
++Thus the corresponding trace is -kappa times Res[1/h;f,g].
++
++For the sheared control retain f=D_P, g=D_v. At a removed pair (a_i,a_j)
++over the same v0, write inverse branches
++
++    z_i(u)=a_i+alpha_i u+(beta_i/2)u²+...,
++    v_i(u)=v0+c_i u²+e_i u³+...,
++    alpha_i=1/P'(a_i), beta_i=-P''(a_i)/P'(a_i)^3,
++    c_i=v''(a_i)/(2P'(a_i)^2),
++    e_i=v'''(a_i)/(6P'(a_i)^3)
++          -v''(a_i)P''(a_i)/(2P'(a_i)^4).
++
++Use u=P(z), q=P(w), then a=u-q,q as ordered coordinates. Both changes
++preserve the displayed order and give determinant alpha_i alpha_j.
++Multiplication of the two denominator functions by h changes the
++residue numerator 1/h into h. Elimination of a therefore gives the
++one-variable residue
++
++    Res_(u=0) [(z_i(u)-z_j(u)) z_i'(u)z_j'(u)
++                    /(v_i(u)-v_j(u)) du].
++
++Define
++
++    A0=(a_i-a_j)alpha_i alpha_j,
++    A1=(alpha_i-alpha_j)alpha_i alpha_j
++         +(a_i-a_j)(beta_i alpha_j+alpha_i beta_j).
++
++The exact local correction is
++
++    R_ij=A1/(c_i-c_j)-A0(e_i-e_j)/(c_i-c_j)^2.       (13)
++
++In particular R_ji=R_ij: involution does not cancel this weight.
++All denominators are nonzero on the generic open already specified.
++
++### Exact nonzero certificate with direct polynomial-jet oracle
++
++`weighted_check.py`, run with `sage -python`, computes (13) for every
++ordered pair over the rational line m=b=1, reduced modulo 101. Both root
++polynomials split in GF(101^12). The program verifies that all 24 roots
++are distinct, P' is nonzero, and W-values are distinct within each group.
++It computes the contributions
++
++    v0=0:       68 in GF(101),
++    v0=-4/27:   51 in GF(101),
++    total:      18 in GF(101), nonzero.
++
++This is a rigorous characteristic-zero NONVANISHING certificate for the
++rational correction at m=b=1, not an extrapolation from numerical samples.
++The sum is symmetric in all roots, hence belongs to Q. Its denominators
++are units at 101 by the verified root and W separations; reduction
++therefore commutes with this finite sum. A zero rational value would
++reduce to zero. The nonzero reduction proves nonzero rational value.
++It also proves that the generic rational correction is not identically
++zero. The exact large rational numerator/denominator is not needed.
++
++Independent oracle: the program substitutes the explicit inverse cubic
++jet z_i(u) into the ORIGINAL univariate P and v and verifies
++P(z_i(u))=u+O(u^4), v(z_i(u))=v0+c_i u²+e_i u³+O(u^4).
++It also independently derives c_i=W(a_i)/(2v0+4/27) and
++e_i=W'(a_i)/[(2v0+4/27)P'(a_i)] from the full-output surface equation
++and checks equality at every root. Thus the correction is checked using
++both original polynomial local jets and the independent W-fibre identity,
++without eliminating a large two-variable ideal. Additional ordinary
++rational lines (m,b)=(2,1),(2,3),(3,2) give totals 32,23,70 modulo 101;
++these checks are corroboration, not needed for nonvanishing.
++
++Executable SHA256:
++`225a3f63afefec2d6a0e089eeb9d741be6010c88068ecb80b9cbf85f7cf2b6af`.
++Run output is `weighted-results.log`; final process exited 0. A first
++implementation used an unavailable Sage series O-method and exited 1;
++replacing it with O(u^4) fixed the API error before this successful run.
++No failed mathematical test was suppressed.
++
++### The control's own source-area weight has ZERO correction
++
++This distinction is essential. The control has {P,v}=P², not constant
++Jacobian. Applying the same Cramer calculation to it gives its actual
++source-area weight -P(w)²/h. In the local expression above multiplication
++by u² cancels the order-two denominator, leaving a regular one-form.
++Consequently each removed pair contributes zero for this true control
++source-area weight, not merely zero after summation. This is the exact
++zero/negative control for the proposed symplectic interpretation.
++
++Therefore the requested Keller-transplanted weight 1/h DOES detect the
++saturation defect (nonzero correction), whereas preservation of the
++control's own symplectic source volume does not. A useful next theorem
++must connect constant Jacobian to a global constraint on this weighted
++residue. Nonvanishing of this control correction by itself supplies no
++such global constraint, degree inequality, or unrestricted inversion.
+diff --git a/research/autonomous-20260922/secant-residue-defect-low/weighted_check.py b/research/autonomous-20260922/secant-residue-defect-low/weighted_check.py
+new file mode 100644
+index 00000000..f40c9921
+--- /dev/null
++++ b/research/autonomous-20260922/secant-residue-defect-low/weighted_check.py
+@@ -0,0 +1,41 @@
++from sage.all import *
++p=101
++F=GF(p); R=PolynomialRing(F,'z'); z=R.gen()
++for m,b in [(1,1),(1,2),(2,1),(2,3),(3,2)]:
++ t=-z*z+m*z+b; s=z-t*t; k=1+s*s*t
++ polys=[s*k,3*k-2]
++ degrees=[g.degree() for H in polys for g,e in H.factor()]
++ ext=int(lcm(degrees))
++ print('candidate',m,b,'extension',ext,flush=True)
++ if ext>30: continue
++ E=GF(p**ext,'a'); RE=PolynomialRing(E,'z'); zz=RE.gen()
++ P=s*k*(3*k-2); v=k*k*(k-1); W=t*(3*k+1)/27
++ PP=P.derivative(); PPP=PP.derivative(); vv=v.derivative(2); vvv=v.derivative(3); WP=W.derivative()
++ total=E(0); counts=[]; valid=True
++ for H,v0 in [(s*k,F(0)),(3*k-2,-F(4)/27)]:
++  roots=RE(H).roots(multiplicities=False)
++  if len(roots)!=H.degree() or any(PP(r)==0 for r in roots): valid=False;break
++  if len(set(W(r) for r in roots))!=len(roots): valid=False;break
++  data=[]; d=2*v0+F(4)/27
++  U=PowerSeriesRing(E,'u',default_prec=4); u=U.gen()
++  for r in roots:
++   aa=1/PP(r); bb=-PPP(r)/PP(r)**3
++   c=vv(r)/(2*PP(r)**2); e=vvv(r)/(6*PP(r)**3)-vv(r)*PPP(r)/(2*PP(r)**4)
++   assert c==W(r)/d and e==WP(r)/(d*PP(r))
++   gamma=(3*PPP(r)**2-PP(r)*P.derivative(3)(r))/(6*PP(r)**5)
++   zzjet=U(r)+aa*u+(bb/2)*u**2+gamma*u**3+O(u**4)
++   assert P(zzjet)==u+O(u**4)
++   assert v(zzjet)==U(v0)+c*u**2+e*u**3+O(u**4)
++   data.append((r,aa,bb,c,e))
++  subtotal=E(0)
++  for r,aa,bb,c,e in data:
++   for q,a2,b2,c2,e2 in data:
++    if r==q:continue
++    A0=(r-q)*aa*a2
++    A1=(aa-a2)*aa*a2+(r-q)*(bb*a2+aa*b2)
++    subtotal+=A1/(c-c2)-A0*(e-e2)/(c-c2)**2
++  assert subtotal**p==subtotal
++  counts.append((len(roots),str(subtotal)))
++  total+=subtotal
++ if valid:
++  print('RESULT',m,b,counts,'total',total,flush=True)
+diff --git a/research/autonomous-20260922/secant-residue-defect-low/weighted-results.log b/research/autonomous-20260922/secant-residue-defect-low/weighted-results.log
+new file mode 100644
+index 00000000..4ad31fb3
+--- /dev/null
++++ b/research/autonomous-20260922/secant-residue-defect-low/weighted-results.log
+@@ -0,0 +1,9 @@
++candidate 1 1 extension 12
++RESULT 1 1 [(14, '68'), (10, '51')] total 18
++candidate 1 2 extension 56
++candidate 2 1 extension 12
++RESULT 2 1 [(14, '56'), (10, '77')] total 32
++candidate 2 3 extension 30
++RESULT 2 3 [(14, '51'), (10, '73')] total 23
++candidate 3 2 extension 30
++RESULT 3 2 [(14, '30'), (10, '40')] total 70
+diff --git a/research/autonomous-20260922/sheared-coboundary-secants/proof.md b/research/autonomous-20260922/sheared-coboundary-secants/proof.md
+new file mode 100644
+index 00000000..01c99812
+--- /dev/null
++++ b/research/autonomous-20260922/sheared-coboundary-secants/proof.md
+@@ -0,0 +1,233 @@
++# A whole-plane polynomial primitive with collisions on every affine line
++
++22 September 2026. Astra Max, `sheared_secants_max`.
++Status: **AUTHOR-PROOF**; independent review is required before promotion.
++Source revision: `abd26e9aa9fcd5307e6dcbdd0e12f73a166cf45c`.
++
++## Claim and scope
++
++On the original polynomial plane put
++
++    k=1+s^2 t,    p(k)=k(3k-2),
++    P=s p(k),    v=k^2(k-1),    W=t(3k+1)/27,
++    X=s+t^2,     Y=t+X^2.
++
++The last two functions are polynomial coordinates, with inverse
++`t=Y-X^2`, `s=X-t^2`, and Jacobian one. Let
++
++    Z={P^2 W=v(v+4/27)},    phi:A2_(X,Y) -> Z.
++
++**Theorem.** Every complex affine line in these original coordinates
++contains two distinct points with the same full output `(P,v,W)`.
++Nevertheless `phi` is etale and symplectic, and the regular target
++one-form `beta=-dv/P` satisfies
++
++    phi^*beta=-Y dX-dH,
++    H=st-2t^3/3-X^3/3 in C[X,Y].                       (1)
++
++Thus a whole-plane polynomial primitive does not by itself obstruct a
++collision on every affine line. The target here is the displayed smooth
++affine surface, **not** a polynomial plane target. This does not construct
++a plane Keller pair or resolve unrestricted JC2. In particular, it does
++not remove the missing actual pair of polynomial target coordinates.
++
++The reviewed cubic cover is from
++[`rational-deformation/proof.md`](../rational-deformation/proof.md), with
++its [scoped review](../rational-deformation/review-luna/review.md).
++The closest older [secant control](../backward-collision-inverse-max/polynomial-coboundary.md)
++has no whole-plane polynomial primitive, as its
++[review](../backward-collision-inverse-max/review-astra/polynomial-coboundary-review.md)
++proves. The new information is that (1) and the all-line obstruction hold
++on one and the same source and collision relation. The earlier rational
++secant parametrization is not used in this proof.
++
++## 1. The source primitive and the complete cubic sheets
++
++Direct polynomial identities give
++
++    P^2 W=v(v+4/27),
++    {P,v}=P^2,    {P,W}=2v+4/27,    {v,W}=2PW,
++    dv=P(2t ds+s dt).                                  (2)
++
++Here `{F,G}=F_s G_t-F_t G_s`. The surface is smooth, and at every source
++point either `{P,v}` or `{P,W}` is nonzero. In particular `phi` is locally
++injective in the complex analytic topology. On the target, `beta` is
++regular even at `P=0`, since there
++
++    beta=-(2W dP+P dW)/(2v+4/27).
++
++Its derivative is `dP wedge dv/P^2`, whose pullback is `ds wedge dt`.
++Equation (1) follows by differentiating its displayed polynomial `H`.
++
++For fixed generic output, its three source sheets are indexed by the roots
++`h` of `h^3-h^2=v`, with
++
++    s_h=P/[h(3h-2)],    t_h=(h-1)/s_h^2.               (3)
++
++All three output coordinates agree: the third follows either directly
++from `W=t_h(3h+1)/27`, or from the surface equation when `P!=0`.
++These are all source points because every source point has such a `k`,
++and (3) then recovers both its coordinates.
++
++For completeness, if `P!=0`, the values `v=0,-4/27` leave respectively
++only `h=1,-1/3` in the affine source. The other roots have `p(h)=0`.
++The fibres over `P=0` are exactly:
++
++| Target value | Source points |
++| --- | --- |
++| `v=0, W!=0` | `(0,27W/4)` and `(a,27W)` for the two roots `a^2=-1/(27W)` |
++| `v=0, W=0` | `(0,0)` |
++| `v=-4/27, W!=0` | `(a,9W)` for the two roots `a^2=-1/(27W)` |
++| `v=-4/27, W=0` | none |
++
++This is obtained directly from `P=s k(3k-2)` and the defining source
++formulas. It includes the same-`k` pairs and the cross-`k` pairs over
++`v=0`; no boundary fibre is discarded.
++
++## 2. A rational residual product on each line
++
++Write any affine line in one of the two forms
++
++    L_(b,c): Y=bX+c,
++        X=z, t=-z^2+bz+c, s=z-t^2;                    (4)
++
++    V_c: X=c,
++        t=z, s=c-z^2.                                (5)
++
++Thus `deg_z k=10` in (4), and `deg_z k=5` in (5), for every choice of
++the complex constants. Denote the defining polynomial of the line by
++`F=Y-bX-c` or `F=X-c`, respectively.
++
++After removing the known root `k` from the cubic, the other roots satisfy
++
++    h^2+(k-1)h+k(k-1)=0.                              (6)
++
++Evaluate (3) and `F` on these two roots and form their product
++
++    G(z)=F(s_(h1),t_(h1)) F(s_(h2),t_(h2)) in C(z).  (7)
++
++It is rational because it is symmetric in the two roots. Generically the
++roots give distinct finite source points different from the point (4) or
++(5). If `G` vanishes identically, one of them lies on the same line at a
++generic parameter, which is already a distinct collision. Hence suppose
++that the line has **no** distinct collision; then `G` is nonzero.
++
++Under this supposition, **`G` has no finite zero**. To prove this at an
++arbitrary finite parameter, take local Puiseux branches of the two roots.
++Their source coordinates in (3) are meromorphic. If a branch has a finite
++source limit, the full polynomial outputs at that limit agree with the
++original point. The limit cannot be the original point: local injectivity
++from (2) would then identify the two nearby sheets, contrary to their
++generic distinctness. The no-collision supposition therefore makes the
++limiting value of `F` nonzero.
++
++If a source branch escapes, `h=1+s_h^2 t_h` stays bounded. Consequently
++either `s_h -> infinity, t_h -> 0`, or
++`t_h -> infinity, s_h -> 0`. In the first case `X_h~s_h`, `Y_h~s_h^2`;
++in the second `X_h~t_h^2`, `Y_h~t_h^4`. For either line equation, `F`
++has a pole. Thus each residual factor has either order zero or negative
++order at every finite parameter, proving the assertion, also at all
++exceptional fibres.
++
++## 3. Forced poles over `k=2/3`
++
++Let `z0` be any root of `k-2/3`, with multiplicity `e`, and set
++`q=k-2/3`. The original `s0,t0` are both nonzero. The two residual roots
++have expansions
++
++    h_f=2/3-q+O(q^2),    h_e=-1/3+O(q^2).
++
++Formula (3) gives
++
++    (s_(h_f),t_(h_f)) -> (-s0,t0),
++    s_(h_e)~2s0 q,    t_(h_e)~-1/(3s0^2 q^2).       (8)
++
++The finite point in (8) is distinct from the original. If it is on the
++line, there is the desired collision. Under the standing no-collision
++supposition its `F` value is nonzero. The escaping factor has a pole of
++order `8e` for (4), and `4e` for (5). Therefore the total finite pole order
++of `G` is at least
++
++    8*10=80 for L_(b,c),    4*5=20 for V_c.           (9)
++
++This uses roots with their multiplicities, so multiple intersections with
++the boundary fibre require no genericity assumption. In the nonvertical
++case the finite factor is explicitly `2s0(b-2t0^2)`; in the vertical case
++it is `-2s0`.
++
++## 4. Infinity cannot absorb these poles
++
++Let `xi` be either nontrivial cube root of unity. The roots of (6) at
++infinity can be labelled so that
++
++    h_xi=xi k+(1-xi)/3+O(k^(-1)),
++    p(h_xi)=xi^2 p(k)+O(1).
++
++Consequently, with `A_xi=2(xi^2-xi)/3` and
++`B_xi=4(xi-1)/3`, (3) gives
++
++    s_xi=xi s+O(s/k^2),
++    t_xi=xi^2 t+A_xi/s^2+O(1/(s^2 k)),
++    X_xi=xi X+B_xi t/s^2+O(s/k^2)+O(s^(-4)).        (10)
++
++All these are ordinary Laurent expansions at infinity; both source
++coordinates tend to infinity in (4) and (5).
++
++For (4), `s~-z^4`, `t~-z^2`, so (10) yields
++
++    F_xi=b(xi^2-xi)z+c(xi^2-1)
++         -2xi B_xi z^(-5)+O(z^(-6)).                (11)
++
++Multiplication for `xi=omega,omega^2` gives the following exact leading
++terms:
++
++| Line | Leading term of `G(z)` | `ord_infinity G` |
++| --- | --- | --- |
++| `Y=bX+c`, `b!=0` | `3b^2 z^2` | `-2` |
++| `Y=c`, `c!=0` | `3c^2` | `0` |
++| `Y=0` | `(64/3)z^(-10)` | `10` |
++
++For (5), `s~-z^2`, `t=z`, so
++
++    F_xi=(xi-1)c+B_xi z^(-3)+O(z^(-4)).              (12)
++
++This gives:
++
++| Line | Leading term of `G(z)` | `ord_infinity G` |
++| --- | --- | --- |
++| `X=c`, `c!=0` | `3c^2` | `0` |
++| `X=0` | `(16/3)z^(-6)` | `6` |
++
++A nonzero rational function has divisor of degree zero. Since the
++no-collision supposition allows no finite zeros, (9) would require
++`ord_infinity G>=80` or `>=20`, respectively. Every entry in the two
++tables contradicts that requirement. This proves the theorem for every
++direction and intercept. QED.
++
++## Exact verification and the excluded inference
++
++Run `sage -python check_exact.py` in this directory. The checker derives
++the residual product directly in the quadratic algebra (6), without the
++earlier secant parametrization, and checks the full three output values.
++Its normalized denominators in the ambient source field are
++
++    G_nonvertical:
++        t^2 (3s^2 t+4)^2 (3s^2 t+1)^8,
++    G_vertical:
++        t (3s^2 t+4) (3s^2 t+1)^4.
++
++It verifies the boundary numerator residues and all five infinity cases
++by exact polynomial substitution with symbolic line parameters. An
++additional oracle substitutes an explicit distinct `X=0` collision into
++the original full outputs. Wrong-sign `W` and the injective line `s=0`
++in the unsheared coordinates are negative controls. No finite sampling
++is used to infer the all-line statement; its proof is the divisor count.
++These author checks are not an independent mathematical review.
++
++On the actual collision relation, (1) makes the difference of
++`lambda=-Y dX` equal to `d(H_1-H_2)`, because the two pullbacks of the
++regular target form `beta` agree. Thus the whole-source polynomial
++coboundary condition and the all-line collisions genuinely coexist.
++Only the implication from those properties to an injective line is
++refuted. A proof using further information from an actual joint
++polynomial plane pair remains outside this control's scope.
+diff --git a/research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md b/research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md
+new file mode 100644
+index 00000000..d6dcc335
+--- /dev/null
++++ b/research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md
+@@ -0,0 +1,111 @@
++# Independent audit of sheared cubic-cover secants
++
++Reviewer: fresh Astra Low agent `audit_sheared_all_lines_low`, 2026-09-22.
++
++VERDICT: PASS
++
++REVIEWED SCOPE: For the displayed map from the polynomial source plane to
++`P^2 W=v(v+4/27)`, every affine line in the displayed coordinates `(X,Y)`
++contains a distinct full-output collision. The map is etale and symplectic,
++and its pulled-back target one-form has the asserted polynomial primitive.
++The proof was reconstructed from the frozen packet, without relying on the
++older linked proofs or their reviews.
++
++FIRST BAD BRIDGE: none.
++
++## Frozen inputs
++
++- Base: `abd26e9aa9fcd5307e6dcbdd0e12f73a166cf45c`.
++- `proof.md` SHA-256: `5c503379b1a80583a345f7bcd145a4b7ade7c639baa780392b04bf2a684dbcfd`.
++- `check_exact.py` SHA-256: `5e18bbfc104ee93f5901ad1ce56354a74b7bef0dccfdfe8af1ba38cfd28d4e45`.
++- Candidate patch SHA-256: `a61d7508fc97e4b73d387272e01a1e95be572d4b3430403cbaa6c605b43468e1`.
++
++All supplied digests matched; the stated base is the frozen candidate base, not a claim about the shared checkout's current HEAD.
++
++## Evidence and reconstruction
++
++1. The target is smooth: for `P!=0` its equation has nonzero W derivative;
++   for `P=0`, v is 0 or -4/27 and its v derivative is nonzero. The displayed
++   brackets give a nonvanishing source differential everywhere, including
++   `P=0`. This proves local analytic injectivity. The regular extension of
++   beta follows by differentiating the target equation. Differentiating H
++   gives `-Y dX-dH=-2t ds-s dt`, so both the primitive and symplectic claim
++   follow independently of the line argument.
++
++2. The exceptional fibres are exhaustive. With `P=0`, either s=0 (forcing
++   k=1 and W=4t/27), k=0 (forcing s nonzero, t=-1/s^2 and W=t/27), or k=2/3
++   (forcing t=-1/(3s^2) and W=t/9). These give exactly the table. With
++   `P!=0`, the roots 0 and 2/3 cannot be source sheets. The special cubic
++   levels leave just k=1 and k=-1/3, respectively.
++
++3. The residual quadratic is obtained by exact division of
++   `h^3-h^2-(k^3-k^2)` by h-k. Its two sheets are generically distinct from
++   each other and the original, since k is nonconstant on every listed
++   line. Symmetric multiplication gives a rational function on the line.
++   An identically zero product already yields a distinct collision at a
++   generic finite parameter, outside the finite degeneracy set.
++
++4. The proof does not assume that a zero of a cleared norm numerator is a
++   collision. Instead, under absence of collisions, every finite limiting
++   residual sheet has nonzero F. A finite sheet could not limit to the
++   original point: both branches would then lie in one injectivity
++   neighbourhood with identical outputs. For a nonfinite meromorphic
++   sheet, bounded h and `s_h^2 t_h=h-1` force either a pole of s_h and a zero
++   of t_h, or a pole of t_h and a zero of s_h. Thus X and Y have respective
++   dominant terms s_h and s_h^2, or t_h^2 and t_h^4. Every specified F has a
++   pole. The two Puiseux orders therefore sum to a nonpositive order; no
++   finite zero of G is possible. This covers all exceptional fibres, not
++   merely the generic cubic cover.
++
++5. At k=2/3, implicit differentiation of the residual quadratic gives
++   slopes -1 and 0 for its roots 2/3 and -1/3. As P has leading term 2s_0 q,
++   their source limits are `(-s_0,t_0)` and
++   `(2s_0 q,-1/(3s_0^2 q^2))`. The first is distinct. Its line equation is
++   `2s_0(b-2t_0^2)` or `-2s_0`. If this is zero the theorem is proved
++   directly; otherwise its order is zero. The other factor has pole order
++   8e or 4e. Nonzero leading coefficients of k on the two line types give
++   degree 10 or 5 for all parameters, including tangencies. Hence the
++   finite pole lower bounds 80 and 20 hold without genericity assumptions.
++
++6. The infinity expansions can be recovered directly by solving the
++   quadratic to constant order: `h=xi k+(1-xi)/3+O(k^-1)`. In p(h), the
++   linear coefficient becomes `-2xi^2 k`, giving
++   `p(h)=xi^2 p(k)+O(1)`. Substitution yields the stated A and B. For a
++   nonvertical line, `t/s^2=-z^-6+O(z^-7)` and X=z; the first correction to
++   F is consequently `-2xi B z^-5`. For a vertical line,
++   `t/s^2=z^-3+O(z^-5)`. Products use
++   `(xi-1)(xi^2-1)=3` and `xi*xi^2=1`. They give exactly
++   `3b^2 z^2`, `3c^2`, `(64/3)z^-10`, `3c^2`, and `(16/3)z^-6` in the five
++   disjoint parameter cases. The remainder orders are strictly smaller
++   than the retained terms, also for b=c=0. Cancellation cannot create an
++   unlisted parameter case.
++
++7. For a nonzero rational G with no finite zeros, its order at infinity
++   equals the total finite pole order. The listed orders -2, 0, 10, 0, 6
++   contradict the relevant lower bounds. This proves the universal line
++   assertion.
++
++The author checker was run with `sage -python .../check_exact.py` and
++exited 0 with its PASS report. This is a reproduced author computation,
++not an independently implemented computational oracle. The independent
++evidence here is the preceding mathematical reconstruction, especially
++the finite-limit and infinity arguments.
++
++REPLACEMENT ARGUMENT: none required.
++
++CONDITIONAL SUFFIX THAT SURVIVES: The collision-relation coboundary follows
++by pulling back the same regular target form to both factors. No added
++condition is needed for this displayed source and target.
++
++UNNECESSARY DEPENDENCIES: The older rational secant parametrization and
++previous cubic-cover review are unnecessary for this proof. The exact
++checker corroborates identities but is not needed for the divisor proof.
++
++NON-CLAIMS: No actual polynomial plane target coordinates, plane Keller
++counterexample, universal inverse identities, or unrestricted JC2 result
++are established. Only the implication from a whole-source polynomial
++coboundary to existence of an injective affine line is contradicted in
++this smooth affine surface setting. No repository evidence is promoted.
++
++REOPENING CONDITION: A change to the source map, shearing coordinates,
++target, or decisive line/sheet argument requires a new scoped review.

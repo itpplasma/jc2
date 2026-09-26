@@ -1,0 +1,72 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925",
+  "base_commit": "5c9c0c366e59439176a9131c6fcb939174ffd7f8",
+  "workspace_head_at_freeze": "5c9c0c366e59439176a9131c6fcb939174ffd7f8",
+  "origin_main_at_freeze": "5c9c0c366e59439176a9131c6fcb939174ffd7f8",
+  "disposition": "AUTHOR-PROOF / INDEPENDENT REVIEW PENDING",
+  "claim_scope": "For the specified U0/U1 carrier only, give an exact valuation and Laurent-coefficient criterion for A intersect C[x,y], and prove that its order-zero restriction map onto C[w0] x C[w1] is surjective. This realizes the reviewed seven boundary maps by original source polynomials, but does not impose the exact Jacobian or the full-normalizer source contract.",
+  "strongest_falsifier": "A source polynomial with both displayed chart orders nonnegative but whose chart pullback fails membership in one A_i; an error in either coefficient-order formula or any explicit separator identity; or a pair of boundary polynomials outside the image of the claimed restriction map.",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md",
+    "sha256": "ae42573acc610f467e7117c3a65eb21babbd74c779fd8b96ae7d18073c43bc42"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/candidate.patch",
+    "sha256": "ac55098c09621f24cde850a00ee3c7ba1a907d7c250b661690c23a113c0f9e7d"
+  },
+  "input_policy": "The candidate patch adds result.md under this owned continuation directory. The exact base commit and all uncommitted mathematical inputs are pinned below by their live byte hashes.",
+  "source_pins": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b",
+      "role": "exact two-chart substitutions, common-ring presentation, and seven boundary maps"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md",
+      "sha256": "6900d8e01c63dca4089cd3ad27bb3afd686a82d6ab033bcb9bb55a0510ca6cd8",
+      "role": "independent review of carrier/common-ring calculations and scope boundary"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/children/common-ring-audit.md",
+      "sha256": "8cb8f1e34883ef7a4da64a523f203c42b41b1519f0eaa26b04d4b739c682bf41",
+      "role": "corrected source substitutions and common-ring computation"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/freeze.json",
+      "sha256": "df39c28cd66785d31aefab272672c20a975daac9b23064e992607492e4b5da54",
+      "role": "provenance for the reviewed carrier packet and its inputs"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458",
+      "role": "seven actual-root values and local multiplicities"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c",
+      "role": "independent review of the seven-root local adapter; global grouping remains open"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md",
+      "sha256": "39daebf147889f1d8d3ac5893af6e1662fcce168928540c3ed4e7b5d108febac",
+      "role": "closest two-curve finite-order source-polynomial lifting control"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md",
+      "sha256": "cfc00fc048df4374e7e249a90feb11d8efe4c3073296cecb7d26eebb1055006d",
+      "role": "review scope of the finite-order control; not a review of this candidate"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/result.md",
+      "sha256": "c8d8a9ecda041dd8e00e57be2fe7032b0b32b5d0c4b22c4557db944893b44a9a",
+      "role": "prior scoped cross-chart no-go checkpoint"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/global-intersection/review-luna-independent/review.md",
+      "sha256": "c375e113916ecf664affaf49960a3f36382a7872ad9430df4f6f44ed9b14e0db",
+      "role": "independent review limiting the prior packet to its displayed inputs"
+    }
+  ],
+  "not_used": "No finite-jet or positive-order source lift, no exact Jacobian construction or obstruction, no full-normalizer source transfer, no prime grouping, and no m=9 or JC2 exclusion. The two specified charts are not asserted to exhaust the normalizer.",
+  "independent_review_required": true
+}

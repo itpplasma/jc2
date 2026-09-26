@@ -1,0 +1,93 @@
+{
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "status": "frozen inputs; author continuation; no authority promotion",
+  "scope": "Same actual retained marked m=9 residue maps: compute every conclusion forced about delta modulo three and complete root-fiber contact/index ledgers from reviewed source identities; identify the first adapter gap.",
+  "inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "b2fa25afe604f413e8649a827d50b316195a49a46f373e18cfec2a3654cee017"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/result.md",
+      "sha256": "513c17804a49014db3c13403eda65105ec77e83c4cbcc9149926b7eccd432722"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/freeze.json",
+      "sha256": "39b6159f1f287177ce2bb5bd57a7d2f4f476e62342d27d22451f47ba0e4b2146"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/review-luna-max/review.md",
+      "sha256": "d0d384d68da432283a45876a86fadab7f25027f6056458237b98382ff924fa49"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md",
+      "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json",
+      "sha256": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md",
+      "sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md",
+      "sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-etale-branching-20260924.json",
+      "sha256": "329e5f4028c5d3c27b1a501e8d2339e0448114c0903c56812bef4efe2b5d4de0"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md",
+      "sha256": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json",
+      "sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/result.md",
+      "sha256": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/freeze.json",
+      "sha256": "84c365f10288dc225fecfe2b5fccdc4f672b9bcbeb4b0e4a5da0d2732ec4bdcf"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md",
+      "sha256": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json",
+      "sha256": "e52892cb9b7d168798250638fc890a9ebc3d57bc194146fae1a86e9145f1224f"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1"
+    }
+  ],
+  "nonclaims": [
+    "No curve-level control is used as an actual source.",
+    "No actual degree modulo three or full numerical root-fiber allocation is asserted.",
+    "No missing-prime RH bound is transferred to retained marked primes."
+  ],
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/continuation-20260925/contact-table/result.md",
+  "candidate_sha256": "2e61383635c1e97538fc0e0600d624917b502012c6bfc77444e502de6e63b6da",
+  "candidate_addfile_patch_sha256": "08f99bc4095cf261101655bcb9310c2e6f6f7ca3b7af47a0146a203b12d33b7a",
+  "reviewed_candidate_sha256_before_wording_repair": "b9855f3d012a65a246abc8b2dce1c74cf7cfa2ce8b527fdabe12ef4005765083",
+  "post_review_scope_clarification": "Narrowed all ramification to finite-target ramification, as explicitly qualified in the independent review; no mathematical hypotheses or identities changed."
+}

@@ -1,0 +1,41 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence",
+  "base_commit": "06d08b08e42b43ca7d16b8492f40c9781ff07461",
+  "base_authority_sha256": {
+    "docs/proof-graph.yaml": "3a032bff813fb61dd911141e90031d6dd6a04bb07f77c3a439461061dce55a8d",
+    "docs/queue/row8c-geometry.yaml": "1339d69e143fa39d743854f7fc77633105752fb8977fea6e03561343cac31cf1"
+  },
+  "candidate_files": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/result.md": "d6a542c305920bab7b08f1483675f58c57e74eed1a4547e47d5c2969ac2ff250",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/hostile-control/result-20260924.md": "64c0ae4c5cb022fbb64d0ac30cc5af75a43d2812e93b0bda1b870fa1095b7358"
+  },
+  "candidate_patch": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/vertical-incidence/candidate.patch",
+  "candidate_patch_sha256": "63da0a72e4f889e88c16f5fdd9b56e0034df1213a71dcb5e7454486aef1f1aa8",
+  "graph_nodes_at_base": [
+    "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+    "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+    "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+    "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION"
+  ],
+  "reviewed_context": {
+    "ROW8C_SPLIT_CHART_TWO_PRIME_GLUING": {
+      "result": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "review": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md"
+    }
+  },
+  "input_sha256": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md": "0ce1eb1b0c3be542e109b037a18dabe6e184faefeef4a7413e58a38e80231031",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-20260924/review-20260924.md": "0e1302f438a14abadde1cde98e311ac8b818c888d4364799a6be0795d6ada94d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md": "b0322f178c10a946094c0c39175b10a9768e196839c59115f2609d0fe4d0fa4e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/review-luna-low/review.md": "8c4145e32495477139a469504c13cde64cd73c7c3f35894ace198f64e8fff185",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94"
+  },
+  "status": "AUTHOR-PROOF; independent review pending"
+}

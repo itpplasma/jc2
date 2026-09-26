@@ -1,0 +1,19 @@
+{
+  "task": "UFC/global-differentials/log-lattice",
+  "consumer": "UFC_SIGN",
+  "base_commit": "770d870f66b58c6869f3ddec12554760425113af",
+  "evidence_status": "SCOPED NO-GO / author proof; independent review pending",
+  "disposition": "The full logarithmic differential lattice has determinant exactly the full Jacobian divisor identity; its local crossing law survives the rational full-J mixed-sign control unchanged.",
+  "inputs": {
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+    "research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/result.md": "896cf132276a0ed7337c9440adac7d990bb9179a3ffe249423c6858c6b954319",
+    "research/jobs/UFC/pointwise-gamma/gamma-control/result.md": "caad3f77397337a6704bd905c39714a6e75e06bca799d66075b3a7a32b5a4511",
+    "research/jobs/UFC/relative-picard/normal-function/result.md": "1321639234485699ac498aab0e78820e120643b2512eb6b65e6f3745499929cd",
+    "research/coord-20260924/UFC-cross-component-gluing/result.md": "8be9ed7c8ff011fa5de210cb64da6cd89152f04ee9d5721a1c72b1a71dce3eb1"
+  },
+  "packet_sha256": {
+    "research/jobs/UFC/global-differentials/log-lattice/result.md": "6343985f7625e2ab2ddb2594fbb4afb649812baae4dc70146a835d733852a636"
+  },
+  "authority_files_edited": false,
+  "commit_or_push": false
+}

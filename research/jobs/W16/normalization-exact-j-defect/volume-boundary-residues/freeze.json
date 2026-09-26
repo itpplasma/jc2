@@ -1,0 +1,165 @@
+{
+  "task": "W16/normalization-exact-j-defect/volume-boundary-residues",
+  "base_commit": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "head_at_freeze": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "context_command": "python3 scripts/proof_context.py job W16/normalization-exact-j-defect/volume-boundary-residues",
+  "scope_graph_ids": [
+    "W16_SCOPE_ASSEMBLY",
+    "W16_ALL_CHARTS_NORMALIZATION_IDENTITY",
+    "W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION",
+    "W16_RETAINED_POLE_DERIVATION_MODULE_NOGO"
+  ],
+  "candidate": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/result.md",
+    "sha256": "d3fbc4883523595a76377b049f7eb61b933b657ff6587387f51644d21e1c2bf7"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/candidate.patch",
+    "sha256": "1e141d024d47ff85125fc81d03dba3906efac065267d251dcf5c376aec2ca35b",
+    "scope": "adds result.md only"
+  },
+  "frozen_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "sha256": "9d4adae9bb781d796f7a2426c782e4267b48adb2180e04f81e6d85fecfce7998",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "c245c020eb34bd08d3b7f398f8cb725dcf7aa26ea017fef45eaed59ea136b8f0",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "ded38285b3fa6ed4ebd1386f7ba97e604fcce3d641af5dbca93cfbefd053d6f1",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md",
+      "sha256": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md",
+      "sha256": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md",
+      "sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md",
+      "sha256": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md",
+      "sha256": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md",
+      "sha256": "efbb551e0ec17e6893bebb5e83238cc48dfeb348c0df36f5de4ed93068d8555a",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md",
+      "sha256": "1049853fb4941e486af7fda0b81120e060ecdf11f8782b2b25b35cd5661c718a",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md",
+      "sha256": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/result.md",
+      "sha256": "da1f9669dfaaba7e65404641821fd75aa24a746100d747cd50d1fc530a9b3b82",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md",
+      "sha256": "121aa85747cd97fe5f22b6a3730c988b9252338370b55d4d2b03a7b5219a72ab",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md",
+      "sha256": "116f82f01dc3780654feac735fbfd47192056ada7bb98556233cd0d5802ace67",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md",
+      "sha256": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md",
+      "sha256": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+      "tracked_at_base": true,
+      "worktree_status": "clean"
+    }
+  ],
+  "result": "One polynomial H gives simultaneous principal parts of kappa*x*dy across all strict and exceptional boundary components; component residues vanish. No W16 exclusion follows without a new source-specific restriction on H.",
+  "review_status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "external_literature": "none used",
+  "authoritative_state_changed": false,
+  "commit_or_push": false,
+  "review": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/review-independent-luna-low-20260925/review.md",
+    "sha256": "d58fae57f28723efd9da0a689d5d228205fd3fe52c62646a4c89eeb4a5889e72"
+  },
+  "reviewer_provenance": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/review-independent-luna-low-20260925/provenance.json"
+}

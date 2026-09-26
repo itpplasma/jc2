@@ -1,0 +1,57 @@
+{
+  "base_commit": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+  "candidate_patch": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/candidate.patch",
+  "candidate_patch_scope": "result.md only; freeze metadata is not part of candidate patch",
+  "candidate_patch_sha256": "c2f19cbd927203c32c857fb2dabfd047e47a8a77f7a7e5a12eda4d7e15b45411",
+  "candidate_sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458",
+  "concurrent_uncommitted_authority_patches": {
+    "docs/proof-graph.yaml": {
+      "base_blob_sha256": "cd100c67cde63dbb9eb15db24e03711c5bd7bbd7f99e964ca2c54922b53fccd7",
+      "disposition": "Concurrent controller/worker authority update observed after freeze; exact source inputs above remain pinned to base. Appended/narrowed sibling nodes only; not incorporated into this result.",
+      "uncommitted_diff_sha256": "5a1364bb7b2e75aa22d90fc6d342f95786bdd95c05a919ac97f3d98bebff8010",
+      "worktree_blob_sha256": "92f7e571a13313ff095492caa56cbfa8b5d05289075e0e3d452188fe56b8d583"
+    },
+    "docs/queue/row8c-geometry.yaml": {
+      "base_blob_sha256": "c8a23230637017b0a0685d3393a77f2833715b0e578aa5a4dbcd9ca8f1a3a8a0",
+      "disposition": "Concurrent controller/worker authority update observed after freeze; exact source inputs above remain pinned to base. Appended/narrowed sibling nodes only; not incorporated into this result.",
+      "uncommitted_diff_sha256": "8346119b116d2f316631d2a12b60ee16aa8d4452e40389e964246d700ce1c59a",
+      "worktree_blob_sha256": "83c112a15469b2511b7fd77323d7c871919f701e5577c94b2c831f6c0cb50cd1"
+    }
+  },
+  "fetched_origin_main": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+  "inputs": {
+    "docs/proof-graph.yaml": "cd100c67cde63dbb9eb15db24e03711c5bd7bbd7f99e964ca2c54922b53fccd7",
+    "docs/queue/row8c-geometry.yaml": "c8a23230637017b0a0685d3393a77f2833715b0e578aa5a4dbcd9ca8f1a3a8a0",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json": "e52892cb9b7d168798250638fc890a9ebc3d57bc194146fae1a86e9145f1224f",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+    "research/coord-20260924/normalizer-residue-budget/result.md": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213",
+    "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/result.md": "cca653a0b181ac425d0dc982d6c994bb8a59551654a3b6ec8197172c532e8e4d",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/review-final-174a/review.md": "27e751e6e18230f4c4247a2447899c2ff3f77f2ae1d911007f9dd6df6bf40042",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/source-pins.json": "4eebb6a234530b16e2cd9385f89b7ffd97736c031054b33df3d1c469f918b723",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/context.txt": "e0c73842011966ea1b0790c9c5bd3b0c269aa8e125f677160a9ab0e58f5bfc25",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result-center-invariant-20260924.md": "b09cc4eca57904124a2143eb230e8fb8c308d807caf3a89f3ac16c2c4bf4baf4",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/review-luna/review.md": "4d62d73ada8ff409fafcaa58db9dc85243d777c939365f80a753f8f4fb3380ee",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result.md": "a1f89575f4ae09fd4fc228c4ff9eeabe0db2e7b164dc1fea1bcaabd945740fa6",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+  },
+  "job": "ROW8C_GEOMETRY/m9-all-source-obstruction/root-support",
+  "review_boundary": "Audit the local expansion on both actual M_i charts, the extension from the two marks to all seven roots, the retained/missing/exceptional distinctions, signed valuation notation, RH and weighted contact equations, and all stated non-claims. Do not promote a parent.",
+  "status": "AUTHOR-PROOF; independent review pending",
+  "verification": "No computational claim. Exact root formulas and source identities are pinned reviewed dependencies; the new local expansion is derived in result.md."
+}

@@ -1,0 +1,17 @@
+{
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/result.md",
+    "sha256": "ffa72c4f31773bffd6d44070ea0b7951d8ad263a706b23a76ffc2f1e1e0fe646"
+  },
+  "source_pin_manifest": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-pins.json",
+    "sha256": "d9b320c092269a48b626eaeb1844cea2fa2312dedecb04a0370feec26085812f"
+  },
+  "status": "NARROWED; independently reviewed PASS WITH SCOPE",
+  "independent_review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/review-luna/review.md",
+    "sha256": "4440acc1ae319adecaae0a766edaba264d9bca7066185bfede5264e2e1fc7a34",
+    "verdict": "PASS WITH SCOPE"
+  }
+}

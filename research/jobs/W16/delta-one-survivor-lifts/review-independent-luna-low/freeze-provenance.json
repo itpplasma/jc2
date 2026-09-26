@@ -1,0 +1,22 @@
+{
+  "review": "W16 delta-one low-row packets; q_chart=1 same-source scope only",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "frozen_version": "Original residual-31-dge4 packet; no versioned correction was present at freeze time.",
+  "reviewed_patch_bundle": {
+    "description": "SHA-256 over the exact path, NUL, byte-length, and contents for the two candidate result/patch pairs, concatenated in the order listed below.",
+    "sha256": "0216549e4440a364cb52d2823450317290506bb29f8dfa94db7b67599a7cbffc"
+  },
+  "inputs": [
+    {"path":"research/jobs/W16/delta-one-survivor-lifts/square-resonance/result.md","sha256":"5ab559b475f32e88b3527ca7358498d050ee0eee04a4a856de6e505b0f70fc60"},
+    {"path":"research/jobs/W16/delta-one-survivor-lifts/square-resonance/candidate.patch","sha256":"5fa222a948603ad895fc9458fe0dd2d294e403f88a3e34ece790e06429e1935f"},
+    {"path":"research/jobs/W16/delta-one-survivor-lifts/square-resonance/freeze.json","sha256":"2a617029d9113ad093f8f7757dc7467adf4d52d3ad4c9d836f18e06bf2e615a3"},
+    {"path":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/result.md","sha256":"73f87cdfd3e692b9b1290c5df83f9ba68ecdb961d9f0f5dbf3429ca70146fac8"},
+    {"path":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/candidate.patch","sha256":"432b3c8a1f829fea11ee0ea143c3890edd262c4907e09a09213acac1ae80ed82"},
+    {"path":"research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/freeze.json","sha256":"4cd783fc662803eb272c188a3f08900c63479a6eb5934d6a868c4c05b4bb1c23"},
+    {"path":"research/jobs/W16/strict-delta-one/strict-membership/result.md","sha256":"7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"},
+    {"path":"research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md","sha256":"2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99d5d89e6c9"},
+    {"path":"research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md","sha256":"b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"},
+    {"path":"research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md","sha256":"0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"}
+  ],
+  "scope_note": "No canonical graph, queue, PLAN, status, commit, or push was changed. The review is an audit of equation algebra and queue-scope arithmetic only."
+}

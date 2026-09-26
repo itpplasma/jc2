@@ -1,0 +1,63 @@
+{
+  "base_commit": "cb30d45f1e5ae7d82311c610c0e0a0989f24d840",
+  "base_check": "Fetched origin/main before writing; at that check HEAD, main, and origin/main all equaled base_commit. Later shared-branch updates are excluded from this frozen package.",
+  "candidate": "result.md",
+  "candidate_sha256": "d9d5dbf409674976bf7d594ee1887cc097dfb0cf7757cc432c4816d1d8ce4a81",
+  "patch_files": ["result.md"],
+  "status": "AUTHOR-PROOF; fresh independent PASS with scope; controller disposition pending",
+  "scope": "Reduced A-E-A Jung word alpha_2 o beta o alpha_1 over C with C_1,C_2 nonzero and deg(p)>=2; exact valuation of X,Y,XY at the literal ordered D0 mark.",
+  "input_sha256": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "research/AGENTS.md": "1330ff78c699c7c44eb22091efef9fd9074392179f0f6062ab408fb8c8fc41cd",
+    "PLAN.md": "57e28cbf6875bcb49eec5988425fbfbd8679d00c894948fe13e918574449a341",
+    "docs/proof-graph.yaml": "3803c8b6e70832a2a56b1e713cd2d3fdd950533a1b19cd40b2e685bac8318226",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/queue-lifecycle.md": "8532bcd31eb7908cfcb87ef3fcc57677a410c56c11b0657d444de516dc2dc911",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/result.md": "ac306cac8cce0ed42561b0f8872183b5eb4edb4abd3916cce271fbab21eb838d",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/review-luna/review.md": "014fb73431d7d84d581c8eacab0b83e5c2eebc10e1b5cd6ce6443ee8ccdcb4a9",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/freeze.json": "3c6ba922b97418df855e37cee3ffd0cfa465964baf3f9829bc4a43d89eda11cd",
+    "research/coord-20260924/queue/source-normalization/full-stabilizer/result.md": "337a52ad0d78b73aa422d6e26d9d9d56edb42fca65925c4507d91ea22fa30412",
+    "research/coord-20260924/queue/source-normalization/full-stabilizer/review-luna-max/review.md": "408ddf00859551861d498ccd606e99751becb47eb03853f74cb87987fc29f859",
+    "research/coord-20260924/queue/source-normalization/full-stabilizer/freeze.json": "015b1aa0fa941f13fc42e99a25b9ff420fc936cf36288b153e88dad139c2b133",
+    "research/coord-20260924/row8c-width-orbit/orbit-result.md": "b0ac132e74db1fd46194defccc5a0b6f56672e8a40b578069af726c76e8d04b5",
+    "research/coord-20260924/row8c-width-orbit/review-luna-low/review.md": "e3566faa199dbb0ad565594a85b71bbf524548ecad7aff58792fd021c2757951",
+    "research/coord-20260924/row8c-width-orbit/freeze.json": "0085cbe70e7310a3ccae8901db7e42b68a382fa1f52c3c6c61114424d1a129a6"
+  },
+  "input_provenance": {
+    "committed_at_base": [
+      "AGENTS.md",
+      "research/AGENTS.md",
+      "PLAN.md",
+      "docs/proof-graph.yaml",
+      "docs/agent/mathematical-contract.md",
+      "docs/agent/queue-lifecycle.md",
+      "docs/agent/review-and-evidence.md",
+      "research/coord-20260924/queue/source-normalization/one-affine-factor/result.md",
+      "research/coord-20260924/queue/source-normalization/one-affine-factor/review-luna/review.md",
+      "research/coord-20260924/queue/source-normalization/one-affine-factor/freeze.json"
+    ],
+    "worktree_only_control_inputs_pinned_by_hash": [
+      "research/coord-20260924/queue/source-normalization/full-stabilizer/result.md",
+      "research/coord-20260924/queue/source-normalization/full-stabilizer/review-luna-max/review.md",
+      "research/coord-20260924/queue/source-normalization/full-stabilizer/freeze.json",
+      "research/coord-20260924/row8c-width-orbit/orbit-result.md",
+      "research/coord-20260924/row8c-width-orbit/review-luna-low/review.md",
+      "research/coord-20260924/row8c-width-orbit/freeze.json"
+    ]
+  },
+  "review": {
+    "path": "review-luna/review.md",
+    "route": "direct gpt-6-luna agent, reasoning effort max",
+    "verdict": "PASS",
+    "sha256": "40de4614379b27a133d54c37586c885437b2c3017a94a1fce78f03dc318b1d09"
+  },
+  "output_sha256": {
+    "result.md": "d9d5dbf409674976bf7d594ee1887cc097dfb0cf7757cc432c4816d1d8ce4a81",
+    "review-luna/review.md": "40de4614379b27a133d54c37586c885437b2c3017a94a1fce78f03dc318b1d09"
+  },
+  "notes": [
+    "The content digest pins the uncommitted candidate; no shared-tree patch or unrelated worktree changes are part of this packet.",
+    "The freeze manifest does not self-hash."
+  ]
+}

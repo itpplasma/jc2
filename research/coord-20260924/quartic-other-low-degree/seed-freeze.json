@@ -1,0 +1,69 @@
+{
+  "status": "AUTHOR-PROOF; independent review required",
+  "base": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c",
+  "candidate": {
+    "path": "research/coord-20260924/quartic-other-low-degree/seed-extension.md",
+    "sha256": "936487157ee599bc76464a2da30f1c9e0d11aeb81550d07146b301a7754ee361"
+  },
+  "freeze_method": "Exact base commit plus candidate file SHA256; no edits to existing frozen packet.",
+  "scope": "For every integer a>=3, s=2a+3 only: degree-(4,s) polynomial normalization with three simple p-critical points, distinct isolated cusp images A_(2a)+2A2, and exactly two smooth branches at each other finite singularity. Sole irreducible active support excluded under the pinned original-plane branch-separation and saturated-source contracts; permitted inactive decorations and repeated p-critical values retained.",
+  "nonclaims": [
+    "No higher low-degree strip s=2a+5,2a+7,2a+9,2a+11",
+    "No arbitrary quartic source admission",
+    "No multiple-active support exclusion",
+    "No row 8c or unrestricted JC2 closure"
+  ],
+  "reviewed_dependencies": [
+    {
+      "path": "research/coord-20260924/quartic-unbounded-marked-transport/proof.md",
+      "sha256": "4ed545d5e4d8f211d1215f11dda039e78a69575196511f69feb28e8cfb07a707",
+      "revision": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c"
+    },
+    {
+      "path": "research/coord-20260924/quartic-unbounded-marked-transport/review-luna-low/review.md",
+      "sha256": "1c38ca4c4c12cbf4a64f032cad044076e6985b9f28be44d634553d53762e9686",
+      "revision": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c"
+    },
+    {
+      "path": "research/coord-20260924/quartic-low-degree-a4/proof.md",
+      "sha256": "1ccc30f27199e8d62af65b091d8f302c69b7a657149f9dbae8ca0cdb8fcf8f50",
+      "revision": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c"
+    },
+    {
+      "path": "research/coord-20260924/quartic-low-degree-a4/review-luna-low/review.md",
+      "sha256": "782755381e7acaa7c694201e9bb709040c186f13398cfea65e531db19d3dc1ba",
+      "revision": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c"
+    },
+    {
+      "path": "research/coord-20260924/quartic-arbitrary-cusp-profile/proof.md",
+      "sha256": "af8ed03720348af4e548d2b843382986cdf0196a4b9f142ffcdb0b495629f77e",
+      "revision": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c"
+    },
+    {
+      "path": "research/coord-20260924/quartic-arbitrary-cusp-profile/review-luna-low/review.md",
+      "sha256": "78263577329dabfb3e95f60f8d4ef17a3865600f3931586e95245510690ca65c",
+      "revision": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c"
+    },
+    {
+      "path": "research/coord-20260924/quartic-all-contact-source/proof.md",
+      "sha256": "ec3c318fbe6d8f4f6a233cbe3a9b3bc06b46e13878fda3567aa2f9a284011b6d",
+      "revision": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c"
+    },
+    {
+      "path": "research/coord-20260924/quartic-all-contact-source/review-luna-low/review.md",
+      "sha256": "afa7b63082903bf3f94e78503faf16c50c7ade706ed6ba875876de46fd394a98",
+      "revision": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c"
+    }
+  ],
+  "expository_cross_reference": {
+    "path": "research/coord-20260924/quartic-other-low-degree/proof.md",
+    "sha256": "ac3980573681e8f2025df7b83953a5a935189e037dc85625b71d2d7f1d745eb9",
+    "status": "AUTHOR-PROOF; only the repeated transport/source-assembly explanation is referenced. The seed proof does not rely on the new 2A4+A2 anchors or its theorem as an established result."
+  },
+  "review_focus": [
+    "Reconstruct uniform nodality of the rational seed over C for all a>=3, including critical and triple collisions",
+    "Check triangular jet rank and exact cusp nonvanishing",
+    "Check applicability of pinned marked corridor and simultaneous transport",
+    "Check variable-p,q contact quotient preserves the same original source action and saturation ledger"
+  ]
+}

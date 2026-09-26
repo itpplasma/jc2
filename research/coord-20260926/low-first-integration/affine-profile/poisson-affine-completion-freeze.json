@@ -1,0 +1,13 @@
+{
+  "base": "61046305",
+  "import": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "scope": "Read-only completion audit; review-preserving source-lift verification",
+  "files": {
+    "research/coord-20260924/queue/poisson/affine-positive-profile.md": "f0ecd696dd57e563f9dd6623969a6fac9945f2490e966898bce6bff5ba7b77f4",
+    "research/coord-20260924/queue/poisson/check_affine_profile.py": "f28c86574823777d04febd7f10e8d8b52c4c12a97df5506605a5b8ea8eddb194",
+    "research/coord-20260924/queue/poisson/review-luna-max/review.md": "21e0351887c01f7a85d9821d1b53055e994b7bfc201c3d7f23f713ac538a31ac",
+    "research/coord-20260924/queue/poisson/review-luna-max/freeze.json": "7ba09746608066d25e57a30281de5a3eeddd029ded6d80f94c90a8b74bee7298",
+    "/tmp/jc2-low-first-20260926/poisson-affine-source-lift-oracle.py": "e35a72af36c8d64e3f65033f4650b1d1788f11ad6a12074c11056fa8d002574a",
+    "/tmp/jc2-low-first-20260926/poisson-affine-source-lift-results.json": "5e2f39fbf6a9f1b142bb0a345283387347c42f951fe72afee4ad2dd26fd76a2c"
+  }
+}

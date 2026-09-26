@@ -1,0 +1,240 @@
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r20-g2-compat-20260925/result.md b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r20-g2-compat-20260925/result.md
+new file mode 100644
+--- /dev/null+++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r20-g2-compat-20260925/result.md@@ -0,0 +1,129 @@+# Quintic-simple: exact R3 and R20 same-array slices
++
++25 September 2026. **Scoped narrowing; no R20 compatibility verdict.** This
++packet keeps the fixed `(d,h,k,a,b)=(4,3,2,2,5)` family and the reviewed
++corrected-J2 gate locus. It records the first lower power recurrence and the
++exact endpoint-sensitive `R20` expression. The gate's forced `G2` passes the
++two leading `H^G_4` coefficient conditions, but the remaining R20 equation
++has not been solved together with the earlier rows and full membership.
++
++## Fixed gate data
++
++Let
++
++```text
++x=s-2, y=s-5, rho=x^5*y, p=12, q=8, w=6, D=18,
++A0=rho^6, B0=rho^4, G0=rho^3,
++H=rho*J, K=12*J^2+rho*L,
++```
++
++where `J` is monic of degree 10, `L` has degree 14,
++`L_14=30`, `L_13=60*H_15+1350`, and all lower coefficients of `L` are
++free. Keep `eta!=0`, `kappa=-2*eta`, and
++`Z=eta*(2*x+3)/(27*x^4)`. The reviewed first two coefficient layers are
++
++```text
++A1=12*rho^4*J,       B1=8*rho^2*J,
++A2=36*rho^2*J^2+rho^3*L,
++B2=8*J^2+(2/3)*rho*L,
++G1=6*rho*J+rho^3*Z.
++```
++
++These formulas retain both roots and the original membership coordinate `s`.
++No endpoint coefficient is assigned independently to `G`.
++
++## First untested lower power recurrence
++
++Use `R_m=[z^m](B(z)^3-A(z)^2)`, with the same coefficient arrays. Direct
++convolution gives
++
++```text
++R3=3*B0^2*B3+6*B0*B1*B2+B1^3-2*A0*A3-2*A1*A2
++  =rho^6*(3*rho^2*B3-2*A3+32*J^3+8*rho*J*L).
++```
++
++Thus `R3=0` is equivalent to
++
++```text
++A3=(3/2)*rho^2*B3+16*J^3+4*rho*J*L.
++```
++
++For every polynomial `B3`, this assigns a polynomial `A3`. If `deg(B3)<=18`,
++then `deg(A3)<=30`, matching the individual coefficient degree bounds from
++the literal carrier. So the first next power row has no divisibility
++obstruction on the reviewed gate locus. This does not verify the next
++membership rows `H^P_9,H^Q_5` or the following power row `R4`.
++
++## The actual R20 endpoint equation
++
++Write `P=sum_(ell=0)^12 a_ell(s)t^ell` and
++`Q=sum_(ell=0)^8 b_ell(s)t^ell`, so `A_i=a_(12-i)` and `B_j=b_(8-j)`.
++The same-array power row is exactly
++
++```text
++G2=[z^20](B^3-A^2)=[t^4](Q^3-P^2)
++ =3*b0^2*b4+6*b0*b1*b3+3*b0*b2^2+3*b1^2*b2
++  -2*a0*a4-2*a1*a3-a2^2.
++```
++
++Both ordinary bottom endpoints `a0,b0` remain present. This is the first
++omitted coupling with the corrected-J2 solution
++
++```text
++G2_J2=L/2+5*rho*J*Z+C*rho^2,  C in C.
++```
++
++It is not an independent choice of `G2`: the displayed convolution must
++equal this polynomial on coefficients of the same `P,Q`.
++
++## Exact top-membership comparison and first gap
++
++If `P,Q` satisfy all literal membership rows, then `W=Q^3-P^2` lies in the
++same ring. Its `H^W_4` row is
++
++```text
++s^4*G2-5*s^2*G1+15*G0 has degree at most 16.
++```
++
++Let `j9=[s^9]J`. Exact expansion on the full gate locus gives
++
++```text
++[s^14]G2_J2=15,
++[s^13]G2_J2=30*j9+225+(10/27)*eta,
++[s^16]G1=6,
++[s^15]G1=6*j9-90+(2/27)*eta,
++[s^18]G0=1,  [s^17]G0=-45.
++```
++
++Therefore the coefficients of degrees 18 and 17 in the `H^W_4` expression
++vanish identically. The corrected-J2 family meets these two leading
++membership conditions for every `J,L,eta,C`; they do not obstruct the R20
++coupling. The lower coefficients of the displayed R20 convolution, all
++earlier power rows `R4,...,R19`, and the remaining literal membership rows
++have not been eliminated. In particular, this packet proves neither a
++same-array R20 survivor nor an R20 obstruction.
++
++**First unresolved bridge:** solve the exact same-array coefficient equation
++above while retaining `R4,...,R19`, every `H^P_j,H^Q_j`, both endpoint
++coefficients, and `eta!=0`; only then can later shifted rows be tested.
++
++## Controls, check, and boundary
++
++The reviewed unbounded delta-one control has `kappa=0`; it cannot supply the
++retained forcing. The reviewed resonant simple-root finite-prefix control is
++a different root profile and fails a later power row and Jacobian row. Neither
++is used as evidence for this two-root locus.
++
++Run:
++
++```sh
++python3 research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r20-g2-compat-20260925/verify_r20_slice.py
++```
++
++The verifier checks the symbolic R3 recurrence, independently checks the
++`z`-array to ordinary-`t` R20 coefficient map on exact fixtures, verifies the
++full-family `H^W_4` leading cancellations, and includes mutations of R3, R20,
++and the cap coefficient. Every computation is exact rational polynomial
++arithmetic and completes under 120 seconds. Fresh independent review is
++required before any integration or promotion. No graph, queue, PLAN, or other
++shared state was changed.
+
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r20-g2-compat-20260925/verify_r20_slice.py b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r20-g2-compat-20260925/verify_r20_slice.py
+new file mode 100644
+--- /dev/null+++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/r20-g2-compat-20260925/verify_r20_slice.py@@ -0,0 +1,105 @@+#!/usr/bin/env python3
++"""Exact row-level checks for the quintic-simple R3/R20 narrowing."""
++
++from hashlib import sha256
++import json
++from pathlib import Path
++
++import sympy as sp
++
++
++HERE = Path(__file__).resolve().parent
++ROOT = HERE.parents[6]
++s, z, t = sp.symbols("s z t")
++x, y = s - 2, s - 5
++rho = x**5 * y
++
++
++def check_r3_identity():
++    J = sp.Function("J")(s)
++    L = sp.Function("L")(s)
++    B3 = sp.Function("B3")(s)
++    A0, B0 = rho**6, rho**4
++    A1, B1 = 12 * rho**4 * J, 8 * rho**2 * J
++    A2 = 36 * rho**2 * J**2 + rho**3 * L
++    B2 = 8 * J**2 + sp.Rational(2, 3) * rho * L
++    A3 = sp.Rational(3, 2) * rho**2 * B3 + 16 * J**3 + 4 * rho * J * L
++    R3 = (3 * B0**2 * B3 + 6 * B0 * B1 * B2 + B1**3
++          - 2 * A0 * A3 - 2 * A1 * A2)
++    assert sp.expand(R3) == 0
++    # Independent mutation: a unit change in A3 changes R3 by -2*A0.
++    R3_mut = (3 * B0**2 * B3 + 6 * B0 * B1 * B2 + B1**3
++              - 2 * A0 * (A3 + 1) - 2 * A1 * A2)
++    assert sp.expand(R3_mut - R3 + 2 * rho**6) == 0
++
++
++def check_r20_reverse_map():
++    # Exact integer fixtures with nonzero values at both low endpoints.
++    aa = [sp.Integer(i * i - 3 * i + 2) for i in range(13)]
++    bb = [sp.Integer(i**3 - 2 * i + 1) for i in range(9)]
++    P = sum(aa[i] * t**i for i in range(13))
++    Q = sum(bb[i] * t**i for i in range(9))
++    direct = sp.Poly(sp.expand(Q**3 - P**2), t).nth(4)
++    Az = sum(aa[12 - i] * z**i for i in range(13))
++    Bz = sum(bb[8 - j] * z**j for j in range(9))
++    reverse = sp.Poly(sp.expand(Bz**3 - Az**2), z).nth(20)
++    formula = (3 * bb[0]**2 * bb[4] + 6 * bb[0] * bb[1] * bb[3]
++               + 3 * bb[0] * bb[2]**2 + 3 * bb[1]**2 * bb[2]
++               - 2 * aa[0] * aa[4] - 2 * aa[1] * aa[3] - aa[2]**2)
++    assert direct == reverse == formula
++    # Mutating the bottom P endpoint a0 by one changes this row by -2*a4.
++    aa_mut = aa.copy()
++    aa_mut[0] += 1
++    P_mut = sum(aa_mut[i] * t**i for i in range(13))
++    direct_mut = sp.Poly(sp.expand(Q**3 - P_mut**2), t).nth(4)
++    assert direct_mut - direct == -2 * aa[4]
++
++
++def check_full_gate_top_cap():
++    j = sp.symbols("j0:10")
++    ell = sp.symbols("ell0:13")
++    eta, C = sp.symbols("eta C")
++    J = s**10 + sum(j[i] * s**i for i in range(10))
++    H = sp.expand(rho * J)
++    H15 = sp.Poly(H, s).nth(15)
++    L13 = 60 * H15 + 1350
++    L = 30 * s**14 + L13 * s**13 + sum(ell[i] * s**i for i in range(13))
++    Z = eta * (2 * x + 3) / (27 * x**4)
++    G0 = rho**3
++    G1 = sp.cancel(6 * H + G0 * Z)
++    G2 = sp.cancel(L / 2 + 5 * rho * J * Z + C * rho**2)
++    assert sp.denom(G1) == 1 and sp.denom(G2) == 1
++    pG1, pG2, pG0 = sp.Poly(G1, s), sp.Poly(G2, s), sp.Poly(G0, s)
++    j9 = sp.Poly(J, s).nth(9)
++    assert pG2.nth(14) == 15
++    assert pG2.nth(13) == 30 * j9 + 225 + sp.Rational(10, 27) * eta
++    assert pG1.nth(16) == 6
++    assert pG1.nth(15) == 6 * j9 - 90 + sp.Rational(2, 27) * eta
++    assert pG0.nth(18) == 1 and pG0.nth(17) == -45
++    cap = sp.Poly(sp.expand(s**4 * G2 - 5 * s**2 * G1 + 15 * G0), s)
++    assert cap.nth(18) == 0 and cap.nth(17) == 0
++    assert cap.degree() <= 16
++    # Mutating the fixed L_13 cap by one breaks the s^17 cancellation by 1/2.
++    Lmut = L + s**13
++    G2mut = sp.cancel(Lmut / 2 + 5 * rho * J * Z + C * rho**2)
++    capmut = sp.Poly(sp.expand(s**4 * G2mut - 5 * s**2 * G1 + 15 * G0), s)
++    assert capmut.nth(17) == sp.Rational(1, 2)
++
++
++check_r3_identity()
++check_r20_reverse_map()
++check_full_gate_top_cap()
++
++freeze = json.loads((HERE / "freeze.json").read_text())
++for rel, expected in freeze["inputs_sha256"].items():
++    assert sha256((ROOT / rel).read_bytes()).hexdigest() == expected, rel
++for rel, expected in freeze["artifacts"].items():
++    assert sha256((ROOT / rel).read_bytes()).hexdigest() == expected, rel
++assert sha256((HERE / "candidate.patch").read_bytes()).hexdigest() == (
++    freeze["worktree_patch_digest_sha256"]
++)
++
++print("PASS: the exact R3 same-array recurrence is polynomial for arbitrary B3")
++print("PASS: direct t^4 extraction agrees with reversed-array R20, including endpoints")
++print("PASS: corrected-J2 G2 meets the top two H^W_4 coefficient conditions")
++print("LIMIT: R4-R19, lower H rows, and the remaining R20 equation are unresolved")
+

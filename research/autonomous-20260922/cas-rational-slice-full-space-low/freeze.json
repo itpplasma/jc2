@@ -1,0 +1,9 @@
+{
+  "base": "bd4c254e5d3f308c486f79cba26493db8985df54",
+  "sha256": {
+    "proof.md": "ba57c639349948f3d640ca97039c29adacdbf9ee0bd5d9765482e53bfd78610e",
+    "check.py": "1fbfa217f1e697256659d62c4bfbedcb90ad0a592b10f4db6636d02f0d825806",
+    "results.json": "597f386042b94992b0ae52169c2802e21e4cf354e4ecf5619bf204eeff935a9b",
+    "candidate.patch": "0135466caeaabae49826bb96c344e3350d31475947d5983e2b11e78a671022ef"
+  }
+}

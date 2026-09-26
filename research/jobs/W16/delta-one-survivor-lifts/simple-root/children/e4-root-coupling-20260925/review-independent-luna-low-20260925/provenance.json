@@ -1,0 +1,26 @@
+{
+  "reviewer_role": "Fresh independent Luna Low review, as assigned",
+  "model": "GPT-6 (Codex agent; Luna Low review role requested)",
+  "base_commit": "16f152f6f5e430ddeea25de90f6a3b0c50b8ffc2",
+  "candidate": {
+    "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e4-root-coupling-20260925/result.md",
+    "sha256": "83899ff800785359f863cd01e7874a39c9df91ce18a2e7dc4dc0cb1779f414bf"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e4-root-coupling-20260925/candidate.patch",
+    "sha256": "5da6ea5549d91b825050bd3095ab3b6bd8c81d64d0014796940725464c34bdc1"
+  },
+  "reviewed_inputs": {
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/freeze.json": "a6714cac8b2d88a46f3cb2323aaa030e001b6d5673c4bc483180226c69614643",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925/result.md": "b57e2565005dbf2f1d0b89230ecfae6342397ee7360c59607909c6dcdb5b57fc",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/result.md": "7eb205a193485906b983a64f483729a30ce8f6d1b5f4e443653180ab9b72fda8",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/freeze.json": "c16039218a7863ac337cf08d4ac1eef5ed898ee0a90b199495a2f281fcd00cdf",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/review-independent-luna-low-20260925/review.md": "1e70d7ae18225c7cc8cd653239620904f1a925cbf9d4c798b6c95dca7df0364e",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+  },
+  "disposition": "PASS WITH SCOPE",
+  "review_scope": "q_chart=1,n=3,beta=s; h=2,k=3; d=2m>=6; arbitrary marked a; one same pair with kappa != 0; exact R1,R2,E2,E3. No claim about full R/J/H, source admission, or JC2.",
+  "verification": "Independent Taylor coefficient reconstruction of E2 x^(m+1), E2 x^(m+2), E3 x^3, omitted terms, E4-at-root redundancy, and m=3 boundary. All listed freeze input/output hashes matched."
+}

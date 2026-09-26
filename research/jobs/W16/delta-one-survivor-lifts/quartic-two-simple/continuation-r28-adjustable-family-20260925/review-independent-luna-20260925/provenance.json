@@ -1,0 +1,62 @@
+{
+  "task": "Fresh independent review of the frozen quartic adjustable R28 family; no candidate edits, promotion, or publication.",
+  "reviewer": {
+    "model": "gpt-6-luna",
+    "runner": "independent Codex subagent",
+    "agent": "/root/luna_lead_w16_integrality/review_quartic_adjustable_r28"
+  },
+  "verdict": "PASS WITH SCOPE",
+  "frozen_revision": {
+    "base_commit": "a2439b1f3295be1737734ebc637f3e85ab535f2e",
+    "base_commit_exists": true,
+    "current_head_at_review": "a2439b1f3295be1737734ebc637f3e85ab535f2e",
+    "head_descends_from_base": true,
+    "author_worktree_patch_sha256_from_freeze": "17cc48f14b058d351a514da3bef27bcb27e909fa9f8b11d033c5dbe294d2b5dc",
+    "recomputed_new_file_diff_sha256": "17cc48f14b058d351a514da3bef27bcb27e909fa9f8b11d033c5dbe294d2b5dc",
+    "patch_digest_matches": true,
+    "patch_bytes": 7618,
+    "patch_convention": "Concatenate sorted new-file git diff --no-index --binary --no-ext-diff --no-textconv --src-prefix=a/ --dst-prefix=b/ -- /dev/null RELATIVE_FILE outputs for result.md and verify_adjustable_family.py; exclude freeze.json."
+  },
+  "frozen_packet": {
+    "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/freeze.json",
+    "sha256": "29788dcd7d1dd02846c091e78012767c980e0a525cd9808e9a0ae81cb048f510"
+  },
+  "inputs_checked": [
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/erratum-r2-solved-formula-20260925.md", "sha256": "a3530fd53ae189daa905e58ae65c91e6bfd1ce7149ee4f52b19646000d6ca6e9", "matches_freeze": true},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/result.md", "sha256": "394604ee170a40a1f3bfe00ee29bf244a487486b75cd464d12720ae750533e6c", "matches_freeze": true},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/result.md", "sha256": "584c2ab0b4dace3b20f24de83bf7b291dd5a97bf08e30cbfc6fd964e2f1e20f4", "matches_freeze": true},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/review-independent-luna-low-20260925/review.md", "sha256": "a58ab965f3e4388c49315afd44a0276b04556f960404dfa33f106324f912334e", "matches_freeze": true},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/result.md", "sha256": "78eb5077b12c5e0a27bd38cc8c11a68d2a70d218cb1c5b6004fe0e2e511f878d", "matches_freeze": true},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/review-independent-luna-max-20260925/review.md", "sha256": "4bea2c7b9124dbcc08ad147691bbc8fbc4bba89156968b5cc57509daa8f87e00", "matches_freeze": true}
+  ],
+  "artifacts_checked": [
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/result.md", "sha256": "c62579155e0f249ce7cab1498f00120d06b069f640bb26766c81b48dd252f0e7", "matches_freeze": true},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/verify_adjustable_family.py", "sha256": "9c1ca3573a652f94cb48415667218f9e451be154b797352ae2857832ed39a3e1", "matches_freeze": true}
+  ],
+  "review_context": [
+    {"path": "docs/agent/rules.md", "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"},
+    {"path": "docs/agent/mathematical-contract.md", "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/review-independent-luna-max-20260925/review.md", "sha256": "c9185eb58109f566a010dd297044b88f8903b8bd68647e4bcd7db19636f75a28"}
+  ],
+  "verification": {
+    "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/verify_adjustable_family.py",
+    "exit_code": 0,
+    "runtime_seconds_approximately": 15,
+    "output": "PASS a=0 and a=2: R2=J2=0; H rows polynomial; d(G2/B0^2)/dtheta=c/48. PASS: exact family preserves the stated finite prefix and tunes R28. LIMIT: no R21--R27 solution or full-array extension is asserted."
+  },
+  "independent_checks": [
+    "Derived the corrected R2 base coefficient 190 and verified the C variation is its homogeneous direction.",
+    "Expanded the J2 variation using the exact logarithmic derivatives; the C and C' coefficients vanish and T=x^24 F^6 is homogeneous.",
+    "Derived membership degree bounds and evaluated the R28 affine slope and unique theta solution at x=2 for both marked positions.",
+    "The fixed-prefix R21--R28 no-go remains valid for its stated fixed A2,B2,G2 values."
+  ],
+  "review_artifact": {
+    "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/review-independent-luna-20260925/review.md",
+    "sha256": "34418c8bd4eaf89385b6f77833a9b8d6e6bca2f60b04aaf60b401228a3ec1c5e"
+  },
+  "limits": [
+    "Only the normalized d=4,h=2,k=5,lambda=1,kappa=-2 sample at x=2, for a=0 and a=2.",
+    "R21--R27 are not solved; no endpoints or remaining membership rows are established.",
+    "No full-array, source-admission, W16, or JC2 conclusion."
+  ]
+}

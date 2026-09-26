@@ -1,0 +1,12 @@
+{
+  "base": "a0e9639ee5278ca8d550477c7e6b098dbde3d757",
+  "patch_sha256": "0e67aed8bcf486736e228fed1ff190292039bb407a17e646b88a33c1520f8a9d",
+  "files": {
+    "proof.md": "cb0fff49ea10ac3b6988f00e86a49f1b23749d798a38e70145e15538c2ce5776",
+    "check.py": "875c2d4ab46248dab1850f9adbd742b1354563b6b1bf0d8043068888dec0c741",
+    "check.json": "2480d007be2f63fd5d509c2f23d249eec7d467b9e2a494deb2fcedd9a4747bc6",
+    "check_distinct.py": "ce63aed7d996abd1745016f914d07787b65c4a14eba3940b5832efbe2bc196ca",
+    "distinct-anchor.json": "fc64adfeae45c47b6e8d375a8af5a42266af1a1611929430fc49eb9e176e6e73"
+  },
+  "scope": "Exact quartic (4,17) anchor, full-complement common frame, all-action FF, and exact nonsymmetric member via marked one-parameter transport. extension.md excluded."
+}

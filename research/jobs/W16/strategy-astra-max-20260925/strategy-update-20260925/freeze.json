@@ -1,0 +1,54 @@
+{
+  "schema": "advisory-strategy-update-freeze-v2",
+  "created_utc": "2026-09-25T16:47:12.793368+00:00",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "head_at_freeze": "117ed60745402fe6964669866bd2287c9da192d9",
+  "scope": "W16 strategy update after reviewed resonant/c2 compatible prefixes and general even-beta conditional exclusion; not queue replenishment",
+  "supersedes_recommendations_in": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/reviewed-tail-update/strategy-memo.md",
+  "prior_frozen_packets_preserved": true,
+  "input_manifest": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/strategy-update-20260925/input-records.json",
+    "sha256": "7233a15000257a88fc67c5f5dccf0fffeb1c0257e65aac21a4d47d5c18dcae51"
+  },
+  "worktree_input_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/strategy-update-20260925/worktree-inputs.patch",
+    "sha256": "296da211cbe032703943b756fc1d76191b9e05ec3cb1c53f13ca7f8ddefa9eed"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/strategy-update-20260925/candidate.patch",
+    "sha256": "85b23dd69c763f0897f04c884599e5dfa97e6d6eca16aa4fe3da663e1d4b3f8b"
+  },
+  "outputs": [
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/strategy-update-20260925/strategy-memo.md",
+      "sha256": "d142f4e3cb9909c2cba40bf909b5f66a534ddec860e03626dce9d2186e7095db",
+      "bytes": 9435
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/strategy-update-20260925/task-context.md",
+      "sha256": "e949a65a9308f2b584ac91879a581a3ced9f74420aee596eb7837293504565de",
+      "bytes": 1587
+    }
+  ],
+  "review_scope": {
+    "quartic_correction": "PASS; correct source-restriction homomorphism and contracted kernel, conditional exclusion sound",
+    "general_even_beta": "New Luna PASS WITH SCOPE; exact intersections and conditional all-degree exclusion of every nonzero higher even tail; actual chart admission and pure-beta B2 remain open",
+    "resonant_line": "PASS WITH SCOPE; same-line injectivity impossible for hypothetical solution; line-compatible control is not a global pair",
+    "resonant_offline": "New PASS WITH SCOPE; exact J0/J1,C0/C1 and first support relation; literal-I extension passes prefix and fails at t^33 and s^2*t^0, no uniform obstruction",
+    "c2_support_cut": "PASS WITH SCOPE; d=4 exact control passes n=w+1 and all membership rows then fails next power/J row, no uniform obstruction",
+    "fixed_q2_freeze_caveats": "Preserved by reference to earlier frozen strategy and exact independent review; no source admission inferred"
+  },
+  "visuals": {
+    "rerendered": false,
+    "original_color_grayscale_source_table_hashes_match": true,
+    "interpretation": "Pure-beta lattice unchanged. General even-beta exclusion concerns other marked profiles. q1 compatible prefixes have no representation in the pure-q2 lattice."
+  },
+  "verification": {
+    "selected_text_patch_reconstruction": "PASS byte-for-byte in temporary directory; artifact integrity only",
+    "prose_checker": "PASS for both output Markdown files",
+    "mathematical_promotion": false,
+    "authoritative_edits": false,
+    "children_spawned_this_update": 0,
+    "committed_or_pushed": false
+  }
+}

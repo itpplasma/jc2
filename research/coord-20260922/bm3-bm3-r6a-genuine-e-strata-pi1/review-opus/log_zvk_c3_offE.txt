@@ -1,0 +1,9 @@
+Terminated                 timeout 120 sage zvk_rev.sage $args 2>&1 | grep -v '^#I' | tail -4
+id7-c3 implicit F degs 6 4 squarefree True nfactors 1
+id7-c3 ngens 1 rels [] abinv [0]
+id7-c3 index<=7 class counts [(1, 1), (2, 1), (3, 1), (4, 1), (5, 1), (6, 1), (7, 1)]
+offE implicit F degs 6 4 squarefree True nfactors 1
+offE ngens 1 rels [] abinv [0]
+offE index<=7 class counts [(1, 1), (2, 1), (3, 1), (4, 1), (5, 1), (6, 1), (7, 1)]
+
+[exited with code 0]

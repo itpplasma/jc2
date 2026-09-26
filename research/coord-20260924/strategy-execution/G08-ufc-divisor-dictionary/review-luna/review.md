@@ -1,0 +1,25 @@
+# Independent review of G08: UFC differential and target-polar dictionary
+
+**Verdict: PASS-WITH-SCOPE.** I find the divisor recurrences, target-polar identities, pole-degree decomposition, and automorphism calibration correct at the stated common-model scope. The stated limitation is essential: this supplies signed bookkeeping and no JC2 contradiction.
+
+## Frozen inputs
+
+The candidate base is `de4c2a107186eeec260021c83740fa3a409a2290` (`HEAD=origin/main` at review start); the shared checkout contains unrelated uncommitted work, left untouched. The candidate result hash is `06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256` and its patch hash is `ba2ed8e3a8854c1bb02f91890f71bebbaafdbd99ffb8be22665f5a5638650038`, both matching the freeze. All ten listed input files match their frozen hashes. The result is exactly the new-file patch shown in `candidate.patch`.
+
+The source projection ruling supplies `t` on the full normalizer with `tau^{-1}(A1)=U` and strictly positive pole orders on actual missing primes. G01 supplies the clean product completion over finite `t`; F01 permits a generic-fibre completion and explicitly retains the whole infinity fibre. The generic-line source establishes generic connectedness where invoked. The closest polar control is the row8c proof, whose `t=xy` identity proves a sign unavailable for arbitrary linear `t`; G08 does not transfer that sign.
+
+## Reconstructed divisor calculations
+
+For a blowup at an SNC crossing with local orders `v(t)=-(m+n)` and `ord(omega)=k+ell`, the exceptional valuation of `t` is the sum, hence `m_new=m+n`. Pullback of `du wedge dv` contributes one exceptional zero, giving `k_new=k+ell+1`; therefore `u_new=u_1+u_2`. At a smooth point of one component the corresponding formulas are `m_new=m`, `k_new=k+1`, `u_new=u+1`. Off both divisors they are `(0,1,2)`. Strict transforms retain their orders. These are signed formulas, and the stated hypotheses exclude hidden local divisor components at each listed center.
+
+At a generic point of `H_P`, write `P=p_0(w)+O(s)` and `Q=s^{-q}h(s,w)`. Since `p'_0` is nonzero in the curve function field, the tangential-normal term in `dP wedge dQ` has exact order `-q-1`; the other term has order at least `-q`. The full Jacobian identity therefore gives `k=-q-1`, and `u=m-q`. The symmetric calculation gives `k=-p-1`, `u=m-p` on `H_Q`. For generic `P=lambda`, the total degree of `Q` on the completed generic fibre is `mu`; its poles are exactly the intersections with `H_P`, with contribution `q_C d_P(C)`. Thus `sum q_C d_P(C)=mu`, and symmetrically for `H_Q`. This proves the signed equalities (6), without implying a floor when some `m_C<=0`.
+
+On the source chart, a generic `P` fibre has `t` degree `deg_z P`. Actual missing primes contribute `m_i f_i n_P(D_i)` because the residue extension counts the points above the image curve and restriction of `P` counts intersections. Other boundary points on that generic fibre with `t` poles lie on target-polar components; components contracted to points of the normalizer have `P` constant and are avoided by generic `lambda`. Components where `P` is infinite or constant likewise miss the generic finite fibre. Hence (1) accounts for all poles. Substitution of `m=q+u` on `H_P` gives (7), with the nonpositive-`m` polar contribution retained as `-q d_P`; the `Q` formula is symmetric. The distinction between `f_i` in curve-point counts and `e_i` in the reviewed source Euler budget is correctly preserved; no `e_i f_i` term is introduced.
+
+The identity automorphism check recomputes as follows. For `(P,Q)=(t,z)` on `P1_z x P1_t`, `S` has `(m,k,u)=(0,-2,-1)` and is the `H_P` divisor with `(q,d_P)=(1,1)`. `F_infinity` has `(1,-2,0)` and is `H_Q` with `(p,d_Q)=(1,1)`. Both target-polar totals equal `mu=1`; actual missing primes are empty. Formula (7) returns `deg_z P=0` and `deg_z Q=1`. This correctly falsifies any assertion that a target-polar total always equals a sum over actual missing primes or that `R_P>=mu` for arbitrary source direction.
+
+The listed blowup controls also check: at `S cap F_infinity`, `(m,k,u)=(1,-3,-1)` and both target coordinates have poles, so it belongs to neither horizontal target-polar set; at `S cap F_0`, `(−1,−1,−1)` and `P=t` is constant. The smooth-point rows follow the same pullback rules. Thus no spurious polar degree is assigned to exceptional curves mapping to a target point.
+
+## Scope and review outcome
+
+No first invalid bridge found. The valid suffix is the entire exact signed dictionary (recurrences, (4)–(7), and identity calibration) under the stated clean finite-base completion and common resolved model. The additional nonnegative lower bound is correctly conditional on sign/admission information; neither G01 nor the arbitrary-direction identity calibration supplies it. Equation (8) remains the reviewed e-only Euler budget for actual missing primes, not for all completion or resolution divisors. This package establishes necessary bookkeeping only and leaves the unrestricted JC2 target open.

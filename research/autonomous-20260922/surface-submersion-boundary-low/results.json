@@ -1,0 +1,124 @@
+[
+  {
+    "case": "k0",
+    "p": "w**2 + w + 1",
+    "k": 0,
+    "proper_chart_ideal_degrees": [
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        7
+      ]
+    ]
+  },
+  {
+    "case": "r0-m1",
+    "p": "w**2 + w + 1",
+    "k": 1,
+    "proper_chart_ideal_degrees": [
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        7
+      ]
+    ]
+  },
+  {
+    "case": "r1-m1",
+    "p": "w**2 + w",
+    "k": 1,
+    "proper_chart_ideal_degrees": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ]
+  },
+  {
+    "case": "r0-m3",
+    "p": "w**2 + w + 1",
+    "k": 2,
+    "proper_chart_ideal_degrees": [
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        7
+      ]
+    ]
+  },
+  {
+    "case": "r1-m3",
+    "p": "w**2 + w",
+    "k": 2,
+    "proper_chart_ideal_degrees": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "case": "repeated-root",
+    "p": "(w - 1)**2",
+    "k": 1,
+    "proper_chart_ideal_degrees": [
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        6
+      ]
+    ]
+  },
+  {
+    "case": "large-m",
+    "p": "w**2 + w + 1",
+    "k": 4,
+    "proper_chart_ideal_degrees": [
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        10
+      ]
+    ]
+  },
+  {
+    "case": "boundary",
+    "p": "w**2",
+    "k": 1,
+    "proper_chart_ideal_degrees": [
+      [
+        2,
+        4,
+        4
+      ],
+      [
+        2,
+        4,
+        4
+      ]
+    ]
+  }
+]

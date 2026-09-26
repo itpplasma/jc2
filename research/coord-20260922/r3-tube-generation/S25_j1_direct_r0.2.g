@@ -1,0 +1,10 @@
+F := FreeGroup("g1","g2");;
+g1 := F.1;; g2 := F.2;; 
+rels := [g2^-1*g2^-1*g1^-1*g2^-1*g1*g2*g1*g2, g1^-1*g2^-1*g1^-1*g2*g1*g2, g1^-1*g2^-1*g1*g2, g2^-1*g2^-1*g1^-1*g2*g1*g2];;
+m := g2;;
+P0a := g2;;
+P0b := g2^-1*g1*g2;;
+P1a := g2;;
+P1b := g2^-1*g1*g2;;
+kinds := rec(P0 := "cusp", P1 := "node");;
+elts := rec(m := m, P0a := P0a, P0b := P0b, P1a := P1a, P1b := P1b);;

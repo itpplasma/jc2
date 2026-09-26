@@ -1,0 +1,5 @@
+(R) raw survivors of Euler+|H1|=1 with <=2 exc fibres: 207; by #regular caps {2: 76, 3: 72, 4: 43, 5: 16}; min 2
+(T) exact nested-torus linking: 532 fibre configurations match (H.3); annulus S^2=2
+(C) a,b in [2,400] with a,b | 2ab+a+b-1: 0
+FAILURES: none
+exit=0

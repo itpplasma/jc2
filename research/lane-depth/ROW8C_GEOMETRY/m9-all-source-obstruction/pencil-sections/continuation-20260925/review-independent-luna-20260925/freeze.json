@@ -1,0 +1,15 @@
+{
+  "reviewer": "independent-luna",
+  "date": "2026-09-25",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md",
+  "candidate_sha256": "fc976f64281ec246d3cc6a81217fa0050a1925820fba2f2e3a04fd0394cfb2a3",
+  "candidate_digest_verified": true,
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "declared_input_hash_count_excluding_candidate": 14,
+  "declared_input_hashes_verified": true,
+  "review": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-20260925/review.md",
+  "verdict": "REFUTED-AS-WRITTEN; CURVE-LEVEL-SUFFIX-SURVIVES",
+  "first_bad_bridge": "Source-boundary rationality/RH for B subset Y\\X was applied to every actual prime, including retained B_i whose generic points lie in X.",
+  "scope_repair": "Restrict P1 and total RH 2 delta_B - 2 to missing primes. Use RH 2 g_B - 2 + 2 delta_B for retained primes, preserving their actual pole divisor and marked index-three data.",
+  "review_sha256": "06d30b0ecff40996961cabf0559cb76d77f0d2b5df3060051fde5a2df517a35b"
+}

@@ -1,0 +1,6 @@
+c = -12
+deg 6 4 LC_Y 1
+irreducible True totdeg 6
+shear 0 LC in Y of sheared: 1
+time 5.9 ngens 3 abinv [0]
+RELS ['x1*x3^-1*x1^-1*x3^-1*x1*x3', 'x3^-1*x2^-1*x1*x2*x3*x2^-1*x1^-1*x2', '(x2^-1*x1^-1)^2*x2^-1*(x1*x2)^2*x1', 'x1*x2^2*x3^-1*x2^-2*x1^-1*x3^-1*x2^-1*x1^2*x2*x1*x2^-1*x1^-2*x2*x3']

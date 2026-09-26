@@ -1,0 +1,22 @@
+// Exact actual-source parameter discriminant for id7 after s=1.
+// The generic projection is x = X + Y/3. No bb8 saved factor data is used.
+ring r = 0,(c,X,Y,T),dp;
+poly p = T^4+(2*c-2)*T^2+4*c*T;
+poly q = T^6+(16-6*c)*T^3+(18*c-3*c^2-27)*T^2+(54*c-30*c^2)*T;
+poly F = resultant(p-X,q-Y,T);
+intvec wx=0,1,0,0;
+intvec wy=0,0,1,0;
+if (deg(F,wx)!=6 || deg(F,wy)!=4) { print("bad implicit degrees"); quit; }
+poly Fs = subst(F,X,X+Y/3);
+if (deg(Fs,wy)!=6) { print("bad sheared degree"); quit; }
+print("implicitization degrees: 6,4");
+print("sheared Y degree: 6");
+poly D = resultant(Fs,diff(Fs,Y),Y);
+print("projection discriminant computed");
+poly g = gcd(D,diff(D,X));
+poly sf = D/g;
+print("squarefree X-degree: "+string(deg(sf,wx)));
+poly disc = resultant(sf,diff(sf,X),X);
+print("parameter discriminant factorization: ");
+list fac = factorize(disc,0);
+print(fac);

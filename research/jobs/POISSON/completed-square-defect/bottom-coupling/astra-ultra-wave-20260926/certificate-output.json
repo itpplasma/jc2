@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": 24,
+  "rational_coefficient_endpoint_orders": {
+    "0": -2,
+    "1": 0
+  },
+  "coefficient_field": "Q with symbolic nonzero parameters",
+  "sympy_version": "1.14.0",
+  "script_sha256": "e9936a4433eafde0fb5c8d54a8c6bb7e8c18cd3a590774fd64136c4b11103e75",
+  "scope": "exact identity and countercontrols; theorem proof in result.md"
+}

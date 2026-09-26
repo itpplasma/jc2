@@ -1,0 +1,3 @@
+{"event":"MODULAR_CHART_SAMPLE","id":1160,"high":[1,1161,0,0,0,0],"code":3,"first":[6002,3640,3802,2148,0],"second":[7480,5669,2099,5732,0],"common":[1,0,0,0,0]}
+{"event":"MODULAR_CHART_SAMPLE","id":3330,"high":[1,3331,0,0,0,0],"code":3,"first":[6123,4813,3225,93,0],"second":[4704,3787,7570,5485,0],"common":[1,0,0,0,0]}
+{"event":"complete","prime":8191,"config":15,"plane":0,"coordinates":[0,1],"start":0,"next":4096,"requested_end":4096,"visited":4096,"domain_exhausted":false,"interval_complete":true,"counts":[4094,0,0,2],"seconds":0.0962549}

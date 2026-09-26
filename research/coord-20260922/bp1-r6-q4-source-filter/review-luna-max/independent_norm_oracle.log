@@ -1,0 +1,8 @@
+Q4: irreducible degree 11; Laurent q agrees with the displayed polynomial
+norm-matrix discriminant factor degrees/multiplicities: [(1, 1), (1, 4), (2, 3), (8, 2)]
+factors: x=-3 fold; x0 multiplicity 4; cusp quadratic multiplicity 3;
+degree-eight node factor multiplicity 2, squarefree and disjoint
+at x0, y-factor degrees/multiplicities: [(1, 2), (2, 1)]
+double-y preimage quadratic irreducible; equal tangent, second derivative differs
+two cusps pass derivative tests; q'(-1) norm: 1401923318159347171511500800000000000/25793
+INDEPENDENT EXACT ORACLE: PASS

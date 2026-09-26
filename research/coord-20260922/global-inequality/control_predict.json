@@ -1,0 +1,390 @@
+[
+ {
+  "m": 2,
+  "mu": 3,
+  "dirs": {
+   "u": {
+    "zeta": "6",
+    "n": 1,
+    "g": "2",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 2,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 2,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "729*t**4 - 1069*t**3 + 532*t**2 + 140*t + 17"
+     }
+    ],
+    "sumG": 10,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "10",
+    "total_drop": 5
+   },
+   "v": {
+    "zeta": "6",
+    "n": 1,
+    "g": "2",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 2,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 2,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "46656*t**4 - 40336*t**3 - 46964*t**2 + 21317*t + 24352"
+     }
+    ],
+    "sumG": 10,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "10",
+    "total_drop": 5
+   },
+   "w=u+2v": {
+    "zeta": "6",
+    "n": 1,
+    "g": "2",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 2,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 2,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "6561*t**4 - 24246*t**3 - 16875*t**2 + 86904*t + 123500"
+     }
+    ],
+    "sumG": 10,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "10",
+    "total_drop": 5
+   }
+  },
+  "ok": true
+ },
+ {
+  "m": 3,
+  "mu": 4,
+  "dirs": {
+   "u": {
+    "zeta": "6",
+    "n": 2,
+    "g": "4",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 1,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 1,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "729*t**4 - 1069*t**3 + 532*t**2 + 140*t + 17"
+     }
+    ],
+    "sumG": 10,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "15",
+    "total_drop": 5
+   },
+   "v": {
+    "zeta": "6",
+    "n": 2,
+    "g": "4",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 1,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 1,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "46656*t**4 - 40336*t**3 - 46964*t**2 + 21317*t + 24352"
+     }
+    ],
+    "sumG": 10,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "15",
+    "total_drop": 5
+   },
+   "w=u+2v": {
+    "zeta": "6",
+    "n": 2,
+    "g": "4",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 1,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 1,
+      "G": 2,
+      "drop_per_value": 1,
+      "value_poly": "6561*t**4 - 24246*t**3 - 16875*t**2 + 86904*t + 123500"
+     }
+    ],
+    "sumG": 10,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "15",
+    "total_drop": 5
+   }
+  },
+  "ok": true
+ },
+ {
+  "m": 4,
+  "mu": 5,
+  "dirs": {
+   "u": {
+    "zeta": "6",
+    "n": 1,
+    "g": "7",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 2,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 2,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "729*t**4 - 1069*t**3 + 532*t**2 + 140*t + 17"
+     }
+    ],
+    "sumG": 20,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "26",
+    "total_drop": 10
+   },
+   "v": {
+    "zeta": "6",
+    "n": 1,
+    "g": "7",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 2,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 2,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "46656*t**4 - 40336*t**3 - 46964*t**2 + 21317*t + 24352"
+     }
+    ],
+    "sumG": 20,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "26",
+    "total_drop": 10
+   },
+   "w=u+2v": {
+    "zeta": "6",
+    "n": 1,
+    "g": "7",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 2,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 2,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "6561*t**4 - 24246*t**3 - 16875*t**2 + 86904*t + 123500"
+     }
+    ],
+    "sumG": 20,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "26",
+    "total_drop": 10
+   }
+  },
+  "ok": true
+ },
+ {
+  "m": 5,
+  "mu": 6,
+  "dirs": {
+   "u": {
+    "zeta": "6",
+    "n": 2,
+    "g": "9",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 1,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 1,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "729*t**4 - 1069*t**3 + 532*t**2 + 140*t + 17"
+     }
+    ],
+    "sumG": 20,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "31",
+    "total_drop": 10
+   },
+   "v": {
+    "zeta": "6",
+    "n": 2,
+    "g": "9",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 1,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 1,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "46656*t**4 - 40336*t**3 - 46964*t**2 + 21317*t + 24352"
+     }
+    ],
+    "sumG": 20,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "31",
+    "total_drop": 10
+   },
+   "w=u+2v": {
+    "zeta": "6",
+    "n": 2,
+    "g": "9",
+    "rows": [
+     {
+      "num_values": 1,
+      "e": 2,
+      "r": 1,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "t"
+     },
+     {
+      "num_values": 4,
+      "e": 2,
+      "r": 1,
+      "G": 4,
+      "drop_per_value": 2,
+      "value_poly": "6561*t**4 - 24246*t**3 - 16875*t**2 + 86904*t + 123500"
+     }
+    ],
+    "sumG": 20,
+    "D5": true,
+    "suzuki": true,
+    "deligne": "True",
+    "hodge_adj": "True",
+    "c_inf_max_for_slope": "31",
+    "total_drop": 10
+   }
+  },
+  "ok": true
+ }
+]

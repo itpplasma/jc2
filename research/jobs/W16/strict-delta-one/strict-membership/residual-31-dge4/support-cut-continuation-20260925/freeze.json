@@ -1,0 +1,35 @@
+{
+  "task": "W16 c2-nonzero first-support-cut continuation",
+  "created": "2026-09-25",
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "head_at_freeze": "117ed60745402fe6964669866bd2287c9da192d9",
+  "status": "SCOPED_ROW_COMPATIBILITY_NO_FULL_CONCLUSION",
+  "scope": "Same c2!=0 [3,1], delta=1 carrier and same R/J/H definitions; isolate n=w+1, g_(w+1)=0.",
+  "inherited_packet": {
+    "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925",
+    "result_sha256": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+    "freeze_sha256": "a41e94fbb41864b11e46b8d54a3d64007b7bb7f76da5c185a5ce82e537651b83",
+    "check_sha256": "260fd719c2e8df464a689732e769531565f882739bfdb64b5a1e7e0acb2092bf",
+    "patch_sha256": "59744e168259e65f4bda26b612b7c26e996308fbe4fbda746cfa681a7065cedf"
+  },
+  "cited_endpoint_inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/result.md": "a2d4dfaea56e392d5e8f1f3c4c09ee92b15151e4283700c7ae94a448f952b98c",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/review.md": "eb451dc2efadf46d7baa24ff7fbe47f8081654a138ab376d4bc5bb5dd354435c"
+  },
+  "candidate": {
+    "result": "result.md",
+    "result_sha256": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d",
+    "exact_check": "check_control.py",
+    "check_sha256": "a80b347b6e6d6e24033740d9ffac2ada7f1cd2b8a4db8ec8ec012a2a8a37c0dd",
+    "patch": "candidate.patch",
+    "patch_sha256": "df4361045818a37caed85b03a7ebf71c97f9fd57a7af61154317dae74a8f570d",
+    "patch_scope": "New result.md and check_control.py only"
+  },
+  "verified_rows": "All H rows for P,Q and actual-degree W; B_n power/Jacobian/eliminated rows n=1..7; in particular g_7=0 and J[t^6]=0.",
+  "first_later_failure": "[t^8](Q^2-P^3)=2V-3s^2*rho^2 is nonzero; J[t^7] is also nonzero.",
+  "nonclaims": [
+    "The control is not a full constant-Jacobian pair and does not have deg_t(Q^2-P^3)=w.",
+    "No general contradiction, full compatible pair, all-d exclusion, or W16/JC2 conclusion is proved.",
+    "The inherited packet was not edited; no graph, queue, PLAN, or promotion change was made."
+  ]
+}

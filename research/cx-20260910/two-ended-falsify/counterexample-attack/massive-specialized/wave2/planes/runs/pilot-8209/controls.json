@@ -1,0 +1,200 @@
+{
+  "status": "PASS",
+  "prime": 8209,
+  "checks": 53,
+  "controls": [
+    {
+      "config": 0,
+      "high": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "code": 2
+    },
+    {
+      "config": 0,
+      "high": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "code": 0
+    },
+    {
+      "config": 0,
+      "high": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        5
+      ],
+      "code": 0
+    },
+    {
+      "config": 0,
+      "high": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6
+      ],
+      "code": 0
+    },
+    {
+      "config": 3,
+      "high": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "code": 2
+    },
+    {
+      "config": 3,
+      "high": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "code": 0
+    },
+    {
+      "config": 3,
+      "high": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        5
+      ],
+      "code": 0
+    },
+    {
+      "config": 3,
+      "high": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6
+      ],
+      "code": 0
+    },
+    {
+      "config": 8,
+      "high": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "code": 2
+    },
+    {
+      "config": 8,
+      "high": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "code": 0
+    },
+    {
+      "config": 8,
+      "high": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        5
+      ],
+      "code": 0
+    },
+    {
+      "config": 8,
+      "high": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6
+      ],
+      "code": 0
+    },
+    {
+      "config": 15,
+      "high": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "code": 2
+    },
+    {
+      "config": 15,
+      "high": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "code": 0
+    },
+    {
+      "config": 15,
+      "high": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        5
+      ],
+      "code": 3
+    },
+    {
+      "config": 15,
+      "high": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6
+      ],
+      "code": 0
+    }
+  ],
+  "oracle": "Fraction generalized-binomial series, full 8x8 determinants at sy=0..4, independent interpolation and fixed-degree Sylvester determinant"
+}

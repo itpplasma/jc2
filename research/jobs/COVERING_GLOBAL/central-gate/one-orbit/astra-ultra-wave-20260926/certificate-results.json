@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "lattice_cases": 8232,
+  "ranges": {
+    "e": [
+      1,
+      24
+    ],
+    "k": [
+      -24,
+      24
+    ],
+    "beta": [
+      -3,
+      3
+    ]
+  },
+  "v4_central_orbits": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "s3_normal_closure_order": 6,
+  "control_fibres": {
+    "generic": 2,
+    "B_smooth": 0,
+    "C_smooth": 1,
+    "intersection_0": 0,
+    "intersection_1": 0
+  },
+  "source_euler": 1,
+  "target_stratified_euler": 1,
+  "marking_periods": [
+    1,
+    2
+  ],
+  "controls": [
+    "positive",
+    "negative",
+    "orbit-count-length mutation rejected"
+  ],
+  "nonclaim": "No bounded computation proves a uniform source theorem."
+}

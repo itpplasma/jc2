@@ -1,0 +1,147 @@
+{
+  "task": "ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925",
+  "verdict": "PASS WITH SCOPE",
+  "review_base_commit": "9d7d8075d31beac80fad690d4210bab43c900e4e",
+  "author_base_commit": "8a44db0c56751685010244fb8eb0c421b243ad39",
+  "author_freeze": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/freeze.json",
+  "author_freeze_sha256": "70009a93d104a6b867e1e5397771ce6bc2b0b5028721d99083fc18ee032d1dd8",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/result.md",
+  "candidate_sha256": "07479d920cce281125a79303c6ab5046b87cb5440d66ca0237978ce6c5d3d05d",
+  "candidate_patch": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/candidate.patch",
+  "candidate_patch_sha256": "b0584401082156ee1309e916ab43d690298ae5d3faa055b663c7d482a9329dc1",
+  "candidate_patch_replayed_to_exact_result": true,
+  "candidate_absent_at_author_base": true,
+  "author_base_is_ancestor_of_review_head": true,
+  "review": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/review-independent-luna-max/review.md",
+  "review_sha256": "e16026392711e63148b1e8b1efb01627c963f28b7bf010e0387fdf0e66ac2e79",
+  "independent_model": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "max",
+    "runner": "gpt-delegate.sh / Codex CLI",
+    "thread_id": "01a0d680-b842-7a32-b2a5-d461398c823f",
+    "event_types": [
+      "thread.started",
+      "turn.started",
+      "item.completed",
+      "turn.completed"
+    ],
+    "tool_calls": 0,
+    "prompt_sha256": "7f78379d8d05c889716026809ac48ce1d1165d3788231904261cb81cb2080c50",
+    "verbatim_response_sha256": "79352a1a6e09142ac73d7115ee43b925abb822a4be7ba3172f2936c066645991"
+  },
+  "local_primary_source": {
+    "path": "literature/chau-2004.pdf",
+    "sha256": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+    "read": "Theorem 1, printed pp. 203–204; parameter degree ratio and leading-coefficient invariant, with the same-frame source adapter inherited only under the frozen hypotheses."
+  },
+  "verified_direct_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "docs/agent/repo-safety.md",
+      "sha256": "e902832fd67aa4f8fde702481733b41c7c5fa44db00e51642a01f593a2908b2b",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/freeze.json",
+      "sha256": "328bd683c114291a359172b216f6dd183911688bba47d3128fefe11c868a55b8",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json",
+      "sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/continuation.md",
+      "sha256": "b13df3cffbcd1d9a107342d76de3983594c47e9ea04541c76386d4f4ff309f14",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/freeze.json",
+      "sha256": "fc545a3eb52ac804fae99c9031adee361f14934b4daad25836455396864729e0",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md",
+      "sha256": "16b2e5f57dce8ca706457d1169bbb2997b1946c992bc70560aba5cb887deaaf2",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/result.md",
+      "sha256": "24cb85b45d7eb2ea074acfa19f6558baf2bf57e5c8a3e03c1fbd9c0ec24ef69d",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/freeze.json",
+      "sha256": "69dd27e85609a6b644429a90343f105d8b86fa0da1e886e8f5dedc818b52dd63",
+      "origin": "git:8a44db0c56751685010244fb8eb0c421b243ad39",
+      "verified": true
+    },
+    {
+      "path": "literature/chau-2004.pdf",
+      "sha256": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+      "origin": "worktree_exact_bytes",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/review-independent-luna/review.md",
+      "sha256": "fd18045b4603bca51b2d5fb7cafb25ac15a6e354cf196be847f95530b638b648",
+      "origin": "worktree_exact_bytes",
+      "verified": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/review-independent-luna/freeze.json",
+      "sha256": "6be3ec3b328eea00532113ddff7dafa49e2fc83423a6d4d07e53472221b34c7c",
+      "origin": "worktree_exact_bytes",
+      "verified": true
+    }
+  ]
+}

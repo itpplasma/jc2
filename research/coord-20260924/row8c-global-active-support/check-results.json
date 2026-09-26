@@ -1,0 +1,49 @@
+{
+  "GI10_repaired_finite_P": {
+    "n_plus": 10,
+    "n_minus": -1,
+    "W": 11,
+    "axis_x": 2,
+    "axis_y": 1,
+    "C": 8
+  },
+  "support_controls": {
+    "2": {
+      "n_plus": 10,
+      "n_minus": -2,
+      "W": 12,
+      "axis_x": 2,
+      "axis_y": 2,
+      "C": 8
+    },
+    "20": {
+      "n_plus": 10,
+      "n_minus": -20,
+      "W": 30,
+      "axis_x": 2,
+      "axis_y": 20,
+      "C": 8
+    },
+    "41": {
+      "n_plus": 10,
+      "n_minus": -41,
+      "W": 51,
+      "axis_x": 2,
+      "axis_y": 41,
+      "C": 8
+    }
+  },
+  "automorphism_calibration": {
+    "support": {
+      "n_plus": 3,
+      "n_minus": -6,
+      "W": 9,
+      "axis_x": 3,
+      "axis_y": 6,
+      "C": 0
+    },
+    "fibre_t_degree": 9,
+    "affine_simple_zeros": 9,
+    "boundary_zeros": 0
+  }
+}

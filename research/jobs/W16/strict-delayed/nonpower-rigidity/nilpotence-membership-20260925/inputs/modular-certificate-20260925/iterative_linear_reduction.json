@@ -1,0 +1,18 @@
+{
+  "source_sha256": "37b4ee5472f655a82d0e8aebcba5ac9509f2c0c7e90dd6ad28c91dda4b10a538",
+  "steps": [
+    {
+      "linear_candidates": 6,
+      "rank": 3,
+      "variables_left": 53,
+      "equations_left": 180
+    }
+  ],
+  "variables_left": 53,
+  "equations_left": 180,
+  "linear_substitutions": {
+    "b4_0": "0",
+    "b4_11": "0",
+    "b4_12": "0"
+  }
+}

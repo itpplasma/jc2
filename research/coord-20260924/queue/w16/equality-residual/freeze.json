@@ -1,0 +1,55 @@
+{
+  "package": "W16 lower-degree equality residual",
+  "status": "AUTHOR-PROOF-PARTIAL",
+  "review_status": "UNREVIEWED",
+  "task_start_head": "8c323cc2c1ef730da32a274d1510796bc0b1d03d",
+  "frozen_base_commit": "8c323cc2c1ef730da32a274d1510796bc0b1d03d",
+  "verification_head_after_write": "b017581b6f113c9de6d213d6b2f53a777e0f3552",
+  "base_note": "HEAD advanced during the task. The consulted worktree files, including prior uncommitted W16 evidence, are pinned by exact content hashes below. This packet did not edit PLAN.md or docs/proof-graph.yaml.",
+  "output": {
+    "path": "research/coord-20260924/queue/w16/equality-residual/result.md",
+    "sha256": "d42ccf554c2363afaa1af789e5bdeded7324a4d43fdcea4f79f606481cb1fc1c",
+    "uncommitted_single_file_patch_sha256": "cd96636f7ac5a72af1f7898da28ebed9d3e38eee041854b6f7a2cfaee1c96647"
+  },
+  "inputs": [
+    {
+      "path": "PLAN.md",
+      "revision": "working-tree at freeze",
+      "sha256": "2a2aab8bc18b94a2dbcd4470722aad21e841593735e0a916f6e023574db97e1c"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "working-tree at freeze",
+      "sha256": "76da09d50a6d3042a070e0a82580dca715e0902b06c466277147e680d364a676"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "working-tree at freeze",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "revision": "working-tree at freeze",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md",
+      "revision": "working-tree at freeze",
+      "sha256": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "revision": "working-tree at freeze",
+      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626"
+    }
+  ],
+  "exact_result": "For 0<M=deg_s(r)<d in the lower-floor equality case, the reviewed leading ODE forces r=a(s-s0)^M and gamma=b(s-s0)^(ML+1), with b=C*a^L/(M-d). The exact next coefficient of J(P,W) forces b_(q-1)(s0)=0 when h=2; the symmetric identity forces a_(p-1)(s0)=0 when k=2. Exact I-membership gives deg_s(a_(p-1))<=3p-3, deg_s(b_(q-1))<=3q-3, and deg_s(g_(w-1))<=3w-3. These are necessary conditions, not an exclusion.",
+  "first_gap": "Use the remaining full coefficient equations and lower H_j intersection equations to exclude or construct the one-root residual; M=0 and h,k>=3 are not closed by this packet.",
+  "nonclaims": [
+    "No exact source pair or contradiction is obtained.",
+    "No actual normalizer-chart admission, q>1 transfer, literal integrality, or unrestricted JC2 conclusion is asserted.",
+    "No PLAN or proof-graph edit, commit, or push was made."
+  ],
+  "computation": "None; exact coefficient identities only.",
+  "review_note": "Author derivation only. Obtain a fresh independent review before treating the new lemma or lower-coefficient evaluation as decisive."
+}

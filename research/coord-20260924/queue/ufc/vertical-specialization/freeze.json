@@ -1,0 +1,34 @@
+{
+  "package": "UFC_SIGN-vertical-specialization",
+  "base_commit": "d2fbad65182d5c23f27c9283e72b2b061eee94ea",
+  "source_ref": "d2fbad65182d5c23f27c9283e72b2b061eee94ea",
+  "proof_context_query": "python3 scripts/proof_context.py --node UFC_SIGN --deps 1 --list-files",
+  "inputs": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "PLAN.md": "92f793e78788546f88e47652e524a7e43ce0878c7553e947d7228fa484f31553",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "b6037dc36fef689ba27f598f64c58998e3b94497cb891bb66bd4aa5d5eb701bb",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "docs/agent/repo-safety.md": "72c2edd49416b76f4e9ac477b2a8d3c17596ff11ed6be208abea59fe9b4e4d3e",
+    "docs/agent/queue-lifecycle.md": "8532bcd31eb7908cfcb87ef3fcc57677a410c56c11b0657d444de516dc2dc911",
+    "research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0",
+    "research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md": "164f7a299546004a0d1c56c0471f8d584d44cb55ad970ff1c76f22fd58a9d9a3",
+    "research/coord-20260924/queue/ufc/fiber-rh-budget/result.md": "60fd85ee0c407645b4a521a55855a1a61e897a64f8b2aa05a560160ac459ae4c",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/result.md": "e80158fd63a140ceaa4c0034f87e74dfa2abca8621a639579682d7d7b5e70eba"
+  },
+  "result": "result.md",
+  "result_sha256": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "95f49cf228a8f8783309699edccf0f09e437c49c3f93e34fe2a24fae7050db18",
+  "claim_status": "AUTHOR-PROOF WITH SCOPE; source-level bound remains OPEN",
+  "review_status": "not independently reviewed in this package",
+  "cheap_falsifier_status": "not run",
+  "authority_files_edited": false,
+  "commit_or_push": false,
+  "input_origin_notes": {
+    "base": "Exact shared HEAD captured before writing the owned packet; all listed input paths were clean at that source pin.",
+    "candidate_outputs": "The candidate patch is the exact new result.md; its SHA256 and the result SHA256 are recorded above.",
+    "scope": "The packet adds the complete-fibre intersection equations and special-fibre RH identity. It does not claim arbitrary vertical coefficients occur on actual sources or a bound on k_D0."
+  }
+}

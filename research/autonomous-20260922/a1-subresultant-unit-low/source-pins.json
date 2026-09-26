@@ -1,0 +1,11 @@
+{
+  "base": "c0543bc10febd93180a422ae7bdc968cfc4346c0",
+  "sha256": {
+    "research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/02-proof.md": "c9cb54772de16797c466fd5baced32a867414732eb053ca5192a6adefd7fe320",
+    "research/frontier-prompts-20260922/W16-SOURCE-ADMISSION/review-luna-20260922/review.md": "c46bb1e0c1296725ee540e3d294b2607b879f529ef7534c698da4cf641c98a26",
+    "research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/02-result.md": "a299f68525a4040b600017768e811ad942c99e9161bc4b374ecf77b94cf5426d",
+    "research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/review-luna-20260922/review.md": "57e92fecc1c7bd5befe424cd92933c05cfa4109594daa2b5d2da1bb89dd151a7",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "research/autonomous-20260922/literature-algebra-operators/audit.md": "92d2da4b2d193f43b8075298dbc6c6e2b84fa2c9f581e64c87fbad95dca59b57"
+  }
+}

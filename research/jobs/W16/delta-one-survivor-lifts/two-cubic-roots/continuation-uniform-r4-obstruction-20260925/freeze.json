@@ -1,0 +1,21 @@
+{
+  "base_commit": "b0570961b84f500bc7c2e01f92714d3a2ed9152a",
+  "scope": "W16_INTEGRALITY; two-cubic continuation A1 family; n>=2, distinct marked roots; exact R2/J2/H_(p-2)/H_(q-2) low locus and uniform same-array R4 obstruction before R_(D+2)",
+  "disposition": "nonzero A2 low-layer locus exists; all members of stipulated A1 family fail R4; residual local orders nu>=ceil(9n/4) not excluded",
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/result.md": "840a15d38a73c10db5743746fbfa923568bd231172461536ef0a06d1e9c49cec",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/verify_family_j2.py": "30b925923b0afb641ed6b8f66dbcafaee865f21785392c34a7b0a2ae95ea10d4",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/result.md": "46f5081dda034ad7f8f62443d6f993afd7d6a7aa71565414dd1bc3344c8b8549",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/verify_top_membership.py": "aadcef8fae2237efb9e4a91e5fee7b2d5034c1b65e58ff8b1e3812b51c1295d4"
+  },
+  "artifacts_sha256": {
+    "result.md": "4bc5fca4adc4299bf6b37a412b9c9746c0e6de7a031d1b7e679d4d63aa9b4256",
+    "verify_uniform_r4.py": "44503c22ea8d2deffd693f8d8f6af5cbcb528e9f0b1c64976e904f10b49e3c58",
+    "candidate.patch": "802f271b0d7b93df8cade25415d7628e06950f0e8d9220ec4a602a6a0fe822fa"
+  },
+  "worktree_patch_sha256": "802f271b0d7b93df8cade25415d7628e06950f0e8d9220ec4a602a6a0fe822fa",
+  "reproduction": "python3 research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/verify_uniform_r4.py",
+  "limits": "No exclusion for other first jets or local orders nu>=ceil(9n/4); no later-row, endpoint completion, chart admission, W16, or JC2 claim."
+}

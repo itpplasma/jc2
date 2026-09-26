@@ -1,0 +1,30 @@
+{
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "inputs_sha256": {
+    "/Users/ert/.codex/skills/math-frontier/SKILL.md": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6",
+    "/Users/ert/.codex/skills/writing/SKILL.md": "f42555beee550898611aa28115c2c9fa93453698345c97d87de660467f5aef8e",
+    "/tmp/jc2-low-first-20260926/B0-42.md": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd",
+    "/tmp/jc2-low-first-20260926/B0-52.md": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md": "883590e8b3768af60732c160b1d9b1ce693f2990e99c4ffaef884f8ce8a935a7",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "proof_context.py job B0/global-differential-lattice/module-falsifier stdout": "878a3f1e984bc5d6b6684f1e96b48e7b42fdfd76f788494a3c3c32a65625d9d4",
+    "research/jobs/B0/global-differential-lattice/connection-cross/astra-ultra-wave-20260926/result.md": "2eb6549fc8557a2f7c2593a5e53d7f7d4fe3715e57d8bc8c12034fc780d26da3",
+    "research/jobs/B0/global-differential-lattice/log-lattice/astra-ultra-wave-20260926/result.md": "b0ad445b1c578871ad41a98d41628ee9637a4dc2954b8a31d0730e2efacfec9d"
+  },
+  "observed_head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "outputs_sha256": {
+    "certificate.json": "3f261a9d15250458ee43788bc5c4d095743b8e964358a82b42117a7d2bc79884",
+    "certificate.py": "95936879987ebf3f6d4b934b0debc033c16b5e4c336aa9bb7d08a79116c9828c",
+    "result.md": "d71681cc4ea47e51eaf55e5de0be53497bfcc52e6107e44c6db257b718314164"
+  },
+  "patch_definition": "Concatenate git diff --no-index --binary -- /dev/null PATH for the three named output files in sorted filename order; excludes this self-referential freeze manifest and unrelated worktree edits. All three output paths were absent at base.",
+  "python": "3.14.6",
+  "scope_patch_sha256": "0d050bcdabafc848a1e8bc3521e6101e44babdedf2b8bb6a55cb349a4ff199a9",
+  "status": "author scoped no-go / narrowing; independent Luna review required; no promotion",
+  "sympy": "1.14.0",
+  "task": "B0/global-differential-lattice/module-falsifier"
+}

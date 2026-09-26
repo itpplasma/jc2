@@ -1,0 +1,14 @@
+{
+  "base_commit": "6e35546e9a7f8ddf790db44a454f2db52398d515",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s; fixed d=4,h=2,k=5,a=2,b=5; next H rows for the specific R2 choice A2=0",
+  "disposition": "scoped no-go for the displayed A2=0 R2 choice; no exclusion of alternative A2 or profile",
+  "parent_result": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/result.md",
+  "parent_result_sha256": "53be937c1e3ee591d7ab7f8a4d9af1671a22ce2667f229736d20d1268d1edfc5",
+  "independent_review": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-independent-luna-low-20260925/review.md",
+  "review_disposition": "PASS WITH SCOPE for R2 only",
+  "result": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-next-membership-20260925/result.md",
+  "result_sha256": "ded7691d464b8a7ae5fd7b8916d8720d13c5830c590c2b3707d0c7a5fe4e9b0a",
+  "oracle": "Exact SymPy Laurent expansion over Q; checked H^P_6 coefficients at u^-2,u^-1 are -28,2352 and H^Q_18 coefficients are -70,14700",
+  "first_gap": "Whether a polynomial A2 can jointly satisfy R2, J2, H^P_6, and H^Q_18, with G2 linked through R_(D+2); later rows remain open",
+  "limits": "Does not exclude alternative A2, establish J2, full R/J/H, full-array existence/exclusion, chart admission, source transfer, or JC2"
+}

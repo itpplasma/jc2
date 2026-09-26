@@ -1,0 +1,31 @@
+{
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "review_target": "realization-certificate/result.md",
+  "inputs": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/result.md",
+      "sha256": "ffa72c4f31773bffd6d44070ea0b7951d8ad263a706b23a76ffc2f1e1e0fe646"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-pins.json",
+      "sha256": "d9b320c092269a48b626eaeb1844cea2fa2312dedecb04a0370feec26085812f"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+      "sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md",
+      "sha256": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md",
+      "sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md",
+      "sha256": "227bdb083c7457458e5870731cd22b6883dfcbbf6ec90bfe1847103af00cfb8c"
+    }
+  ],
+  "status": "frozen before independent Luna review"
+}

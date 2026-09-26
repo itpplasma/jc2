@@ -1,0 +1,32 @@
+{
+  "job": "ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality",
+  "base_commit": "3b455ae1cb7dda56aad4e6fce8a3cca7a5420094",
+  "source_ref": "working-tree-at-freeze; base commit pinned; all listed working-tree source artifacts content-pinned by SHA-256",
+  "source_scope": "Same actual Keller-pair carrier separately in m=7 and m=9. No common model is synthesized. Whole finite-normalizer module only, with the m=9 marked-germ check at p_i.",
+  "candidate_path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/result.md",
+  "candidate_sha256": "185d3795cd20c5c1b38792203639cfffd883107e09d63dcb7b7ae31568de6f6f",
+  "candidate_patch_path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/candidate.patch",
+  "candidate_patch_sha256": "56835fb72d5a267ea85e6afa2e53b21e1f747f087792f0b58c6e1e086b2d8321",
+  "inputs_sha256": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "docs/proof-graph.yaml": "4a4fcaa6f65a0617240c0888ee159bc6eb2034c64331a8881dcdcfa957d8e52a",
+    "docs/lane-queue.yaml": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690",
+    "docs/queue/row8c-geometry.yaml": "f36ee2fe263e7829773a46343317a1014297e493558009ad3b405d36bd1906b0",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/result.md": "4cffc20a759f97a71b98feadcb565e7e248121a9e35efb3ae7b50ace2da7ab56",
+    "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md": "0a3d2eb495aa13a1e5a9dbdfdb8b51a6ab2cb2335ed21c70d91b7c5853bd68be",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/freeze.json": "d3b5e4ef388e09eb8c9051452e9c45708917b8ee88bf0fcddd4cfcf09c6c23bc",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-etale-branching-20260924.json": "329e5f4028c5d3c27b1a501e8d2339e0448114c0903c56812bef4efe2b5d4de0",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808"
+  },
+  "review_status": "Frozen candidate; independent review not yet completed",
+  "parent_status": "No graph, queue, PLAN, or status promotion"
+}

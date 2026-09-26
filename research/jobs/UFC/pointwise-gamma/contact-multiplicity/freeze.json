@@ -1,0 +1,16 @@
+{
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "candidate": "research/jobs/UFC/pointwise-gamma/contact-multiplicity/result.md",
+  "candidate_sha256": "2515a4819f91fc6fc9134696ce88a23d2642dcdc0c984a78b3a8ec5b5757855a",
+  "base_to_result_patch": "research/jobs/UFC/pointwise-gamma/contact-multiplicity/candidate.patch",
+  "base_to_result_patch_sha256": "4d67a4f674144f6246012468e7b9316b445788594a2619066e236bc0eb619482",
+  "patch_scope": "single added result.md; git diff --no-index /dev/null result.md",
+  "inputs_at_base": {
+    "docs/proof-graph.yaml": "31fa4a9379e75efb36349582f5e355134d2d2a41695687f2feb8521efa201d23",
+    "docs/queue/ufc.yaml": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "research/coord-20260924/queue/ufc/source-contact-ramification/result.md": "23f4af889cd6c5c2278fcbb9054b719bff9d747755f4b0e38341e80f4924b35d",
+    "research/coord-20260924/queue/ufc/source-contact-ramification/review-luna-low/review.md": "c1466b6ae75f875c0178cb0bafdf55fd6def5624e93673afcd8574d19521d74e"
+  },
+  "disposition": "SATISFIED BY EXISTING INDEPENDENT-PASS-WITH-SCOPE ADAPTER; this capsule wrapper is not separately reviewed"
+}

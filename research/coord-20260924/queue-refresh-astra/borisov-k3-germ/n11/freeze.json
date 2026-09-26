@@ -1,0 +1,90 @@
+{
+  "packet": "Borisov k=3 marked multiplicity-four germ: N=11 exact contact obstruction",
+  "status": "AUTHOR-PROOF; NARROWED; fresh independent review pending; source entrance conditional",
+  "base_commit": "8c323cc2c1ef730da32a274d1510796bc0b1d03d",
+  "claim": "Under the exact conditional complete-diagram entrance and pinned local hypotheses, N=11 is impossible for each of the seven allowed branch Milnor values. This is a local conditional obstruction only.",
+  "conditional_source_entrance": {
+    "status": "CONDITIONAL; not independently realized or promoted",
+    "result": "research/coord-20260924/queue-refresh-astra/borisov-k3/result.md",
+    "result_sha256": "11dcacabf50a6da372fb5afb4e272af30a3ad2a7deb24032579d4ec719f9ba81",
+    "candidate_patch_sha256": "561d0601ecd46f6afdf961608f56b1e3394e7e81a51163f59cd1ade008b5b065",
+    "review": "research/coord-20260924/queue-refresh-astra/borisov-k3/review-luna-max/review.md",
+    "review_sha256": "864a7172a0d2650107511b9dddc918607f1ad744b80d14cce8b80c8fd02dc3b5",
+    "freeze": "research/coord-20260924/queue-refresh-astra/borisov-k3/freeze.json",
+    "freeze_sha256": "197b59af53e0a92744554c16f11767199b8fee6231567d99559f4efe4f561ed6",
+    "review_verdict": "INDEPENDENT-PASS-WITH-SCOPE",
+    "scope": "Complete Figure 30 k=3 diagram with corrected adjunction; actual framework/tubular-neighborhood realization remains open."
+  },
+  "prior_local_packets": {
+    "n7_result": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/result.md",
+    "n7_result_sha256": "109774e0ef71461bdc9fb6f1eef3ce04207d427355fe6442874b56fb069f038e",
+    "n7_review": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/review-luna-low/review.md",
+    "n7_review_sha256": "72bf294e1b7c7ff3e481017c44a3505567572855bd2749224bbb4665127cab20",
+    "n8_n10_supplement": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement.md",
+    "n8_n10_sha256": "a19b5ff33d87cc252eada9bd2a5a880a55fe167199b9ad5e78b2f1017cc4adb1",
+    "n8_n10_review": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/review-luna-low-n8-n10/review.md",
+    "n8_n10_review_sha256": "0dad57d0e85b846bcc1ab34e427fe91a014a759e1e6cba59fb35633358826328",
+    "n8_n10_freeze": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement-freeze.json",
+    "n8_n10_freeze_sha256": "358da64a92182c08505a53ab9a8d391d144533d4093d97bde4b5503493462e99"
+  },
+  "outputs": {
+    "result": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n11/result.md",
+    "result_sha256": "6bdca84fd39ec020da37daf67107c445bd8bdd2806c59be3521e48b418114216",
+    "candidate_patch": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n11/candidate.patch",
+    "candidate_patch_sha256": "e9f076299c46f6934e61e2d22db5a6eec13c9edc935bda8b0bf71e5ea0b99c5a",
+    "candidate_patch_scope": "New result.md only; certificate script and generated table are separately hash-pinned.",
+    "contact_certificate_script": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n11/contact-certificate.py",
+    "contact_certificate_script_sha256": "229db2e42caf119ea1e5eb707f1722dbaf525977e1adb2f62969f00a2fe54f04",
+    "contact_table": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n11/contact-table.txt",
+    "contact_table_sha256": "108c575155b8b75b9cb70d83b74bd245a50aa1667532ad335e2f948f889e44b9"
+  },
+  "worktree_patch_sha256": "e9f076299c46f6934e61e2d22db5a6eec13c9edc935bda8b0bf71e5ea0b99c5a",
+  "worktree_patch_scope": "Explicit add-only patch for the new result.md at the listed base commit; no shared files changed.",
+  "dependencies_sha256": {
+    "research/coord-20260924/queue-refresh-astra/borisov-k3/result.md": "11dcacabf50a6da372fb5afb4e272af30a3ad2a7deb24032579d4ec719f9ba81",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3/candidate.patch": "561d0601ecd46f6afdf961608f56b1e3394e7e81a51163f59cd1ade008b5b065",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3/review-luna-max/review.md": "864a7172a0d2650107511b9dddc918607f1ad744b80d14cce8b80c8fd02dc3b5",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3/freeze.json": "197b59af53e0a92744554c16f11767199b8fee6231567d99559f4efe4f561ed6",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/result.md": "109774e0ef71461bdc9fb6f1eef3ce04207d427355fe6442874b56fb069f038e",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/candidate.patch": "82dc721fd0a8d3ce818fd9da3047110870a3d843d728882d672a49c1e7c993e7",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/review-luna-low/review.md": "72bf294e1b7c7ff3e481017c44a3505567572855bd2749224bbb4665127cab20",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/freeze.json": "67aa2d0d9c533c963b42706a0673c2c031b33a26ed89c5e1a646f187a0541d85",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/series-certificate.py": "03180d20d6650d776d082dbf90b85f1b3a65a82cfde0853adeb9499e19a17d89",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/series-certificate.txt": "39f25001ed7a898f45768b728bf63fe9e42c6d6087a6b615aa4d6456699be5bc",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement.md": "a19b5ff33d87cc252eada9bd2a5a880a55fe167199b9ad5e78b2f1017cc4adb1",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement.patch": "1409fbaadc27dd41a40ab38fd0c7c34852d76efafe3699e3b7f3abc5d8ab9293",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement-freeze.json": "358da64a92182c08505a53ab9a8d391d144533d4093d97bde4b5503493462e99",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/review-luna-low-n8-n10/review.md": "0dad57d0e85b846bcc1ab34e427fe91a014a759e1e6cba59fb35633358826328",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-table.py": "479d2e7bdd93f12f90f4c7535c2c500211d4c1cdcbe02c2759db98b2b7ffbea3",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-table.txt": "237799ea1e61a7a08ad8c87d4eb4e0563e1fc82ed8229ab6545703e16ec77c07",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-certificate.py": "39aac75785e00c12bb771b73bfd878f33929dfd2a5dec47cb2c7b7d79715c73f",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-certificate.txt": "6c4990110a1aca53f50379a3dd7bf5e6dba29da87c3421d7f98fc3fa7055c749",
+    "research/a1-20260923/cyclic-chart-local-surplus/proof.md": "383781ecb9ef1bcbb0fa6c4bda8346675d2860d36309441a125dff5dd7a5e6bb",
+    "research/a1-20260923/cyclic-chart-local-surplus/review-astra/review.md": "e388c0dfd0436f044c67c88793aef6faf58b5ffc3e28e555d10876a45db68d93"
+  },
+  "exact_computation": {
+    "coefficient_domain": "integers; all costs and recurrence states are exact integers",
+    "variables": "orbit size s in {1,2,4}; branch multiplicity m; D-contact q; total multiplicity M; total D-contact Q",
+    "constraints": "q>m; scalar orbit congruences; if q<3m require 3q+m divisible by 4",
+    "cost": "s*ceil(min(3q+m,q+7m,16m)/4)",
+    "finite_ranges": "M=5 or 9; Q=4*mu_beta-7 or 4*mu_beta-3; q<=Q/s, hence q<=117",
+    "outputs": "7 off-aligned orbit patterns; 30 aligned orbit patterns; minima 13 and 17 respectively for each of the seven mu_beta values",
+    "reproduction": "python3 research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n11/contact-certificate.py",
+    "limitations": "Enumeration checks the finite recurrence after the analytic valuation and orbit reductions proved in result.md. Its witnesses are lower-bound allocations, not finite-map germs."
+  },
+  "scope_controls": {
+    "N": "11 only; deg(F)=44 and K_E=16",
+    "Delta_loc": "4, one local summand and distinct from the total global Euler-defect budget <=4",
+    "mu_beta": "one of {16,18,20,22,24,28,30}",
+    "mu_H": "53; distinct invariant, not used as mu_beta",
+    "nonclaims": [
+      "no local construction",
+      "no actual Keller realization",
+      "no promotion of the complete-diagram entrance",
+      "no unrestricted JC2 conclusion"
+    ]
+  },
+  "fresh_independent_review": "pending; controller to launch direct Luna Low review",
+  "controller_owns_promotion": true,
+  "commit_or_push": false
+}

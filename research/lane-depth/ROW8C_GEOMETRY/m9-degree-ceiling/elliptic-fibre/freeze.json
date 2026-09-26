@@ -1,0 +1,24 @@
+{
+  "package": "ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre",
+  "assigned_base_commit": "174a539913dec584bfda74d25249a4ac957855c8",
+  "working_head": "174a539913dec584bfda74d25249a4ac957855c8",
+  "inputs": [
+    {"path": "docs/queue/row8c-geometry.yaml", "sha256": "d9bbe50c3da7b2180fe5570a825747fc88280aa222cd24e6f07c460c184f8b9e"},
+    {"path": "docs/proof-graph.yaml", "sha256": "2b1afd4c74dea74511d01ae997d9b8866bd5edad22851e76304971d5f8efaf2a"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-pins.json", "sha256": "f05ee9444c35b3a0768d8b9614cde0f270107d573317690c70c8b657733c4ed2"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/result.md", "sha256": "3a4c9c866c67fc5eb8da237986f68ac5d890ed5eda9b74e90c865c2530183a3e"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md", "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md", "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md", "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md", "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md", "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md", "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"}
+  ],
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/elliptic-fibre/result.md",
+  "candidate_sha256": "1bf50601927222ea5ce4e364bd52955243d9cab19be6ae39bd241f0a465fd358",
+  "candidate_patch_sha256": "62f5e0d3a0d72aa2e77a779ee81d52eb9664f1230b38b00223207eb3f9d64d57",
+  "consumer": "NORMALIZER_DIVISOR_BRIDGE",
+  "disposition": "Exact all-horizontal-component and target-infinity RH/end ledger; no bounded source capacity follows from pinned inputs.",
+  "first_gap": "A source-wide upper bound on the genus/end expression or complete weighted normalizer-prime capacity, including retained primes and target infinity.",
+  "falsifier": "A fresh source-valid theorem bounding the complete weighted horizontal-prime ramification and infinity contribution for this unchanged Keller source."
+}

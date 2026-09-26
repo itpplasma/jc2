@@ -1,0 +1,94 @@
+{
+  "package": "ROW8C_GEOMETRY/m9-degree-ceiling",
+  "assigned_base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "inputs": [
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json",
+      "sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/result.md",
+      "sha256": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/freeze.json",
+      "sha256": "84c365f10288dc225fecfe2b5fccdc4f672b9bcbeb4b0e4a5da0d2732ec4bdcf"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md",
+      "sha256": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+      "sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md",
+      "sha256": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md",
+      "sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/freeze.json",
+      "sha256": "35d3f212610724d5a97207571a1a55c6575e03c6e88a424e3ea2ac483d9d9856"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md",
+      "sha256": "227bdb083c7457458e5870731cd22b6883dfcbbf6ec90bfe1847103af00cfb8c"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+      "sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md",
+      "sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-tree/result.md",
+      "sha256": "ce54ebf6f2e71d5ec3efad5ebb1d7945e89b2ba929d3b26b3fb0ed618a133018"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/result.md",
+      "sha256": "ffa72c4f31773bffd6d44070ea0b7951d8ad263a706b23a76ffc2f1e1e0fe646"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/review-luna/review.md",
+      "sha256": "4440acc1ae319adecaae0a766edaba264d9bca7066185bfede5264e2e1fc7a34"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json",
+      "sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+    }
+  ],
+  "result_sha256": "cf1ea67b79a7bb01cd689f1c8db0412ffd0b12901a3658ba7441fa3b252a2cde",
+  "scope": "Source-boundary RH, source-Jacobian incidence, complete all-root curve ledger, split-prime source cost, reviewed actual-prime separation, projective end-degree identity, and current finite-sheet, ample-intersection, and elliptic-fiber tests.",
+  "continuation_base_commit": "bda5c581f10620e1e32060a7a53a80ccb103158f",
+  "result_patch_sha256": "3963ec8fd61f2181b9d0001f482a634f94ba5de93ebcac4baec4a1ae42cc8c35"
+}

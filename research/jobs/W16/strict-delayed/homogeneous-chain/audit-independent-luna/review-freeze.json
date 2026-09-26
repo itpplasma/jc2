@@ -1,0 +1,63 @@
+{
+  "review_task": "Independent audit of W16/strict-delayed/homogeneous-chain",
+  "verdict": "PASS WITH SCOPE",
+  "audit_base_commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "candidate_base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+  "candidate": {
+    "result": "research/jobs/W16/strict-delayed/homogeneous-chain/result.md",
+    "result_sha256": "41ce6d7af1332bf3fdd748e08316459531ba67c1390cc66e188462d64718f740",
+    "freeze": "research/jobs/W16/strict-delayed/homogeneous-chain/freeze.json",
+    "freeze_sha256": "4e0f8c4679b44ed9e6812776e8e04b7de434d1093df250322413da05cd68152d",
+    "patch": "research/jobs/W16/strict-delayed/homogeneous-chain/candidate.patch",
+    "patch_sha256": "611b6fa007fdb4b2f5b9820f01cd21e0643c512f323d39383a97fb430891978e"
+  },
+  "review": {
+    "path": "research/jobs/W16/strict-delayed/homogeneous-chain/audit-independent-luna/review.md",
+    "sha256": "712803cb85b406861c55d4f5123ec7d00e103b196bb808a443a4e277cbfbaef3"
+  },
+  "frozen_inputs": [
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f",
+      "role": "Exact strict common-power residual and R/J equations"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/freeze.json",
+      "sha256": "2db7aee872678d2a2ea3be0d63662c9cbdc9b02dd94dfdd644c28ae0ea886773",
+      "role": "Frozen strict residual inputs"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md",
+      "sha256": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+      "role": "Reviewed all-order delayed recurrence, moving coordinate, and forced row"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md",
+      "sha256": "e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1",
+      "role": "Independent review of the delayed recurrence source"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-one-certificate/result.md",
+      "sha256": "e54d70021b11e748cf8d13aa0a6dc36b7c04b742b19308856a9b975df34be0fd",
+      "role": "Reviewed delta-one zero-J family and first-order control"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-one-certificate-review-independent-20260925/review.md",
+      "sha256": "1e7080646d13b0a4baad0657a73cb6f3a6ef5c6703c8ae08e319282ad11528ab",
+      "role": "Independent review of delta-one zero-J control scope"
+    },
+    {
+      "path": "research/jobs/W16/all-row-algebra/intersection-syzygies/result.md",
+      "sha256": "f47b509231b539a09c66d9cd23a292994f94f351a6db8c36bb39ac8b89efeba9",
+      "role": "Arbitrary-jet control and exact nonconstant determinant"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/resonant-constants/result.md",
+      "sha256": "6a8d7df0b395e4d349c4ddaad5c1b42148ee6c59561d7f6421c54a58ca8411b1",
+      "role": "Delta-three zero-J resonant-constant control"
+    }
+  ],
+  "method": "Independent coefficient derivation and manual control-scope audit; no verifier or tests run.",
+  "first_invalid_implication": null,
+  "scope": "Selected q_chart=1,n=3,beta=s strict coefficient system. Recurrence, rational homogeneous constants, root/infinity divisors, and the stated controls pass. No full pair existence/exclusion, coefficient-array compatibility, chart admission, q>1 transfer, or W16 conclusion."
+}

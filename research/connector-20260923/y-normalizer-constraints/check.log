@@ -1,0 +1,5 @@
+PASS graph-section transition, volume, primitive, fibre multiplicities; d=2..10
+PASS corank-one local orders, nonconstant unit, and primitive image parameter; e,k=2..6
+PASS negative control: a second critical component allows ramified residue at rank one
+PASS corank-two finite models: f=r, e=r+1, local degree=2r^2; r=2..8
+PASS: 226 exact assertions (QQ); no claim of independent mathematical review

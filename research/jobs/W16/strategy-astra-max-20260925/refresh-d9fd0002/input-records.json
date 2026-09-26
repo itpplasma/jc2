@@ -1,0 +1,284 @@
+{
+  "schema": "advisory-strategy-inputs-v1",
+  "base_commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "f6d4bc2f768beba7124e57e199fb2cad2bef8d47",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+      "bytes": 1748
+    },
+    {
+      "path": "research/AGENTS.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "6280b1369f4c8fa4e15cdd5fb014fe0a91a17a41",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "bytes": 583
+    },
+    {
+      "path": "PLAN.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "26c93c720c6f05f077b29f7e0693b1e4854518b5",
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+      "bytes": 779
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "6d145792a47e6cdc4950bc41333bb1a463c3b1d1",
+      "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+      "bytes": 676
+    },
+    {
+      "path": "docs/target.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "de4fa08a07b74bb7659891830e1619e69a063f3c",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "bytes": 1360
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "2dd18d0fbce8046a2ab4ccfcd6eadb7a4d82fe90",
+      "sha256": "36f3a3a8e789f8eec48aed5f5f9fbd90dcc71b7e211b861a471811f2ac2dba79",
+      "bytes": 385234
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "dfa2fc4645945291c3c821c03fd00e01b8a4d5b5",
+      "sha256": "9d4adae9bb781d796f7a2426c782e4267b48adb2180e04f81e6d85fecfce7998",
+      "bytes": 1404
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "b3b88b8b31b87df791d8c699404f2ad09a09b0b2",
+      "sha256": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+      "bytes": 1878
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "6c504ddd3d47b507d49915d98e439d44605e9594",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "bytes": 4381
+    },
+    {
+      "path": "docs/literature-statements.yaml",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "f158c0b68fbbaf8ceea8975f1aa016c94f3895b5",
+      "sha256": "3599d5368a27658a5d3af32e328b99b3faa895294880e359d34d4992f0f1af9c",
+      "bytes": 86981
+    },
+    {
+      "path": "docs/literature.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "8585dc89f0168ad0a22299d24a3ad2a627fd4315",
+      "sha256": "eddb81cf5b6b28a552628c14d1ef58489ae4d6ac6b0358c63593cb783b16588f",
+      "bytes": 78710
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "9b11ad3ffca9e429196a007c581c6dff7b228795",
+      "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+      "bytes": 2918
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "9ad5888c0ca0c8e94e3a89e991f29f94567f85f0",
+      "sha256": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219",
+      "bytes": 6980
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "fc574b98b1b25900dde00a135e08a4209fa2657c",
+      "sha256": "f4ab8ed997b7f5b706b93d62a14d171e133cff8aa9a21f3d1b4926b77e53c634",
+      "bytes": 4941
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "d17880ef0043e0a83ea81b1d1a5d9970bb084455",
+      "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+      "bytes": 6847
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "7a79807fafc94abedf38a1891a955dc5d5c7ad28",
+      "sha256": "9e69e8fd7951c1f501f497ef539cc6caa9715f0f8eb07bcd7a7f14682be0e6b1",
+      "bytes": 5503
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "6d8769a8e445924a1391a652c0c8ffe7c23a5018",
+      "sha256": "7b1b4d6d7bdd34eea9846674c64c5b3effa6d26fa30ae3453a19f7230a5822d6",
+      "bytes": 8171
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "9079f602bdadf05c474e2b0fd550f4e9d44f844a",
+      "sha256": "53e87f1cfa53865126741c093532df65f55cfdee8ec34f02a0b48e9a10affe6e",
+      "bytes": 11738
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/review.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "f8efb01d8c80aeca253ba3cabcf082f4cd27495e",
+      "sha256": "d18aad952101367df731147dbd0a93245d5ee228ac2a4b908bcea35b7a6520f5",
+      "bytes": 7069
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/result.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "75d0d00f1435f1439fbaa6e820e3a7457c738940",
+      "sha256": "da0e3b005ec2ee17fa36f4c1cc5d7207c4ab80aba6f7652c3f354a4cebafc77a",
+      "bytes": 7660
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/weighted-residue-tower-20260925/review-independent-luna-low/review.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "03f2d917223f63dc22493b7f2f6141b3f65036b3",
+      "sha256": "d8c58a026df03fe3393ab789fcf8ca3c2164ea5229dd8b68267c517e2bb94afc",
+      "bytes": 5200
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/result.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "26ceff44253693bf5587032227d8c24d03842e8e",
+      "sha256": "f8dd0db46615ddd49139afef2cab1ebde0a01354510883789e0bcfba254a3a7b",
+      "bytes": 6834
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/review.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "8526e59636a546c94499dfaa0dd162371932bb32",
+      "sha256": "a5159079738ec7172fa4dc5719e6551dca815da5506d07a55a52377c8dcc9357",
+      "bytes": 4790
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "435e7aad05b7d30ad6ef612e94a3ccb343ee1eba",
+      "sha256": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+      "bytes": 8767
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "45cae1b9058a415719963e8420e0f61c8e0d1aea",
+      "sha256": "9d936589de1e9d8670f733ef067b683f20c34c513128d085192c036700d9bb47",
+      "bytes": 2910
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "70d453a2cdd1d8465c9f050684d4debdeb20ae9b",
+      "sha256": "e6895ed331f8c95e5515156f1248159d16a255f841ab4c13177bbc8603fa6fb6",
+      "bytes": 6251
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/review.md",
+      "mode": "base-commit",
+      "commit": "d9fd00023db469d5b3df17c13dc46b6fa1ae01a0",
+      "blob": "aaaa461b6b74e79a5660e7888b07a5cbf19dee50",
+      "sha256": "f33ff1a05c28670e3d6f545e44da3e2ebb2636f5bc420886f051a139b00733b7",
+      "bytes": 3118
+    },
+    {
+      "path": "research/jobs/W16/unweighted-residue-primitive-20260925/result.md",
+      "mode": "supplemental-snapshot",
+      "role": "provisional converse; no source exclusion inferred",
+      "sha256": "66d9cae2172c08861dacf705c32e044a29a101638874970b408e356a70957be7",
+      "bytes": 6156,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-codex-20260925/review.md",
+      "mode": "supplemental-snapshot",
+      "role": "fresh scoped review; assessment remains provisional as requested",
+      "sha256": "f2bf99acbc7b0e5fcbbd397b92e52052ba05d8957389e07f64eb033789f6345f",
+      "bytes": 3645,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md",
+      "mode": "supplemental-snapshot",
+      "role": "unreviewed continuation and hostile full-power-tail control",
+      "sha256": "5e8a5c7d1e7eb5a28aa820a1fd1acba14659351787c92adc51ea34a537665f1c",
+      "bytes": 6476,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md",
+      "mode": "supplemental-snapshot",
+      "role": "controller adapter; scoped closure pending review at task snapshot",
+      "sha256": "e61cc4acc768ae8e2b57edb368d80bd035d2b303e121b2145b75a95ae87d307c",
+      "bytes": 2289,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/strategy-memo.md",
+      "mode": "supplemental-snapshot",
+      "role": "prior advisory comparison; stale relative to new reviewed batch",
+      "sha256": "2a6b6f4d995a9765394167c3561ca2f99f4c897eaf72e229c49890beb7abafed",
+      "bytes": 10864,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/freeze.json",
+      "mode": "supplemental-snapshot",
+      "role": "prior strategy input provenance",
+      "sha256": "d54d4cb29f6b7335e9108b02c37afe0a842705d2626597eb4cab28c39e843e72",
+      "bytes": 3787,
+      "base_sha256": null,
+      "differs_from_base": true
+    },
+    {
+      "path": "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf",
+      "mode": "primary-literature",
+      "url": "https://arxiv.org/pdf/alg-geom/9305008v1",
+      "sha256": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a",
+      "bytes": 68186,
+      "scope": "Theorem 1.1, page 1; two-page primary proof read; registered GWOZDZIEWICZ93-INJECTIVE-LINE"
+    }
+  ]
+}

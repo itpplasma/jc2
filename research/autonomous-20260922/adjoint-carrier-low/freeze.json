@@ -1,0 +1,15 @@
+{
+  "status": "AUTHOR-PROOF",
+  "base_commit": "102953b37276795ee956ff39a21d1622d669b6cb",
+  "proof_sha256": "39cc7b962a141b70c35ce5d4cb67de776b9d51dab2d22240bcbdb0fde72f7cc2",
+  "patch_sha256": "967d375821889ca88d4110d5bb43a328cc8415bb74157b07ab61cd5c2b4a4d00",
+  "owned_paths": [
+    "research/autonomous-20260922/adjoint-carrier-low/proof.md"
+  ],
+  "context_sha256": {
+    "PLAN.md": "adf1135dae8f64d600fcf9b0bb529b891d725a9aa5dfb44f35f1e127ada51ec0",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "research/autonomous-20260922/full-canonical-joint-max/proof.md": "149e146d183715c6242333696ac7c924e50fc4a7715834763918ccbbebe9acd3",
+    "research/autonomous-20260922/full-canonical-joint-max/review-astra/review.md": "cd31b5dd339acbb6b3a79923fa5fb8fea78a84539cedc1cc1659bec582924e85"
+  }
+}

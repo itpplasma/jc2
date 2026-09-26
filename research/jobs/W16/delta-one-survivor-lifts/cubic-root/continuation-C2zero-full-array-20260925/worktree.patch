@@ -1,0 +1,353 @@
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/result.md
+@@ -0,0 +1,160 @@
++# Cubic-root fixed profile: exact same-array obstruction
++
++26 September 2026. **No complete array exists in the frozen `G2=G3=0`
++slice.** The obstruction uses original power and Jacobian rows past the
++reviewed `c^6/c^5` chart projection. It is for this fixed profile only.
++
++## Scope and normalization
++
++Keep the selected `q_chart=1,n=3,beta=s` carrier and one unchanged pair, with
++`d=6,h=2,k=3`, `p=12,q=18,w=8,D=28`,
++`A_0=alpha*x^18`, `B_0=beta*x^27`, `G_0=c0*x^12`,
++`G_1=kappa*beta/(3*alpha)*x^10`, `A_1=B_1=0`, `G_2=G_3=0`, and
++`alpha*beta*c0*kappa != 0`; here `x=s-a`. The full arrays have endpoints
++`A_0..A_12`, `B_0..B_18`, `G_0..G_8` and satisfy
++`B^2-lambda*A^3=z^28*G`, with `lambda=beta^2/alpha^3`, plus every actual
++Jacobian and literal membership row.
++
++Constantly rescale `A,B,G` by `alpha,beta,c0`. This preserves polynomiality
++and membership, makes `lambda=1`, and writes the normalized nonzero forcing
++as `rho=kappa*beta/(alpha*c0) != 0`, so
++`A_0=x^18`, `B_0=x^27`, `G_0=x^12`, `G_1=(rho/3)*x^10`.
++
++## The `C2 != 0` branch is already excluded by same-array rows
++
++The fixed low-jet equations give
++`A_2=C2*x^15`, `B_2=(3/2)*C2*x^24`,
++`A_3=-(rho/3)*C2*x^13`, `B_3=-(rho/2)*C2*x^22`.
++Let `F` be the unique square-root series in `C(x)[[z]]` with
++`F^2=A^3` and `F_0=B_0`; it exists because `2*F_0 != 0` and `R_0` gives
++`F_0^2=B_0^2=A_0^3`. For each `1<=n<=27`, subtract the coefficient of
++`F^2-A^3=0` from `R_n=[z^n](B^2-A^3)=0`. If `B_i=F_i` for `i<n`, the
++difference is exactly `2*B_0*(B_n-F_n)`. Induction gives `B_n=F_n` through
++`n=27`; since `B` has endpoint degree 18, `F_19=...=F_27=0`. At row
++`R_28`, factorization gives
++`[z^28](B^2-F^2)=2*B_0*(B_28-F_28)=G_0`; with `B_28=0`, this is
++`F_28=-G_0/(2*B_0) != 0`.
++
++Differentiating `F^2=A^3` gives `2*F*F_z=3*A^2*A_z`. Since `A` and `F`
++are units and `F^2=A^3`, this is equivalent to
++`2*A*F_z-3*A_z*F=0`. Its coefficient at `z^n` is
++
++```text
++2*(n+1)*A_0*F_(n+1)
++  + sum_(i=1..12) (2*n+2-5*i)*A_i*F_(n-i+1) = 0,
++```
++
++with negative indices zero. At `n=29`, the exact row is
++`60*A_0*F_30 + 50*A_2*F_28 = 0`: `A_1=0`; terms `i=3..11` multiply
++`F_27..F_19=0`; and the `i=12` multiplier is zero. Hence
++`F_30=-(5/6)*(A_2/A_0)*F_28`.
++
++For the other side of the comparison, set `Delta=B-F`. Its order is at least
++28, so `Delta^2` starts at 56. The `z^30` coefficient of
++`B^2-F^2=2*F*Delta+Delta^2` is
++`2*(F_0*Delta_30+F_1*Delta_29+F_2*Delta_28)`. Here `F_1=0` because the `z^1` root row is
++`2*F_0*F_1=3*A_0^2*A_1=0`, while `B_28=B_30=0`, so `R_30` and `G_2=0` give
++`F_0*F_30+F_2*F_28=0`. The `R_2` and root rows are respectively `2*B_0*B_2=3*A_0^2*A_2` and
++`2*F_0*F_2=3*A_0^2*A_2`; with `F_0=B_0` and `B_0^2=A_0^3` they give
++`F_2/F_0=(3/2)*A_2/A_0`. Comparing the two expressions leaves
++`(2/3)*(A_2/A_0)*F_0*F_28=0`; thus `A_2*F_28=0`, hence `C2=0`.
++This does not use the chart-boundary projection; `R_31` is not needed.
++Consequently `A_2=A_3=B_2=B_3=0`.
++
++## Same-array recurrence and the first high-row obstruction
++
++Differentiate the *same* power identity in `z` and set
++
++```text
++T = 2*A*B_z - 3*A_z*B,
++Y = 28*A*G + z*A*G_z - 3*z*A_z*G.
++```
++Then `B*T=z^27*Y`. Since `B_0` is a unit in `C(x)[[z]]`, `z^27|T`.
++Also `deg_z(T)<=29`, and its `z^29` coefficient is
++`(2*18-3*12)*A_12*B_18=0`. Therefore
++
++```text
++T=z^27*(s0+s1*z),  Y=B*(s0+s1*z),
++s0=28*x^3,  s1=(29*rho/3)*x.
++```
++The second identity is an exact consequence of all same-array power rows,
++not a chart projection. Its coefficient `m` is
++`sum_(i+j=m)(28+m-4*i)*A_i*G_j=s0*B_m+s1*B_(m-1)`.
++The exact Jacobian row is
++
++```text
++E_m = sum_(i+j=m)((8-j)*A_i'*G_j-(12-i)*A_i*G_j') = 2*rho*B_(m-1).
++```
++
++For `m=4..7`, `R_m` gives `B_m=(3/2)*x^9*A_m`. The syzygy and `E_m`
++then force, for arbitrary polynomial coefficients (primes mean `d/dx`),
++
++```text
++A_4 = C*x^12,
++A_5 = (rho*C/21)*x^10,
++A_6 = -(rho^2*C/147)*x^8 + tau*x^9,
++A_7 = (13*rho^3*C/9261)*x^6 + (rho*tau/14)*x^7.
++```
++Here the only resonant Euler mode before `m=8` is the free `tau*x^9` in
++`A_6`; the `A_5` and `A_7` resonance exponents are nonintegral, so their
++polynomial solutions are unique. The corresponding needed coefficients are
++`B_m=(3/2)*x^9*A_m`,
++`G_4=(13/16)*C*x^6`,
++`G_5=(13*rho*C/42)*x^4`,
++`G_6=x^2*(221*rho^2*C+28224*tau*x)/29988`, and
++`G_7=rho*(-13*rho^2*C+7056*tau*x)/18522`.
++
++Let `A_8=sum_n a_n*x^n`. The actual row `R_8` and the syzygy coefficient
++`m=8` give
++`B_8=(3/2)*x^9*A_8+(3/8)*C^2*x^15` and the following exact coefficients:
++
++```text
++[x^-2]G_8 = (19/18)*a_4 + (923/2000376)*rho^4*C,
++[x^-1]G_8 = (19/18)*a_5 + (71/3024)*rho^2*tau,
++[x^15]E_8 = (28/3)*a_4 + (260/83349)*rho^4*C,
++[x^16]E_8 = (14/3)*a_5 + (11/252)*rho^2*tau.
++```
++`G_8` is an actual polynomial coefficient of the same `W`, so its negative
++powers vanish. The first and third equations eliminate `a_4`:
++`[x^15]E_8-(168/19)*[x^-2]G_8=-(169/175959)*rho^4*C=0`.
++Thus `C=0`. With `C=0`, the second and fourth equations similarly give
++`[x^16]E_8-(84/19)*[x^-1]G_8=-(8/133)*rho^2*tau=0`, hence `tau=0`.
++
++Now `A_4..A_7=B_4..B_7=G_4..G_7=0`. The same `m=8` rows reduce to
++`G_8=(19/18)*x^-6*A_8` and
++`[x^(n+11)]E_8=(14/3)*(6-n)*a_n`. Polynomiality of `G_8` removes `n<6`,
++and `E_8=0` removes every `n>6`; hence `A_8=xi*x^6`.
++
++At `m=9`, `R_9` gives `B_9=(3/2)*x^9*A_9`. The syzygy gives
++`A_9=-(77*rho*xi/246)*x^4`. Substitution into the *actual* `E_9` leaves
++`E_9=-(133/123)*rho*xi*x^15`, so `xi=0` and `A_8=A_9=0`.
++Inductively for `m=10,11,12`, the preceding `A_i,B_i` and the `G_j` with
++`j>=2` vanish, so the syzygy reduces to
++`(28-3*m)*A_m*G_0=s0*B_m`, with `B_m=(3/2)*x^9*A_m`; its coefficient
++mismatch is `-(14+3*m)*A_m*G_0`, so `A_10=A_11=A_12=0`. Rows
++`R_13..R_18` now give `B_13..B_18=0` successively.
++
++The arrays have therefore collapsed to `A=A_0`, `B=B_0`, but then
++`[z^28](B^2-A^3)=0` while `R_28` requires it to equal `G_0=x^12 != 0`.
++This contradiction is inside the original same-array power/Jacobian rows
++and polynomiality of the actual `G` coefficient. Literal `H^P/H^Q` rows
++are not needed to exclude the branch.
++
++## Boundary
++
++For this fixed `d=6,h=2,k=3` profile with `G_2=G_3=0` and nonzero
++`G_0,G_1,kappa`, there is no complete same-array `A,B,G` polynomial
++prefix satisfying the power and Jacobian rows; therefore none can also
++satisfy all literal membership rows or either endpoint. This extends beyond
++the reviewed `c^6/c^5` boundary projection using `R_2,R_4..R_9,R_28`,
++syzygy consequences of the complete power identity, and `J_4..J_9`.
++No other `d,h,k` profile, chart, source admission, W16, or JC2 conclusion
++is claimed.
++
++## Check
++
++`verify_c2zero_full.py` verifies the displayed exact row reductions and
++eliminants over `Q[rho,C,tau]`. It checks the formal-root coefficient
++comparison, the `m=4..9` rows, and the polynomiality/Jacobian coefficient
++pairings. This is an algebraic certificate for the scoped obstruction, not
++an experiment or a finite-prefix extrapolation.
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/verify_c2zero_full.py
+@@ -0,0 +1,187 @@
++#!/usr/bin/env python3
++"""Exact same-array row checks for the fixed d=6,h=2,k=3 cubic-root slice."""
++import sympy as s
++
++x, rho, C, tau = s.symbols("x rho C tau")
++a4, a5, xi = s.symbols("a4 a5 xi")
++A0, B0, G0 = x**18, x**27, x**12
++G1 = rho*s.Rational(1, 3)*x**10
++s0, s1 = 28*x**3, s.Rational(29, 3)*rho*x
++
++# Coefficient-row induction: for each R_n (n<=27), subtract the formal-root
++# row. Once lower coefficients agree, the difference is 2*B0*(B_n-F_n).
++z = s.symbols("z")
++aa = s.symbols("aa0:13")
++bb = s.symbols("bb0:28")
++ff = s.symbols("ff0:31")
++for n in range(1, 28):
++    diff = sum(bb[i]*bb[n-i]-ff[i]*ff[n-i] for i in range(n+1))
++    lower = {bb[0]: ff[0], **{bb[i]: ff[i] for i in range(1, n)}}
++    assert s.expand(diff.subs(lower)-2*ff[0]*(bb[n]-ff[n])) == 0
++# B_n=0 for 19<=n<=27 by the actual B endpoint, so R_n and the root row
++# force F_n=0. R_28 gives 2*B0*(B28-F28)=G0 and B28=0.
++for n in range(19, 28):
++    diff = sum(bb[i]*bb[n-i]-ff[i]*ff[n-i] for i in range(n+1))
++    lower = {bb[0]: ff[0], **{bb[i]: ff[i] for i in range(1, n)}}
++    assert s.expand(diff.subs(lower).subs(bb[n], 0)+2*ff[0]*ff[n]) == 0
++f28_value = -G0/(2*B0)
++assert s.simplify(2*B0*(0-f28_value)-G0) == 0
++# Differentiate F^2=A^3 and use the unit relation to obtain 2*A*F_z-3*A_z*F=0.
++Aroot = sum(aa[i]*z**i for i in range(13))
++Froot = sum(ff[i]*z**i for i in range(31))
++root_ode = s.expand(2*Aroot*s.diff(Froot,z)-3*s.diff(Aroot,z)*Froot)
++rec29 = root_ode.coeff(z, 29)
++expected29 = 60*aa[0]*ff[30] + sum((60-5*i)*aa[i]*ff[30-i] for i in range(1, 13))
++assert s.expand(rec29-expected29) == 0
++reduced29 = rec29.subs({aa[1]: 0, **{ff[i]: 0 for i in range(19, 28)}})
++assert s.expand(reduced29-(60*aa[0]*ff[30]+50*aa[2]*ff[28])) == 0
++# Root rows at z^1,z^2 give F1=0 and 2*F0*F2=3*A0^2*A2.
++root1 = s.expand(Froot**2-Aroot**3).coeff(z, 1)
++root2 = s.expand(Froot**2-Aroot**3).coeff(z, 2).subs({aa[1]: 0})
++assert s.expand(root1.subs(aa[1], 0)-2*ff[0]*ff[1]) == 0
++assert s.expand(root2.subs(ff[1], 0)-(2*ff[0]*ff[2]-3*aa[0]**2*aa[2])) == 0
++# R_30 with Delta=B-F: its z^30 coefficient is 2*sum(F_i*Delta_(30-i));
++# Delta^2 contributes nothing because its order is at least 56.
++f0, f1, f2sym, f28sym, f29sym, f30sym = s.symbols("f0 f1 f2 f28 f29 f30")
++d30 = 2*(f0*(-f30sym)+f1*(-f29sym)+f2sym*(-f28sym))
++assert s.expand(d30.subs(f1, 0)+2*(f0*f30sym+f2sym*f28sym)) == 0
++# R_2 and F^2=A^3 give F_2/F_0=3*A_2/(2*A_0), using F_0^2=A_0^3.
++ratio = s.symbols("ratio")
++f30 = -s.Rational(5, 6)*ratio*f28sym
++f2 = s.Rational(3, 2)*ratio*f0
++assert s.simplify(f0*f30+f2*f28sym-s.Rational(2,3)*ratio*f0*f28sym) == 0
++# F_28=-G0/(2*B0) is nonzero; the inherited J2/J3 formulas then give
++# A3=B2=B3=0 as well.
++
++# R4..R7 and the differentiated-power syzygy solve G4..G7; exact
++# Jacobian rows reduce to the following Euler equations.
++f4 = s.Function("f4")(x)
++G4general = s.Rational(13, 16)*x**-6*f4
++E4general = s.expand(
++    4*s.diff(A0, x)*G4general - 12*A0*s.diff(G4general, x)
++    + 8*s.diff(f4, x)*G0 - 8*f4*s.diff(G0, x)
++)
++assert s.simplify(E4general - x**11*(21*f4-s.Rational(7, 4)*x*s.diff(f4, x))) == 0
++A4 = C*x**12
++B4 = s.Rational(3, 2)*x**9*A4
++G4 = s.Rational(13, 16)*C*x**6
++A5f = s.Function("A5")(x)
++G5general = s.Rational(29, 33)*x**-6*A5f + s.Rational(53, 198)*rho*C*x**4
++B5general = s.Rational(3, 2)*x**9*A5f
++E5general = s.expand(
++    3*s.diff(A0, x)*G5general - 12*A0*s.diff(G5general, x)
++    + 7*s.diff(A4, x)*G1 - 8*A4*s.diff(G1, x)
++    + 8*s.diff(A5f, x)*G0 - 7*A5f*s.diff(G0, x)
++    - 2*rho*B4
++)
++E5expected = -s.Rational(2, 33)*x**11*(C*rho*x**10+42*x*s.diff(A5f, x)-441*A5f)
++assert s.simplify(E5general-E5expected) == 0
++A5 = rho*C*s.Rational(1, 21)*x**10
++B5 = rho*C*s.Rational(1, 14)*x**19
++G5 = rho*C*s.Rational(13, 42)*x**4
++
++A6f = s.Function("A6")(x)
++G6general = s.Rational(16, 17)*x**-6*A6f + s.Rational(59, 204)*rho*x**-8*A5
++B6general = s.Rational(3, 2)*x**9*A6f
++E6general = s.expand(
++    2*s.diff(A0, x)*G6general-12*A0*s.diff(G6general, x)
++    + 7*s.diff(A5, x)*G1-7*A5*s.diff(G1, x)
++    + 8*s.diff(A6f, x)*G0-6*A6f*s.diff(G0, x)
++    - 2*rho*B5
++)
++E6expected = s.Rational(8, 357)*x**11*(C*rho**2*x**8-147*x*s.diff(A6f, x)+1323*A6f)
++assert s.simplify(E6general-E6expected) == 0
++A6 = -C*rho**2*s.Rational(1, 147)*x**8+tau*x**9
++B6 = s.Rational(3, 2)*x**9*A6
++G6 = s.factor(G6general.subs(A6f, A6))
++
++A7f = s.Function("A7")(x)
++G7general = x**-6*A7f+s.Rational(13, 42)*rho*x**-8*A6
++B7general = s.Rational(3, 2)*x**9*A7f
++E7general = s.expand(
++    s.diff(A0, x)*G7general-12*A0*s.diff(G7general, x)
++    + 7*s.diff(A6, x)*G1-6*A6*s.diff(G1, x)
++    + 8*s.diff(A7f, x)*G0-5*A7f*s.diff(G0, x)
++    - 2*rho*B6
++)
++E7expected = -x**11*(26*C*rho**3*x**6+441*tau*rho*x**7
++                      +12348*x*s.diff(A7f, x)-92610*A7f)/3087
++assert s.simplify(E7general-E7expected) == 0
++A7 = C*rho**3*s.Rational(13, 9261)*x**6+rho*tau*s.Rational(1, 14)*x**7
++B7 = s.Rational(3, 2)*x**9*A7
++G7 = s.factor(G7general.subs(A7f, A7))
++
++# Independently expand the actual R4..R7 rows and syzygy coefficients.
++z = s.symbols("z")
++Alo = sum(v*z**i for i, v in enumerate([A0, 0, 0, 0, A4, A5, A6, A7]))
++Blo = sum(v*z**i for i, v in enumerate([B0, 0, 0, 0, B4, B5, B6, B7]))
++Glo = [G0, G1, 0, 0, G4, G5, G6, G7]
++for m in range(4, 8):
++    assert s.simplify(s.expand(Blo**2-Alo**3).coeff(z, m)) == 0
++    lhs = sum((28+m-4*i)*[A0, 0, 0, 0, A4, A5, A6, A7][i]*Glo[m-i]
++              for i in range(m+1))
++    rhs = s0*[B0, 0, 0, 0, B4, B5, B6, B7][m] + s1*[B0, 0, 0, 0, B4, B5, B6, B7][m-1]
++    assert s.simplify(lhs-rhs) == 0
++    arow = [A0, 0, 0, 0, A4, A5, A6, A7]
++    grow = Glo
++    brow = [B0, 0, 0, 0, B4, B5, B6, B7]
++    jlhs = sum((8-j)*s.diff(arow[i], x)*grow[j]
++               -(12-i)*arow[i]*s.diff(grow[j], x)
++               for i in range(m+1) for j in range(m+1) if i+j == m)
++    assert s.simplify(jlhs-2*rho*brow[m-1]) == 0
++
++# R8, the syzygy coefficient at 8, and J8. A8 is arbitrary; only its
++# x^4 and x^5 coefficients can enter the indicated powers.
++A8 = a4*x**4+a5*x**5
++B8 = s.Rational(3, 2)*x**9*A8+s.Rational(3, 8)*C**2*x**15
++G8 = s.factor((s0*B8+s1*B7-20*A4*G4-8*A7*G1-4*A8*G0)/(36*A0))
++Ahi = Alo+A8*z**8
++Bhi = Blo+B8*z**8
++assert s.simplify(s.expand(Bhi**2-Ahi**3).coeff(z, 8)) == 0
++Glo = Glo+[G8]
++lhs8 = sum((36-4*i)*[A0, 0, 0, 0, A4, A5, A6, A7, A8][i]*Glo[8-i]
++           for i in range(9))
++assert s.simplify(lhs8-s0*B8-s1*B7) == 0
++E8 = s.expand(
++    -12*A0*s.diff(G8, x)
++    + 4*s.diff(A4, x)*G4-8*A4*s.diff(G4, x)
++    + 7*s.diff(A7, x)*G1-5*A7*s.diff(G1, x)
++    + 8*s.diff(A8, x)*G0-4*A8*s.diff(G0, x)
++    - 2*rho*B7
++)
++assert s.factor(s.expand(G8).coeff(x, -2)
++                 -(s.Rational(19,18)*a4+s.Rational(923,2000376)*C*rho**4)) == 0
++assert s.factor(s.expand(G8).coeff(x, -1)
++                 -(s.Rational(19,18)*a5+s.Rational(71,3024)*rho**2*tau)) == 0
++assert s.factor(s.expand(E8).coeff(x, 15)
++                 -(s.Rational(28,3)*a4+s.Rational(260,83349)*C*rho**4)) == 0
++assert s.factor(s.expand(E8).coeff(x, 16)
++                 -(s.Rational(14,3)*a5+s.Rational(11,252)*rho**2*tau)) == 0
++P4 = s.Rational(19,18)*a4+s.Rational(923,2000376)*C*rho**4
++J4 = s.Rational(28,3)*a4+s.Rational(260,83349)*C*rho**4
++assert s.factor(J4-s.Rational(168,19)*P4+s.Rational(169,175959)*C*rho**4) == 0
++P5 = s.Rational(19,18)*a5+s.Rational(71,3024)*rho**2*tau
++J5 = s.Rational(14,3)*a5+s.Rational(11,252)*rho**2*tau
++assert s.factor(J5-s.Rational(84,19)*P5+s.Rational(8,133)*rho**2*tau) == 0
++
++# Once C=tau=0, G8=(19/18)x^-6 A8 and E8 has coefficient
++# (14/3)(6-n)a_n at x^(n+11): A8=xi*x^6. R9/syzygy/J9 kill xi.
++A8 = xi*x**6
++B8 = s.Rational(3, 2)*x**9*A8
++G8 = s.Rational(19, 18)*xi
++A9 = -s.Rational(77, 246)*rho*xi*x**4
++B9 = s.Rational(3, 2)*x**9*A9
++S9 = s.expand(5*A8*G1+A9*G0-s0*B9-s1*B8)
++assert S9 == 0
++E9 = s.expand(7*s.diff(A8, x)*G1-4*A8*s.diff(G1, x)
++               +8*s.diff(A9, x)*G0-3*A9*s.diff(G0, x)-2*rho*B8)
++assert s.expand(E9).coeff(x, 15) == -s.Rational(133,123)*rho*xi
++
++for m in (10, 11, 12):
++    assert (28-3*m)-42 == -(14+3*m)
++assert s.expand(B0**2-A0**3) == 0 and G0 != 0
++
++print("PASS: exact C2 eliminant and same-array R/J recurrence through m=9")
++print("PASS: m=8 polynomiality/J8 eliminants force C4=tau=0")
++print("PASS: m=9 forces A8=0; syzygy m=10..12 then forces A10..A12=0")
++print("LIMIT: H rows are not needed for this obstruction; no source/JC2 inference")

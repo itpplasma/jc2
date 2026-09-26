@@ -1,0 +1,44 @@
+{
+  "package": "ROW8C_GEOMETRY/m9-degree-ceiling/relative-ample",
+  "base_commit": "bda5c581f10620e1e32060a7a53a80ccb103158f",
+  "inputs": [
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "41fc0ccdf26f2f7328bb9d156c76f618cb6a89be8968df0f60f1d5f1a027eeef"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json",
+      "sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-pins.json",
+      "sha256": "f05ee9444c35b3a0768d8b9614cde0f270107d573317690c70c8b657733c4ed2"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/result.md",
+      "sha256": "cf1ea67b79a7bb01cd689f1c8db0412ffd0b12901a3658ba7441fa3b252a2cde"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/result.md",
+      "sha256": "7f5abb82833145cdd05c662726f5191bd4f57ac94bad90f926e31ae4525f8ee1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/result.md",
+      "sha256": "3a4c9c866c67fc5eb8da237986f68ac5d890ed5eda9b74e90c865c2530183a3e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/freeze.json",
+      "sha256": "753355721257ad30c8df1499cd283c5485c355cf8ab695a16dac0589353b2ebe"
+    }
+  ],
+  "question": "For remaining no-crossing actual m=9 profiles, test whether a complete ample-divisor intersection estimate bounds \u03bc<24; retain every actual, retained, missing, and exceptional contribution and identify any unbounded intersection datum.",
+  "result_sha256": "0cac9f3687563a25a97b1c2f6472cefea70c2bcf8f6c478727ffe614dbe532f0"
+}

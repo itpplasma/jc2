@@ -1,0 +1,36 @@
+{
+  "base": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c",
+  "candidate_patch_sha256": "03471fed199bbaac463994533d111622699d7d2ed2f981024c2a18dd5a752a43",
+  "files": {
+    "research/coord-20260924/r6-i2-carrier/check.sage": "ff8e64d1029d03375e0d91f622dcc61f0334c980f51ae4c78339d9c6614adce0",
+    "research/coord-20260924/r6-i2-carrier/check.log": "73eb1ca3cb37ff0b450b37c54fd207f2a8ee8e494e63d4ca36049d05dffa1d6b",
+    "research/coord-20260924/r6-i2-carrier/bm.sobj": "a3dc155d6ea65bc3a54f62f8fbaf8cf623200002fac229f254c80a065b6c9288",
+    "research/coord-20260924/r6-i2-carrier/oracle-artin.log": "6bcf0fdbf9365aa918a77e970cbceeb4a747450b24f9363148d65a7292b7662b",
+    "research/coord-20260924/r6-i2-carrier/oracle.sage": "211c7bb05733138b7e9bdb8d16913f9231807b9082037bcd4eb253b25fa575ed",
+    "research/coord-20260924/r6-i2-carrier/oracle-initial-failure.log": "241c034a7adeb104756a1d5abfa031c7387bed0bd5e70d33fccc7be221e66929",
+    "research/coord-20260924/r6-i2-carrier/oracle.log": "af5b59c30480194d8732174d5e2c0a8beb4f0f6e17ac40a6a7a589a8b1f3f86f",
+    "research/coord-20260924/r6-i2-carrier/trace.sage": "a0044c0bcc5b3daab7029a8525b2125fad87828669b7ed533b75e613d9c19150",
+    "research/coord-20260924/r6-i2-carrier/trace.log": "1121cf5bfb9b24840505955abcd35dc3cb711a0f4d314051ddf019e67417a5e9",
+    "research/coord-20260924/r6-i2-carrier/exceptional.sage": "d6f57759ef7557c2d4352687bd8c27de26d2f4eba29909c3f1144fe3d77e393a",
+    "research/coord-20260924/r6-i2-carrier/exceptional-4-initial-failure.log": "1ced24dd25e58d89ac2205ed61e0df169aecccce149db1623c58b1e4c3fec937",
+    "research/coord-20260924/r6-i2-carrier/exceptional-sqrt2-initial-failure.log": "dcc049fb958507ce9ca73c4552f092b33b88aa554e7eb51af81db9c945a902ed",
+    "research/coord-20260924/r6-i2-carrier/exceptional-4.log": "d70ee8a725745665d5596e5cbcbc0370df6f8d0ca282a79bf58c6f8245103e14",
+    "research/coord-20260924/r6-i2-carrier/exceptional-sqrt2.log": "0939b69630397d7e6bc8014110151e0cf7815eb9948fd330580ebdc9ffdb76c8",
+    "research/coord-20260924/r6-i2-carrier/bm-4.sobj": "6e0bbaf0b152d993e4cf508e381879ae7a43ccc789520075ec1d715aa73fde04",
+    "research/coord-20260924/r6-i2-carrier/bm-sqrt2.sobj": "5d83c075a754c00710f822b41c2071d931939f40fd30a97a85000c86d84991b9",
+    "research/coord-20260924/r6-i2-carrier/oracle-artin-4.log": "0f4f6dcec7931ea047d231faf16a916d26e7dcc3db97edbd3c5ed54457d03330",
+    "research/coord-20260924/r6-i2-carrier/oracle-artin-sqrt2.log": "cfc2ccbff1917cfa0f2013511b5b29170fa3a64779cb469da3ce20c2c07af02e",
+    "research/coord-20260924/r6-i2-carrier/proof.md": "c5f7dbbd604433468ee1e1a0475754175ae1341b5e58f498482646e91149b793"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/r6-i2-sp-producer-low/proof.md": "ca90540eeb06e7a79f251338f9952810d76b6ee07ce74061942814002c136d67",
+    "research/autonomous-20260923/r6-i2-sp-producer-low/review-luna/review.md": "bb1ad6d15becc40f0cae446bb643c17c94bec46728e60222182f712b97381da3",
+    "research/coord-20260922/bb5-r6c-class-statement/proof.md": "e4996939af13d734abe4b187e2913ad0358eb32fb99900986452f708e3f44dcb",
+    "research/coord-20260922/bb5-r6c-class-statement/review-opus/review.md": "daa6d656a7cbd9c2f7df7c529225ca4dda1d99bf9c6cbabeb1a9b48e1a8c9eff",
+    "research/coord-20260922/bb5-r6c-class-statement/zvk_own.sage": "97e2cca03c8b8d60faf3d85327b1d9ebb9ac26da29ddb433cf0f7bf1abef1e92",
+    "research/coord-20260922/bp1-r6-q4-marked-quotient/proof.md": "25af9e9304dbb47861ae3cb06ebd3d0ab26b910c49b0d711449a81b20000c7a4",
+    "research/coord-20260922/bp1-r6-q4-marked-quotient/review-luna-low/review.md": "6800f68f05d2467369148d93201dd000bf2163569768335a20c694cf470b1afc",
+    "research/coord-20260922/bp1-r6-q3-source-filter/proof.md": "9ea9b9e837df83a0480b4b940d54be086a77f79e08273f483aff67fe85e39e07",
+    "research/coord-20260922/bp1-r6-q3-source-filter/review-luna-max/review.md": "188a6ddb1fca620d92debe22199017d8b71fdc6c44bd017d74225eabc71aa4d5"
+  }
+}

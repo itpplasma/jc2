@@ -1,0 +1,357 @@
+id: B0
+parents:
+- B0_NEW_GLOBAL_INPUT
+- B0_GLOBAL_SIGN
+- RNS_SCOPE_ASSEMBLY
+goal: INVERSE_THEOREM
+scope: Prospective universal RNS route; new joint source input must precede global-sign application.
+baseline: Clean-point Delta=e/gcd(e,I)-1 and arbitrary-order local controls survive. No pointwise sign theorem or
+  complete RNS scope assembly is available.
+boundary: Do not retry a factorwise adjunction sign, a Hamiltonian-every-layer assertion, or extrapolate bounded
+  expansions to every source.
+packages:
+- id: joint-factor-divisors
+  target: Find a cross-factor divisor constraint absent from localized adjunction identities.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: Independent local factors realize the same candidate invariant without coming from one polynomial Keller
+    source.
+  jobs:
+    shared-principal:
+      task: Compare the divisors of the two original outputs across all RNS factors and identify a relation lost by
+        factorwise localization.
+      state: done
+      next_test: Carrier polynomial lifting is componentwise and does not preserve ambient constant Jacobian; require
+        a same-source support/termination theorem.
+      result: research/jobs/B0/joint-factor-divisors/shared-principal/astra-ultra-wave-20260926/result.md
+    intersection-cross:
+      task: Derive cross-factor intersection contributions at shared boundary points, retaining each multiplicity rather
+        than adding separate sign formulas.
+      state: blocked
+      next_test: Unstarted in this wave. Require a new same-source marked infinity/intersection constraint; the completed
+        pole and conductor controls rule out repeating unmarked total balances.
+    normalization-cross:
+      task: Compare the normalization of a product of factors with the product of their normalizations and locate an
+        actual-source conductor obstruction.
+      state: narrowed
+      next_test: Review the complete marked conductor correction Delta_target=(d-3)ell-c-v(a). Preserve every branch
+        and the original T; clearing denominators changes this defect.
+      result: research/jobs/B0/joint-factor-divisors/normalization-cross/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/B0/joint-factor-divisors/normalization-cross/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    residue-cross:
+      task: Couple residue maps of different RNS factors through their common target coordinates and test whether ramification
+        assignments remain independent.
+      state: narrowed
+      next_test: Fresh independent Luna review of the repaired control retaining the entire affine carrier, exact periods,
+        cusps and primitive field while R_fin=2. Then require a hypothesis using the original polynomial plane.
+      result: research/jobs/B0/joint-factor-divisors/residue-cross/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/B0/joint-factor-divisors/residue-cross/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    pole-cross:
+      task: Use the complete pole divisor of both original outputs to constrain simultaneous positive adjunction contributions
+        on different factors.
+      state: narrowed
+      next_test: Review the complete resolution and uniform carrier-jet repair. The original affine x=0 pole is the
+        missing global condition; prove a source restriction that detects it before further lifting.
+      result: research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    unit-cross:
+      task: Test whether the trivial unit group of the original affine plane prevents a candidate factorwise assignment
+        from gluing globally.
+      state: done
+      next_test: Componentwise units do not imply ambient units; require an independently proved global extension constraint.
+      result: research/jobs/B0/joint-factor-divisors/unit-cross/astra-ultra-wave-20260926/result.md
+    source-cross:
+      task: Formulate the minimal joint-factor source theorem needed for the sign consumer and exhibit the first explicit
+        failure of the localized controls.
+      state: blocked
+      next_test: Derive the marked conductor allocation from the original polynomial source with every infinity branch
+        retained. The displayed inequality is equivalent to the desired sign, not a producer.
+      result: research/jobs/B0/joint-factor-divisors/source-cross/astra-ultra-wave-20260926/result.md
+- id: global-differential-lattice
+  target: Use a complete differential module rather than separate factor valuations.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: The proposed lattice condition reduces to the local determinant equation already satisfied by the controls.
+  jobs:
+    log-lattice:
+      task: Construct the logarithmic differential lattice for the full RNS divisor and retain off-diagonal factor-gluing
+        data.
+      state: done
+      next_test: The affine lattice calculation is complete; reduced untwisted boundary extension fails even for the
+        identity source. Supply the forced twists and a new source-specific restriction before reuse.
+      result: research/jobs/B0/global-differential-lattice/log-lattice/astra-ultra-wave-20260926/result.md
+    fitting-global:
+      task: Determine whether a Fitting ideal of the complete source differential module records joint defects invisible
+        to individual valuations.
+      state: done
+      next_test: The tested Fitting invariants only recover cusp data or miss the finite positive defects. A new marked
+        boundary invariant is needed.
+      result: research/jobs/B0/global-differential-lattice/fitting-global/astra-ultra-wave-20260926/result.md
+    residue-extension:
+      task: Compute extension classes between residue pieces on intersecting factors and test whether global polynomiality
+        restricts them.
+      state: done
+      next_test: The retained-cusp control and corrected volume identity are recorded as author evidence; no sign follows.
+        Reopen only with an original-source boundary-frame constraint that rejects this control.
+      result: research/jobs/B0/global-differential-lattice/residue-extension/astra-ultra-wave-20260926/result.md
+    dual-module:
+      task: Use duality on the same finite source module to compare different and conductor contributions without assuming
+        a perfect global pairing.
+      state: narrowed
+      next_test: Fresh independent Luna review of Hom_R(S,R) nonzero iff S is finite, under the exact Noetherian finite-field-extension
+        hypotheses. Do not use existence of this dual as a new properness input.
+      result: research/jobs/B0/global-differential-lattice/dual-module/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/B0/global-differential-lattice/dual-module/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    connection-cross:
+      task: Test whether the two Keller Hamiltonian derivations preserve a finite cross-factor lattice, explicitly exposing
+        the missing denominator bound.
+      state: done
+      next_test: The tested target lattice encodes finiteness, while logarithmic source stability permits arbitrary
+        poles. Reopen only with a new actual-source bound.
+      result: research/jobs/B0/global-differential-lattice/connection-cross/astra-ultra-wave-20260926/result.md
+    exact-forms:
+      task: Compare global exactness of source differential forms with factorwise exactness and identify any nonzero
+        obstruction class.
+      state: narrowed
+      next_test: Fresh independent Luna review of the complete retained-cusp control after the symplectic shear. Exact
+        canonical form alone does not exclude the displayed positive defects; any repair must use original-plane polynomiality.
+      result: research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    module-falsifier:
+      task: Construct a complete algebraic module control with the proposed local data and determine the exact additional
+        source condition it violates.
+      state: done
+      next_test: Whole-source matrix admission is polynomiality itself; identify a new source-derived coefficient/support
+        bound before repeating module membership.
+      result: research/jobs/B0/global-differential-lattice/module-falsifier/astra-ultra-wave-20260926/result.md
+- id: rns-polynomial-extension
+  target: Translate RNS boundary restrictions back into simultaneous original-source polynomiality.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: Formal or rational full-J solutions are admitted without excluding affine poles.
+  jobs:
+    intersection-ring:
+      task: Compute a same-field intersection of the actual RNS source charts and determine explicit simultaneous membership
+        conditions for both outputs.
+      state: done
+      result: research/jobs/B0/rns-polynomial-extension/intersection-ring/low-first-20260926/result.md
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
+        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    affine-poles:
+      task: Track every possible affine pole introduced by factorwise reconstruction and test whether the two-output
+        Jacobian equations force cancellation globally.
+      state: done
+      result: research/jobs/B0/rns-polynomial-extension/affine-poles/low-first-20260926/result.md
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
+        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    transition-membership:
+      task: Derive exact transition conditions between overlapping RNS charts beyond any prescribed finite normal jet.
+      state: done
+      result: research/jobs/B0/rns-polynomial-extension/transition-membership/low-first-20260926/result.md
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
+        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    coefficient-coupling:
+      task: Identify coefficient equations that couple distinct factors rather than adding further independent local
+        expansion terms.
+      state: done
+      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/low-first-20260926/result.md
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
+        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    source-normal-form:
+      task: Test whether a legal source change can simplify the joint extension equations while preserving the full
+        factor and boundary marking.
+      state: narrowed
+      result: research/jobs/B0/rns-polynomial-extension/source-normal-form/low-first-20260926/result.md
+      next_test: Compare different target recenterings on a common refinement, with a proved divisor and normalization
+        transition law; same-fiber translation alone preserves the defect.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    normalizer-finite:
+      task: Determine the finite-normalizer criterion actually needed for the decoded source pair, distinguishing finite
+        normalization from finite polynomial map.
+      state: done
+      result: research/jobs/B0/rns-polynomial-extension/normalizer-finite/low-first-20260926/result.md
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
+        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    whole-source-check:
+      task: Construct a symbolic whole-source membership checker for one fully specified mixed RNS family and state
+        its finite scope exactly.
+      state: done
+      result: research/jobs/B0/rns-polynomial-extension/whole-source-check/low-first-20260926/result.md
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
+        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+- id: nonlinear-sign-mechanisms
+  target: Seek a genuinely new nonlinear or integral global constraint on the sign ledger.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: The alleged constraint follows from the exhausted linear or pointwise equations alone.
+  jobs:
+    intersection-lattice:
+      task: Analyze integral realizability of the complete RNS boundary intersection lattice with all cross-factor incidence
+        constraints fixed.
+      state: narrowed
+      next_test: Review the complete local complementary-branch resolution and its precise partial-global scope. A new
+        global inequality must account for every remaining intersection on the original source.
+      result: research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    positive-cone:
+      task: Test whether an actual-source effective cone inequality rules out a positive sign profile that survives
+        numerical intersection equalities.
+      state: done
+      next_test: The tested nef/positivity inference is refuted at its stated control scope. Reopen only with a source-derived
+        marked canonical constraint that also excludes the rational constant-J control.
+      result: research/jobs/B0/nonlinear-sign-mechanisms/positive-cone/astra-ultra-wave-20260926/result.md
+    degree-tradeoff:
+      task: Derive a joint tradeoff between residue degrees and boundary discrepancies rather than an unsupported absolute
+        degree ceiling.
+      state: narrowed
+      next_test: Review the pointwise residual-branching/conductor identity, then isolate an original-plane polynomial
+        constraint not already equivalent to that identity.
+      result: research/jobs/B0/nonlinear-sign-mechanisms/degree-tradeoff/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/B0/nonlinear-sign-mechanisms/degree-tradeoff/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    monodromy-sign:
+      task: Connect the full marked monodromy action to simultaneous sign contributions and test whether group data
+        adds a source-specific restriction.
+      state: blocked
+      next_test: Supply actual retained-set invariance on the unchanged polynomial Keller source; abstract monodromy
+        permutations or scalar defect ledgers do not imply the sign.
+      result: research/jobs/B0/nonlinear-sign-mechanisms/monodromy-sign/astra-ultra-wave-20260926/result.md
+    cycle-cost:
+      task: Bound a cycle of interacting factors by one actual source invariant, retaining costs at every shared attachment.
+      state: blocked
+      next_test: Unstarted in this wave. Require an explicit all-source cycle-cost inequality and a falsifier against
+        the repaired rational controls before dispatch; local positivity and degree balances already fail.
+    nonlinear-eliminate:
+      task: Eliminate a finite exact cross-factor system and test whether a discovered identity extends structurally
+        to arbitrary factor degree.
+      state: narrowed
+      next_test: Fresh independent Luna review of the uniform deg_y(P)=2, odd deg_y(Q) exclusion, including coefficient
+        polynomiality and exceptional degrees. It is not an unrestricted Keller-source theorem.
+      result: research/jobs/B0/nonlinear-sign-mechanisms/nonlinear-eliminate/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/B0/nonlinear-sign-mechanisms/nonlinear-eliminate/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    sign-countercontrol:
+      task: Seek an exact non-Keller global control for each proposed nonlinear sign mechanism and identify the missing
+        whole-plane assumption.
+      state: narrowed
+      next_test: Review the exact all-factor period detector and its repaired control. Then derive a restriction from
+        the same complete polynomial source beyond exact periods; residue cancellation alone is insufficient.
+      result: research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+- id: rns-new-input-comparison
+  target: Connect new cross-factor candidates to successful scoped mechanisms without silently transferring them.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: A cited theorem or neighbouring lane uses incompatible rings, primes, or source coordinates.
+  jobs:
+    ufc-compare:
+      task: Compare the RNS sign defect with the complete UFC source-volume identity and identify a literal same-source
+        map between their quantities.
+      state: blocked
+      result: research/jobs/B0/rns-new-input-comparison/ufc-compare/low-first-20260926/result.md
+      next_test: Construct the common-resolution contact and divisorial-valuation dictionary and a checked relation
+        between the UFC and RNS defects.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    normalizer-compare:
+      task: Test whether the row8c residue-conductor mechanism has an RNS analogue with identical source and target
+        normalization data.
+      state: blocked
+      result: research/jobs/B0/rns-new-input-comparison/normalizer-compare/low-first-20260926/result.md
+      next_test: Supply common normalizations, target conductor and exact residue maps on the same carrier before applying
+        the row-8c mechanism.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    w16-compare:
+      task: Compare exact RNS chart intersections with W16 membership equations and isolate a transferable algebraic
+        lemma rather than a chart analogy.
+      state: blocked
+      result: research/jobs/B0/rns-new-input-comparison/w16-compare/low-first-20260926/result.md
+      next_test: Construct the exact W16-to-RNS same-source chart map and retain every actual prime before transferring
+        membership constraints.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    source-change-compare:
+      task: Test protected source changes against the complete RNS marking and identify whether their degree reduction
+        preserves the sign consumer.
+      state: narrowed
+      result: research/jobs/B0/rns-new-input-comparison/source-change-compare/low-first-20260926/result.md
+      next_test: Transport every source factor and boundary marking under an explicit legal coordinate change, including
+        the sign consumer equations.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    valuation-compare:
+      task: Relate cross-factor boundary valuations to the map's dynamical action, with explicit checks that the relevant
+        factors survive iteration.
+      state: blocked
+      result: research/jobs/B0/rns-new-input-comparison/valuation-compare/low-first-20260926/result.md
+      next_test: Construct the full actual-source factor pullback and prove survival and a defect relation under iteration.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    topology-compare:
+      task: Determine whether a full marked complement relation supplies an integral obstruction to the RNS factor-gluing
+        data.
+      state: blocked
+      result: research/jobs/B0/rns-new-input-comparison/topology-compare/low-first-20260926/result.md
+      next_test: Construct the actual marked complement and covering/filling dictionary to the complete RNS defect.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+    minimal-gate:
+      task: Reduce one surviving cross-route mechanism to an exact B0_NEW_GLOBAL_INPUT statement and define its hostile
+        control and independent review boundary.
+      state: blocked
+      result: research/jobs/B0/rns-new-input-comparison/minimal-gate/low-first-20260926/result.md
+      next_test: Find an additional all-factor or full-boundary restriction on the literal Keller source; the existing
+        local sign identity is not such an input.
+      review: research/coord-20260926/low-first-integration/b0/review.md
+- id: rns-residual-classification
+  target: Separate genuine remaining RNS source types before dispatching the global sign application.
+  consumer: RNS_SCOPE_ASSEMBLY
+  falsifier: A classification excludes only a chosen ansatz or loses a boundary case.
+  jobs:
+    source-entrance: Reconstruct the original-source reduction to the complete RNS carrier and list every hypothesis
+      not already supplied by scoped evidence.
+    multiple-factors: Classify the ways multiple active factors can share boundary components and mark which interactions
+      remain unrestricted.
+    resonance-boundary: Reconcile reviewed resonant-monomial exclusions with the remaining nontransverse cases without
+      reviving the false every-layer claim.
+    first-transition: Identify the exact first generator-transition invariant still needed after the reviewed angular-transition
+      results.
+    singular-factors: Determine how singular or nonreduced factor presentations alter the global sign consumer and
+      its normalization hypotheses.
+    terminal-descent: Specify the legal descent and its well-founded measure that would follow from a correctly
+      scoped sign theorem.
+    coverage-control: Test the proposed RNS coverage list against all archived positive and negative controls and
+      report any source type lacking a consumer.
+- id: rns-application
+  target: Consume an independently accepted global input through full RNS scope and descent.
+  consumer: RNS_SCOPE_ASSEMBLY
+  falsifier: A sign result at one factor or one carrier is applied universally.
+  role: application
+  requires:
+  - B0_NEW_GLOBAL_INPUT
+  jobs:
+    global-sign-apply: Derive the complete cross-factor sign inequality from the accepted B0 global input, retaining
+      every factor and exceptional term.
+    ramification-apply: Check the sign theorem on each ramification and residue-degree case admitted by the original-source
+      reduction.
+    singular-apply: Verify the application across singular and intersecting RNS boundary factors with all normalization
+      corrections retained.
+    descent-apply: Apply the sign result to the legal global descent and prove strict decrease at each allowed transformation.
+    termination-apply: Prove that the descent terminates on every covered source rather than only on finite tested
+      factor sequences.
+    inverse-apply: Transport the terminal source statement to all four polynomial inverse identities in the immutable
+      target.
+    rns-audit: Independently audit the complete source-to-inverse chain and reject any sign-to-JC2 implication missing
+      a scope bridge.

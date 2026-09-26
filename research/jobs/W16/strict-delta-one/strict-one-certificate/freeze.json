@@ -1,0 +1,63 @@
+{
+  "task": "W16/strict-delta-one/strict-one-certificate",
+  "status": "SCOPED FIRST-ORDER NO-GO; FULL NONZERO-J OBSTRUCTION OPEN",
+  "base_commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+  "claim_scope": "Selected q_chart=1,n=3,beta=s carrier. Uniform zero-J delta=1 control family for h>=2,k=m*h+1,m>=1, plus a first-order perturbation no-go for this common-X family. Does not solve the same-pair system with kappa!=0, establish chart admission, or transfer to unrestricted JC2.",
+  "frozen_inputs": [
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "6fd542886566d15e964ffee7410f30607b2db68b05602d180b4c8df44f957ec3",
+      "role": "Current task capsule and selected-carrier scope"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "8feb1f68750d3494bb9bb2ecc624379e9e1fcceeca7cd7e86859dc75786b2368",
+      "role": "Current W16 graph context"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+      "role": "Reviewed exact R/J/H system for one unchanged pair"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+      "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+      "role": "Independent review of exact system encoding and scope"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/freeze.json",
+      "sha256": "ea4b176ab7ebb1eeb828eb70b627461cea6bc1b0ac744a6ad749b3004c144bf6",
+      "role": "Source freeze for the reviewed exact system"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md",
+      "sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560",
+      "role": "Reviewed delta-one nonzero-forcing ODE context"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/review-independent-luna-low/review.md",
+      "sha256": "1bf43a61530a3e4d5befe2996284dafe6bd8f72cf73c0a84dd5c4a340a5084b6",
+      "role": "Independent review of the forced delta-one ODE"
+    }
+  ],
+  "candidate": {
+    "result": "research/jobs/W16/strict-delta-one/strict-one-certificate/result.md",
+    "result_sha256": "e54d70021b11e748cf8d13aa0a6dc36b7c04b742b19308856a9b975df34be0fd",
+    "patch": "research/jobs/W16/strict-delta-one/strict-one-certificate/candidate.patch",
+    "patch_sha256": "19c5144f3f2318e275cc6fbe72d6de150c510b606abd421b9a380b6f31c7abd8",
+    "verifier": "research/jobs/W16/strict-delta-one/strict-one-certificate/verify_controls.py",
+    "verifier_sha256": "ca8c3ae067222962b34fafe0d5590e91b924cacf742525c5be7ab10bb7364553"
+  },
+  "check": "python3 research/jobs/W16/strict-delta-one/strict-one-certificate/verify_controls.py; exact rational polynomial checks pass for five bounded samples. The uniform family and tangent identity are justified symbolically in result.md.",
+  "first_gap": "Use kappa!=0 in all J_m simultaneously with the exact power identity and every literal membership row to prove an obstruction for all coprime h,k, or construct a full pair. The control family has kappa=0 and cannot satisfy the forced delta-one row.",
+  "controls": [
+    "Do not use the zero-J control or its homogeneous first correction as a full delta-one solution.",
+    "No first-order perturbation of the common-X control can produce a nonzero constant Jacobian; this says nothing about second- or higher-order perturbations or unrelated pairs."
+  ],
+  "nonclaims": [
+    "No uniform obstruction for the full nonzero-J system.",
+    "No exact pair with kappa!=0 and no counterexample.",
+    "No source admission, q_chart>1 transfer, literal C[P,Q]-integrality, W16 parent closure, or unrestricted JC2 conclusion.",
+    "No graph, queue, plan, or authority promotion."
+  ]
+}

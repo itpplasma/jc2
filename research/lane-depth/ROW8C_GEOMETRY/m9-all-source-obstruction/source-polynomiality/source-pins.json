@@ -1,0 +1,28 @@
+{
+  "base_commit": "7cbec3cf9e09ff3fbeab7935191d982dea2bfb44",
+  "origin_main_at_dispatch": "7cbec3cf9e09ff3fbeab7935191d982dea2bfb44",
+  "input_hashes_are_base_blobs": true,
+  "inputs": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "docs/proof-graph.yaml": "b970f20b0a1b95534e8a0e32fc0f339d29c9cd350146c381209642c25106d709",
+    "docs/queue/row8c-geometry.yaml": "d59c16b8b6a979abbd46d456a7acaf6f88b61eb517fab654aef11ce4405e0d33",
+    "PLAN.md": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/result.md": "cca653a0b181ac425d0dc982d6c994bb8a59551654a3b6ec8197172c532e8e4d",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/review-final-174a/review.md": "27e751e6e18230f4c4247a2447899c2ff3f77f2ae1d911007f9dd6df6bf40042",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md": "c2f1a4345d216e363c011b9b2730212a64a54149f57c0a8a52d389321e746f82",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-low/review.md": "24908a63fc1ce50d6171123b95fcddabebed0d2b48514caa1d0123a2fcd827df",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result-center-invariant-20260924.md": "b09cc4eca57904124a2143eb230e8fb8c308d807caf3a89f3ac16c2c4bf4baf4",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/review-luna/review.md": "4d62d73ada8ff409fafcaa58db9dc85243d777c939365f80a753f8f4fb3380ee"
+  },
+  "supporting_worktree_artifacts": {
+    "children/plane-curve/result.md": "0ea266e1d9d998b3a7d61e5837d4d238bc10495473f92718e63f871ea3c3c5d0",
+    "children/two-output-ring/result.md": "2098eb10a1e4c42e3609109c3843eb0a93f74e22c9bbfc56c9ba0af1ced412a2"
+  }
+}

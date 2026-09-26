@@ -1,0 +1,204 @@
+{
+  "verdict": "PASS",
+  "reviewed_scope": "All-prime norm identity and strict target-infinity inequality for an actual complex polynomial Keller source with d>1 in a common generic determinant-one linear source frame.",
+  "first_bad_bridge": null,
+  "missing_exclusion_implication": "For r=1, the packet supplies no opposite same-source bound d <= q*f*deg(Gamma)+mu. The necessary inequality does not prove r>=2, W16, or JC2.",
+  "reviewer": {
+    "role": "fresh independent mathematical reviewer",
+    "requested_model": "gpt-6-astra",
+    "requested_reasoning_effort": "xhigh",
+    "method": "Direct in-session reconstruction. No subagents or other model services used."
+  },
+  "checked_at_utc": "2026-09-26T01:48:27.650345+00:00",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_final_check": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "candidate": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/review-norm/candidate.md",
+    "sha256": "2b3bf5cfe768f1ed4e4917266372ceb0b3cbf8f22ebc30190577047520561a89",
+    "matches_freeze": true,
+    "rechecked_after_review": true
+  },
+  "freeze": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/review-norm/freeze.json",
+    "sha256": "742a201370dc90cdf45a24ac6f1196c15010af80842ea2209fdc965d1f92dab1",
+    "source_path": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-norm-divisor/astra-xhigh-20260926T013522Z/result.md"
+  },
+  "evidence": [
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/result.md",
+      "sha256": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41",
+      "matches_candidate_base_blob": true,
+      "matches_recorded_freeze_hash": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/review-independent-luna-low-20260925/review.md",
+      "sha256": "25270d888f313ea9d1db53d49f239183a34335ad25e0bec8eca2b48f469ec354",
+      "matches_candidate_base_blob": true,
+      "matches_recorded_freeze_hash": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/result.md",
+      "sha256": "be9977830bce77c808379002de4e56d9c7366afbcce6ae01a742f3f8193770a6",
+      "matches_candidate_base_blob": true,
+      "matches_recorded_freeze_hash": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "d5fbf531ed10f377201aa4ea53f9534593d1f4047196d308206d5d1b6ba1cffc",
+      "matches_candidate_base_blob": true,
+      "matches_recorded_freeze_hash": null
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md",
+      "sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+      "matches_candidate_base_blob": true,
+      "matches_recorded_freeze_hash": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md",
+      "sha256": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+      "matches_candidate_base_blob": true,
+      "matches_recorded_freeze_hash": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md",
+      "sha256": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+      "matches_candidate_base_blob": true,
+      "matches_recorded_freeze_hash": true
+    }
+  ],
+  "metadata_files": [
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/freeze.json",
+      "sha256": "9ee2c0d4182e4c2d6d5d8a9d317a9ea5547a974d613baf4a62b5e70b5ef5d07d"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/freeze.json",
+      "sha256": "6dcd1dd39ab4a3b563fe02234dc2addcd9540a6c178d9be0aaa060a66720497b"
+    }
+  ],
+  "review": {
+    "path": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-norm-divisor/astra-xhigh-20260926T013522Z/review-astra-xhigh/review.md",
+    "sha256": "d495edaa2a366423621382922d7189c34d9508aba749e81e200a8f16f2706845",
+    "lines": 258
+  },
+  "instruction_sources_read": [
+    "/home/ert/AGENTS.md",
+    "/home/ert/proj/jc2/AGENTS.md",
+    "/home/ert/proj/jc2/research/AGENTS.md",
+    "/home/ert/proj/jc2/docs/agent/mathematical-contract.md",
+    "/home/ert/proj/jc2/docs/agent/rules.md",
+    "/home/ert/.codex/skills/proof-audit/SKILL.md"
+  ],
+  "capsule": {
+    "id": "W16_REFILL/boundary-prime-count/single-prime-norm-divisor",
+    "consumer": "W16_SCOPE_ASSEMBLY",
+    "read_command": "python3 scripts/proof_context.py job W16_REFILL/boundary-prime-count/single-prime-norm-divisor",
+    "role": "scope only; no scheduling or state mutation"
+  },
+  "evidence_read_scope": {
+    "coordinate_norm_result_and_review": "Retained-line closure and degree one; complete affine norm divisor; scope limitations.",
+    "shared_frame_result_and_review": "Actual missing-prime pole existence, finite forbidden slopes, and same-source coordinate adapter. No independent re-audit of the BGV or Kummer-chart suffix.",
+    "boundary_lattice_review": "Generic different and volume-order computation only; not a dependency for a global derivation-stability claim.",
+    "target_infinity_ledger_result_and_review": "Rank-six formal compatibility witness and its declared non-realization scope.",
+    "transitive_dependencies": "Not assumed wholesale. Source-open, frame, volume, and line arguments are reconstructed directly in review.md.",
+    "author_reproduce_py": "Inspected as context only; not executed or used as the independent behavioral oracle."
+  },
+  "external_source": {
+    "url": "https://stacks.math.columbia.edu/tag/09E9",
+    "title": "Stacks Project, Definition 15.113.7",
+    "read_scope": "Full definition; confirms characteristic-zero residue extensions are called tame.",
+    "theorem_role": "Terminology only. The needed differential order is derived explicitly in the review.",
+    "access_date_utc": "2026-09-26"
+  },
+  "independent_controls": {
+    "purpose": "Bounded exact controls for signs, degree transfer, and essential hypotheses. Not a universal proof or an actual singleton Keller realization.",
+    "command": "python3 - with the source string below on standard input",
+    "source": "import sympy as s\nimport json\nX,Y,U,V,t,z,r=s.symbols(\"X Y U V t z r\")\ndef jac(a,b,c,d):\n    return s.cancel(s.diff(a,c)*s.diff(b,d)-s.diff(a,d)*s.diff(b,c))\ndef order(a):\n    n,d=s.fraction(s.cancel(a))\n    return min(k[0] for k,_ in s.Poly(n,t).terms())-min(k[0] for k,_ in s.Poly(d,t).terms())\ndef inf(a):\n    return s.cancel(a.subs({U:z/t,V:1/t},simultaneous=True))\nrows=[]\nfor n in (2,3,5):\n    p,q=X,Y+X**n\n    ix,iy=U,V-U**n\n    x,y=inf(ix+iy),inf(ix+2*iy)\n    implicit=s.resultant(U-r,V-(-r+r**n),r)\n    row={\"case\":\"triangular_\"+str(n),\"J\":str(jac(p,q,X,Y)),\"d\":n,\n         \"m\":-order(x),\"volume_order\":order(jac(x,y,t,z)),\n         \"image_degree\":s.Poly(implicit,U,V).total_degree(),\"E\":1,\"F\":1,\"mu\":1}\n    assert row[\"J\"]==\"1\" and row[\"m\"]==n and row[\"volume_order\"]==-3 and row[\"image_degree\"]==n\n    assert -order(inf(ix))==1\n    row[\"exceptional_x_X_pole_order\"]=1\n    rows.append(row)\np,q=Y+X**2,X+(Y+X**2)**3\nix,iy=V-U**3,U-(V-U**3)**2\nassert s.expand(ix.subs({U:p,V:q},simultaneous=True)-X)==0\nassert s.expand(iy.subs({U:p,V:q},simultaneous=True)-Y)==0\nx,y=inf(ix+iy),inf(ix+2*iy)\npr,qr=p.subs({X:r,Y:-r},simultaneous=True),q.subs({X:r,Y:-r},simultaneous=True)\nimplicit=s.resultant(U-pr,V-qr,r)\nassert s.cancel(implicit/(ix+iy)) in (s.Integer(1),s.Integer(-1))\nassert s.gcd(s.diff(pr,r),s.diff(qr,r))==1\nrows.append({\"case\":\"composed_shears\",\"J\":str(jac(p,q,X,Y)),\"d\":s.Poly(q,X,Y).total_degree(),\n    \"m\":-order(x),\"volume_order\":order(jac(x,y,t,z)),\n    \"image_degree\":s.Poly(implicit,U,V).total_degree(),\"E\":1,\"F\":1,\"mu\":1})\nassert rows[-1][\"d\"]==rows[-1][\"m\"]==rows[-1][\"image_degree\"]==6\nassert rows[-1][\"J\"]==\"-1\" and rows[-1][\"volume_order\"]==-3\nrows.append({\"case\":\"identity_endpoint\",\"d\":1,\"m\":-order(inf(U+V)),\n    \"strict_bound_holds\":-order(inf(U+V))>=2})\nassert rows[-1][\"m\"]==1 and not rows[-1][\"strict_bound_holds\"]\nM=s.Matrix([[0,U,V,0],[1,0,0,V],[1,0,0,U],[0,1,1,0]])\nN=s.factor(M.det())\nassert s.expand(N-(U-V)**2)==0\nsx,sy=1/t,z/t\nrows.append({\"case\":\"nonconstant_J_square_map\",\"norm_by_multiplication_matrix\":str(N),\n    \"norm_infinity_order\":order(inf(N)),\"source_volume_order\":order(jac(sx,sy,t,z)),\n    \"target_volume_order\":order(jac(sx**2,sy**2,t,z)),\n    \"m\":-order(sx+sy),\"E\":2,\"F\":2,\"mu\":4})\nassert rows[-1][\"source_volume_order\"]==-3 and rows[-1][\"target_volume_order\"]==-5\nassert rows[-1][\"m\"]==1 and rows[-1][\"norm_infinity_order\"]==-2\nprint(json.dumps({\"sympy_version\":s.__version__,\"controls\":rows,\"all_checks_passed\":True},indent=2))\n",
+    "exit_code": 0,
+    "result": {
+      "sympy_version": "1.14.0",
+      "controls": [
+        {
+          "case": "triangular_2",
+          "J": "1",
+          "d": 2,
+          "m": 2,
+          "volume_order": -3,
+          "image_degree": 2,
+          "E": 1,
+          "F": 1,
+          "mu": 1,
+          "exceptional_x_X_pole_order": 1
+        },
+        {
+          "case": "triangular_3",
+          "J": "1",
+          "d": 3,
+          "m": 3,
+          "volume_order": -3,
+          "image_degree": 3,
+          "E": 1,
+          "F": 1,
+          "mu": 1,
+          "exceptional_x_X_pole_order": 1
+        },
+        {
+          "case": "triangular_5",
+          "J": "1",
+          "d": 5,
+          "m": 5,
+          "volume_order": -3,
+          "image_degree": 5,
+          "E": 1,
+          "F": 1,
+          "mu": 1,
+          "exceptional_x_X_pole_order": 1
+        },
+        {
+          "case": "composed_shears",
+          "J": "-1",
+          "d": 6,
+          "m": 6,
+          "volume_order": -3,
+          "image_degree": 6,
+          "E": 1,
+          "F": 1,
+          "mu": 1
+        },
+        {
+          "case": "identity_endpoint",
+          "d": 1,
+          "m": 1,
+          "strict_bound_holds": false
+        },
+        {
+          "case": "nonconstant_J_square_map",
+          "norm_by_multiplication_matrix": "(U - V)**2",
+          "norm_infinity_order": -2,
+          "source_volume_order": -3,
+          "target_volume_order": -5,
+          "m": 1,
+          "E": 2,
+          "F": 2,
+          "mu": 4
+        }
+      ],
+      "all_checks_passed": true
+    }
+  },
+  "preservation": {
+    "candidate_rehashed_unchanged": true,
+    "only_repo_files_written": [
+      "research/jobs/W16_REFILL/boundary-prime-count/single-prime-norm-divisor/astra-xhigh-20260926T013522Z/review-astra-xhigh/review.md",
+      "research/jobs/W16_REFILL/boundary-prime-count/single-prime-norm-divisor/astra-xhigh-20260926T013522Z/review-astra-xhigh/provenance.json"
+    ],
+    "candidate_or_author_metadata_edited": false,
+    "graph_queues_or_shared_scripts_edited": false,
+    "commits_or_pushes": false,
+    "agents_spawned": false,
+    "protected_hosts_touched": false,
+    "promotion": "None; controller only.",
+    "unrelated_worktree_edits": "Present at start and preserved. No reset, clean, stash, or staging was performed."
+  }
+}

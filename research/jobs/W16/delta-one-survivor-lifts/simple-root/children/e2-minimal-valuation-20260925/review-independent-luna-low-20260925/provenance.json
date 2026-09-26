@@ -1,0 +1,18 @@
+{
+  "review": "PASS WITH SCOPE",
+  "base_commit": "6e35546e9a7f8ddf790db44a454f2db52398d515",
+  "base_is_ancestor_of_observed_head": true,
+  "candidate": "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-minimal-valuation-20260925",
+  "candidate_freeze_sha256": "f62b656632f253f3872fe93e5739c4749a470187f64bd37f2c601b2eafb6ed09",
+  "candidate_result_sha256": "b57e2565005dbf2f1d0b89230ecfae6342397ee7360c59607909c6dcdb5b57fc",
+  "candidate_patch_sha256": "bf769a6d0a89df9ed063cac3e436cc8cd817a8f1e4b692e07d340c8662d262bc",
+  "inputs_checked": {
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/freeze.json": "a6714cac8b2d88a46f3cb2323aaa030e001b6d5673c4bc483180226c69614643",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md": "9d936589de1e9d8670f733ef067b683f20c34c513128d085192c036700d9bb47",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/result.md": "3533e7e5b0d71d5094cf138672e5761ec2c42595a1a7f94cc2a88ef5fc9b92ee",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/freeze.json": "8709d5f044f5b35b4bdc433f5b82e110dd6ecfef692eb2f9470f5945287f94a7"
+  },
+  "scope": "q_chart=1,n=3,beta=s; h=2,k=3; even d=2m>=6; one unchanged polynomial pair; exact R/J/H arrays retained; conclusion v>=m or A1=0 only",
+  "reviewer_note": "Symbolic reconstruction of R1/E1 parameterization and every E2 term order; no computation used."
+}

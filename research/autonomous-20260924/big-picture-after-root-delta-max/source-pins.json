@@ -1,0 +1,315 @@
+{
+  "base": "0ca981ca5228eb4310b478a2107fa0f99d3c490f",
+  "observed_head": "008ccc7c5b396f4910d3e938f1f2c3f15261c4b1",
+  "meaning": "Exact strategy input provenance; not mathematical evidence or a completeness certificate.",
+  "inputs": [
+    {
+      "path": "PLAN.md",
+      "sha256": "0c89b4a891ab839da3e54b8b3d4e475c5a51f30cea46b4f71d123415ea2e6de1",
+      "size": 107066,
+      "base_blob": "9ad40675eb01ac99fafcab69052d2fd04bf9aef6",
+      "same_as_base": false
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "c0f1ff59773a779fff4e7c6e4abc815d8ea9b9006f639aad16236ae66700aff4",
+      "size": 102386,
+      "base_blob": "9b2662eeaa794f8088ce7e4322abbbbb08f82cf0",
+      "same_as_base": true
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "sha256": "5dccc8e081a74f1f59fa9f48bca6e7fe1a18259ed99ffa4ed67043d595b95065",
+      "size": 25343,
+      "base_blob": "4d938711799eea2b20b6bd1d8eaa193c3178188b",
+      "same_as_base": true
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "84bb7ff849f97b8023a7677fa95aad3856635b9c087fe471fc2fecce5c601c0f",
+      "size": 139264,
+      "base_blob": "440ff8b384d223fda5ca7667d8f5e3737e4bd90d",
+      "same_as_base": true
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "a3582aef4b07af7e39ab07e93def16044628af82a05cb41dfe38493c003a1708",
+      "size": 1575507,
+      "base_blob": "938a3d73123ad30d905ce9608945789f729415a5",
+      "same_as_base": true
+    },
+    {
+      "path": "docs/route-ledger.md",
+      "sha256": "abbed600e8f39496b40c00c3adeda33cad4e5a90c06c6448a8fff6391782fe28",
+      "size": 475598,
+      "base_blob": "de44b566cd32212879c3949d8f0b16f9eec439dc",
+      "same_as_base": true
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "size": 1360,
+      "base_blob": "de4fa08a07b74bb7659891830e1619e69a063f3c",
+      "same_as_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "size": 4069,
+      "base_blob": "0d1e3df9a8b8ad303274b5322c2e2dadfa6a8689",
+      "same_as_base": true
+    },
+    {
+      "path": "docs/control-normalization.md",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "size": 7697,
+      "base_blob": "2e7ca8cbaeb78daf2ee75763272b9ac87f7ecda1",
+      "same_as_base": true
+    },
+    {
+      "path": "docs/strategy-review-20260922-coordinator.md",
+      "sha256": "99136f4bc98b453e2d5f5f04443d78088c7edd333b09bf8d5ba1705c37e4c653",
+      "size": 9610,
+      "base_blob": "01d6420b6a2a649958dc50e5ee38f46657a9350f",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-deg11-endpoint-collision-low/proof.md",
+      "sha256": "88a7203f9a2ce3191e1ad6ba986ae78397c41147b3195cfd9a2fe3da8b204daa",
+      "size": 7583,
+      "base_blob": "3dcdda330ef5c7a548c2bbf7ddf61b1071e0ab17",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-deg11-endpoint-collision-low/review-astra/review.md",
+      "sha256": "407bb938026772fa84cf081c4d255ad53c1bfa52d8b3b50cc39772453b0fe862",
+      "size": 6957,
+      "base_blob": "d69411e1fec016f88004dcf1e593e7aecae81c83",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-69-j2e3-global-gluing-low/proof.md",
+      "sha256": "2f13da8dfedf09b3ded04f09fbcf1787038b40e680da9b46462a453164efb4c8",
+      "size": 9577,
+      "base_blob": "c4bd3e9371563870f4d7185ce056ff7efe588f19",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-69-j2e3-global-gluing-low/review-astra/review.md",
+      "sha256": "4f56d685ce0654fc0f97cce2757842dc7d5c6a3d66f4f011c4d4425c5cb0b9b1",
+      "size": 6845,
+      "base_blob": "62ef6877725e8925500784db04c140ac96c5b99b",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-69-shared-edge-low/proof.md",
+      "sha256": "582124fccf954d92cde66ad461a7e41d62bb844c5b0dfb399c3365ff189b9dec",
+      "size": 10510,
+      "base_blob": "5199dfd9f3128e2d79457f253b160de1873a92e2",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-69-shared-edge-low/review-astra/review.md",
+      "sha256": "e42a7f332365619d179ff8d18c221218c3db36c0c8e5def04e4766052aadd1d2",
+      "size": 8834,
+      "base_blob": "efb675651bcb8ac454426f584e4a906bdadc9236",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/proof.md",
+      "sha256": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88",
+      "size": 9099,
+      "base_blob": "98bbf1cdc275a1ef3c978dbf51ceeb43b5537a03",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/application.md",
+      "sha256": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+      "size": 10215,
+      "base_blob": "48fc00f49e4f0770e48fd97aaea6c4a50b9109e5",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md",
+      "sha256": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
+      "size": 9854,
+      "base_blob": "55396ab1c39f957dd45eb082a7b896fac1ce28ac",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-fullj-admission-low/proof.md",
+      "sha256": "f43d5360f6542f3de4c3a261683454b21afd1107888797930294ac7575985873",
+      "size": 6572,
+      "base_blob": "6a4f4d0696341c96515b15052077d17e3ff04b52",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-fullj-admission-low/review-astra/review.md",
+      "sha256": "8163406dd9a09ddec734ca96317c9d312dee96ed504b9b60d0682e0b24dbf5ec",
+      "size": 6551,
+      "base_blob": "4cecd732b456d3ee35224e81fe5f0d3ddf268813",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-delta/proof.md",
+      "sha256": "101002256fa2783fe1bba2a296dbf30f87282f5381efca7f7db49eed70031758",
+      "size": 16365,
+      "base_blob": "0d5b7486e57cd093003923c18a5d57815b7223e6",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-delta/review-astra/review.md",
+      "sha256": "6f2424afa5e08f8a008b4c8a5c5324a55483fd50874d33626a63f63fefdad657",
+      "size": 9651,
+      "base_blob": "11b1ddd0d2200bf5dcceefa434567a325b3bec9e",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-delta/review-astra/addendum-v2.md",
+      "sha256": "d3b36210397ac422fc294768375c10aac764aea6872127a649087610198aa908",
+      "size": 1713,
+      "base_blob": "54f35d7624bde87fa32518861adfa02b667a68dc",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-rm-horizontal-entrance-low/proof.md",
+      "sha256": "3888f2268de3c1e45bea107fc0e91494a3c020450a29edfe359bcf6e1722dd91",
+      "size": 5177,
+      "base_blob": null,
+      "same_as_base": false
+    },
+    {
+      "path": "research/autonomous-20260924/row8c-rm-leaf-entrance-low/proof.md",
+      "sha256": "f94614eafdbc42f25a126941c14b94926f359f682cece5af989b3be8069348eb",
+      "size": 6770,
+      "base_blob": null,
+      "same_as_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md",
+      "sha256": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06",
+      "size": 12095,
+      "base_blob": "167591d89dde726a6790e091c45d7c1710f3a2d9",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md",
+      "sha256": "ba29e05c10395a95249ae09e266e95e28464bde231c93be8b5cc9d37e0367aa2",
+      "size": 6250,
+      "base_blob": "c2483d0f2c2815bd479912e130ae6ef1a3b5a302",
+      "same_as_base": true
+    },
+    {
+      "path": "research/coord-20260922/existential-generation/proof.md",
+      "sha256": "07c2a10bea912464160c9b7132cb4fe079c92cc2a7428d9ccce58234bc3e6507",
+      "size": 14668,
+      "base_blob": "13eb184891355244a46cd0cbf02521cb4065954d",
+      "same_as_base": true
+    },
+    {
+      "path": "research/coord-20260922/existential-generation/review-astra/review.md",
+      "sha256": "7476ff13635cc3593813d8cb809b760db72f60f9a42334aec4cb2467fe91b693",
+      "size": 7133,
+      "base_blob": "058ee4acc2a187722e4d0f5b97338980dc4cbbf6",
+      "same_as_base": true
+    },
+    {
+      "path": "research/coord-20260922/bb6-shared-end-cubic-pairs/proof.md",
+      "sha256": "853f6311aa09376506a35ab137321a7bbc18ad2ba55bab3f647968713f852704",
+      "size": 10051,
+      "base_blob": "e3d13c4b4c15538e8dc66fc9d1ed4bceb1a95102",
+      "same_as_base": true
+    },
+    {
+      "path": "research/coord-20260922/bb6-shared-end-cubic-pairs/review-luna/review.md",
+      "sha256": "a2d4be50fcd4390a5b975b88561f8aaafa5f6571a7de647535084e5a8b62fca7",
+      "size": 6445,
+      "base_blob": "6ad3150a2f9488fb9761f42ea66e447d391dbb47",
+      "same_as_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/proof.md",
+      "sha256": "99ae35a492496f124d29b73de9dcd816dea4db9aa344f7dac775a4ecc69f3597",
+      "size": 9855,
+      "base_blob": "9866b0a6de845a8f4f21a886360c6973fd83f344",
+      "same_as_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/review-luna/review.md",
+      "sha256": "2a12b2e14db4eed6bd872051bd2db2d191e35fee4577971c43991db1d252e848",
+      "size": 6027,
+      "base_blob": "14da25e743b66b11c5d0d7e992ba00b9b9926435",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/n3-certified-topology-low/proof.md",
+      "sha256": "82f59fff88ac07bc125de7e5db94b2e08fdfb4a088ca9437deef3ba348aa64db",
+      "size": 12284,
+      "base_blob": "e1f4c9a69b2600cfec24c540ce6aff365395bf82",
+      "same_as_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r6a-id7/packet.md",
+      "sha256": "df28113ecd03bb47118db4f2907efb9e5e4a182a9b4f191d9532ebe25909a98d",
+      "size": 7982,
+      "base_blob": null,
+      "same_as_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r6c-class/proof.md",
+      "sha256": "a51f0b09f4b9ec297f20882fc49dbbe713751c0ba22360a98b302068aab1553f",
+      "size": 5182,
+      "base_blob": null,
+      "same_as_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-e0/proof.md",
+      "sha256": "0725841f7c3ef8c9476b45628ecbe4cdff00371a6d49e87cebb4c513bbf4d882",
+      "size": 6435,
+      "base_blob": null,
+      "same_as_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-sa9/proof.md",
+      "sha256": "0b9ef553ef7f5767a59c8f4dfa478abdab73bb513dcb17362a92f4e575908052",
+      "size": 5863,
+      "base_blob": null,
+      "same_as_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-row8c-tail/proof.md",
+      "sha256": "b45561dca4569ee0f5ebb999d3c127ac0582960947c0194cafe9dfb075b6666f",
+      "size": 8911,
+      "base_blob": null,
+      "same_as_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-root-depth-69-degree11/strategy.md",
+      "sha256": "343f3c06f0631f9074fabd41ffdede0db0e5227e080db00bad77af1d32193341",
+      "size": 13691,
+      "base_blob": null,
+      "same_as_base": false
+    },
+    {
+      "path": "research/a1-20260923/chart-tail-dictionary-low/review-astra/review.md",
+      "sha256": "08da44e2280220ebfb0b07f62a7304d2a79de3b1e3e0f1fb0e5a42eac0656da3",
+      "size": 8447,
+      "base_blob": "f346f8ac018790c2682252f7639949d6c32c75bd",
+      "same_as_base": true
+    },
+    {
+      "path": "research/a1-20260923/cyclic-chart-local-surplus/review-astra/review.md",
+      "sha256": "e388c0dfd0436f044c67c88793aef6faf58b5ffc3e28e555d10876a45db68d93",
+      "size": 6804,
+      "base_blob": "c48c09ba9f231fc843d1a72a81335bad73c64ee7",
+      "same_as_base": true
+    },
+    {
+      "path": "research/route-A-20260922/A1-face-time-source-dd6f65e5/review-adapter-astra/review.md",
+      "sha256": "251d5ae8cb8e37437f0d269f17fc84c0655b9b043b57ed7c24404ca407f813f3",
+      "size": 9333,
+      "base_blob": "bc7fb9b2d467d9978b813698a41ccbfbd9181c90",
+      "same_as_base": true
+    }
+  ]
+}

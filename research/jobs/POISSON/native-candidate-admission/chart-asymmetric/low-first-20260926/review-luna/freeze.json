@@ -1,0 +1,9 @@
+{
+  "base": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "patch_sha256": "01fb8a621e1a78fd35ce373d9f97cee01a91c208deb3363f965faedbbee2322b",
+  "files": {
+    "research/jobs/POISSON/native-candidate-admission/chart-asymmetric/low-first-20260926/result.md": "7f013de1659f61a926e85f29a8a270c019c1305baa1cba5c2a2f01e0f7d81c21",
+    "research/jobs/POISSON/native-candidate-admission/chart-asymmetric/low-first-20260926/critical-control.md": "ea1e8e98693181686b39048c001dd53987c5ca9a05bc512d8af7e3e154462adf"
+  },
+  "scope": "Unadmitted sparse family statement and exact one-parameter critical-point exclusion only; no JC2 claim."
+}

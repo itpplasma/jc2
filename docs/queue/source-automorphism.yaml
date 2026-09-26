@@ -1,0 +1,220 @@
+id: SOURCE_AUTOMORPHISM
+parents:
+- SOURCE_AUTOMORPHISM
+goal: SOURCE_AUTOMORPHISM
+scope: Legal marked-source normalization as a supporting mechanism, not an independent unrestricted inverse theorem.
+baseline: Long Jung words and the short D0 families are already classified. Named D0/E/M residue preservation leaves
+  exactly upper shears x->x+h(y), h(0)=0. The reviewed h=y^N family and its inverse give a legal two-step cycle while
+  preserving any prescribed finite jet in the stated chart; raw support width can grow without bound on the same source orbit.
+boundary: Do not seek strict decrease on every bidirectional finite-jet-preserving shear or use raw support width as a
+  source invariant. The one-sided canonical coefficient-tail normalization remains valid in its stated subgroup, but
+  neither its global-mark preservation nor a source-relevant consumer is established.
+packages:
+- id: global-marks
+  target: Determine which genuinely required global marks constrain the surviving upper shears.
+  consumer: SOURCE_AUTOMORPHISM
+  falsifier: A proposed mark is not required by the consumer or is already invariant under all allowed shears.
+  jobs:
+    nq-mark: Extract the exact NQ condition from the consuming proof and compute its transformation under x->x+h(y)
+      with h(0)=0.
+    td-mark: Compute the surviving shear action on the literal TD data, separating coordinate conventions from intrinsic
+      source restrictions.
+    t-mark: Determine the full T marking required by the intended normalization and solve its coefficient constraints
+      on h.
+    prime-labels: Track every retained and missing prime, not just D0/E/M, under an upper shear and test label preservation.
+    projection-mark: Determine whether the active-projection gate remains valid in the same output coordinate after
+      every proposed legal shear.
+    full-chart:
+      task: >-
+        Compare preservation of the full formal chart with preservation of a finite jet and isolate the
+        first coefficient that restricts h.
+      state: done
+      result: research/lane-depth/SOURCE_AUTOMORPHISM/global-marks/full-chart/result.md
+      freeze: research/lane-depth/SOURCE_AUTOMORPHISM/global-marks/full-chart/freeze.json
+      review: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/termination-audit/result.md
+      note: >-
+        (independently reviewed) Mapped from the unmapped lane-depth packet (freeze status
+        "AUTHOR-PROOF; independent review not performed", consumer SOURCE_AUTOMORPHISM). It answers the
+        job task exactly: the first chart coefficient changed by a shear of least exponent N is the
+        t^(L-2) coefficient of w, by (m+1) a_N c^(-N), so the full-chart stabilizer inside y^N0 C[y] is
+        {0} while every finite jet admits nonidentity high-tail shears. The only review is the worker
+        audit termination-audit (verdict PASS, algebra reconstructed directly), not a review-* stamp;
+        the controller decides whether that suffices before citing it as reviewed.
+    minimal-mark-set: Prove a minimal sufficient set of global marks for the proposed consumer or exhibit a shear
+      preserving the set but invalidating the consumer.
+- id: coefficient-normalization
+  target: Extend the reviewed subgroup normalization to a useful whole-pair selection rule.
+  consumer: SOURCE_AUTOMORPHISM
+  falsifier: The selected shear lowers one coefficient but increases or invalidates the other output or required
+    marks.
+  jobs:
+    subleading-p: Derive the exact admissible shear that normalizes the subleading x coefficient of P while preserving
+      every newly specified mark.
+    subleading-q: Independently normalize the subleading x coefficient of Q and compare its permitted shear with
+      the P choice.
+    joint-remainders:
+      task: Solve the compatibility condition for simultaneously normalizing both subleading coefficients modulo the allowed shear subgroup.
+      state: done
+      result: research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/result.md
+      freeze: research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/freeze.json
+      review: research/lane-depth/SOURCE_AUTOMORPHISM/coefficient-normalization/joint-remainders/review-luna-max/review.md
+      evidence_refs: [SOURCE_AUTO_JOINT_REMAINDER_NORMALIZATION]
+      next_test: Apply the joint normalization only after pinning the actual finite-jet cutoff; then test full-chart/global marks and a separate decreasing whole-pair invariant.
+    higher-coefficients: Determine how the joint normalization affects the next lower x coefficients and whether
+      a recursive normalization is lawful.
+    constant-term: Treat the h(0)=0 constraint exactly when Euclidean division proposes a nonzero constant translation.
+    uniqueness-class: Prove uniqueness modulo the actual marked stabilizer rather than only the high-order shear
+      subgroup.
+    normalization-control: Construct a whole-pair shear orbit defeating the proposed coefficient selection rule
+      and identify the missing invariant condition.
+- id: decreasing-invariant
+  target: Find an intrinsic or marked invariant with a well-founded descent.
+  consumer: SOURCE_AUTOMORPHISM
+  falsifier: The candidate quantity grows under a harmless mark-preserving shear or admits an infinite descending-choice
+    cycle.
+  jobs:
+    lexicographic-degree: Test a lexicographic pair-degree invariant after legal coefficient normalization, proving
+      nonincrease of protected components.
+    newton-defect: Define a Newton-boundary defect modulo allowable shears and test whether its value is intrinsic
+      to the marked source.
+    valuation-vector: Seek a well-founded weighted valuation vector using all protected divisors instead of raw
+      coordinate support width.
+    module-length: Test a finite module-length or conductor-defect invariant that is unchanged by harmless shears
+      but falls at a genuine normalization step.
+    pole-profile: Construct a full two-output pole-profile order and determine whether permitted cancellations strictly
+      lower it.
+    coefficient-complexity: Test an invariant from normalized coefficient ideals, retaining scale and translation
+      choices rather than using arbitrary coefficient magnitudes.
+    well-foundedness: Prove the proposed multi-invariant order cannot support an infinite legal descent or produce
+      a precise counterexample sequence.
+- id: marked-stabilizer
+  target: Identify the remaining stabilizer after the additional consumer-required marks.
+  consumer: SOURCE_AUTOMORPHISM
+  falsifier: A legal unlisted shear remains or an excluded map was never required to preserve the chosen coordinate
+    mark.
+  jobs:
+    functional-equations: Translate all required global-mark equations into functional equations for h(y) and classify
+      their common solution space.
+    finite-versus-infinite:
+      task: >-
+        Determine when the remaining marked shear stabilizer is finite-dimensional or contains
+        arbitrarily high-degree elements.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: the same full-chart result answers it for the shear
+        subgroup (zero-dimensional under full-chart marks, arbitrarily high degree under any finite-jet
+        mark).
+    jet-determinacy:
+      task: >-
+        Prove or refute finite determinacy of the full mark-preservation problem using the known
+        arbitrary-jet shear controls.
+      state: retired
+      note: >-
+        Retired at replenishment 2026-09-25: covered at the upper-shear subgroup scope by the full-chart
+        stabilizer result and its termination-audit reconstruction (full-chart high-tail stabilizer is
+        {0}; every finite jet is preserved by some shear).
+    residue-automorphisms: Separate pointwise residue preservation from allowed residue automorphisms and compute
+      the resulting stabilizer difference.
+    conjugated-charts: Test whether changing the chart presentation introduces new stabilizer elements not represented
+      by the fixed-chart upper shears.
+    global-extension: Determine which locally mark-preserving formal shears are genuine polynomial automorphisms
+      of the original A2.
+    stabilizer-certificate: Build an exact membership certificate for the full proposed stabilizer and test it on
+      every known nonidentity survivor.
+- id: protected-source-changes
+  target: Test source-changing induction while preserving already solved chart data.
+  consumer: SOURCE_AUTOMORPHISM
+  falsifier: The next source modification restores a previously removed obstruction or requires an unproved uniform
+    degree bound.
+  jobs:
+    chart-protection: Adapt high-order chart protection to two distinct actual boundary charts and derive exact
+      compatibility conditions.
+    order-independent: Test whether the order of a source-changing normalization can remain bounded independently
+      of the coefficient-clearing exponent.
+    finite-chart-induction: Identify a finite actual chart cover suitable for induction and prove that the chosen
+      transformations preserve previous conclusions.
+    source-target-interplay: Compute the commutator of a legal source shear and a target reduction, tracking both
+      output rings and every protected mark.
+    central-parameter: Test a central-parameter deformation analogue of the Stafford pattern without importing any
+      differential-operator theorem.
+    return-obstruction: Find an explicit return of a killed leading obstruction after a later chart correction and
+      formulate the exact protection condition needed.
+    induction-consumer: State a complete conditional source-change induction theorem with its missing entrance and
+      strictly decreasing quantity exposed.
+- id: termination-tests
+  target: Attack termination claims adversarially before using them as a shortcut.
+  consumer: SOURCE_AUTOMORPHISM
+  falsifier: A legal cycle or unbounded family survives all proposed local normalization tests.
+  jobs:
+    two-step-cycle:
+      task: Search for an exact two-step cycle among legal marked shear normalizations and certify equality of the resulting source maps.
+      state: done
+      result: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/result.md
+      freeze: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/freeze.json
+      review: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/review-independent-luna-low/review.md
+      evidence_refs: [SOURCE_AUTO_BIDIRECTIONAL_SHEAR_NO_STRICT_DESCENT]
+      next_test: Retain only tasks for a directed selection rule with a named consumer and an exact global-mark preservation contract.
+    long-cycle:
+      task: >-
+        Compute the exact D0 valuation of the shortest reduced Jung-van der Kulk word containing an
+        affine factor and decide whether it preserves the ordered mark v(xy)=1.
+      state: narrowed
+      result: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/long-cycle/result.md
+      note: >-
+        (author-level, not independently reviewed) The packet is itself a scoped audit (verdict "PASS
+        WITH SCOPE") of the untracked candidate
+        research/coord-20260924/queue/source-normalization/full-stabilizer/result.md: the valuation
+        recurrence (a,b)->(db,b)->(a,ea) gives v(XY)<0 for every finite alternating word of nonlinear
+        additive shears with a lower factor, an all-length no-go that subsumes bounded word checks in
+        that class. Not covered: affine or linear factors and arbitrary Jung-van der Kulk words; "the
+        first extension remains the shortest reduced affine-containing word". No stabilizer theorem,
+        selection rule or invariant follows.
+    unbounded-family:
+      task: Test the candidate invariant on h=y^N for arbitrary N, retaining the reviewed finite-jet preservation mechanism.
+      state: done
+      result: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/result.md
+      freeze: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/freeze.json
+      review: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/unbounded-family/review-independent-luna-low/review.md
+      evidence_refs: [SOURCE_AUTO_BIDIRECTIONAL_SHEAR_NO_STRICT_DESCENT]
+      next_test: Specify the exact global marks required by a consumer and verify that the one-sided canonical tail selection preserves them.
+    nonunique-choice: Determine whether two equally reducing legal shear choices can lead to incompatible terminal
+      forms or different consumers.
+    coefficient-specialization: Check whether a normalization valid for generic coefficients fails at special coefficient
+      cancellations or multiple roots.
+    mark-repair: Analyze whether repairing a lost global mark necessarily reverses the proposed descent and identify
+      a corrected invariant.
+    termination-audit:
+      task: >-
+        Independently verify every decrease and well-foundedness assertion in a proposed full
+        normalization, returning the first unsupported transition.
+      state: blocked
+      result: research/jobs/SOURCE_AUTOMORPHISM/termination-tests/termination-audit/result.md
+      note: >-
+        (author-level, not independently reviewed) Independent scoped audit (verdict "PASS") of the
+        lane-depth full-chart calculation: t'/t-1, B'-B, s'-s, w'-w have nonzero leading coefficients at
+        orders L, L, L-1, L-2 with L=(m+1)N+m, so no nonzero high-tail shear preserves the full formal
+        chart while any finite K-jet is preserved when L-2>=K+1. "The first unsupported bridge to any
+        broader termination conclusion is the choice of mark package and legal move set"; missing input
+        is the required global mark set and its preserving subgroup (global-marks/minimal-mark-set
+        scope). Shear-based termination with the entire formal chart as a pointwise mark is a scoped
+        no-go and should not be revived.
+- id: source-change-transfer
+  target: Connect a valid normalization to an actual proof consumer.
+  consumer: SOURCE_AUTOMORPHISM
+  falsifier: A normalized representative still lacks the source entrance or conclusion required by the recipient
+    route.
+  jobs:
+    row8c-transfer: Determine the exact row8c geometry hypotheses supplied by a hypothetical full marked normalization
+      and which remain independent.
+    w16-transfer: Test whether the normalization can lawfully admit a W16 chart while preserving the literal target
+      ring and source polynomiality.
+    covering-transfer: Track the historical covering row labels through the normalization and show that no residual
+      source class is discarded.
+    inverse-transport: Derive all four inverse-composition transport formulas for a proposed sequence of legal source
+      changes.
+    minimality-entrance: Prove existence of a minimal representative for the actual well-founded invariant, not
+      an arbitrary coordinate-width minimum.
+    normalform-exclusion: Formulate the weakest theorem excluding a terminal marked normal form and check whether
+      it is genuinely easier than the original source problem.
+    transfer-no-go: Seek a legal normalized source control showing that the proposed normal form alone is insufficient
+      for any advertised terminal conclusion.

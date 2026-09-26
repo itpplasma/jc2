@@ -1,0 +1,56 @@
+{
+  "job_id": "COVERING_GLOBAL/r4-residue/missing-prime-split",
+  "consumer": "COVERING_R4_RESIDUAL",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "base_was_HEAD_at_task_start": true,
+  "frozen_at": "2026-09-25",
+  "state": "conditional-structural-narrowing",
+  "result_path": "research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/result.md",
+  "inputs": [
+    {
+      "path": "docs/normalization-boundary-budget.md",
+      "sha256": "c6d4358394230a4d23f9919827508f2a47bb49ba2f956743865994fd8a965b74",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "docs/cubic-ramification-and-residue-cover-bound.md",
+      "sha256": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
+      "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md",
+      "sha256": "29c53adfeafee6ed253e8f3d10f163dc61ebc8eed0847f0cf351b8faae03633c",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md",
+      "sha256": "3936c9b09e027e4f87798e8c421236aa321f070bd5714e6d17a124e7f798a584",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md",
+      "sha256": "1175eebc0ba6ff4f571e469cfb6123ac6561772b054ddb03fef660812e8ac0ff",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md",
+      "sha256": "cf6e68652ae148e62b6b8fb239a673a4226269f2a1079da2b2bf535c5824ef56",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r6-deep/sp3/review-independent-luna-low/review.md",
+      "sha256": "f4d9205f124e7661c1bacde2657376ced38b3ee1fa3c295cfaea807082cf1f08",
+      "source_ref": "worktree"
+    }
+  ],
+  "review_status": "No fresh independent review of this capsule synthesis; cited input reviews retain their stated scopes.",
+  "result_sha256": "6174d8dab5830b966f8f98a502832273a2cf91d35191655f3115db1e925e7f86",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/candidate.patch",
+  "candidate_patch_format": "git diff --no-index --binary /dev/null result.md; one-file result artifact",
+  "candidate_patch_sha256": "aa8a0eb2994e87d1241faae9d862cc6c42ef6366ca0d53bab295118aeb586a0f"
+}

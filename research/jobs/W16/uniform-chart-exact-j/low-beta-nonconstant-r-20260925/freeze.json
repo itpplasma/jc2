@@ -1,0 +1,69 @@
+{
+  "task": "W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925",
+  "claim": "For q=1,n=3,beta=s+lambda*s^2 (lambda!=0), no nonzero exact source-J pair in I=S∩T has t-degree profile (2,3) with nonconstant common leading factor r.",
+  "base": {
+    "branch": "main",
+    "commit": "0265b273f8eb239c1f08e6df1e0d32f402ffe4f2",
+    "task_start_head": "0265b273f8eb239c1f08e6df1e0d32f402ffe4f2",
+    "task_base_verified_at_start": true
+  },
+  "authoring_context": {
+    "head_at_freeze": "c1feaf2b07555dfc8c2b5c1da993b1c67edcf508",
+    "main_at_freeze": "c1feaf2b07555dfc8c2b5c1da993b1c67edcf508",
+    "base_is_ancestor_of_head": true,
+    "note": "Shared main advanced after task receipt; all mathematical inputs below are hashed from the requested base. Current proof graph and queue hashes are context only and were not used after the base advance."
+  },
+  "inputs_from_base_sha256": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/queue/w16.yaml": "1a618b350f1382450baed4ee67a32ce47cef33f280140fc7796d41b29dbd1ae5",
+    "docs/proof-graph.yaml": "91bb72329024029fa03671d76c65c8d59cd9cae878b8a24b32bdc07ac54c69c0",
+    "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "research/jobs/W16/chart-coverage/general-n/freeze.json": "e10effdca8782cfaf129084f43d4bc1ec7343638414949d4a83f15cb9dd7fd4e",
+    "research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md": "d18e8502faae4fb9769abdce683eb82c18a923b4b58bb87e08cc5e0ca260ceb1",
+    "research/jobs/W16/chart-coverage/general-n/review-independent-luna/review-freeze.json": "583be731e273a3c71b500753dd2eef1cb0bef91058942fa0fda1411da99585fa",
+    "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/result.md": "2002948d2bcd998300f81b52b6cd98bcfa5f0bdc2d7746be66b753f42fef6f9f",
+    "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/freeze.json": "6486ba64d2b94b824ee59a9b6fa1ab84761a8c97ed0bf6b17dcb5e005353c247",
+    "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/correction-freeze-20260925.json": "a0e63b142a76387d64f2ba81a05238f44fa3ec43d32ec7ed31424365e97d932b",
+    "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/review-independent-luna-low-20260925/review.md": "79b73aab6495451242a029065d8f40820d911ac91d808cac13166f77817f6896",
+    "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/review-independent-luna-low-20260925/notation-addendum.md": "602e71f82934ae20542ccad43d3a9a73efb26fd596692c7b9ad533b2f00e054e",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/freeze.json": "ad2e028ab08633fdcd7ecc2172b1de0c8d9ce119843b45981469ba4c68013513",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/freeze.json": "26e0e2537de46a408483c85cfb49e01d15388263c02b2273a29c75a23ec5f369",
+    "research/jobs/W16/strict-delayed/delay-bound/result.md": "2df76ca910baf2919a53ce34ad75fa02ba56067e8f2c401c878b80e391666094",
+    "research/jobs/W16/strict-delayed/delay-bound/freeze.json": "eddfb37b746beb3a91b5b82b625a4f38de9edfec040722b5cfc3db7493137a97",
+    "research/jobs/W16/strict-delayed/delay-bound/review-independent-luna/review.md": "6d03d48267d02edab1ac5241087afbd64fd55254d9309f6e77a5fdc0fa129b3e",
+    "research/jobs/W16/strict-delayed/delay-bound/review-independent-luna/provenance.json": "985e5f0145141db015eebe98aaa881cccc406c0f436bbe9d2a305ae51587db6e"
+  },
+  "live_context_only_not_relied_on": {
+    "docs/queue/w16.yaml": "fe8d2695eb24388ad00e25a5ba7506966f428a7b041fe8ef455180f95f8a9610",
+    "docs/proof-graph.yaml": "10b601a2402a3cb60e641a06e36834154799356e52e3d481adb60e0194f19811"
+  },
+  "candidate": {
+    "result_path": "research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/result.md",
+    "result_sha256": "3a3ee97e806f0593b97e8b410655c1934e0b12ef0d57e2acbbec2fbeefc7c5bb",
+    "patch_path": "research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/candidate.patch",
+    "patch_method": "git diff --no-index --binary /dev/null <result.md>",
+    "patch_sha256": "c80eb3a47960e23aec355ff42eda4477106710856592673512b2b45ab7af23ab"
+  },
+  "method": "Exact rational-function integrations of all source-Jacobian rows plus arbitrary-multiplicity local orders at roots of r; no finite search or degree cutoff.",
+  "review_status": "coefficient candidate retained as historical scratch; the exact (2,3) profile is subsumed by the literature adapter",
+  "promotion": "none; no further review or promotion of the coefficient candidate for profile closure",
+  "constant_r_display_correction": {
+    "path": "research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/constant-r-row-correction.patch",
+    "sha256": "2cee2649321f4211ca78a1cb391f0c16cc31524bb3f0f726d8263ca266d84c5f",
+    "note_path": "research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/constant-r-row-correction-note.md",
+    "note_sha256": "3770e8fb4bd20a250246ee4bfe6da6c9b5cfd880884123e1c3acb4239d2526ad",
+    "target": "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/result.md",
+    "target_source_sha256_from_base": "2002948d2bcd998300f81b52b6cd98bcfa5f0bdc2d7746be66b753f42fef6f9f"
+  },
+  "literature_adapter": {
+    "path": "research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/literature-adapter-moskowicz-theorem-2-7.md",
+    "sha256": "98d5b0ec8c8d2cdad74b18abecc10afe8bd747c1050226f7fc8bebce8369baf0",
+    "source": "Moskowicz, arXiv:1810.08202v2, Theorem 2.7",
+    "consequence": "Any characteristic-zero Keller pair with exact t-degree profile (2,3) is an automorphism, since A=gcd(2,deg_s(a)) lies in {1,2} subset {1,4} union primes."
+  }
+}

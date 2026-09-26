@@ -1,0 +1,27 @@
+{
+  "coefficient_field": "Q",
+  "quotient_checks": [
+    {
+      "g": 1,
+      "quotient_identity": "PASS",
+      "sign_mutation": "REJECTED"
+    },
+    {
+      "g": 2,
+      "quotient_identity": "PASS",
+      "sign_mutation": "REJECTED"
+    },
+    {
+      "g": 3,
+      "quotient_identity": "PASS",
+      "sign_mutation": "REJECTED"
+    }
+  ],
+  "residue_derivative_orders": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

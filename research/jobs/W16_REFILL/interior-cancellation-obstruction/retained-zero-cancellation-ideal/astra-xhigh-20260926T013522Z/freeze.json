@@ -1,0 +1,127 @@
+{
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review required",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "worker": "3.4",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "input_files": [
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md",
+      "sha256": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md",
+      "sha256": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/result.md",
+      "sha256": "deb8e45113cf30944376bb6ba41c7932e7ed2a463224fc0421ced6a9c9936cb9",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/review.md",
+      "sha256": "21004557661e6ffc47fcd15b0d8e27347203976399a446a570beaa930a6ee7a9",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md",
+      "sha256": "1049853fb4941e486af7fda0b81120e060ecdf11f8782b2b25b35cd5661c718a",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md",
+      "sha256": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md",
+      "sha256": "8c3c0aeec1950ccc8657d1e1a79a4faab0e3349fa19d4f57ece6f7420aaf38f8",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/review-independent-luna-low-20260925/review.md",
+      "sha256": "5bc7b92d2c71a5dd3bf75692bb2204fd387baefcfa3dd5e7c230014bada75751",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md",
+      "sha256": "7b1b4d6d7bdd34eea9846674c64c5b3effa6d26fa30ae3453a19f7230a5822d6",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md",
+      "sha256": "53e87f1cfa53865126741c093532df65f55cfdee8ec34f02a0b48e9a10affe6e",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/review.md",
+      "sha256": "d18aad952101367df731147dbd0a93245d5ee228ac2a4b908bcea35b7a6520f5",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/result.md",
+      "sha256": "be9977830bce77c808379002de4e56d9c7366afbcce6ae01a742f3f8193770a6",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "d5fbf531ed10f377201aa4ea53f9534593d1f4047196d308206d5d1b6ba1cffc",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator/children/hostile-valuation-ledger/result.md",
+      "sha256": "e5f1ed3ef00c06268cde7e182c5853dd3f6f17201f9cc39693972127d7d45b05",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md",
+      "sha256": "121aa85747cd97fe5f22b6a3730c988b9252338370b55d4d2b03a7b5219a72ab",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md",
+      "sha256": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+      "matches_base": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/retained-zero-cancellation-ideal/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "4995edf0a00bbf602fe8842b33631cb055d46ccfeef61730f045f6e7632bcad0"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/retained-zero-cancellation-ideal/astra-xhigh-20260926T013522Z/oracle.py",
+      "sha256": "f0e8459278af976bd8d5362693287b9a3857638e0902cbf2989f339c8da738ae"
+    }
+  ],
+  "candidate_patch": {
+    "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/retained-zero-cancellation-ideal/astra-xhigh-20260926T013522Z/candidate.patch",
+    "sha256": "6351e9777f88a4d3ae52ef5b63598717d523a22032067446468adf9b083cdaf3",
+    "scope": "Adds result.md and oracle.py only; no shared-state changes"
+  },
+  "capsule": {
+    "command": "python3 scripts/proof_context.py job W16_REFILL/interior-cancellation-obstruction/retained-zero-cancellation-ideal",
+    "yaml_sha256": "4dd382ed2a2a7c60d40d6729a7660a0e282bfb1d7b4ed1b8f059cf4d49880406"
+  },
+  "oracle": {
+    "command": "timeout 120s python3 oracle.py",
+    "working_directory": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/retained-zero-cancellation-ideal/astra-xhigh-20260926T013522Z",
+    "coefficient_field": "Q(t,z)",
+    "sympy_version": "1.14.0",
+    "exit_code": 0,
+    "tested_e": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "tested_k": [
+      1,
+      2,
+      3
+    ],
+    "stdout_sha256": "b15c340428837caaba1ef5c137290affc2e08effea036390793debc15de08cad",
+    "scope": "Exact local controls, not a global Keller construction or universal computational proof"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "review": "review-independent-codex-20260925/review.md",
+  "reviewed_at": "2026-09-25",
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "result_sha256": "66d9cae2172c08861dacf705c32e044a29a101638874970b408e356a70957be7",
+  "candidate_patch_sha256": "3607d2d1d02578ecc92cf75bb4ba583d115cd8c5bba6af141be12ccacef18835",
+  "freeze_sha256": "verified against packet freeze.json",
+  "method": "Independent direct review of frozen result and candidate patch; checked all recorded input hashes, and checked differing mutable shared-state input hashes at the pinned base commit.",
+  "disposition": "PASS WITH SCOPE"
+}

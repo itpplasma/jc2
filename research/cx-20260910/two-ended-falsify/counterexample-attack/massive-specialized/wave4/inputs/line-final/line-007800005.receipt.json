@@ -1,0 +1,16 @@
+{
+  "mode": "line",
+  "index": 7800005,
+  "status": "PROJECTED_LOCUS_COMPUTED",
+  "exit_code": 0,
+  "seconds": 124.53614485636353,
+  "budget": 1800,
+  "output": "/home/ert/jc2-runs/20260910-continuation/wave3/line-runs/line-007800005.json",
+  "output_sha256": "92f9e56f67b468e4e9dd70d0ae663c7687cd9b067944cbe68b3ec1b871c23e6b",
+  "domain_sha256": "fc39449313d825aa2fb25eb9c98ac649a1f790b794a8c191eb606f76fc4f4967",
+  "projection_replayed": false,
+  "stage": "new_multi_high_projection",
+  "error": null,
+  "runner_sha256": "7c2ffb98c19f32e6eac8035f1eaa44e47d1b7f0bcdc0e8ffa63b596a7fa4a6ee",
+  "worker_sha256": "bf9221aa07ae944afb85967e6e0b2d7d1f403dcaad1210ce592c4ae8efc139d6"
+}

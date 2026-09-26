@@ -1,0 +1,21 @@
+{
+  "task": "W16/uniform-chart-exact-j/general-n-tail-obstruction",
+  "status": "SCOPED INTERFACE NO-GO; UNIFORM TAIL QUESTION OPEN",
+  "task_start_head": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "base_note": "Shared worktree contained unrelated edits and untracked research; this task wrote only result.md and freeze.json in the assigned output subtree.",
+  "result": "result.md",
+  "result_sha256": "016dd2d936f3109938cd15a520977ac8e88da685c7356b67c7ac48e57d8c6869",
+  "result_bytes": 5656,
+  "result_only_worktree_patch_sha256": "4b877635f5d58b7c50cde0c780c45cb352ea4a409ade7dcf9503ac5b5780fb4a",
+  "frozen_inputs": {
+    "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md": "d18e8502faae4fb9769abdce683eb82c18a923b4b58bb87e08cc5e0ca260ceb1",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b",
+    "research/jobs/W16/all-row-algebra/continued-tail-bound-20260925/result.md": "aabb13141976a99650e7d93df02daf4026b674478072dc9e4482fe16b6977e4d",
+    "research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/result.md": "49620ba25973fc70445c1942053c678e69785a1b7f453bc91c4bbd23b770dc58",
+    "research/jobs/W16/all-row-algebra/intersection-syzygies/result.md": "f47b509231b539a09c66d9cd23a292994f94f351a6db8c36bb39ac8b89efeba9",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+  },
+  "claim_scope": "Literal q=1 same-source chart c=s^n*t+beta(s), exact nonzero constant source Jacobian, all source/chart membership rows; reviewed terminal leading form and Moskowicz G>=3 filter apply only after literal source-pair/frame entrance. No q>1 transfer or parent promotion.",
+  "disposition": "Derives the complete coefficient equations and identifies exact n*i and beta-dependent terms in all-row membership. Fixed n=3,beta=s coefficient eliminations do not transfer as-is. No uniform tail obstruction or exact-pair exclusion established."
+}

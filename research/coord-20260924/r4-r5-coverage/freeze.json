@@ -1,0 +1,42 @@
+{
+  "status": "AUTHOR-PROOF / SOURCE-COVERAGE; fresh independent review required",
+  "base_commit": "22ab5f66124dcb48d133a94acf256a33e9284522",
+  "patch_sha256": "b91e398f23abc011000d531303990a4d3074acd28a7af3f2516765cdec25fbe6",
+  "patch_format": "Concatenated git diff --no-index /dev/null FILE in file list order; excludes this freeze and review.patch.",
+  "files": [
+    "research/coord-20260924/r4-r5-coverage/proof.md",
+    "research/coord-20260924/r4-r5-coverage/dependencies.md",
+    "research/coord-20260924/r4-r5-coverage/check.py",
+    "research/coord-20260924/r4-r5-coverage/check-output.json",
+    "research/coord-20260924/r4-r5-coverage/validation.log"
+  ],
+  "sha256": {
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/dependencies.md": "0c0af46bcac96608865c6d105512f4fc976a09a35228c89c4aad202fc6b3d28f",
+    "research/coord-20260924/r4-r5-coverage/check.py": "c686221bb427941109cb5ab2e7232a6b5a8368b509b96b9ac044bb2359b63e13",
+    "research/coord-20260924/r4-r5-coverage/check-output.json": "23ea017a6dd040d4fe14de9e2ac41675b126131e3f5d5dc4763e4520c8379532",
+    "research/coord-20260924/r4-r5-coverage/validation.log": "f6649a4e863f941973d319ab4d656e0524e420cab09225e1df1d16d93089738a"
+  },
+  "dependencies_sha256": {
+    "research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md": "aaf2125c0c8267ffc55cb64e2244a8b95f6cb206803ef0bdef97e4118aba3dac",
+    "research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md": "3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70",
+    "research/autonomous-20260922/two-polar-source-sections/proof.md": "fe535bb6f1f41070a07826738f65cda8a76a47e4cf0c508297fb73c24a30d837",
+    "research/autonomous-20260922/two-polar-source-sections/review-astra/review.md": "01c2c65055768bc8b3a7de6364c6a03c190f0e2e957bcd2e4eedb08315d92350",
+    "docs/cubic-ramification-and-residue-cover-bound.md": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+    "docs/audits/cubic-ramification-luna-20260923.md": "fab03e23aafc0840d3d5a5d1900107b432b8980cc2264dc28f03751ed4b82818",
+    "research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/02-result.md": "cadf1180cff2edf757c600c4ae734f61f03b4faebe81f9c6fa8a80e3687f066b",
+    "research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/review-luna-20260922/review.md": "d99f7011d2f1b7be6202192c9de20289031ca3d2b6dc4c51b435777398190d23",
+    "research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/proof.md": "14e7c4bd0d3a7f244e71eb03786586ff81fe31119c5c58e9ad540e8ca67eaa52",
+    "research/frontier-prompts-20260921/R1-TUBE/review-source-index-663c97d4/review.md": "0418272bd6c603598b177519b265059812ad60e49dba023f7a03cd5d669216a1",
+    "research/connector-20260923/torus-cusp-residue/source-applications.md": "07fbb8d75eac2816b42af7f009e0863caba98fef6aca5b23020c8a7a24aa4f7a",
+    "research/connector-20260923/torus-cusp-residue/review-luna/review.md": "a3e0039df6cf3e0a4287ab156226e6207a4a95366e92dba45c8a38144583d662",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md": "3a728e01923758c4388c21cb2f2780fea219f4d05feff0b605f5ac1157173c62",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md": "682a4c755bc84979519606284b4b710658f530e06bfc1834f8651b4f91ab5fa5",
+    "research/autonomous-20260922/elliptic-one-polar/proof.md": "9e4ce65f44d436baf7d8299f1e28efdaf9628e3b79144e90b2d89a713e2bbfe7",
+    "research/autonomous-20260922/elliptic-one-polar/review-astra/review.md": "5bb92a78ce57ab969db1ab493f1b99b9ca5a9123fd95a7d40ea04fad805e7da9",
+    "research/autonomous-20260923/campaign-r4-f2-highr/proof.md": "fc0182c40f934bf03e576ed0b545891a61e7c98616877762b52e2272a1178564",
+    "research/autonomous-20260923/campaign-r4-f2-highr/review-luna/review.md": "7d4ca13a27137185de627f5411ef10c72e0d8f2f0d41994e0b95f0251bae3c88"
+  },
+  "scope": "Exact mu=11,r=5 complete E(3,2),Eprime(2,1) source: fork (g,k)=(0,4),(1,2); rational five-node cross-ratio degree <=2; elliptic all-integral conditional suffix forces some reducible fibre. Neither branch excluded.",
+  "checker_exit": 0
+}

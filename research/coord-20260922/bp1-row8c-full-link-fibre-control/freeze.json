@@ -1,0 +1,12 @@
+{
+  "base_commit": "9833100cfd91b0b2f50887dc1ccfa1c29bc9bd06",
+  "proof_sha256": "d5a9a0cdf1a32e02333fb95c85d9192bab5c1f2e6ba1b4a67e127ea87e032477",
+  "candidate_patch_sha256": "3ada8711b6cc2f45955f125ea7a4b8efc4dc54d975db18fdb5da4c714c8f8555",
+  "inputs": {
+    "research/coord-20260922/bp1-row8c-joint-prime/m-node-isolation.md": "5062c86c86b98d7fa38d069cd64897e330d8554584b1bebccfa8507d8b4d83f0",
+    "research/coord-20260922/bp1-row8c-joint-prime/review-node-control-luna/review.md": "4d9b0f460ef19b8771c1c146776a88c2272ae83fe6fdad4bef65cf20120d40a4",
+    "research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md": "f540e1c9d860b3f881e3bf353ed67fc0e4a489c848a39c876de6db264e807596",
+    "research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md": "5804e04ee2ce7f57d988dcec2858700aaaa60f867a278bb92d0f1f0185428d09",
+    "research/autonomous-20260923/row8c-two-level-transport-low/proof.md": "9a7c4f5bf5ca8ba282d405a11614533f5fcbf55b9e45af1fbb2a8fa9516867b0"
+  }
+}

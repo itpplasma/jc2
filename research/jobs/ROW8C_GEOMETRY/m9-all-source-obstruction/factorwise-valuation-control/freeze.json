@@ -1,0 +1,9 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control",
+  "base_commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "fb1f6b0c1f686da265aeba5f4db972d0eaa3df1a31b1830c738394a0e773b27f",
+  "result": "continuation-exact-jacobian.md",
+  "result_sha256": "e015cdee4db0f37add50600651f0c599fda3b0c810c39022fdfdb657618f2940",
+  "review_status": "pending"
+}

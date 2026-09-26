@@ -1,0 +1,391 @@
+{
+  "purpose": "Strategy evidence freeze; proof/review scopes remain separate",
+  "round_start_base": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "snapshot_date": "2026-09-24",
+  "canonical_input_policy": "Use recorded base bytes; controller integration may modify current worktree",
+  "author_only_snapshots": [
+    "G14-quartic-profile-admission",
+    "G16-coincident-images"
+  ],
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "ad7a3b853e9ca3c453f4863536115d3533d72ba831b4f9c9bb72267ad92857b7",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "PLAN.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "51e83c9d5d0de3858b4244ae1526b96eb6c46569b680d8aac6395a3ab971f98d",
+      "worktree_matches_recorded_revision": false
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "docs/control-normalization.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "e4fce935d314717cf9c60becd08b7fb67db00fb6663d954a6e333649ae74ffba",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "docs/literature-statements.yaml",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b",
+      "worktree_matches_recorded_revision": false
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "7e70f3a211838809cd6c5ff775a43dc66358e1a89bc7fef6ea950f09da099458",
+      "worktree_matches_recorded_revision": false
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "0e8711e54af09700c32fbaada2d77495e1bf784a9f8b49ca72cb0921e096fa27",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "docs/results-registry.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "dc4f4c3203b7ccab6111b141d2c6799906648565a5d4eea5a425170870801022",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "docs/route-ledger.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "da58f59b3b49e4cc7d22404c077b4ad17090d9fd47125699862d76fec5e59141",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "docs/strategy-review-20260924-coordinator.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "6d0c797452f1338de11ccd95418ac2d56a66733fbc7d408085e78e015ebc7b34",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "docs/target.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "literature/chau-2004.pdf",
+      "revision": "uncommitted snapshot",
+      "sha256": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/coprime-union-trigonal-all-contacts/proof.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "ea32a71dbe97ac47d422750a92525df43ff50ccdb6f897e269dc2faaf0a1195a",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/mixed-common-r/proof.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "37012be8aac1e9a784cc537e80b6a4306224def139c3f4884866d355876e1b56",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/mixed-trigonal-union/proof.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "62e0341459880d99c3d241e8f527e0cda3a4a7f86b92fb925abef89c1f6ffaf8",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/r4-carrier-closure/review-luna-low.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "cf1a84886486b7535c78f19a60a6ef8c27050c98ecab407b3bd92e261d583972",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/proof.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/review-luna-low.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/r7-nodal-quotient-gate/proof.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "d1ada349b903a29f4111b323d74453bdce589ec247346c59b9472db91675bb78",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/r7-nodal-quotient-gate/review-luna-topology/review.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "1da004f9a5a05a3b7b34fb284a607e0a8064d65d33222f5ed407e44574c6db0d",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/proof.md",
+      "revision": "git:061ec7d2c27abf19288bc585be142a29ab13d451",
+      "sha256": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G01-ufc-clean-completion/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "b14770c41b34182cb38ab5632723402be670bcfeac9d2542549c52ce20f06441",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G02-s12-joint-model/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "e917c79454bcb919a2f334e570f1c4cd1300e76ed13f1607c33bd404c9039383",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G03-source-qualified-ff/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "ab3cdb08242aee2bd5b2bbd4149fb4a3edb66d715b83fab308fe64031047f71e",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G04-noncoprime-source-reduction/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "48416e85a5f675e3b3444931c0ac3847c80c12941062c9da7155373c976e8a03",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "cedc9d9c0ed7c7a0e727088293b6b7178728c7699ce5eae1eaba4d21e4b96662",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G05b-two-factor-stabilizer/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "efe4071b02ace46157d1bcd0010629321d958389466d97b7a181f9958ec92b51",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G05c-lul-word/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "fff4566d962227e9fcb2ca74ea3f4a13891dd30b413dd07c83307cd9aef5f8ff",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G06-global-extension/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "bef3ae5bf78512f2691db257dcc8fd6f5b1e6681a2b64ee7a62af211baa666c8",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G07-open-surface-pair/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "d428650c2b93b8c63679ec9921ff48c634a719d05ecc3bdbf125562d62957fc5",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "8182144ea519c0bd7d85257355457299ec91d8c83c2977028643ab8de3dfe923",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G11-r4-global-valuations/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "806880f3d786a95611f3d13702d1dcb992f69ab4029ead8379ca660194b1bfc1",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G12-elliptic-source-lift/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "4906327bd817d35047d9effe6fdbd5341ce547e99d3bece609698cfdfa39151d",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G13-unequal-r-source-reduction/result.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "ab1314d912e0a5aa1d7f286bd0eb03fa98a5b8cd7c1b8c8b62bd6deeb1e547c7",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G13-unequal-r-source-reduction/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "b1a1bc64f538b37361bd80d8fa336b52ac4bf18265c1e4baffcfb076c386e219",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "e9baa03879edc3a745c6584d11d40de7ecd32b98531404917eb7934b11d7f58c",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G15-multiactive-defect/result.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "8c925dd5a42d85963c1da0c7d8fc1fb98a01330edd92e0e769a448fa680bfca1",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/result.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "d2289e91e9262dca5a70a2ced4f29ac3a0a19c8f553ff2f1211a785e88b8b12d",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G17-joint-source-link/result.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "952e8e08d1a98f90d9ec0c7f0ef984d7d0aeae786e24f44eda5d8bf6ff0342ac",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G17-joint-source-link/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "119f0c8c944ae288b617908ef5cd9e8b254c6ac4594cd650b18d3ee81c75aecb",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T01/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "39e4ca6416aa2e30a72db3bd16eceb123a24a433045809d52dae1a263b1760b3",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T02/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "716b7a78638556b79ee4f2023b0787bf34ea93c087dc54308aa26e1d60175d28",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T03/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "cb40458ae52ee212255861df5d790b97178191a4f582fef8f8d5beab11a64e8a",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T04/result.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "62f3090ad12367877af1b2fc7df7538f19081e86432d2d3083f32e371cfe4953",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T04/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "5f70ff52e5acb9864f036a2e340401dcab19ca11b876cf9372f3c72df279104e",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T05/review-luna-low/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "c0b417bc8c4156686b9741888ae2e380045a433765dcf152c39d763aa6154975",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S01-chau-source-applicability/audit.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "9a4fd972c7c76c40e1d17e495735b0f3cf22934ba498f12092b1386124bc7f64",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S01-chau-source-applicability/handoff.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "bab5c1b9d5a104ef3b650f98358e3446925f7408ce1432e4845562d03bc9af35",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S01-chau-source-applicability/source-manifest.json",
+      "revision": "uncommitted snapshot",
+      "sha256": "d2096710f4329447b3560911bf7ce29cebdc702e22553617afd613b1830263fc",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S02-shear-scope/audit.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "70f53fb4db674ce1283c2b7b5a474d5443b52b5fcbe258dda9337402a0cfae46",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S02-shear-scope/handoff.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "d17695f25657bb967743cc7997a0daadad05e401d8e1634f6af6bb0a4156ad6b",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S02-shear-scope/source-manifest.json",
+      "revision": "uncommitted snapshot",
+      "sha256": "fe51d1f5f412c532164b597a3b57b01dcff1551fbb2abfabaf2a86e70e576a0a",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S03-r4-scalable-residual/audit.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "a4c2d44e021e2c3747912949a826bd90379cf983c7e18379e8237a78bda6cf71",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S03-r4-scalable-residual/handoff.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "d6ebe0280568aac6930c6c5a3eda36f941ab89220fae9034c750e4152c6a61ae",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S03-r4-scalable-residual/source-manifest.json",
+      "revision": "uncommitted snapshot",
+      "sha256": "fa11d94a0be1f7d96ee239b0aa57244300e8187c852d13dd7e8eb8cc9d131885",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S04-coefficient-dependencies/audit.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "2326f37d19497934c6472e030ef47ddc36e9d5f199fa8a169f992c7c1433480f",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S04-coefficient-dependencies/handoff.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "dcf341920c613496d957ec6abba6166c22955747269e58e51677c27acee1bd49",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S04-coefficient-dependencies/source-manifest.json",
+      "revision": "uncommitted snapshot",
+      "sha256": "4b7eb388d47a5fc95abab7d484d8bc28d3933657791f557456a8261c269c374e",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/chau-frame-gate-freeze.json",
+      "revision": "uncommitted snapshot",
+      "sha256": "8aa570456616a9c93cf2c5b3241401e2bf6775cccc1a80ffc0a097f60aa35201",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/chau-frame-gate.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "5693b4758d6458d171de6fd32419ed643415fd2606a568154a05debcc43fb1d7",
+      "worktree_matches_recorded_revision": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/review-luna-max/review.md",
+      "revision": "uncommitted snapshot",
+      "sha256": "217dfb4a3002c73534bc97e324384ca97c9ad69a425bb4eaf74acf27386a225f",
+      "worktree_matches_recorded_revision": true
+    }
+  ]
+}

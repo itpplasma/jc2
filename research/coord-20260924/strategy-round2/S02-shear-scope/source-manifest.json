@@ -1,0 +1,153 @@
+{
+  "audit_date": "2026-09-24",
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "head_at_audit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "origin_main_at_audit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "scope": "Marked shear and width programme source-scope audit; no authoritative status change.",
+  "claim_packet": {
+    "files": [
+      {
+        "path": "research/coord-20260924/strategy-round2/S02-shear-scope/audit.md",
+        "sha256": "70f53fb4db674ce1283c2b7b5a474d5443b52b5fcbe258dda9337402a0cfae46"
+      },
+      {
+        "path": "research/coord-20260924/strategy-round2/S02-shear-scope/handoff.md",
+        "sha256": "d17695f25657bb967743cc7997a0daadad05e401d8e1634f6af6bb0a4156ad6b"
+      }
+    ],
+    "candidate_patch": {
+      "path": "research/coord-20260924/strategy-round2/S02-shear-scope/candidate.patch",
+      "sha256": "71f4d5978956694766d5e359327e5a49b89b7c16c5efae175ef39d91c4e1f7ee",
+      "covers": ["audit.md", "handoff.md"],
+      "note": "Canonical additions against /dev/null; this freezes the claim files. This manifest is provenance metadata and is excluded from candidate.patch."
+    },
+    "replay_log": null
+  },
+  "startup_and_scope_sources": [
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "e4fce935d314717cf9c60becd08b7fb67db00fb6663d954a6e333649ae74ffba"
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "sha256": "0e8711e54af09700c32fbaada2d77495e1bf784a9f8b49ca72cb0921e096fa27"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "51e83c9d5d0de3858b4244ae1526b96eb6c46569b680d8aac6395a3ab971f98d"
+    },
+    {
+      "path": "docs/strategy-review-20260924-coordinator.md",
+      "sha256": "6d0c797452f1338de11ccd95418ac2d56a66733fbc7d408085e78e015ebc7b34"
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "dc4f4c3203b7ccab6111b141d2c6799906648565a5d4eea5a425170870801022"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe"
+    }
+  ],
+  "reviewed_mathematical_sources": [
+    {
+      "path": "research/coord-20260924/row8c-shear-width-control/proof.md",
+      "sha256": "ce02e79f8cbcd2ad43083d25ac640d625bf162036217aa4e8dea75780b926812",
+      "role": "Conditional actual-source shear and exact width/capacity formulas."
+    },
+    {
+      "path": "research/coord-20260924/row8c-shear-width-control/review-luna-low.md",
+      "sha256": "962d2756c26f18b706e40e2f870f1e095175d50fc98dc47d9505c7295d4f87bb",
+      "role": "Independent pass with scope for the conditional shear theorem."
+    },
+    {
+      "path": "research/coord-20260924/row8c-width-orbit/orbit-result.md",
+      "sha256": "b0ac132e74db1fd46194defccc5a0b6f56672e8a40b578069af726c76e8d04b5",
+      "role": "Affine stabilizer calculation and full marked-orbit limits."
+    },
+    {
+      "path": "research/coord-20260924/row8c-width-orbit/review-luna-low/review.md",
+      "sha256": "e3566faa199dbb0ad565594a85b71bbf524548ecad7aff58792fd021c2757951",
+      "role": "Independent pass with scope; nonlinear full stabilizer remains open."
+    },
+    {
+      "path": "research/connector-20260924/marked-shear-normal-form/proof.md",
+      "sha256": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+      "role": "High-tail subgroup normal form and source-coordinate scope."
+    },
+    {
+      "path": "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md",
+      "sha256": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+      "role": "Independent pass with scope; not a full stabilizer theorem."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/result.md",
+      "sha256": "12f33f6e156b31c4f3719837c789bc421a12a778bd077742fad47f69c143ee34",
+      "role": "Exact nonlinear ULU word obstruction."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/review-luna-low/review.md",
+      "sha256": "cedc9d9c0ed7c7a0e727088293b6b7178728c7699ce5eae1eaba4d21e4b96662",
+      "role": "Independent pass with scope for G05."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G05b-two-factor-stabilizer/result.md",
+      "sha256": "87b47ac90aa973cd3ebc86cfb8d8e8df1eee8f5ea21e62e091484d6b3b73984b",
+      "role": "Exact nonlinear UL and LU word obstructions."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G05b-two-factor-stabilizer/review-luna-low/review.md",
+      "sha256": "efe4071b02ace46157d1bcd0010629321d958389466d97b7a181f9958ec92b51",
+      "role": "Independent pass with scope for G05b."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G05c-lul-word/result.md",
+      "sha256": "fd47be22f6cbd96785195757877ea6f31bb464a4f7ee4d490d17d0ac07a0997c",
+      "role": "Exact nonlinear LUL word obstruction."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G05c-lul-word/review-luna-low/review.md",
+      "sha256": "fff4566d962227e9fcb2ca74ea3f4a13891dd30b413dd07c83307cd9aef5f8ff",
+      "role": "Independent pass with scope for G05c."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T06/result.md",
+      "sha256": "703ace79353c78a66095138cd4cef1000f53a08b4085be1f776af8e3b732ef01",
+      "role": "Subgroup versus composite-stabilizer scope; affine swap-conjugate control."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md",
+      "sha256": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+      "role": "Signed source-projection and target-polar divisor dictionary."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review.md",
+      "sha256": "8182144ea519c0bd7d85257355457299ec91d8c83c2977028643ab8de3dfe923",
+      "role": "Independent pass with scope for G08."
+    },
+    {
+      "path": "research/coord-20260924/row8c-global-polar/proof.md",
+      "sha256": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+      "role": "Reviewed negative-sector consumer and required width/capacity premises."
+    },
+    {
+      "path": "research/coord-20260924/row8c-global-polar/review-luna-low.md",
+      "sha256": "e8bd0c5e6a0d58ab2074c84e595974d08c5e62bc261722a79218ee4360856223",
+      "role": "Independent pass with scope for the polar consumer."
+    }
+  ],
+  "not_reopened": [
+    "G12 elliptic-source-lift",
+    "G14 quartic-profile-admission",
+    "G16 same-image-primes"
+  ],
+  "verification": {
+    "commands": [
+      "git fetch origin --quiet",
+      "git rev-parse HEAD",
+      "git rev-parse origin/main",
+      "python3 scripts/proof_context.py --frontier --tree"
+    ],
+    "result": "HEAD and origin/main both equal the assigned base; source reviews were reused. No new computation or checker replay was needed."
+  }
+}

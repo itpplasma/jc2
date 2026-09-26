@@ -1,0 +1,9 @@
+{
+  "source_run": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/planes/runs/pilot-8209",
+  "source_bitmap_sha256": "425788d86424c51fa154fd656dae07c206e7db6fb99e23cecdc755760c946394",
+  "source_spec_sha256": "d1eb65066c53e64d2bad163432ef765e52f7950fd0678487c52a8bd7d5d97c69",
+  "limit": 3,
+  "seconds": 30,
+  "lift": "minimum bounded rational height among denominator/numerator<=64, else centered integer",
+  "nonclaim": "rational lifts may miss characteristic-zero algebraic points; complex-line solver runs on exact remaining systems only"
+}

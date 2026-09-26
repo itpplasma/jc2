@@ -1,0 +1,266 @@
+# Machine-readable fetch list for scripts/fetch_literature.py.
+# PDFs land in literature/ (gitignored). Never commit a third-party PDF:
+# docs/external-source-and-copyright-policy.md.
+# "why" states what this project needs from the paper, so a missing PDF has a
+# known cost. Bibliographic data is the verified data of docs/literature.md.
+
+papers:
+- key: ax-1969-injective-endomorphisms
+  cite: Ax, Pacific J. Math. 31(1) (1969), 1-7
+  url: https://msp.org/pjm/1969/31-1/pjm-v31-n1-p01-p.pdf
+  access: free (publisher PDF)
+  why: Exact injective-endomorphism theorem used in the reviewed terminal implication from generic degree one to a polynomial inverse
+  priority: 1
+- key: heitmann-1990
+  doi: 10.1016/0022-4049(90)90005-3
+  cite: Heitmann, J. Pure Appl. Algebra 64 (1990) 35-72
+  url: https://doi.org/10.1016/0022-4049(90)90005-3
+  access: subscription (Elsevier ScienceDirect)
+  why: exact statement and hypotheses of gcd(deg P, deg Q) >= 16 - the bound that forces u+v >= 16 on the RNS survivor
+  priority: 1
+- key: heitmann-1993-corrigendum
+  doi: 10.1016/0022-4049(93)90130-L
+  cite: Heitmann, J. Pure Appl. Algebra 90 (1993) 199-200
+  url: https://doi.org/10.1016/0022-4049(93)90130-L
+  access: subscription (Elsevier ScienceDirect)
+  why: whether the corrigendum weakens or restricts the gcd bound
+  priority: 1
+- key: ggv-2017-shape
+  doi: 10.1016/j.jalgebra.2016.08.039
+  arxiv: "1401.1784"
+  cite: Guccione, Guccione, Valqui, J. Algebra 471 (2017) 13-74
+  url: https://arxiv.org/abs/1401.1784
+  access: free (arXiv)
+  why: elementary proof of Heitmann's bound, "for any counterexample"; shape of possible counterexamples; gcd != 2p
+  priority: 1
+- key: gghv-2022-degree
+  arxiv: "2204.14178"
+  cite: Guccione, Guccione, Horruitiner, Valqui (2022)
+  url: https://arxiv.org/abs/2204.14178
+  access: free (arXiv)
+  why: max(deg P, deg Q) >= 125 or (deg P,deg Q) in {(72,108),(108,72)} - the second numeric constraint on the survivor
+  priority: 1
+- key: lang-1991-newton-polygons
+  doi: 10.1016/0022-4049(91)90128-O
+  cite: Lang, J. Pure Appl. Algebra 72 (1991) 39-51
+  url: https://doi.org/10.1016/0022-4049(91)90128-O
+  access: subscription (Elsevier ScienceDirect)
+  why: Newton polygons of Jacobian pairs; whether it already classifies the survivor's polygon or only its similarity
+  priority: 1
+- key: abhyankar-moh-1973-I
+  doi: 10.1515/crll.1973.260.47
+  cite: Abhyankar, Moh, J. reine angew. Math. 260 (1973) 47-83
+  url: https://doi.org/10.1515/crll.1973.260.47
+  access: subscription (De Gruyter)
+  why: Tschirnhausen/approximate-root degree bounds needed by the approximate-root ansatz
+  priority: 1
+- key: abhyankar-moh-1973-II
+  doi: 10.1515/crll.1973.261.29
+  cite: Abhyankar, Moh, J. reine angew. Math. 261 (1973) 29-54
+  url: https://doi.org/10.1515/crll.1973.261.29
+  access: subscription (De Gruyter)
+  why: same, part II
+  priority: 1
+- key: moh-1975-approximate-roots
+  doi: 10.1515/crll.1975.278-279.301
+  url: https://doi.org/10.1515/crll.1975.278-279.301
+  access: subscription (De Gruyter)
+  cite: Moh, "On approximate roots of a polynomial", J. reine angew. Math. 278/279 (1975) 301-306
+  why: approximate-root theory in the form the ansatz needs (delta_r compatibility). Corrects the repository's earlier citation to Crelle 311/312 (1979/80) 540-550, which does not resolve
+  priority: 1
+- key: moh-1980-approximate-roots-algebra
+  doi: 10.1016/0021-8693(80)90224-0
+  url: https://doi.org/10.1016/0021-8693(80)90224-0
+  access: subscription (Elsevier)
+  cite: Moh, "On the concept of approximate roots for algebra", J. Algebra 65 (1980) 347-360
+  why: the algebraic form of approximate roots, closest to the ansatz's use
+  priority: 1
+- key: moh-1982-two-fundamental-theorems
+  doi: 10.2969/jmsj/03440637
+  url: https://doi.org/10.2969/jmsj/03440637
+  access: free (Project Euclid / JMSJ)
+  cite: Moh, "On two fundamental theorems for the concept of approximate roots", J. Math. Soc. Japan 34 (1982) 637-652
+  why: the two theorems the ansatz's obligation 1 (deg S <= e-g) most likely reduces to
+  priority: 1
+- key: moh-1983-configurations
+  doi: 10.1515/crll.1983.340.140
+  cite: Moh, J. reine angew. Math. 340 (1983) 140-213
+  url: https://doi.org/10.1515/crll.1983.340.140
+  access: subscription (De Gruyter)
+  why: exact form of the classical degree exclusion and the root-configuration method
+  priority: 1
+- key: moskowicz-2018-variation-on-magnus
+  arxiv: "1810.08202v2"
+  cite: Moskowicz, A variation on Magnus' theorem and its generalizations (2018)
+  url: https://arxiv.org/pdf/1810.08202v2
+  access: free (arXiv)
+  why: Theorems 1.1, 2.6 and 2.7 give exact total-degree and partial-degree screens for Keller pairs; Theorem 2.7 already excludes any pair with a component of exact partial degree 2, 3 or 4 in the named coordinates.
+  priority: 1
+- key: appelgate-onishi-1985
+  doi: 10.1016/0022-4049(85)90099-4
+  cite: Appelgate, Onishi, J. Pure Appl. Algebra 37 (1985) 215-227
+  url: https://doi.org/10.1016/0022-4049(85)90099-4
+  access: subscription (Elsevier ScienceDirect)
+  why: gcd restrictions on a counterexample; which (r,s) pairs they already exclude
+  priority: 2
+- key: jelonek-1993-nonproper
+  doi: 10.4064/ap-58-3-259-266
+  cite: Jelonek, Ann. Polon. Math. 58 (1993) 259-266
+  url: https://doi.org/10.4064/ap-58-3-259-266
+  access: free (Annales Polonici Mathematici)
+  why: structure of the non-proper value set; the route the review proposes to promote
+  priority: 1
+- key: chau-1999
+  doi: 10.4064/ap-71-3-287-310
+  cite: Chau, Ann. Polon. Math. 71 (1999) 287-310
+  url: https://doi.org/10.4064/ap-71-3-287-310
+  access: free (Annales Polonici Mathematici)
+  why: non-zero constant Jacobian maps of C^2; nonproper-set structure
+  priority: 2
+- key: chau-2004
+  doi: 10.4064/ap84-3-2
+  cite: Chau, Ann. Polon. Math. 84 (2004) 203-210
+  url: https://doi.org/10.4064/ap84-3-2
+  access: free (Annales Polonici Mathematici)
+  why: the line-component theorem consumed by U2 and by the escaping-branch argument
+  priority: 1
+- key: chau-arxiv-0710
+  arxiv: "0710.5212"
+  cite: Chau, arXiv:0710.5212
+  url: https://arxiv.org/abs/0710.5212
+  access: free (arXiv)
+  why: dicritical degree-ratio preservation, already pinned by the log-chart lane
+  priority: 2
+- key: oka-1983-boundary
+  doi: 10.2996/kmj/1138036806
+  cite: Oka, Kodai Math. J. 6 (1983) 419-433
+  url: https://projecteuclid.org/journals/kodai-mathematical-journal/volume-6/issue-3/On-the-boundary-obstructions-to-the-Jacobian-problem/10.2996/kmj/1138036806.full
+  access: free (Project Euclid)
+  why: boundary obstructions; Cor. 6.2 support constraint, Rem. 6.4 filter, the closing question p. 432
+  priority: 2
+- key: le-weber-1994
+  doi: 10.2996/kmj/1138040028
+  cite: Le, Weber, Kodai Math. J. 17 (1994) 374-381
+  url: https://projecteuclid.org/journals/kodai-mathematical-journal/volume-17/issue-2/A-geometrical-approach-to-the-Jacobian-conjecture-for-n2/10.2996/kmj/1138040028.full
+  access: free (Project Euclid)
+  why: geometric approach with the no-critical-point standing hypothesis
+  priority: 2
+- key: abhyankar-vdput-heinzer-sathaye-1994
+  doi: 10.1007/BF02867118
+  cite: Abhyankar, van der Put, Heinzer, Sathaye, Proc. Indian Acad. Sci. 104 (1994) 515-542
+  url: https://www.ias.ac.in/article/fulltext/pmsc/104/03/0515-0542
+  access: free (Indian Academy of Sciences)
+  why: expansion techniques and the weight-(1,0) control used as a hostile control here
+  priority: 2
+- key: zoladek-2008
+  doi: 10.1016/j.top.2008.04.001
+  cite: Zoladek, Topology 47 (2008) 431-469
+  url: https://doi.org/10.1016/j.top.2008.04.001
+  access: subscription (Elsevier; Topology is discontinued, check the open archive)
+  why: Newton-Puiseux charts applied to the Jacobian problem
+  priority: 2
+- key: bass-connell-wright-1982
+  doi: 10.1090/S0273-0979-1982-15032-7
+  cite: Bass, Connell, Wright, Bull. AMS 7 (1982) 287-330
+  url: https://www.ams.org/journals/bull/1982-07-02/S0273-0979-1982-15032-7/
+  access: free (AMS open archive)
+  why: the standard reductions, for statement hygiene
+  priority: 3
+- key: kaliman-1993
+  doi: 10.1090/S0002-9939-1993-1106179-7
+  cite: Kaliman, Proc. AMS 117 (1993) 45-51
+  url: https://www.ams.org/journals/proc/1993-117-01/S0002-9939-1993-1106179-7/
+  access: free (AMS open archive)
+  why: scoped Jacobian results
+  priority: 3
+- key: mckay-wang-1991
+  doi: 10.2307/2047856
+  cite: McKay, Wang, Proc. AMS 111 (1991) 35
+  url: https://doi.org/10.2307/2047856
+  access: JSTOR; Proc. AMS 111 (1991) no. 1, p. 35 - also in the AMS open archive
+  why: two points at infinity
+  priority: 3
+- key: domrina-orevkov-1998
+  doi: 10.1007/BF02313031
+  cite: Domrina, Orevkov, Math. Notes 64 (1998) 732-744
+  url: https://doi.org/10.4213/mzm1464
+  access: "free (Math-Net.Ru, Russian original: Mat. Zametki 64 (1998) 847-862; English translation is Springer, subscription)"
+  why: "four-sheeted maps; sheet-count constraints. WARNING: the local PDF is defective - it holds only the one-page bibliography, not the article. Re-download the 16-page fulltext from Math-Net.Ru."
+  priority: 3
+- key: friedland-2001
+  doi: 10.4064/ap76-1-10
+  cite: Friedland, Ann. Polon. Math. 76 (2001) 101-112
+  url: https://doi.org/10.4064/ap76-1-10
+  access: free (Annales Polonici Mathematici)
+  why: module/cohomology formulation
+  priority: 3
+- key: bonnet-venereau-2008
+  arxiv: "0808.1821"
+  cite: Bonnet, Venereau, arXiv:0808.1821
+  url: https://arxiv.org/abs/0808.1821
+  access: free (arXiv)
+  why: leading terms of a polynomial automorphism - the falsifier contract cited by U5 note 02
+  priority: 2
+- key: ggv-2016-standard-pairs
+  arxiv: "1605.09430"
+  url: https://arxiv.org/abs/1605.09430
+  access: "free (arXiv)"
+  cite: "Guccione, Guccione, Valqui, The two-dimensional Jacobian Conjecture and the lower side of the Newton polygon, arXiv:1605.09430v2 (2017)"
+  why: "restrictions on H(P) for a standard minimal pair that discard corners and infinite families from Heitmann Theorem 2.25 - directly against our corner target list - and it is about the LOWER SIDE, the region adjacent to our slope analysis. The likeliest collision with the slope-one closure."
+  priority: 1
+- key: makar-limanov-2021-polytope
+  arxiv: "2106.06869"
+  url: https://arxiv.org/abs/2106.06869
+  access: "free (arXiv)"
+  cite: "Makar-Limanov, On the Newton polytope of a Jacobian pair, arXiv:2106.06869 (2021)"
+  why: "the Newton polytope of a minimal counterexample, a sharper geometric-degree estimate, and a new proof of Abhyankar two-characteristic-pair. NOT by GGV - the audit's attribution was wrong."
+  priority: 1
+- key: ramanujam-1971
+  doi: 10.2307/1970735
+  title: A topological characterisation of the affine plane as an algebraic variety
+  priority: 1
+  consumer: research/unblock-round-20260920/torsion/11-ramanujam-equivalence.md
+- key: fujita-1982-noncomplete
+  title: On the topology of non-complete algebraic surfaces (J. Fac. Sci. Univ. Tokyo IA 29, 503-566)
+  url: https://repository.dl.itc.u-tokyo.ac.jp/records/39528
+  priority: 1
+  consumer: research/unblock-round-20260920/torsion/11-ramanujam-equivalence.md
+- key: nori-1983
+  doi: 10.24033/asens.1450
+  url: http://www.numdam.org/article/ASENS_1983_4_16_2_305_0.pdf
+  title: Zariski's conjecture and related problems
+  priority: 1
+- key: lin-2004-braids-permutations
+  arxiv: math/0404528
+  title: Braids and permutations
+  priority: 1
+  consumer: research/unblock-round-20260920/torsion/08-braid-group-covers-lin-b3-theorem-and-evidence.md
+- key: artin-1947-braids
+  doi: 10.2307/1969218
+  title: Theory of braids
+  priority: 2
+- key: artin-1947-braids-permutations
+  doi: 10.2307/1969131
+  title: Braids and permutations
+  priority: 2
+- key: dolgachev-libgober-1981
+  doi: 10.1007/bfb0090888
+  title: On the fundamental group of the complement to a discriminant variety
+  priority: 2
+  consumer: research/unblock-round-20260920/torsion/07-dual-of-graph-family-braid-group-and-keller-covers.md
+- key: nagata-1959-purity
+  doi: 10.1215/ijm/1255455255
+  title: On the purity of branch loci in regular local rings
+  priority: 3
+- key: gurjar-miyanishi-2005-automorphisms-a1-fibrations
+  doi: 10.1307/mmj/1114021083
+  title: Automorphisms of affine surfaces with A1-fibrations (Michigan Math. J. 53, 2005; replaces the 1988 survey, obtained by the owner)
+  priority: 3
+
+- key: dimca-sticlaru-2024-briancon
+  arxiv: "2406.19795v4"
+  cite: "Dimca and Sticlaru, arXiv:2406.19795v4, formula (1.5), Theorem 1.7"
+  url: https://arxiv.org/pdf/2406.19795v4
+  access: free (arXiv)
+  why: Exact Briancon polynomial and scoped all-fibres smoothness, irreducibility and generic Betti-number comparison for the full adjoint-lattice calibration.
+  priority: 2

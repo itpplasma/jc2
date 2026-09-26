@@ -1,0 +1,32 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections",
+  "base_commit": "a9821efa126dfc16b3aedaae61f5784b6879b955",
+  "scope": "Same-source retained-prime plane adjunction and complete RH remainder; no promotion or shared-state edits",
+  "result": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/result.md",
+  "result_sha256": "e190ccd0537f36098a254822e44e0171c28782235c3586eec3528a302867b986",
+  "candidate_patch": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/candidate.patch",
+  "candidate_patch_sha256": "9484f3469cb72e098d3e9345722c39ffeccda95dfcc332fe4698252f97021d28",
+  "patch_digest_definition": "SHA-256 of unified add-file patch for result.md",
+  "input_sha256": {
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md": "fc976f64281ec246d3cc6a81217fa0050a1925820fba2f2e3a04fd0394cfb2a3",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-20260925/review.md": "06d30b0ecff40996961cabf0559cb76d77f0d2b5df3060051fde5a2df517a35b",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-low/review.md": "069e18f207d830a6db456da491410d303e010eeca3a4aa56baabde432f861f17",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-max/review.md": "2e8c82acb424c7da0feda46edea2c90820d99d1f4bbd3f7f7be1e7dc9214b710",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/corrigendum-20260925.md": "d5f25839a0e1bf5400a0ae42c2b2e84860556da9655d48920fa0b1cabc4765e3",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/review-luna-low/review.md": "773455f1ff7fec6b08572c7d8bdcf5be105bfafa97fc33171170f424a8cf2369",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/review-second-independent/review.md": "5f55348ad6a739813fadffa7332165e49b0d69da6a30acffa755d59a38752135",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/result.md": "a52e6858b47d424e62aaeae176b8710b3b4a54dafefebc4928a302f08a8fcc04",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/review-luna-low-20260925/review.md": "1c133e8080d45d793ed5e3490ff94a3a7e6ccfa29fe8ae7726fdb40240fe7c5e",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/result.md": "64e5ae3619e2af6f555e9feed4a7b8213897bfb31b63e978a556bf1b03aa2b0c",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/review-independent-luna-20260925/review.md": "aee48147d33561277e692e605d660fdc47f823eb4348e0f80c5e52382a420c7f"
+  },
+  "status": "narrowed; exact identity supported by frozen source adapter and independently reviewed cusp corrigendum; this packet has no separate review",
+  "disposition": "The genus/residue-degree/proximity identity is necessary but leaves the complete same-factor plane singularity and ramification divisors uncontrolled.",
+  "review_notes": [
+    "Initial continuation review rejects transferring missing-prime rationality to retained primes.",
+    "Source-plane cusp defect 17 and corrected RH/adjunction identity are independently reviewed in the pinned add-only corrigendum.",
+    "r counts only index-three marks actually grouped on the cusp-carrying factor; such grouping is not established."
+  ],
+  "no_tests": true
+}

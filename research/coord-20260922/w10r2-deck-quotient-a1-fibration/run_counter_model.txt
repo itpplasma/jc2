@@ -1,0 +1,37 @@
+PASS p=2 A1 U smooth
+PASS p=2 A2 sigma preserves U
+PASS p=2 A3 sigma^k free on U (k=1..p-1)
+PASS p=2 A4 sigma^*omega = omega (two residue charts)
+PASS p=2 A5 psi(A^2) in U
+PASS p=2 A5b (y-1)Q(y) - x^2 z = -G
+PASS p=2 A5c psi^*omega = dx^dw
+PASS p=2 A6 u = deg Q = p-1 missing lines, chi(U)=p
+PASS p=2 B1 phi closed form = psi^-1 sigma psi (3 exact points)
+PASS p=2 B2 phi^p = id (3 exact points)
+PASS p=2 B3 Jac phi = 1
+PASS p=2 B4 theta tangent to U and theta|(x=0) = -p y^(p-1) d_z != 0
+PASS p=3 A1 U smooth
+PASS p=3 A2 sigma preserves U
+PASS p=3 A3 sigma^k free on U (k=1..p-1)
+PASS p=3 A4 sigma^*omega = omega (two residue charts)
+PASS p=3 A5 psi(A^2) in U
+PASS p=3 A5b (y-1)Q(y) - x^2 z = -G
+PASS p=3 A5c psi^*omega = dx^dw
+PASS p=3 A6 u = deg Q = p-1 missing lines, chi(U)=p
+PASS p=3 B1 phi closed form = psi^-1 sigma psi (3 exact points)
+PASS p=3 B2 phi^p = id (3 exact points)
+PASS p=3 B3 Jac phi = 1
+PASS p=3 B4 theta tangent to U and theta|(x=0) = -p y^(p-1) d_z != 0
+PASS p=5 A1 U smooth
+PASS p=5 A2 sigma preserves U
+PASS p=5 A3 sigma^k free on U (k=1..p-1)
+PASS p=5 A4 sigma^*omega = omega (two residue charts)
+PASS p=5 A5 psi(A^2) in U
+PASS p=5 A5b (y-1)Q(y) - x^2 z = -G
+PASS p=5 A5c psi^*omega = dx^dw
+PASS p=5 A6 u = deg Q = p-1 missing lines, chi(U)=p
+PASS p=5 B1 phi closed form = psi^-1 sigma psi (3 exact points)
+PASS p=5 B2 phi^p = id (3 exact points)
+PASS p=5 B3 Jac phi = 1
+PASS p=5 B4 theta tangent to U and theta|(x=0) = -p y^(p-1) d_z != 0
+ALL PASS

@@ -1,0 +1,19 @@
+{
+  "base_commit": "8c98d2f031d285936dbcc16b82a3e6c203a1c6b1",
+  "patch_sha256": "65041a2fc22c7cdfadf9c75a73e274c30ed8cc032e502ffba42e048658e29f0c",
+  "files": {
+    "research/autonomous-20260923/campaign-g44-ansatz/proof.md": "309cef8f01a1a4ddc1979660356908e58a364d7bc598b4d25d6faa33222dfd3e",
+    "research/autonomous-20260923/campaign-g44-ansatz/check.py": "b5bb07f17d988adc8912a39f3b783ea5884d4be923137ed52b7314343b3108df",
+    "research/autonomous-20260923/campaign-g44-ansatz/check.log": "63ce67e861fbea2a751cd96a2d7a077021455e7340e968e1b09dcc0314f26465"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/row8c-g44-original-frame-low/proof.md": "023699db74877ef11a2464bc1bfa3de591567f0e5e586ee02982aee37fdfb3a5",
+    "research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md": "0754758c0c2030124be629473413dd41c46279c4c014d37b2ac95c36d3895ed1",
+    "research/coord-20260922/cex-shape-search/proof.md": "a2c10a0f0496a04d20cdbd551cff820e9f8319bc0a4f4b5d43e7fbb44363b29e",
+    "research/coord-20260922/cex-shape-search/target.py": "975b0948148b20ee96b9e0cb9f5586e1eaf51d00f389d3f1ef2e6e9a47bb647a",
+    "research/coord-20260922/bn1-chart-d24-cell-list-pole-return/proof.md": "24a04bbab8c1a6784fadb5c2145d7edf481cb15b3b31237f70beacc66cd51f91"
+  },
+  "read_depth": "GGHV17 Theorem 2.20 items 7-8, 13 and section 6 row; existing scoped G44 edge proof/review; d24 cell dossier section 4 for boundary only",
+  "status": "AUTHOR-PROOF; no independent review or authority promotion",
+  "verification": "python3 check.py (output in check.log): PASS over QQ for upper-face support, exact square J=0, and rational mate J=1"
+}

@@ -1,0 +1,14 @@
+{
+  "base_read": "1a5f2e1be86ea01ae17d5fbd68f51a48a1358064",
+  "last_refreshed": "9c4115618a3289517cc6b040c54c2ca66a1690c4",
+  "evidence": "AUTHOR-PROOF; NOT independently reviewed",
+  "remote_publication": "SYNCED TO MAIN by connector session after live-head refresh; see Git history for commit SHA",
+  "files": {
+    "research/connector-20260923/recursive-end-descent/README.md": "1912cf9ce03691abf01d17d39ec9fdd8b1860b393eaad614081b07f54f5dd6fa",
+    "research/connector-20260923/recursive-end-descent/check.log": "b3bef20856f3bba44e0a27cff56149ef79dec4b1e012fcfe100933af0846e42b",
+    "research/connector-20260923/recursive-end-descent/check_descent.py": "d84273ffbd6ff090cf4ec04adc69bdf667431c4b074930069cf48d8cd93b028c",
+    "research/connector-20260923/recursive-end-descent/descent_scope.md": "90967dbed3c0c5087d02b2fcf738cc57e76e2f3a7ddf067c5bd0df2b8d00a848",
+    "research/connector-20260923/recursive-end-descent/proof.md": "595965e92ccd2cd6c8e87a8e87903a5a53e08201fd592dff36f901150015a446",
+    "research/connector-20260923/recursive-end-descent/source_lift.md": "9b8a9938e144d174bdcd61707d0d6408245819760ca0d3d118badb44d5ef66ae"
+  }
+}

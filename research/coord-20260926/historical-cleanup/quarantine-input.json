@@ -1,0 +1,550 @@
+{
+  "candidates": [
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-25.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "8e92ba09c6448bfe94992db7eca8045ccc31ad0235990f61bfff12947cdc7619"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-29.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "cc3bcb150860a0a60a600a93c7c9cbf43c09329f90f2e705cb71ecdb11d17aba"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-53.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "c9f7d5758b1d39e066aeb9cf25015f618e117130399eee07457a63f8a961d7d3"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "d7824292aaeb3a029f3e84e02c3b0fc1c0aeb9b010182b4a9cdb2c6decbaf63e"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "5f29eb431decf3fc1e4738a283cf0c3b56bb6c85a33de4b08696b505f1ab00bf"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "4dda62b54c8d9d1b38ba3f8ca5003cd4bb3dee5c689762705071917f6cca9fc6"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "51e227dbf2f92dbd2e3bfd80542b2a3019e25c0dd8ac7bf91ac0af3ff0850769"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "31f11394096efc959a478fff16d2b410e0980443c1f1f448687f6e0c80fe0e9f"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "fcaf4e6c8f77fda82276cd494894200cd60826eb5d07a62a34220d44727c57f6"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "69d61b7369657e1abbe750c7bd2a2d09ce5796caff9e1938f5579717b86bc0db"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "c68eeb631f0b3e89158f001ed5882608d4b5b3ff39e5e9097595e3dbe392102c"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "22882165c498c958700828f9f0ac7027e853df60973a41514e2ddef2fe3d04f9"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "d797adf47b52acd622b187ac88a750e993592076af7c68d3bb4a0ce362678fdb"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "7ba9417e1396d3bd98afaf8de09372615c2ebbb3c2ec58ddef46527b46a2fdb4"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "c7f7221d72d6c7e04c3b10f04c6cc51a6dfe76bef8ca4d6ded21592d1f8fae93"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "60bd6793208807b94810ced230339b3e09688234c26fed652dc08169ef10d1d4"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "a095d5ec61028b74a6b8d0e68c6d1fb90d9e5a5afe477605770c03bb567cdcc5"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "a9f25cb34f8524688729da424d1e8c5424e7e279eb890dc31e7aa9e8014bf988"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "3794cf4707a808820702e250ef8b161183462b532b07467181a25b49f087c420"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "28a94ac718aaf932da43b39b5902785bb29a5f511fc7cdd235853f9796e0a34b"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "7596a04167d5548fdf65cd829c997e519e91c993c7f5586cf340ab43c9223a7b"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "a425ec512f2be6e6f1ce9f7d65125c1d350780e9e5489df5f619dae18ee2bf3f"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "678bbaf596b46c2c853010cf2a124b86001656f96517131312fce7d5160e1f5f"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "213d0e50a87bfb119da176e62b3f3646c6cd3cb28956e624fb9968de4be6b5b3"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "762b9af77266ca36382d67cd9078a2a04c1f3b86bc116e5f595bb5755f8df94b"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "2f99c8a1d40804787100184e0f24ada84d8bc5721a8c71afd60e6995e6cbb10a"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "b4acbf10e0a5e03b7ce81a49771710494094db614fdfa0f8fad1d88c493faeee"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "7535cc268a65cbb51a6362c2cff23da955ce53aafbee5be24bc3b461d156bc2c"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "3bab05a296c63d1453753a78941d0aa1526ea42171098d82ade4273ebe72b4f5"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "b5cc780ac4622f204e81008150ae01b68bc0ecd8976f8a26b73163df66156821"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "d7f124e0f9f1d01633608ef82fc62ded857033a95ad3886c5f69a9541c909c55"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "490f3789b2cbe648d094de557d1e6ba74ea947040c81aba46682bc2e0a76a7bb"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "7df2fea409daf1917e71b7364bc366cb6f3b63faa3e8445002015fec1e68bfd9"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "be5d9e73b4ac4b79647467cd757ccbcf895a13d5e498bd55b7daf1106734f4d1"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "c16e354ad86aafd17a4950326c469fc8c3f296b90466c4f5819b32ea19b03037"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "d02cc021d42b8bdfaa1b3023c9b2ee9bef12e08231dfbbdcc14a18b837bdcd9a"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "fa59c5f0ee7f3b7d63a714a477fb01de01a59bde333816075a3288af8df911a6"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "6090aa4adbc9ca5e4b0ec15d695e85676967bcdb67ba382e69e253087bd9d0cd"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "4768c01285e4bf46d39c250d7e39857ad1a3fb3d0f35b968f4dbf7bcb8b3db14"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "1cc1f387e42283da2669fdb89aed60c73f4c9dd2d44fd1c1731219d8682a835b"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "b9ba02fad2d405948ee5e9368cbc1f981f18a6dd5aa6c9af14e92c572b839572"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "704c348205a89fc175ff35dd74d06a4d45260437c055c9e940e60d8b14c83196"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "a9adcf6e419ec7fa38f50cbf779dfee592efdad1366687c9d301e7cd54367d40"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "faa559a91331f4022c0774ae88d17f191b9d49ef4be8dd91ffcd5892ed6b902e"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "abb16626eaa0765865e157b0c210036d1f0e521fd92d796d96c3aa5ddcb78d13"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "92f9e56f67b468e4e9dd70d0ae663c7687cd9b067944cbe68b3ec1b871c23e6b"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "98578954bcb51c30fc8eb0a3ac4a7b2ed0c565814cd482f6aa546a18de510f99"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "b7fc4181f65b244f985543fdd65f94f642496df940d0a633ba938f53e3560936"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "0f05dd6cf223daf89a8df48fc43423de10d41508d45f1bfd6edd92ee10c4501f"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "0b062d2b283d188eee47c7a70826715f3598cc9e2a038cc7071d284eee92082f"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "0e850a18809286c888a0c07df40ab34268ee178cb50c36ce4202be7fcdadf38b"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "c3716ca5dd1121197d2dde8b511af3f50a8e67326a4516221d945d0b95b70dc0"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "dce120ec49de945bf849d205b4fa8a979843ba53fd8abf21a863b2ba7ab547b2"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "7d8c0c65e7e1370764ba873fb8d2108d38b0be06c574eca95983204f5247d436"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "01089c8e7590b08838c7bb159824be0b205b54cd1b5e50057f08558cf9339006"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "45021f5f4b3f86c56b20e452452d2c9d757e41301d11377268af9e5eca50caa6"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "738baad31f01e01c256cb84b2e0cc9bc341beb22162386c348eb173e1eb8361d"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "fd921d3cad538d0e4de00629537f8571be1fd32ab15ed5acc05152192878883c"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "59f5c2d75996c5e3671930763068f9668b1c7afda109df60ba76b265d1a8c335"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "88aab1741a4dca44b338d1e833e5560f5c69628ae29c9cf4d8d821086ea4a9e3"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "6c4c2fb28453456f478c1e60997bade3263622a8da5987261e027bb80ea7b4cc"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "a69c476a857e451ed1468357f5aee347a734d5ab2be53b61f3b90eef0b617b7f"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "18845942eb99072b8a6edd739980a2ace41cda4e39e745ba5c9a7991176fd484"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "ca0f2d239811b56a26f4c28e673b0775c38fba4fbd6d02579a9b18fe6f34f745"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "8ba5a88552c29fb20d536ebde01ad72bc22cd824373150f65027e4fc0e66a380"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "0fea11b7ab44103240b206da884b351e9cb2e4b3f981029a7e2daa5e9fbc2ad0"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "2f12002fc359755e300b726d1b99153cbb124b4981b345ba5e9c7ec86d3e21d4"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "44ded2230a40607dc53b1aaafa7eb421d2ba60681dfcf6bbefb4906ac1ba2443"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "d847b5dc5e23f6d47b497af5d2927c55aa8268fd0a71ec9ec28a320b26db367f"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "02650672a727be893bad53f5129d788154956770e8ae3bd3bc0492d8ab1bc9ea"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "57e8571f6f3016fec6f67f396fda98451ed0601da66cb67d44305087ac03e6ed"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "58458a762db81d7c1d61e52dd93ffd812f7b14417786d5c88f91c976ccdb2b80"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "1b30163e2032ca96545e85f3a04a4a62e2f152ef26b5dc7f5b9dd558cabebc37"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "f637f36d15f5e25b6052e2bb53a080fd51f4c8c650d2ba2b5050126e6c2823a4"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "dc45e45c987eb2ca33358de264b1871b0833cea45cfcf8c6a987c00f7d467961"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "834292de6efcb860222161ddae351d867d804dbaf3b27cdce1a781d0c29b83f5"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "1cc1af3895c2659c7009b4938c69a40df58006cc11febfb6b923c95772870b0a"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "c2ea633124ea85cd1cdead468244a8d18462713270ae60363246b70732d567d4"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "a8d36eff640e214f7f53c07f7f5402ee99bc4903ee8bd5c9c3ca6f496bc8942e"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "0b6a908888277c4751b66a07264c306b66aa5637241c23f433cdeabde2bd7058"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "61fbbb540fd44a6639717962bcae9446bc1cffa414be8cdefb18b01f004da64b"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "eccf0d3251ae566316554a3371f425458a2e9ca7d4bfad786843439e125dbdb5"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "8d399256cdc71d8183f4c3203856776a4433777c4b95d859376846be60bf003d"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "25385da52d82fef0d8383d500147bea5ca35fc287eb28094a69de00b8d4539bf"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "e8ac8afd012d90ee1b72d19286b837557df81306a938b441b1681feba1c7ff10"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "165cb94bb2d0d7e59946a8ff16a0bc2e24ff30611f574266ca95c9ad3b54b6c9"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "f981da82cd9e7a487e66b170042f32588334f4faa188a35fc1ec08366809a438"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "ec89eff7ad0dd0add2f5e32262376b6d940ef9ec344547481fbdae822b88cbc9"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "3a40ada2b09865c36e8e89131aa8cf3ecc1c1ef7f689e49153862d5c007682a3"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "5df0854d848d96e73bb2703f6638f04bf235d1912ca18287fef10b6f19048de9"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.projection.json",
+      "class": "QUARANTINE",
+      "kind": "file",
+      "sha256": "619dffaec5924ab956484c3cf8de59b0fbcc388e8fb98de539455505dee69eac"
+    }
+  ]
+}

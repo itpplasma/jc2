@@ -1,0 +1,14 @@
+{
+  "base_commit": "9833100cfd91b0b2f50887dc1ccfa1c29bc9bd06",
+  "proof_sha256": "9def48b8b1cc947eeeaf1a7258fc16e3a5501bccf9bb2ec24a308b6b3cdc3ef0",
+  "candidate_patch_sha256": "df12bc5cb14f4797d7f27188c92c77dc9c2f59b2e6194b4541d858d1b90abb91",
+  "inputs": {
+    "research/coord-20260922/bp1-r7-multiprime-cusp-budget/proof.md": "149d3098064ee59029409c3fb9c41a726eeac9ba7d653a3c3fa5cd2997d12456",
+    "research/coord-20260922/bp1-r7-multiprime-cusp-budget/review-luna-max/review.md": "b3a3bf7979b5cb2f52c00f9d90426e22b19efc5eb9a2f150e404282bd0d66c50",
+    "research/connector-20260923/torus-cusp-residue/proof.md": "bbb35f1a05709166032c7f669350eb8dcb40eb2793aab38032e27448ad233290",
+    "research/connector-20260923/torus-cusp-residue/source-applications.md": "07fbb8d75eac2816b42af7f009e0863caba98fef6aca5b23020c8a7a24aa4f7a",
+    "research/connector-20260923/torus-cusp-residue/review-luna/review.md": "a3e0039df6cf3e0a4287ab156226e6207a4a95366e92dba45c8a38144583d662",
+    "research/unblock-round-20260920/torsion/workers-20260921/ADM-singular-residue/review-luna-20260922/review.md": "d99f7011d2f1b7be6202192c9de20289031ca3d2b6dc4c51b435777398190d23",
+    "literature/borisov-gabber-vasiu-2026-endomorphisms.pdf": "814c3f2572f660a47778663384077d6357e9947f1585c1e16372f6cdbe138425"
+  }
+}

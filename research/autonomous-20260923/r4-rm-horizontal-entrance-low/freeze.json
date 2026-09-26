@@ -1,0 +1,13 @@
+{
+  "base": "4da77022870789282966614411f775bd970e53a6",
+  "patch_sha256": "53faa0a35ac1631ca89a3f974a90738e66dd3e8c6f6191f53ed2b9dbc4a87644",
+  "proof_sha256": "3888f2268de3c1e45bea107fc0e91494a3c020450a29edfe359bcf6e1722dd91",
+  "dependencies": {
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md": "ba29e05c10395a95249ae09e266e95e28464bde231c93be8b5cc9d37e0367aa2",
+    "research/autonomous-20260923/row8c-index-placement-max/proof.md": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88",
+    "research/autonomous-20260923/r4-root-prime-crosslane-low/proof.md": "832708eb7e53b864f8abff13428b18952c250687ecc054225218c4a3731d05a3",
+    "research/autonomous-20260923/r4-root-prime-crosslane-low/review-astra/review.md": "50c53dc2b2c9e1d40f524d6f72cd855d511952cd14e0506a29d1d06a8f8780d6"
+  },
+  "status": "AUTHOR-PROOF; RM input conditional; no exclusion"
+}

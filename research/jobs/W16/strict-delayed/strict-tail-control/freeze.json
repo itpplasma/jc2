@@ -1,0 +1,45 @@
+{
+  "task": "W16/strict-delayed/strict-tail-control",
+  "status": "FIRST-GAP-AND-DISCRIMINATOR",
+  "frozen_date": "2026-09-25",
+  "current_base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+  "source_base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md",
+      "sha256": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md",
+      "sha256": "e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/freeze.json",
+      "sha256": "2ddb07514c75e23f612fb613cf0d64d20fac10adb452f3a563f34f6821c77103"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "revision": "working tree",
+      "sha256": "a17fdd6e0831925a218f25a974edc7506577a2c26c514f32b9fe33ccf728b63d"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "working tree",
+      "sha256": "52f1c4a87b5632d6ad780af5321f7f888223c10362d14cb9870e442aca24c2f8"
+    }
+  ],
+  "result": {
+    "path": "research/jobs/W16/strict-delayed/strict-tail-control/result.md",
+    "sha256": "33f82685b03d9f3707cc9dc679ba0e946c23b1673f803ab5589ffbaf1636e675"
+  },
+  "patch": {
+    "path": "research/jobs/W16/strict-delayed/strict-tail-control/candidate.patch",
+    "sha256": "7c8dcc5a934d5c7d30209328f8bdf5b7c6036ae9df437f2fc0d7dc169c4bbf87",
+    "scope": "result.md addition only; generated against current_base_commit"
+  },
+  "nonclaims": [
+    "No solution or exclusion of the kappa-nonzero profile system is proved.",
+    "The explicit control has zero Jacobian and is not a Keller pair.",
+    "No conclusion for other strict profiles, chart admission, q_chart>1, W16, or JC2."
+  ]
+}

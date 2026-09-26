@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "checked_slopes": 17280,
+  "range": {
+    "n": [
+      1,
+      6
+    ],
+    "e": [
+      1,
+      8
+    ],
+    "k": "0..e-1",
+    "a": [
+      -5,
+      5
+    ],
+    "b": [
+      -5,
+      5
+    ],
+    "primitive": true
+  },
+  "rejected_mutations": 2,
+  "controls": [
+    {
+      "name": "positive_residue_one_gate",
+      "n": 1,
+      "e": 2,
+      "k": 19,
+      "a": -1,
+      "b": -3,
+      "order": 1,
+      "cycle_lengths": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "negative_deep_twist",
+      "n": 1,
+      "e": 19,
+      "k": 19,
+      "a": -1,
+      "b": -3,
+      "order": 19,
+      "cycle_lengths": [
+        19
+      ]
+    },
+    {
+      "name": "higher_residue_inertia_three",
+      "n": 2,
+      "e": 3,
+      "k": 0,
+      "a": -1,
+      "b": 0,
+      "order": 2,
+      "cycle_lengths": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "fixed_meridians_still_move_longitudinally",
+      "n": 2,
+      "e": 1,
+      "k": 0,
+      "a": -1,
+      "b": 0,
+      "order": 2,
+      "cycle_lengths": [
+        2
+      ]
+    },
+    {
+      "name": "outer_slope_allows_residue_two",
+      "n": 2,
+      "e": 3,
+      "k": 1,
+      "a": 2,
+      "b": 1,
+      "order": 1,
+      "cycle_lengths": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "root_separation": [
+    {
+      "root_order": 2,
+      "first_difference": 3,
+      "root_count": 1
+    },
+    {
+      "root_order": 3,
+      "first_difference": 0,
+      "root_count": 2
+    },
+    {
+      "root_order": 4,
+      "first_difference": 2,
+      "root_count": 2
+    },
+    {
+      "root_order": 6,
+      "first_difference": 0,
+      "root_count": 2
+    },
+    {
+      "root_order": 12,
+      "first_difference": 0,
+      "root_count": 4
+    }
+  ],
+  "nonclaims": "No actual Keller source, cap, support, or global centrality is constructed."
+}

@@ -1,0 +1,35 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925",
+  "base_commit": "c4ad863afae3fafd483e8d34ec5c6bfae6e714dc",
+  "scope": "Continue the m=7 actual-prime Wronskian/T_iB bound attempt from the live capsule. Freeze only the exact reviewed evidence inputs listed below; unrelated working-tree files are excluded.",
+  "authoring_lineage": "root/m7_source_coupling_lead",
+  "review_status": "authoring",
+  "new_inputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/freeze.json": "d31e8488d76fdb790fe25bd604f2d6c35ca99e025ce1c9311d7c51fe6c3c5f2a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/review.md": "973592e70b40edebd5e72e0272eb5293842439b1a841714e0312511a2fb2d164",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md": "64c60ba82be05a1f84fd7dbe2f2de3e44d8e49a1b235ac7871553beec76b9a1a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md": "e1a9a1ee1765e28012e49d1db5e7ef0279ee73e13c8a84d7bdb02c7f0d6f2a99",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md": "1f6d5d721cb1275d72b8aaf5ebcae026383c60aa5d1083a916f45fb17ba725e9",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-total-residual/result.md": "3e207a4bddecfd70ef0db0477a2f0eedd1c23b17a07dcd55edf39503f6751ad4",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-packet.md": "edc45ca9a4c84125b66ed4ae4e7f9ede67c1ecd54840f63e09b85e45990847b1"
+  },
+  "outputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md": "3020b0f7a1da512c8d8ba3c0b60d40ba56cd42096dd2be1f2c60a5a6c90659dd",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/candidate.patch": "bc45d7e6d638bbdd37ba33c0d15ed0a5afe2ee967e83718c5fa85ea89193856d",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/dualizing/result.md": "5deb709084aa61823b5d8fdf79477f6bf35aba40686e2e7969934d1721accb91",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/polar/result.md": "d73a66d41b40c858dcd55039eeb73c7519d7e3043daefe2337080b9ef1d26dba",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/adversarial/result.md": "9938a8238cb24d7094163dcb6f5da0ac569d419c073efe2c3ccfbf597528d3bc"
+  },
+  "disposition": "NARROWED; no actual Keller source or source-uniform residual bound",
+  "review_status": "author synthesis with three independent theorem-sized route tests; no independent review of this synthesis",
+  "controls": [
+    "Keep every actual B, retained/missing status, signed a_B, residue degree, conductor/bad-locus, exceptional, and infinity term explicit.",
+    "Do not use the excluded distinct-missing-prime finite crossing profile.",
+    "The actual-incidence audit is a formal finite-cover control and is not a Keller source.",
+    "Child tasks receive only these frozen evidence inputs and their own prompt; do not consume sibling claims."
+  ]
+}

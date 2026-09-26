@@ -1,0 +1,46 @@
+{
+  "task_id": "W16/all-row-algebra/filtered-obstruction",
+  "packet_path": "research/jobs/W16/all-row-algebra/filtered-obstruction-20260925",
+  "base": {
+    "branch": "main",
+    "commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d"
+  },
+  "disposition": "author-proof scoped no-go; no graph, PLAN, queue, or status promotion",
+  "review": "author only; no independent review claimed",
+  "input_snapshot": {
+    "named_inputs_clean_at_snapshot": true,
+    "source_worktree_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sha256": {
+      "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+      "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+      "docs/queue/w16.yaml": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+      "docs/proof-graph.yaml": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7",
+      "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+      "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "scripts/proof_context.py": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+      "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+      "research/jobs/W16/chart-coverage/general-n/freeze.json": "e10effdca8782cfaf129084f43d4bc1ec7343638414949d4a83f15cb9dd7fd4e",
+      "research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md": "d18e8502faae4fb9769abdce683eb82c18a923b4b58bb87e08cc5e0ca260ceb1",
+      "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+      "research/coord-20260924/queue/w16/two-chart-algebra-pilot/freeze.json": "ad2e028ab08633fdcd7ecc2172b1de0c8d9ce119843b45981469ba4c68013513",
+      "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196",
+      "research/jobs/W16/all-row-algebra/intersection-syzygies/result.md": "f47b509231b539a09c66d9cd23a292994f94f351a6db8c36bb39ac8b89efeba9",
+      "research/jobs/W16/all-row-algebra/intersection-syzygies/freeze.json": "1a4ae3695013fec1106027b743ee4864a50ea999e8fbf34b521d5bae335628ce",
+      "research/jobs/W16/all-row-algebra/intersection-syzygies/review-independent-luna/review.md": "aa35763af6fffff76db5130de4f55897ddbe2b5cde890a147dd302441689d761",
+      "research/jobs/W16/all-row-algebra/intersection-syzygies/presentation.sing": "08273d07ed7bf17b88d3eaa85be8b7590f108fceefe55fdffeac835c6dfec102",
+      "research/jobs/W16/all-row-algebra/intersection-syzygies/control.sing": "e86a47ecff4cb88cfb4bd40c73e9de1d886318320be1cdfcbd532326a93adadb",
+      "research/jobs/W16/all-row-algebra/resultant-integrality/result.md": "0c07b446424322a03da254dbcf0bad8bd2dbdc9fb36aea9e8239b5622090a193",
+      "research/jobs/W16/all-row-algebra/resultant-integrality/freeze.json": "1b6879704a4025adc6ac3ea74e378eae804f19462a3ba58af33155af9ac87ec4",
+      "research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna-slot2/review.md": "d1cb38ec8aaa625741e1d3d287f07b67ccf6b8ce1266b2470457d5356ddff698",
+      "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+      "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/freeze.json": "8878049a5439625300d1b45c9acce0ccd2099849eb71cea97913f540e68fc63d",
+      "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c"
+    }
+  },
+  "candidate": {
+    "result_sha256": "49620ba25973fc70445c1942053c678e69785a1b7f453bc91c4bbd23b770dc58",
+    "candidate_patch_sha256": "a0e535e9c52e786058195f2dafdbcfe6e02d4b5bb3584db41c7c71179bceb5bf",
+    "patch_scope": "new result.md only; diff from /dev/null"
+  },
+  "calculation": "Exact differentiation and chart substitution are given in result.md; no finite computation is used as a theorem."
+}

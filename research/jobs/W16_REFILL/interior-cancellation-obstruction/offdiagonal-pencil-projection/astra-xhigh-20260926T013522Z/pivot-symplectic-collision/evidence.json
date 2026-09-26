@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "scope": "Exact controls and identities, not a polynomial A2 Keller source or independent review.",
+  "field": "Q; rational-function identities and polynomial division in variable order x,y",
+  "localization": "Control inverts y; curve inverts u; no endpoint omitted from residue checks.",
+  "checks": {
+    "rational_source_J_is_one": {
+      "pass": true,
+      "residual": "0"
+    },
+    "source_primitive_dx": {
+      "pass": true,
+      "residual": "0"
+    },
+    "source_primitive_dy": {
+      "pass": true,
+      "residual": "0"
+    },
+    "involution_order_two_x": {
+      "pass": true,
+      "residual": "0"
+    },
+    "involution_order_two_y": {
+      "pass": true,
+      "residual": "0"
+    },
+    "involution_preserves_P": {
+      "pass": true,
+      "residual": "0"
+    },
+    "involution_preserves_Q": {
+      "pass": true,
+      "residual": "0"
+    },
+    "full_primitive": {
+      "pass": true,
+      "residual": "0"
+    },
+    "full_incidence_form": {
+      "pass": true,
+      "residual": "0"
+    },
+    "radial_origin_incidence": {
+      "pass": true,
+      "residual": "0"
+    },
+    "equal_P_factorization": {
+      "pass": true,
+      "residual": "0"
+    },
+    "diagonal_branch": {
+      "pass": true,
+      "residual": "0"
+    },
+    "offdiagonal_branch": {
+      "pass": true,
+      "residual": "0"
+    },
+    "curve_primitive": {
+      "pass": true,
+      "residual": "0"
+    },
+    "curve_anti_invariance": {
+      "pass": true,
+      "residual": "0"
+    },
+    "curve_ring": {
+      "pass": true,
+      "residual": "0"
+    },
+    "unit_inverse": {
+      "pass": true,
+      "residual": "0"
+    },
+    "separation_norm": {
+      "pass": true,
+      "residual": "0"
+    },
+    "fibre_plus_two": {
+      "pass": true,
+      "residual": "0"
+    },
+    "fibre_minus_two": {
+      "pass": true,
+      "residual": "0"
+    },
+    "critical_divisor": {
+      "pass": true,
+      "residual": "0"
+    },
+    "curve_residue_at_zero": {
+      "pass": true,
+      "residual": "0"
+    },
+    "curve_residue_at_infinity": {
+      "pass": true,
+      "residual": "0"
+    },
+    "polynomial_control_J": {
+      "pass": true,
+      "residual": "0"
+    },
+    "polynomial_control_immersion_at_zero": {
+      "pass": true,
+      "residual": "0"
+    },
+    "polynomial_control_collision": {
+      "pass": true,
+      "residual": "0"
+    },
+    "restricted_polynomial_primitive": {
+      "pass": true,
+      "residual": "0"
+    },
+    "deformed_source_normal_constraint": {
+      "pass": true,
+      "residual": "0"
+    },
+    "completion_unit": {
+      "pass": true,
+      "residual": "0"
+    },
+    "jet_1_global_divisibility": {
+      "pass": true,
+      "residual": "0"
+    },
+    "jet_1_retains_curve": {
+      "pass": true,
+      "residual": "0"
+    },
+    "jet_1_fails_on_omitted_line": {
+      "pass": true,
+      "residual": "0"
+    },
+    "jet_2_global_divisibility": {
+      "pass": true,
+      "residual": "0"
+    },
+    "jet_2_retains_curve": {
+      "pass": true,
+      "residual": "0"
+    },
+    "jet_2_fails_on_omitted_line": {
+      "pass": true,
+      "residual": "0"
+    },
+    "jet_4_global_divisibility": {
+      "pass": true,
+      "residual": "0"
+    },
+    "jet_4_retains_curve": {
+      "pass": true,
+      "residual": "0"
+    },
+    "jet_4_fails_on_omitted_line": {
+      "pass": true,
+      "residual": "0"
+    },
+    "mutation_preserves_J": {
+      "pass": true,
+      "residual": "0"
+    },
+    "mutation_rejects_source_exactness": {
+      "pass": true,
+      "detail": "Nonzero residue -2; derivatives of Laurent functions have residue zero."
+    }
+  }
+}

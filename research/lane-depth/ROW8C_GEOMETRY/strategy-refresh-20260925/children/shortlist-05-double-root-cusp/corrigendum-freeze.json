@@ -1,0 +1,36 @@
+{
+  "task": "shortlist-05-double-root-cusp-corrigendum",
+  "base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "scope": "Add-only repair of source-plane cusp/genus calculation; conditional same-factor block",
+  "inputs": [
+    {
+      "key": "independent_review",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/review-luna-low/review.md",
+      "ref": "working-tree at base commit",
+      "sha256": "773455f1ff7fec6b08572c7d8bdcf5be105bfafa97fc33171170f424a8cf2369"
+    },
+    {
+      "key": "actual_source_charts_and_incidence",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+      "ref": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+      "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71"
+    }
+  ],
+  "preserved_original_frozen_files": {
+    "result.md": "e8debc2fda3438087604f9fdad1d00a3a37ab6e4b6ac81f91345c15b6d4747ce",
+    "candidate.patch": "b857e4bd03f2c00cfbb25163bb43da170576145f8adc85f6c152d6a0fbb0b837",
+    "freeze.json": "58b3e745efdf52ce5fede01698d4b7108e31b393dcc87c62f21e104c7bde404c"
+  },
+  "corrigendum": {
+    "path": "corrigendum-20260925.md",
+    "sha256": "d5f25839a0e1bf5400a0ae42c2b2e84860556da9655d48920fa0b1cabc4765e3",
+    "patch_path": "corrigendum.patch",
+    "patch_sha256": "ea998b04d79c0d0510e86d0795977ffb191658983d3bc23e5efbc958098b6f39"
+  },
+  "equation_checks": [
+    "Substitution into x=D0/t^2 and y=t^3/D0 gives the listed Laurent expansions; U=y/x and V=1/x give the projective infinity expansion.",
+    "The characteristic-exponent formula gives delta 17 in both w0 cases; the multiplicity sequence sums m(m-1)/2 to 17.",
+    "Combining 2r+R=2g-2+2delta with g=(d-1)(d-2)/2-Delta gives (C1)."
+  ],
+  "status": "corrigendum only; no promotion or independent review claimed"
+}

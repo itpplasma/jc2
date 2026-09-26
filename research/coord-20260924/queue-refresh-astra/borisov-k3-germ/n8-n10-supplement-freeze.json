@@ -1,0 +1,66 @@
+{
+  "packet": "Borisov k=3 marked multiplicity-four germ: N=8-10 residual-cover supplement",
+  "status": "NARROWED; AUTHOR-PROOF; conditional source entrance; independent review pending",
+  "base_commit": "3e89702f16759a9f54ebf6515aa87fe062489340",
+  "observed_checkout_head_at_freeze": "7acdc74349e5ce11f61cc45c3167f28901036bd0",
+  "claim": "Under the conditional complete-diagram entrance and the pinned local hypotheses, N=8,9,10 are impossible; with the prior N=7 result, N=11 is the only value in 7..11 not excluded by these local arguments. No N=11 control or global Keller realization is proved.",
+  "source_entrance": {
+    "status": "CONDITIONAL; not promoted",
+    "result": "research/coord-20260924/queue-refresh-astra/borisov-k3/result.md",
+    "result_sha256": "11dcacabf50a6da372fb5afb4e272af30a3ad2a7deb24032579d4ec719f9ba81",
+    "candidate_patch_sha256": "561d0601ecd46f6afdf961608f56b1e3394e7e81a51163f59cd1ade008b5b065",
+    "review": "research/coord-20260924/queue-refresh-astra/borisov-k3/review-luna-max/review.md",
+    "review_sha256": "864a7172a0d2650107511b9dddc918607f1ad744b80d14cce8b80c8fd02dc3b5",
+    "freeze_sha256": "197b59af53e0a92744554c16f11767199b8fee6231567d99559f4efe4f561ed6"
+  },
+  "prior_germ_packet": {
+    "result": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/result.md",
+    "result_sha256": "109774e0ef71461bdc9fb6f1eef3ce04207d427355fe6442874b56fb069f038e",
+    "candidate_patch_sha256": "82dc721fd0a8d3ce818fd9da3047110870a3d843d728882d672a49c1e7c993e7",
+    "freeze_sha256": "67aa2d0d9c533c963b42706a0673c2c031b33a26ed89c5e1a646f187a0541d85",
+    "branch_list_certificate": {
+      "script": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/series-certificate.py",
+      "script_sha256": "03180d20d6650d776d082dbf90b85f1b3a65a82cfde0853adeb9499e19a17d89",
+      "output": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/series-certificate.txt",
+      "output_sha256": "39f25001ed7a898f45768b728bf63fe9e42c6d6087a6b615aa4d6456699be5bc"
+    }
+  },
+  "reviewed_cyclic_chart_input": {
+    "proof": "research/a1-20260923/cyclic-chart-local-surplus/proof.md",
+    "proof_sha256": "383781ecb9ef1bcbb0fa6c4bda8346675d2860d36309441a125dff5dd7a5e6bb",
+    "review": "research/a1-20260923/cyclic-chart-local-surplus/review-astra/review.md",
+    "review_sha256": "e388c0dfd0436f044c67c88793aef6faf58b5ffc3e28e555d10876a45db68d93"
+  },
+  "outputs": {
+    "supplement": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement.md",
+    "supplement_sha256": "a19b5ff33d87cc252eada9bd2a5a880a55fe167199b9ad5e78b2f1017cc4adb1",
+    "partition_table_script": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-table.py",
+    "partition_table_script_sha256": "479d2e7bdd93f12f90f4c7535c2c500211d4c1cdcbe02c2759db98b2b7ffbea3",
+    "partition_table": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-table.txt",
+    "partition_table_sha256": "237799ea1e61a7a08ad8c87d4eb4e0563e1fc82ed8229ab6545703e16ec77c07",
+    "aggregate_check_script": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-certificate.py",
+    "aggregate_check_script_sha256": "39aac75785e00c12bb771b73bfd878f33929dfd2a5dec47cb2c7b7d79715c73f",
+    "aggregate_check_output": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/cover-degree-certificate.txt",
+    "aggregate_check_output_sha256": "6c4990110a1aca53f50379a3dd7bf5e6dba29da87c3421d7f98fc3fa7055c749",
+    "supplement_patch": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/n8-n10-supplement.patch",
+    "supplement_patch_sha256": "1409fbaadc27dd41a40ab38fd0c7c34852d76efafe3699e3b7f3abc5d8ab9293"
+  },
+  "enumeration_scope": {
+    "branch_milnor_values": [16, 18, 20, 22, 24, 28, 30],
+    "off_aligned_orbit_patterns": 7,
+    "aligned_multiplicity_partitions": 30,
+    "minimum_off_aligned_D_group_degree": 12,
+    "minimum_aligned_D_group_degree": 13,
+    "minimum_full_residual_degree_off_aligned": 16,
+    "table_is_the_hand_checkable_finite_certificate": true,
+    "aggregate_two_recurrence_script_is_only_a_consistency_check": true
+  },
+  "sharpness_before": "After the prior N=7 exclusion and complete (9,6), multiplicity-four, multi-pair branch list, all seven branch types remained open for N=8,9,10,11.",
+  "sharpness_after": "Conditional on the pinned source entrance and local hypotheses, N=8,9,10 are excluded; N=11 remains undecided.",
+  "information_removed": "Only the marked local N=8,9,10 rows. All other sheets, primes, and total Euler-defect summands are preserved.",
+  "equivalence_wall": "No. This neither constructs nor excludes the N=11 local finite germ and does not imply a global Keller realization.",
+  "next_terminal_test": "For each of the seven permitted branch types, decide the N=11 local finite-germ problem with quotient 1/4(1,1), the sole index-seven prime, residue degree one, degree 44, all residual unramified sheets, and mu(H)=53.",
+  "fresh_independent_review_required": true,
+  "controller_owns_promotion": true,
+  "commit_or_push": false
+}

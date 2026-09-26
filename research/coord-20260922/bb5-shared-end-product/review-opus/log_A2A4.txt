@@ -1,0 +1,4 @@
+A2A4 affine mutual x-resultant degree 10 squarefree True
+roots done 16
+A2A4 x0 (3.4699947362890105-6.0461524774950535j) strands 8 comp [1, 0, 1, 1, 1, 1, 0, 0] discpts 16 r 0.00759 rels 73 maxlen 146
+EXIT 0

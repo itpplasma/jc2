@@ -1,0 +1,10 @@
+{
+  "base": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "worker": 2,
+  "scope": "Exact textual repair already supplied in independent review; mathematical statements unchanged",
+  "reviewed_result_sha256": "e8bb3bbe692ae17c700d2ce6b936e92ef4b04a50b5c711efa387bbb2fac665fc",
+  "repaired_result_sha256": "097520f025df466e3b3d0a262268422395857a19ad133b08aa1d25452d10305b",
+  "review_sha256": "92bf4b0a53b35c6ecb4bc6628b755c747efec3db6c9a3f1abe0566a2aa68def6",
+  "repair_patch_sha256": "cb56c879cf36822b03284f130d310fadcfbdc61180626ed8c7c674f9837b7fbe",
+  "result_path": "/home/ert/proj/jc2/research/jobs/W16_REFILL/delayed-cohomology-return/row-return-semigroup/astra-xhigh-20260926T013522Z/result.md"
+}

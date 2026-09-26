@@ -1,0 +1,20 @@
+{
+  "job": "UFC/relative-picard/relative-class",
+  "base": "89c38626386f21f571971dd9279c9006487d414e",
+  "source_ref": "working-tree; base is checkout HEAD at task start",
+  "result": "research/jobs/UFC/relative-picard/relative-class/result.md",
+  "result_sha256": "59b04d7352bdf98d7d0a2a196ea7cf6ad1b670e12d909742ea159e263a0dabba",
+  "candidate_patch": "research/jobs/UFC/relative-picard/relative-class/candidate.patch",
+  "candidate_patch_sha256": "15f37c63a314525e9cd7e51ee4b0bfb4f566b2512cc494ffe8c2a3ba72cbfb2d",
+  "input_hashes_worktree": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "165335561f62f03896dc7cb58f3674a92dfccdb574215c57eba5213c58937304",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0",
+    "research/coord-20260924/queue/ufc/strong-dicritical-budget/review-luna-max/review.md": "164f7a299546004a0d1c56c0471f8d584d44cb55ad970ff1c76f22fd58a9d9a3",
+    "research/coord-20260924/queue/ufc/vertical-specialization/result.md": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+    "research/jobs/UFC/relative-picard/normal-function/result.md": "1321639234485699ac498aab0e78820e120643b2512eb6b65e6f3745499929cd"
+  },
+  "review_status": "No new independent review claimed; packet reuses the independently reviewed evidence named above."
+}

@@ -1,0 +1,3 @@
+[gpt-delegate: run ended without a final message (exit 101); 23 events streamed; thread 01a0d66a-d099-7172-8b8e-ae3cceb7cbcc; resume with: codex exec resume 01a0d66a-d099-7172-8b8e-ae3cceb7cbcc "<prompt>" if the run was started with --resumable]
+
+I’ll inspect the project’s proof graph and the registered ROW8C split-chart capsules first, then reconcile the ledgers algebraically and state the exact residual identity or obstruction. I’ll keep the scope to the registered distinct-image carriers and preserve every correction term.

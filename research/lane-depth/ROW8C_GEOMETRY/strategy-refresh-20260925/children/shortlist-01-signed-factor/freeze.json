@@ -1,0 +1,65 @@
+{
+  "task": "ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor",
+  "base_commit": "52d985dbccd3bfedf415b08da0ffc47306dfb8f0",
+  "startup_tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "frozen_worktree": {
+    "tracked_patch_sha256": "a5b00afb93dfdced8de6ef87b5b716684e58f91b8be1be0179dedb62684b1f46",
+    "tracked_patch_paths": [
+      "docs/proof-graph.yaml",
+      "docs/queue/row8c-geometry.yaml"
+    ],
+    "note": "These shared tracked edits appeared after task startup. They are concurrent state and are not part of this result. No tracked file was edited by this task."
+  },
+  "pinned_historical_sources": {
+    "m9_source": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+      "ref": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+      "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71",
+      "validated": true
+    },
+    "m9_source_review": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md",
+      "ref": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+      "sha256": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc",
+      "validated": true
+    },
+    "unbounded_support": {
+      "path": "research/autonomous-20260923/row8c-multichart-support-low/proof.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
+      "validated": true
+    },
+    "unbounded_support_review": {
+      "path": "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d",
+      "validated": true
+    },
+    "repo_atlas": {
+      "path": "docs/repo-atlas.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "0e8711e54af09700c32fbaada2d77495e1bf784a9f8b49ca72cb0921e096fa27"
+    },
+    "results_registry": {
+      "path": "docs/results-registry.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "e5db9704bb45105c8cfe302949fd9ecff8b55a45db346044ccf4f2c6caeb6d6e"
+    }
+  },
+  "current_source_hashes": {
+    "mathematical_contract": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "sources_json": "e50eaf7b1023fbc6983a50b044195b33c4b26a64481a4e9092293954115801a7",
+    "theorem_shortlist": "2150ef5a216000b0d82027ccc07379163473be08a4ed47a475f5cc10ef79495a",
+    "evidence_index": "80ea263689f416407710d96c7b478ee1fbb1718d0ed9d73aa03251d4952b7d9a",
+    "source_intersection_result": "ae42573acc610f467e7117c3a65eb21babbd74c779fd8b96ae7d18073c43bc42",
+    "common_ring_result": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b",
+    "common_ring_independent_review": "6900d8e01c63dca4089cd3ad27bb3afd686a82d6ab033bcb9bb55a0510ca6cd8",
+    "root_support_result": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458"
+  },
+  "source_index_validation": "All 33 entries in sources.json checked: 32 historical Git blobs match; the one explicitly marked working-tree addition matches its current file SHA-256.",
+  "outputs": {
+    "result.md": "2b3578521083513c8c635e0a6ab2c4e58502b77f552f0029a5f4631cd115607f",
+    "verify_control.py": "4ae1470fd8753a97eca97832a2f740cf9c9e0d5b9e57c2e4b609f781394a1753"
+  },
+  "status": "AUTHOR-PROOF plus exact QQ polynomial computation/control; independent review pending; no promotion"
+}

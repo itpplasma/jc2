@@ -1,0 +1,163 @@
+{
+  "package": "ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity",
+  "requested_base_branch": "main",
+  "requested_base_commit": "69dce916f1e872fe61059446686550cb1ce9d60f",
+  "requested_base_tree": "92b6cd1e199de02f42576cd97eec97835af3c01a",
+  "branch_at_capture": "main",
+  "head_at_task_start": "69dce916f1e872fe61059446686550cb1ce9d60f",
+  "head_at_manifest_creation": "99b75cc7fe0b3c1fa65f90432b37968971fa4a5c",
+  "continuation": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md",
+  "continuation_sha256": "e3d9fc49ecea68669c06f6a3a19e000ebc0ef3c381cb3a050ffc94f7538489fe",
+  "dependency_hashes": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/result.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "7f5abb82833145cdd05c662726f5191bd4f57ac94bad90f926e31ae4525f8ee1",
+      "sha256_frozen_worktree_input": "7f5abb82833145cdd05c662726f5191bd4f57ac94bad90f926e31ae4525f8ee1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/result.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "cf1ea67b79a7bb01cd689f1c8db0412ffd0b12901a3658ba7441fa3b252a2cde",
+      "sha256_frozen_worktree_input": "cf1ea67b79a7bb01cd689f1c8db0412ffd0b12901a3658ba7441fa3b252a2cde"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-pins.json",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "f05ee9444c35b3a0768d8b9614cde0f270107d573317690c70c8b657733c4ed2",
+      "sha256_frozen_worktree_input": "f05ee9444c35b3a0768d8b9614cde0f270107d573317690c70c8b657733c4ed2"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/result.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "3a4c9c866c67fc5eb8da237986f68ac5d890ed5eda9b74e90c865c2530183a3e",
+      "sha256_frozen_worktree_input": "3a4c9c866c67fc5eb8da237986f68ac5d890ed5eda9b74e90c865c2530183a3e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/continuation-20260925.md",
+      "state_at_requested_base": "uncommitted-at-base",
+      "sha256_at_base": null,
+      "sha256_frozen_worktree_input": "e3227d99d6f91746aa1924290a9d84b5afb1c7aa8f5b6d4a180d26e92744c1d3"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/refresh-freeze-20260925.json",
+      "state_at_requested_base": "uncommitted-at-base",
+      "sha256_at_base": null,
+      "sha256_frozen_worktree_input": "bb9dd520ce90fbd6953a519eb3f4edad7e7eb1bb994b2f94dc8c1d2dc2cb7771"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/review-luna-low/review-20260925.md",
+      "state_at_requested_base": "uncommitted-at-base",
+      "sha256_at_base": null,
+      "sha256_frozen_worktree_input": "db23cf02ecfc2f674a1db4ba6e309221ffdaa03bf8eac8c0f35c6263df0f617f"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/result.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "4cffc20a759f97a71b98feadcb565e7e248121a9e35efb3ae7b50ace2da7ab56",
+      "sha256_frozen_worktree_input": "4cffc20a759f97a71b98feadcb565e7e248121a9e35efb3ae7b50ace2da7ab56"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "0a3d2eb495aa13a1e5a9dbdfdb8b51a6ab2cb2335ed21c70d91b7c5853bd68be",
+      "sha256_frozen_worktree_input": "0a3d2eb495aa13a1e5a9dbdfdb8b51a6ab2cb2335ed21c70d91b7c5853bd68be"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/result.md",
+      "state_at_requested_base": "uncommitted-at-base",
+      "sha256_at_base": null,
+      "sha256_frozen_worktree_input": "8888e9892a86fa2f37d073a596c6ee7001b5a3831e6a10e0a66befe1714d51e3"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/review-luna-low/review.md",
+      "state_at_requested_base": "uncommitted-at-base",
+      "sha256_at_base": null,
+      "sha256_frozen_worktree_input": "387d33506bfbcc691f730c027973aca04ab66ef798fca91491e05bbc7605884e"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+      "sha256_frozen_worktree_input": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+      "sha256_frozen_worktree_input": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c",
+      "sha256_frozen_worktree_input": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568",
+      "sha256_frozen_worktree_input": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/result.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "f5bd15e9db2c03416515c34f598f983bb56717352c109a2ffdbff1d36c676e00",
+      "sha256_frozen_worktree_input": "f5bd15e9db2c03416515c34f598f983bb56717352c109a2ffdbff1d36c676e00"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/review-luna-low/review.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "268bd91c0f02d0540e3cb1913cb3c97af18f3501e247750b31796adccd10321c",
+      "sha256_frozen_worktree_input": "268bd91c0f02d0540e3cb1913cb3c97af18f3501e247750b31796adccd10321c"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "sha256_frozen_worktree_input": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "sha256_frozen_worktree_input": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-actual-prime-admission/result.md",
+      "state_at_requested_base": "uncommitted-at-base",
+      "sha256_at_base": null,
+      "sha256_frozen_worktree_input": "055fda7045ceb8ecdc3d8f77074bb24c4924c6c2b6f4603c8374e8b979973e53"
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-actual-prime-admission/review-luna/review.md",
+      "state_at_requested_base": "uncommitted-at-base",
+      "sha256_at_base": null,
+      "sha256_frozen_worktree_input": "6a91172c3d8391fac549e395adb3608bf716ce59191b230fc1e836f1cd6df7c6"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "04476f6a19f42f80eae41f8f42fbab7f58c8f297b0fa93c54eebe14f2968d0f4",
+      "sha256_frozen_worktree_input": "04476f6a19f42f80eae41f8f42fbab7f58c8f297b0fa93c54eebe14f2968d0f4"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md",
+      "state_at_requested_base": "tracked-clean-at-base",
+      "sha256_at_base": "4b0cdd28d2654095f3791f6aee6cfabb3944e1c7a927cbb46a7c255af546d94f",
+      "sha256_frozen_worktree_input": "4b0cdd28d2654095f3791f6aee6cfabb3944e1c7a927cbb46a7c255af546d94f"
+    }
+  ],
+  "prior_source_capacity_review": null,
+  "review_note": "Fresh independent Luna review completed with PASS-WITH-SCOPE for the continuation hash recorded above.",
+  "independent_review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md",
+    "sha256": "3af536cde1598ba4b8653173d468bbba9df0046401925e1c089c04397ec6eccc",
+    "reviewer": "/root/review_source_capacity_fresh",
+    "verdict": "INDEPENDENT-PASS-WITH-SCOPE",
+    "reviewed_continuation_sha256": "e3d9fc49ecea68669c06f6a3a19e000ebc0ef3c381cb3a050ffc94f7538489fe"
+  },
+  "candidate_patch_sha256": "b6caa1737e6c2cda201b0d37899ce589b43c75ebcbe4ef187fb87f8cc84a9b0f",
+  "candidate_patch_command": "git diff --no-index --binary -- /dev/null research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md",
+  "candidate_patch_scope": "New continuation file only; all source inputs are frozen separately by path and SHA-256."
+}

@@ -1,0 +1,6 @@
+{
+  "command": "timeout 120 python3 research/autonomous-20260923/sol-r4-r4-triad/check.py",
+  "exit_code": 0,
+  "stdout": "PASS: braid, full transitivity, 5+4+2 poles, 9+2 central split, genus zero\n",
+  "stderr": ""
+}

@@ -1,0 +1,20 @@
+{
+  "base_commit": "6c78d41fec19846178566350a911677c1221e6e6",
+  "head_at_freeze": "c0bfd8eb2f81deae05d5d5dbc7de6fe3028aacc0",
+  "status": "author evidence; fresh independent Luna review required",
+  "scope": "Exact necessary Euler-field membership/equilibrium classification, audited quartic exclusion, surviving sextic field; no polynomial eigenpair realization or JC2 claim",
+  "inputs": {
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/result.md": "619454e92f1aeeba8f6e44128c7d3f6ab066b32810afe11eae528938b847508f",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/quartic-refill/result.md": "bc996596043862b8258c56081bb45eefb441ac805882f9fd4b6edfc925c0eaab",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/sextic-profile/result.md": "5b6f7ea1ae98d4e051c94f0a013a8c148c90cedb089a7eaccee4706e25feb330",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/verify.py": "e84a0763b44c4ae57d633cd5042fdd0afd143cd16add629bedd7aeeb753f8c82"
+  },
+  "outputs": {
+    "research/coord-20260926/replenishment/euler-jumpstart.md": "e517b6b1b404aee89f8b21f2fc9c583a83396f27258da89cf33f8cc068c89431",
+    "research/coord-20260926/replenishment/euler-jumpstart-check.py": "657595c9a5298ed2e85c48193923ca39a1e0f964cee464f2fb512b28e5011f5f",
+    "research/coord-20260926/replenishment/euler-jumpstart-check.json": "c4f54c7d429c07efff3f75a3848c7cdab839dcde99ad6a02e57298e8b826f7dc"
+  },
+  "scoped_patch": "research/coord-20260926/replenishment/euler-jumpstart.patch",
+  "scoped_patch_sha256": "e824ca2f47f201eed71e4dceb248dd04fab2d85623b3bdf2de481e7ec7f00c83",
+  "checks": 50
+}

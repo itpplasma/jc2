@@ -1,0 +1,12 @@
+{
+  "base": "bd4c254e5d3f308c486f79cba26493db8985df54",
+  "status": "OPEN checkpoint; auxiliary AUTHOR-PROOF",
+  "patch_sha256": "0af6ace68a13e6c5980a1a6570f1f984eba6252f60247c42dbbd9f837cc24033",
+  "checkpoint_sha256": "10db7886d69069f701f21e10d916aee956938e4b5b4eb9b9dd9dae363009a5ca",
+  "dependencies": {
+    "research/autonomous-20260922/log-module-special-fibre-max/proof.md": "bde5aab39764a1b4aefa18c12da7f3212a070c3ebaf5ac6048b87735ab2d2f8e",
+    "research/autonomous-20260922/log-module-special-fibre-max/review-astra/review.md": "5d234ddb2cdd39f134443203948b0eb0026bcc00ec13d9fc62d86f0ff50a6c64",
+    "research/autonomous-20260922/cas-rational-slice-full-space-low/proof.md": "ba57c639349948f3d640ca97039c29adacdbf9ee0bd5d9765482e53bfd78610e",
+    "research/autonomous-20260922/cas-rational-slice-full-space-low/review-astra/review.md": "cbe23b69bb3610ca9fb4f9b7b686a7b9e881ebc4f1f5d516069afb2949733120"
+  }
+}

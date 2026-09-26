@@ -1,0 +1,106 @@
+target: 7 leads x 7 workers
+leverage_prior:
+  W16_INTEGRALITY: 5
+  W16_SCOPE_ASSEMBLY: 4
+  UFC_SIGN: 2
+  UFC_CONSUMPTION: 1
+  SOURCE_AUTOMORPHISM: 1
+  COVERING_SOURCE_COVERAGE: 2
+  COVERING_R4_RESIDUAL: 4
+  COVERING_R6_RESIDUAL: 2
+  COVERING_R7_RESIDUAL: 2
+  COVERING_CASE_ASSEMBLY: 2
+  COVERING_ROW8C_GATE: 1
+  ROW8C_GEOM_CONSUMPTION: 2
+  NORMALIZER_DIVISOR_BRIDGE: 2
+  ROW8C_CONNECTOR: 1
+  ROW8C_TOPO_SCOPE: 1
+  B0_NEW_GLOBAL_INPUT: 1
+  RNS_SCOPE_ASSEMBLY: 1
+  G14_GLOBAL_INPUT: 1
+  G14_SCOPE_ASSEMBLY: 1
+  NEWTON_SOURCE_MARKS: 1
+  NEWTON_LINK: 1
+  OPEN_SURFACE: 1
+  VALUATIVE_DYNAMICS: 1
+  POISSON_CANDIDATE_ADMISSION: 0
+  POISSON_DECODE_VERIFY: 0
+  KALIMAN_NODROP: 0
+ready_by_consumer:
+  B0_NEW_GLOBAL_INPUT: 35
+  COVERING_CASE_ASSEMBLY: 13
+  COVERING_R4_RESIDUAL: 11
+  COVERING_R6_RESIDUAL: 5
+  COVERING_R7_RESIDUAL: 5
+  COVERING_ROW8C_GATE: 7
+  COVERING_SOURCE_COVERAGE: 1
+  G14_GLOBAL_INPUT: 42
+  NEWTON_LINK: 7
+  NEWTON_SOURCE_MARKS: 35
+  NORMALIZER_DIVISOR_BRIDGE: 11
+  OPEN_SURFACE: 49
+  POISSON_CANDIDATE_ADMISSION: 41
+  RNS_SCOPE_ASSEMBLY: 7
+  ROW8C_CONNECTOR: 28
+  ROW8C_GEOM_CONSUMPTION: 15
+  ROW8C_TOPO_SCOPE: 21
+  SOURCE_AUTOMORPHISM: 42
+  UFC_CONSUMPTION: 7
+  UFC_SIGN: 24
+  VALUATIVE_DYNAMICS: 49
+  W16_INTEGRALITY: 49
+  W16_SCOPE_ASSEMBLY: 26
+dispatch_summary:
+  leaders:
+  - lead: luna-lead-1
+    consumer: W16_INTEGRALITY
+    running: 0
+    proposed: 7
+    anchor_package: delta-one-survivor-lifts
+    bundle_value: 41.3
+  - lead: luna-lead-2
+    consumer: COVERING_R4_RESIDUAL
+    running: 0
+    proposed: 7
+    anchor_package: r4-residue
+    bundle_value: 29.2
+  - lead: luna-lead-3
+    consumer: W16_SCOPE_ASSEMBLY
+    running: 0
+    proposed: 7
+    anchor_package: interior-cancellation-obstruction
+    bundle_value: 28.0
+  - lead: luna-lead-4
+    consumer: W16_INTEGRALITY
+    running: 0
+    proposed: 7
+    anchor_package: delayed-cohomology-return
+    bundle_value: 20.0
+  - lead: luna-lead-5
+    consumer: W16_SCOPE_ASSEMBLY
+    running: 0
+    proposed: 7
+    anchor_package: boundary-prime-count
+    bundle_value: 16.0
+  - lead: luna-lead-6
+    consumer: ROW8C_GEOM_CONSUMPTION
+    running: 0
+    proposed: 7
+    anchor_package: m9-all-source-obstruction
+    bundle_value: 15.4
+  - lead: luna-lead-7
+    consumer: W16_INTEGRALITY
+    running: 0
+    proposed: 7
+    anchor_package: d1-obstruction-operator
+    bundle_value: 14.0
+  allocation_by_consumer:
+    W16_INTEGRALITY: 21
+    COVERING_R4_RESIDUAL: 7
+    W16_SCOPE_ASSEMBLY: 14
+    ROW8C_GEOM_CONSUMPTION: 7
+  unfilled_workers: 0
+runtime_observed: false
+automatic_replenishment: false
+agents_launched: 0
+

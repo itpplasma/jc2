@@ -1,0 +1,31 @@
+# Independent Luna Low review: coprime unions through arbitrary finite branch contacts
+
+VERDICT: PASS-WITH-SCOPE for the stated one-active-component reduction under the exact R_k and C126 contracts. The proof does not exclude the surviving component and does not prove JC2.
+
+## Frozen input and reproducibility
+
+Reviewed candidate at base `64d9bb08ad73d5e51ca739b196fe63312561f139`, candidate patch SHA-256 `2a319fe91c109ba7f9dabc81abbb5a5b787b64308312ece3807152619458235c`. The 15 file/dependency hashes listed in `freeze.json` all match the checkout. The author files were not edited.
+
+I checked the full proof against the frozen R_k proof/review, C126, C168--C172, C186--C187, and the prior smooth-contact proof/review. My scope is the geometric extension to arbitrary finite singular branch contacts, marked action/retention transport, and the one-active argument. I do not independently re-review those pinned dependencies beyond checking their stated interfaces, nor the downstream remaining-component consumer.
+
+## Reconstruction of the decisive geometry
+
+The translation family has the needed fixed infinity data: each component translation extends in `P(1,r,s)` by the displayed weighted-coordinate map, fixes infinity pointwise, and each distinct weighted end has a disjoint neighborhood containing only its component. The R_k hypotheses provide smooth transverse component germs there. Thus infinity incidence is controlled along the whole small segment, even when its finite part crosses bad strata. This avoids the finite-good-only inference refuted by C186/C187.
+
+At every finite intrinsic or mutual point, choose a small ball with transverse boundary. On the boundary collar all labelled branch links are smooth and mutually disjoint for the small translation segment. Their union has one ambient collar isotopy. For each analytic branch separately, literal translation near its (moving) singular point preserves its entire germ. On the smooth annulus, a horizontal field tangent to that branch can be chosen; on the outer collar it is the common field. These prescriptions satisfy the same linear tangency constraint where they overlap, so partition of unity preserves tangency and yields an individual branch-pair flow agreeing with the common collar. No isotopy of the full union inside the ball is needed or claimed. In particular, an irreducible cusp stays one analytic branch and retains its full knot group; branches meeting at an intrinsic singularity may be treated separately while sharing their component translation and boundary collar.
+
+On the resolved compact exterior, translated component pieces are smooth and disjoint. Compactness rules out a new finite collision outside the selected balls, and the separated fixed weighted ends rule out an escaping collision. Horizontal fields extending the prescribed collar fields and tangent to infinity give one compatible labelled exterior identification. This supplies the exact collar/deletion and global connector data required by C170.
+
+At each original contact, C168/C169 provide the full product of individual analytic branch knot groups as a *quotient for the source action*, from the C126 disjoint branch-normal supports. The proof retains these possibly nonabelian factors. Deletion after perturbation is surjective, its boundary diagram commutes by the common collar, and C169's own peripheral plus other-factor invariance carries the actual retained sets. C170 therefore glues the local transported actions to the unchanged exterior action with image exactly the original image. No product decomposition of the original global complement is used.
+
+For each global component, an exterior meridian has the same image before and after transport, so the image of its normal closure is the same subgroup `A_i` of `H`. The transverse R_k product gives `[A_i,A_j]=1` and `H=A_1...A_k`. Since every pair of components has positive intersection length `rs`, choose a branch meridian from each at an original meeting. They normally generate the corresponding `A_i,A_j`; C126 gives disjoint supports. If both groups were nontrivial, the first meridian's fixed set is invariant under `A_j`, contains the support of the second meridian, and hence contains the support of every `A_j` conjugate. Those conjugates generate `A_j`, so the first meridian fixes the full moved set of `A_j`. That moved set is H-invariant and, by transitivity, all sheets. Thus the first meridian is trivial, contradicting nontriviality of `A_i`. Exactly one factor is nontrivial; filling the others yields the stated factorization through the original surviving component complement.
+
+## Independent finite/permutation check
+
+I independently enumerated generated permutation subgroups in a separate script using rightmost-first composition. For `s=3,5`, the two dihedral cusp generators give nonabelian groups of orders 6 and 10, respectively. The smooth transposition is disjoint and commutes with every cusp-group element; adjoining it gives groups of orders 12 and 20. This is an independent check of the nonabelian branch-factor witness and separation, beyond verifying the author script/hash. The author’s exact polynomial checks also report square-free translated intersection polynomials of degrees 6 and 10 and avoid the cusp points; I rely on those only as finite scope witnesses, not as universal evidence.
+
+## Scope and reopening conditions
+
+No concrete defect remains under the frozen contracts. This is an actual-source reduction only when the complete divisor has the reviewed R_k structure and the full C126 finite-normalization, boundary, no-isolated-omission and branch-support hypotheses at every relevant original contact. It neither makes the original complement a product nor abelianizes local branch data. Same-kappa, mixed/noncoprime types, and failure of the stated source interface remain outside scope. The surviving active-component sector remains open.
+
+Reopen if translations do not preserve the labelled weighted infinity neighborhoods, if the branchwise fields cannot be made to agree with the single full-link collar, if a deletion/peripheral diagram fails to commute, if C126 does not apply to the selected branches, or if the transversely perturbed R_k marked product does not identify the original `A_i` subgroups through unchanged meridians.

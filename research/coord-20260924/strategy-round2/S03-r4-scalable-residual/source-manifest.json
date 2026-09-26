@@ -1,0 +1,147 @@
+{
+  "package": "S03-r4-scalable-residual",
+  "audit_base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "origin_main_at_intake": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "checkout": {
+    "branch": "main",
+    "tracked_changes_at_intake": false,
+    "preexisting_untracked_research": "preserved; no unrelated files edited"
+  },
+  "outputs": {
+    "research/coord-20260924/strategy-round2/S03-r4-scalable-residual/audit.md": "a4c2d44e021e2c3747912949a826bd90379cf983c7e18379e8237a78bda6cf71",
+    "research/coord-20260924/strategy-round2/S03-r4-scalable-residual/handoff.md": "d6ebe0280568aac6930c6c5a3eda36f941ab89220fae9034c750e4152c6a61ae"
+  },
+  "inputs": [
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "e4fce935d314717cf9c60becd08b7fb67db00fb6663d954a6e333649ae74ffba",
+      "role": "compact live frontier"
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "sha256": "0e8711e54af09700c32fbaada2d77495e1bf784a9f8b49ca72cb0921e096fa27",
+      "role": "project map; R4 search found no additional scoped entry"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "51e83c9d5d0de3858b4244ae1526b96eb6c46569b680d8aac6395a3ab971f98d",
+      "role": "live plan and exact R4 section"
+    },
+    {
+      "path": "docs/strategy-review-20260924-coordinator.md",
+      "sha256": "6d0c797452f1338de11ccd95418ac2d56a66733fbc7d408085e78e015ebc7b34",
+      "role": "current route choice; strategy prose only"
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "dc4f4c3203b7ccab6111b141d2c6799906648565a5d4eea5a425170870801022",
+      "role": "scoped R4 entries 554, 568, 579-583 and related controls"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "role": "source/carrier transfer contract"
+    },
+    {
+      "path": "research/coord-20260924/r4-carrier-closure/review-luna-low.md",
+      "sha256": "cf1a84886486b7535c78f19a60a6ef8c27050c98ecab407b3bd92e261d583972",
+      "role": "fresh composition audit; exact scope and five proof/review dependency hashes recorded inside"
+    },
+    {
+      "path": "research/coord-20260924/r4-four-double/proof.md",
+      "sha256": "f7dfd1d27ad46f647dba1606209863a847383023574e98dc9f5339b264277692",
+      "role": "decisive author proof",
+      "freeze": {
+        "path": "research/coord-20260924/r4-four-double/freeze.json",
+        "sha256": "4c8dd111ba2a125c6c5a8bc4b2e00b8bc3ac27d919f9b24a58c9c70f6ac16b33",
+        "base": "c06ec320ddceb6a1fda3d56d0889cf1467cd7fab",
+        "patch_sha256": "e302a6b05e75133dec68a3879ff59c52223949bd5a5249282e83058294af405c"
+      }
+    },
+    {
+      "path": "research/coord-20260924/r4-four-double/review-luna-low/review.md",
+      "sha256": "c9f972decab3b76e16f00eb53a86849a47fa8ed72cc05ba0b4db7c8f61ad6c7b",
+      "role": "fresh independent scoped review; PASS-WITH-SCOPE"
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/proof.md",
+      "sha256": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+      "role": "r-independent source geometry and rational/elliptic fork",
+      "freeze": {
+        "path": "research/coord-20260924/r4-r5-coverage/freeze.json",
+        "sha256": "392735e1032c04787a55f13c771cead8316bfbd89b5c9851e1b51d21c74decd9",
+        "base": "22ab5f66124dcb48d133a94acf256a33e9284522",
+        "patch_sha256": "b91e398f23abc011000d531303990a4d3074acd28a7af3f2516765cdec25fbe6"
+      }
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/review-luna-low.md",
+      "sha256": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+      "role": "fresh independent scoped review; source-coverage conclusions only"
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/chau-frame-gate.md",
+      "sha256": "5693b4758d6458d171de6fd32419ed643415fd2606a568154a05debcc43fb1d7",
+      "role": "frozen common-frame source application; used for scope only, application review not duplicated",
+      "freeze": {
+        "path": "research/coord-20260924/strategy-round2/chau-frame-gate-freeze.json",
+        "sha256": "8aa570456616a9c93cf2c5b3241401e2bf6775cccc1a80ffc0a097f60aa35201",
+        "base": "061ec7d2c27abf19288bc585be142a29ab13d451",
+        "patch_sha256": "2a25cc57a35718f189775592c428fac4665b042f058e440a0539b725a8c8cd76"
+      }
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S01-chau-source-applicability/audit.md",
+      "sha256": "9a4fd972c7c76c40e1d17e495735b0f3cf22934ba498f12092b1386124bc7f64",
+      "role": "prior source-applicability check, read without duplicating its primary-source review"
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/source-survivor-matrix.csv",
+      "sha256": "faa3b16a75c913568bf21c80c68763e4376d14752bf769fda3df65298440aa87",
+      "role": "current survivor classes S01/S10 and R4-carrier allocation"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G02-s12-joint-model/result.md",
+      "sha256": "76cf8db44cc177ccc73971c9d4593d9a813bbb898a36bfc744cfe6bd3df0761c",
+      "role": "generic-coordinate adapter control and one-mark-tail falsifier",
+      "freeze": {
+        "path": "research/coord-20260924/strategy-execution/G02-s12-joint-model/freeze.json",
+        "sha256": "fc92b2caac815c3da4987a4ca8501ca27e37333845b7f975fdf7f0f8ac740036",
+        "base": "de4c2a107186eeec260021c83740fa3a409a2290",
+        "patch_sha256": "dea62e72aed7a249826aa46c04485b468e7040e3e6927a736a8528ec4782ca4b"
+      }
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G02-s12-joint-model/review-luna-low/review.md",
+      "sha256": "e917c79454bcb919a2f334e570f1c4cd1300e76ed13f1607c33bd404c9039383",
+      "role": "fresh independent scoped review; local control only"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G11-r4-global-valuations/result.md",
+      "sha256": "d764be751443009ce8d3b7a7c0831e71be6c1ce9351689097117cf6f09852fe9",
+      "role": "generic marked-fibre and contact-ledger control",
+      "freeze": {
+        "path": "research/coord-20260924/strategy-execution/G11-r4-global-valuations/freeze.json",
+        "sha256": "f7294a961d92b87f88bc7423d456a531c014c9c1470f31876533cc9a7f9db411",
+        "base": "de4c2a107186eeec260021c83740fa3a409a2290",
+        "patch_sha256": "1ee99ffd9366be68847c9a56e1ff415019413293d0a5716a0e28d4b2eb00a1f5"
+      }
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G11-r4-global-valuations/review-luna-low/review.md",
+      "sha256": "806880f3d786a95611f3d13702d1dcb992f69ab4029ead8379ca660194b1bfc1",
+      "role": "fresh independent scoped review; selected degree-two stratum only"
+    }
+  ],
+  "not_reaudited": [
+    "The Chau primary PDF/application review was not repeated; the frozen gate and S01 audit were used only for source-domain scope.",
+    "The G12 elliptic-lift lane was not read or reviewed.",
+    "The unchanged R4 passport proofs other than four-double were consumed through the fresh carrier-composition audit; no new status or scope was inferred."
+  ],
+  "verification": {
+    "source_hashes": "sha256 values recomputed from the current checkout",
+    "frozen_inputs": "the four-double, r4-r5, G02 and G11 source-result hashes match their listed freezes",
+    "checkers_replayed": false,
+    "reason": "no new computation or passport enumeration was needed for this evidence audit"
+  }
+}

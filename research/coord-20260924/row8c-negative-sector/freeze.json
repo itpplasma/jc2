@@ -1,0 +1,13 @@
+{
+  "base": "64d9bb08ad73d5e51ca739b196fe63312561f139",
+  "patch_sha256": "98dadf4e750e8254529e68bcff83627f07cc4fe3a306388626f14839c0763064",
+  "files": {
+    "research/coord-20260924/row8c-negative-sector/proof.md": "c85c5074c2d2ef2861abe117acb87727c0b64261557045269907e27085b3d95f",
+    "research/coord-20260924/row8c-negative-sector/check.py": "9c7301ef804dea8a35dc6d62b1d3a0175c58180fbf111a8cee03c14c14668843",
+    "research/coord-20260924/row8c-negative-sector/check-results.json": "94bb0b12bd605a8143f896780f04cb1eb7b6a4a877566dae1dd9776ce07f5238",
+    "research/coord-20260924/row8c-capacity-next/proof.md": "62ffe41cffdea378a9178f73b00fe49a462a969f1aaf0c7c0daa536d30c302b8",
+    "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134",
+    "research/autonomous-20260923/row8c-fullj-admission-low/proof.md": "f43d5360f6542f3de4c3a261683454b21afd1107888797930294ac7575985873"
+  }
+}

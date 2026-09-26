@@ -1,0 +1,211 @@
+diff --git a/research/autonomous-20260923/g44-full-top-completion-low/proof.md b/research/autonomous-20260923/g44-full-top-completion-low/proof.md
+new file mode 100644
+index 00000000..61419d28
+--- /dev/null
++++ b/research/autonomous-20260923/g44-full-top-completion-low/proof.md
+@@ -0,0 +1,60 @@
++# G44 full-top completion: first forced defect survives
++
++AUTHOR-PROOF / exact scoped computation, 2026-09-23.
++
++Input is the reviewed column-and-face presentation in
++`../row8c-g44-bracketx-consumer-low/proof.md` and its Luna review.
++This is a polynomial bracket-divisor x problem, not a Keller pair in the
++new frame. Write p=xy a(xy^3), q=x b(xy^3), with degrees 5,8 and
++[p,q]=-x. The original-source admission is not supplied here.
++
++## Uniform first-jet statement
++
++For every such face over characteristic zero, let w be arbitrary and
++V=y∂x−y²/(2x)∂y. Then p4=−3w V(p), q4=−3w V(q) are polynomials.
++Indeed every monomial of p,q has positive x exponent, so the apparent
++1/x introduces no negative exponent. V lowers (3,-1) weight by four.
++It preserves the two-form x dx∧dy, since V(x)+x div(V)=y−y=0.
++Consequently [V(p),q]+[p,V(q)]=V([p,q])+div(V)[p,q]=0.
++Thus p+p4,q+q4 satisfy the bracket equation through defect four.
++Their new coefficients at x^5 y^17 and x^8 y^25 are respectively
++6w a5 and 9w b8: V acts on x^i y^j with multiplier i−j/2.
++These are precisely the first off-face binomial coefficients of
++c y^16(y+αx)^6 and d y^24(y+αx)^9, with w=1/α.
++No preceding defects were gauged away: setting them zero constructs
++one admissible truncated solution, and does not claim every solution
++can be normalized so.
++
++## Exact completion with preceding defects free
++
++For the pinned quadratic-field face in the input packet, write
++P_n=y^(n−2) U_n(z), Q_n=y^(n−3) V_n(z), z=xy³.
++Polynomiality and total-degree bounds allow indices
++max(0,ceil((2−n)/3))≤i≤floor((24−n)/4) for U_n, and
++max(0,ceil((3−n)/3))≤i≤floor((36−n)/4) for V_n.
++U_0=z a, V_0=z b. At defect n the linear operator is
++
++L_n(U,V)=−3 U' V_0−(n−2)U V_0'+(n−3)U_0' V+2U_0 V'.
++
++The right side is the negative sum over 1≤i<n of
++(n−i−3)U_i' V_(n−i)−(i−2)U_i V_(n−i)'.
++`complete.sage` solves this exact linear equation over the explicit
++quadratic field with all previous parameters free. The kernel dimensions
++at n=1,2,3 are 1,2,2. At n=4, imposing U_4[5]=6wa5,
++V_4[8]=9wb8 leaves dimension one. All compatibility residues vanish
++identically, giving six arbitrary parameters and arbitrary w.
++`jet.json` stores the full parametrization. The independent `oracle.sage`
++reconstructs bivariate polynomials and differentiates directly; it verifies
++that every coefficient of bracket defect 0 through 4 vanishes and both
++forced top coefficients hold, without trusting the linear-system formula.
++The degree bounds are also checked directly.
++
++## Scope
++
++This excludes a contradiction based only on bracket defects through four
++and the first forced full-top coefficients, even retaining all lower
++parameters. It does not construct an exact full bracket pair with the
++complete G44 top forms. Higher bracket defects and the forced top
++coefficients at defects 8,12,... remain unresolved. In particular this
++is not a G44 exclusion, nor a counterexample to G44 admission or JC2.
++Next distinct checkpoint: defect eight with all intermediate defects free.
+diff --git a/research/autonomous-20260923/g44-full-top-completion-low/complete.sage b/research/autonomous-20260923/g44-full-top-completion-low/complete.sage
+new file mode 100644
+index 00000000..9a4f39ef
+--- /dev/null
++++ b/research/autonomous-20260923/g44-full-top-completion-low/complete.sage
+@@ -0,0 +1,20 @@
++exec(preparse(open('research/autonomous-20260923/g44-full-top-completion-low/probe.sage').read().split('for n in range')[0]))
++C=PolynomialRing(K,['t1','t2','t3','t4','t5','t6','w']);pars=C.gens(); W=PolynomialRing(C,'z');zz=W.gen();us=[W(u)];vs=[W(v)];used=0
++for n in range(1,5):
++ I=list(range(max(0,ceil((2-n)/3)),floor((24-n)/4)+1)); J=list(range(max(0,ceil((3-n)/3)),floor((36-n)/4)+1))
++ cols=[-3*(z^i).derivative()*v-(n-2)*z^i*v.derivative() for i in I]+[(n-3)*u.derivative()*z^j+2*u*(z^j).derivative() for j in J]
++ M=matrix(K,[[c[k] for c in cols] for k in range(15)])
++ cross=sum(((n-i-3)*us[i].derivative()*vs[n-i]-(i-2)*us[i]*vs[n-i].derivative() for i in range(1,n)),W(0))
++ rhs=vector(C,[-cross[k] for k in range(15)])
++ if n==4:
++  M=M.stack(matrix(K,[[1 if k==I.index(5) else 0 for k in range(len(cols))],[1 if k==len(I)+J.index(8) else 0 for k in range(len(cols))]]));rhs=vector(C,list(rhs)+[6*a[5]*pars[-1],9*b[8]*pars[-1]])
++ pc=list(M.pivots());pr=list(M.matrix_from_columns(pc).transpose().pivots()); sq=M.matrix_from_rows_and_columns(pr,pc)
++ ans=vector(C,[0]*M.ncols());sol=sq.inverse().change_ring(C)*vector(C,[rhs[i] for i in pr])
++ for j,k in enumerate(pc):ans[k]=sol[j]
++ residual=M.change_ring(C)*ans-rhs
++ print('defect',n,'compatibility',list(set(residual)-{C(0)}),flush=True)
++ for ker in M.right_kernel().basis():
++  ans+=pars[used]*vector(C,list(ker));used+=1
++ us.append(sum((ans[k]*zz^i for k,i in enumerate(I)),W(0)));vs.append(sum((ans[len(I)+k]*zz^j for k,j in enumerate(J)),W(0)))
++ print('params',used,'terms',sum(len(c.dict()) for c in list(us[-1])+list(vs[-1])),flush=True)
++json.dump({'U':[str(q) for q in us],'V':[str(q) for q in vs]},open('research/autonomous-20260923/g44-full-top-completion-low/jet.json','w'),indent=2)
+diff --git a/research/autonomous-20260923/g44-full-top-completion-low/probe.sage b/research/autonomous-20260923/g44-full-top-completion-low/probe.sage
+new file mode 100644
+index 00000000..fc5742a7
+--- /dev/null
++++ b/research/autonomous-20260923/g44-full-top-completion-low/probe.sage
+@@ -0,0 +1,16 @@
++import json
++R.<r>=PolynomialRing(QQ)
++K.<r>=NumberField(1291756832812537*r^2-314828451840*r+150994944)
++Z.<z>=PolynomialRing(K)
++data=json.load(open('research/autonomous-20260923/row8c-g44-bracketx-consumer-low/control.json'))
++a=Z([K(sage_eval(t,locals={'r':r})) for t in data['a']]);b=Z([K(sage_eval(t,locals={'r':r})) for t in data['b']]);u=z*a;v=z*b
++for n in range(1,5):
++ I=list(range(max(0,ceil((2-n)/3)),floor((24-n)/4)+1)); J=list(range(max(0,ceil((3-n)/3)),floor((36-n)/4)+1))
++ cols=[-3*(z^i).derivative()*v-(n-2)*z^i*v.derivative() for i in I]+[(n-3)*u.derivative()*z^j+2*u*(z^j).derivative() for j in J]
++ M=matrix(K,[[c[k] for c in cols] for k in range(15)])
++ print('n',n,'variables',len(cols),'rank',M.rank(),'kernel',M.right_kernel().dimension(),flush=True)
++ print('kernel',M.right_kernel().basis(),flush=True)
++ if n==4:
++  extra=matrix(K,[[1 if k==I.index(5) else 0 for k in range(len(cols))],[1 if k==len(I)+J.index(8) else 0 for k in range(len(cols))]])
++  T=M.stack(extra); rhs=vector(K,[0]*15+[6*a[5],9*b[8]])
++  print('n4 forced top consistency',T.rank(),T.augment(rhs).rank(),flush=True)
+diff --git a/research/autonomous-20260923/g44-full-top-completion-low/oracle.sage b/research/autonomous-20260923/g44-full-top-completion-low/oracle.sage
+new file mode 100644
+index 00000000..b8dbf025
+--- /dev/null
++++ b/research/autonomous-20260923/g44-full-top-completion-low/oracle.sage
+@@ -0,0 +1,21 @@
++import json
++R.<r>=PolynomialRing(QQ);K.<r>=NumberField(1291756832812537*r^2-314828451840*r+150994944)
++C=PolynomialRing(K,['t1','t2','t3','t4','t5','t6','w']);env=dict(zip(C.variable_names(),C.gens()));env['r']=r
++T.<x,y>=PolynomialRing(C); P=T(0);Q=T(0)
++data=json.load(open('research/autonomous-20260923/g44-full-top-completion-low/jet.json'))
++Z.<z>=PolynomialRing(C);env['z']=z
++for n in range(5):
++ for key in ['U','V']:
++  f=Z(sage_eval(data[key][n],locals=env));shift=2 if key=='U' else 3
++  for i,c in enumerate(f):
++   if c:
++    assert 3*i+n-shift>=0
++    if key=='U':P+=c*x^i*y^(3*i+n-shift)
++    else:Q+=c*x^i*y^(3*i+n-shift)
++E=P.derivative(x)*Q.derivative(y)-P.derivative(y)*Q.derivative(x)+x
++assert all(3*i-j < -1 for (i,j) in E.dict())
++assert P.monomial_coefficient(x^5*y^17)==6*r*env['w']
++face=json.load(open('research/autonomous-20260923/row8c-g44-bracketx-consumer-low/control.json'));b8=K(sage_eval(face['b'][8],locals={'r':r}))
++assert Q.monomial_coefficient(x^8*y^25)==9*b8*env['w']
++assert all(i+j<=22 for i,j in P.dict());assert all(i+j<=33 for i,j in Q.dict())
++print('PASS direct bivariate oracle: all bracket defects 0..4 vanish for six free parameters and w; prescribed first off-face top coefficients hold.')
+diff --git a/research/autonomous-20260923/g44-full-top-completion-low/jet.json b/research/autonomous-20260923/g44-full-top-completion-low/jet.json
+new file mode 100644
+index 00000000..435ce14f
+--- /dev/null
++++ b/research/autonomous-20260923/g44-full-top-completion-low/jet.json
+@@ -0,0 +1,16 @@
++{
++  "U": [
++    "r*z^6 + ((3410449/205161*r + 2048/478709))*z^5 + ((158808559/2188384*r + 92032/1436127))*z^4 + ((1012108279/8753536*r + 168640/478709))*z^3 + z^2 + z",
++    "0",
++    "(4*r)*t3*z^5 + ((44335837/820644*r + 6656/478709)*t3)*z^4 + ((794042795/4376768*r + 230080/1436127)*t3)*z^3 + ((7084757953/35014144*r + 42160/68387)*t3)*z^2 + t3*z + t2",
++    "(5*r)*t4*z^5 + ((13641796/205161*r + 8192/478709)*t4)*z^4 + ((476425677/2188384*r + 92032/478709)*t4)*z^3 + ((1012108279/4376768*r + 337280/478709)*t4)*z^2 + t4*z",
++    "(6*r)*w*z^5 + ((-4*r)*t3^2 + (82700506/7590957*r - 20480/17712233)*t6 + (-3410449/68387*r - 6144/478709)*w)*z^4 + ((-1811407871/44314776*r - 236800/12925143)*t3^2 + (40771134677/273274452*r + 2653184/159410097)*t6 + (-29934228233/177259104*r - 10347136/12925143)*w)*z^3 + ((26535251015/773494272*r - 94232/503577)*t3^2 + (521235763685/1093097808*r + 40480064/159410097)*t6 + (30210420019871/4254218496*r - 33596560/5539347)*w)*z^2 + ((6284180304311/11344582656*r - 1078076/1846449)*t3^2 + (3025191645931/5829854976*r + 6165856/7590957)*t6 + (15125958229655/515662848*r - 2737240/167859)*w)*z + (49699577040295/45378330624*r - 12279029/14771592)*t3^2 + t6 + (922683452008955/22689165312*r - 136924879/7385796)*w"
++  ],
++  "V": [
++    "((283097606144/5324234528921*r - 5173673984/484505342131811))*z^9 + ((1459672960/763404081*r - 1572864/23156590457))*z^8 + ((6080610952/262811241*r + 2097152/613226229))*z^7 + ((22087312/167859*r + 65536/1175013))*z^6 + ((666147755/1641288*r + 79360/205161))*z^5 + ((120884127/198944*r + 28672/18651))*z^4 + ((7084757953/26260608*r + 715736/205161))*z^3 + 4*z^2 + z",
++    "r*t1*z^6 + ((3410449/205161*r + 2048/478709)*t1)*z^5 + ((158808559/2188384*r + 92032/1436127)*t1)*z^4 + ((1012108279/8753536*r + 168640/478709)*t1)*z^3 + t1*z^2 + t1*z",
++    "((1698585636864/5324234528921*r - 31042043904/484505342131811)*t3)*z^8 + ((2554427680/254468027*r - 1179648/3308084351)*t3)*z^7 + ((3040305476/29201249*r + 3145728/204408743)*t3)*z^6 + ((27609140/55953*r + 81920/391671)*t3)*z^5 + ((666147755/547096*r + 79360/68387)*t3)*z^4 + ((1087957143/795776*r + 21504/6217)*t3)*z^3 + ((7084757953/17507072*r + 357868/68387)*t3)*z^2 + 3*t3*z",
++    "((2123232046080/5324234528921*r - 38802554880/484505342131811)*t4)*z^8 + ((9487874240/763404081*r - 786432/1781276189)*t4)*z^7 + ((3040305476/23891931*r + 1048576/55747839)*t4)*z^6 + ((4*r)*t1*t3 + (11043656/18651*r + 32768/130557)*t4)*z^5 + ((44335837/820644*r + 6656/478709)*t1*t3 + (4663034285/3282576*r + 277760/205161)*t4)*z^4 + ((794042795/4376768*r + 230080/1436127)*t1*t3 + (604420635/397888*r + 71680/18651)*t4)*z^3 + ((7084757953/35014144*r + 42160/68387)*t1*t3 + (7084757953/17507072*r + 357868/68387)*t4)*z^2 + (t1*t3 + 2*t4)*z + t5",
++    "((2547878455296/5324234528921*r - 46563065856/484505342131811)*w)*z^8 + ((983345886464/1384051598853*r - 9576644608/41982898498541)*t6)*z^7 + ((-1000374445808/1009983599163*r - 11165302784/30636169174611)*t3^2 + (707703972352/29172047751*r - 204996608/68068111419)*t6 + (-370328992592/2365301169*r - 239992832/5519036061)*w)*z^6 + ((-2670214859/525622482*r - 24436736/1839678687)*t3^2 + (5*r)*t1*t4 + (52051845404/204955839*r + 5341184/478230291)*t6 + (-1410486181/1846449*r - 548864/478709)*w)*z^5 + ((4280618030/49854123*r - 16396288/116326287)*t3^2 + (13641796/205161*r + 8192/478709)*t1*t4 + (240369179960/204955839*r + 20209664/68318613)*t6 + (1949498571475/398832984*r - 157120000/16618041)*w)*z^4 + ((78186040387/96686784*r - 377024/503577)*t3^2 + (476425677/2188384*r + 92032/478709)*t1*t4 + (3100538011207/1093097808*r + 37402624/22772871)*t6 + (25251430772659/531777312*r - 216934144/5539347)*w)*z^3 + ((6923785331099/2127109248*r - 12720512/5539347)*t3^2 + (1012108279/4376768*r + 337280/478709)*t1*t4 + (3456349772785/1093097808*r + 101011456/22772871)*t6 + (167873339696335/1063554624*r - 501912320/5539347)*w)*z^2 + ((22564954080305/4254218496*r - 36539153/11078694)*t3^2 + t1*t4 + (15125958229655/17489564928*r + 121920764/22772871)*t6 + (1799989029328945/8508436992*r - 561322837/5539347)*w)*z + (49699577040295/22689165312*r - 12279029/7385796)*t3^2 + 2*t6 + (922683452008955/11344582656*r - 136924879/3692898)*w"
++  ]
++}
+\ No newline at end of file
+diff --git a/research/autonomous-20260923/g44-full-top-completion-low/complete.log b/research/autonomous-20260923/g44-full-top-completion-low/complete.log
+new file mode 100644
+index 00000000..65f5c6b4
+--- /dev/null
++++ b/research/autonomous-20260923/g44-full-top-completion-low/complete.log
+@@ -0,0 +1,8 @@
++defect 1 compatibility []
++params 1 terms 6
++defect 2 compatibility []
++params 3 terms 14
++defect 3 compatibility []
++params 5 terms 19
++defect 4 compatibility []
++params 6 terms 44
+diff --git a/research/autonomous-20260923/g44-full-top-completion-low/probe.log b/research/autonomous-20260923/g44-full-top-completion-low/probe.log
+new file mode 100644
+index 00000000..069d2501
+--- /dev/null
++++ b/research/autonomous-20260923/g44-full-top-completion-low/probe.log
+@@ -0,0 +1,20 @@
++n 1 variables 13 rank 12 kernel 1
++kernel [
++(0, 0, 0, 0, 0, 1, 1, 1012108279/8753536*r + 168640/478709, 158808559/2188384*r + 92032/1436127, 3410449/205161*r + 2048/478709, r, 0, 0)
++]
++n 2 variables 14 rank 12 kernel 2
++kernel [
++(1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0),
++(0, 1, 7084757953/35014144*r + 42160/68387, 794042795/4376768*r + 230080/1436127, 44335837/820644*r + 6656/478709, 4*r, 3, 7084757953/17507072*r + 357868/68387, 1087957143/795776*r + 21504/6217, 666147755/547096*r + 79360/68387, 27609140/55953*r + 81920/391671, 3040305476/29201249*r + 3145728/204408743, 2554427680/254468027*r - 1179648/3308084351, 1698585636864/5324234528921*r - 31042043904/484505342131811)
++]
++n 3 variables 15 rank 13 kernel 2
++kernel [
++(0, 1, 1012108279/4376768*r + 337280/478709, 476425677/2188384*r + 92032/478709, 13641796/205161*r + 8192/478709, 5*r, 0, 2, 7084757953/17507072*r + 357868/68387, 604420635/397888*r + 71680/18651, 4663034285/3282576*r + 277760/205161, 11043656/18651*r + 32768/130557, 3040305476/23891931*r + 1048576/55747839, 9487874240/763404081*r - 786432/1781276189, 2123232046080/5324234528921*r - 38802554880/484505342131811),
++(0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0)
++]
++n 4 variables 15 rank 13 kernel 2
++kernel [
++(1, 0, -1012108279/8753536*r - 168640/478709, -158808559/1094192*r - 184064/1436127, -3410449/68387*r - 6144/478709, -4*r, 2, 4, 0, -120884127/198944*r - 28672/18651, -666147755/820644*r - 158720/205161, -22087312/55953*r - 65536/391671, -24322443808/262811241*r - 8388608/613226229, -7298364800/763404081*r + 7864320/23156590457, -1698585636864/5324234528921*r + 31042043904/484505342131811),
++(0, 1, 44099003585/210084864*r + 156334/205161, 3614672425/17507072*r + 278176/1436127, 119336191/2188384*r + 8832/478709, 11753663/2872254*r + 1024/3350963, 0, 5/3, 8819800717/26260608*r + 1125488/205161, 25302706975/17507072*r + 825272/205161, 1589101423/1193664*r + 79232/55953, 785561660/1436127*r + 7859200/30158667, 3393614900/30158667*r + 1515520/70370223, 140089362088/12877750809*r + 3407872/30048085221, 674980321856/1832933198481*r - 2856583168/55598973687257)
++]
++n4 forced top consistency 14 14
+diff --git a/research/autonomous-20260923/g44-full-top-completion-low/oracle.log b/research/autonomous-20260923/g44-full-top-completion-low/oracle.log
+new file mode 100644
+index 00000000..465ab9a0
+--- /dev/null
++++ b/research/autonomous-20260923/g44-full-top-completion-low/oracle.log
+@@ -0,0 +1 @@
++PASS direct bivariate oracle: all bracket defects 0..4 vanish for six free parameters and w; prescribed first off-face top coefficients hold.

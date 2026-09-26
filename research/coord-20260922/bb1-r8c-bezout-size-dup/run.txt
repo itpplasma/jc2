@@ -1,0 +1,20 @@
+PASS p regular on X1
+PASS q regular on X1
+PASS r regular on X1
+PASS p regular on XM
+PASS q regular on XM
+PASS r regular on XM
+I generators: 4 [3, 3, 3, 5]
+PASS chart X -> V(I)[1/h] -> chart is identity (Groebner)
+PASS chart X1 -> V(I)[1/h] -> chart is identity (Groebner)
+PASS chart XM -> V(I)[1/h] -> chart is identity (Groebner)
+PASS tau linear map preserves I
+PASS D(h0),D(h1),D(hM) cover
+PASS gluing, tau and I at 20 rational points
+PASS X: fibre b=0 image [0, t/2, 0], Jacobian rank 2
+PASS X1: fibre b=0 image [1, -s/2, 0], Jacobian rank 2
+PASS XM: fibre b=0 image [1/2, 0, w/16], Jacobian rank 2
+PASS tau^* (db^dt) = db^dt
+PASS db^dt = b db^dw on XM (vanishing order 1 on M, e=2)
+PASS db^dt = -db^ds on X1 (no zero on A_1)
+ALL PASS

@@ -1,0 +1,37 @@
+{
+  "schema": "jc2-tempered-discovery/1",
+  "algorithm": "tempered stochastic optimization; asymmetric proposals and visited-state rejection; NOT equilibrium MCMC",
+  "config": 4,
+  "seed": 202609101004,
+  "seconds": 10,
+  "max_states": 1000000,
+  "plateau_window": 4096,
+  "numerator_bound": 31,
+  "denominators": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "domain": "canonical rational HIGH six-vectors outside Z^6 intersect [-4,4]^6; six LOW coefficients and Magnus constants left existential over C",
+  "source_sha256": {
+    "tempered/kernel.cpp": "63dc709440335710fb425aa4a4355b0580e1c825d93611782020a3b230b9270a",
+    "tempered/build.py": "b5d760367be379278b53ae661c1640cb387e181acc454f121390ae800c879fb8",
+    "tempered/run.py": "b603d1d161d3418918bf5c495b0ee50e2791c5763bc202bf9764f91a8209b213",
+    "tempered/check.py": "2da69faed7dcded9e98c6429ac8686c04bea8c1911a53980181b39942704edbb",
+    "tempered/exact.py": "c9aec43f5f9c5990e7154f171500d83e60b0d0fd4b61de117350405d56bdfdb6",
+    "kernel.cpp": "e617c7d2a6ab5f53bb5e435826352d1819221a35e0974e4226ca744dd3e6d554",
+    "intersection_kernel.cpp": "3088f72a261ef8f0aa76f0c23b570f2b868721759160249962cae5046965f2de",
+    "exact_intersection.py": "79031e6909f62e3e047f74c0774fa36843ac0d3dcd2f10cd5770731c8eed5c70",
+    "refine.py": "c1b66653d59b5057b3664859faddfd3edc1d2d1487c8c59f7ac038c5f93183ff",
+    "oracle.py": "b3f77ef1c8ee547bc3807f35e7d5863e8309002c7b8fd64262e7a19f301953b5"
+  },
+  "binary_sha256": "6eee9ff85e61b6c836fe3bde5002d593370479e06d7d82fd5e3ea37aa19ba213",
+  "host": "faepmac1.tugraz.at",
+  "slurm_job_id": null,
+  "slurm_array_task_id": null,
+  "coverage_nonclaim": "visited states are discovery samples; no exhaustive coverage. Only exact gcd=1 results below are characteristic-zero family exclusions."
+}

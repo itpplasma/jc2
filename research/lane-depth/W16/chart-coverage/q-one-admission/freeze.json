@@ -1,0 +1,18 @@
+{
+  "job": "W16/chart-coverage/q-one-admission",
+  "base_commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+  "scope": "Predicate-level audit of the selected q_chart=1, e=2, n=3, beta(s)=s entrance, using only reviewed source-admission and q=1 two-chart inputs.",
+  "inputs": [
+    {"path": "docs/queue/w16.yaml", "sha256": "b1ef7ec7e4201d2b11ef6cb4e182e44910d236f9d2dc05b714f79a26d35812af"},
+    {"path": "docs/proof-graph.yaml", "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"},
+    {"path": "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md", "sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324"},
+    {"path": "research/autonomous-20260922/singular-chart/review-luna/review.md", "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27"},
+    {"path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md", "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"},
+    {"path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md", "sha256": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"}
+  ],
+  "notes": [
+    "All listed input paths were clean relative to HEAD e9e7c474 at freeze time.",
+    "The singular-chart review is a repaired, scoped pass; the table does not promote its external BGV premise or any parent node.",
+    "No sibling result was consumed."
+  ]
+}

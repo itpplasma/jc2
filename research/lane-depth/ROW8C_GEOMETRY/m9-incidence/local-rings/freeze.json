@@ -1,0 +1,22 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/local-rings",
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "status": "AUTHOR-PROOF; scoped local no-go; independent review requested",
+  "result_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md",
+  "result_sha256": "c2f1a4345d216e363c011b9b2730212a64a54149f57c0a8a52d389321e746f82",
+  "candidate_patch_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/candidate.patch",
+  "candidate_patch_sha256": "d6550215817073989f3d0c2e69eb6159e12cf0ebb36684ed656611ccaedf406d",
+  "source_pin_manifest": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-pins.json",
+  "source_pin_manifest_sha256": "d9b320c092269a48b626eaeb1844cea2fa2312dedecb04a0370feec26085812f",
+  "source_pin_count": 14,
+  "supplemental_inputs": [
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94"
+    }
+  ]
+}

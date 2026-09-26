@@ -1,0 +1,37 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "status": "AUTHOR-LEVEL; independent review required",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "all_input_bytes_match_base_commit": true,
+  "input_sha256": {
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/result.md": "e190ccd0537f36098a254822e44e0171c28782235c3586eec3528a302867b986",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-independent-luna/review.md": "c1e310913964a48d1e66728de2bca3736170ab7a26396f6084648c7f785c5122",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/result.md": "d5f0b0e5ac97ee301e0567b0b1158d3e2408c3916bc1519e53c5c58c099ee5e8",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-repair-luna/review.md": "db64c9c22da325b3bc9c96f0ffb59b66360fbdcfdf67761d5e8cefe04d6380cb",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/corrigendum-20260925.md": "d5f25839a0e1bf5400a0ae42c2b2e84860556da9655d48920fa0b1cabc4765e3",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/review-second-independent/review.md": "5f55348ad6a739813fadffa7332165e49b0d69da6a30acffa755d59a38752135",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/continuation-exact-jacobian.md": "e015cdee4db0f37add50600651f0c599fda3b0c810c39022fdfdb657618f2940",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/factorwise-valuation-control/review-independent-luna/review.md": "29a5eb160e8c0e4a6ec04216d9daa39c433654f9adf9598c935b63dc7996ae05"
+  },
+  "artifact_sha256": {
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md": "0628d293a67c9cff3f7c828118a8db9c851045952e6de3fcf818e984d676dce7",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/oracle.py": "805813c0c6b2b46deaade572170400434756abeed77940bb992b9b7f3b4e99f4",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/evidence.json": "bf65bb3b4feeb931bbbb79ae6763b4d52bd3fd463693fab1937019e36ea8b31b"
+  },
+  "candidate_patch": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/candidate.patch",
+  "candidate_patch_sha256": "a7e122d97fd979ebd5a8b22710a4dd2ac142b954bcb04d3f6cb09ead83ec8076",
+  "patch_scope": "Exact add-file patch for result.md, oracle.py and evidence.json only; no unrelated worktree changes",
+  "oracle_command": "timeout 120 python3 research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/oracle.py",
+  "oracle_exit_code": 0,
+  "python_version": "3.14.7",
+  "sympy_version": "1.14.0",
+  "review_scope": "Source transport, intersection orders, conductor/cofactor cancellation, uniform scalar family, and line-factor discriminator; no independent review performed",
+  "nonclaims": [
+    "No exact Keller realization of scalar controls",
+    "No degree ceiling or residue-degree bound",
+    "No m=9 exclusion, m=7 transfer of constants, or JC2 conclusion"
+  ]
+}

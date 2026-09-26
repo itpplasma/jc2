@@ -1,0 +1,9 @@
+Independent review provenance
+
+Base commit: 5dbb226b9f7143bef11317388d5f2f844c87bd3f (git object exists)
+Frozen input patch digest: c862952e5c24c8c25c312917f0407ddb06162d303794e8e2769ae430ef9026b6 (reproduced)
+Result SHA-256: 0c07b446424322a03da254dbcf0bad8bd2dbdc9fb36aea9e8239b5622090a193 (matches freeze)
+Checker SHA-256: 102578b98955ce619936b28f5cd067f4af08a68bdb4d465e3b4a493ddddd49c2 (matches freeze)
+Declared prior-freeze input SHA-256: 40d9a60131e2744b7fce3bac6fea6966e22a9f9425892e14b0da5cc4f993d61bd
+Actual prior-freeze SHA-256: 40d9a60131e2744b7fce3bac6fea696e22a9f9425892e14b0da5cc4f993d61bd
+Checker replay: python3 research/jobs/W16/all-row-algebra/resultant-integrality/control-check.py (exit 0; exact checks m=2,3 only)

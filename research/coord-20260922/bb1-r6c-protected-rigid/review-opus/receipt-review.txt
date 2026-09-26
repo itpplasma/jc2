@@ -1,0 +1,52 @@
+== exact_sympy.py
+P5 t**10 + 10*t**7 + 30*t**4 + 20*t | P3 t**6 + 6*t**3 | P1 t**2
+solutions [{a1: 20, a3: -10/3}]
+q t**10 + 10*t**7 - 10*t**6/3 + 30*t**4 - 20*t**3 + 20*t**2 + 20*t
+gcd(p',q') 2*t**2 - 2*t + 2  q'(-1) = -120
+nu1 = [t^-1](w^5+a3 w^3+a1 w) = 40
+s=3 q' mod t^3+1: 2*b*t + 12*t**2
+deg_x 10 deg_y 4 LC_y 1
+factor_list over Q: #factors 1 mult [1]
+Res divided diff: [(2, 2), (12, 1)]
+== bm_own.py control 0
+control swap 0 strands 2 distinct disc points 1  disc sqf deg 1
+base point (-0.7046689406673505-1.3966033043019923j) rad 0.3
+total expsum -3
+relators 2 -> gap_control_0.g
+GAP: gens 2 rels [ f2^-1*f1^-1*f2*f1*f2*f1^-1 ] ab [ 0 ]
+== bm_own.py control 1
+control swap 1 strands 4 distinct disc points 2  disc sqf deg 2
+base point (-0.7418292168353553-1.4702523066772928j) rad 0.031640625
+total expsum -5
+relators 6 -> gap_control_1.g
+GAP: gens 2 rels [ f1^-1*f2^-1*f1*f2*f1*f2^-1 ] ab [ 0 ]
+== bm_own.py cusp 0
+cusp swap 0 strands 2 distinct disc points 1  disc sqf deg 1
+base point (-0.7046689406673505-1.3966033043019923j) rad 0.3
+total expsum -3
+relators 2 -> gap_cusp_0.g
+GAP: gens 2 rels [ f2^-1*f1^-1*f2*f1*f2*f1^-1 ] ab [ 0 ]
+== bm_own.py parab 1
+parab swap 1 strands 2 distinct disc points 1  disc sqf deg 1
+base point (-0.7046689406673505-1.3966033043019923j) rad 0.3
+total expsum -1
+relators 2 -> gap_parab_1.g
+GAP: gens 1 rels [  ] ab [ 0 ]
+== bm_own.py main 0 7
+main swap 0 strands 4 distinct disc points 9  disc sqf deg 9
+base point (-2.2195002046513936+0.7219679219501591j) rad 0.2714285047987737
+total expsum -19
+relators 20 -> gap_main_0.g
+GAP: gens 1 rels [  ] ab [ 0 ]
+== bm_own.py main 0 11
+main swap 0 strands 4 distinct disc points 9  disc sqf deg 9
+base point (4.124186107549147+0.4564783051179271j) rad 0.2714285047987737
+total expsum -19
+relators 22 -> gap_main_0.g
+GAP: gens 1 rels [  ] ab [ 0 ]
+== bm_own.py main 1 7
+main swap 1 strands 10 distinct disc points 15  disc sqf deg 15
+base point (-73.60906512473662-70.03978221890922j) rad 0.003274757652518897
+total expsum -25
+relators 65 -> gap_main_1.g
+GAP: gens 1 rels [  ] ab [ 0 ]

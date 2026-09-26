@@ -1,0 +1,3890 @@
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/strategy-memo.md b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/strategy-memo.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/strategy-memo.md
+@@ -0,0 +1,177 @@
++# W16 strategy after the q2 family exclusion
++
++25 September 2026. Non-authoritative assessment at
++`117ed60745402fe6964669866bd2287c9da192d9`, plus the separately frozen results
++and reviews below. No graph, queue, PLAN, or mathematical status is changed.
++
++**The best new test is the higher-tail q2 source intersection.** Continue
++the existing nonzero-`c2` and resonant simple-root work at their complete
++source equations. The pure q2 degree theorem gives a real conditional
++exclusion, but its residual intersection now appears to be the already
++studied B2 problem. Do not create a second unrestricted B2 search under a
++new chart name. Primitive/integrality work still needs a new source premise.
++
++## Reviewed changes and remaining scope
++
++The selected `[3,1]`, `delta=1` one-bottom-zero branch has an independent
++**PASS WITH SCOPE** exclusion. The same source pair restricts to
++`(0,beta*s+gamma)`, `beta!=0`, on the actual source line `t=0`.
++Gwoździewicz's line theorem and literal chart membership give the
++contradiction. This closes that stratum, without solving the remaining
++nonzero-`c2` arrays or supplying the selected chart for an arbitrary source.
++
++The simple-root line adapter also acquired a scoped independent pass during
++this refresh. Its nonresonant alternative has actual source-line degrees
++zero and one and is excluded. The resonant alternative remains open;
++the line theorem has not been applied to it without an injectivity proof.
++
++The fixed q2 exclusion and its reviewed family extension assume the exact
++actual chart `X=w^2`, `c=w^3*Y+w^2`. Under the terminal source hypotheses,
++every profile with `R>d`, or `R=d` and odd `d`, is excluded by all-row
++membership. Here `R=deg rho`, `gcd(d,R)>=3`, and `2R<=3d`. This includes
++every ratio pair `h,k` at `d=R=3`, not just `(2,3)`.
++
++The source gap is explicit: scalar compatibility does not construct this
++chart, and actual admission does not force its exact beta polynomial.
++The reviewed beta packet places no upper bound on `deg beta`; higher
++terms need not be removable. Other `(q,e)`, additional beta terms, `R<d`,
++and the even diagonal are outside this exclusion. Residual arithmetic
++profiles are not realized Keller sources.
++
++The fixed-profile review records two freeze caveats. Its scalar-control
++input was absent from base `107132bd`, although the workspace copy matched
++the recorded hash. Its listed `docs/queue/w16.yaml` hash matched neither
++that base nor the modified file; the reviewer used the base queue bytes.
++The queue was not used in the algebra, which was independently rederived.
++This refresh preserves those caveats and pins its own inputs directly;
++it does not silently repair the earlier freeze or infer broader admission.
++
++## Visual evidence and the bounded child
++
++The existing proof, support, CAS, cluster, and grayscale-support PNGs were
++actually opened. The [visual report](visual-report.md) distinguishes their
++observations from mathematical conclusions. The real prior clue is the
++absent generator variable `b0_0` together with the checked unit coefficient
++in `gamma=2*b0_0+gamma0`: `F^m in I iff kappa^m in J`. Neither the support
++pattern nor subsequent bounded searches decide kappa's nilpotence.
++The CAS and cluster shapes provide no source exclusion.
++
++The new [q2 residual map](q2-residual-map.png), its
++[grayscale rendering](q2-residual-map-gray.png), [script](render_q2_residual.py),
++and [exact table](q2-residual-table.csv) are retained. Both PNGs were visually
++inspected. They show a genuine structural split: even-diagonal leading
++weights use the entire root-multiplicity degree budget, whereas the leading
++weight is nonpositive at `R<=d/2`. The latter says nothing about other
++positive-weight parts. Gcd rays and the number of plotted cells supply no
++source-coverage measure.
++
++One bounded Luna child was announced and authorized. Its
++[frozen adapter](q2-intersection-b2-bridge/result.md) proves at author level
++
++```text
++I = C[X,Y] intersect C[u,c] = C[Y,Z,B],
++Z=XY^2,  B=X^2Y^2-X,  Y^2 B=Z(Z-1).
++```
++
++It preserves the proper source/cover field inclusion and supplies the
++Poisson isomorphism to the old `a=1` B2 surface using
++`(x,v,w)=(Y,1-Z,B)`. Fresh review is running; this is a scoped adapter,
++not a promoted source exclusion. The old mixed-support restrictions and
++exact-volume/affine-extension controls therefore identify the relevant
++comparison, rather than a new unrestricted polynomial-pair problem.
++
++## Next theorem-sized tests
++
++### 1. Exclude the first unremovable even beta tail
++
++**Exact claim to test, now assigned by the controller:** for every
++`lambda!=0`, in the chart `beta=w^2+lambda*w^4`, the full source intersection
++is
++
++```text
++I_lambda = C[F,FY,FY^2],  F=Y^2-lambda^2*X-2lambda.
++```
++
++If this holds, every intersection polynomial is constant on the actual
++source parabola `F=0`. Hence any same-source pair in the intersection has
++Jacobian divisible by `F`, excluding `kappa!=0` in every degree. Admission
++of such a chart is a hypothesis, never a constructed source.
++
++**Why distinct:** this tail passes the known `b_1=0`, interior-support and
++stabilizer restrictions. Exponent 4 is outside the removable marked shear
++exponents `3+2*Z_{>=0}`. The reviewed pure-profile theorem does not cover it.
++
++**First decisive checkpoint:** write the same source ring in coordinates
++`(Y,F)` and prove the exact membership criterion `Y^a F^j in I_lambda`
++iff `a<=2j`, including the absence of cancellation in arbitrary sums.
++The pullbacks are
++
++```text
++Y=u^-1*(-lambda-u^2+u^4*c),
++F=u^2*(1-2lambda*c)-2u^4*c+u^6*c^2.
++```
++
++At a fixed lowest u-order, the proposed independence of the powers of
++`1-2lambda*c` is the short theorem to check. A polynomial violating that
++independence or lying outside the proposed ring falsifies the adapter.
++
++**Closest control and pivot:** at `lambda=0` that leading coefficient is
++constant, so the argument fails. The pure-chart B2 ring contains
++`B=X^2Y^2-X`, whose restriction to `Y=0` is `-X`; it does not contract
++that source line. Retain this control. Do not extend the tail theorem to
++arbitrary beta until its exact source-coordinate and cancellation argument
++has been proved there. This task remains unreviewed in this memo.
++
++### 2. Continue the active nonzero-c2 arrays at full termination
++
++**Exact claim:** in the selected `[3,1]`, `delta=1`, even-`d` profile with
++`c2!=0`, prove that the same finite arrays cannot satisfy all membership
++and Jacobian rows and
++`deg_t(Q^h-P^k)=d(hk-h-k)+2` with `kappa!=0`.
++
++**Closest control:** the existing author packet has complete source
++membership and the required top coefficients at `d=4,h=2,k=3`, with the
++first two bottom Jacobian rows, but its power difference has degree 20
++instead of 6. Its updated packet locates the first forbidden coefficient
++already at degree 7: `3*s^16*(21*s+2)`. It is not a full exact-J control
++or a surviving source.
++
++**Checkpoint and pivot:** the row `n=w+1` is now explicitly derived. Prove
++that its forced zero, or another tail zero, is incompatible with the coupled
++finite arrays in the claimed regime; writing down that row again is not the
++test. Another compatible prefix does not answer it. This is the current
++author's continuation, not a new worker.
++
++### 3. Continue only the resonant simple-root source-fibre problem
++
++**Exact claim:** use the full specialized power/Wronskian equations and
++the remaining same-pair arrays to establish injectivity of the actual
++line restriction `t -> (P(a,t),Q(a,t))`, or obtain another contradiction.
++The residual line degrees are `h*N,k*N`, `N=d-n>=1`.
++
++**Closest control:** polynomials of those degrees can collide at two
++parameters; the nonzero bottom Jacobian row also permits nodal line
++restrictions. Neither degrees nor that row establishes injectivity.
++These are restricted controls, not full Keller pairs.
++
++**Checkpoint and pivot:** reconstruct the entire restricted polynomial
++identity and derive a condition excluding a collision `t1!=t2` from it.
++If the argument uses only degrees or the constant Jacobian row, stop it;
++those premises are already controlled. The reviewed nonresonant closure
++does not justify repeating this argument without the new condition.
++
++## Hold the remaining alternatives at their actual boundary
++
++For the pure q2 even diagonal, put `C=B^m+Y+Y^2`, `m>=2`. The complete
++membership pair `P=C^h,Q=C^k` has `d=R=2m`, the common terminal leading
++form, mixed weight signs, and zero Jacobian. Such controls prevent
++leading-weight rigidity or mixed support alone from serving as the missing
++nonzero-J separator. A continuation must add a named kappa-sensitive
++finite-support implication beyond the existing B2 exclusions.
++
++Weighted primitives, trace duality, and ordinary norm/Fitting ledgers still
++provide no such source implication. The existing kappa certificate problem
++can reopen on a traceable characteristic-zero ideal identity or exact
++nonzero-kappa point; another timeout or selected row span is insufficient.
++No queue refill, probability estimate, or accepted-result count is used in
++this assessment.
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/visual-report.md b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/visual-report.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/visual-report.md
+@@ -0,0 +1,88 @@
++# Visual inspection and mathematical scope
++
++25 September 2026. Advisory supplement at base
++`117ed60745402fe6964669866bd2287c9da192d9`; no proof status is assigned by a
++plot. The existing visual audit was read before the new map was implemented.
++
++## Existing PNGs inspected
++
++The following files under `research/jobs/W16/visual-audit-20260925/` were
++opened as images, rather than inferred from their source or captions:
++
++| PNG | Visible observation | Exact interpretation and limit |
++| --- | --- | --- |
++| `figures/proof-matrix.png` | The large lower evidence-reference block is distinct from the smaller Boolean requirement block. | Edge types matter. This layout does not certify exhaustive route coverage or a small complete set of mathematical blockers. Dense identifiers require enlargement; the companion and current graph supply the readable scope. |
++| `figures/frontier-companion.png` | W16 retains the conjunction of integrality and scope assembly; named source obligations remain marked open in its stored history. | The figure is a historical snapshot at `7e1db32b`, not current main. Its flat status rows do not imply that source constraints have remained unchanged. |
++| `figures/equation-support.png` | The marked `b0_0` column is empty across all generator rows and appears again in the targets. | This is a real clue, once exact parsing and the unit coefficient are checked; sparsity alone is not a nilpotence theorem. |
++| `figures/support-companion.png` | The missing generator entry and the presence of `b0_0` in gamma and F are legible without matrix zoom. Kappa uses fewer variables. | The checked criterion is `F^m in I iff kappa^m in J`, since `gamma=2*b0_0+gamma0`. The other variables remain coupled; their removal would not compute an ideal contraction. |
++| `inspection/support-targets-gray.png` | The blank generator column and target entries remain visible in grayscale. | The absence/presence distinction is independent of hue. |
++| `figures/cas-runs.png` | Smaller quotient presentations coexist with capped runs carrying no verdict. | Those arrows are censored computation records, not solve times or evidence that kappa is or is not nilpotent. |
++| `figures/cluster-snapshots.png` | The reported C depth stays below its declared terminal depth as the parameter changes; the abstract seeds and CH1 flags have explicit qualifications. | These are unmatched finite-field/abstract snapshots. No characteristic-zero source, difficulty law, or source exclusion follows from the shapes. |
++
++The free-coordinate result and its independent review were read. They make
++the support clue exact. The subsequent `kappa-radical-test/result.md` was
++also read: the contraction timed out, the constant-coefficient row span
++supplies no active-only polynomial, and no exact nonzero-kappa point or
++power-membership certificate was obtained. The visual clue has not answered
++that remaining question. No CAS search or remote collector was rerun here.
++
++## Supplemental map
++
++The [color map](q2-residual-map.png) and [grayscale map](q2-residual-map-gray.png)
++are 6000 by 4200 pixels; the [SVG](q2-residual-map.svg) is scalable. The
++[script](render_q2_residual.py), [exact CSV](q2-residual-table.csv),
++[render metadata](render-metadata.json), and [pre-implementation specification](visual-spec.md)
++are adjacent. There is one new figure, in two viewing modes.
++
++The map uses only the independently reviewed `q2-weight-degree-family`
++theorem and its stated source filters. It plots integer `3<=d<=48`,
++`0<=R<=72`, with `gcd(d,R)>=3` and `2R<=3d`. It neither applies all known
++Keller degree bounds nor asserts that a residual lattice point is realized.
++The theorem itself has no degree cap. The parameter pairs `h,k` are not
++sampled: its exclusions hold for every coprime `h,k>=2`.
++
++Both actual PNGs were opened and inspected after rendering. Labels, the
++three line styles, exclusion crosses, residual circles, even-diagonal
++squares, and out-of-filter hatching are readable without hue. The legend
++and scope text sit outside the data; no overlap or clipping was observed.
++Grayscale uses a fresh rendering of the same data with luminance colors.
++No color-vision simulation was used; the documented Okabe–Ito colors and
++redundant markers meet the specified alternative. The warning about the
++semibold font fallback had no visual effect: the rendered title is bold and
++fits. No image-generation or raster-editing model was used.
++
++Hand-derived representative checks include the excluded cells `(3,3)` and
++`(6,9)`, residual cells `(4,4)`, `(6,3)`, `(9,6)`, `(3,0)`, the gcd failure
++`(5,4)`, and the top-bound failure `(6,10)`. These validate classification
++and rendering against the reviewed predicates, rather than re-prove the
++theorem through enumeration.
++
++## Clue and decisive follow-up
++
++The map visibly separates an even diagonal from the full subdiagonal.
++There is an exact algebraic reason to treat them differently. At `R=d`
++and even `d`, each terminal leading weight has `nu=D`, so the reviewed
++root multiplicities use its entire degree budget:
++
++```text
++C_nu(z) = nonzero_constant * (z^2-1)^(D/2).
++```
++
++The corresponding source weight part is a power of
++`B=X^2Y^2-X`. At `R<=d/2`, the leading monomial's weight
++`h*(2R-d)` is nonpositive, so this particular leading-weight test supplies
++no positive-weight divisibility condition. Other weight parts can still
++have positive weights. No whole-polynomial support bound follows from that
++guide.
++
++This is a real structural split, but the map does not establish that the
++even diagonal is easy or that the residual wedge contains sources. The
++visible arithmetic rays are consequences of the gcd filter. Their spacing
++does not identify a new source family.
++
++The bounded child's proposed full intersection identifies the exact pure
++q2 profile with the existing B2 carrier; that adapter remains subject to
++fresh review. Its old mixed-support and exact-volume controls therefore
++matter before another q2 residual search. The next distinct source-scope
++test in the strategy memo concerns the unremovable higher tail
++`beta=w^2+lambda*w^4`, not extrapolation from the plotted lattice.
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/visual-spec.md b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/visual-spec.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/visual-spec.md
+@@ -0,0 +1,48 @@
++# q2 residual map specification
++
++**Purpose and message.** Show the exact degree regimes left by the reviewed
++q2 weight-divisibility theorem. The residual set is an infinite subdiagonal
++region plus the even diagonal; a finite plotting window is not a finite
++classification or a measure of source coverage.
++
++**Scope.** One unchanged source pair, conditional on an actual admitted
++chart `x=w^2`, `c=w^3*y+w^2`, hence `q=2,e=1,beta=w^2`, and the reviewed
++terminal source profile `p=dh`, `s=dk`, `gcd(h,k)=1`, `h,k>=2`.
++Write `R=deg rho`. No additional beta terms, other charts, or chart-admission
++claim are represented.
++
++**Data and exact filters.** Enumerate integer `3<=d<=48`, `0<=R<=72`.
++Classify every pair using integer arithmetic. The plotted source filters are
++exactly `gcd(d,R)>=3` and `2R<=3d`. These are necessary conditions, not
++an exhaustive admission test. The reviewed exclusion is `R>d`, or `R=d`
++with odd `d`; it holds for every permitted pair `h,k`. Other profiles are
++labelled only as not excluded by this theorem. Record both filter flags,
++the gcd, and the theorem category in the table.
++
++**Axes and scale.** Horizontal: `d=gcd(deg_y P,deg_y Q)`, in integer degree
++units. Vertical: `R=deg_x rho`, in integer degree units. Both axes are linear;
++no normalization, smoothing, interpolation, or density estimate is used.
++Boundary guides are `R=3d/2`, `R=d`, and `R=d/2`. The last follows from
++the displayed leading weight `nu_h=h(2R-d)` and marks where that weight
++ceases to be positive; it is a diagnostic guide, not a new exclusion.
++
++**Layout and labels.** One lattice panel and a separate explanatory margin.
++The margin carries the theorem, filters, boundary meanings, and source scope.
++Every category has a distinct marker and text label. Omitted integer pairs
++outside the top bound lie in a hatched region; failures of the gcd filter
++below that bound are faint dots. Residual circles, residual even-diagonal
++squares, and exclusion crosses remain distinct in grayscale.
++
++**Color and formats.** Use Okabe–Ito blue `#0072B2`, orange `#E69F00`,
++black, and neutral grays, with redundant shapes and boundary line styles.
++This documented color-safe palette is already used and sourced in the
++existing visual audit. Save one 6000-by-4200 PNG, its grayscale rendering,
++and an SVG, with a reproducible Python script, CSV table, and JSON metadata.
++No other plot from the existing package is reproduced.
++
++**Acceptance.** Compare the plotted classifications to the theorem's exact
++integer predicates; independently check the extrema and representative
++excluded and residual cells. Open the actual color and grayscale PNGs and
++inspect labels, scope text, axes, boundary styles, and marker distinctions.
++Record any visual strategy clue with its algebraic basis and a decisive next
++test. Clustering from the gcd filter supplies no independent source theorem.
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/render_q2_residual.py b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/render_q2_residual.py
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/render_q2_residual.py
+@@ -0,0 +1,151 @@
++#!/usr/bin/env python3
++"""Render the reviewed q2 degree theorem; no solver or source search."""
++from pathlib import Path
++import csv
++import hashlib
++import json
++from math import gcd
++
++import matplotlib
++matplotlib.use("Agg")
++import matplotlib.pyplot as plt
++from matplotlib.colors import to_rgb
++from matplotlib.lines import Line2D
++from matplotlib.patches import Patch
++
++OUT = Path(__file__).resolve().parent
++ROOT = OUT.parents[4]
++BASE = "117ed60745402fe6964669866bd2287c9da192d9"
++THEOREM = "research/jobs/W16/q2-weight-degree-family-20260925/result.md"
++REVIEW = "research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md"
++DMIN, DMAX, RMAX = 3, 48, 72
++PALETTE = {"blue": "#0072B2", "orange": "#E69F00", "black": "#202020",
++           "gray": "#c4c4c4", "guide": "#727272", "shade": "#f7f7f7"}
++
++
++def classify(d, r):
++    top, source_gcd = 2*r <= 3*d, gcd(d, r) >= 3
++    if not top:
++        return "fails_top_bound"
++    if not source_gcd:
++        return "fails_gcd_filter"
++    if r > d or (r == d and d % 2):
++        return "excluded_by_reviewed_theorem"
++    return "residual_even_diagonal" if r == d else "residual_subdiagonal"
++
++
++rows = []
++for d in range(DMIN, DMAX + 1):
++    for r in range(RMAX + 1):
++        rows.append({"d": d, "R": r, "gcd_d_R": gcd(d, r),
++                     "passes_top_bound_2R_le_3d": int(2*r <= 3*d),
++                     "passes_G_ge_3": int(gcd(d, r) >= 3),
++                     "leading_weight_per_ratio_2R_minus_d": 2*r-d,
++                     "category": classify(d, r)})
++
++# Hand-derived checkpoints against the theorem, not a finite proof of it.
++checkpoints = {(3, 3): "excluded_by_reviewed_theorem",
++               (4, 4): "residual_even_diagonal",
++               (6, 9): "excluded_by_reviewed_theorem",
++               (6, 3): "residual_subdiagonal",
++               (9, 6): "residual_subdiagonal",
++               (3, 0): "residual_subdiagonal",
++               (5, 4): "fails_gcd_filter",
++               (6, 10): "fails_top_bound"}
++for point, expected in checkpoints.items():
++    assert classify(*point) == expected, (point, expected)
++
++with (OUT / "q2-residual-table.csv").open("w", newline="") as f:
++    writer = csv.DictWriter(f, fieldnames=list(rows[0]))
++    writer.writeheader()
++    writer.writerows(rows)
++
++plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 13,
++                     "axes.titlesize": 16, "axes.labelsize": 15,
++                     "svg.fonttype": "none", "hatch.linewidth": 0.45})
++
++
++def render(gray=False):
++    colors = dict(PALETTE)
++    if gray:
++        colors = {k: (0.2126*to_rgb(v)[0]+0.7152*to_rgb(v)[1]+0.0722*to_rgb(v)[2],)*3
++                  for k, v in colors.items()}
++    fig = plt.figure(figsize=(20, 14), dpi=300, facecolor="white")
++    ax = fig.add_axes([0.072, 0.14, 0.625, 0.72])
++    side = fig.add_axes([0.735, 0.14, 0.25, 0.72]); side.axis("off")
++    fig.text(0.072, 0.948, "q2 degree exclusions leave a subdiagonal region and the even diagonal",
++             fontsize=22, weight="semibold", va="top")
++    fig.text(0.072, 0.907, "Conditional on the exact actual chart  x = w²,  c = w³y + w²  (q = 2, e = 1, β = w²)",
++             fontsize=15, va="top")
++    xx = [DMIN-0.65, DMAX+0.65]
++    ax.fill_between(xx, [1.5*x for x in xx], RMAX+1, facecolor=colors["shade"],
++                    edgecolor=colors["gray"], hatch="///", linewidth=0, zorder=0)
++    styles = {
++        "fails_gcd_filter": dict(marker=".", s=8, c=[colors["gray"]], linewidths=0),
++        "residual_subdiagonal": dict(marker="o", s=39, facecolors="white", edgecolors=colors["blue"], linewidths=1.0),
++        "excluded_by_reviewed_theorem": dict(marker="x", s=44, c=[colors["orange"]], linewidths=1.4),
++        "residual_even_diagonal": dict(marker="s", s=55, facecolors="white", edgecolors=colors["black"], linewidths=1.35),
++    }
++    for category, style in styles.items():
++        data = [v for v in rows if v["category"] == category]
++        ax.scatter([v["d"] for v in data], [v["R"] for v in data], zorder=3, **style)
++    ax.plot(xx, [1.5*x for x in xx], color=colors["black"], ls="--", lw=1.1, zorder=1)
++    ax.plot(xx, xx, color=colors["black"], ls="-", lw=0.85, zorder=1)
++    ax.plot(xx, [0.5*x for x in xx], color=colors["guide"], ls="-.", lw=1.05, zorder=1)
++    ax.set(xlim=(DMIN-0.65, DMAX+0.65), ylim=(-1, RMAX+1),
++           xlabel="d = gcd(degᵧ P, degᵧ Q)  [integer degree]",
++           ylabel="R = degₓ ρ  [integer degree]")
++    ax.set_xticks(range(3, 49, 3)); ax.set_yticks(range(0, 73, 6))
++    ax.grid(color="#e6e6e6", lw=0.55, zorder=0)
++    ax.spines[["top", "right"]].set_visible(False)
++
++    handles = [
++        Line2D([], [], marker="x", color=colors["orange"], ls="none", markersize=9,
++               label="Excluded by the reviewed theorem"),
++        Line2D([], [], marker="o", markerfacecolor="white", markeredgecolor=colors["blue"],
++               color=colors["blue"], ls="none", markersize=8, label="Not excluded: R < d"),
++        Line2D([], [], marker="s", markerfacecolor="white", markeredgecolor=colors["black"],
++               color=colors["black"], ls="none", markersize=8, label="Not excluded: R = d, d even"),
++        Line2D([], [], marker=".", color=colors["gray"], ls="none", markersize=6,
++               label="Fails gcd(d, R) ≥ 3"),
++        Patch(facecolor=colors["shade"], edgecolor=colors["gray"], hatch="///",
++              label="Fails the top bound 2R ≤ 3d"),
++    ]
++    side.legend(handles=handles, loc="upper left", frameon=False, fontsize=12,
++                handletextpad=0.65, labelspacing=1.25, borderaxespad=0)
++    side.text(0, 0.64, "EXACT THEOREM", weight="bold", fontsize=13)
++    side.text(0, 0.60, "R > d is excluded.\nR = d is excluded when d is odd.\n\nFor every coprime h, k ≥ 2,\np = dh,  s = dk;  R = deg ρ.\nOnly the two displayed source filters\nare applied to this arithmetic lattice.",
++              va="top", linespacing=1.55, fontsize=12.5)
++    side.text(0, 0.345, "BOUNDARY GUIDES", weight="bold", fontsize=13)
++    side.text(0, 0.305, "Dashed: R = 3d/2  (top bound)\nSolid: R = d  (theorem threshold)\nDash-dot: R = d/2\n\nLeading weight νₕ = h(2R − d).\nIt is nonpositive at or below R = d/2;\nthat guide adds no exclusion.",
++              va="top", linespacing=1.5, fontsize=12.5)
++    fig.text(0.072, 0.068, "Window: 3 ≤ d ≤ 48, 0 ≤ R ≤ 72; linear integer axes. The theorem and residual formulas have no degree cap.",
++             fontsize=12.5)
++    fig.text(0.072, 0.042, "Unexcluded points are not realized sources. Chart admission, other β or (q, e), and W16 source-wide coverage remain separate.",
++             fontsize=12.5)
++    fig.text(0.072, 0.018, "Source: q2-weight-degree-family-20260925, result + independent Luna review. Advisory base: 117ed607. Exact rows: q2-residual-table.csv.",
++             fontsize=10.5, color=colors["guide"])
++    name = "q2-residual-map-gray" if gray else "q2-residual-map"
++    fig.savefig(OUT / (name + ".png"), dpi=300)
++    if not gray:
++        fig.savefig(OUT / (name + ".svg"))
++    plt.close(fig)
++
++
++render(); render(gray=True)
++def digest(path):
++    return hashlib.sha256(path.read_bytes()).hexdigest()
++meta = {"base_commit": BASE, "scope": "Exact admitted q=2,e=1,beta=w^2 chart only",
++        "window": {"d": [DMIN, DMAX], "R": [0, RMAX]}, "axis_scale": "linear",
++        "source_filters": ["gcd(d,R)>=3", "2R<=3d"],
++        "exclusion": "R>d or (R==d and d odd)", "unexcluded_is_realized": False,
++        "diagnostic_only": "R=d/2 marks h(2R-d)=0; adds no exclusion",
++        "color_palette": "Okabe-Ito blue/orange plus neutral grays; redundant markers",
++        "grayscale_method": "Re-render same data with Rec.709 luminance colors",
++        "matplotlib_version": matplotlib.__version__, "table_rows": len(rows),
++        "source_hashes": {p: digest(ROOT/p) for p in [THEOREM, REVIEW]},
++        "hand_checkpoint_count": len(checkpoints),
++        "outputs": {p.name: digest(p) for p in sorted(OUT.glob("q2-residual-*"))}}
++(OUT / "render-metadata.json").write_text(json.dumps(meta, indent=2)+"\n")
++print(json.dumps({"png_pixels": [6000, 4200], "table_rows": len(rows),
++                  "hand_checkpoints": "PASS", "source_hashes": meta["source_hashes"]}, indent=2))
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-residual-table.csv b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-residual-table.csv
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-residual-table.csv
+@@ -0,0 +1,3359 @@
++d,R,gcd_d_R,passes_top_bound_2R_le_3d,passes_G_ge_3,leading_weight_per_ratio_2R_minus_d,category
++3,0,3,1,1,-3,residual_subdiagonal
++3,1,1,1,0,-1,fails_gcd_filter
++3,2,1,1,0,1,fails_gcd_filter
++3,3,3,1,1,3,excluded_by_reviewed_theorem
++3,4,1,1,0,5,fails_gcd_filter
++3,5,1,0,0,7,fails_top_bound
++3,6,3,0,1,9,fails_top_bound
++3,7,1,0,0,11,fails_top_bound
++3,8,1,0,0,13,fails_top_bound
++3,9,3,0,1,15,fails_top_bound
++3,10,1,0,0,17,fails_top_bound
++3,11,1,0,0,19,fails_top_bound
++3,12,3,0,1,21,fails_top_bound
++3,13,1,0,0,23,fails_top_bound
++3,14,1,0,0,25,fails_top_bound
++3,15,3,0,1,27,fails_top_bound
++3,16,1,0,0,29,fails_top_bound
++3,17,1,0,0,31,fails_top_bound
++3,18,3,0,1,33,fails_top_bound
++3,19,1,0,0,35,fails_top_bound
++3,20,1,0,0,37,fails_top_bound
++3,21,3,0,1,39,fails_top_bound
++3,22,1,0,0,41,fails_top_bound
++3,23,1,0,0,43,fails_top_bound
++3,24,3,0,1,45,fails_top_bound
++3,25,1,0,0,47,fails_top_bound
++3,26,1,0,0,49,fails_top_bound
++3,27,3,0,1,51,fails_top_bound
++3,28,1,0,0,53,fails_top_bound
++3,29,1,0,0,55,fails_top_bound
++3,30,3,0,1,57,fails_top_bound
++3,31,1,0,0,59,fails_top_bound
++3,32,1,0,0,61,fails_top_bound
++3,33,3,0,1,63,fails_top_bound
++3,34,1,0,0,65,fails_top_bound
++3,35,1,0,0,67,fails_top_bound
++3,36,3,0,1,69,fails_top_bound
++3,37,1,0,0,71,fails_top_bound
++3,38,1,0,0,73,fails_top_bound
++3,39,3,0,1,75,fails_top_bound
++3,40,1,0,0,77,fails_top_bound
++3,41,1,0,0,79,fails_top_bound
++3,42,3,0,1,81,fails_top_bound
++3,43,1,0,0,83,fails_top_bound
++3,44,1,0,0,85,fails_top_bound
++3,45,3,0,1,87,fails_top_bound
++3,46,1,0,0,89,fails_top_bound
++3,47,1,0,0,91,fails_top_bound
++3,48,3,0,1,93,fails_top_bound
++3,49,1,0,0,95,fails_top_bound
++3,50,1,0,0,97,fails_top_bound
++3,51,3,0,1,99,fails_top_bound
++3,52,1,0,0,101,fails_top_bound
++3,53,1,0,0,103,fails_top_bound
++3,54,3,0,1,105,fails_top_bound
++3,55,1,0,0,107,fails_top_bound
++3,56,1,0,0,109,fails_top_bound
++3,57,3,0,1,111,fails_top_bound
++3,58,1,0,0,113,fails_top_bound
++3,59,1,0,0,115,fails_top_bound
++3,60,3,0,1,117,fails_top_bound
++3,61,1,0,0,119,fails_top_bound
++3,62,1,0,0,121,fails_top_bound
++3,63,3,0,1,123,fails_top_bound
++3,64,1,0,0,125,fails_top_bound
++3,65,1,0,0,127,fails_top_bound
++3,66,3,0,1,129,fails_top_bound
++3,67,1,0,0,131,fails_top_bound
++3,68,1,0,0,133,fails_top_bound
++3,69,3,0,1,135,fails_top_bound
++3,70,1,0,0,137,fails_top_bound
++3,71,1,0,0,139,fails_top_bound
++3,72,3,0,1,141,fails_top_bound
++4,0,4,1,1,-4,residual_subdiagonal
++4,1,1,1,0,-2,fails_gcd_filter
++4,2,2,1,0,0,fails_gcd_filter
++4,3,1,1,0,2,fails_gcd_filter
++4,4,4,1,1,4,residual_even_diagonal
++4,5,1,1,0,6,fails_gcd_filter
++4,6,2,1,0,8,fails_gcd_filter
++4,7,1,0,0,10,fails_top_bound
++4,8,4,0,1,12,fails_top_bound
++4,9,1,0,0,14,fails_top_bound
++4,10,2,0,0,16,fails_top_bound
++4,11,1,0,0,18,fails_top_bound
++4,12,4,0,1,20,fails_top_bound
++4,13,1,0,0,22,fails_top_bound
++4,14,2,0,0,24,fails_top_bound
++4,15,1,0,0,26,fails_top_bound
++4,16,4,0,1,28,fails_top_bound
++4,17,1,0,0,30,fails_top_bound
++4,18,2,0,0,32,fails_top_bound
++4,19,1,0,0,34,fails_top_bound
++4,20,4,0,1,36,fails_top_bound
++4,21,1,0,0,38,fails_top_bound
++4,22,2,0,0,40,fails_top_bound
++4,23,1,0,0,42,fails_top_bound
++4,24,4,0,1,44,fails_top_bound
++4,25,1,0,0,46,fails_top_bound
++4,26,2,0,0,48,fails_top_bound
++4,27,1,0,0,50,fails_top_bound
++4,28,4,0,1,52,fails_top_bound
++4,29,1,0,0,54,fails_top_bound
++4,30,2,0,0,56,fails_top_bound
++4,31,1,0,0,58,fails_top_bound
++4,32,4,0,1,60,fails_top_bound
++4,33,1,0,0,62,fails_top_bound
++4,34,2,0,0,64,fails_top_bound
++4,35,1,0,0,66,fails_top_bound
++4,36,4,0,1,68,fails_top_bound
++4,37,1,0,0,70,fails_top_bound
++4,38,2,0,0,72,fails_top_bound
++4,39,1,0,0,74,fails_top_bound
++4,40,4,0,1,76,fails_top_bound
++4,41,1,0,0,78,fails_top_bound
++4,42,2,0,0,80,fails_top_bound
++4,43,1,0,0,82,fails_top_bound
++4,44,4,0,1,84,fails_top_bound
++4,45,1,0,0,86,fails_top_bound
++4,46,2,0,0,88,fails_top_bound
++4,47,1,0,0,90,fails_top_bound
++4,48,4,0,1,92,fails_top_bound
++4,49,1,0,0,94,fails_top_bound
++4,50,2,0,0,96,fails_top_bound
++4,51,1,0,0,98,fails_top_bound
++4,52,4,0,1,100,fails_top_bound
++4,53,1,0,0,102,fails_top_bound
++4,54,2,0,0,104,fails_top_bound
++4,55,1,0,0,106,fails_top_bound
++4,56,4,0,1,108,fails_top_bound
++4,57,1,0,0,110,fails_top_bound
++4,58,2,0,0,112,fails_top_bound
++4,59,1,0,0,114,fails_top_bound
++4,60,4,0,1,116,fails_top_bound
++4,61,1,0,0,118,fails_top_bound
++4,62,2,0,0,120,fails_top_bound
++4,63,1,0,0,122,fails_top_bound
++4,64,4,0,1,124,fails_top_bound
++4,65,1,0,0,126,fails_top_bound
++4,66,2,0,0,128,fails_top_bound
++4,67,1,0,0,130,fails_top_bound
++4,68,4,0,1,132,fails_top_bound
++4,69,1,0,0,134,fails_top_bound
++4,70,2,0,0,136,fails_top_bound
++4,71,1,0,0,138,fails_top_bound
++4,72,4,0,1,140,fails_top_bound
++5,0,5,1,1,-5,residual_subdiagonal
++5,1,1,1,0,-3,fails_gcd_filter
++5,2,1,1,0,-1,fails_gcd_filter
++5,3,1,1,0,1,fails_gcd_filter
++5,4,1,1,0,3,fails_gcd_filter
++5,5,5,1,1,5,excluded_by_reviewed_theorem
++5,6,1,1,0,7,fails_gcd_filter
++5,7,1,1,0,9,fails_gcd_filter
++5,8,1,0,0,11,fails_top_bound
++5,9,1,0,0,13,fails_top_bound
++5,10,5,0,1,15,fails_top_bound
++5,11,1,0,0,17,fails_top_bound
++5,12,1,0,0,19,fails_top_bound
++5,13,1,0,0,21,fails_top_bound
++5,14,1,0,0,23,fails_top_bound
++5,15,5,0,1,25,fails_top_bound
++5,16,1,0,0,27,fails_top_bound
++5,17,1,0,0,29,fails_top_bound
++5,18,1,0,0,31,fails_top_bound
++5,19,1,0,0,33,fails_top_bound
++5,20,5,0,1,35,fails_top_bound
++5,21,1,0,0,37,fails_top_bound
++5,22,1,0,0,39,fails_top_bound
++5,23,1,0,0,41,fails_top_bound
++5,24,1,0,0,43,fails_top_bound
++5,25,5,0,1,45,fails_top_bound
++5,26,1,0,0,47,fails_top_bound
++5,27,1,0,0,49,fails_top_bound
++5,28,1,0,0,51,fails_top_bound
++5,29,1,0,0,53,fails_top_bound
++5,30,5,0,1,55,fails_top_bound
++5,31,1,0,0,57,fails_top_bound
++5,32,1,0,0,59,fails_top_bound
++5,33,1,0,0,61,fails_top_bound
++5,34,1,0,0,63,fails_top_bound
++5,35,5,0,1,65,fails_top_bound
++5,36,1,0,0,67,fails_top_bound
++5,37,1,0,0,69,fails_top_bound
++5,38,1,0,0,71,fails_top_bound
++5,39,1,0,0,73,fails_top_bound
++5,40,5,0,1,75,fails_top_bound
++5,41,1,0,0,77,fails_top_bound
++5,42,1,0,0,79,fails_top_bound
++5,43,1,0,0,81,fails_top_bound
++5,44,1,0,0,83,fails_top_bound
++5,45,5,0,1,85,fails_top_bound
++5,46,1,0,0,87,fails_top_bound
++5,47,1,0,0,89,fails_top_bound
++5,48,1,0,0,91,fails_top_bound
++5,49,1,0,0,93,fails_top_bound
++5,50,5,0,1,95,fails_top_bound
++5,51,1,0,0,97,fails_top_bound
++5,52,1,0,0,99,fails_top_bound
++5,53,1,0,0,101,fails_top_bound
++5,54,1,0,0,103,fails_top_bound
++5,55,5,0,1,105,fails_top_bound
++5,56,1,0,0,107,fails_top_bound
++5,57,1,0,0,109,fails_top_bound
++5,58,1,0,0,111,fails_top_bound
++5,59,1,0,0,113,fails_top_bound
++5,60,5,0,1,115,fails_top_bound
++5,61,1,0,0,117,fails_top_bound
++5,62,1,0,0,119,fails_top_bound
++5,63,1,0,0,121,fails_top_bound
++5,64,1,0,0,123,fails_top_bound
++5,65,5,0,1,125,fails_top_bound
++5,66,1,0,0,127,fails_top_bound
++5,67,1,0,0,129,fails_top_bound
++5,68,1,0,0,131,fails_top_bound
++5,69,1,0,0,133,fails_top_bound
++5,70,5,0,1,135,fails_top_bound
++5,71,1,0,0,137,fails_top_bound
++5,72,1,0,0,139,fails_top_bound
++6,0,6,1,1,-6,residual_subdiagonal
++6,1,1,1,0,-4,fails_gcd_filter
++6,2,2,1,0,-2,fails_gcd_filter
++6,3,3,1,1,0,residual_subdiagonal
++6,4,2,1,0,2,fails_gcd_filter
++6,5,1,1,0,4,fails_gcd_filter
++6,6,6,1,1,6,residual_even_diagonal
++6,7,1,1,0,8,fails_gcd_filter
++6,8,2,1,0,10,fails_gcd_filter
++6,9,3,1,1,12,excluded_by_reviewed_theorem
++6,10,2,0,0,14,fails_top_bound
++6,11,1,0,0,16,fails_top_bound
++6,12,6,0,1,18,fails_top_bound
++6,13,1,0,0,20,fails_top_bound
++6,14,2,0,0,22,fails_top_bound
++6,15,3,0,1,24,fails_top_bound
++6,16,2,0,0,26,fails_top_bound
++6,17,1,0,0,28,fails_top_bound
++6,18,6,0,1,30,fails_top_bound
++6,19,1,0,0,32,fails_top_bound
++6,20,2,0,0,34,fails_top_bound
++6,21,3,0,1,36,fails_top_bound
++6,22,2,0,0,38,fails_top_bound
++6,23,1,0,0,40,fails_top_bound
++6,24,6,0,1,42,fails_top_bound
++6,25,1,0,0,44,fails_top_bound
++6,26,2,0,0,46,fails_top_bound
++6,27,3,0,1,48,fails_top_bound
++6,28,2,0,0,50,fails_top_bound
++6,29,1,0,0,52,fails_top_bound
++6,30,6,0,1,54,fails_top_bound
++6,31,1,0,0,56,fails_top_bound
++6,32,2,0,0,58,fails_top_bound
++6,33,3,0,1,60,fails_top_bound
++6,34,2,0,0,62,fails_top_bound
++6,35,1,0,0,64,fails_top_bound
++6,36,6,0,1,66,fails_top_bound
++6,37,1,0,0,68,fails_top_bound
++6,38,2,0,0,70,fails_top_bound
++6,39,3,0,1,72,fails_top_bound
++6,40,2,0,0,74,fails_top_bound
++6,41,1,0,0,76,fails_top_bound
++6,42,6,0,1,78,fails_top_bound
++6,43,1,0,0,80,fails_top_bound
++6,44,2,0,0,82,fails_top_bound
++6,45,3,0,1,84,fails_top_bound
++6,46,2,0,0,86,fails_top_bound
++6,47,1,0,0,88,fails_top_bound
++6,48,6,0,1,90,fails_top_bound
++6,49,1,0,0,92,fails_top_bound
++6,50,2,0,0,94,fails_top_bound
++6,51,3,0,1,96,fails_top_bound
++6,52,2,0,0,98,fails_top_bound
++6,53,1,0,0,100,fails_top_bound
++6,54,6,0,1,102,fails_top_bound
++6,55,1,0,0,104,fails_top_bound
++6,56,2,0,0,106,fails_top_bound
++6,57,3,0,1,108,fails_top_bound
++6,58,2,0,0,110,fails_top_bound
++6,59,1,0,0,112,fails_top_bound
++6,60,6,0,1,114,fails_top_bound
++6,61,1,0,0,116,fails_top_bound
++6,62,2,0,0,118,fails_top_bound
++6,63,3,0,1,120,fails_top_bound
++6,64,2,0,0,122,fails_top_bound
++6,65,1,0,0,124,fails_top_bound
++6,66,6,0,1,126,fails_top_bound
++6,67,1,0,0,128,fails_top_bound
++6,68,2,0,0,130,fails_top_bound
++6,69,3,0,1,132,fails_top_bound
++6,70,2,0,0,134,fails_top_bound
++6,71,1,0,0,136,fails_top_bound
++6,72,6,0,1,138,fails_top_bound
++7,0,7,1,1,-7,residual_subdiagonal
++7,1,1,1,0,-5,fails_gcd_filter
++7,2,1,1,0,-3,fails_gcd_filter
++7,3,1,1,0,-1,fails_gcd_filter
++7,4,1,1,0,1,fails_gcd_filter
++7,5,1,1,0,3,fails_gcd_filter
++7,6,1,1,0,5,fails_gcd_filter
++7,7,7,1,1,7,excluded_by_reviewed_theorem
++7,8,1,1,0,9,fails_gcd_filter
++7,9,1,1,0,11,fails_gcd_filter
++7,10,1,1,0,13,fails_gcd_filter
++7,11,1,0,0,15,fails_top_bound
++7,12,1,0,0,17,fails_top_bound
++7,13,1,0,0,19,fails_top_bound
++7,14,7,0,1,21,fails_top_bound
++7,15,1,0,0,23,fails_top_bound
++7,16,1,0,0,25,fails_top_bound
++7,17,1,0,0,27,fails_top_bound
++7,18,1,0,0,29,fails_top_bound
++7,19,1,0,0,31,fails_top_bound
++7,20,1,0,0,33,fails_top_bound
++7,21,7,0,1,35,fails_top_bound
++7,22,1,0,0,37,fails_top_bound
++7,23,1,0,0,39,fails_top_bound
++7,24,1,0,0,41,fails_top_bound
++7,25,1,0,0,43,fails_top_bound
++7,26,1,0,0,45,fails_top_bound
++7,27,1,0,0,47,fails_top_bound
++7,28,7,0,1,49,fails_top_bound
++7,29,1,0,0,51,fails_top_bound
++7,30,1,0,0,53,fails_top_bound
++7,31,1,0,0,55,fails_top_bound
++7,32,1,0,0,57,fails_top_bound
++7,33,1,0,0,59,fails_top_bound
++7,34,1,0,0,61,fails_top_bound
++7,35,7,0,1,63,fails_top_bound
++7,36,1,0,0,65,fails_top_bound
++7,37,1,0,0,67,fails_top_bound
++7,38,1,0,0,69,fails_top_bound
++7,39,1,0,0,71,fails_top_bound
++7,40,1,0,0,73,fails_top_bound
++7,41,1,0,0,75,fails_top_bound
++7,42,7,0,1,77,fails_top_bound
++7,43,1,0,0,79,fails_top_bound
++7,44,1,0,0,81,fails_top_bound
++7,45,1,0,0,83,fails_top_bound
++7,46,1,0,0,85,fails_top_bound
++7,47,1,0,0,87,fails_top_bound
++7,48,1,0,0,89,fails_top_bound
++7,49,7,0,1,91,fails_top_bound
++7,50,1,0,0,93,fails_top_bound
++7,51,1,0,0,95,fails_top_bound
++7,52,1,0,0,97,fails_top_bound
++7,53,1,0,0,99,fails_top_bound
++7,54,1,0,0,101,fails_top_bound
++7,55,1,0,0,103,fails_top_bound
++7,56,7,0,1,105,fails_top_bound
++7,57,1,0,0,107,fails_top_bound
++7,58,1,0,0,109,fails_top_bound
++7,59,1,0,0,111,fails_top_bound
++7,60,1,0,0,113,fails_top_bound
++7,61,1,0,0,115,fails_top_bound
++7,62,1,0,0,117,fails_top_bound
++7,63,7,0,1,119,fails_top_bound
++7,64,1,0,0,121,fails_top_bound
++7,65,1,0,0,123,fails_top_bound
++7,66,1,0,0,125,fails_top_bound
++7,67,1,0,0,127,fails_top_bound
++7,68,1,0,0,129,fails_top_bound
++7,69,1,0,0,131,fails_top_bound
++7,70,7,0,1,133,fails_top_bound
++7,71,1,0,0,135,fails_top_bound
++7,72,1,0,0,137,fails_top_bound
++8,0,8,1,1,-8,residual_subdiagonal
++8,1,1,1,0,-6,fails_gcd_filter
++8,2,2,1,0,-4,fails_gcd_filter
++8,3,1,1,0,-2,fails_gcd_filter
++8,4,4,1,1,0,residual_subdiagonal
++8,5,1,1,0,2,fails_gcd_filter
++8,6,2,1,0,4,fails_gcd_filter
++8,7,1,1,0,6,fails_gcd_filter
++8,8,8,1,1,8,residual_even_diagonal
++8,9,1,1,0,10,fails_gcd_filter
++8,10,2,1,0,12,fails_gcd_filter
++8,11,1,1,0,14,fails_gcd_filter
++8,12,4,1,1,16,excluded_by_reviewed_theorem
++8,13,1,0,0,18,fails_top_bound
++8,14,2,0,0,20,fails_top_bound
++8,15,1,0,0,22,fails_top_bound
++8,16,8,0,1,24,fails_top_bound
++8,17,1,0,0,26,fails_top_bound
++8,18,2,0,0,28,fails_top_bound
++8,19,1,0,0,30,fails_top_bound
++8,20,4,0,1,32,fails_top_bound
++8,21,1,0,0,34,fails_top_bound
++8,22,2,0,0,36,fails_top_bound
++8,23,1,0,0,38,fails_top_bound
++8,24,8,0,1,40,fails_top_bound
++8,25,1,0,0,42,fails_top_bound
++8,26,2,0,0,44,fails_top_bound
++8,27,1,0,0,46,fails_top_bound
++8,28,4,0,1,48,fails_top_bound
++8,29,1,0,0,50,fails_top_bound
++8,30,2,0,0,52,fails_top_bound
++8,31,1,0,0,54,fails_top_bound
++8,32,8,0,1,56,fails_top_bound
++8,33,1,0,0,58,fails_top_bound
++8,34,2,0,0,60,fails_top_bound
++8,35,1,0,0,62,fails_top_bound
++8,36,4,0,1,64,fails_top_bound
++8,37,1,0,0,66,fails_top_bound
++8,38,2,0,0,68,fails_top_bound
++8,39,1,0,0,70,fails_top_bound
++8,40,8,0,1,72,fails_top_bound
++8,41,1,0,0,74,fails_top_bound
++8,42,2,0,0,76,fails_top_bound
++8,43,1,0,0,78,fails_top_bound
++8,44,4,0,1,80,fails_top_bound
++8,45,1,0,0,82,fails_top_bound
++8,46,2,0,0,84,fails_top_bound
++8,47,1,0,0,86,fails_top_bound
++8,48,8,0,1,88,fails_top_bound
++8,49,1,0,0,90,fails_top_bound
++8,50,2,0,0,92,fails_top_bound
++8,51,1,0,0,94,fails_top_bound
++8,52,4,0,1,96,fails_top_bound
++8,53,1,0,0,98,fails_top_bound
++8,54,2,0,0,100,fails_top_bound
++8,55,1,0,0,102,fails_top_bound
++8,56,8,0,1,104,fails_top_bound
++8,57,1,0,0,106,fails_top_bound
++8,58,2,0,0,108,fails_top_bound
++8,59,1,0,0,110,fails_top_bound
++8,60,4,0,1,112,fails_top_bound
++8,61,1,0,0,114,fails_top_bound
++8,62,2,0,0,116,fails_top_bound
++8,63,1,0,0,118,fails_top_bound
++8,64,8,0,1,120,fails_top_bound
++8,65,1,0,0,122,fails_top_bound
++8,66,2,0,0,124,fails_top_bound
++8,67,1,0,0,126,fails_top_bound
++8,68,4,0,1,128,fails_top_bound
++8,69,1,0,0,130,fails_top_bound
++8,70,2,0,0,132,fails_top_bound
++8,71,1,0,0,134,fails_top_bound
++8,72,8,0,1,136,fails_top_bound
++9,0,9,1,1,-9,residual_subdiagonal
++9,1,1,1,0,-7,fails_gcd_filter
++9,2,1,1,0,-5,fails_gcd_filter
++9,3,3,1,1,-3,residual_subdiagonal
++9,4,1,1,0,-1,fails_gcd_filter
++9,5,1,1,0,1,fails_gcd_filter
++9,6,3,1,1,3,residual_subdiagonal
++9,7,1,1,0,5,fails_gcd_filter
++9,8,1,1,0,7,fails_gcd_filter
++9,9,9,1,1,9,excluded_by_reviewed_theorem
++9,10,1,1,0,11,fails_gcd_filter
++9,11,1,1,0,13,fails_gcd_filter
++9,12,3,1,1,15,excluded_by_reviewed_theorem
++9,13,1,1,0,17,fails_gcd_filter
++9,14,1,0,0,19,fails_top_bound
++9,15,3,0,1,21,fails_top_bound
++9,16,1,0,0,23,fails_top_bound
++9,17,1,0,0,25,fails_top_bound
++9,18,9,0,1,27,fails_top_bound
++9,19,1,0,0,29,fails_top_bound
++9,20,1,0,0,31,fails_top_bound
++9,21,3,0,1,33,fails_top_bound
++9,22,1,0,0,35,fails_top_bound
++9,23,1,0,0,37,fails_top_bound
++9,24,3,0,1,39,fails_top_bound
++9,25,1,0,0,41,fails_top_bound
++9,26,1,0,0,43,fails_top_bound
++9,27,9,0,1,45,fails_top_bound
++9,28,1,0,0,47,fails_top_bound
++9,29,1,0,0,49,fails_top_bound
++9,30,3,0,1,51,fails_top_bound
++9,31,1,0,0,53,fails_top_bound
++9,32,1,0,0,55,fails_top_bound
++9,33,3,0,1,57,fails_top_bound
++9,34,1,0,0,59,fails_top_bound
++9,35,1,0,0,61,fails_top_bound
++9,36,9,0,1,63,fails_top_bound
++9,37,1,0,0,65,fails_top_bound
++9,38,1,0,0,67,fails_top_bound
++9,39,3,0,1,69,fails_top_bound
++9,40,1,0,0,71,fails_top_bound
++9,41,1,0,0,73,fails_top_bound
++9,42,3,0,1,75,fails_top_bound
++9,43,1,0,0,77,fails_top_bound
++9,44,1,0,0,79,fails_top_bound
++9,45,9,0,1,81,fails_top_bound
++9,46,1,0,0,83,fails_top_bound
++9,47,1,0,0,85,fails_top_bound
++9,48,3,0,1,87,fails_top_bound
++9,49,1,0,0,89,fails_top_bound
++9,50,1,0,0,91,fails_top_bound
++9,51,3,0,1,93,fails_top_bound
++9,52,1,0,0,95,fails_top_bound
++9,53,1,0,0,97,fails_top_bound
++9,54,9,0,1,99,fails_top_bound
++9,55,1,0,0,101,fails_top_bound
++9,56,1,0,0,103,fails_top_bound
++9,57,3,0,1,105,fails_top_bound
++9,58,1,0,0,107,fails_top_bound
++9,59,1,0,0,109,fails_top_bound
++9,60,3,0,1,111,fails_top_bound
++9,61,1,0,0,113,fails_top_bound
++9,62,1,0,0,115,fails_top_bound
++9,63,9,0,1,117,fails_top_bound
++9,64,1,0,0,119,fails_top_bound
++9,65,1,0,0,121,fails_top_bound
++9,66,3,0,1,123,fails_top_bound
++9,67,1,0,0,125,fails_top_bound
++9,68,1,0,0,127,fails_top_bound
++9,69,3,0,1,129,fails_top_bound
++9,70,1,0,0,131,fails_top_bound
++9,71,1,0,0,133,fails_top_bound
++9,72,9,0,1,135,fails_top_bound
++10,0,10,1,1,-10,residual_subdiagonal
++10,1,1,1,0,-8,fails_gcd_filter
++10,2,2,1,0,-6,fails_gcd_filter
++10,3,1,1,0,-4,fails_gcd_filter
++10,4,2,1,0,-2,fails_gcd_filter
++10,5,5,1,1,0,residual_subdiagonal
++10,6,2,1,0,2,fails_gcd_filter
++10,7,1,1,0,4,fails_gcd_filter
++10,8,2,1,0,6,fails_gcd_filter
++10,9,1,1,0,8,fails_gcd_filter
++10,10,10,1,1,10,residual_even_diagonal
++10,11,1,1,0,12,fails_gcd_filter
++10,12,2,1,0,14,fails_gcd_filter
++10,13,1,1,0,16,fails_gcd_filter
++10,14,2,1,0,18,fails_gcd_filter
++10,15,5,1,1,20,excluded_by_reviewed_theorem
++10,16,2,0,0,22,fails_top_bound
++10,17,1,0,0,24,fails_top_bound
++10,18,2,0,0,26,fails_top_bound
++10,19,1,0,0,28,fails_top_bound
++10,20,10,0,1,30,fails_top_bound
++10,21,1,0,0,32,fails_top_bound
++10,22,2,0,0,34,fails_top_bound
++10,23,1,0,0,36,fails_top_bound
++10,24,2,0,0,38,fails_top_bound
++10,25,5,0,1,40,fails_top_bound
++10,26,2,0,0,42,fails_top_bound
++10,27,1,0,0,44,fails_top_bound
++10,28,2,0,0,46,fails_top_bound
++10,29,1,0,0,48,fails_top_bound
++10,30,10,0,1,50,fails_top_bound
++10,31,1,0,0,52,fails_top_bound
++10,32,2,0,0,54,fails_top_bound
++10,33,1,0,0,56,fails_top_bound
++10,34,2,0,0,58,fails_top_bound
++10,35,5,0,1,60,fails_top_bound
++10,36,2,0,0,62,fails_top_bound
++10,37,1,0,0,64,fails_top_bound
++10,38,2,0,0,66,fails_top_bound
++10,39,1,0,0,68,fails_top_bound
++10,40,10,0,1,70,fails_top_bound
++10,41,1,0,0,72,fails_top_bound
++10,42,2,0,0,74,fails_top_bound
++10,43,1,0,0,76,fails_top_bound
++10,44,2,0,0,78,fails_top_bound
++10,45,5,0,1,80,fails_top_bound
++10,46,2,0,0,82,fails_top_bound
++10,47,1,0,0,84,fails_top_bound
++10,48,2,0,0,86,fails_top_bound
++10,49,1,0,0,88,fails_top_bound
++10,50,10,0,1,90,fails_top_bound
++10,51,1,0,0,92,fails_top_bound
++10,52,2,0,0,94,fails_top_bound
++10,53,1,0,0,96,fails_top_bound
++10,54,2,0,0,98,fails_top_bound
++10,55,5,0,1,100,fails_top_bound
++10,56,2,0,0,102,fails_top_bound
++10,57,1,0,0,104,fails_top_bound
++10,58,2,0,0,106,fails_top_bound
++10,59,1,0,0,108,fails_top_bound
++10,60,10,0,1,110,fails_top_bound
++10,61,1,0,0,112,fails_top_bound
++10,62,2,0,0,114,fails_top_bound
++10,63,1,0,0,116,fails_top_bound
++10,64,2,0,0,118,fails_top_bound
++10,65,5,0,1,120,fails_top_bound
++10,66,2,0,0,122,fails_top_bound
++10,67,1,0,0,124,fails_top_bound
++10,68,2,0,0,126,fails_top_bound
++10,69,1,0,0,128,fails_top_bound
++10,70,10,0,1,130,fails_top_bound
++10,71,1,0,0,132,fails_top_bound
++10,72,2,0,0,134,fails_top_bound
++11,0,11,1,1,-11,residual_subdiagonal
++11,1,1,1,0,-9,fails_gcd_filter
++11,2,1,1,0,-7,fails_gcd_filter
++11,3,1,1,0,-5,fails_gcd_filter
++11,4,1,1,0,-3,fails_gcd_filter
++11,5,1,1,0,-1,fails_gcd_filter
++11,6,1,1,0,1,fails_gcd_filter
++11,7,1,1,0,3,fails_gcd_filter
++11,8,1,1,0,5,fails_gcd_filter
++11,9,1,1,0,7,fails_gcd_filter
++11,10,1,1,0,9,fails_gcd_filter
++11,11,11,1,1,11,excluded_by_reviewed_theorem
++11,12,1,1,0,13,fails_gcd_filter
++11,13,1,1,0,15,fails_gcd_filter
++11,14,1,1,0,17,fails_gcd_filter
++11,15,1,1,0,19,fails_gcd_filter
++11,16,1,1,0,21,fails_gcd_filter
++11,17,1,0,0,23,fails_top_bound
++11,18,1,0,0,25,fails_top_bound
++11,19,1,0,0,27,fails_top_bound
++11,20,1,0,0,29,fails_top_bound
++11,21,1,0,0,31,fails_top_bound
++11,22,11,0,1,33,fails_top_bound
++11,23,1,0,0,35,fails_top_bound
++11,24,1,0,0,37,fails_top_bound
++11,25,1,0,0,39,fails_top_bound
++11,26,1,0,0,41,fails_top_bound
++11,27,1,0,0,43,fails_top_bound
++11,28,1,0,0,45,fails_top_bound
++11,29,1,0,0,47,fails_top_bound
++11,30,1,0,0,49,fails_top_bound
++11,31,1,0,0,51,fails_top_bound
++11,32,1,0,0,53,fails_top_bound
++11,33,11,0,1,55,fails_top_bound
++11,34,1,0,0,57,fails_top_bound
++11,35,1,0,0,59,fails_top_bound
++11,36,1,0,0,61,fails_top_bound
++11,37,1,0,0,63,fails_top_bound
++11,38,1,0,0,65,fails_top_bound
++11,39,1,0,0,67,fails_top_bound
++11,40,1,0,0,69,fails_top_bound
++11,41,1,0,0,71,fails_top_bound
++11,42,1,0,0,73,fails_top_bound
++11,43,1,0,0,75,fails_top_bound
++11,44,11,0,1,77,fails_top_bound
++11,45,1,0,0,79,fails_top_bound
++11,46,1,0,0,81,fails_top_bound
++11,47,1,0,0,83,fails_top_bound
++11,48,1,0,0,85,fails_top_bound
++11,49,1,0,0,87,fails_top_bound
++11,50,1,0,0,89,fails_top_bound
++11,51,1,0,0,91,fails_top_bound
++11,52,1,0,0,93,fails_top_bound
++11,53,1,0,0,95,fails_top_bound
++11,54,1,0,0,97,fails_top_bound
++11,55,11,0,1,99,fails_top_bound
++11,56,1,0,0,101,fails_top_bound
++11,57,1,0,0,103,fails_top_bound
++11,58,1,0,0,105,fails_top_bound
++11,59,1,0,0,107,fails_top_bound
++11,60,1,0,0,109,fails_top_bound
++11,61,1,0,0,111,fails_top_bound
++11,62,1,0,0,113,fails_top_bound
++11,63,1,0,0,115,fails_top_bound
++11,64,1,0,0,117,fails_top_bound
++11,65,1,0,0,119,fails_top_bound
++11,66,11,0,1,121,fails_top_bound
++11,67,1,0,0,123,fails_top_bound
++11,68,1,0,0,125,fails_top_bound
++11,69,1,0,0,127,fails_top_bound
++11,70,1,0,0,129,fails_top_bound
++11,71,1,0,0,131,fails_top_bound
++11,72,1,0,0,133,fails_top_bound
++12,0,12,1,1,-12,residual_subdiagonal
++12,1,1,1,0,-10,fails_gcd_filter
++12,2,2,1,0,-8,fails_gcd_filter
++12,3,3,1,1,-6,residual_subdiagonal
++12,4,4,1,1,-4,residual_subdiagonal
++12,5,1,1,0,-2,fails_gcd_filter
++12,6,6,1,1,0,residual_subdiagonal
++12,7,1,1,0,2,fails_gcd_filter
++12,8,4,1,1,4,residual_subdiagonal
++12,9,3,1,1,6,residual_subdiagonal
++12,10,2,1,0,8,fails_gcd_filter
++12,11,1,1,0,10,fails_gcd_filter
++12,12,12,1,1,12,residual_even_diagonal
++12,13,1,1,0,14,fails_gcd_filter
++12,14,2,1,0,16,fails_gcd_filter
++12,15,3,1,1,18,excluded_by_reviewed_theorem
++12,16,4,1,1,20,excluded_by_reviewed_theorem
++12,17,1,1,0,22,fails_gcd_filter
++12,18,6,1,1,24,excluded_by_reviewed_theorem
++12,19,1,0,0,26,fails_top_bound
++12,20,4,0,1,28,fails_top_bound
++12,21,3,0,1,30,fails_top_bound
++12,22,2,0,0,32,fails_top_bound
++12,23,1,0,0,34,fails_top_bound
++12,24,12,0,1,36,fails_top_bound
++12,25,1,0,0,38,fails_top_bound
++12,26,2,0,0,40,fails_top_bound
++12,27,3,0,1,42,fails_top_bound
++12,28,4,0,1,44,fails_top_bound
++12,29,1,0,0,46,fails_top_bound
++12,30,6,0,1,48,fails_top_bound
++12,31,1,0,0,50,fails_top_bound
++12,32,4,0,1,52,fails_top_bound
++12,33,3,0,1,54,fails_top_bound
++12,34,2,0,0,56,fails_top_bound
++12,35,1,0,0,58,fails_top_bound
++12,36,12,0,1,60,fails_top_bound
++12,37,1,0,0,62,fails_top_bound
++12,38,2,0,0,64,fails_top_bound
++12,39,3,0,1,66,fails_top_bound
++12,40,4,0,1,68,fails_top_bound
++12,41,1,0,0,70,fails_top_bound
++12,42,6,0,1,72,fails_top_bound
++12,43,1,0,0,74,fails_top_bound
++12,44,4,0,1,76,fails_top_bound
++12,45,3,0,1,78,fails_top_bound
++12,46,2,0,0,80,fails_top_bound
++12,47,1,0,0,82,fails_top_bound
++12,48,12,0,1,84,fails_top_bound
++12,49,1,0,0,86,fails_top_bound
++12,50,2,0,0,88,fails_top_bound
++12,51,3,0,1,90,fails_top_bound
++12,52,4,0,1,92,fails_top_bound
++12,53,1,0,0,94,fails_top_bound
++12,54,6,0,1,96,fails_top_bound
++12,55,1,0,0,98,fails_top_bound
++12,56,4,0,1,100,fails_top_bound
++12,57,3,0,1,102,fails_top_bound
++12,58,2,0,0,104,fails_top_bound
++12,59,1,0,0,106,fails_top_bound
++12,60,12,0,1,108,fails_top_bound
++12,61,1,0,0,110,fails_top_bound
++12,62,2,0,0,112,fails_top_bound
++12,63,3,0,1,114,fails_top_bound
++12,64,4,0,1,116,fails_top_bound
++12,65,1,0,0,118,fails_top_bound
++12,66,6,0,1,120,fails_top_bound
++12,67,1,0,0,122,fails_top_bound
++12,68,4,0,1,124,fails_top_bound
++12,69,3,0,1,126,fails_top_bound
++12,70,2,0,0,128,fails_top_bound
++12,71,1,0,0,130,fails_top_bound
++12,72,12,0,1,132,fails_top_bound
++13,0,13,1,1,-13,residual_subdiagonal
++13,1,1,1,0,-11,fails_gcd_filter
++13,2,1,1,0,-9,fails_gcd_filter
++13,3,1,1,0,-7,fails_gcd_filter
++13,4,1,1,0,-5,fails_gcd_filter
++13,5,1,1,0,-3,fails_gcd_filter
++13,6,1,1,0,-1,fails_gcd_filter
++13,7,1,1,0,1,fails_gcd_filter
++13,8,1,1,0,3,fails_gcd_filter
++13,9,1,1,0,5,fails_gcd_filter
++13,10,1,1,0,7,fails_gcd_filter
++13,11,1,1,0,9,fails_gcd_filter
++13,12,1,1,0,11,fails_gcd_filter
++13,13,13,1,1,13,excluded_by_reviewed_theorem
++13,14,1,1,0,15,fails_gcd_filter
++13,15,1,1,0,17,fails_gcd_filter
++13,16,1,1,0,19,fails_gcd_filter
++13,17,1,1,0,21,fails_gcd_filter
++13,18,1,1,0,23,fails_gcd_filter
++13,19,1,1,0,25,fails_gcd_filter
++13,20,1,0,0,27,fails_top_bound
++13,21,1,0,0,29,fails_top_bound
++13,22,1,0,0,31,fails_top_bound
++13,23,1,0,0,33,fails_top_bound
++13,24,1,0,0,35,fails_top_bound
++13,25,1,0,0,37,fails_top_bound
++13,26,13,0,1,39,fails_top_bound
++13,27,1,0,0,41,fails_top_bound
++13,28,1,0,0,43,fails_top_bound
++13,29,1,0,0,45,fails_top_bound
++13,30,1,0,0,47,fails_top_bound
++13,31,1,0,0,49,fails_top_bound
++13,32,1,0,0,51,fails_top_bound
++13,33,1,0,0,53,fails_top_bound
++13,34,1,0,0,55,fails_top_bound
++13,35,1,0,0,57,fails_top_bound
++13,36,1,0,0,59,fails_top_bound
++13,37,1,0,0,61,fails_top_bound
++13,38,1,0,0,63,fails_top_bound
++13,39,13,0,1,65,fails_top_bound
++13,40,1,0,0,67,fails_top_bound
++13,41,1,0,0,69,fails_top_bound
++13,42,1,0,0,71,fails_top_bound
++13,43,1,0,0,73,fails_top_bound
++13,44,1,0,0,75,fails_top_bound
++13,45,1,0,0,77,fails_top_bound
++13,46,1,0,0,79,fails_top_bound
++13,47,1,0,0,81,fails_top_bound
++13,48,1,0,0,83,fails_top_bound
++13,49,1,0,0,85,fails_top_bound
++13,50,1,0,0,87,fails_top_bound
++13,51,1,0,0,89,fails_top_bound
++13,52,13,0,1,91,fails_top_bound
++13,53,1,0,0,93,fails_top_bound
++13,54,1,0,0,95,fails_top_bound
++13,55,1,0,0,97,fails_top_bound
++13,56,1,0,0,99,fails_top_bound
++13,57,1,0,0,101,fails_top_bound
++13,58,1,0,0,103,fails_top_bound
++13,59,1,0,0,105,fails_top_bound
++13,60,1,0,0,107,fails_top_bound
++13,61,1,0,0,109,fails_top_bound
++13,62,1,0,0,111,fails_top_bound
++13,63,1,0,0,113,fails_top_bound
++13,64,1,0,0,115,fails_top_bound
++13,65,13,0,1,117,fails_top_bound
++13,66,1,0,0,119,fails_top_bound
++13,67,1,0,0,121,fails_top_bound
++13,68,1,0,0,123,fails_top_bound
++13,69,1,0,0,125,fails_top_bound
++13,70,1,0,0,127,fails_top_bound
++13,71,1,0,0,129,fails_top_bound
++13,72,1,0,0,131,fails_top_bound
++14,0,14,1,1,-14,residual_subdiagonal
++14,1,1,1,0,-12,fails_gcd_filter
++14,2,2,1,0,-10,fails_gcd_filter
++14,3,1,1,0,-8,fails_gcd_filter
++14,4,2,1,0,-6,fails_gcd_filter
++14,5,1,1,0,-4,fails_gcd_filter
++14,6,2,1,0,-2,fails_gcd_filter
++14,7,7,1,1,0,residual_subdiagonal
++14,8,2,1,0,2,fails_gcd_filter
++14,9,1,1,0,4,fails_gcd_filter
++14,10,2,1,0,6,fails_gcd_filter
++14,11,1,1,0,8,fails_gcd_filter
++14,12,2,1,0,10,fails_gcd_filter
++14,13,1,1,0,12,fails_gcd_filter
++14,14,14,1,1,14,residual_even_diagonal
++14,15,1,1,0,16,fails_gcd_filter
++14,16,2,1,0,18,fails_gcd_filter
++14,17,1,1,0,20,fails_gcd_filter
++14,18,2,1,0,22,fails_gcd_filter
++14,19,1,1,0,24,fails_gcd_filter
++14,20,2,1,0,26,fails_gcd_filter
++14,21,7,1,1,28,excluded_by_reviewed_theorem
++14,22,2,0,0,30,fails_top_bound
++14,23,1,0,0,32,fails_top_bound
++14,24,2,0,0,34,fails_top_bound
++14,25,1,0,0,36,fails_top_bound
++14,26,2,0,0,38,fails_top_bound
++14,27,1,0,0,40,fails_top_bound
++14,28,14,0,1,42,fails_top_bound
++14,29,1,0,0,44,fails_top_bound
++14,30,2,0,0,46,fails_top_bound
++14,31,1,0,0,48,fails_top_bound
++14,32,2,0,0,50,fails_top_bound
++14,33,1,0,0,52,fails_top_bound
++14,34,2,0,0,54,fails_top_bound
++14,35,7,0,1,56,fails_top_bound
++14,36,2,0,0,58,fails_top_bound
++14,37,1,0,0,60,fails_top_bound
++14,38,2,0,0,62,fails_top_bound
++14,39,1,0,0,64,fails_top_bound
++14,40,2,0,0,66,fails_top_bound
++14,41,1,0,0,68,fails_top_bound
++14,42,14,0,1,70,fails_top_bound
++14,43,1,0,0,72,fails_top_bound
++14,44,2,0,0,74,fails_top_bound
++14,45,1,0,0,76,fails_top_bound
++14,46,2,0,0,78,fails_top_bound
++14,47,1,0,0,80,fails_top_bound
++14,48,2,0,0,82,fails_top_bound
++14,49,7,0,1,84,fails_top_bound
++14,50,2,0,0,86,fails_top_bound
++14,51,1,0,0,88,fails_top_bound
++14,52,2,0,0,90,fails_top_bound
++14,53,1,0,0,92,fails_top_bound
++14,54,2,0,0,94,fails_top_bound
++14,55,1,0,0,96,fails_top_bound
++14,56,14,0,1,98,fails_top_bound
++14,57,1,0,0,100,fails_top_bound
++14,58,2,0,0,102,fails_top_bound
++14,59,1,0,0,104,fails_top_bound
++14,60,2,0,0,106,fails_top_bound
++14,61,1,0,0,108,fails_top_bound
++14,62,2,0,0,110,fails_top_bound
++14,63,7,0,1,112,fails_top_bound
++14,64,2,0,0,114,fails_top_bound
++14,65,1,0,0,116,fails_top_bound
++14,66,2,0,0,118,fails_top_bound
++14,67,1,0,0,120,fails_top_bound
++14,68,2,0,0,122,fails_top_bound
++14,69,1,0,0,124,fails_top_bound
++14,70,14,0,1,126,fails_top_bound
++14,71,1,0,0,128,fails_top_bound
++14,72,2,0,0,130,fails_top_bound
++15,0,15,1,1,-15,residual_subdiagonal
++15,1,1,1,0,-13,fails_gcd_filter
++15,2,1,1,0,-11,fails_gcd_filter
++15,3,3,1,1,-9,residual_subdiagonal
++15,4,1,1,0,-7,fails_gcd_filter
++15,5,5,1,1,-5,residual_subdiagonal
++15,6,3,1,1,-3,residual_subdiagonal
++15,7,1,1,0,-1,fails_gcd_filter
++15,8,1,1,0,1,fails_gcd_filter
++15,9,3,1,1,3,residual_subdiagonal
++15,10,5,1,1,5,residual_subdiagonal
++15,11,1,1,0,7,fails_gcd_filter
++15,12,3,1,1,9,residual_subdiagonal
++15,13,1,1,0,11,fails_gcd_filter
++15,14,1,1,0,13,fails_gcd_filter
++15,15,15,1,1,15,excluded_by_reviewed_theorem
++15,16,1,1,0,17,fails_gcd_filter
++15,17,1,1,0,19,fails_gcd_filter
++15,18,3,1,1,21,excluded_by_reviewed_theorem
++15,19,1,1,0,23,fails_gcd_filter
++15,20,5,1,1,25,excluded_by_reviewed_theorem
++15,21,3,1,1,27,excluded_by_reviewed_theorem
++15,22,1,1,0,29,fails_gcd_filter
++15,23,1,0,0,31,fails_top_bound
++15,24,3,0,1,33,fails_top_bound
++15,25,5,0,1,35,fails_top_bound
++15,26,1,0,0,37,fails_top_bound
++15,27,3,0,1,39,fails_top_bound
++15,28,1,0,0,41,fails_top_bound
++15,29,1,0,0,43,fails_top_bound
++15,30,15,0,1,45,fails_top_bound
++15,31,1,0,0,47,fails_top_bound
++15,32,1,0,0,49,fails_top_bound
++15,33,3,0,1,51,fails_top_bound
++15,34,1,0,0,53,fails_top_bound
++15,35,5,0,1,55,fails_top_bound
++15,36,3,0,1,57,fails_top_bound
++15,37,1,0,0,59,fails_top_bound
++15,38,1,0,0,61,fails_top_bound
++15,39,3,0,1,63,fails_top_bound
++15,40,5,0,1,65,fails_top_bound
++15,41,1,0,0,67,fails_top_bound
++15,42,3,0,1,69,fails_top_bound
++15,43,1,0,0,71,fails_top_bound
++15,44,1,0,0,73,fails_top_bound
++15,45,15,0,1,75,fails_top_bound
++15,46,1,0,0,77,fails_top_bound
++15,47,1,0,0,79,fails_top_bound
++15,48,3,0,1,81,fails_top_bound
++15,49,1,0,0,83,fails_top_bound
++15,50,5,0,1,85,fails_top_bound
++15,51,3,0,1,87,fails_top_bound
++15,52,1,0,0,89,fails_top_bound
++15,53,1,0,0,91,fails_top_bound
++15,54,3,0,1,93,fails_top_bound
++15,55,5,0,1,95,fails_top_bound
++15,56,1,0,0,97,fails_top_bound
++15,57,3,0,1,99,fails_top_bound
++15,58,1,0,0,101,fails_top_bound
++15,59,1,0,0,103,fails_top_bound
++15,60,15,0,1,105,fails_top_bound
++15,61,1,0,0,107,fails_top_bound
++15,62,1,0,0,109,fails_top_bound
++15,63,3,0,1,111,fails_top_bound
++15,64,1,0,0,113,fails_top_bound
++15,65,5,0,1,115,fails_top_bound
++15,66,3,0,1,117,fails_top_bound
++15,67,1,0,0,119,fails_top_bound
++15,68,1,0,0,121,fails_top_bound
++15,69,3,0,1,123,fails_top_bound
++15,70,5,0,1,125,fails_top_bound
++15,71,1,0,0,127,fails_top_bound
++15,72,3,0,1,129,fails_top_bound
++16,0,16,1,1,-16,residual_subdiagonal
++16,1,1,1,0,-14,fails_gcd_filter
++16,2,2,1,0,-12,fails_gcd_filter
++16,3,1,1,0,-10,fails_gcd_filter
++16,4,4,1,1,-8,residual_subdiagonal
++16,5,1,1,0,-6,fails_gcd_filter
++16,6,2,1,0,-4,fails_gcd_filter
++16,7,1,1,0,-2,fails_gcd_filter
++16,8,8,1,1,0,residual_subdiagonal
++16,9,1,1,0,2,fails_gcd_filter
++16,10,2,1,0,4,fails_gcd_filter
++16,11,1,1,0,6,fails_gcd_filter
++16,12,4,1,1,8,residual_subdiagonal
++16,13,1,1,0,10,fails_gcd_filter
++16,14,2,1,0,12,fails_gcd_filter
++16,15,1,1,0,14,fails_gcd_filter
++16,16,16,1,1,16,residual_even_diagonal
++16,17,1,1,0,18,fails_gcd_filter
++16,18,2,1,0,20,fails_gcd_filter
++16,19,1,1,0,22,fails_gcd_filter
++16,20,4,1,1,24,excluded_by_reviewed_theorem
++16,21,1,1,0,26,fails_gcd_filter
++16,22,2,1,0,28,fails_gcd_filter
++16,23,1,1,0,30,fails_gcd_filter
++16,24,8,1,1,32,excluded_by_reviewed_theorem
++16,25,1,0,0,34,fails_top_bound
++16,26,2,0,0,36,fails_top_bound
++16,27,1,0,0,38,fails_top_bound
++16,28,4,0,1,40,fails_top_bound
++16,29,1,0,0,42,fails_top_bound
++16,30,2,0,0,44,fails_top_bound
++16,31,1,0,0,46,fails_top_bound
++16,32,16,0,1,48,fails_top_bound
++16,33,1,0,0,50,fails_top_bound
++16,34,2,0,0,52,fails_top_bound
++16,35,1,0,0,54,fails_top_bound
++16,36,4,0,1,56,fails_top_bound
++16,37,1,0,0,58,fails_top_bound
++16,38,2,0,0,60,fails_top_bound
++16,39,1,0,0,62,fails_top_bound
++16,40,8,0,1,64,fails_top_bound
++16,41,1,0,0,66,fails_top_bound
++16,42,2,0,0,68,fails_top_bound
++16,43,1,0,0,70,fails_top_bound
++16,44,4,0,1,72,fails_top_bound
++16,45,1,0,0,74,fails_top_bound
++16,46,2,0,0,76,fails_top_bound
++16,47,1,0,0,78,fails_top_bound
++16,48,16,0,1,80,fails_top_bound
++16,49,1,0,0,82,fails_top_bound
++16,50,2,0,0,84,fails_top_bound
++16,51,1,0,0,86,fails_top_bound
++16,52,4,0,1,88,fails_top_bound
++16,53,1,0,0,90,fails_top_bound
++16,54,2,0,0,92,fails_top_bound
++16,55,1,0,0,94,fails_top_bound
++16,56,8,0,1,96,fails_top_bound
++16,57,1,0,0,98,fails_top_bound
++16,58,2,0,0,100,fails_top_bound
++16,59,1,0,0,102,fails_top_bound
++16,60,4,0,1,104,fails_top_bound
++16,61,1,0,0,106,fails_top_bound
++16,62,2,0,0,108,fails_top_bound
++16,63,1,0,0,110,fails_top_bound
++16,64,16,0,1,112,fails_top_bound
++16,65,1,0,0,114,fails_top_bound
++16,66,2,0,0,116,fails_top_bound
++16,67,1,0,0,118,fails_top_bound
++16,68,4,0,1,120,fails_top_bound
++16,69,1,0,0,122,fails_top_bound
++16,70,2,0,0,124,fails_top_bound
++16,71,1,0,0,126,fails_top_bound
++16,72,8,0,1,128,fails_top_bound
++17,0,17,1,1,-17,residual_subdiagonal
++17,1,1,1,0,-15,fails_gcd_filter
++17,2,1,1,0,-13,fails_gcd_filter
++17,3,1,1,0,-11,fails_gcd_filter
++17,4,1,1,0,-9,fails_gcd_filter
++17,5,1,1,0,-7,fails_gcd_filter
++17,6,1,1,0,-5,fails_gcd_filter
++17,7,1,1,0,-3,fails_gcd_filter
++17,8,1,1,0,-1,fails_gcd_filter
++17,9,1,1,0,1,fails_gcd_filter
++17,10,1,1,0,3,fails_gcd_filter
++17,11,1,1,0,5,fails_gcd_filter
++17,12,1,1,0,7,fails_gcd_filter
++17,13,1,1,0,9,fails_gcd_filter
++17,14,1,1,0,11,fails_gcd_filter
++17,15,1,1,0,13,fails_gcd_filter
++17,16,1,1,0,15,fails_gcd_filter
++17,17,17,1,1,17,excluded_by_reviewed_theorem
++17,18,1,1,0,19,fails_gcd_filter
++17,19,1,1,0,21,fails_gcd_filter
++17,20,1,1,0,23,fails_gcd_filter
++17,21,1,1,0,25,fails_gcd_filter
++17,22,1,1,0,27,fails_gcd_filter
++17,23,1,1,0,29,fails_gcd_filter
++17,24,1,1,0,31,fails_gcd_filter
++17,25,1,1,0,33,fails_gcd_filter
++17,26,1,0,0,35,fails_top_bound
++17,27,1,0,0,37,fails_top_bound
++17,28,1,0,0,39,fails_top_bound
++17,29,1,0,0,41,fails_top_bound
++17,30,1,0,0,43,fails_top_bound
++17,31,1,0,0,45,fails_top_bound
++17,32,1,0,0,47,fails_top_bound
++17,33,1,0,0,49,fails_top_bound
++17,34,17,0,1,51,fails_top_bound
++17,35,1,0,0,53,fails_top_bound
++17,36,1,0,0,55,fails_top_bound
++17,37,1,0,0,57,fails_top_bound
++17,38,1,0,0,59,fails_top_bound
++17,39,1,0,0,61,fails_top_bound
++17,40,1,0,0,63,fails_top_bound
++17,41,1,0,0,65,fails_top_bound
++17,42,1,0,0,67,fails_top_bound
++17,43,1,0,0,69,fails_top_bound
++17,44,1,0,0,71,fails_top_bound
++17,45,1,0,0,73,fails_top_bound
++17,46,1,0,0,75,fails_top_bound
++17,47,1,0,0,77,fails_top_bound
++17,48,1,0,0,79,fails_top_bound
++17,49,1,0,0,81,fails_top_bound
++17,50,1,0,0,83,fails_top_bound
++17,51,17,0,1,85,fails_top_bound
++17,52,1,0,0,87,fails_top_bound
++17,53,1,0,0,89,fails_top_bound
++17,54,1,0,0,91,fails_top_bound
++17,55,1,0,0,93,fails_top_bound
++17,56,1,0,0,95,fails_top_bound
++17,57,1,0,0,97,fails_top_bound
++17,58,1,0,0,99,fails_top_bound
++17,59,1,0,0,101,fails_top_bound
++17,60,1,0,0,103,fails_top_bound
++17,61,1,0,0,105,fails_top_bound
++17,62,1,0,0,107,fails_top_bound
++17,63,1,0,0,109,fails_top_bound
++17,64,1,0,0,111,fails_top_bound
++17,65,1,0,0,113,fails_top_bound
++17,66,1,0,0,115,fails_top_bound
++17,67,1,0,0,117,fails_top_bound
++17,68,17,0,1,119,fails_top_bound
++17,69,1,0,0,121,fails_top_bound
++17,70,1,0,0,123,fails_top_bound
++17,71,1,0,0,125,fails_top_bound
++17,72,1,0,0,127,fails_top_bound
++18,0,18,1,1,-18,residual_subdiagonal
++18,1,1,1,0,-16,fails_gcd_filter
++18,2,2,1,0,-14,fails_gcd_filter
++18,3,3,1,1,-12,residual_subdiagonal
++18,4,2,1,0,-10,fails_gcd_filter
++18,5,1,1,0,-8,fails_gcd_filter
++18,6,6,1,1,-6,residual_subdiagonal
++18,7,1,1,0,-4,fails_gcd_filter
++18,8,2,1,0,-2,fails_gcd_filter
++18,9,9,1,1,0,residual_subdiagonal
++18,10,2,1,0,2,fails_gcd_filter
++18,11,1,1,0,4,fails_gcd_filter
++18,12,6,1,1,6,residual_subdiagonal
++18,13,1,1,0,8,fails_gcd_filter
++18,14,2,1,0,10,fails_gcd_filter
++18,15,3,1,1,12,residual_subdiagonal
++18,16,2,1,0,14,fails_gcd_filter
++18,17,1,1,0,16,fails_gcd_filter
++18,18,18,1,1,18,residual_even_diagonal
++18,19,1,1,0,20,fails_gcd_filter
++18,20,2,1,0,22,fails_gcd_filter
++18,21,3,1,1,24,excluded_by_reviewed_theorem
++18,22,2,1,0,26,fails_gcd_filter
++18,23,1,1,0,28,fails_gcd_filter
++18,24,6,1,1,30,excluded_by_reviewed_theorem
++18,25,1,1,0,32,fails_gcd_filter
++18,26,2,1,0,34,fails_gcd_filter
++18,27,9,1,1,36,excluded_by_reviewed_theorem
++18,28,2,0,0,38,fails_top_bound
++18,29,1,0,0,40,fails_top_bound
++18,30,6,0,1,42,fails_top_bound
++18,31,1,0,0,44,fails_top_bound
++18,32,2,0,0,46,fails_top_bound
++18,33,3,0,1,48,fails_top_bound
++18,34,2,0,0,50,fails_top_bound
++18,35,1,0,0,52,fails_top_bound
++18,36,18,0,1,54,fails_top_bound
++18,37,1,0,0,56,fails_top_bound
++18,38,2,0,0,58,fails_top_bound
++18,39,3,0,1,60,fails_top_bound
++18,40,2,0,0,62,fails_top_bound
++18,41,1,0,0,64,fails_top_bound
++18,42,6,0,1,66,fails_top_bound
++18,43,1,0,0,68,fails_top_bound
++18,44,2,0,0,70,fails_top_bound
++18,45,9,0,1,72,fails_top_bound
++18,46,2,0,0,74,fails_top_bound
++18,47,1,0,0,76,fails_top_bound
++18,48,6,0,1,78,fails_top_bound
++18,49,1,0,0,80,fails_top_bound
++18,50,2,0,0,82,fails_top_bound
++18,51,3,0,1,84,fails_top_bound
++18,52,2,0,0,86,fails_top_bound
++18,53,1,0,0,88,fails_top_bound
++18,54,18,0,1,90,fails_top_bound
++18,55,1,0,0,92,fails_top_bound
++18,56,2,0,0,94,fails_top_bound
++18,57,3,0,1,96,fails_top_bound
++18,58,2,0,0,98,fails_top_bound
++18,59,1,0,0,100,fails_top_bound
++18,60,6,0,1,102,fails_top_bound
++18,61,1,0,0,104,fails_top_bound
++18,62,2,0,0,106,fails_top_bound
++18,63,9,0,1,108,fails_top_bound
++18,64,2,0,0,110,fails_top_bound
++18,65,1,0,0,112,fails_top_bound
++18,66,6,0,1,114,fails_top_bound
++18,67,1,0,0,116,fails_top_bound
++18,68,2,0,0,118,fails_top_bound
++18,69,3,0,1,120,fails_top_bound
++18,70,2,0,0,122,fails_top_bound
++18,71,1,0,0,124,fails_top_bound
++18,72,18,0,1,126,fails_top_bound
++19,0,19,1,1,-19,residual_subdiagonal
++19,1,1,1,0,-17,fails_gcd_filter
++19,2,1,1,0,-15,fails_gcd_filter
++19,3,1,1,0,-13,fails_gcd_filter
++19,4,1,1,0,-11,fails_gcd_filter
++19,5,1,1,0,-9,fails_gcd_filter
++19,6,1,1,0,-7,fails_gcd_filter
++19,7,1,1,0,-5,fails_gcd_filter
++19,8,1,1,0,-3,fails_gcd_filter
++19,9,1,1,0,-1,fails_gcd_filter
++19,10,1,1,0,1,fails_gcd_filter
++19,11,1,1,0,3,fails_gcd_filter
++19,12,1,1,0,5,fails_gcd_filter
++19,13,1,1,0,7,fails_gcd_filter
++19,14,1,1,0,9,fails_gcd_filter
++19,15,1,1,0,11,fails_gcd_filter
++19,16,1,1,0,13,fails_gcd_filter
++19,17,1,1,0,15,fails_gcd_filter
++19,18,1,1,0,17,fails_gcd_filter
++19,19,19,1,1,19,excluded_by_reviewed_theorem
++19,20,1,1,0,21,fails_gcd_filter
++19,21,1,1,0,23,fails_gcd_filter
++19,22,1,1,0,25,fails_gcd_filter
++19,23,1,1,0,27,fails_gcd_filter
++19,24,1,1,0,29,fails_gcd_filter
++19,25,1,1,0,31,fails_gcd_filter
++19,26,1,1,0,33,fails_gcd_filter
++19,27,1,1,0,35,fails_gcd_filter
++19,28,1,1,0,37,fails_gcd_filter
++19,29,1,0,0,39,fails_top_bound
++19,30,1,0,0,41,fails_top_bound
++19,31,1,0,0,43,fails_top_bound
++19,32,1,0,0,45,fails_top_bound
++19,33,1,0,0,47,fails_top_bound
++19,34,1,0,0,49,fails_top_bound
++19,35,1,0,0,51,fails_top_bound
++19,36,1,0,0,53,fails_top_bound
++19,37,1,0,0,55,fails_top_bound
++19,38,19,0,1,57,fails_top_bound
++19,39,1,0,0,59,fails_top_bound
++19,40,1,0,0,61,fails_top_bound
++19,41,1,0,0,63,fails_top_bound
++19,42,1,0,0,65,fails_top_bound
++19,43,1,0,0,67,fails_top_bound
++19,44,1,0,0,69,fails_top_bound
++19,45,1,0,0,71,fails_top_bound
++19,46,1,0,0,73,fails_top_bound
++19,47,1,0,0,75,fails_top_bound
++19,48,1,0,0,77,fails_top_bound
++19,49,1,0,0,79,fails_top_bound
++19,50,1,0,0,81,fails_top_bound
++19,51,1,0,0,83,fails_top_bound
++19,52,1,0,0,85,fails_top_bound
++19,53,1,0,0,87,fails_top_bound
++19,54,1,0,0,89,fails_top_bound
++19,55,1,0,0,91,fails_top_bound
++19,56,1,0,0,93,fails_top_bound
++19,57,19,0,1,95,fails_top_bound
++19,58,1,0,0,97,fails_top_bound
++19,59,1,0,0,99,fails_top_bound
++19,60,1,0,0,101,fails_top_bound
++19,61,1,0,0,103,fails_top_bound
++19,62,1,0,0,105,fails_top_bound
++19,63,1,0,0,107,fails_top_bound
++19,64,1,0,0,109,fails_top_bound
++19,65,1,0,0,111,fails_top_bound
++19,66,1,0,0,113,fails_top_bound
++19,67,1,0,0,115,fails_top_bound
++19,68,1,0,0,117,fails_top_bound
++19,69,1,0,0,119,fails_top_bound
++19,70,1,0,0,121,fails_top_bound
++19,71,1,0,0,123,fails_top_bound
++19,72,1,0,0,125,fails_top_bound
++20,0,20,1,1,-20,residual_subdiagonal
++20,1,1,1,0,-18,fails_gcd_filter
++20,2,2,1,0,-16,fails_gcd_filter
++20,3,1,1,0,-14,fails_gcd_filter
++20,4,4,1,1,-12,residual_subdiagonal
++20,5,5,1,1,-10,residual_subdiagonal
++20,6,2,1,0,-8,fails_gcd_filter
++20,7,1,1,0,-6,fails_gcd_filter
++20,8,4,1,1,-4,residual_subdiagonal
++20,9,1,1,0,-2,fails_gcd_filter
++20,10,10,1,1,0,residual_subdiagonal
++20,11,1,1,0,2,fails_gcd_filter
++20,12,4,1,1,4,residual_subdiagonal
++20,13,1,1,0,6,fails_gcd_filter
++20,14,2,1,0,8,fails_gcd_filter
++20,15,5,1,1,10,residual_subdiagonal
++20,16,4,1,1,12,residual_subdiagonal
++20,17,1,1,0,14,fails_gcd_filter
++20,18,2,1,0,16,fails_gcd_filter
++20,19,1,1,0,18,fails_gcd_filter
++20,20,20,1,1,20,residual_even_diagonal
++20,21,1,1,0,22,fails_gcd_filter
++20,22,2,1,0,24,fails_gcd_filter
++20,23,1,1,0,26,fails_gcd_filter
++20,24,4,1,1,28,excluded_by_reviewed_theorem
++20,25,5,1,1,30,excluded_by_reviewed_theorem
++20,26,2,1,0,32,fails_gcd_filter
++20,27,1,1,0,34,fails_gcd_filter
++20,28,4,1,1,36,excluded_by_reviewed_theorem
++20,29,1,1,0,38,fails_gcd_filter
++20,30,10,1,1,40,excluded_by_reviewed_theorem
++20,31,1,0,0,42,fails_top_bound
++20,32,4,0,1,44,fails_top_bound
++20,33,1,0,0,46,fails_top_bound
++20,34,2,0,0,48,fails_top_bound
++20,35,5,0,1,50,fails_top_bound
++20,36,4,0,1,52,fails_top_bound
++20,37,1,0,0,54,fails_top_bound
++20,38,2,0,0,56,fails_top_bound
++20,39,1,0,0,58,fails_top_bound
++20,40,20,0,1,60,fails_top_bound
++20,41,1,0,0,62,fails_top_bound
++20,42,2,0,0,64,fails_top_bound
++20,43,1,0,0,66,fails_top_bound
++20,44,4,0,1,68,fails_top_bound
++20,45,5,0,1,70,fails_top_bound
++20,46,2,0,0,72,fails_top_bound
++20,47,1,0,0,74,fails_top_bound
++20,48,4,0,1,76,fails_top_bound
++20,49,1,0,0,78,fails_top_bound
++20,50,10,0,1,80,fails_top_bound
++20,51,1,0,0,82,fails_top_bound
++20,52,4,0,1,84,fails_top_bound
++20,53,1,0,0,86,fails_top_bound
++20,54,2,0,0,88,fails_top_bound
++20,55,5,0,1,90,fails_top_bound
++20,56,4,0,1,92,fails_top_bound
++20,57,1,0,0,94,fails_top_bound
++20,58,2,0,0,96,fails_top_bound
++20,59,1,0,0,98,fails_top_bound
++20,60,20,0,1,100,fails_top_bound
++20,61,1,0,0,102,fails_top_bound
++20,62,2,0,0,104,fails_top_bound
++20,63,1,0,0,106,fails_top_bound
++20,64,4,0,1,108,fails_top_bound
++20,65,5,0,1,110,fails_top_bound
++20,66,2,0,0,112,fails_top_bound
++20,67,1,0,0,114,fails_top_bound
++20,68,4,0,1,116,fails_top_bound
++20,69,1,0,0,118,fails_top_bound
++20,70,10,0,1,120,fails_top_bound
++20,71,1,0,0,122,fails_top_bound
++20,72,4,0,1,124,fails_top_bound
++21,0,21,1,1,-21,residual_subdiagonal
++21,1,1,1,0,-19,fails_gcd_filter
++21,2,1,1,0,-17,fails_gcd_filter
++21,3,3,1,1,-15,residual_subdiagonal
++21,4,1,1,0,-13,fails_gcd_filter
++21,5,1,1,0,-11,fails_gcd_filter
++21,6,3,1,1,-9,residual_subdiagonal
++21,7,7,1,1,-7,residual_subdiagonal
++21,8,1,1,0,-5,fails_gcd_filter
++21,9,3,1,1,-3,residual_subdiagonal
++21,10,1,1,0,-1,fails_gcd_filter
++21,11,1,1,0,1,fails_gcd_filter
++21,12,3,1,1,3,residual_subdiagonal
++21,13,1,1,0,5,fails_gcd_filter
++21,14,7,1,1,7,residual_subdiagonal
++21,15,3,1,1,9,residual_subdiagonal
++21,16,1,1,0,11,fails_gcd_filter
++21,17,1,1,0,13,fails_gcd_filter
++21,18,3,1,1,15,residual_subdiagonal
++21,19,1,1,0,17,fails_gcd_filter
++21,20,1,1,0,19,fails_gcd_filter
++21,21,21,1,1,21,excluded_by_reviewed_theorem
++21,22,1,1,0,23,fails_gcd_filter
++21,23,1,1,0,25,fails_gcd_filter
++21,24,3,1,1,27,excluded_by_reviewed_theorem
++21,25,1,1,0,29,fails_gcd_filter
++21,26,1,1,0,31,fails_gcd_filter
++21,27,3,1,1,33,excluded_by_reviewed_theorem
++21,28,7,1,1,35,excluded_by_reviewed_theorem
++21,29,1,1,0,37,fails_gcd_filter
++21,30,3,1,1,39,excluded_by_reviewed_theorem
++21,31,1,1,0,41,fails_gcd_filter
++21,32,1,0,0,43,fails_top_bound
++21,33,3,0,1,45,fails_top_bound
++21,34,1,0,0,47,fails_top_bound
++21,35,7,0,1,49,fails_top_bound
++21,36,3,0,1,51,fails_top_bound
++21,37,1,0,0,53,fails_top_bound
++21,38,1,0,0,55,fails_top_bound
++21,39,3,0,1,57,fails_top_bound
++21,40,1,0,0,59,fails_top_bound
++21,41,1,0,0,61,fails_top_bound
++21,42,21,0,1,63,fails_top_bound
++21,43,1,0,0,65,fails_top_bound
++21,44,1,0,0,67,fails_top_bound
++21,45,3,0,1,69,fails_top_bound
++21,46,1,0,0,71,fails_top_bound
++21,47,1,0,0,73,fails_top_bound
++21,48,3,0,1,75,fails_top_bound
++21,49,7,0,1,77,fails_top_bound
++21,50,1,0,0,79,fails_top_bound
++21,51,3,0,1,81,fails_top_bound
++21,52,1,0,0,83,fails_top_bound
++21,53,1,0,0,85,fails_top_bound
++21,54,3,0,1,87,fails_top_bound
++21,55,1,0,0,89,fails_top_bound
++21,56,7,0,1,91,fails_top_bound
++21,57,3,0,1,93,fails_top_bound
++21,58,1,0,0,95,fails_top_bound
++21,59,1,0,0,97,fails_top_bound
++21,60,3,0,1,99,fails_top_bound
++21,61,1,0,0,101,fails_top_bound
++21,62,1,0,0,103,fails_top_bound
++21,63,21,0,1,105,fails_top_bound
++21,64,1,0,0,107,fails_top_bound
++21,65,1,0,0,109,fails_top_bound
++21,66,3,0,1,111,fails_top_bound
++21,67,1,0,0,113,fails_top_bound
++21,68,1,0,0,115,fails_top_bound
++21,69,3,0,1,117,fails_top_bound
++21,70,7,0,1,119,fails_top_bound
++21,71,1,0,0,121,fails_top_bound
++21,72,3,0,1,123,fails_top_bound
++22,0,22,1,1,-22,residual_subdiagonal
++22,1,1,1,0,-20,fails_gcd_filter
++22,2,2,1,0,-18,fails_gcd_filter
++22,3,1,1,0,-16,fails_gcd_filter
++22,4,2,1,0,-14,fails_gcd_filter
++22,5,1,1,0,-12,fails_gcd_filter
++22,6,2,1,0,-10,fails_gcd_filter
++22,7,1,1,0,-8,fails_gcd_filter
++22,8,2,1,0,-6,fails_gcd_filter
++22,9,1,1,0,-4,fails_gcd_filter
++22,10,2,1,0,-2,fails_gcd_filter
++22,11,11,1,1,0,residual_subdiagonal
++22,12,2,1,0,2,fails_gcd_filter
++22,13,1,1,0,4,fails_gcd_filter
++22,14,2,1,0,6,fails_gcd_filter
++22,15,1,1,0,8,fails_gcd_filter
++22,16,2,1,0,10,fails_gcd_filter
++22,17,1,1,0,12,fails_gcd_filter
++22,18,2,1,0,14,fails_gcd_filter
++22,19,1,1,0,16,fails_gcd_filter
++22,20,2,1,0,18,fails_gcd_filter
++22,21,1,1,0,20,fails_gcd_filter
++22,22,22,1,1,22,residual_even_diagonal
++22,23,1,1,0,24,fails_gcd_filter
++22,24,2,1,0,26,fails_gcd_filter
++22,25,1,1,0,28,fails_gcd_filter
++22,26,2,1,0,30,fails_gcd_filter
++22,27,1,1,0,32,fails_gcd_filter
++22,28,2,1,0,34,fails_gcd_filter
++22,29,1,1,0,36,fails_gcd_filter
++22,30,2,1,0,38,fails_gcd_filter
++22,31,1,1,0,40,fails_gcd_filter
++22,32,2,1,0,42,fails_gcd_filter
++22,33,11,1,1,44,excluded_by_reviewed_theorem
++22,34,2,0,0,46,fails_top_bound
++22,35,1,0,0,48,fails_top_bound
++22,36,2,0,0,50,fails_top_bound
++22,37,1,0,0,52,fails_top_bound
++22,38,2,0,0,54,fails_top_bound
++22,39,1,0,0,56,fails_top_bound
++22,40,2,0,0,58,fails_top_bound
++22,41,1,0,0,60,fails_top_bound
++22,42,2,0,0,62,fails_top_bound
++22,43,1,0,0,64,fails_top_bound
++22,44,22,0,1,66,fails_top_bound
++22,45,1,0,0,68,fails_top_bound
++22,46,2,0,0,70,fails_top_bound
++22,47,1,0,0,72,fails_top_bound
++22,48,2,0,0,74,fails_top_bound
++22,49,1,0,0,76,fails_top_bound
++22,50,2,0,0,78,fails_top_bound
++22,51,1,0,0,80,fails_top_bound
++22,52,2,0,0,82,fails_top_bound
++22,53,1,0,0,84,fails_top_bound
++22,54,2,0,0,86,fails_top_bound
++22,55,11,0,1,88,fails_top_bound
++22,56,2,0,0,90,fails_top_bound
++22,57,1,0,0,92,fails_top_bound
++22,58,2,0,0,94,fails_top_bound
++22,59,1,0,0,96,fails_top_bound
++22,60,2,0,0,98,fails_top_bound
++22,61,1,0,0,100,fails_top_bound
++22,62,2,0,0,102,fails_top_bound
++22,63,1,0,0,104,fails_top_bound
++22,64,2,0,0,106,fails_top_bound
++22,65,1,0,0,108,fails_top_bound
++22,66,22,0,1,110,fails_top_bound
++22,67,1,0,0,112,fails_top_bound
++22,68,2,0,0,114,fails_top_bound
++22,69,1,0,0,116,fails_top_bound
++22,70,2,0,0,118,fails_top_bound
++22,71,1,0,0,120,fails_top_bound
++22,72,2,0,0,122,fails_top_bound
++23,0,23,1,1,-23,residual_subdiagonal
++23,1,1,1,0,-21,fails_gcd_filter
++23,2,1,1,0,-19,fails_gcd_filter
++23,3,1,1,0,-17,fails_gcd_filter
++23,4,1,1,0,-15,fails_gcd_filter
++23,5,1,1,0,-13,fails_gcd_filter
++23,6,1,1,0,-11,fails_gcd_filter
++23,7,1,1,0,-9,fails_gcd_filter
++23,8,1,1,0,-7,fails_gcd_filter
++23,9,1,1,0,-5,fails_gcd_filter
++23,10,1,1,0,-3,fails_gcd_filter
++23,11,1,1,0,-1,fails_gcd_filter
++23,12,1,1,0,1,fails_gcd_filter
++23,13,1,1,0,3,fails_gcd_filter
++23,14,1,1,0,5,fails_gcd_filter
++23,15,1,1,0,7,fails_gcd_filter
++23,16,1,1,0,9,fails_gcd_filter
++23,17,1,1,0,11,fails_gcd_filter
++23,18,1,1,0,13,fails_gcd_filter
++23,19,1,1,0,15,fails_gcd_filter
++23,20,1,1,0,17,fails_gcd_filter
++23,21,1,1,0,19,fails_gcd_filter
++23,22,1,1,0,21,fails_gcd_filter
++23,23,23,1,1,23,excluded_by_reviewed_theorem
++23,24,1,1,0,25,fails_gcd_filter
++23,25,1,1,0,27,fails_gcd_filter
++23,26,1,1,0,29,fails_gcd_filter
++23,27,1,1,0,31,fails_gcd_filter
++23,28,1,1,0,33,fails_gcd_filter
++23,29,1,1,0,35,fails_gcd_filter
++23,30,1,1,0,37,fails_gcd_filter
++23,31,1,1,0,39,fails_gcd_filter
++23,32,1,1,0,41,fails_gcd_filter
++23,33,1,1,0,43,fails_gcd_filter
++23,34,1,1,0,45,fails_gcd_filter
++23,35,1,0,0,47,fails_top_bound
++23,36,1,0,0,49,fails_top_bound
++23,37,1,0,0,51,fails_top_bound
++23,38,1,0,0,53,fails_top_bound
++23,39,1,0,0,55,fails_top_bound
++23,40,1,0,0,57,fails_top_bound
++23,41,1,0,0,59,fails_top_bound
++23,42,1,0,0,61,fails_top_bound
++23,43,1,0,0,63,fails_top_bound
++23,44,1,0,0,65,fails_top_bound
++23,45,1,0,0,67,fails_top_bound
++23,46,23,0,1,69,fails_top_bound
++23,47,1,0,0,71,fails_top_bound
++23,48,1,0,0,73,fails_top_bound
++23,49,1,0,0,75,fails_top_bound
++23,50,1,0,0,77,fails_top_bound
++23,51,1,0,0,79,fails_top_bound
++23,52,1,0,0,81,fails_top_bound
++23,53,1,0,0,83,fails_top_bound
++23,54,1,0,0,85,fails_top_bound
++23,55,1,0,0,87,fails_top_bound
++23,56,1,0,0,89,fails_top_bound
++23,57,1,0,0,91,fails_top_bound
++23,58,1,0,0,93,fails_top_bound
++23,59,1,0,0,95,fails_top_bound
++23,60,1,0,0,97,fails_top_bound
++23,61,1,0,0,99,fails_top_bound
++23,62,1,0,0,101,fails_top_bound
++23,63,1,0,0,103,fails_top_bound
++23,64,1,0,0,105,fails_top_bound
++23,65,1,0,0,107,fails_top_bound
++23,66,1,0,0,109,fails_top_bound
++23,67,1,0,0,111,fails_top_bound
++23,68,1,0,0,113,fails_top_bound
++23,69,23,0,1,115,fails_top_bound
++23,70,1,0,0,117,fails_top_bound
++23,71,1,0,0,119,fails_top_bound
++23,72,1,0,0,121,fails_top_bound
++24,0,24,1,1,-24,residual_subdiagonal
++24,1,1,1,0,-22,fails_gcd_filter
++24,2,2,1,0,-20,fails_gcd_filter
++24,3,3,1,1,-18,residual_subdiagonal
++24,4,4,1,1,-16,residual_subdiagonal
++24,5,1,1,0,-14,fails_gcd_filter
++24,6,6,1,1,-12,residual_subdiagonal
++24,7,1,1,0,-10,fails_gcd_filter
++24,8,8,1,1,-8,residual_subdiagonal
++24,9,3,1,1,-6,residual_subdiagonal
++24,10,2,1,0,-4,fails_gcd_filter
++24,11,1,1,0,-2,fails_gcd_filter
++24,12,12,1,1,0,residual_subdiagonal
++24,13,1,1,0,2,fails_gcd_filter
++24,14,2,1,0,4,fails_gcd_filter
++24,15,3,1,1,6,residual_subdiagonal
++24,16,8,1,1,8,residual_subdiagonal
++24,17,1,1,0,10,fails_gcd_filter
++24,18,6,1,1,12,residual_subdiagonal
++24,19,1,1,0,14,fails_gcd_filter
++24,20,4,1,1,16,residual_subdiagonal
++24,21,3,1,1,18,residual_subdiagonal
++24,22,2,1,0,20,fails_gcd_filter
++24,23,1,1,0,22,fails_gcd_filter
++24,24,24,1,1,24,residual_even_diagonal
++24,25,1,1,0,26,fails_gcd_filter
++24,26,2,1,0,28,fails_gcd_filter
++24,27,3,1,1,30,excluded_by_reviewed_theorem
++24,28,4,1,1,32,excluded_by_reviewed_theorem
++24,29,1,1,0,34,fails_gcd_filter
++24,30,6,1,1,36,excluded_by_reviewed_theorem
++24,31,1,1,0,38,fails_gcd_filter
++24,32,8,1,1,40,excluded_by_reviewed_theorem
++24,33,3,1,1,42,excluded_by_reviewed_theorem
++24,34,2,1,0,44,fails_gcd_filter
++24,35,1,1,0,46,fails_gcd_filter
++24,36,12,1,1,48,excluded_by_reviewed_theorem
++24,37,1,0,0,50,fails_top_bound
++24,38,2,0,0,52,fails_top_bound
++24,39,3,0,1,54,fails_top_bound
++24,40,8,0,1,56,fails_top_bound
++24,41,1,0,0,58,fails_top_bound
++24,42,6,0,1,60,fails_top_bound
++24,43,1,0,0,62,fails_top_bound
++24,44,4,0,1,64,fails_top_bound
++24,45,3,0,1,66,fails_top_bound
++24,46,2,0,0,68,fails_top_bound
++24,47,1,0,0,70,fails_top_bound
++24,48,24,0,1,72,fails_top_bound
++24,49,1,0,0,74,fails_top_bound
++24,50,2,0,0,76,fails_top_bound
++24,51,3,0,1,78,fails_top_bound
++24,52,4,0,1,80,fails_top_bound
++24,53,1,0,0,82,fails_top_bound
++24,54,6,0,1,84,fails_top_bound
++24,55,1,0,0,86,fails_top_bound
++24,56,8,0,1,88,fails_top_bound
++24,57,3,0,1,90,fails_top_bound
++24,58,2,0,0,92,fails_top_bound
++24,59,1,0,0,94,fails_top_bound
++24,60,12,0,1,96,fails_top_bound
++24,61,1,0,0,98,fails_top_bound
++24,62,2,0,0,100,fails_top_bound
++24,63,3,0,1,102,fails_top_bound
++24,64,8,0,1,104,fails_top_bound
++24,65,1,0,0,106,fails_top_bound
++24,66,6,0,1,108,fails_top_bound
++24,67,1,0,0,110,fails_top_bound
++24,68,4,0,1,112,fails_top_bound
++24,69,3,0,1,114,fails_top_bound
++24,70,2,0,0,116,fails_top_bound
++24,71,1,0,0,118,fails_top_bound
++24,72,24,0,1,120,fails_top_bound
++25,0,25,1,1,-25,residual_subdiagonal
++25,1,1,1,0,-23,fails_gcd_filter
++25,2,1,1,0,-21,fails_gcd_filter
++25,3,1,1,0,-19,fails_gcd_filter
++25,4,1,1,0,-17,fails_gcd_filter
++25,5,5,1,1,-15,residual_subdiagonal
++25,6,1,1,0,-13,fails_gcd_filter
++25,7,1,1,0,-11,fails_gcd_filter
++25,8,1,1,0,-9,fails_gcd_filter
++25,9,1,1,0,-7,fails_gcd_filter
++25,10,5,1,1,-5,residual_subdiagonal
++25,11,1,1,0,-3,fails_gcd_filter
++25,12,1,1,0,-1,fails_gcd_filter
++25,13,1,1,0,1,fails_gcd_filter
++25,14,1,1,0,3,fails_gcd_filter
++25,15,5,1,1,5,residual_subdiagonal
++25,16,1,1,0,7,fails_gcd_filter
++25,17,1,1,0,9,fails_gcd_filter
++25,18,1,1,0,11,fails_gcd_filter
++25,19,1,1,0,13,fails_gcd_filter
++25,20,5,1,1,15,residual_subdiagonal
++25,21,1,1,0,17,fails_gcd_filter
++25,22,1,1,0,19,fails_gcd_filter
++25,23,1,1,0,21,fails_gcd_filter
++25,24,1,1,0,23,fails_gcd_filter
++25,25,25,1,1,25,excluded_by_reviewed_theorem
++25,26,1,1,0,27,fails_gcd_filter
++25,27,1,1,0,29,fails_gcd_filter
++25,28,1,1,0,31,fails_gcd_filter
++25,29,1,1,0,33,fails_gcd_filter
++25,30,5,1,1,35,excluded_by_reviewed_theorem
++25,31,1,1,0,37,fails_gcd_filter
++25,32,1,1,0,39,fails_gcd_filter
++25,33,1,1,0,41,fails_gcd_filter
++25,34,1,1,0,43,fails_gcd_filter
++25,35,5,1,1,45,excluded_by_reviewed_theorem
++25,36,1,1,0,47,fails_gcd_filter
++25,37,1,1,0,49,fails_gcd_filter
++25,38,1,0,0,51,fails_top_bound
++25,39,1,0,0,53,fails_top_bound
++25,40,5,0,1,55,fails_top_bound
++25,41,1,0,0,57,fails_top_bound
++25,42,1,0,0,59,fails_top_bound
++25,43,1,0,0,61,fails_top_bound
++25,44,1,0,0,63,fails_top_bound
++25,45,5,0,1,65,fails_top_bound
++25,46,1,0,0,67,fails_top_bound
++25,47,1,0,0,69,fails_top_bound
++25,48,1,0,0,71,fails_top_bound
++25,49,1,0,0,73,fails_top_bound
++25,50,25,0,1,75,fails_top_bound
++25,51,1,0,0,77,fails_top_bound
++25,52,1,0,0,79,fails_top_bound
++25,53,1,0,0,81,fails_top_bound
++25,54,1,0,0,83,fails_top_bound
++25,55,5,0,1,85,fails_top_bound
++25,56,1,0,0,87,fails_top_bound
++25,57,1,0,0,89,fails_top_bound
++25,58,1,0,0,91,fails_top_bound
++25,59,1,0,0,93,fails_top_bound
++25,60,5,0,1,95,fails_top_bound
++25,61,1,0,0,97,fails_top_bound
++25,62,1,0,0,99,fails_top_bound
++25,63,1,0,0,101,fails_top_bound
++25,64,1,0,0,103,fails_top_bound
++25,65,5,0,1,105,fails_top_bound
++25,66,1,0,0,107,fails_top_bound
++25,67,1,0,0,109,fails_top_bound
++25,68,1,0,0,111,fails_top_bound
++25,69,1,0,0,113,fails_top_bound
++25,70,5,0,1,115,fails_top_bound
++25,71,1,0,0,117,fails_top_bound
++25,72,1,0,0,119,fails_top_bound
++26,0,26,1,1,-26,residual_subdiagonal
++26,1,1,1,0,-24,fails_gcd_filter
++26,2,2,1,0,-22,fails_gcd_filter
++26,3,1,1,0,-20,fails_gcd_filter
++26,4,2,1,0,-18,fails_gcd_filter
++26,5,1,1,0,-16,fails_gcd_filter
++26,6,2,1,0,-14,fails_gcd_filter
++26,7,1,1,0,-12,fails_gcd_filter
++26,8,2,1,0,-10,fails_gcd_filter
++26,9,1,1,0,-8,fails_gcd_filter
++26,10,2,1,0,-6,fails_gcd_filter
++26,11,1,1,0,-4,fails_gcd_filter
++26,12,2,1,0,-2,fails_gcd_filter
++26,13,13,1,1,0,residual_subdiagonal
++26,14,2,1,0,2,fails_gcd_filter
++26,15,1,1,0,4,fails_gcd_filter
++26,16,2,1,0,6,fails_gcd_filter
++26,17,1,1,0,8,fails_gcd_filter
++26,18,2,1,0,10,fails_gcd_filter
++26,19,1,1,0,12,fails_gcd_filter
++26,20,2,1,0,14,fails_gcd_filter
++26,21,1,1,0,16,fails_gcd_filter
++26,22,2,1,0,18,fails_gcd_filter
++26,23,1,1,0,20,fails_gcd_filter
++26,24,2,1,0,22,fails_gcd_filter
++26,25,1,1,0,24,fails_gcd_filter
++26,26,26,1,1,26,residual_even_diagonal
++26,27,1,1,0,28,fails_gcd_filter
++26,28,2,1,0,30,fails_gcd_filter
++26,29,1,1,0,32,fails_gcd_filter
++26,30,2,1,0,34,fails_gcd_filter
++26,31,1,1,0,36,fails_gcd_filter
++26,32,2,1,0,38,fails_gcd_filter
++26,33,1,1,0,40,fails_gcd_filter
++26,34,2,1,0,42,fails_gcd_filter
++26,35,1,1,0,44,fails_gcd_filter
++26,36,2,1,0,46,fails_gcd_filter
++26,37,1,1,0,48,fails_gcd_filter
++26,38,2,1,0,50,fails_gcd_filter
++26,39,13,1,1,52,excluded_by_reviewed_theorem
++26,40,2,0,0,54,fails_top_bound
++26,41,1,0,0,56,fails_top_bound
++26,42,2,0,0,58,fails_top_bound
++26,43,1,0,0,60,fails_top_bound
++26,44,2,0,0,62,fails_top_bound
++26,45,1,0,0,64,fails_top_bound
++26,46,2,0,0,66,fails_top_bound
++26,47,1,0,0,68,fails_top_bound
++26,48,2,0,0,70,fails_top_bound
++26,49,1,0,0,72,fails_top_bound
++26,50,2,0,0,74,fails_top_bound
++26,51,1,0,0,76,fails_top_bound
++26,52,26,0,1,78,fails_top_bound
++26,53,1,0,0,80,fails_top_bound
++26,54,2,0,0,82,fails_top_bound
++26,55,1,0,0,84,fails_top_bound
++26,56,2,0,0,86,fails_top_bound
++26,57,1,0,0,88,fails_top_bound
++26,58,2,0,0,90,fails_top_bound
++26,59,1,0,0,92,fails_top_bound
++26,60,2,0,0,94,fails_top_bound
++26,61,1,0,0,96,fails_top_bound
++26,62,2,0,0,98,fails_top_bound
++26,63,1,0,0,100,fails_top_bound
++26,64,2,0,0,102,fails_top_bound
++26,65,13,0,1,104,fails_top_bound
++26,66,2,0,0,106,fails_top_bound
++26,67,1,0,0,108,fails_top_bound
++26,68,2,0,0,110,fails_top_bound
++26,69,1,0,0,112,fails_top_bound
++26,70,2,0,0,114,fails_top_bound
++26,71,1,0,0,116,fails_top_bound
++26,72,2,0,0,118,fails_top_bound
++27,0,27,1,1,-27,residual_subdiagonal
++27,1,1,1,0,-25,fails_gcd_filter
++27,2,1,1,0,-23,fails_gcd_filter
++27,3,3,1,1,-21,residual_subdiagonal
++27,4,1,1,0,-19,fails_gcd_filter
++27,5,1,1,0,-17,fails_gcd_filter
++27,6,3,1,1,-15,residual_subdiagonal
++27,7,1,1,0,-13,fails_gcd_filter
++27,8,1,1,0,-11,fails_gcd_filter
++27,9,9,1,1,-9,residual_subdiagonal
++27,10,1,1,0,-7,fails_gcd_filter
++27,11,1,1,0,-5,fails_gcd_filter
++27,12,3,1,1,-3,residual_subdiagonal
++27,13,1,1,0,-1,fails_gcd_filter
++27,14,1,1,0,1,fails_gcd_filter
++27,15,3,1,1,3,residual_subdiagonal
++27,16,1,1,0,5,fails_gcd_filter
++27,17,1,1,0,7,fails_gcd_filter
++27,18,9,1,1,9,residual_subdiagonal
++27,19,1,1,0,11,fails_gcd_filter
++27,20,1,1,0,13,fails_gcd_filter
++27,21,3,1,1,15,residual_subdiagonal
++27,22,1,1,0,17,fails_gcd_filter
++27,23,1,1,0,19,fails_gcd_filter
++27,24,3,1,1,21,residual_subdiagonal
++27,25,1,1,0,23,fails_gcd_filter
++27,26,1,1,0,25,fails_gcd_filter
++27,27,27,1,1,27,excluded_by_reviewed_theorem
++27,28,1,1,0,29,fails_gcd_filter
++27,29,1,1,0,31,fails_gcd_filter
++27,30,3,1,1,33,excluded_by_reviewed_theorem
++27,31,1,1,0,35,fails_gcd_filter
++27,32,1,1,0,37,fails_gcd_filter
++27,33,3,1,1,39,excluded_by_reviewed_theorem
++27,34,1,1,0,41,fails_gcd_filter
++27,35,1,1,0,43,fails_gcd_filter
++27,36,9,1,1,45,excluded_by_reviewed_theorem
++27,37,1,1,0,47,fails_gcd_filter
++27,38,1,1,0,49,fails_gcd_filter
++27,39,3,1,1,51,excluded_by_reviewed_theorem
++27,40,1,1,0,53,fails_gcd_filter
++27,41,1,0,0,55,fails_top_bound
++27,42,3,0,1,57,fails_top_bound
++27,43,1,0,0,59,fails_top_bound
++27,44,1,0,0,61,fails_top_bound
++27,45,9,0,1,63,fails_top_bound
++27,46,1,0,0,65,fails_top_bound
++27,47,1,0,0,67,fails_top_bound
++27,48,3,0,1,69,fails_top_bound
++27,49,1,0,0,71,fails_top_bound
++27,50,1,0,0,73,fails_top_bound
++27,51,3,0,1,75,fails_top_bound
++27,52,1,0,0,77,fails_top_bound
++27,53,1,0,0,79,fails_top_bound
++27,54,27,0,1,81,fails_top_bound
++27,55,1,0,0,83,fails_top_bound
++27,56,1,0,0,85,fails_top_bound
++27,57,3,0,1,87,fails_top_bound
++27,58,1,0,0,89,fails_top_bound
++27,59,1,0,0,91,fails_top_bound
++27,60,3,0,1,93,fails_top_bound
++27,61,1,0,0,95,fails_top_bound
++27,62,1,0,0,97,fails_top_bound
++27,63,9,0,1,99,fails_top_bound
++27,64,1,0,0,101,fails_top_bound
++27,65,1,0,0,103,fails_top_bound
++27,66,3,0,1,105,fails_top_bound
++27,67,1,0,0,107,fails_top_bound
++27,68,1,0,0,109,fails_top_bound
++27,69,3,0,1,111,fails_top_bound
++27,70,1,0,0,113,fails_top_bound
++27,71,1,0,0,115,fails_top_bound
++27,72,9,0,1,117,fails_top_bound
++28,0,28,1,1,-28,residual_subdiagonal
++28,1,1,1,0,-26,fails_gcd_filter
++28,2,2,1,0,-24,fails_gcd_filter
++28,3,1,1,0,-22,fails_gcd_filter
++28,4,4,1,1,-20,residual_subdiagonal
++28,5,1,1,0,-18,fails_gcd_filter
++28,6,2,1,0,-16,fails_gcd_filter
++28,7,7,1,1,-14,residual_subdiagonal
++28,8,4,1,1,-12,residual_subdiagonal
++28,9,1,1,0,-10,fails_gcd_filter
++28,10,2,1,0,-8,fails_gcd_filter
++28,11,1,1,0,-6,fails_gcd_filter
++28,12,4,1,1,-4,residual_subdiagonal
++28,13,1,1,0,-2,fails_gcd_filter
++28,14,14,1,1,0,residual_subdiagonal
++28,15,1,1,0,2,fails_gcd_filter
++28,16,4,1,1,4,residual_subdiagonal
++28,17,1,1,0,6,fails_gcd_filter
++28,18,2,1,0,8,fails_gcd_filter
++28,19,1,1,0,10,fails_gcd_filter
++28,20,4,1,1,12,residual_subdiagonal
++28,21,7,1,1,14,residual_subdiagonal
++28,22,2,1,0,16,fails_gcd_filter
++28,23,1,1,0,18,fails_gcd_filter
++28,24,4,1,1,20,residual_subdiagonal
++28,25,1,1,0,22,fails_gcd_filter
++28,26,2,1,0,24,fails_gcd_filter
++28,27,1,1,0,26,fails_gcd_filter
++28,28,28,1,1,28,residual_even_diagonal
++28,29,1,1,0,30,fails_gcd_filter
++28,30,2,1,0,32,fails_gcd_filter
++28,31,1,1,0,34,fails_gcd_filter
++28,32,4,1,1,36,excluded_by_reviewed_theorem
++28,33,1,1,0,38,fails_gcd_filter
++28,34,2,1,0,40,fails_gcd_filter
++28,35,7,1,1,42,excluded_by_reviewed_theorem
++28,36,4,1,1,44,excluded_by_reviewed_theorem
++28,37,1,1,0,46,fails_gcd_filter
++28,38,2,1,0,48,fails_gcd_filter
++28,39,1,1,0,50,fails_gcd_filter
++28,40,4,1,1,52,excluded_by_reviewed_theorem
++28,41,1,1,0,54,fails_gcd_filter
++28,42,14,1,1,56,excluded_by_reviewed_theorem
++28,43,1,0,0,58,fails_top_bound
++28,44,4,0,1,60,fails_top_bound
++28,45,1,0,0,62,fails_top_bound
++28,46,2,0,0,64,fails_top_bound
++28,47,1,0,0,66,fails_top_bound
++28,48,4,0,1,68,fails_top_bound
++28,49,7,0,1,70,fails_top_bound
++28,50,2,0,0,72,fails_top_bound
++28,51,1,0,0,74,fails_top_bound
++28,52,4,0,1,76,fails_top_bound
++28,53,1,0,0,78,fails_top_bound
++28,54,2,0,0,80,fails_top_bound
++28,55,1,0,0,82,fails_top_bound
++28,56,28,0,1,84,fails_top_bound
++28,57,1,0,0,86,fails_top_bound
++28,58,2,0,0,88,fails_top_bound
++28,59,1,0,0,90,fails_top_bound
++28,60,4,0,1,92,fails_top_bound
++28,61,1,0,0,94,fails_top_bound
++28,62,2,0,0,96,fails_top_bound
++28,63,7,0,1,98,fails_top_bound
++28,64,4,0,1,100,fails_top_bound
++28,65,1,0,0,102,fails_top_bound
++28,66,2,0,0,104,fails_top_bound
++28,67,1,0,0,106,fails_top_bound
++28,68,4,0,1,108,fails_top_bound
++28,69,1,0,0,110,fails_top_bound
++28,70,14,0,1,112,fails_top_bound
++28,71,1,0,0,114,fails_top_bound
++28,72,4,0,1,116,fails_top_bound
++29,0,29,1,1,-29,residual_subdiagonal
++29,1,1,1,0,-27,fails_gcd_filter
++29,2,1,1,0,-25,fails_gcd_filter
++29,3,1,1,0,-23,fails_gcd_filter
++29,4,1,1,0,-21,fails_gcd_filter
++29,5,1,1,0,-19,fails_gcd_filter
++29,6,1,1,0,-17,fails_gcd_filter
++29,7,1,1,0,-15,fails_gcd_filter
++29,8,1,1,0,-13,fails_gcd_filter
++29,9,1,1,0,-11,fails_gcd_filter
++29,10,1,1,0,-9,fails_gcd_filter
++29,11,1,1,0,-7,fails_gcd_filter
++29,12,1,1,0,-5,fails_gcd_filter
++29,13,1,1,0,-3,fails_gcd_filter
++29,14,1,1,0,-1,fails_gcd_filter
++29,15,1,1,0,1,fails_gcd_filter
++29,16,1,1,0,3,fails_gcd_filter
++29,17,1,1,0,5,fails_gcd_filter
++29,18,1,1,0,7,fails_gcd_filter
++29,19,1,1,0,9,fails_gcd_filter
++29,20,1,1,0,11,fails_gcd_filter
++29,21,1,1,0,13,fails_gcd_filter
++29,22,1,1,0,15,fails_gcd_filter
++29,23,1,1,0,17,fails_gcd_filter
++29,24,1,1,0,19,fails_gcd_filter
++29,25,1,1,0,21,fails_gcd_filter
++29,26,1,1,0,23,fails_gcd_filter
++29,27,1,1,0,25,fails_gcd_filter
++29,28,1,1,0,27,fails_gcd_filter
++29,29,29,1,1,29,excluded_by_reviewed_theorem
++29,30,1,1,0,31,fails_gcd_filter
++29,31,1,1,0,33,fails_gcd_filter
++29,32,1,1,0,35,fails_gcd_filter
++29,33,1,1,0,37,fails_gcd_filter
++29,34,1,1,0,39,fails_gcd_filter
++29,35,1,1,0,41,fails_gcd_filter
++29,36,1,1,0,43,fails_gcd_filter
++29,37,1,1,0,45,fails_gcd_filter
++29,38,1,1,0,47,fails_gcd_filter
++29,39,1,1,0,49,fails_gcd_filter
++29,40,1,1,0,51,fails_gcd_filter
++29,41,1,1,0,53,fails_gcd_filter
++29,42,1,1,0,55,fails_gcd_filter
++29,43,1,1,0,57,fails_gcd_filter
++29,44,1,0,0,59,fails_top_bound
++29,45,1,0,0,61,fails_top_bound
++29,46,1,0,0,63,fails_top_bound
++29,47,1,0,0,65,fails_top_bound
++29,48,1,0,0,67,fails_top_bound
++29,49,1,0,0,69,fails_top_bound
++29,50,1,0,0,71,fails_top_bound
++29,51,1,0,0,73,fails_top_bound
++29,52,1,0,0,75,fails_top_bound
++29,53,1,0,0,77,fails_top_bound
++29,54,1,0,0,79,fails_top_bound
++29,55,1,0,0,81,fails_top_bound
++29,56,1,0,0,83,fails_top_bound
++29,57,1,0,0,85,fails_top_bound
++29,58,29,0,1,87,fails_top_bound
++29,59,1,0,0,89,fails_top_bound
++29,60,1,0,0,91,fails_top_bound
++29,61,1,0,0,93,fails_top_bound
++29,62,1,0,0,95,fails_top_bound
++29,63,1,0,0,97,fails_top_bound
++29,64,1,0,0,99,fails_top_bound
++29,65,1,0,0,101,fails_top_bound
++29,66,1,0,0,103,fails_top_bound
++29,67,1,0,0,105,fails_top_bound
++29,68,1,0,0,107,fails_top_bound
++29,69,1,0,0,109,fails_top_bound
++29,70,1,0,0,111,fails_top_bound
++29,71,1,0,0,113,fails_top_bound
++29,72,1,0,0,115,fails_top_bound
++30,0,30,1,1,-30,residual_subdiagonal
++30,1,1,1,0,-28,fails_gcd_filter
++30,2,2,1,0,-26,fails_gcd_filter
++30,3,3,1,1,-24,residual_subdiagonal
++30,4,2,1,0,-22,fails_gcd_filter
++30,5,5,1,1,-20,residual_subdiagonal
++30,6,6,1,1,-18,residual_subdiagonal
++30,7,1,1,0,-16,fails_gcd_filter
++30,8,2,1,0,-14,fails_gcd_filter
++30,9,3,1,1,-12,residual_subdiagonal
++30,10,10,1,1,-10,residual_subdiagonal
++30,11,1,1,0,-8,fails_gcd_filter
++30,12,6,1,1,-6,residual_subdiagonal
++30,13,1,1,0,-4,fails_gcd_filter
++30,14,2,1,0,-2,fails_gcd_filter
++30,15,15,1,1,0,residual_subdiagonal
++30,16,2,1,0,2,fails_gcd_filter
++30,17,1,1,0,4,fails_gcd_filter
++30,18,6,1,1,6,residual_subdiagonal
++30,19,1,1,0,8,fails_gcd_filter
++30,20,10,1,1,10,residual_subdiagonal
++30,21,3,1,1,12,residual_subdiagonal
++30,22,2,1,0,14,fails_gcd_filter
++30,23,1,1,0,16,fails_gcd_filter
++30,24,6,1,1,18,residual_subdiagonal
++30,25,5,1,1,20,residual_subdiagonal
++30,26,2,1,0,22,fails_gcd_filter
++30,27,3,1,1,24,residual_subdiagonal
++30,28,2,1,0,26,fails_gcd_filter
++30,29,1,1,0,28,fails_gcd_filter
++30,30,30,1,1,30,residual_even_diagonal
++30,31,1,1,0,32,fails_gcd_filter
++30,32,2,1,0,34,fails_gcd_filter
++30,33,3,1,1,36,excluded_by_reviewed_theorem
++30,34,2,1,0,38,fails_gcd_filter
++30,35,5,1,1,40,excluded_by_reviewed_theorem
++30,36,6,1,1,42,excluded_by_reviewed_theorem
++30,37,1,1,0,44,fails_gcd_filter
++30,38,2,1,0,46,fails_gcd_filter
++30,39,3,1,1,48,excluded_by_reviewed_theorem
++30,40,10,1,1,50,excluded_by_reviewed_theorem
++30,41,1,1,0,52,fails_gcd_filter
++30,42,6,1,1,54,excluded_by_reviewed_theorem
++30,43,1,1,0,56,fails_gcd_filter
++30,44,2,1,0,58,fails_gcd_filter
++30,45,15,1,1,60,excluded_by_reviewed_theorem
++30,46,2,0,0,62,fails_top_bound
++30,47,1,0,0,64,fails_top_bound
++30,48,6,0,1,66,fails_top_bound
++30,49,1,0,0,68,fails_top_bound
++30,50,10,0,1,70,fails_top_bound
++30,51,3,0,1,72,fails_top_bound
++30,52,2,0,0,74,fails_top_bound
++30,53,1,0,0,76,fails_top_bound
++30,54,6,0,1,78,fails_top_bound
++30,55,5,0,1,80,fails_top_bound
++30,56,2,0,0,82,fails_top_bound
++30,57,3,0,1,84,fails_top_bound
++30,58,2,0,0,86,fails_top_bound
++30,59,1,0,0,88,fails_top_bound
++30,60,30,0,1,90,fails_top_bound
++30,61,1,0,0,92,fails_top_bound
++30,62,2,0,0,94,fails_top_bound
++30,63,3,0,1,96,fails_top_bound
++30,64,2,0,0,98,fails_top_bound
++30,65,5,0,1,100,fails_top_bound
++30,66,6,0,1,102,fails_top_bound
++30,67,1,0,0,104,fails_top_bound
++30,68,2,0,0,106,fails_top_bound
++30,69,3,0,1,108,fails_top_bound
++30,70,10,0,1,110,fails_top_bound
++30,71,1,0,0,112,fails_top_bound
++30,72,6,0,1,114,fails_top_bound
++31,0,31,1,1,-31,residual_subdiagonal
++31,1,1,1,0,-29,fails_gcd_filter
++31,2,1,1,0,-27,fails_gcd_filter
++31,3,1,1,0,-25,fails_gcd_filter
++31,4,1,1,0,-23,fails_gcd_filter
++31,5,1,1,0,-21,fails_gcd_filter
++31,6,1,1,0,-19,fails_gcd_filter
++31,7,1,1,0,-17,fails_gcd_filter
++31,8,1,1,0,-15,fails_gcd_filter
++31,9,1,1,0,-13,fails_gcd_filter
++31,10,1,1,0,-11,fails_gcd_filter
++31,11,1,1,0,-9,fails_gcd_filter
++31,12,1,1,0,-7,fails_gcd_filter
++31,13,1,1,0,-5,fails_gcd_filter
++31,14,1,1,0,-3,fails_gcd_filter
++31,15,1,1,0,-1,fails_gcd_filter
++31,16,1,1,0,1,fails_gcd_filter
++31,17,1,1,0,3,fails_gcd_filter
++31,18,1,1,0,5,fails_gcd_filter
++31,19,1,1,0,7,fails_gcd_filter
++31,20,1,1,0,9,fails_gcd_filter
++31,21,1,1,0,11,fails_gcd_filter
++31,22,1,1,0,13,fails_gcd_filter
++31,23,1,1,0,15,fails_gcd_filter
++31,24,1,1,0,17,fails_gcd_filter
++31,25,1,1,0,19,fails_gcd_filter
++31,26,1,1,0,21,fails_gcd_filter
++31,27,1,1,0,23,fails_gcd_filter
++31,28,1,1,0,25,fails_gcd_filter
++31,29,1,1,0,27,fails_gcd_filter
++31,30,1,1,0,29,fails_gcd_filter
++31,31,31,1,1,31,excluded_by_reviewed_theorem
++31,32,1,1,0,33,fails_gcd_filter
++31,33,1,1,0,35,fails_gcd_filter
++31,34,1,1,0,37,fails_gcd_filter
++31,35,1,1,0,39,fails_gcd_filter
++31,36,1,1,0,41,fails_gcd_filter
++31,37,1,1,0,43,fails_gcd_filter
++31,38,1,1,0,45,fails_gcd_filter
++31,39,1,1,0,47,fails_gcd_filter
++31,40,1,1,0,49,fails_gcd_filter
++31,41,1,1,0,51,fails_gcd_filter
++31,42,1,1,0,53,fails_gcd_filter
++31,43,1,1,0,55,fails_gcd_filter
++31,44,1,1,0,57,fails_gcd_filter
++31,45,1,1,0,59,fails_gcd_filter
++31,46,1,1,0,61,fails_gcd_filter
++31,47,1,0,0,63,fails_top_bound
++31,48,1,0,0,65,fails_top_bound
++31,49,1,0,0,67,fails_top_bound
++31,50,1,0,0,69,fails_top_bound
++31,51,1,0,0,71,fails_top_bound
++31,52,1,0,0,73,fails_top_bound
++31,53,1,0,0,75,fails_top_bound
++31,54,1,0,0,77,fails_top_bound
++31,55,1,0,0,79,fails_top_bound
++31,56,1,0,0,81,fails_top_bound
++31,57,1,0,0,83,fails_top_bound
++31,58,1,0,0,85,fails_top_bound
++31,59,1,0,0,87,fails_top_bound
++31,60,1,0,0,89,fails_top_bound
++31,61,1,0,0,91,fails_top_bound
++31,62,31,0,1,93,fails_top_bound
++31,63,1,0,0,95,fails_top_bound
++31,64,1,0,0,97,fails_top_bound
++31,65,1,0,0,99,fails_top_bound
++31,66,1,0,0,101,fails_top_bound
++31,67,1,0,0,103,fails_top_bound
++31,68,1,0,0,105,fails_top_bound
++31,69,1,0,0,107,fails_top_bound
++31,70,1,0,0,109,fails_top_bound
++31,71,1,0,0,111,fails_top_bound
++31,72,1,0,0,113,fails_top_bound
++32,0,32,1,1,-32,residual_subdiagonal
++32,1,1,1,0,-30,fails_gcd_filter
++32,2,2,1,0,-28,fails_gcd_filter
++32,3,1,1,0,-26,fails_gcd_filter
++32,4,4,1,1,-24,residual_subdiagonal
++32,5,1,1,0,-22,fails_gcd_filter
++32,6,2,1,0,-20,fails_gcd_filter
++32,7,1,1,0,-18,fails_gcd_filter
++32,8,8,1,1,-16,residual_subdiagonal
++32,9,1,1,0,-14,fails_gcd_filter
++32,10,2,1,0,-12,fails_gcd_filter
++32,11,1,1,0,-10,fails_gcd_filter
++32,12,4,1,1,-8,residual_subdiagonal
++32,13,1,1,0,-6,fails_gcd_filter
++32,14,2,1,0,-4,fails_gcd_filter
++32,15,1,1,0,-2,fails_gcd_filter
++32,16,16,1,1,0,residual_subdiagonal
++32,17,1,1,0,2,fails_gcd_filter
++32,18,2,1,0,4,fails_gcd_filter
++32,19,1,1,0,6,fails_gcd_filter
++32,20,4,1,1,8,residual_subdiagonal
++32,21,1,1,0,10,fails_gcd_filter
++32,22,2,1,0,12,fails_gcd_filter
++32,23,1,1,0,14,fails_gcd_filter
++32,24,8,1,1,16,residual_subdiagonal
++32,25,1,1,0,18,fails_gcd_filter
++32,26,2,1,0,20,fails_gcd_filter
++32,27,1,1,0,22,fails_gcd_filter
++32,28,4,1,1,24,residual_subdiagonal
++32,29,1,1,0,26,fails_gcd_filter
++32,30,2,1,0,28,fails_gcd_filter
++32,31,1,1,0,30,fails_gcd_filter
++32,32,32,1,1,32,residual_even_diagonal
++32,33,1,1,0,34,fails_gcd_filter
++32,34,2,1,0,36,fails_gcd_filter
++32,35,1,1,0,38,fails_gcd_filter
++32,36,4,1,1,40,excluded_by_reviewed_theorem
++32,37,1,1,0,42,fails_gcd_filter
++32,38,2,1,0,44,fails_gcd_filter
++32,39,1,1,0,46,fails_gcd_filter
++32,40,8,1,1,48,excluded_by_reviewed_theorem
++32,41,1,1,0,50,fails_gcd_filter
++32,42,2,1,0,52,fails_gcd_filter
++32,43,1,1,0,54,fails_gcd_filter
++32,44,4,1,1,56,excluded_by_reviewed_theorem
++32,45,1,1,0,58,fails_gcd_filter
++32,46,2,1,0,60,fails_gcd_filter
++32,47,1,1,0,62,fails_gcd_filter
++32,48,16,1,1,64,excluded_by_reviewed_theorem
++32,49,1,0,0,66,fails_top_bound
++32,50,2,0,0,68,fails_top_bound
++32,51,1,0,0,70,fails_top_bound
++32,52,4,0,1,72,fails_top_bound
++32,53,1,0,0,74,fails_top_bound
++32,54,2,0,0,76,fails_top_bound
++32,55,1,0,0,78,fails_top_bound
++32,56,8,0,1,80,fails_top_bound
++32,57,1,0,0,82,fails_top_bound
++32,58,2,0,0,84,fails_top_bound
++32,59,1,0,0,86,fails_top_bound
++32,60,4,0,1,88,fails_top_bound
++32,61,1,0,0,90,fails_top_bound
++32,62,2,0,0,92,fails_top_bound
++32,63,1,0,0,94,fails_top_bound
++32,64,32,0,1,96,fails_top_bound
++32,65,1,0,0,98,fails_top_bound
++32,66,2,0,0,100,fails_top_bound
++32,67,1,0,0,102,fails_top_bound
++32,68,4,0,1,104,fails_top_bound
++32,69,1,0,0,106,fails_top_bound
++32,70,2,0,0,108,fails_top_bound
++32,71,1,0,0,110,fails_top_bound
++32,72,8,0,1,112,fails_top_bound
++33,0,33,1,1,-33,residual_subdiagonal
++33,1,1,1,0,-31,fails_gcd_filter
++33,2,1,1,0,-29,fails_gcd_filter
++33,3,3,1,1,-27,residual_subdiagonal
++33,4,1,1,0,-25,fails_gcd_filter
++33,5,1,1,0,-23,fails_gcd_filter
++33,6,3,1,1,-21,residual_subdiagonal
++33,7,1,1,0,-19,fails_gcd_filter
++33,8,1,1,0,-17,fails_gcd_filter
++33,9,3,1,1,-15,residual_subdiagonal
++33,10,1,1,0,-13,fails_gcd_filter
++33,11,11,1,1,-11,residual_subdiagonal
++33,12,3,1,1,-9,residual_subdiagonal
++33,13,1,1,0,-7,fails_gcd_filter
++33,14,1,1,0,-5,fails_gcd_filter
++33,15,3,1,1,-3,residual_subdiagonal
++33,16,1,1,0,-1,fails_gcd_filter
++33,17,1,1,0,1,fails_gcd_filter
++33,18,3,1,1,3,residual_subdiagonal
++33,19,1,1,0,5,fails_gcd_filter
++33,20,1,1,0,7,fails_gcd_filter
++33,21,3,1,1,9,residual_subdiagonal
++33,22,11,1,1,11,residual_subdiagonal
++33,23,1,1,0,13,fails_gcd_filter
++33,24,3,1,1,15,residual_subdiagonal
++33,25,1,1,0,17,fails_gcd_filter
++33,26,1,1,0,19,fails_gcd_filter
++33,27,3,1,1,21,residual_subdiagonal
++33,28,1,1,0,23,fails_gcd_filter
++33,29,1,1,0,25,fails_gcd_filter
++33,30,3,1,1,27,residual_subdiagonal
++33,31,1,1,0,29,fails_gcd_filter
++33,32,1,1,0,31,fails_gcd_filter
++33,33,33,1,1,33,excluded_by_reviewed_theorem
++33,34,1,1,0,35,fails_gcd_filter
++33,35,1,1,0,37,fails_gcd_filter
++33,36,3,1,1,39,excluded_by_reviewed_theorem
++33,37,1,1,0,41,fails_gcd_filter
++33,38,1,1,0,43,fails_gcd_filter
++33,39,3,1,1,45,excluded_by_reviewed_theorem
++33,40,1,1,0,47,fails_gcd_filter
++33,41,1,1,0,49,fails_gcd_filter
++33,42,3,1,1,51,excluded_by_reviewed_theorem
++33,43,1,1,0,53,fails_gcd_filter
++33,44,11,1,1,55,excluded_by_reviewed_theorem
++33,45,3,1,1,57,excluded_by_reviewed_theorem
++33,46,1,1,0,59,fails_gcd_filter
++33,47,1,1,0,61,fails_gcd_filter
++33,48,3,1,1,63,excluded_by_reviewed_theorem
++33,49,1,1,0,65,fails_gcd_filter
++33,50,1,0,0,67,fails_top_bound
++33,51,3,0,1,69,fails_top_bound
++33,52,1,0,0,71,fails_top_bound
++33,53,1,0,0,73,fails_top_bound
++33,54,3,0,1,75,fails_top_bound
++33,55,11,0,1,77,fails_top_bound
++33,56,1,0,0,79,fails_top_bound
++33,57,3,0,1,81,fails_top_bound
++33,58,1,0,0,83,fails_top_bound
++33,59,1,0,0,85,fails_top_bound
++33,60,3,0,1,87,fails_top_bound
++33,61,1,0,0,89,fails_top_bound
++33,62,1,0,0,91,fails_top_bound
++33,63,3,0,1,93,fails_top_bound
++33,64,1,0,0,95,fails_top_bound
++33,65,1,0,0,97,fails_top_bound
++33,66,33,0,1,99,fails_top_bound
++33,67,1,0,0,101,fails_top_bound
++33,68,1,0,0,103,fails_top_bound
++33,69,3,0,1,105,fails_top_bound
++33,70,1,0,0,107,fails_top_bound
++33,71,1,0,0,109,fails_top_bound
++33,72,3,0,1,111,fails_top_bound
++34,0,34,1,1,-34,residual_subdiagonal
++34,1,1,1,0,-32,fails_gcd_filter
++34,2,2,1,0,-30,fails_gcd_filter
++34,3,1,1,0,-28,fails_gcd_filter
++34,4,2,1,0,-26,fails_gcd_filter
++34,5,1,1,0,-24,fails_gcd_filter
++34,6,2,1,0,-22,fails_gcd_filter
++34,7,1,1,0,-20,fails_gcd_filter
++34,8,2,1,0,-18,fails_gcd_filter
++34,9,1,1,0,-16,fails_gcd_filter
++34,10,2,1,0,-14,fails_gcd_filter
++34,11,1,1,0,-12,fails_gcd_filter
++34,12,2,1,0,-10,fails_gcd_filter
++34,13,1,1,0,-8,fails_gcd_filter
++34,14,2,1,0,-6,fails_gcd_filter
++34,15,1,1,0,-4,fails_gcd_filter
++34,16,2,1,0,-2,fails_gcd_filter
++34,17,17,1,1,0,residual_subdiagonal
++34,18,2,1,0,2,fails_gcd_filter
++34,19,1,1,0,4,fails_gcd_filter
++34,20,2,1,0,6,fails_gcd_filter
++34,21,1,1,0,8,fails_gcd_filter
++34,22,2,1,0,10,fails_gcd_filter
++34,23,1,1,0,12,fails_gcd_filter
++34,24,2,1,0,14,fails_gcd_filter
++34,25,1,1,0,16,fails_gcd_filter
++34,26,2,1,0,18,fails_gcd_filter
++34,27,1,1,0,20,fails_gcd_filter
++34,28,2,1,0,22,fails_gcd_filter
++34,29,1,1,0,24,fails_gcd_filter
++34,30,2,1,0,26,fails_gcd_filter
++34,31,1,1,0,28,fails_gcd_filter
++34,32,2,1,0,30,fails_gcd_filter
++34,33,1,1,0,32,fails_gcd_filter
++34,34,34,1,1,34,residual_even_diagonal
++34,35,1,1,0,36,fails_gcd_filter
++34,36,2,1,0,38,fails_gcd_filter
++34,37,1,1,0,40,fails_gcd_filter
++34,38,2,1,0,42,fails_gcd_filter
++34,39,1,1,0,44,fails_gcd_filter
++34,40,2,1,0,46,fails_gcd_filter
++34,41,1,1,0,48,fails_gcd_filter
++34,42,2,1,0,50,fails_gcd_filter
++34,43,1,1,0,52,fails_gcd_filter
++34,44,2,1,0,54,fails_gcd_filter
++34,45,1,1,0,56,fails_gcd_filter
++34,46,2,1,0,58,fails_gcd_filter
++34,47,1,1,0,60,fails_gcd_filter
++34,48,2,1,0,62,fails_gcd_filter
++34,49,1,1,0,64,fails_gcd_filter
++34,50,2,1,0,66,fails_gcd_filter
++34,51,17,1,1,68,excluded_by_reviewed_theorem
++34,52,2,0,0,70,fails_top_bound
++34,53,1,0,0,72,fails_top_bound
++34,54,2,0,0,74,fails_top_bound
++34,55,1,0,0,76,fails_top_bound
++34,56,2,0,0,78,fails_top_bound
++34,57,1,0,0,80,fails_top_bound
++34,58,2,0,0,82,fails_top_bound
++34,59,1,0,0,84,fails_top_bound
++34,60,2,0,0,86,fails_top_bound
++34,61,1,0,0,88,fails_top_bound
++34,62,2,0,0,90,fails_top_bound
++34,63,1,0,0,92,fails_top_bound
++34,64,2,0,0,94,fails_top_bound
++34,65,1,0,0,96,fails_top_bound
++34,66,2,0,0,98,fails_top_bound
++34,67,1,0,0,100,fails_top_bound
++34,68,34,0,1,102,fails_top_bound
++34,69,1,0,0,104,fails_top_bound
++34,70,2,0,0,106,fails_top_bound
++34,71,1,0,0,108,fails_top_bound
++34,72,2,0,0,110,fails_top_bound
++35,0,35,1,1,-35,residual_subdiagonal
++35,1,1,1,0,-33,fails_gcd_filter
++35,2,1,1,0,-31,fails_gcd_filter
++35,3,1,1,0,-29,fails_gcd_filter
++35,4,1,1,0,-27,fails_gcd_filter
++35,5,5,1,1,-25,residual_subdiagonal
++35,6,1,1,0,-23,fails_gcd_filter
++35,7,7,1,1,-21,residual_subdiagonal
++35,8,1,1,0,-19,fails_gcd_filter
++35,9,1,1,0,-17,fails_gcd_filter
++35,10,5,1,1,-15,residual_subdiagonal
++35,11,1,1,0,-13,fails_gcd_filter
++35,12,1,1,0,-11,fails_gcd_filter
++35,13,1,1,0,-9,fails_gcd_filter
++35,14,7,1,1,-7,residual_subdiagonal
++35,15,5,1,1,-5,residual_subdiagonal
++35,16,1,1,0,-3,fails_gcd_filter
++35,17,1,1,0,-1,fails_gcd_filter
++35,18,1,1,0,1,fails_gcd_filter
++35,19,1,1,0,3,fails_gcd_filter
++35,20,5,1,1,5,residual_subdiagonal
++35,21,7,1,1,7,residual_subdiagonal
++35,22,1,1,0,9,fails_gcd_filter
++35,23,1,1,0,11,fails_gcd_filter
++35,24,1,1,0,13,fails_gcd_filter
++35,25,5,1,1,15,residual_subdiagonal
++35,26,1,1,0,17,fails_gcd_filter
++35,27,1,1,0,19,fails_gcd_filter
++35,28,7,1,1,21,residual_subdiagonal
++35,29,1,1,0,23,fails_gcd_filter
++35,30,5,1,1,25,residual_subdiagonal
++35,31,1,1,0,27,fails_gcd_filter
++35,32,1,1,0,29,fails_gcd_filter
++35,33,1,1,0,31,fails_gcd_filter
++35,34,1,1,0,33,fails_gcd_filter
++35,35,35,1,1,35,excluded_by_reviewed_theorem
++35,36,1,1,0,37,fails_gcd_filter
++35,37,1,1,0,39,fails_gcd_filter
++35,38,1,1,0,41,fails_gcd_filter
++35,39,1,1,0,43,fails_gcd_filter
++35,40,5,1,1,45,excluded_by_reviewed_theorem
++35,41,1,1,0,47,fails_gcd_filter
++35,42,7,1,1,49,excluded_by_reviewed_theorem
++35,43,1,1,0,51,fails_gcd_filter
++35,44,1,1,0,53,fails_gcd_filter
++35,45,5,1,1,55,excluded_by_reviewed_theorem
++35,46,1,1,0,57,fails_gcd_filter
++35,47,1,1,0,59,fails_gcd_filter
++35,48,1,1,0,61,fails_gcd_filter
++35,49,7,1,1,63,excluded_by_reviewed_theorem
++35,50,5,1,1,65,excluded_by_reviewed_theorem
++35,51,1,1,0,67,fails_gcd_filter
++35,52,1,1,0,69,fails_gcd_filter
++35,53,1,0,0,71,fails_top_bound
++35,54,1,0,0,73,fails_top_bound
++35,55,5,0,1,75,fails_top_bound
++35,56,7,0,1,77,fails_top_bound
++35,57,1,0,0,79,fails_top_bound
++35,58,1,0,0,81,fails_top_bound
++35,59,1,0,0,83,fails_top_bound
++35,60,5,0,1,85,fails_top_bound
++35,61,1,0,0,87,fails_top_bound
++35,62,1,0,0,89,fails_top_bound
++35,63,7,0,1,91,fails_top_bound
++35,64,1,0,0,93,fails_top_bound
++35,65,5,0,1,95,fails_top_bound
++35,66,1,0,0,97,fails_top_bound
++35,67,1,0,0,99,fails_top_bound
++35,68,1,0,0,101,fails_top_bound
++35,69,1,0,0,103,fails_top_bound
++35,70,35,0,1,105,fails_top_bound
++35,71,1,0,0,107,fails_top_bound
++35,72,1,0,0,109,fails_top_bound
++36,0,36,1,1,-36,residual_subdiagonal
++36,1,1,1,0,-34,fails_gcd_filter
++36,2,2,1,0,-32,fails_gcd_filter
++36,3,3,1,1,-30,residual_subdiagonal
++36,4,4,1,1,-28,residual_subdiagonal
++36,5,1,1,0,-26,fails_gcd_filter
++36,6,6,1,1,-24,residual_subdiagonal
++36,7,1,1,0,-22,fails_gcd_filter
++36,8,4,1,1,-20,residual_subdiagonal
++36,9,9,1,1,-18,residual_subdiagonal
++36,10,2,1,0,-16,fails_gcd_filter
++36,11,1,1,0,-14,fails_gcd_filter
++36,12,12,1,1,-12,residual_subdiagonal
++36,13,1,1,0,-10,fails_gcd_filter
++36,14,2,1,0,-8,fails_gcd_filter
++36,15,3,1,1,-6,residual_subdiagonal
++36,16,4,1,1,-4,residual_subdiagonal
++36,17,1,1,0,-2,fails_gcd_filter
++36,18,18,1,1,0,residual_subdiagonal
++36,19,1,1,0,2,fails_gcd_filter
++36,20,4,1,1,4,residual_subdiagonal
++36,21,3,1,1,6,residual_subdiagonal
++36,22,2,1,0,8,fails_gcd_filter
++36,23,1,1,0,10,fails_gcd_filter
++36,24,12,1,1,12,residual_subdiagonal
++36,25,1,1,0,14,fails_gcd_filter
++36,26,2,1,0,16,fails_gcd_filter
++36,27,9,1,1,18,residual_subdiagonal
++36,28,4,1,1,20,residual_subdiagonal
++36,29,1,1,0,22,fails_gcd_filter
++36,30,6,1,1,24,residual_subdiagonal
++36,31,1,1,0,26,fails_gcd_filter
++36,32,4,1,1,28,residual_subdiagonal
++36,33,3,1,1,30,residual_subdiagonal
++36,34,2,1,0,32,fails_gcd_filter
++36,35,1,1,0,34,fails_gcd_filter
++36,36,36,1,1,36,residual_even_diagonal
++36,37,1,1,0,38,fails_gcd_filter
++36,38,2,1,0,40,fails_gcd_filter
++36,39,3,1,1,42,excluded_by_reviewed_theorem
++36,40,4,1,1,44,excluded_by_reviewed_theorem
++36,41,1,1,0,46,fails_gcd_filter
++36,42,6,1,1,48,excluded_by_reviewed_theorem
++36,43,1,1,0,50,fails_gcd_filter
++36,44,4,1,1,52,excluded_by_reviewed_theorem
++36,45,9,1,1,54,excluded_by_reviewed_theorem
++36,46,2,1,0,56,fails_gcd_filter
++36,47,1,1,0,58,fails_gcd_filter
++36,48,12,1,1,60,excluded_by_reviewed_theorem
++36,49,1,1,0,62,fails_gcd_filter
++36,50,2,1,0,64,fails_gcd_filter
++36,51,3,1,1,66,excluded_by_reviewed_theorem
++36,52,4,1,1,68,excluded_by_reviewed_theorem
++36,53,1,1,0,70,fails_gcd_filter
++36,54,18,1,1,72,excluded_by_reviewed_theorem
++36,55,1,0,0,74,fails_top_bound
++36,56,4,0,1,76,fails_top_bound
++36,57,3,0,1,78,fails_top_bound
++36,58,2,0,0,80,fails_top_bound
++36,59,1,0,0,82,fails_top_bound
++36,60,12,0,1,84,fails_top_bound
++36,61,1,0,0,86,fails_top_bound
++36,62,2,0,0,88,fails_top_bound
++36,63,9,0,1,90,fails_top_bound
++36,64,4,0,1,92,fails_top_bound
++36,65,1,0,0,94,fails_top_bound
++36,66,6,0,1,96,fails_top_bound
++36,67,1,0,0,98,fails_top_bound
++36,68,4,0,1,100,fails_top_bound
++36,69,3,0,1,102,fails_top_bound
++36,70,2,0,0,104,fails_top_bound
++36,71,1,0,0,106,fails_top_bound
++36,72,36,0,1,108,fails_top_bound
++37,0,37,1,1,-37,residual_subdiagonal
++37,1,1,1,0,-35,fails_gcd_filter
++37,2,1,1,0,-33,fails_gcd_filter
++37,3,1,1,0,-31,fails_gcd_filter
++37,4,1,1,0,-29,fails_gcd_filter
++37,5,1,1,0,-27,fails_gcd_filter
++37,6,1,1,0,-25,fails_gcd_filter
++37,7,1,1,0,-23,fails_gcd_filter
++37,8,1,1,0,-21,fails_gcd_filter
++37,9,1,1,0,-19,fails_gcd_filter
++37,10,1,1,0,-17,fails_gcd_filter
++37,11,1,1,0,-15,fails_gcd_filter
++37,12,1,1,0,-13,fails_gcd_filter
++37,13,1,1,0,-11,fails_gcd_filter
++37,14,1,1,0,-9,fails_gcd_filter
++37,15,1,1,0,-7,fails_gcd_filter
++37,16,1,1,0,-5,fails_gcd_filter
++37,17,1,1,0,-3,fails_gcd_filter
++37,18,1,1,0,-1,fails_gcd_filter
++37,19,1,1,0,1,fails_gcd_filter
++37,20,1,1,0,3,fails_gcd_filter
++37,21,1,1,0,5,fails_gcd_filter
++37,22,1,1,0,7,fails_gcd_filter
++37,23,1,1,0,9,fails_gcd_filter
++37,24,1,1,0,11,fails_gcd_filter
++37,25,1,1,0,13,fails_gcd_filter
++37,26,1,1,0,15,fails_gcd_filter
++37,27,1,1,0,17,fails_gcd_filter
++37,28,1,1,0,19,fails_gcd_filter
++37,29,1,1,0,21,fails_gcd_filter
++37,30,1,1,0,23,fails_gcd_filter
++37,31,1,1,0,25,fails_gcd_filter
++37,32,1,1,0,27,fails_gcd_filter
++37,33,1,1,0,29,fails_gcd_filter
++37,34,1,1,0,31,fails_gcd_filter
++37,35,1,1,0,33,fails_gcd_filter
++37,36,1,1,0,35,fails_gcd_filter
++37,37,37,1,1,37,excluded_by_reviewed_theorem
++37,38,1,1,0,39,fails_gcd_filter
++37,39,1,1,0,41,fails_gcd_filter
++37,40,1,1,0,43,fails_gcd_filter
++37,41,1,1,0,45,fails_gcd_filter
++37,42,1,1,0,47,fails_gcd_filter
++37,43,1,1,0,49,fails_gcd_filter
++37,44,1,1,0,51,fails_gcd_filter
++37,45,1,1,0,53,fails_gcd_filter
++37,46,1,1,0,55,fails_gcd_filter
++37,47,1,1,0,57,fails_gcd_filter
++37,48,1,1,0,59,fails_gcd_filter
++37,49,1,1,0,61,fails_gcd_filter
++37,50,1,1,0,63,fails_gcd_filter
++37,51,1,1,0,65,fails_gcd_filter
++37,52,1,1,0,67,fails_gcd_filter
++37,53,1,1,0,69,fails_gcd_filter
++37,54,1,1,0,71,fails_gcd_filter
++37,55,1,1,0,73,fails_gcd_filter
++37,56,1,0,0,75,fails_top_bound
++37,57,1,0,0,77,fails_top_bound
++37,58,1,0,0,79,fails_top_bound
++37,59,1,0,0,81,fails_top_bound
++37,60,1,0,0,83,fails_top_bound
++37,61,1,0,0,85,fails_top_bound
++37,62,1,0,0,87,fails_top_bound
++37,63,1,0,0,89,fails_top_bound
++37,64,1,0,0,91,fails_top_bound
++37,65,1,0,0,93,fails_top_bound
++37,66,1,0,0,95,fails_top_bound
++37,67,1,0,0,97,fails_top_bound
++37,68,1,0,0,99,fails_top_bound
++37,69,1,0,0,101,fails_top_bound
++37,70,1,0,0,103,fails_top_bound
++37,71,1,0,0,105,fails_top_bound
++37,72,1,0,0,107,fails_top_bound
++38,0,38,1,1,-38,residual_subdiagonal
++38,1,1,1,0,-36,fails_gcd_filter
++38,2,2,1,0,-34,fails_gcd_filter
++38,3,1,1,0,-32,fails_gcd_filter
++38,4,2,1,0,-30,fails_gcd_filter
++38,5,1,1,0,-28,fails_gcd_filter
++38,6,2,1,0,-26,fails_gcd_filter
++38,7,1,1,0,-24,fails_gcd_filter
++38,8,2,1,0,-22,fails_gcd_filter
++38,9,1,1,0,-20,fails_gcd_filter
++38,10,2,1,0,-18,fails_gcd_filter
++38,11,1,1,0,-16,fails_gcd_filter
++38,12,2,1,0,-14,fails_gcd_filter
++38,13,1,1,0,-12,fails_gcd_filter
++38,14,2,1,0,-10,fails_gcd_filter
++38,15,1,1,0,-8,fails_gcd_filter
++38,16,2,1,0,-6,fails_gcd_filter
++38,17,1,1,0,-4,fails_gcd_filter
++38,18,2,1,0,-2,fails_gcd_filter
++38,19,19,1,1,0,residual_subdiagonal
++38,20,2,1,0,2,fails_gcd_filter
++38,21,1,1,0,4,fails_gcd_filter
++38,22,2,1,0,6,fails_gcd_filter
++38,23,1,1,0,8,fails_gcd_filter
++38,24,2,1,0,10,fails_gcd_filter
++38,25,1,1,0,12,fails_gcd_filter
++38,26,2,1,0,14,fails_gcd_filter
++38,27,1,1,0,16,fails_gcd_filter
++38,28,2,1,0,18,fails_gcd_filter
++38,29,1,1,0,20,fails_gcd_filter
++38,30,2,1,0,22,fails_gcd_filter
++38,31,1,1,0,24,fails_gcd_filter
++38,32,2,1,0,26,fails_gcd_filter
++38,33,1,1,0,28,fails_gcd_filter
++38,34,2,1,0,30,fails_gcd_filter
++38,35,1,1,0,32,fails_gcd_filter
++38,36,2,1,0,34,fails_gcd_filter
++38,37,1,1,0,36,fails_gcd_filter
++38,38,38,1,1,38,residual_even_diagonal
++38,39,1,1,0,40,fails_gcd_filter
++38,40,2,1,0,42,fails_gcd_filter
++38,41,1,1,0,44,fails_gcd_filter
++38,42,2,1,0,46,fails_gcd_filter
++38,43,1,1,0,48,fails_gcd_filter
++38,44,2,1,0,50,fails_gcd_filter
++38,45,1,1,0,52,fails_gcd_filter
++38,46,2,1,0,54,fails_gcd_filter
++38,47,1,1,0,56,fails_gcd_filter
++38,48,2,1,0,58,fails_gcd_filter
++38,49,1,1,0,60,fails_gcd_filter
++38,50,2,1,0,62,fails_gcd_filter
++38,51,1,1,0,64,fails_gcd_filter
++38,52,2,1,0,66,fails_gcd_filter
++38,53,1,1,0,68,fails_gcd_filter
++38,54,2,1,0,70,fails_gcd_filter
++38,55,1,1,0,72,fails_gcd_filter
++38,56,2,1,0,74,fails_gcd_filter
++38,57,19,1,1,76,excluded_by_reviewed_theorem
++38,58,2,0,0,78,fails_top_bound
++38,59,1,0,0,80,fails_top_bound
++38,60,2,0,0,82,fails_top_bound
++38,61,1,0,0,84,fails_top_bound
++38,62,2,0,0,86,fails_top_bound
++38,63,1,0,0,88,fails_top_bound
++38,64,2,0,0,90,fails_top_bound
++38,65,1,0,0,92,fails_top_bound
++38,66,2,0,0,94,fails_top_bound
++38,67,1,0,0,96,fails_top_bound
++38,68,2,0,0,98,fails_top_bound
++38,69,1,0,0,100,fails_top_bound
++38,70,2,0,0,102,fails_top_bound
++38,71,1,0,0,104,fails_top_bound
++38,72,2,0,0,106,fails_top_bound
++39,0,39,1,1,-39,residual_subdiagonal
++39,1,1,1,0,-37,fails_gcd_filter
++39,2,1,1,0,-35,fails_gcd_filter
++39,3,3,1,1,-33,residual_subdiagonal
++39,4,1,1,0,-31,fails_gcd_filter
++39,5,1,1,0,-29,fails_gcd_filter
++39,6,3,1,1,-27,residual_subdiagonal
++39,7,1,1,0,-25,fails_gcd_filter
++39,8,1,1,0,-23,fails_gcd_filter
++39,9,3,1,1,-21,residual_subdiagonal
++39,10,1,1,0,-19,fails_gcd_filter
++39,11,1,1,0,-17,fails_gcd_filter
++39,12,3,1,1,-15,residual_subdiagonal
++39,13,13,1,1,-13,residual_subdiagonal
++39,14,1,1,0,-11,fails_gcd_filter
++39,15,3,1,1,-9,residual_subdiagonal
++39,16,1,1,0,-7,fails_gcd_filter
++39,17,1,1,0,-5,fails_gcd_filter
++39,18,3,1,1,-3,residual_subdiagonal
++39,19,1,1,0,-1,fails_gcd_filter
++39,20,1,1,0,1,fails_gcd_filter
++39,21,3,1,1,3,residual_subdiagonal
++39,22,1,1,0,5,fails_gcd_filter
++39,23,1,1,0,7,fails_gcd_filter
++39,24,3,1,1,9,residual_subdiagonal
++39,25,1,1,0,11,fails_gcd_filter
++39,26,13,1,1,13,residual_subdiagonal
++39,27,3,1,1,15,residual_subdiagonal
++39,28,1,1,0,17,fails_gcd_filter
++39,29,1,1,0,19,fails_gcd_filter
++39,30,3,1,1,21,residual_subdiagonal
++39,31,1,1,0,23,fails_gcd_filter
++39,32,1,1,0,25,fails_gcd_filter
++39,33,3,1,1,27,residual_subdiagonal
++39,34,1,1,0,29,fails_gcd_filter
++39,35,1,1,0,31,fails_gcd_filter
++39,36,3,1,1,33,residual_subdiagonal
++39,37,1,1,0,35,fails_gcd_filter
++39,38,1,1,0,37,fails_gcd_filter
++39,39,39,1,1,39,excluded_by_reviewed_theorem
++39,40,1,1,0,41,fails_gcd_filter
++39,41,1,1,0,43,fails_gcd_filter
++39,42,3,1,1,45,excluded_by_reviewed_theorem
++39,43,1,1,0,47,fails_gcd_filter
++39,44,1,1,0,49,fails_gcd_filter
++39,45,3,1,1,51,excluded_by_reviewed_theorem
++39,46,1,1,0,53,fails_gcd_filter
++39,47,1,1,0,55,fails_gcd_filter
++39,48,3,1,1,57,excluded_by_reviewed_theorem
++39,49,1,1,0,59,fails_gcd_filter
++39,50,1,1,0,61,fails_gcd_filter
++39,51,3,1,1,63,excluded_by_reviewed_theorem
++39,52,13,1,1,65,excluded_by_reviewed_theorem
++39,53,1,1,0,67,fails_gcd_filter
++39,54,3,1,1,69,excluded_by_reviewed_theorem
++39,55,1,1,0,71,fails_gcd_filter
++39,56,1,1,0,73,fails_gcd_filter
++39,57,3,1,1,75,excluded_by_reviewed_theorem
++39,58,1,1,0,77,fails_gcd_filter
++39,59,1,0,0,79,fails_top_bound
++39,60,3,0,1,81,fails_top_bound
++39,61,1,0,0,83,fails_top_bound
++39,62,1,0,0,85,fails_top_bound
++39,63,3,0,1,87,fails_top_bound
++39,64,1,0,0,89,fails_top_bound
++39,65,13,0,1,91,fails_top_bound
++39,66,3,0,1,93,fails_top_bound
++39,67,1,0,0,95,fails_top_bound
++39,68,1,0,0,97,fails_top_bound
++39,69,3,0,1,99,fails_top_bound
++39,70,1,0,0,101,fails_top_bound
++39,71,1,0,0,103,fails_top_bound
++39,72,3,0,1,105,fails_top_bound
++40,0,40,1,1,-40,residual_subdiagonal
++40,1,1,1,0,-38,fails_gcd_filter
++40,2,2,1,0,-36,fails_gcd_filter
++40,3,1,1,0,-34,fails_gcd_filter
++40,4,4,1,1,-32,residual_subdiagonal
++40,5,5,1,1,-30,residual_subdiagonal
++40,6,2,1,0,-28,fails_gcd_filter
++40,7,1,1,0,-26,fails_gcd_filter
++40,8,8,1,1,-24,residual_subdiagonal
++40,9,1,1,0,-22,fails_gcd_filter
++40,10,10,1,1,-20,residual_subdiagonal
++40,11,1,1,0,-18,fails_gcd_filter
++40,12,4,1,1,-16,residual_subdiagonal
++40,13,1,1,0,-14,fails_gcd_filter
++40,14,2,1,0,-12,fails_gcd_filter
++40,15,5,1,1,-10,residual_subdiagonal
++40,16,8,1,1,-8,residual_subdiagonal
++40,17,1,1,0,-6,fails_gcd_filter
++40,18,2,1,0,-4,fails_gcd_filter
++40,19,1,1,0,-2,fails_gcd_filter
++40,20,20,1,1,0,residual_subdiagonal
++40,21,1,1,0,2,fails_gcd_filter
++40,22,2,1,0,4,fails_gcd_filter
++40,23,1,1,0,6,fails_gcd_filter
++40,24,8,1,1,8,residual_subdiagonal
++40,25,5,1,1,10,residual_subdiagonal
++40,26,2,1,0,12,fails_gcd_filter
++40,27,1,1,0,14,fails_gcd_filter
++40,28,4,1,1,16,residual_subdiagonal
++40,29,1,1,0,18,fails_gcd_filter
++40,30,10,1,1,20,residual_subdiagonal
++40,31,1,1,0,22,fails_gcd_filter
++40,32,8,1,1,24,residual_subdiagonal
++40,33,1,1,0,26,fails_gcd_filter
++40,34,2,1,0,28,fails_gcd_filter
++40,35,5,1,1,30,residual_subdiagonal
++40,36,4,1,1,32,residual_subdiagonal
++40,37,1,1,0,34,fails_gcd_filter
++40,38,2,1,0,36,fails_gcd_filter
++40,39,1,1,0,38,fails_gcd_filter
++40,40,40,1,1,40,residual_even_diagonal
++40,41,1,1,0,42,fails_gcd_filter
++40,42,2,1,0,44,fails_gcd_filter
++40,43,1,1,0,46,fails_gcd_filter
++40,44,4,1,1,48,excluded_by_reviewed_theorem
++40,45,5,1,1,50,excluded_by_reviewed_theorem
++40,46,2,1,0,52,fails_gcd_filter
++40,47,1,1,0,54,fails_gcd_filter
++40,48,8,1,1,56,excluded_by_reviewed_theorem
++40,49,1,1,0,58,fails_gcd_filter
++40,50,10,1,1,60,excluded_by_reviewed_theorem
++40,51,1,1,0,62,fails_gcd_filter
++40,52,4,1,1,64,excluded_by_reviewed_theorem
++40,53,1,1,0,66,fails_gcd_filter
++40,54,2,1,0,68,fails_gcd_filter
++40,55,5,1,1,70,excluded_by_reviewed_theorem
++40,56,8,1,1,72,excluded_by_reviewed_theorem
++40,57,1,1,0,74,fails_gcd_filter
++40,58,2,1,0,76,fails_gcd_filter
++40,59,1,1,0,78,fails_gcd_filter
++40,60,20,1,1,80,excluded_by_reviewed_theorem
++40,61,1,0,0,82,fails_top_bound
++40,62,2,0,0,84,fails_top_bound
++40,63,1,0,0,86,fails_top_bound
++40,64,8,0,1,88,fails_top_bound
++40,65,5,0,1,90,fails_top_bound
++40,66,2,0,0,92,fails_top_bound
++40,67,1,0,0,94,fails_top_bound
++40,68,4,0,1,96,fails_top_bound
++40,69,1,0,0,98,fails_top_bound
++40,70,10,0,1,100,fails_top_bound
++40,71,1,0,0,102,fails_top_bound
++40,72,8,0,1,104,fails_top_bound
++41,0,41,1,1,-41,residual_subdiagonal
++41,1,1,1,0,-39,fails_gcd_filter
++41,2,1,1,0,-37,fails_gcd_filter
++41,3,1,1,0,-35,fails_gcd_filter
++41,4,1,1,0,-33,fails_gcd_filter
++41,5,1,1,0,-31,fails_gcd_filter
++41,6,1,1,0,-29,fails_gcd_filter
++41,7,1,1,0,-27,fails_gcd_filter
++41,8,1,1,0,-25,fails_gcd_filter
++41,9,1,1,0,-23,fails_gcd_filter
++41,10,1,1,0,-21,fails_gcd_filter
++41,11,1,1,0,-19,fails_gcd_filter
++41,12,1,1,0,-17,fails_gcd_filter
++41,13,1,1,0,-15,fails_gcd_filter
++41,14,1,1,0,-13,fails_gcd_filter
++41,15,1,1,0,-11,fails_gcd_filter
++41,16,1,1,0,-9,fails_gcd_filter
++41,17,1,1,0,-7,fails_gcd_filter
++41,18,1,1,0,-5,fails_gcd_filter
++41,19,1,1,0,-3,fails_gcd_filter
++41,20,1,1,0,-1,fails_gcd_filter
++41,21,1,1,0,1,fails_gcd_filter
++41,22,1,1,0,3,fails_gcd_filter
++41,23,1,1,0,5,fails_gcd_filter
++41,24,1,1,0,7,fails_gcd_filter
++41,25,1,1,0,9,fails_gcd_filter
++41,26,1,1,0,11,fails_gcd_filter
++41,27,1,1,0,13,fails_gcd_filter
++41,28,1,1,0,15,fails_gcd_filter
++41,29,1,1,0,17,fails_gcd_filter
++41,30,1,1,0,19,fails_gcd_filter
++41,31,1,1,0,21,fails_gcd_filter
++41,32,1,1,0,23,fails_gcd_filter
++41,33,1,1,0,25,fails_gcd_filter
++41,34,1,1,0,27,fails_gcd_filter
++41,35,1,1,0,29,fails_gcd_filter
++41,36,1,1,0,31,fails_gcd_filter
++41,37,1,1,0,33,fails_gcd_filter
++41,38,1,1,0,35,fails_gcd_filter
++41,39,1,1,0,37,fails_gcd_filter
++41,40,1,1,0,39,fails_gcd_filter
++41,41,41,1,1,41,excluded_by_reviewed_theorem
++41,42,1,1,0,43,fails_gcd_filter
++41,43,1,1,0,45,fails_gcd_filter
++41,44,1,1,0,47,fails_gcd_filter
++41,45,1,1,0,49,fails_gcd_filter
++41,46,1,1,0,51,fails_gcd_filter
++41,47,1,1,0,53,fails_gcd_filter
++41,48,1,1,0,55,fails_gcd_filter
++41,49,1,1,0,57,fails_gcd_filter
++41,50,1,1,0,59,fails_gcd_filter
++41,51,1,1,0,61,fails_gcd_filter
++41,52,1,1,0,63,fails_gcd_filter
++41,53,1,1,0,65,fails_gcd_filter
++41,54,1,1,0,67,fails_gcd_filter
++41,55,1,1,0,69,fails_gcd_filter
++41,56,1,1,0,71,fails_gcd_filter
++41,57,1,1,0,73,fails_gcd_filter
++41,58,1,1,0,75,fails_gcd_filter
++41,59,1,1,0,77,fails_gcd_filter
++41,60,1,1,0,79,fails_gcd_filter
++41,61,1,1,0,81,fails_gcd_filter
++41,62,1,0,0,83,fails_top_bound
++41,63,1,0,0,85,fails_top_bound
++41,64,1,0,0,87,fails_top_bound
++41,65,1,0,0,89,fails_top_bound
++41,66,1,0,0,91,fails_top_bound
++41,67,1,0,0,93,fails_top_bound
++41,68,1,0,0,95,fails_top_bound
++41,69,1,0,0,97,fails_top_bound
++41,70,1,0,0,99,fails_top_bound
++41,71,1,0,0,101,fails_top_bound
++41,72,1,0,0,103,fails_top_bound
++42,0,42,1,1,-42,residual_subdiagonal
++42,1,1,1,0,-40,fails_gcd_filter
++42,2,2,1,0,-38,fails_gcd_filter
++42,3,3,1,1,-36,residual_subdiagonal
++42,4,2,1,0,-34,fails_gcd_filter
++42,5,1,1,0,-32,fails_gcd_filter
++42,6,6,1,1,-30,residual_subdiagonal
++42,7,7,1,1,-28,residual_subdiagonal
++42,8,2,1,0,-26,fails_gcd_filter
++42,9,3,1,1,-24,residual_subdiagonal
++42,10,2,1,0,-22,fails_gcd_filter
++42,11,1,1,0,-20,fails_gcd_filter
++42,12,6,1,1,-18,residual_subdiagonal
++42,13,1,1,0,-16,fails_gcd_filter
++42,14,14,1,1,-14,residual_subdiagonal
++42,15,3,1,1,-12,residual_subdiagonal
++42,16,2,1,0,-10,fails_gcd_filter
++42,17,1,1,0,-8,fails_gcd_filter
++42,18,6,1,1,-6,residual_subdiagonal
++42,19,1,1,0,-4,fails_gcd_filter
++42,20,2,1,0,-2,fails_gcd_filter
++42,21,21,1,1,0,residual_subdiagonal
++42,22,2,1,0,2,fails_gcd_filter
++42,23,1,1,0,4,fails_gcd_filter
++42,24,6,1,1,6,residual_subdiagonal
++42,25,1,1,0,8,fails_gcd_filter
++42,26,2,1,0,10,fails_gcd_filter
++42,27,3,1,1,12,residual_subdiagonal
++42,28,14,1,1,14,residual_subdiagonal
++42,29,1,1,0,16,fails_gcd_filter
++42,30,6,1,1,18,residual_subdiagonal
++42,31,1,1,0,20,fails_gcd_filter
++42,32,2,1,0,22,fails_gcd_filter
++42,33,3,1,1,24,residual_subdiagonal
++42,34,2,1,0,26,fails_gcd_filter
++42,35,7,1,1,28,residual_subdiagonal
++42,36,6,1,1,30,residual_subdiagonal
++42,37,1,1,0,32,fails_gcd_filter
++42,38,2,1,0,34,fails_gcd_filter
++42,39,3,1,1,36,residual_subdiagonal
++42,40,2,1,0,38,fails_gcd_filter
++42,41,1,1,0,40,fails_gcd_filter
++42,42,42,1,1,42,residual_even_diagonal
++42,43,1,1,0,44,fails_gcd_filter
++42,44,2,1,0,46,fails_gcd_filter
++42,45,3,1,1,48,excluded_by_reviewed_theorem
++42,46,2,1,0,50,fails_gcd_filter
++42,47,1,1,0,52,fails_gcd_filter
++42,48,6,1,1,54,excluded_by_reviewed_theorem
++42,49,7,1,1,56,excluded_by_reviewed_theorem
++42,50,2,1,0,58,fails_gcd_filter
++42,51,3,1,1,60,excluded_by_reviewed_theorem
++42,52,2,1,0,62,fails_gcd_filter
++42,53,1,1,0,64,fails_gcd_filter
++42,54,6,1,1,66,excluded_by_reviewed_theorem
++42,55,1,1,0,68,fails_gcd_filter
++42,56,14,1,1,70,excluded_by_reviewed_theorem
++42,57,3,1,1,72,excluded_by_reviewed_theorem
++42,58,2,1,0,74,fails_gcd_filter
++42,59,1,1,0,76,fails_gcd_filter
++42,60,6,1,1,78,excluded_by_reviewed_theorem
++42,61,1,1,0,80,fails_gcd_filter
++42,62,2,1,0,82,fails_gcd_filter
++42,63,21,1,1,84,excluded_by_reviewed_theorem
++42,64,2,0,0,86,fails_top_bound
++42,65,1,0,0,88,fails_top_bound
++42,66,6,0,1,90,fails_top_bound
++42,67,1,0,0,92,fails_top_bound
++42,68,2,0,0,94,fails_top_bound
++42,69,3,0,1,96,fails_top_bound
++42,70,14,0,1,98,fails_top_bound
++42,71,1,0,0,100,fails_top_bound
++42,72,6,0,1,102,fails_top_bound
++43,0,43,1,1,-43,residual_subdiagonal
++43,1,1,1,0,-41,fails_gcd_filter
++43,2,1,1,0,-39,fails_gcd_filter
++43,3,1,1,0,-37,fails_gcd_filter
++43,4,1,1,0,-35,fails_gcd_filter
++43,5,1,1,0,-33,fails_gcd_filter
++43,6,1,1,0,-31,fails_gcd_filter
++43,7,1,1,0,-29,fails_gcd_filter
++43,8,1,1,0,-27,fails_gcd_filter
++43,9,1,1,0,-25,fails_gcd_filter
++43,10,1,1,0,-23,fails_gcd_filter
++43,11,1,1,0,-21,fails_gcd_filter
++43,12,1,1,0,-19,fails_gcd_filter
++43,13,1,1,0,-17,fails_gcd_filter
++43,14,1,1,0,-15,fails_gcd_filter
++43,15,1,1,0,-13,fails_gcd_filter
++43,16,1,1,0,-11,fails_gcd_filter
++43,17,1,1,0,-9,fails_gcd_filter
++43,18,1,1,0,-7,fails_gcd_filter
++43,19,1,1,0,-5,fails_gcd_filter
++43,20,1,1,0,-3,fails_gcd_filter
++43,21,1,1,0,-1,fails_gcd_filter
++43,22,1,1,0,1,fails_gcd_filter
++43,23,1,1,0,3,fails_gcd_filter
++43,24,1,1,0,5,fails_gcd_filter
++43,25,1,1,0,7,fails_gcd_filter
++43,26,1,1,0,9,fails_gcd_filter
++43,27,1,1,0,11,fails_gcd_filter
++43,28,1,1,0,13,fails_gcd_filter
++43,29,1,1,0,15,fails_gcd_filter
++43,30,1,1,0,17,fails_gcd_filter
++43,31,1,1,0,19,fails_gcd_filter
++43,32,1,1,0,21,fails_gcd_filter
++43,33,1,1,0,23,fails_gcd_filter
++43,34,1,1,0,25,fails_gcd_filter
++43,35,1,1,0,27,fails_gcd_filter
++43,36,1,1,0,29,fails_gcd_filter
++43,37,1,1,0,31,fails_gcd_filter
++43,38,1,1,0,33,fails_gcd_filter
++43,39,1,1,0,35,fails_gcd_filter
++43,40,1,1,0,37,fails_gcd_filter
++43,41,1,1,0,39,fails_gcd_filter
++43,42,1,1,0,41,fails_gcd_filter
++43,43,43,1,1,43,excluded_by_reviewed_theorem
++43,44,1,1,0,45,fails_gcd_filter
++43,45,1,1,0,47,fails_gcd_filter
++43,46,1,1,0,49,fails_gcd_filter
++43,47,1,1,0,51,fails_gcd_filter
++43,48,1,1,0,53,fails_gcd_filter
++43,49,1,1,0,55,fails_gcd_filter
++43,50,1,1,0,57,fails_gcd_filter
++43,51,1,1,0,59,fails_gcd_filter
++43,52,1,1,0,61,fails_gcd_filter
++43,53,1,1,0,63,fails_gcd_filter
++43,54,1,1,0,65,fails_gcd_filter
++43,55,1,1,0,67,fails_gcd_filter
++43,56,1,1,0,69,fails_gcd_filter
++43,57,1,1,0,71,fails_gcd_filter
++43,58,1,1,0,73,fails_gcd_filter
++43,59,1,1,0,75,fails_gcd_filter
++43,60,1,1,0,77,fails_gcd_filter
++43,61,1,1,0,79,fails_gcd_filter
++43,62,1,1,0,81,fails_gcd_filter
++43,63,1,1,0,83,fails_gcd_filter
++43,64,1,1,0,85,fails_gcd_filter
++43,65,1,0,0,87,fails_top_bound
++43,66,1,0,0,89,fails_top_bound
++43,67,1,0,0,91,fails_top_bound
++43,68,1,0,0,93,fails_top_bound
++43,69,1,0,0,95,fails_top_bound
++43,70,1,0,0,97,fails_top_bound
++43,71,1,0,0,99,fails_top_bound
++43,72,1,0,0,101,fails_top_bound
++44,0,44,1,1,-44,residual_subdiagonal
++44,1,1,1,0,-42,fails_gcd_filter
++44,2,2,1,0,-40,fails_gcd_filter
++44,3,1,1,0,-38,fails_gcd_filter
++44,4,4,1,1,-36,residual_subdiagonal
++44,5,1,1,0,-34,fails_gcd_filter
++44,6,2,1,0,-32,fails_gcd_filter
++44,7,1,1,0,-30,fails_gcd_filter
++44,8,4,1,1,-28,residual_subdiagonal
++44,9,1,1,0,-26,fails_gcd_filter
++44,10,2,1,0,-24,fails_gcd_filter
++44,11,11,1,1,-22,residual_subdiagonal
++44,12,4,1,1,-20,residual_subdiagonal
++44,13,1,1,0,-18,fails_gcd_filter
++44,14,2,1,0,-16,fails_gcd_filter
++44,15,1,1,0,-14,fails_gcd_filter
++44,16,4,1,1,-12,residual_subdiagonal
++44,17,1,1,0,-10,fails_gcd_filter
++44,18,2,1,0,-8,fails_gcd_filter
++44,19,1,1,0,-6,fails_gcd_filter
++44,20,4,1,1,-4,residual_subdiagonal
++44,21,1,1,0,-2,fails_gcd_filter
++44,22,22,1,1,0,residual_subdiagonal
++44,23,1,1,0,2,fails_gcd_filter
++44,24,4,1,1,4,residual_subdiagonal
++44,25,1,1,0,6,fails_gcd_filter
++44,26,2,1,0,8,fails_gcd_filter
++44,27,1,1,0,10,fails_gcd_filter
++44,28,4,1,1,12,residual_subdiagonal
++44,29,1,1,0,14,fails_gcd_filter
++44,30,2,1,0,16,fails_gcd_filter
++44,31,1,1,0,18,fails_gcd_filter
++44,32,4,1,1,20,residual_subdiagonal
++44,33,11,1,1,22,residual_subdiagonal
++44,34,2,1,0,24,fails_gcd_filter
++44,35,1,1,0,26,fails_gcd_filter
++44,36,4,1,1,28,residual_subdiagonal
++44,37,1,1,0,30,fails_gcd_filter
++44,38,2,1,0,32,fails_gcd_filter
++44,39,1,1,0,34,fails_gcd_filter
++44,40,4,1,1,36,residual_subdiagonal
++44,41,1,1,0,38,fails_gcd_filter
++44,42,2,1,0,40,fails_gcd_filter
++44,43,1,1,0,42,fails_gcd_filter
++44,44,44,1,1,44,residual_even_diagonal
++44,45,1,1,0,46,fails_gcd_filter
++44,46,2,1,0,48,fails_gcd_filter
++44,47,1,1,0,50,fails_gcd_filter
++44,48,4,1,1,52,excluded_by_reviewed_theorem
++44,49,1,1,0,54,fails_gcd_filter
++44,50,2,1,0,56,fails_gcd_filter
++44,51,1,1,0,58,fails_gcd_filter
++44,52,4,1,1,60,excluded_by_reviewed_theorem
++44,53,1,1,0,62,fails_gcd_filter
++44,54,2,1,0,64,fails_gcd_filter
++44,55,11,1,1,66,excluded_by_reviewed_theorem
++44,56,4,1,1,68,excluded_by_reviewed_theorem
++44,57,1,1,0,70,fails_gcd_filter
++44,58,2,1,0,72,fails_gcd_filter
++44,59,1,1,0,74,fails_gcd_filter
++44,60,4,1,1,76,excluded_by_reviewed_theorem
++44,61,1,1,0,78,fails_gcd_filter
++44,62,2,1,0,80,fails_gcd_filter
++44,63,1,1,0,82,fails_gcd_filter
++44,64,4,1,1,84,excluded_by_reviewed_theorem
++44,65,1,1,0,86,fails_gcd_filter
++44,66,22,1,1,88,excluded_by_reviewed_theorem
++44,67,1,0,0,90,fails_top_bound
++44,68,4,0,1,92,fails_top_bound
++44,69,1,0,0,94,fails_top_bound
++44,70,2,0,0,96,fails_top_bound
++44,71,1,0,0,98,fails_top_bound
++44,72,4,0,1,100,fails_top_bound
++45,0,45,1,1,-45,residual_subdiagonal
++45,1,1,1,0,-43,fails_gcd_filter
++45,2,1,1,0,-41,fails_gcd_filter
++45,3,3,1,1,-39,residual_subdiagonal
++45,4,1,1,0,-37,fails_gcd_filter
++45,5,5,1,1,-35,residual_subdiagonal
++45,6,3,1,1,-33,residual_subdiagonal
++45,7,1,1,0,-31,fails_gcd_filter
++45,8,1,1,0,-29,fails_gcd_filter
++45,9,9,1,1,-27,residual_subdiagonal
++45,10,5,1,1,-25,residual_subdiagonal
++45,11,1,1,0,-23,fails_gcd_filter
++45,12,3,1,1,-21,residual_subdiagonal
++45,13,1,1,0,-19,fails_gcd_filter
++45,14,1,1,0,-17,fails_gcd_filter
++45,15,15,1,1,-15,residual_subdiagonal
++45,16,1,1,0,-13,fails_gcd_filter
++45,17,1,1,0,-11,fails_gcd_filter
++45,18,9,1,1,-9,residual_subdiagonal
++45,19,1,1,0,-7,fails_gcd_filter
++45,20,5,1,1,-5,residual_subdiagonal
++45,21,3,1,1,-3,residual_subdiagonal
++45,22,1,1,0,-1,fails_gcd_filter
++45,23,1,1,0,1,fails_gcd_filter
++45,24,3,1,1,3,residual_subdiagonal
++45,25,5,1,1,5,residual_subdiagonal
++45,26,1,1,0,7,fails_gcd_filter
++45,27,9,1,1,9,residual_subdiagonal
++45,28,1,1,0,11,fails_gcd_filter
++45,29,1,1,0,13,fails_gcd_filter
++45,30,15,1,1,15,residual_subdiagonal
++45,31,1,1,0,17,fails_gcd_filter
++45,32,1,1,0,19,fails_gcd_filter
++45,33,3,1,1,21,residual_subdiagonal
++45,34,1,1,0,23,fails_gcd_filter
++45,35,5,1,1,25,residual_subdiagonal
++45,36,9,1,1,27,residual_subdiagonal
++45,37,1,1,0,29,fails_gcd_filter
++45,38,1,1,0,31,fails_gcd_filter
++45,39,3,1,1,33,residual_subdiagonal
++45,40,5,1,1,35,residual_subdiagonal
++45,41,1,1,0,37,fails_gcd_filter
++45,42,3,1,1,39,residual_subdiagonal
++45,43,1,1,0,41,fails_gcd_filter
++45,44,1,1,0,43,fails_gcd_filter
++45,45,45,1,1,45,excluded_by_reviewed_theorem
++45,46,1,1,0,47,fails_gcd_filter
++45,47,1,1,0,49,fails_gcd_filter
++45,48,3,1,1,51,excluded_by_reviewed_theorem
++45,49,1,1,0,53,fails_gcd_filter
++45,50,5,1,1,55,excluded_by_reviewed_theorem
++45,51,3,1,1,57,excluded_by_reviewed_theorem
++45,52,1,1,0,59,fails_gcd_filter
++45,53,1,1,0,61,fails_gcd_filter
++45,54,9,1,1,63,excluded_by_reviewed_theorem
++45,55,5,1,1,65,excluded_by_reviewed_theorem
++45,56,1,1,0,67,fails_gcd_filter
++45,57,3,1,1,69,excluded_by_reviewed_theorem
++45,58,1,1,0,71,fails_gcd_filter
++45,59,1,1,0,73,fails_gcd_filter
++45,60,15,1,1,75,excluded_by_reviewed_theorem
++45,61,1,1,0,77,fails_gcd_filter
++45,62,1,1,0,79,fails_gcd_filter
++45,63,9,1,1,81,excluded_by_reviewed_theorem
++45,64,1,1,0,83,fails_gcd_filter
++45,65,5,1,1,85,excluded_by_reviewed_theorem
++45,66,3,1,1,87,excluded_by_reviewed_theorem
++45,67,1,1,0,89,fails_gcd_filter
++45,68,1,0,0,91,fails_top_bound
++45,69,3,0,1,93,fails_top_bound
++45,70,5,0,1,95,fails_top_bound
++45,71,1,0,0,97,fails_top_bound
++45,72,9,0,1,99,fails_top_bound
++46,0,46,1,1,-46,residual_subdiagonal
++46,1,1,1,0,-44,fails_gcd_filter
++46,2,2,1,0,-42,fails_gcd_filter
++46,3,1,1,0,-40,fails_gcd_filter
++46,4,2,1,0,-38,fails_gcd_filter
++46,5,1,1,0,-36,fails_gcd_filter
++46,6,2,1,0,-34,fails_gcd_filter
++46,7,1,1,0,-32,fails_gcd_filter
++46,8,2,1,0,-30,fails_gcd_filter
++46,9,1,1,0,-28,fails_gcd_filter
++46,10,2,1,0,-26,fails_gcd_filter
++46,11,1,1,0,-24,fails_gcd_filter
++46,12,2,1,0,-22,fails_gcd_filter
++46,13,1,1,0,-20,fails_gcd_filter
++46,14,2,1,0,-18,fails_gcd_filter
++46,15,1,1,0,-16,fails_gcd_filter
++46,16,2,1,0,-14,fails_gcd_filter
++46,17,1,1,0,-12,fails_gcd_filter
++46,18,2,1,0,-10,fails_gcd_filter
++46,19,1,1,0,-8,fails_gcd_filter
++46,20,2,1,0,-6,fails_gcd_filter
++46,21,1,1,0,-4,fails_gcd_filter
++46,22,2,1,0,-2,fails_gcd_filter
++46,23,23,1,1,0,residual_subdiagonal
++46,24,2,1,0,2,fails_gcd_filter
++46,25,1,1,0,4,fails_gcd_filter
++46,26,2,1,0,6,fails_gcd_filter
++46,27,1,1,0,8,fails_gcd_filter
++46,28,2,1,0,10,fails_gcd_filter
++46,29,1,1,0,12,fails_gcd_filter
++46,30,2,1,0,14,fails_gcd_filter
++46,31,1,1,0,16,fails_gcd_filter
++46,32,2,1,0,18,fails_gcd_filter
++46,33,1,1,0,20,fails_gcd_filter
++46,34,2,1,0,22,fails_gcd_filter
++46,35,1,1,0,24,fails_gcd_filter
++46,36,2,1,0,26,fails_gcd_filter
++46,37,1,1,0,28,fails_gcd_filter
++46,38,2,1,0,30,fails_gcd_filter
++46,39,1,1,0,32,fails_gcd_filter
++46,40,2,1,0,34,fails_gcd_filter
++46,41,1,1,0,36,fails_gcd_filter
++46,42,2,1,0,38,fails_gcd_filter
++46,43,1,1,0,40,fails_gcd_filter
++46,44,2,1,0,42,fails_gcd_filter
++46,45,1,1,0,44,fails_gcd_filter
++46,46,46,1,1,46,residual_even_diagonal
++46,47,1,1,0,48,fails_gcd_filter
++46,48,2,1,0,50,fails_gcd_filter
++46,49,1,1,0,52,fails_gcd_filter
++46,50,2,1,0,54,fails_gcd_filter
++46,51,1,1,0,56,fails_gcd_filter
++46,52,2,1,0,58,fails_gcd_filter
++46,53,1,1,0,60,fails_gcd_filter
++46,54,2,1,0,62,fails_gcd_filter
++46,55,1,1,0,64,fails_gcd_filter
++46,56,2,1,0,66,fails_gcd_filter
++46,57,1,1,0,68,fails_gcd_filter
++46,58,2,1,0,70,fails_gcd_filter
++46,59,1,1,0,72,fails_gcd_filter
++46,60,2,1,0,74,fails_gcd_filter
++46,61,1,1,0,76,fails_gcd_filter
++46,62,2,1,0,78,fails_gcd_filter
++46,63,1,1,0,80,fails_gcd_filter
++46,64,2,1,0,82,fails_gcd_filter
++46,65,1,1,0,84,fails_gcd_filter
++46,66,2,1,0,86,fails_gcd_filter
++46,67,1,1,0,88,fails_gcd_filter
++46,68,2,1,0,90,fails_gcd_filter
++46,69,23,1,1,92,excluded_by_reviewed_theorem
++46,70,2,0,0,94,fails_top_bound
++46,71,1,0,0,96,fails_top_bound
++46,72,2,0,0,98,fails_top_bound
++47,0,47,1,1,-47,residual_subdiagonal
++47,1,1,1,0,-45,fails_gcd_filter
++47,2,1,1,0,-43,fails_gcd_filter
++47,3,1,1,0,-41,fails_gcd_filter
++47,4,1,1,0,-39,fails_gcd_filter
++47,5,1,1,0,-37,fails_gcd_filter
++47,6,1,1,0,-35,fails_gcd_filter
++47,7,1,1,0,-33,fails_gcd_filter
++47,8,1,1,0,-31,fails_gcd_filter
++47,9,1,1,0,-29,fails_gcd_filter
++47,10,1,1,0,-27,fails_gcd_filter
++47,11,1,1,0,-25,fails_gcd_filter
++47,12,1,1,0,-23,fails_gcd_filter
++47,13,1,1,0,-21,fails_gcd_filter
++47,14,1,1,0,-19,fails_gcd_filter
++47,15,1,1,0,-17,fails_gcd_filter
++47,16,1,1,0,-15,fails_gcd_filter
++47,17,1,1,0,-13,fails_gcd_filter
++47,18,1,1,0,-11,fails_gcd_filter
++47,19,1,1,0,-9,fails_gcd_filter
++47,20,1,1,0,-7,fails_gcd_filter
++47,21,1,1,0,-5,fails_gcd_filter
++47,22,1,1,0,-3,fails_gcd_filter
++47,23,1,1,0,-1,fails_gcd_filter
++47,24,1,1,0,1,fails_gcd_filter
++47,25,1,1,0,3,fails_gcd_filter
++47,26,1,1,0,5,fails_gcd_filter
++47,27,1,1,0,7,fails_gcd_filter
++47,28,1,1,0,9,fails_gcd_filter
++47,29,1,1,0,11,fails_gcd_filter
++47,30,1,1,0,13,fails_gcd_filter
++47,31,1,1,0,15,fails_gcd_filter
++47,32,1,1,0,17,fails_gcd_filter
++47,33,1,1,0,19,fails_gcd_filter
++47,34,1,1,0,21,fails_gcd_filter
++47,35,1,1,0,23,fails_gcd_filter
++47,36,1,1,0,25,fails_gcd_filter
++47,37,1,1,0,27,fails_gcd_filter
++47,38,1,1,0,29,fails_gcd_filter
++47,39,1,1,0,31,fails_gcd_filter
++47,40,1,1,0,33,fails_gcd_filter
++47,41,1,1,0,35,fails_gcd_filter
++47,42,1,1,0,37,fails_gcd_filter
++47,43,1,1,0,39,fails_gcd_filter
++47,44,1,1,0,41,fails_gcd_filter
++47,45,1,1,0,43,fails_gcd_filter
++47,46,1,1,0,45,fails_gcd_filter
++47,47,47,1,1,47,excluded_by_reviewed_theorem
++47,48,1,1,0,49,fails_gcd_filter
++47,49,1,1,0,51,fails_gcd_filter
++47,50,1,1,0,53,fails_gcd_filter
++47,51,1,1,0,55,fails_gcd_filter
++47,52,1,1,0,57,fails_gcd_filter
++47,53,1,1,0,59,fails_gcd_filter
++47,54,1,1,0,61,fails_gcd_filter
++47,55,1,1,0,63,fails_gcd_filter
++47,56,1,1,0,65,fails_gcd_filter
++47,57,1,1,0,67,fails_gcd_filter
++47,58,1,1,0,69,fails_gcd_filter
++47,59,1,1,0,71,fails_gcd_filter
++47,60,1,1,0,73,fails_gcd_filter
++47,61,1,1,0,75,fails_gcd_filter
++47,62,1,1,0,77,fails_gcd_filter
++47,63,1,1,0,79,fails_gcd_filter
++47,64,1,1,0,81,fails_gcd_filter
++47,65,1,1,0,83,fails_gcd_filter
++47,66,1,1,0,85,fails_gcd_filter
++47,67,1,1,0,87,fails_gcd_filter
++47,68,1,1,0,89,fails_gcd_filter
++47,69,1,1,0,91,fails_gcd_filter
++47,70,1,1,0,93,fails_gcd_filter
++47,71,1,0,0,95,fails_top_bound
++47,72,1,0,0,97,fails_top_bound
++48,0,48,1,1,-48,residual_subdiagonal
++48,1,1,1,0,-46,fails_gcd_filter
++48,2,2,1,0,-44,fails_gcd_filter
++48,3,3,1,1,-42,residual_subdiagonal
++48,4,4,1,1,-40,residual_subdiagonal
++48,5,1,1,0,-38,fails_gcd_filter
++48,6,6,1,1,-36,residual_subdiagonal
++48,7,1,1,0,-34,fails_gcd_filter
++48,8,8,1,1,-32,residual_subdiagonal
++48,9,3,1,1,-30,residual_subdiagonal
++48,10,2,1,0,-28,fails_gcd_filter
++48,11,1,1,0,-26,fails_gcd_filter
++48,12,12,1,1,-24,residual_subdiagonal
++48,13,1,1,0,-22,fails_gcd_filter
++48,14,2,1,0,-20,fails_gcd_filter
++48,15,3,1,1,-18,residual_subdiagonal
++48,16,16,1,1,-16,residual_subdiagonal
++48,17,1,1,0,-14,fails_gcd_filter
++48,18,6,1,1,-12,residual_subdiagonal
++48,19,1,1,0,-10,fails_gcd_filter
++48,20,4,1,1,-8,residual_subdiagonal
++48,21,3,1,1,-6,residual_subdiagonal
++48,22,2,1,0,-4,fails_gcd_filter
++48,23,1,1,0,-2,fails_gcd_filter
++48,24,24,1,1,0,residual_subdiagonal
++48,25,1,1,0,2,fails_gcd_filter
++48,26,2,1,0,4,fails_gcd_filter
++48,27,3,1,1,6,residual_subdiagonal
++48,28,4,1,1,8,residual_subdiagonal
++48,29,1,1,0,10,fails_gcd_filter
++48,30,6,1,1,12,residual_subdiagonal
++48,31,1,1,0,14,fails_gcd_filter
++48,32,16,1,1,16,residual_subdiagonal
++48,33,3,1,1,18,residual_subdiagonal
++48,34,2,1,0,20,fails_gcd_filter
++48,35,1,1,0,22,fails_gcd_filter
++48,36,12,1,1,24,residual_subdiagonal
++48,37,1,1,0,26,fails_gcd_filter
++48,38,2,1,0,28,fails_gcd_filter
++48,39,3,1,1,30,residual_subdiagonal
++48,40,8,1,1,32,residual_subdiagonal
++48,41,1,1,0,34,fails_gcd_filter
++48,42,6,1,1,36,residual_subdiagonal
++48,43,1,1,0,38,fails_gcd_filter
++48,44,4,1,1,40,residual_subdiagonal
++48,45,3,1,1,42,residual_subdiagonal
++48,46,2,1,0,44,fails_gcd_filter
++48,47,1,1,0,46,fails_gcd_filter
++48,48,48,1,1,48,residual_even_diagonal
++48,49,1,1,0,50,fails_gcd_filter
++48,50,2,1,0,52,fails_gcd_filter
++48,51,3,1,1,54,excluded_by_reviewed_theorem
++48,52,4,1,1,56,excluded_by_reviewed_theorem
++48,53,1,1,0,58,fails_gcd_filter
++48,54,6,1,1,60,excluded_by_reviewed_theorem
++48,55,1,1,0,62,fails_gcd_filter
++48,56,8,1,1,64,excluded_by_reviewed_theorem
++48,57,3,1,1,66,excluded_by_reviewed_theorem
++48,58,2,1,0,68,fails_gcd_filter
++48,59,1,1,0,70,fails_gcd_filter
++48,60,12,1,1,72,excluded_by_reviewed_theorem
++48,61,1,1,0,74,fails_gcd_filter
++48,62,2,1,0,76,fails_gcd_filter
++48,63,3,1,1,78,excluded_by_reviewed_theorem
++48,64,16,1,1,80,excluded_by_reviewed_theorem
++48,65,1,1,0,82,fails_gcd_filter
++48,66,6,1,1,84,excluded_by_reviewed_theorem
++48,67,1,1,0,86,fails_gcd_filter
++48,68,4,1,1,88,excluded_by_reviewed_theorem
++48,69,3,1,1,90,excluded_by_reviewed_theorem
++48,70,2,1,0,92,fails_gcd_filter
++48,71,1,1,0,94,fails_gcd_filter
++48,72,24,1,1,96,excluded_by_reviewed_theorem
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/render-metadata.json b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/render-metadata.json
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/render-metadata.json
+@@ -0,0 +1,37 @@
++{
++  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
++  "scope": "Exact admitted q=2,e=1,beta=w^2 chart only",
++  "window": {
++    "d": [
++      3,
++      48
++    ],
++    "R": [
++      0,
++      72
++    ]
++  },
++  "axis_scale": "linear",
++  "source_filters": [
++    "gcd(d,R)>=3",
++    "2R<=3d"
++  ],
++  "exclusion": "R>d or (R==d and d odd)",
++  "unexcluded_is_realized": false,
++  "diagnostic_only": "R=d/2 marks h(2R-d)=0; adds no exclusion",
++  "color_palette": "Okabe-Ito blue/orange plus neutral grays; redundant markers",
++  "grayscale_method": "Re-render same data with Rec.709 luminance colors",
++  "matplotlib_version": "3.11.2",
++  "table_rows": 3358,
++  "source_hashes": {
++    "research/jobs/W16/q2-weight-degree-family-20260925/result.md": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
++    "research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md": "fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d"
++  },
++  "hand_checkpoint_count": 8,
++  "outputs": {
++    "q2-residual-map-gray.png": "b405f4b43f03cd0410d27e1e88f4a66bdf8d13a42ad8e993a1f66c4689097526",
++    "q2-residual-map.png": "33b9de434acaf4ae2c935a221fdd1f6e9ce54403a4db5df0d70eb8b87d549157",
++    "q2-residual-map.svg": "eed00f9c422d685b03ff74a1e9aa12c3773f78727783c720b469ac25de94fd7e",
++    "q2-residual-table.csv": "47fea552a8e115f4da277674562f32daf3b2977f0b0d53c5f5bec7d74ff4be33"
++  }
++}

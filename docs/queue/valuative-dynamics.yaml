@@ -1,0 +1,250 @@
+id: VALUATIVE_DYNAMICS
+parents:
+- VALUATIVE_DYNAMICS
+goal: VALUATIVE_DYNAMICS
+scope: Exploratory actual-map invariant; no registered sufficient inverse theorem is assumed.
+baseline: Dynamical compactification tools exist, but preservation of actual missing primes and source labels under
+  iteration is not supplied.
+boundary: Dynamical degree is not field degree mu. Algebraic stability does not by itself remove a nonproper locus
+  or prove an inverse.
+packages:
+- id: valuation-action
+  target: Compute the actual polynomial map action on the marked boundary valuations.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: The normalized valuation action is undefined or changes the source marking needed by the consumer.
+  jobs:
+    divisorial-action: Derive the pullback action on each marked divisorial valuation using the unchanged original
+      polynomial outputs.
+    normalization-factor: Compute the normalization factor in the valuation map and distinguish it from both polynomial
+      degree and field degree mu.
+    residue-action: Track residue field embeddings together with valuation orders so that a periodic valuation is
+      not mistaken for a fixed source prime.
+    missing-prime-orbit: Determine whether missing primes map to missing primes under iteration or leave the class
+      consumed by the proposed obstruction.
+    retained-prime-orbit: Track retained primes separately and test whether iteration can exchange retained and
+      omitted boundary behaviours.
+    valuation-controls: Test each proposed valuation formula on polynomial automorphisms and nonproper polynomial
+      maps with nonconstant Jacobian.
+    source-action-certificate: Specify a finite symbolic certificate for the action on one admitted marked boundary
+      configuration without claiming universal coverage.
+- id: stable-compactification
+  target: Test algebraic stability while retaining the actual source and its complete marking.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: The dynamical model contracts or relabels a divisor essential to the source argument.
+  jobs:
+    blowup-transport: Track source prime labels and residue maps through each blowup used to make the polynomial
+      map algebraically stable.
+    contraction-transport: Identify every contraction in the proposed stable model and prove or refute preservation
+      of the required missing-prime data.
+    singular-model: Check whether quotient singularities in a stable compactification alter the source-volume and
+      intersection formulas.
+    iterate-entrance: Determine the exact iterate needed for stability and transport all source hypotheses from
+      the original map to that iterate.
+    picard-operator: Compute the induced Picard operator with marked divisor classes retained rather than only its
+      spectral radius.
+    model-independence: Test whether the candidate obstruction is invariant under two permissible stable compactifications
+      of the same source.
+    stability-adapter: State a precise source-marked version of the dynamical compactification input and expose
+      the first hypothesis not proved.
+- id: jacobian-volume-dynamics
+  target: Use constant Jacobian in the valuation dynamics without discarding boundary ramification.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: The volume identity gives only an equality already satisfied by a non-Keller rational control.
+  jobs:
+    volume-pullback: Derive the exact pullback recurrence for the source volume-form divisor on a resolved graph
+      of the map.
+    discrepancy-orbit: Analyze discrepancy growth along a marked valuation orbit and retain every normal and residue
+      ramification term.
+    finite-valued-boundary: Separate finite-valued boundary valuations from poles before applying the constant-Jacobian
+      recurrence.
+    exceptional-orbit: Track exceptional divisors centred at target points through iterates and test whether their
+      discrepancy cost accumulates.
+    periodic-discrepancy: Test whether a periodic marked valuation with positive discrepancy is compatible with
+      the exact volume recurrence.
+    nonperiodic-discrepancy: Seek a monotone quantity on a nonperiodic orbit that is bounded by original-source
+      data rather than a chosen compactification.
+    volume-falsifier: Construct a rational constant-Jacobian control for the proposed recurrence and identify precisely
+      where whole-A2 polynomiality enters.
+- id: degree-growth-coupling
+  target: Relate degree growth to the nonproper source without identifying distinct notions of degree.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: A bound on the degree of an iterate is asserted to bound mu without a valid inequality.
+  jobs:
+    field-degree-iterate: Track the exact field extension degrees of iterates and compare them with marked local
+      residue and ramification products.
+    polynomial-growth: Compute polynomial degree growth in a source-marked stable model and identify which cancellations
+      preserve the relevant boundary classes.
+    intersection-growth: Relate pullback intersection numbers to actual missing-prime degrees through a complete
+      projection formula.
+    mu-vs-dynamical: Derive or refute a useful inequality connecting mu to the chosen dynamical invariant at the
+      stated source scope.
+    low-growth-class: Analyze actual source implications of a low-growth dynamical class without assuming it is
+      triangular or invertible.
+    high-growth-class: Test whether exponential degree growth amplifies a missing-boundary defect or merely repeats
+      a compatible divisor identity.
+    growth-counterexamples: Stress-test every proposed degree-growth implication on automorphisms with high dynamical
+      degree and elementary nonproper controls.
+- id: boundary-orbit-topology
+  target: Couple boundary orbits to the same marked finite covering action.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: Actions from different iterates are identified without maps on sheet sets and primes.
+  jobs:
+    iterated-sheet-sets: Construct the exact relation between sheet sets of the original map and an iterate, retaining
+      the intermediate field data.
+    peripheral-iterate: Compute how peripheral meridians of each marked component act on the iterated covering.
+    orbit-cost: Test whether a persistent missing-prime orbit forces a cumulative support or ramification cost in
+      one iterated action.
+    branch-collision: Analyze collisions of branch images under iteration and check whether they reduce or enlarge
+      the full nonproper support.
+    fundamental-group-map: Specify the induced maps of full complements when they exist and identify the removed
+      divisors required for each map.
+    source-lift-iterate: Compare actual source lifts across iterates without inferring full path classes from their
+      finite permutation actions.
+    topology-adapter: Produce a source-faithful bridge from one dynamical orbit invariant to a reviewed covering
+      consumer or show why the bridge fails.
+- id: eigenvaluation-mechanisms
+  target: Explore distinct eigenvaluation mechanisms beyond a bare spectral-radius statement.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: An eigenvaluation exists but has no relation to an actual omitted divisor.
+  jobs:
+    eigenvaluation-location: Determine whether an eigenvaluation can be chosen in a subtree containing the actual
+      marked missing valuations.
+    attracting-basin: Test whether attraction toward an eigenvaluation constrains the residue degrees of nearby
+      source divisors.
+    valuative-separation: Seek a separation invariant distinguishing retained and omitted valuation branches that
+      is respected by the polynomial map.
+    nef-eigenclass: Compare a nef eigenclass with the full effective missing-boundary divisor and retain all zero-intersection
+      possibilities.
+    energy-functional: Define a concrete valuative or intersection energy and test whether constant Jacobian enforces
+      strict monotonicity on a surviving source.
+    periodic-curve: Determine whether a periodic boundary curve yields a finite algebraic obstruction that includes
+      its residue map and source incidence.
+    eigenvalue-control: Construct a fully marked control with the same eigenvalue data to test whether the proposed
+      mechanism adds more than degree growth.
+- id: dynamical-consumer
+  target: Decide what a successful dynamical invariant would actually prove about the original map.
+  consumer: VALUATIVE_DYNAMICS
+  falsifier: The argument ends at stability or a bound, without a source exclusion or inverse.
+  jobs:
+    properness-bridge: Formulate the exact implication from the candidate invariant to absence of finite nonproper
+      values and test its hypotheses.
+    source-exclusion: Identify a surviving source class excluded by the invariant and distinguish this from a universal
+      inverse theorem.
+    coverage-dynamics: Reconcile all dynamical types left outside the proposed invariant with explicit alternative
+      consumers.
+    iteration-descent: Prove the necessary descent from an inverse or properness statement for an iterate to the
+      original map at the exact algebraic scope.
+    polynomial-inverse: Specify how any final degree-one conclusion supplies polynomial rather than merely rational
+      inverse coordinates.
+    independent-dynamics: Independently reconstruct a proposed dynamical proof on its actual marked source, checking
+      every model change.
+    dynamics-wall: Identify the exact residual if all tested eigenvaluation mechanisms remain compatible with the
+      source and record a non-repetitive reopening condition.
+- id: normalized-curve-collision
+  consumer: VALUATIVE_DYNAMICS
+  inputs:
+  - ASTRA_NORMALIZED_CURVE_PROPOSAL_20260926
+  target: Audit normalization rigidity for actual affine-line-normalized curves and test the complete finite branch-identification
+    cocycle on their Keller-map orbits.
+  falsifier: Normalization base change fails, a branch/contact term is lost, or the actual source supplies no collision
+    forcing beyond the existing degree ledger.
+  jobs:
+    normalization-basechange-proof:
+      task: Independently prove or refute author lemma A for singular curves and reducible full pullbacks, retaining
+        every finite branch and verifying finite normalization maps and component selection.
+      state: narrowed
+      next_test: Fresh independent Luna review of the complete curve-local etale base-change argument. Do not infer
+        singular-curve injectivity from normalization isomorphism.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    rational-control-adapter:
+      task: Compute exactly the removed finite parameters of the H7 and torus controls preventing lemma A, and test
+        a nonconstant-J polynomial map whose induced normalization has degree greater than one.
+      state: done
+      next_test: Exact H7/T adapters identify the lost parameter and failure of whole-curve admission; do not redispatch
+        the same control.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/rational-control-adapter/astra-ultra-wave-20260926/result.md
+    conductor-cocycle-proof:
+      task: Independently derive the section B affine conductor increment from complete normalization algebras, including
+        cusp, node and multibranch contacts, and reject derivative-gcd-only substitutions.
+      state: narrowed
+      next_test: Fresh independent Luna review of the complete algebra/contact cocycle and zero-increment equivalence;
+        preserve every newly identified branch.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/conductor-cocycle-proof/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/conductor-cocycle-proof/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    periodic-source-curve:
+      task: Prove the conditional periodic-curve conclusion from audited normalization and conductor statements, including
+        singular-curve isomorphy and the zero-or-one singular parameter cases; never assume periodicity.
+      state: narrowed
+      next_test: Review the conditional periodic-curve theorem and root-of-unity refinement. Periodicity of the actual
+        missing curve remains unproduced.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+    escaping-orbit-collision-producer:
+      task: For an actual nonproper-value component, prove or refute that field degree greater than one forces its forward
+        orbit to meet the off-diagonal fiber product; affine dimension counts alone are insufficient.
+      state: blocked
+      next_test: Use global absence of ramification on the entire polynomial plane and the complete closed off-diagonal
+        correspondence to exclude an eventual isomorphic tail. Degree and orbit-local etaleness fail on the explicit
+        polynomial control.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/escaping-orbit-collision-producer/astra-ultra-wave-20260926/result.md
+    infinity-compensation-control:
+      task: Derive exact finite and infinity delta recurrences for a cuspidal curve under a Henon automorphism and test
+        alleged conductor bounds without a numerical cutoff.
+      state: done
+      next_test: The exact Henon family permits stable affine delta with growing degree/infinity defect. A uniform bound
+        for the actual nonproper source is still absent.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/infinity-compensation-control/astra-ultra-wave-20260926/result.md
+    same-source-consumer:
+      task: Combine only independently verified normalized-curve results and identify the weakest actual-source collision
+        or boundedness producer still needed; compare the archived normalization-degree product bound.
+      state: narrowed
+      next_test: Review bounded affine delta iff eventual curve-algebra stabilization. The producer requires a UNIFORM
+        budget and collisions arbitrarily late on the same actual source, or a theorem excluding a stable tail; one
+        collision and mu^n budgets do not suffice.
+      result: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/same-source-consumer/astra-ultra-wave-20260926/result.md
+      candidate: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/same-source-consumer/astra-ultra-wave-20260926/result.md
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+        the named global source discriminator.
+- id: marked-two-point-boundary
+  consumer: VALUATIVE_DYNAMICS
+  inputs:
+  - VALUATIVE_DYNAMICS
+  target: Preserve the two-projection separation-cost observable, conditional on a independently source-forced boundary
+    budget.
+  falsifier: The allowable pole divisor is chosen after a separation certificate or a missing/missing boundary limit
+    is counted as a retained collision.
+  strategy: research/coord-20260926/replenishment/idea-selection-dynamics.md
+  jobs:
+    separation-budget-admission:
+      state: blocked
+      task: On the normalized complete off-diagonal source correspondence, with both projections and every boundary
+        stratum marked, test a source-forced effective pole divisor D for a certificate a*(x1-x2)+b*(y1-y2)=1. Retain
+        codimension-two matching and distinguish retained/missing, missing/retained and missing/missing limits.
+      next_test: Blocked until an explicit allowable D is derived independently from the original polynomial source.
+        The unbudgeted unit-ideal statement is already implied by global etaleness. Reopen only with that input
+        and test G=(x,xy^2+y), the exact-J torus control, and the Henon calibration at their separate failed hypotheses;
+        do not request unbounded iteration or a generic collision theorem.
+- id: separation-budget-literature
+  consumer: VALUATIVE_DYNAMICS
+  inputs:
+  - VALUATIVE_DYNAMICS
+  target: Find a noncircular source-derived bound for the fully marked two-point separation certificate.
+  falsifier: The pole divisor is selected after the Bezout certificate, or the estimate grows without relation to
+    the actual source obstruction.
+  jobs:
+    effective-separation-theorems:
+      state: open
+      task: Study primary effective algebraic geometry and compactification literature for degree or pole bounds
+        on Bezout/separation certificates on the normalized source double-point correspondence. State the bound
+        in original polynomial-source data before choosing the certificate; retain both projections, codimension-two
+        matching and every boundary stratum. Return the exact theorem and adapter or a scoped no-import result.
+      next_test: Determine whether the resulting explicit upper bound can conflict with a marked lower cost, rather
+        than merely certify the already-known unit ideal. Test G=(x,xy^2+y), the exact-J torus map and an automorphism
+        separately; do not infer a uniform orbit budget from an iteration-dependent degree bound.

@@ -1,0 +1,13 @@
+{
+  "input": "line-42.json",
+  "input_sha256": "24043556536b82f390f1997f4878848ca8d44d1d8ee58377087efc2bcc93dbc5",
+  "source_status": "TIMEOUT_UNRESOLVED",
+  "status": "UNRESOLVED",
+  "factors": [],
+  "seconds": 1.55717134475708e-06,
+  "budget_seconds": 60,
+  "error": "slice lift incomplete or timed out",
+  "full_tail_certificate_sha256": null,
+  "postprocess_sha256": "41c4d3d1ab316f35965ae5d771e051994e06b8df05b8197b38b0474664fcce1e",
+  "full_tail_source_sha256": "4c6a011ea1e4112903f0c17c01e8889755f72c165dec0eb157678d10f931fac1"
+}

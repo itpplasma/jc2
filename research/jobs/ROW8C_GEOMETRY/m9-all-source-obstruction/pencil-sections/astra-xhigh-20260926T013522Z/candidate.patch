@@ -1,0 +1,316 @@
+diff --git a/research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md b/research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md
+@@ -0,0 +1,189 @@
++# A partition-independent infinity remainder, with a sharp scalar-source control
++
++**AUTHOR-LEVEL — genuine narrowing and scoped no-go; independent review required.**
++Consumer: `ROW8C_GEOM_CONSUMPTION`, literal distinct-image m=9 carrier only.
++Base: `8d79d4c75b1371c08145689836c485408e20c8ab`.
++
++The assigned genus-budget mechanism is dominated by the reviewed, repaired
++pointwise adjunction identity. Evaluating its *complete seven-branch cluster*
++removes the unknown global prime partition from one remaining infinity
++condition. If `N=deg G(P,Q)`, the contact of each marked branch with all
++unmarked branches at the common source-plane infinity point, divided by its
++line-at-infinity order, is exactly `N-46`. A squarefree scalar source polynomial
++realizes this geometry at every `N>=46`; a separate exact-J line-factor test
++rejects that control. Thus the new condition is explicit but is not an m=9
++exclusion or a bound on residue degree.
++
++## Same-source theorem and complete support
++
++Fix one unchanged polynomial pair with nonzero constant Jacobian in the frozen
++frame, and put
++\[
++ F=G(P,Q)=Q^2-P(P+1)^2,\qquad N=\deg F.
++\]
++Exact-J squarefreeness is a reviewed input. There are six forced simple-root
++branches and one forced double-root cusp. Write `m_b=1` for a simple branch,
++`m_b=2` for the cusp. Their chart intersection orders with `M_i` are `m_b`,
++and their residue indices are all three. The weighted totals on `M_0,M_1`
++are respectively four and four. Every one maps to a smooth target point,
++outside the two node-normalization fibers `z=+i,-i`.
++
++In the original projective source plane they all lie at `p=[1:0:0]`. Let
++`U=y/x`, `V=1/x`, and let `W` be the reduced local union of **every other**
++analytic branch of the projective closure of `F=0` at `p`. This includes other
++branches of the same global factor as a mark and branches of every other
++source factor. Empty `W` has intersection zero. Then, for every marked branch,
++\[
++ \boxed{I_p(b,W)=2m_b(N-46).}                                      \tag{1}
++\]
++Consequently `N>=46`, and `W` is empty exactly when `N=46`. No partition of the
++marks into retained primes is assumed. Neither `N` nor `m_b` is a residue
++map degree, a normal ramification coefficient, or the field degree `mu`.
++
++## Proof: compute the cluster before taking degrees
++
++The exact source charts give
++\[
++ V=\frac{t^2}{1+rt+t^2w},\qquad U=tV^2,\quad r=0,1.
++\]
++A simple marked branch has `t` as parameter and `w=a+O(t)`. Its leading
++Puiseux expansion, with `v=V^(1/2)`, is
++\[
++ U=v^5+\frac r2v^6+\left(\frac a2+\frac{r^2}{8}\right)v^7+O(v^8).
++\]
++It therefore has intrinsic plane delta two and `ord_b V=2`. Distinct marks
++on the same chart have distinct `a`; marks on different charts have distinct
++`r`. Summing contact with the two Puiseux conjugates gives intersection 12
++in the first case and 11 in the second. Higher source coefficients cannot
++change these first differences.
++
++The reviewed cusp has intrinsic plane delta 17, `ord_b V=4`, and Puiseux
++characteristic `(4;10,17)`. It is on `M_0` at `a=0`, distinct from the two
++simple `M_0` parameters. The same conjugate calculation gives intersection
++24 with either simple `M_0` branch and 22 with each `M_1` branch. Thus all
++pairwise intersections of distinct marked branches are
++\[
++ I_p(b,b')=m_bm_{b'}\begin{cases}12,&r_b=r_{b'},\\11,&r_b\ne r_{b'}.
++ \end{cases}                                                     \tag{2}
++\]
++
++For a reduced plane germ the conductor order on a specified normalized branch
++is its intrinsic `2 delta`, plus its intersections with every other branch.
++For the marked union alone, (2) gives
++\[
++ c_b^{\rm marked}=86m_b-2:
++ \qquad 84\text{ on each simple branch},\quad170\text{ on the cusp}. \tag{3}
++\]
++In particular the marked union has total delta `(6*84+170)/2=337`.
++
++Now let `f_B` be the actual irreducible source factor containing `b`, with
++`F=f_B K_B`, degrees `d,k`, and `d+k=N`. The reviewed full identity on its
++projective normalization is
++\[
++ R_q+A_B+Z_{K_B}=q_B^*[i]+q_B^*[-i]+(N-3)H_B.                    \tag{4}
++\]
++Here `A_B` is the full plane conductor divisor, `Z_{K_B}` the full homogeneous
++cofactor intersection divisor, and `H_B` the full source-infinity divisor.
++All points, node multiplicities, poles, and cofactor components remain in (4).
++At a mark, `e_b=3` and `ord_b H_B=2m_b`, so
++\[
++ 2+\operatorname{ord}_b(A_B+Z_{K_B})=2m_b(N-3).
++\]
++The sum `A_B+Z_{K_B}` counts the intrinsic conductor and intersections with
++*all* other branches of `F`, independently of which share `f_B`. Its coefficient
++is therefore `86m_b-2+I_p(b,W)`. Substitution proves (1). No global RH sum,
++arithmetic/geometric genus substitution, or rationality of a retained prime
++is used. All divisors away from these marks remain in (4).
++
++## Sharp source-polynomial control, uniformly in the remaining degree
++
++This is one explicit scalar polynomial construction in the original
++`C[x,y]`, **not** a pair `P,Q` and not a full-premise counterexample. Put
++`t=xy`, `D=x^3 y^2`, and define
++\[
++ C=x^2(D-1)^2-y,\qquad A_0=(D-1)^2+t^4/8,
++\]
++\[
++ A_1=(D-1-t)^4+\frac{119}{56}t^4(D-1-t)^2+\frac87t^8,
++ \qquad F_*=-\frac72(x^4+1)C A_0A_1.                              \tag{5}
++\]
++It has degree 46 and is squarefree. Exact substitution gives precisely
++\[
++ F_*|_{M_0}=-\frac7{16}w_0^2(8w_0^2+1),\qquad
++ F_*|_{M_1}=-\frac1{16}(56w_1^4+119w_1^2+64).
++\]
++On `M_0`, after removing a unit, the `C` equation is
++`(1+t^2 w)^3 w^2-t^3=0`, the required chart cusp. The six simple branches
++come from `A_0,A_1`. At `p` their projective germs are the six factors
++\[
++ \ell_{r,a}=(1-aV)U^2-rUV^3-V^5,
++\]
++and the single cusp `(U^2-V^5)^2-U V^11=0`. The `x^4+1` factor is a unit
++at `p`. Thus there are exactly the seven marked branches there; (1) is sharp.
++
++For every integer `j>=0` choose distinct nonzero `c_1,...,c_j` and set
++\[
++ F_j=F_*\prod_{h=1}^j(1-y/c_h).
++\]
++Each remains squarefree: `F_*(0,c)=7c/2` excludes a common horizontal factor.
++It has degree `46+j`, unchanged exact boundary restrictions and marked germs.
++Each added line has equation `U-c_h V=0` at `p`, so its intersection with
++`b` is `2m_b`. Hence the complete residual in (1) is exactly `2m_b j` for
++every mark, for all `j`. This is a uniform proof, not a finite-degree search.
++It defeats exclusion from squarefreeness, the two scalar restrictions, the
++marked plane germs, and condition (1) alone. It supplies no residue maps,
++full normalizer, or complete two-output Jacobian.
++
++## Exact missing source condition: a line factor has quadratic cofactor
++
++A useful full-J discriminator, valid for the same nodal target polynomial in
++any source profile, is:
++
++**If an affine line `L` is a factor of an actual `G(P,Q)`, the complementary
++factor restricted to `L` has degree exactly two, with two simple zeros.**
++
++Indeed, parameterize `L` by `u`. On it, `z=Q/(P+1)` satisfies `z^2=P`, so
++integral closedness of `C[u]` makes `z` polynomial. The map cannot be constant
++because the source Jacobian is invertible. Its tangent derivative is
++`z'(2z,3z^2+1)`; invertibility makes it nonzero everywhere. Thus `z'` is a
++nonzero constant. With `G(P,Q)=l K`, chain rule gives
++`K J(P,l)=2 J(P,Q) Q` on `L`. Cancelling `2z` and using the constant tangent
++factor of `l` yields `K|_L=constant*(z^2+1)`, proving the assertion.
++
++The control (5) fails this exact condition: on each line `x=a`, `a^4=-1`,
++its complementary factor has degree 16 in `y` (degree `16+j` for `F_j`),
++not two. Its missing Keller input is therefore independently visible, even
++though it is squarefree and saturates the entire marked infinity condition.
++This does not prove that an actual unknown source has any line factor.
++
++## First gap, surviving suffix, and next action
++
++The first remaining implication is from one exact two-output polynomial source
++to a restriction on the residual germ `W` or its global component maps that
++cannot be met by (1). No upper bound on `N`, no prime partition, and no such
++component classification follows here. The reviewed full adjunction/RH,
++complete pole/contact ledgers, and conditional exhaustive-triplicity cube
++contradiction survive unchanged. No m=7 exclusion or JC2 conclusion is claimed.
++
++**Strongest next discriminator:** couple the actual global source factors to
++their full normalization maps `z`, including every affine node preimage and
++all source-infinity points. If a line factor is forced, its full cofactor
++restriction must be quadratic; otherwise a replacement for that restriction
++must be proved on the actual nonlinear factor. Another aggregate genus budget
++cannot distinguish the explicit arbitrary-degree scalar family above.
++
++**Cross-profile transfer:** the cancellation of same-factor conductor terms
++against complementary-factor intersections is general for reduced plane
++pullbacks; the quadratic line-factor test uses only constant nonzero J and
++this nodal target. The constants 46, 84, 170 and 337 depend on these m=9 charts
++and must not be imported into m=7.
++
++Reproducible exact evidence: `oracle.py` and `evidence.json`; run
++`timeout 120 python3 oracle.py`. Resultants independently return 12/11/24/22;
++a coincident-direction mutation gives 27. The squarefreeness gcd is one.
++The oracle uses exact rational arithmetic, polynomial variables `(x,y)` and
++`(U,V)`, and the displayed chart localization where `D_i` is a unit. Numerical
++local-model choices only calibrate the proof above; no finite computation is
++used to universalize intersection orders or exclude degrees. The on-line
++Jacobian control is explicitly not a global Keller pair.
++`freeze.json` pins all mathematical inputs and the exact artifact patch.
+diff --git a/research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/oracle.py b/research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/oracle.py
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/oracle.py
+@@ -0,0 +1,79 @@
++import sympy as s
++import json
++U,V,x,y,t,w=s.symbols('U V x y t w')
++def ell(r,a): return (1-a*V)*U**2-r*U*V**3-V**5
++Cinf=(U**2-V**5)**2-U*V**11
++def local_i(f,g):
++    R=s.Poly(s.resultant(f,g,U),V)
++    assert not R.is_zero
++    return min(k[0] for k,c in R.terms())
++intersections={
++ 'simple_same_chart':local_i(ell(0,1),ell(0,2)),
++ 'simple_other_chart':local_i(ell(0,1),ell(1,2)),
++ 'cusp_same_chart':local_i(Cinf,ell(0,1)),
++ 'cusp_other_chart':local_i(Cinf,ell(1,2)),
++ 'mutated_coincident_cusp_direction':local_i(Cinf,ell(0,0)),
++}
++assert intersections == dict(simple_same_chart=12,simple_other_chart=11,cusp_same_chart=24,cusp_other_chart=22,mutated_coincident_cusp_direction=27)
++D=x**3*y**2
++T=x*y
++C=x**2*(D-1)**2-y
++A0=(D-1)**2+T**4/s.Integer(8)
++A1=(D-1-T)**4+s.Rational(119,56)*T**4*(D-1-T)**2+s.Rational(8,7)*T**8
++F=-s.Rational(7,2)*(x**4+1)*C*A0*A1
++f=s.Poly(F,x,y)
++assert f.total_degree()==46
++# Exact derivative gcd is an independent squarefreeness oracle.
++g=s.gcd(f,s.Poly(s.diff(f.as_expr(),x),x,y))
++g=s.gcd(g,s.Poly(s.diff(f.as_expr(),y),x,y))
++assert g.total_degree()==0
++boundary=[]
++for r in (0,1):
++    d=1+r*t+t**2*w
++    sub={x:d/t**2,y:t**3/d}
++    # Factorwise expansions avoid expanding the degree-46 polynomial.
++    val=s.prod(s.cancel(a.subs(sub,simultaneous=True)) for a in (x**4+1,C,A0,A1))*(-s.Rational(7,2))
++    b=s.cancel(val).subs(t,0)
++    expected= -s.Rational(7,16)*w**2*(8*w**2+1) if r==0 else -(56*w**4+119*w**2+64)/16
++    assert s.simplify(b-expected)==0
++    boundary.append(str(s.factor(b)))
++# Exact cusp chart equation; units removed.
++d=1+t**2*w
++c=s.cancel(C.subs({x:d/t**2,y:t**3/d},simultaneous=True))
++assert s.cancel(d*c-(d**3*w**2-t**3))==0
++# Full forced set: two simple M0, four simple M1, one cusp M0.
++marks=[(0,1,2)]*2+[(1,1,2)]*4+[(0,2,17)]
++conductors=[]
++for j,(r,m,delta) in enumerate(marks):
++    c=2*delta+sum((12 if r==rr else 11)*m*mm for k,(rr,mm,dd) in enumerate(marks) if k!=j)
++    assert c==86*m-2
++    conductors.append(c)
++assert sum(conductors)//2==337
++# The control's vertical-line cofactor has degree 16 on every x^4=-1 line.
++cofactor=C*A0*A1
++lc=s.Poly(cofactor,y).LC()
++assert s.Poly(cofactor,y).degree()==16
++assert s.gcd(s.Poly(lc,x),s.Poly(x**4+1,x)).degree()==0
++# Positive oracle for the on-line claim (global J is deliberately not claimed).
++P=x**2-y
++Q=x**3+x-s.Rational(3,2)*x*y
++G=Q**2-P*(P+1)**2
++J=s.diff(P,x)*s.diff(Q,y)-s.diff(P,y)*s.diff(Q,x)
++assert J.subs(y,0)==1
++assert s.expand(G).subs(y,0)==0
++assert s.diff(G,y).subs(y,0).expand()==x**2+1
++# Mutating the normal derivative loses constant on-line J and gives cubic K.
++Qmut=Q+y
++Jmut=s.diff(P,x)*s.diff(Qmut,y)-s.diff(P,y)*s.diff(Qmut,x)
++Gmut=Qmut**2-P*(P+1)**2
++assert s.expand(Jmut.subs(y,0))==1+2*x
++assert s.Poly(s.diff(Gmut,y).subs(y,0),x).degree()==3
++out={'scope':'Exact local-model and scalar-source control only; no Keller pair',
++     'intersection_orders':intersections,'forced_conductors':conductors,
++     'forced_delta':337,'control_degree':46,'squarefree_gcd':str(g.as_expr()),
++     'boundary_restrictions':boundary,'cusp_equation':'(1+t^2*w)^3*w^2-t^3',
++     'control_terms':len(f.terms()),
++     'vertical_line_cofactor_degree':16,
++     'positive_on_line_J':'1', 'positive_on_line_cofactor':'x^2+1',
++     'mutated_on_line_J':'1+2*x','mutated_cofactor_degree':3}
++print(json.dumps(out,indent=2))
+diff --git a/research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/evidence.json b/research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/evidence.json
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/evidence.json
+@@ -0,0 +1,33 @@
++{
++  "scope": "Exact local-model and scalar-source control only; no Keller pair",
++  "intersection_orders": {
++    "simple_same_chart": 12,
++    "simple_other_chart": 11,
++    "cusp_same_chart": 24,
++    "cusp_other_chart": 22,
++    "mutated_coincident_cusp_direction": 27
++  },
++  "forced_conductors": [
++    84,
++    84,
++    84,
++    84,
++    84,
++    84,
++    170
++  ],
++  "forced_delta": 337,
++  "control_degree": 46,
++  "squarefree_gcd": "1",
++  "boundary_restrictions": [
++    "-7*w**2*(8*w**2 + 1)/16",
++    "-(56*w**4 + 119*w**2 + 64)/16"
++  ],
++  "cusp_equation": "(1+t^2*w)^3*w^2-t^3",
++  "control_terms": 154,
++  "vertical_line_cofactor_degree": 16,
++  "positive_on_line_J": "1",
++  "positive_on_line_cofactor": "x^2+1",
++  "mutated_on_line_J": "1+2*x",
++  "mutated_cofactor_degree": 3
++}

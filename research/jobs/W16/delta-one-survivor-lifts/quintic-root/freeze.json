@@ -1,0 +1,24 @@
+{
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "current_head_at_freeze": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "disposition": "narrowed; exact quintic-root full-array constraints recorded, no full-system verdict",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s carrier; source-filtered S_ode=sigma*(s-a)^5; arbitrary even d>=6 and coprime h,k>=2",
+  "inputs": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/queue/w16.yaml": "b68bee1563cd244d966a13a3fda6a90286cf4ace2eaa2c82fab4478ac66dfedf",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/strict-delta-one/power-subcases/result.md": "d0221ae7dd9ad6c3cd126835dd4e8b47f1f60722fced31d970692f836ad5b758",
+    "research/jobs/W16/strict-delta-one/power-subcases-independent-review-20260925/review.md": "f2c37662345d39c26382264efb724ee62e0e01cf33c2b039cf6a2f43c4bdc07d",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece"
+  },
+  "artifacts": {
+    "result.md": "e6895ed331f8c95e5515156f1248159d16a255f841ab4c13177bbc8603fa6fb6",
+    "candidate.patch": "f6012881080a210795299458cd7db4b8fdf4c294c5c81a712ceb0b074ebdb56f"
+  },
+  "patch_digest": "sha256:f6012881080a210795299458cd7db4b8fdf4c294c5c81a712ceb0b074ebdb56f",
+  "review": "not yet independently reviewed"
+}

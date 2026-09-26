@@ -1,0 +1,20 @@
+{
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "original_packet_base": "117ed60745402fe6964669866bd2287c9da192d9",
+  "scope": "Wording correction only: replace the inaccurate quotient-by-(F)-in-I phrase by the source restriction map I -> S/(F), with exact kernel; original result and review remain unmodified.",
+  "original_files_sha256": {
+    "research/jobs/W16/q2-beta-w4-intersection-20260925/result.md": "73b79c0e493de7619df5c0af53261652fc3f003f90ea7a48f8da91eb2330af0f",
+    "research/jobs/W16/q2-beta-w4-intersection-20260925/candidate.patch": "a1dc3618634a60018dfbbb17dafff01bf6897bcd32af98c92e28675a24ea3f68",
+    "research/jobs/W16/q2-beta-w4-intersection-20260925/freeze.json": "8d63cf3e54b50e3c5da73a0e2676990b96f3f11a88f11af05b79b5cdca473764",
+    "research/jobs/W16/q2-beta-w4-intersection-20260925/review-independent-luna-low/review.md": "882d2c02bc944a687ee169955c040135dbd6c952dcd669f672c6bb1c538ddfb0",
+    "research/jobs/W16/q2-beta-w4-intersection-20260925/review-independent-luna-low/provenance.json": "7bf6375ef3b6e09be7e8ba4145884e4884f60bcb18f24a32698e5483380d55b9"
+  },
+  "result_correction": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/result-correction.md",
+  "result_correction_sha256": "1993b08ffc23970e6e4cec7695e3f746e8e6208a2e2590f68acd6d446544f8fc",
+  "review_correction": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/review-correction.md",
+  "review_correction_sha256": "47a404b609e944a243744b074a4bf63245001d0e0ef02fa057bd20a759cc06bb",
+  "candidate_patch": "research/jobs/W16/q2-beta-w4-intersection-20260925/correction-20260925/candidate.patch",
+  "candidate_patch_sha256": "93f9b973ee269f35ea3ea6ebdeea385634f502070e01f7279dfc9bb86471bcba",
+  "other_inference_changes": "None. Exact intersection, restriction-to-constants, smoothness, and conditional J=0 implication remain valid; only the ideal quotient/kernel wording changes.",
+  "status": "AUTHOR CORRECTION / SCOPE UNCHANGED; correction wording not independently reviewed."
+}

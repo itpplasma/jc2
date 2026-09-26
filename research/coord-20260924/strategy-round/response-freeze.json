@@ -1,0 +1,19 @@
+{
+  "status": "STRATEGY/PROPOSAL; no mathematical review or promotion",
+  "created_utc": "2026-09-24T06:11:41.163577+00:00",
+  "source_base": "0993a6938316401812e1a04fd3f74966e276080c",
+  "head_at_completion": "0993a6938316401812e1a04fd3f74966e276080c",
+  "prompt_sha256": "5c2ef69ed83faf2457890fa91e0373ed7a7088e2bfa56c7f51762b18ae2d0433",
+  "source_index_sha256": "f567c73d23eb6fd210a13e667062ed765c35af27d138f48ccef8726af1c7b3eb",
+  "source_manifest_sha256": "4dc0481659243b42be24e014fc32730c12d6a975ca9cfa3d75deab9df1c371f8",
+  "result_sha256": "06a542b926ecf975f50fa9e1fe4e307d2f8482915a152273b30e2def0f1f455f",
+  "source_patch_sha256": "88f73d95fddd54357dc583aaff1a82bef556b1d6f772ef3b0d92992e806fc7a1",
+  "source_archive_sha256": "2cab12925a9b36ade73be09e2485f459763d01a0c3616566d4aa05a50f402339",
+  "checks": {
+    "archive_file_hashes_verified": 67,
+    "task_cards": 21,
+    "prose_checker": "PASS before the final coverage-qualification wording edit; no mathematical meaning assigned",
+    "live_sources_changed_since_freeze": []
+  },
+  "independence": "Written before reading Opus/Fable responses or the separate project-history strategy study. Later S18 review is not part of the shared input snapshot."
+}

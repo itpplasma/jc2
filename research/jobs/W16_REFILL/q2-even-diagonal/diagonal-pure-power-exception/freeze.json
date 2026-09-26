@@ -1,0 +1,7 @@
+{
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "artifact": "result.md",
+  "artifact_sha256": "4525e8fb3b1873f49cd5faed485bbb01b77c4539b7111b40076ea3cb13040bba",
+  "scope": "q=2,e=1,beta=w^2; R=d even pure-power diagonal; conditional on actual chart and terminal source profile",
+  "independent_review": "pending"
+}

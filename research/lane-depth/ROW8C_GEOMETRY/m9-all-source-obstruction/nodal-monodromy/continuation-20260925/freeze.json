@@ -1,0 +1,161 @@
+{
+  "packet": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925",
+  "assignment_base_commit": "5c9c0c366e59439176a9131c6fcb939174ffd7f8",
+  "candidate_base_commit": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+  "claim_scope": "Based marked-fiber monodromy for the m=9 cubic pencil with the actual Gamma_3 4-section; target-complement filling relations and a degree-216 target-group countermodel with compatible local e=3 cycle types.",
+  "disposition": "TARGET-GROUP COUNTERMODEL; SAME-SOURCE ADAPTER OPEN",
+  "supersedes": {
+    "refuted_v1_patch_sha256": "3140cdd07940b4370ece4fabe7ab2069199a4061b6b20243566dcafd7076e0ce",
+    "refuted_v1_freeze_sha256": "1781cdcc8a7023590a36ffb5425247cf51d4433977f7ad5527e40cbaf7c413c6",
+    "reason": "v1 alpha_- used a straight real stem from h*=-32/1024 to h_--r=-65/1024, crossing the deleted nodal value h_-=-64/1024. v2 routes to h_-+r then follows the upper radius-r semicircle to h_--r; the positive lasso class and root labels are verified."
+  },
+  "candidate_patch": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/candidate.patch",
+  "candidate_patch_sha256": "e60e5b2ee53212b3a9ac0e226f1abd001275390b7886206d0fa431688e18bae5",
+  "candidate_patch_scope": "Add-only packet: result.md, two verification scripts, preserved exact refuted-v1 patch/freeze, and a small patch capturing the untracked G18 based van Kampen input. freeze.json is excluded to avoid a digest cycle.",
+  "candidate_files": {
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md": "cad81a9bcaf37763576e807245740cde7e53b3b7395dc1918a76a76a01200ffe",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py": "29a716bac7344c332a835e06aafd898b64c821bea686c117107eb6619837e15e",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py": "87483d0b9ead199a9e3ee4bf80b1f0a1ba2f4d8bac0a713f21f04b7c6814b0f7",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/candidate-v1-refuted.patch": "3140cdd07940b4370ece4fabe7ab2069199a4061b6b20243566dcafd7076e0ce",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/freeze-v1-refuted.json": "1781cdcc8a7023590a36ffb5425247cf51d4433977f7ad5527e40cbaf7c413c6",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-inputs.patch": "91e069227a5112b3c78db4a1a97a422908c47d826a2bfd21bf2f4c5f2e01c78c"
+  },
+  "review_input_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-inputs.patch",
+    "sha256": "91e069227a5112b3c78db4a1a97a422908c47d826a2bfd21bf2f4c5f2e01c78c",
+    "captures": "The exact untracked G18 based van Kampen control at research/coord-20260924/strategy-execution/G18-based-vankampen-lemma/result.md."
+  },
+  "proof_context_command": "python3 scripts/proof_context.py --node ROW8C_M9_BASED_NODAL_MONODROMY --deps 1 --list-files",
+  "mathematical_inputs": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md",
+      "sha256": "82219811e372ed3aa1ec27d3869f52f02fa24ff63f8f7e95c3a70196bc66fab2"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/freeze.json",
+      "sha256": "c8315240a417c05095e1d1c49cf094d6a817dd83830c460cce25eab420a10c87"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md",
+      "sha256": "08d35c3a5e06627e048e612f2d4bffab40c16a505ae632c01a1a94db0d5832b8"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-based-vankampen-lemma/result.md",
+      "sha256": "29b4df40b7ffa589ca22edd96be5fc8f6c387b0a0f9993bd85eef3d8e0987d1b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/freeze.json",
+      "sha256": "442627b43f59d5320f263ed81ad5d6472a9271453431a6927dca1934f33618b6"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/freeze.json",
+      "sha256": "3213cf5dd6a6967b4520c9e9d6386ab96ac30f5c29c37e4155de9844d0dfd405"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md",
+      "sha256": "fc976f64281ec246d3cc6a81217fa0050a1925820fba2f2e3a04fd0394cfb2a3"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-20260925/review.md",
+      "sha256": "06d30b0ecff40996961cabf0559cb76d77f0d2b5df3060051fde5a2df517a35b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/freeze.json",
+      "sha256": "499320ddaf9d1ebc3d4fbd6588d2a62cd7d6ab74b38fffeb3c44d095d048663d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/result.md",
+      "sha256": "64e5ae3619e2af6f555e9feed4a7b8213897bfb31b63e978a556bf1b03aa2b0c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/review-independent-luna-20260925/review.md",
+      "sha256": "aee48147d33561277e692e605d660fdc47f823eb4348e0f80c5e52382a420c7f"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json",
+      "sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-freeze.json",
+      "sha256": "9f228753fed2118f25f3c1e64ca502fe7e58796ddb079e24aee07a8b048ded02"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md",
+      "sha256": "5c27a69920bfb804520e775de4697a192383f5e5f4d13f5bd8ebc6d3466078f0"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json",
+      "sha256": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md",
+      "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md",
+      "sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "56bab5c6753c0c52ae945ad1f234b5c2b0768ec8e84156937bdc3c473cf0bbdb"
+    },
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "87fcd958ce2eda2615d96d111bd73cbaafe4768caf43bbe15fcf624d34da2572"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842"
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3"
+    }
+  ],
+  "verification": [
+    {
+      "command": "python3 research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_geometry.py",
+      "result": "PASS: corrected stems avoid all deleted critical values; lasso disks are disjoint; section remains disjoint from Gamma_3 on all named paths/disks; exact local access-chart bounds and connector checks pass."
+    },
+    {
+      "command": "python3 research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py",
+      "result": "PASS: degree-216 action transitive; nodal subgroup orbits 24/96/96; selected cycles realize both B0=B1 and B0!=B1 annotations; gamma0/gamma- do not braid (label 2 maps to 5 versus 23); RH genera 41/169/169."
+    },
+    {
+      "command": "git apply --stat research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/candidate.patch",
+      "result": "PASS: add-only patch parses; six files, 1478 insertions."
+    }
+  ],
+  "review_status": "AUTHOR PACKET; fresh independent different-lineage Luna review pending; no source-level promotion.",
+  "nonclaims": [
+    "The finite action is pulled back from the unmarked target complement and is not shown to be an actual Keller-normalizer action.",
+    "The chosen root-word assignment realizes the available local e=3 cycle types but is not identified with the actual based inclusion of Gamma_3 into the source complement.",
+    "No same-source normalizer/source-complement adapter is proved; other deleted components may obstruct the target filling disks.",
+    "Neither equality nor inequality of the actual retained primes B0,B1 is determined.",
+    "No m=9 exclusion, counterexample, or unrestricted JC2 proof follows."
+  ]
+}

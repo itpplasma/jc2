@@ -1,0 +1,51 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review required",
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/w16/strict-residual/result.md": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f",
+    "research/jobs/W16/strict-delayed/common-root-network/result.md": "ef71071760133d0ecb0517e8a8a8a91ffd6420959cdf7d718438dae540194a4a",
+    "research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md": "ca0607aaa0424adce8d90959b1fda023c680c681928112454d7c20c4fbb1fdd4",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/result.md": "35b6c62b19c0008ee54e01ab21439e526cbe817d6510cf372703dc57f76db767",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md": "1c262387af268d7fff39943e2a4721427dd03c16646827cae32717117b39d0c1",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md": "afc135d253daa7055f8e25253e005d6ce95e3224b70133537100bd99113a0375",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md": "7f7ba1fa0a334159660acf2f67977dd0ae2387e8221151cfcdd0285dfab3ea07",
+    "research/jobs/W16/strict-delayed/delay-bound/result.md": "2df76ca910baf2919a53ce34ad75fa02ba56067e8f2c401c878b80e391666094",
+    "research/jobs/W16/strict-delayed/strict-tail-control/result.md": "33f82685b03d9f3707cc9dc679ba0e946c23b1673f803ab5589ffbaf1636e675",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/result.md": "c95725b85c47b1b4f42b1b0b519159e7a825a0b0189d86341b3e82ea5cf93a4a",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/review-independent-luna-low/review.md": "9316db75d236e674a28967ceacb6c86c90c51f7a15dde8bc3ef5aea454889a67",
+    "research/jobs/W16/strict-delta-one/strict-degree-descent/result.md": "af64bfcfb254d0830fa620ef813615089f77070b89467812704e188e9a9f3f2b",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "capsule": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-4/worker-2-scratch/capsule.yaml",
+    "sha256": "8cee79c87b28c5dd2121d8d513d31947e398693495883a14d7d182b40422a255",
+    "command": "python3 scripts/proof_context.py job W16_REFILL/delayed-cohomology-return/row-return-semigroup"
+  },
+  "outputs_sha256": {
+    "research/jobs/W16_REFILL/delayed-cohomology-return/row-return-semigroup/astra-xhigh-20260926T013522Z/result.md": "e8bb3bbe692ae17c700d2ce6b936e92ef4b04a50b5c711efa387bbb2fac665fc",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/row-return-semigroup/astra-xhigh-20260926T013522Z/verify.py": "7b33d9e775680a3a6d266e6cc693731bc20383b5cac6fd873ca64eff33d6300a"
+  },
+  "review_patch": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-4/worker-2-scratch/review.patch",
+    "sha256": "b9bc2026c0306e737b5a81bee121382a798bcd8a29b1b0713b3c6542e394060c",
+    "construction": "Concatenate git diff --binary BASE -- INPUTS (listed order), then git diff --no-index --binary -- /dev/null OUTPUT for each output in listed order. Run from repository root; patch excludes this manifest."
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/W16_REFILL/delayed-cohomology-return/row-return-semigroup/astra-xhigh-20260926T013522Z/verify.py",
+    "exit_code": 0,
+    "exact_sample_degrees": [
+      4,
+      5,
+      7
+    ],
+    "output_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-4/worker-2-scratch/oracle-output.txt",
+    "output_sha256": "5587642560202dddff396787e92ece5de58140257860a07e6f0f34524866ee19",
+    "nonclaim": "Finite checks verify formulas and controls; the all-degree claims rely on the written proofs."
+  }
+}

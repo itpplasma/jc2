@@ -1,0 +1,36 @@
+{
+  "automorphism": {
+    "W": 2,
+    "W_c_nonzero": 2,
+    "boundary_zeros": 0
+  },
+  "non_Keller_submersion": {
+    "W": 1,
+    "W_at_1": 0,
+    "boundary_zeros_at_1": 1,
+    "W_at_2": 1,
+    "affine_zeros_at_2": 1
+  },
+  "valuation_chart_orders": {
+    "U": 1,
+    "V": 2
+  },
+  "numerical_ledger": {
+    "positive": [
+      8,
+      12
+    ],
+    "negative": [
+      2,
+      3
+    ],
+    "polar": [
+      9,
+      12
+    ],
+    "axes": [
+      3,
+      3
+    ]
+  }
+}

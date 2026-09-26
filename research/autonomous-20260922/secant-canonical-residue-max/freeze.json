@@ -1,0 +1,12 @@
+{
+  "base_commit": "bd4c254e5d3f308c486f79cba26493db8985df54",
+  "files": {
+    "research/autonomous-20260922/secant-canonical-residue-max/proof.md": "bb5a75b9c442af422bd356364b8158361a91a3e584e8fcb17d25dfd81ed0487c",
+    "research/autonomous-20260922/secant-canonical-residue-max/check.py": "97e09cd851313ef494c0bd4dc5f5e98edcbda9623a3b9a9c5140e5e346068634",
+    "research/autonomous-20260922/secant-canonical-residue-max/check.log": "fd9d21ae3acf085e188ca8853183bc2be096ddb38b859346d0151d6004a1a355"
+  },
+  "patch_sha256": "6fc072ca125b85a2d4d1ea58c9221566978d6499b2fa5a1270d2790c3ea50d56",
+  "checker": "python3 research/autonomous-20260922/secant-canonical-residue-max/check.py",
+  "checker_exit_code": 0,
+  "status": "AUTHOR-PROOF; independent review pending"
+}

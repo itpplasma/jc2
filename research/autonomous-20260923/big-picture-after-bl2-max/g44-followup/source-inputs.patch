@@ -1,0 +1,484 @@
+diff --git a/research/autonomous-20260923/row8c-g44-original-frame-low/proof.md b/research/autonomous-20260923/row8c-g44-original-frame-low/proof.md
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-g44-original-frame-low/proof.md
+@@ -0,0 +1,161 @@
++# G44: original lower and upper edge adapter
++
++23 September 2026. AUTHOR-PROOF; fresh independent Luna review required.
++Owner: row8c_g44_original_frame_astra_low. No authoritative edits.
++
++## Claim and carrier
++
++Let a noninvertible plane Keller pair already satisfy the exact original
++common TD/T chart, with u-degrees (22,33), ordinary degrees (88,132),
++and E1 coefficient bounds 2,3. In the polynomial standard frame
++(U,V)=(u,f+lambda) supplied by the reviewed d22 standardization, its faces
++are, for nonzero scalars and nonzero alpha,beta,
++
++    ell_(4,-1)(P) = c U^6 V^2(U V^4-alpha)^16,
++    ell_(4,-1)(Q) = c' U^9 V^3(U V^4-alpha)^24,
++    ell_(-2,1)(P) = e [V(V^2 U-beta)]^22,
++    ell_(-2,1)(Q) = e' [V(V^2 U-beta)]^33.
++
++In particular the normalized lower endpoint is (3,1), and the upper
++endpoint is (0,11). This is a positive necessary-edge theorem, not a G44
++exclusion or a chart-admission theorem. No full polygon is asserted:
++additional edges below the lower endpoint remain undetermined. The intended
++consumer is an original polynomial G44 exclusion; no published consumer
++with these precise hypotheses has been verified here.
++
++## Source inputs
++
++The frozen manifest pins the reviewed common-chart first-cell theorem,
++d22 standardization, D18 G3 and G1' proofs/reviews, and primary PDFs.
++GGHV arXiv:1708.07936v1 Theorem 2.20 (printed pp12–14), Definition2.2,
++and section6 (p28) are used directly. GGV arXiv:1401.1784v3 Theorem2.6
++(p8), regular-corner conventions (pp22–23), and Corollary7.4 (pp41–42)
++are read directly. The source enumeration is imported, not rerun.
++The forbidden-slope-one and injective-line theorems are imported with the
++same scope as the reviewed D18 packets. Neither global minimality nor
++H5-std is used.
++
++## 1. Original lower edge
++
++The matching complete chain is A0=(11,33), A1=(19/4,8).
++Equality of the transition values gives direction (4,-1), since
++A0-A1=(25/4,25). Clause(7) cannot apply: mA1=(19/2,16)
++is not integral in the original polynomial ring. Clause(8) gives
++l1=4. Thus clause(13), with t=0, says this is the original pair's
++last type-II.b regular corner; its start A0' is the last lower corner.
++In particular it has positive (1,-1) value. The valid-edge lattice gives
++
++    A0'=(11-k,33-4k), k integral, 0<=k<=8,
++    -22+3k>0.
++
++Hence k=8 and A0'=(3,1). This identifies an ORIGINAL endpoint; A1 is
++not substituted for that endpoint. Its P face has endpoints (6,2),(22,66),
++so is U^6 V^2 p(UV^4), deg p=16 and p(0) nonzero. Clause(8) gives
++multiplicity m_lambda=2*8=16 at a nonzero root in z=U^(1/4)V.
++Here the face polynomial is z^2 p(z^4), and z->z^4 is unramified at
++that root. Thus p=c(t-alpha)^16, alpha nonzero. The paired Q face follows
++by zero leading bracket and the coprime ratio 2:3, or the same transition.
++Its normalized endpoints coincide and its expression is the stated cube
++of U^3V(t-alpha)^8.
++
++## 2. Cheapest auxiliary falsifier: consistent, but informative
++
++Put t=UV^4 and R=U^6V^2(t-alpha)^16. Every polynomial homogeneous
++auxiliary of weight (4,-1) equal to 3 has the form F=UV h(t).
++The equation [F,R]=R is exactly
++
++    -4h + 48t h/(t-alpha) -22t h' = 1.                 (1)
++
++A polynomial solution must vanish at alpha. Its degree, if positive,
++is 2 by leading coefficients; a constant solution is impossible. Direct
++coefficient comparison gives the unique solution
++
++    h(t)=-(t-alpha)(11t-13alpha)/(52alpha^2).
++
++Uniqueness also follows because the difference solves the homogeneous
++first-order equation, with formal solution proportional to
++ t^(-2/11)(t-alpha)^(24/11), which is not a polynomial.
++Thus the polynomial auxiliary test does NOT exclude this face.
++Its endpoint at the high-V end is (3,9); its other endpoint is (1,1).
++For Q the bracket equation has coefficients 3/2 times those in (1),
++so its unique auxiliary is (2/3)F, with the same endpoints.
++These calculations concern the full polynomial auxiliary supplied by
++Theorem2.6(1); they do not merely select an arbitrary Laurent solution.
++
++## 3. Actual E1 supplies the slope-one barrier
++
++Before translation, write L=f^3u+f^(-2)beta(f), deg beta<=4,
++and P=sum b_j L^j, maxexp b_j<=2; Q=sum c_j L^j,
++maxexp c_j<=3. Ordinary degrees force maxexp b22=maxexp c33=0
++with nonzero constant terms b,c. In weight w(f)=1,w(u)=-1,
++P's top form is
++
++    f^44 S^21(bS+a), S=fu+beta4, a=[f^2]b21.
++
++The forbidden slope-one theorem forces this degree22 polynomial in fu
++to be monomial. Hence beta4=a=0 and in_w(P)=b f^66u^22.
++For Q, a nonzero [f^3]c32 would give top form proportional to
++f^67(fu)^32; its bracket with b f^44(fu)^22 has nonzero coefficient
++44*32-67*22=-66, contrary to the Keller identity. This coefficient
++vanishes, and Q's weight66 form is f^66(fu)^32(cfu+d), d=[f^2]c32.
++The same forbidden-slope theorem forces d=0. Thus
++in_w(Q)=c f^99u^33. This is the reviewed D18 G3 argument with its
++coefficients recalculated; no full polygon is inferred.
++Translation f->f+lambda preserves these unique w-maximizers.
++
++## 4. Propagation starts at the lower edge, not a vertical edge
++
++Swap polynomial coordinates to (X,Y)=(V,U). The lower direction is now
++eta=(-1,4), with positive sum 3, and P's value there is 22. Its start
++(the endpoint maximizing X-Y) is (66,22), and Q's is (99,33).
++Thus their common normalized start is (33,11), with 11<33. The ordinary
++and Y-degree ratios are 2:3, as required by Corollary7.4.
++The auxiliary from section2 changes sign under swapping; its start is
++(9,3)=(3/11)(33,11). Therefore p=3,q=11, coprime, and the corollary
++propagates a power of exponent qm=22. For Q it propagates exponent33.
++All starting hypotheses are now verified at eta, which IS a genuine
++edge. No nontrivial vertical face or vertical auxiliary is assumed.
++
++The required interval has positive valuation. From eta to (0,1),
++positive combinations of these normals have positive support value at
++(66,22). From (0,1) toward the first upper edge, the positive-X axis
++monomial supplies positivity whenever the first normal coordinate is
++positive. Such an axis monomial exists: if P(X,0) were constant, the
++Keller identity on Y=0 would force Q(X,0) affine with nonzero slope,
++making the map injective on a full line and hence invertible by the
++imported injective-line theorem. The same applies to Q.
++
++By section3 and Y<=22, the vertex (66,22) uniquely maximizes every normal
++strictly between (0,1) and (1,-1), including (1,-1). The first edge theta
++after this vertex therefore has rho>0 and sigma/rho<-1, and exists
++before (0,-1) by the axis monomial. The preceding positivity check places
++it in Corollary7.4's interval (Proposition7.3's lower endpoint is no greater
++than theta). Hence ell_theta(P)=H^22. Because its power is polynomial,
++H has no negative X-exponent and is polynomial. Its high-Y endpoint is
++(3,1); homogeneity gives
++
++    H=a X^3Y+b X^k, ab nonzero, k>=0 integral.
++
++Its direction gives k=3+sigma/rho<2, and positive valuation forces k>0.
++Thus k=1 and theta=(1,-2), proving the upper P face in the claim.
++The identical Q argument gives power33 at the same direction. The
++leading bracket vanishes (the weights22,33 exceed the derivative loss),
++so the two binomial roots agree. Swapping back proves the claim.
++
++## Scope and remaining consumer
++
++The new ingredient beyond D18 is starting Corollary7.4 at the lower
++edge using its uniquely forced polynomial auxiliary. Merely copying
++D18's vertical-face argument would have an unproved entrance. The
++auxiliary equation itself survives exactly, and its survival supplies
++the rational endpoint factor needed for propagation.
++
++The claim does not determine the axis-intercept/lower-edge part of the
++polygon: the lower endpoint (6,2) is off both axes. Consequently neither
++GGHV22 Proposition4.1's (9,27) polygon nor its Corollary5.7 can be applied
++by renaming parameters. A valid G44 polynomial exclusion consumer remains
++OPEN. This is a theorem-sized necessary-edge adapter, with exact source
++and review scope, not a claimed route-kill or exclusion.
++The reasoning is plane-specific (Newton edges, polynomial Poisson bracket,
++and injectivity on a source line); it has no dimension-free application
++to the three-dimensional hostile normalization control.
+diff --git a/research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md b/research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md
+@@ -0,0 +1,119 @@
++# Independent Luna review: G44 original-frame edge adapter
++
++23 September 2026. **VERDICT: INDEPENDENT-PASS-WITH-SCOPE.** Under the exact
++original-plane common TD/T chart, the (11,33) standard predecessor, and the
++G44 cell hypotheses in the frozen proof, both stated original-frame sloping
++edge powers follow. This is a positive necessary-edge result. It excludes no
++G44 pair, admits no arbitrary row-8c source to the chart, and does not prove
++JC2.
++
++## Frozen inputs
++
++- Base commit: `3b450b37f4eb5cf7e227326eb9d2e531506301ee`.
++- Candidate patch SHA-256:
++  `159cd9ef9ae318e2a1d00d8b20827debc5953ad490d3bcb860cda40ea0212b19`.
++- `proof.md` SHA-256:
++  `023699db74877ef11a2464bc1bfa3de591567f0e5e586ee02982aee37fdfb3a5`.
++- The patch digest, proof digest, and base match the frozen manifest and
++  checkout. The local GGV17 and GGHV17 PDFs match the hashes in that manifest.
++
++I read the exact common-chart d22 proof/review, the GGHV17 Theorem 2.20 and
++its d22 complete-chain row, the GGV17 Theorem 2.6 and Corollary 7.4, and the
++scoped D18 G3 and G1' proofs/reviews. I treated their chart and source
++hypotheses at their stated scope.
++
++## Lower face and auxiliary
++
++The table row is `A0=(11,33)`, `A1=(19/4,8)`, with transition direction
++`(4,-1)`. Clause 7 of Theorem 2.20 cannot produce this successor: its
++original-frame scaled corner would be integral, whereas `2 A1=(19/2,16)` is
++not. Clause 8 therefore applies with `l1=4`; its multiplicity is
++`m_lambda=2*8=16`. Clause 13 makes `A0'` the original pair's last lower
++corner. A point on its valid edge has the form `(11-k,33-4k)` for integral
++`k`; nonnegativity gives `k<=8`, while its required positive `(1,-1)` value
++gives `-22+3k>0`, hence `k=8` and `A0'=(3,1)`.
++
++The original P face is consequently `U^6 V^2 p(U V^4)`, with degree 16 and
++nonzero constant term in `p`. Clause 8 supplies a nonzero root of
++multiplicity 16 in the face polynomial in `z=U^(1/4)V`. Since `z -> z^4`
++is unramified there and `p` has degree 16, `p` is a scalar multiple of
++`(t-alpha)^16` for `alpha != 0`. The paired Q face follows from the vanishing
++leading bracket and the coprime 2:3 weights. This identifies the lower
++endpoint in the original polynomial frame; it does not substitute the
++fractional successor `A1` for that endpoint.
++
++The auxiliary equation has the corrected sign in the candidate. Setting
++`t=UV^4`, `R=U^6V^2(t-alpha)^16`, and `F=UV h(t)`, direct differentiation
++gives
++
++`[F,R]/R = -4h + 48t h/(t-alpha) - 22t h'`.
++
++The polynomial solution of `[F,R]=R` is
++`h=-(t-alpha)(11t-13alpha)/(52alpha^2)`. An independent exact SymPy
++differentiation of the bivariate expressions returned `[F,R]/R=1` and,
++for the paired Q face, `[(2/3)F,Qface]/Qface=1`. The difference of any two
++solutions satisfies the homogeneous first-order equation and is proportional
++formally to `t^(-2/11)(t-alpha)^(24/11)`, so it cannot be a nonzero
++polynomial. Thus this is the polynomial auxiliary supplied by GGV17
++Theorem 2.6, not a selected Laurent solution. Its relevant endpoints are
++`(3,9)` and `(1,1)` in `(U,V)`.
++
++## Actual-chart G3 and Corollary 7.4
++
++The d18 G3 calculation extends with the indices changed to the d22 chart
++bounds. Ordinary degree forces the top coefficient of `b22` to be a nonzero
++constant. In weight `w(f)=1,w(u)=-1`, with `T=fu` and
++`S=T+beta4`, the P face is
++`f^44 S^21(b S+a)`, where `a=[f^2]b21`. If it were not a monomial it would
++be an exposed slope-one Newton edge in the actual polynomial Keller pair
++(coordinates `(u,f)`). The cited slope-one result applies without
++minimality; hence `beta4=0` and `a=0`, and the unique maximum of `X-Y` after
++swapping `(X,Y)=(V,U)` is `(66,22)`. The Q-side weighted bracket removes a
++possible weight-67 term and the same slope-one argument gives its unique
++maximum `(99,33)`. These are the needed G3 data in this d22 chart, rather
++than an inference from ordinary degrees alone.
++
++In the swapped frame the lower normal is `eta=(-1,4)`. It belongs to
++`V_{>0}`, is an actual edge, and has positive P valuation 22. The normalized
++starts are `(1/2)st_eta(P)=(1/3)st_eta(Q)=(33,11)`, so the strict
++Corollary 7.4 inequality is `11<33`. The auxiliary changes sign under the
++swap; its start is `(9,3)=(3/11)(33,11)`, giving coprime parameters
++`p=3,q=11`. This verifies the additional auxiliary-start hypothesis.
++
++The upper edge direction is `theta=(1,-2)` in the swapped frame. It lies in
++the required order interval `(0,-1)<theta<eta`; in particular the target is
++inside Corollary 7.4's interval, not beyond its endpoint. Positivity is also
++verified on the whole interval from `theta` to `eta`: up to `(0,1)`, a
++positive-X monomial of `P(X,0)` gives positive valuation for every direction
++with positive first coordinate. This restriction is nonconstant, since a
++constant restriction together with the Keller identity would make the map
++injective on the full line and hence invertible by the cited line-injectivity
++theorem. From `(0,1)` to `eta`, the vertex `(66,22)` has positive value at
++both endpoints (22), so every positive combination has positive value.
++These facts place the first upper edge in the precise positive-valuation
++window of Proposition 7.3 and Corollary 7.4.
++
++Corollary 7.4 gives the P face as a 22nd power. Its root is polynomial
++because the 22nd power is polynomial. The endpoint `(66,22)` fixes the
++root's high-Y endpoint at `(3,1)`; homogeneity leaves the other endpoint on
++the X-axis. Equal weights, the slope range `sigma/rho<-1`, and positive
++valuation force that endpoint to be `(1,0)`. Thus in swapped coordinates
++the face is a scalar multiple of `[X(X^2Y-alpha_1)]^22`. The same argument
++for Q gives exponent 33; their leading bracket vanishes and forces the same
++nonzero root. Swapping back yields exactly the claimed original-frame upper
++faces.
++
++## Audit card
++
++**FIRST BAD BRIDGE:** none found at the stated scope.
++
++**CONDITIONAL SUFFIX THAT SURVIVES:** both original-frame edge-power
++identities follow for a pair already satisfying the exact d22 common-chart
++contract and the listed standard predecessor. The proof does not determine
++the complete polygon below the lower endpoint, and it supplies no consumer
++that excludes G44.
++
++**NON-CLAIMS:** no G44 exclusion, no arbitrary chart admission, and no
++unrestricted JC2 conclusion. The argument is plane-specific through
++Newton edges, the polynomial Jacobian bracket, and source-line injectivity;
++it gives no conclusion about the three-dimensional hostile control.
+diff --git a/research/autonomous-20260923/row8c-g44-original-frame-low/freeze.json b/research/autonomous-20260923/row8c-g44-original-frame-low/freeze.json
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-g44-original-frame-low/freeze.json
+@@ -0,0 +1,25 @@
++{
++  "base_commit": "3b450b37f4eb5cf7e227326eb9d2e531506301ee",
++  "patch_sha256": "159cd9ef9ae318e2a1d00d8b20827debc5953ad490d3bcb860cda40ea0212b19",
++  "files": {
++    "research/autonomous-20260923/row8c-g44-original-frame-low/proof.md": "023699db74877ef11a2464bc1bfa3de591567f0e5e586ee02982aee37fdfb3a5",
++    "research/autonomous-20260923/row8c-g44-original-frame-low/check.py": "c05a9c11ab106a6439ee4cee93af4f41a04653f68c943b8b0cdabfecc4b1474e"
++  },
++  "dependencies": {
++    "research/autonomous-20260923/common-chart-first-d22-low/proof.md": "fcec9565af4e4de24c08b0fe952ae3ea9d8ce3d9b74bdd924349c6d57df40c37",
++    "research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md": "90a14469a808525b1ef2d313c003095df25498c43f92c52a1d409c3f7cb8f19a",
++    "research/autonomous-20260923/row8c-d22-corner-low/proof.md": "d43e37bf7d3040db16ab1eecb33f3cd0efab956eb19b072e2d3126f818c5c38b",
++    "research/autonomous-20260923/row8c-d22-corner-low/review-luna/review.md": "29f348462481b2122af3308a12fb97cbf0188b16f1b5b83a1311d8e9a208d87f",
++    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md": "3bae0b34d2ae9cf1b909147b0063f8e38f21164546d38a53813fb3bc11ea2acf",
++    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md": "8774fc0c9600aa8dde90865846b3afc03a9494938d3ed3a3c0dcb2219b67776e",
++    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna/review.md": "817ecc35e620ea2b1f171dfbea51dad18b72d533ac10acd27550c9c82a8db723",
++    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
++    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md": "bf0608eadc446fddb8c7e8349cad8bc2f63b123151e1821db5cdd2db96389df7",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb"
++  },
++  "status": "AUTHOR-PROOF; fresh Luna review required",
++  "read_depth": "GGHV17 Theorem2.20, Def2.2 and matching census; GGV17 Theorem2.6, regular corners, Cor7.4; imported scoped D18 reviews",
++  "verification": "python3 check.py: PASS; direct bivariate differentiation and mutated auxiliary control"
++}
+diff --git a/research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md b/research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md
+@@ -0,0 +1,141 @@
++# G44 upper-root shear and polynomial inversion
++
++23 September 2026. AUTHOR-PROOF, conditional on the separately frozen
++G44 original-edge packet; fresh independent review required.
++Owner: row8c_g44_original_frame_astra_low. No authority edits.
++
++## Statement and exact scope
++
++Retain every original common TD/T chart hypothesis of
++`../row8c-g44-original-frame-low/proof.md`, and its proved original edges
++as an explicit input. In its swapped polynomial coordinates (X,Y)=(V,U),
++let beta be the nonzero upper-edge root and define Laurent automorphisms
++
++    phi(X)=X, phi(Y)=Y+beta X^-2,
++    psi(X)=x^-1, psi(Y)=x^3 y.
++
++Then, for both outputs,
++
++    v_(1,-3)(phi(P))=v_(1,-3)(phi(Q))=0.
++
++Consequently A=psi(phi(P)), B=psi(phi(Q)) belong to C[x,y]. Their bracket
++is a nonzero scalar times x, their total degrees are 22,33, and their
++ordinary top forms are nonzero scalar multiples of
++
++    A_top=y^6(y-alpha x)^16,
++    B_top=y^9(y-alpha x)^24,
++
++with the same nonzero alpha as the lower edge. This is a necessary
++polynomial reduction, not an exclusion, a Keller pair on the new plane,
++or an admission theorem for arbitrary sources. The retained divisor x=0
++is new to this polynomial presentation and its bracket vanishes there.
++
++## 1. The lower-edge certificate survives phi
++
++Put eta=(-1,4). In the original swapped frame, the lower faces are
++
++    R=X^2Y^6(YX^4-alpha)^16,
++    S=X^3Y^9(YX^4-alpha)^24
++
++up to constants, and their eta-values are 22,33. The common normalized
++start is (33,11). The original-edge packet computes the polynomial
++auxiliary F with start (9,3)=(3/11)(33,11), and checks its bracket
++identity directly. That F is uniquely determined by its homogeneous
++bracket equation among polynomial auxiliaries and is the auxiliary
++supplied by GGV arXiv:1401.1784v3 Theorem2.6(1).
++
++The shear term beta X^-2 has eta-weight2<4=weight(Y). Therefore phi
++preserves the eta initial form of EVERY nonzero element of
++C[X,X^-1,Y]. In particular it preserves R,S and the initial form of the
++Theorem2.6 certificate G0 in C[P,Q]. It preserves the constant bracket.
++The identity (2.7) expressing F in terms of ell(G0) and ell(P) thus
++retains exactly the same auxiliary F for phi(P),phi(Q). This step uses
++an actual certificate, not a claim that the transformed auxiliary is
++polynomial merely because a Laurent solution exists.
++
++The shear also preserves ordinary leading forms and Y-degrees, since
++the substituted correction has ordinary degree -2<1. Hence the degree
++and Y-degree ratios remain 2:3. Corollary7.4 therefore applies to the
++transformed Laurent pair at eta, with p=3,q=11, and propagates powers
++22 and 33 on its full positive-valuation interval. Its L(1) allows negative
++X-exponents; it still requires nonnegative Y-exponents, which phi preserves.
++This rechecks the theorem entrance after the shear.
++
++## 2. The zero-valued boundary
++
++Put H=phi(P). The proved upper face before phi is
++c[X(X^2Y-beta)]^22. At direction nu=(1,-2), phi preserves weights
++and turns this face into c X^66Y^22. All lower-weight terms remain lower
++weight. Thus nu has the unique maximizing vertex T=(66,22), and H has
++Y-degree22. Its eta initial form still has endpoint T, and its eta-value
++is22. In particular, v_(1,-3)(H)>=66-3*22=0.
++
++Suppose this value were strictly positive. Rotate the normal from nu
++toward omega=(1,-3). The finite Laurent support then has a first edge
++theta=(rho,sigma) strictly between nu and omega, separating T from a
++point that wins at omega. Its valuation is positive, since at theta the
++value at T is 22(3rho+sigma)>0. Every direction from eta to theta has
++positive valuation at T: these directions lie in the cone with endpoints
++eta and theta, both positive on T. Hence theta is in Corollary7.4's
++positive interval as defined by Proposition7.3.
++
++It follows that ell_theta(H)=K^22 for a homogeneous Laurent polynomial
++K in C[X,X^-1,Y]. Its largest Y-degree is one, with endpoint (3,1).
++Since rho is positive, each fixed Y-degree permits at most one X-exponent.
++Because theta is a genuine edge, therefore
++
++    K=a X^3Y+b X^k,  ab nonzero, k integral.
++
++The equality of weights gives k=3+sigma/rho. But
++-3<sigma/rho<-2, so 0<k<1, impossible. This contradiction proves
++v_(1,-3)(H)=0. The same proof for Q uses vertex (99,33) and power33;
++its root again has endpoint (3,1). It proves the second equality.
++No positivity beyond theta, no source-axis monomial after phi, and no
++injective-line assertion on the Laurent chart are used.
++
++## 3. Polynomiality, bracket, and leading forms
++
++Every monomial X^aY^b of phi(P) or phi(Q) has integer a, b>=0, and
++section2 gives a-3b<=0. Under psi it becomes x^(3b-a)y^b. Both exponents
++are nonnegative, proving polynomiality. The retained vertex maps to
++(0,22), respectively (0,33), so equality rather than just inequality
++in section2 is also visible in the resulting polynomials.
++
++Direct differentiation gives J(psi(X),psi(Y))=-x. Since phi has
++Jacobian one, the new bracket is -kappa x, where kappa is the original
++constant bracket in the swapped frame. No nonzero-constant-Jacobian
++claim is made on the new plane.
++
++Total degree after psi is (3b-a)+b=4b-a, exactly eta-value before psi.
++The monomial map is injective, so different exponents cannot cancel.
++The eta values22,33 thus give the asserted ordinary degrees. Applying
++psi directly to R gives
++
++    x^16 y^6 (x^-1 y-alpha)^16=y^6(y-alpha x)^16,
++
++and the cube expression gives y^9(y-alpha x)^24. This proves the claim.
++
++## 4. Consumer scope and cheapest failed shortcut
++
++GGHV arXiv:2204.14178v1 Theorem5.1, printed p14, is read at its exact
++four-corner input. It requires P endpoints (6,16) and (6,18), and Q
++endpoints (9,24) and (9,27), in the stated directions. Its resulting
++leading root is x^3 C3 with C3=y^8(a0+a1 y), both a0,a1 nonzero.
++The present reduction supplies neither that vertical segment nor that
++two-term C3. If one formally shears the displayed ordinary top forms by
++y->y+alpha x, their highest x coefficients are proportional to y^16 and
++y^24, giving the monomial common root C3=y^8, not y^8(y+1).
++Moreover these top-form computations alone do not bound x-degree of all
++lower total-degree terms after that additional shear. We do not assert
++that further normalization as a theorem.
++
++Thus Theorem5.1 and Corollary5.7 are not verified consumers here. The
++first actual missing implication is a polynomial exclusion for this
++bracket-x pair with the derived source constraints, or a lawful further
++reduction satisfying an existing exclusion's full hypotheses. The route
++is left OPEN, not declared impossible. No full Newton polygon is inferred
++from the original complete-chain table or these two edge computations.
++
++The theorem uses a plane Newton-edge power and an explicit two-variable
++Jacobian determinant. It makes no dimension-free claim and does not
++exclude the three-dimensional normalization control.
+diff --git a/research/autonomous-20260923/row8c-g44-polynomial-consumer-low/freeze.json b/research/autonomous-20260923/row8c-g44-polynomial-consumer-low/freeze.json
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-g44-polynomial-consumer-low/freeze.json
+@@ -0,0 +1,18 @@
++{
++  "base_commit": "9a1d5c937df1c6ef7fab93ac37c5d21e8663d9d5",
++  "patch_sha256": "0047d3b960d2618c7e071caac67a704e156de3994148c707f7e6fc085c629b08",
++  "files": {
++    "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md": "0233b4666d06241cae4d8bb55ec81e361bb4afd2c87a1e573f58cc981a7958cb"
++  },
++  "dependencies": {
++    "research/autonomous-20260923/row8c-g44-original-frame-low/proof.md": "023699db74877ef11a2464bc1bfa3de591567f0e5e586ee02982aee37fdfb3a5",
++    "research/autonomous-20260923/row8c-g44-original-frame-low/freeze.json": "1dd191486603fd00eeb98411371383937f43fca2acd59d441ad5934099aad6ea",
++    "research/autonomous-20260923/row8c-g44-original-frame-low/candidate.patch": "159cd9ef9ae318e2a1d00d8b20827debc5953ad490d3bcb860cda40ea0212b19",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb"
++  },
++  "status": "AUTHOR-PROOF, conditional on frozen G44 edge packet; fresh review needed",
++  "read_depth": "GGV17 Theorem2.6 certificate and Cor7.4 as pinned in edge packet; GGHV22 Theorem5.1 p14 and Cor5.7 p20 direct source scope comparison",
++  "verification": "Direct symbolic composite determinant -x and lower-face substitution checked; geometric proof not certified by computation"
++}

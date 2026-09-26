@@ -1,0 +1,13 @@
+{
+  "source_files": 36,
+  "ledger_entries": 29,
+  "dependency_dag": "PASS",
+  "no_failed_positive_dependencies": "PASS",
+  "exact_assertions": 161,
+  "exact_checker_exit_code": 0,
+  "deliberate_mutant_exit_code": 1,
+  "mutant_failure": "source index must be prescribed",
+  "source_checkers_rerun": false,
+  "repository_gate_run": false,
+  "lean_build_run": false
+}

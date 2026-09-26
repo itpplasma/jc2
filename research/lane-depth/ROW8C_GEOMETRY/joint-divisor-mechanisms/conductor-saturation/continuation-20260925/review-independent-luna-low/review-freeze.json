@@ -1,0 +1,36 @@
+{
+  "kind": "independent_conductor_saturation_review",
+  "reviewer_context": "Luna Low; independent derivation in this review context",
+  "base_commit": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+  "base_tree": "d4c1fe2ea2e962857a0ffda49a1d6f1deec57444",
+  "candidate_is_untracked_at_base": true,
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/result.md",
+    "sha256": "a8ef9daf936733b4589b11bfe14a3c2aec34664606c79168105915330795e7ef"
+  },
+  "candidate_freeze": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/freeze.json",
+    "sha256": "243d84f80f8b3d35ecd50212c27551ce152982757c5f242f6f21b84e9e22dcd3",
+    "author_base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+    "all_eight_author_input_hashes_match_present_files": true
+  },
+  "inputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md": "d4bf6033f625f2b3e78fe3b7aa54ef2bf92b6e8575c939e2ee548c70b0155211",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/review.md": "973592e70b40edebd5e72e0272eb5293842439b1a841714e0312511a2fb2d164",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md": "e1a9a1ee1765e28012e49d1db5e7ef0279ee73e13c8a84d7bdb02c7f0d6f2a99",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md": "04476f6a19f42f80eae41f8f42fbab7f58c8f297b0fa93c54eebe14f2968d0f4",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/review-luna-low/review.md": "4b0cdd28d2654095f3791f6aee6cfabb3944e1c7a927cbb46a7c255af546d94f",
+    "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+    "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/different-norm/result.md": "8888e9892a86fa2f37d073a596c6ee7001b5a3831e6a10e0a66befe1714d51e3",
+    "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/local-duality/result.md": "185d3795cd20c5c1b38792203639cfffd883107e09d63dcb7b7ae31568de6f6f",
+    "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/review-independent-luna-max/review.md": "2c1c72e10a10e153acfca77b89df51de1f09d2690c772a4490fa60806a2ba582"
+  },
+  "review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/continuation-20260925/review-independent-luna-low/review.md",
+    "scope": "Local saturation, normalization sequence, m7 common ideal, m9 target-curve conductor; actual-source transfer boundary explicit",
+    "verdict": "INDEPENDENT-PASS-WITH-SCOPE"
+  }
+}

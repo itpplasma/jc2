@@ -1,0 +1,53 @@
+{
+  "task": "W16/strict-delayed/homogeneous-chain",
+  "status": "AUTHOR-PROOF-SCOPED-RESULT",
+  "review_status": "PENDING-INDEPENDENT-REVIEW",
+  "base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+  "output": {
+    "path": "research/jobs/W16/strict-delayed/homogeneous-chain/result.md",
+    "sha256": "41ce6d7af1332bf3fdd748e08316459531ba67c1390cc66e188462d64718f740",
+    "patch_path": "research/jobs/W16/strict-delayed/homogeneous-chain/candidate.patch",
+    "patch_sha256": "611b6fa007fdb4b2f5b9820f01cd21e0643c512f323d39383a97fb430891978e"
+  },
+  "sources": [
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/freeze.json",
+      "sha256": "2db7aee872678d2a2ea3be0d63662c9cbdc9b02dd94dfdd644c28ae0ea886773"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna/review.md",
+      "sha256": "8182f996bec60b2228fac73cb79ae5e6c85b409e1dcb8cbf8025a5db5c67330d"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md",
+      "sha256": "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/common-root-network/result.md",
+      "sha256": "ef71071760133d0ecb0517e8a8a8a91ffd6420959cdf7d718438dae540194a4a"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/common-root-network/freeze.json",
+      "sha256": "b0dd223e315fced7b4d1945e49723d611cb21d742bdeccaa67c300f9c29d5047"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md",
+      "sha256": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md",
+      "sha256": "e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1"
+    }
+  ],
+  "scope": "Selected q_chart=1,n=3,beta=s strict coefficient system. Exact all-order recurrence (1),(2), global rational homogeneous-constant classification and root/infinity divisor test, with every I-membership row retained for the same pair. No assumed delay bound beyond frozen strict hypotheses; no chart admission, q>1 transfer, literal C[P,Q]-integrality, or unrestricted JC2 conclusion.",
+  "result": "The recurrence is triangular for the whole coefficient sequence, with its first forcing at delta and full lower convolution thereafter. At each order, rational homogeneous freedom is one global scalar multiplying V^(-ell/rho), and it is rational exactly under the finite-root multiplicity divisibility condition (with the implied infinity condition). Its poles at all roots and vanishing order at infinity are explicit. These ODE classifications do not decide compatibility with polynomial coefficients and every exact membership row; that same-array problem remains open.",
+  "nonclaims": [
+    "No full polynomial pair is constructed or excluded.",
+    "No normalized logarithmic coefficient is assumed polynomial; literal membership is imposed by every row H_j for P and Q.",
+    "No chart admission, q>1 transfer, literal C[P,Q]-integrality, or unrestricted JC2 conclusion is claimed."
+  ]
+}

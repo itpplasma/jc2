@@ -1,0 +1,31 @@
+{
+  "base_commit": "7c1b7343e39c3637c1c32b4f28975fa543085701",
+  "claim": "For q>=3, a(0)=1, deg(a)=m>=1, X=u^-q and Y=u*(u^q*c-a(X)), the exact intersection C[X,Y] intersect C[u,c] is C[F] iff (q,m)=(3,1), and C otherwise, with F=Y^q-(-1)^q*(a(X)^q-1)/X.",
+  "scope": "Exact conditional chart intersection for the stated e=1 family only. No chart admission or JC2 claim.",
+  "result": "research/jobs/W16_REFILL/general-q-source-intersection/e1-nonzero-tail-family/result.md",
+  "result_sha256": "8ef34c6e5f5c4d33326a2f91db5e2a00991de170acf279eb577b390c17b74fff",
+  "verifier": "research/jobs/W16_REFILL/general-q-source-intersection/e1-nonzero-tail-family/verify_nonzero_tail.py",
+  "verifier_sha256": "d01465cb7c8179699c7bfa77e4d178c7069a53ac0f0c1450cc7fa6caf3e69dcb",
+  "verifier_command": "python3 research/jobs/W16_REFILL/general-q-source-intersection/e1-nonzero-tail-family/verify_nonzero_tail.py",
+  "verifier_output": "PASS: exact Laurent formulas and leading degrees for q=3..8, m=1..6",
+  "verifier_scope": "Finite exact SymPy corroboration using sample polynomials a(T) with a(0)=1 and deg(a)=m. The universal intersection and residue-class claims are proved in result.md, not inferred from this grid.",
+  "candidate_patch": "research/jobs/W16_REFILL/general-q-source-intersection/e1-nonzero-tail-family/candidate.patch",
+  "candidate_patch_sha256": "14e51bbb06ffea2e1bcd8533fd437ca0d877179233f9eb529ba161db093972ba",
+  "input_sha256": {
+    "docs/queue/w16-refill.yaml": "c04731f779f008efe8ba0fc60c1aad21d220c4ccf3c27f361b5e5a03042a191e",
+    "docs/proof-graph.yaml": "36c8b8df21436eb2eeee6538f2458c8df252fd32c7fd67dbdb139f74893f66fa",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/q2-general-beta-jacobian-20260925/result.md": "d27f3a85eb606df234b47e026b444805c9e58662ffd4e9eefedba9a87252a599",
+    "research/jobs/W16/q2-general-beta-jacobian-20260925/review-independent-luna-low/review.md": "8cf9fc6c7fd129c5b8d43068959ac27668994019a910d557274b4e148f330a91",
+    "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+    "research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/result.md": "002b528d9f4aae3bcb4f51235881e76633f4171ad5f443bf7e6e0c39113807a3",
+    "research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/freeze.json": "b25fd46f3326d053a8d4535b1e9ba4b08e1deeb1ebee8df964d1a00fcee876e8",
+    "research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/review-independent-luna-low/review.md": "93c7286196b1a2ca196f08cd78f0ea63636c944aa0a8060e5c5f8a187e8dd2da"
+  },
+  "nonclaims": [
+    "No chart admission",
+    "No universal source coverage or source-coordinate identification",
+    "No source-wide Keller-pair construction or exclusion",
+    "No W16 closure or JC2 conclusion"
+  ]
+}

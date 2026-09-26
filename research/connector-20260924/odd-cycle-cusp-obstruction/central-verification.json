@@ -1,0 +1,26 @@
+{
+  "status":"PASS",
+  "proof_status":"AUTHOR-PROOF; independent review pending",
+  "command":"python central_check.py --output central-verification.json",
+  "environment":"Python 3; SymPy 1.14.0",
+  "scope":"Compact executed-run summary. Full reproducible JSON is printed by central_check.py. Counts are local labelled pair/exponent-residue profiles, not global R7 sources.",
+  "cellular_comparisons":4338,
+  "pair_exponent_residue_profiles":1446,
+  "excluded_profiles":1272,
+  "not_excluded_profiles":174,
+  "cases":[
+    {"N":5,"e":3,"profiles":6,"central_orders":{"1":6}},
+    {"N":5,"e":4,"profiles":4,"central_orders":{"1":4}},
+    {"N":7,"e":4,"profiles":24,"central_orders":{"1":24}},
+    {"N":7,"e":5,"profiles":20,"central_orders":{"1":20}},
+    {"N":7,"e":6,"profiles":36,"central_orders":{"1":36}},
+    {"N":9,"e":5,"profiles":120,"central_orders":{"1":120}},
+    {"N":9,"e":6,"profiles":144,"central_orders":{"1":120,"3":24}},
+    {"N":9,"e":7,"profiles":252,"central_orders":{"1":252}},
+    {"N":11,"e":7,"profiles":840,"central_orders":{"1":840}}
+  ],
+  "central_exception":{"N":9,"e":6,"a":[1,2,3,4,5,0,6,7,8],"b":[6,1,7,3,8,5,2,4,0],"exponents":[3,15,21,33,39],"central_order":3,"integral_H1":"zero at every listed exponent"},
+  "nonfull_product_control":{"N":9,"e":7,"n":3,"a":[1,2,3,4,5,6,0,7,8],"b":[7,4,0,3,8,1,6,5,2],"product_shape":[3,3,3],"integral_H1":"Z/3"},
+  "independent_review":"NOT PERFORMED",
+  "formal_verification":"NOT PERFORMED"
+}

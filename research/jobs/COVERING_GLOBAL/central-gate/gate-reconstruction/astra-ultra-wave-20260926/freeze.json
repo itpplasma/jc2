@@ -1,0 +1,14 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "status": "AUTHOR-PROOF; pending fresh independent Luna review",
+  "files": {
+    "result.md": "e22fe4e91780b1ab18a0a5e4f007953016d1f1205185c204115b54febcd190cb",
+    "check_peripheral.py": "bca912e42f4e9a524f321033d3e376e528d5f8d0f44f05fa136e965ab18cb955",
+    "oracle-results.json": "69c188522684619407bd5b308562ffc8aa671ead6424937fdeefa59c9b49fb4d",
+    "source-manifest.json": "2e8b07e14bea947b2a4619ace398071c946f84f2cd6b8dcfda96c0e75a4dbdc1",
+    "candidate.patch": "b57255484b23541dd0c29d09fb8181c27db4e1bc02004a6f6e753201d6552969"
+  },
+  "patch_sha256": "b57255484b23541dd0c29d09fb8181c27db4e1bc02004a6f6e753201d6552969",
+  "scope": "Only this worker subtree; no stage, commit, push, or promotion."
+}

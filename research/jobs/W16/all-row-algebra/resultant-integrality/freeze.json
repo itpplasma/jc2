@@ -1,0 +1,36 @@
+{
+  "package": "W16/all-row-algebra/resultant-integrality",
+  "base_commit": "5dbb226b9f7143bef11317388d5f2f844c87bd3f",
+  "mode": "DISCOVER / scoped no-go",
+  "claim_scope": "Selected q_chart=1,n=3,beta=s; one fixed P,Q in I with exact J_(s,t)(P,Q)=kappa in C*. No actual-chart admission asserted. New control result rules out fixed finite prefixes only.",
+  "input_patch_paths": [
+    "docs/proof-graph.yaml",
+    "docs/queue/w16.yaml"
+  ],
+  "input_patch_sha256": "c862952e5c24c8c25c312917f0407ddb06162d303794e8e2769ae430ef9026b6",
+  "inputs": {
+    "docs/proof-graph.yaml (working tree)": "2fcf67dd97d1a01f5ff4c10e27b921f7a35ebda187c570564b8ce6a46e298aa9",
+    "docs/queue/w16.yaml (working tree)": "2f678de9b4456efd9ba653d35ef2d840986ba61e6a4990bad4ced3339a7e40dc",
+    "research/lane-depth/W16/all-row-algebra/resultant-integrality/result.md": "3af7965bac3e2c33bd42201956ee9066aaefbb7658498531da222023c7e7c82c",
+    "research/lane-depth/W16/all-row-algebra/resultant-integrality/freeze.json": "40d9a60131e2744b7fce3bac6fea6966e22a9f9425892e14b0da5cc4f993d61bd",
+    "research/jobs/W16/all-row-algebra/resultant-integrality/review-independent-luna-slot2/review.md": "d1cb38ec8aaa625741e1d3d287f07b67ccf6b8ce1266b2470457d5356ddff698",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md": "58433d6b23bd569994a0c074e790e610f3a1a6fcac48f3a99c8aad823f18fabf"
+  },
+  "result": "result.md",
+  "result_sha256": "0c07b446424322a03da254dbcf0bad8bd2dbdc9fb36aea9e8239b5622090a193",
+  "supporting_check": {
+    "script": "control-check.py",
+    "script_sha256": "102578b98955ce619936b28f5cd067f4af08a68bdb4d465e3b4a493ddddd49c2",
+    "output": "control-check.out",
+    "output_sha256": "23daafd184c534f18e8c71a812cba21bfe74865eb5d6bdd71815da9c689a786a",
+    "status": "Exact SymPy checks for m=2,3 passed; the all-m statements are proved in result.md."
+  },
+  "review_status": "AUTHOR-PROOF; fresh independent Luna review required for this addendum",
+  "limitations": [
+    "No exact-J source pair is constructed or excluded.",
+    "No actual normalizer-chart admission is proved.",
+    "The arbitrary-jet controls have nonconstant full Jacobian; they only defeat fixed finite-prefix tests.",
+    "No genuinely all-order/global constraint on the complete d_i tail is established."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "package": "W16 target-relative conductor check",
+  "base_commit": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+  "result": {
+    "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-target-relative/result.md",
+    "sha256": "58433d6b23bd569994a0c074e790e610f3a1a6fcac48f3a99c8aad823f18fabf"
+  },
+  "patch_digest": {
+    "scope": "new result.md only; freeze.json excluded",
+    "method": "sha256 of git diff --no-index --binary /dev/null result.md",
+    "sha256": "306acc996d8cc75f1767b40f666efdd06a86eea340c846a5f102eed4e174c80d"
+  },
+  "inputs": [
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "sha256_at_intake": "b3d78b41cce8cf810a75575cb3857fe32dc09d5bc08c8ed377090afbddb3e104"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md",
+      "sha256": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/calibrate.py",
+      "sha256": "22c689edf9337ef6e1c5e81865c701c2049a1fba751842146a491a2420bffc8a"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/calibrate.log",
+      "sha256": "03c9e89fde8f2f7e599439dff27d4cd1734c33d200ff484d43374bf78c1ccdc9"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/freeze.json",
+      "sha256": "9498006af9eb198415aef973f977601c971e982f47385dd18497ced445fe0650"
+    },
+    {
+      "path": "docs/proof-graph.yaml at base_commit",
+      "sha256": "3d0748508729ffc1e05845a04ba4b74f79949237fb0314cdc135eef09f3c118d"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md",
+      "sha256": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324"
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/review-luna/review.md",
+      "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27"
+    }
+  ],
+  "review_scope": "q=1, n=3, beta=s; exact generic-degree and standard R-conductor check, plus the conditional mu=1 actual-Keller argument. No candidate exact-Jacobian key-form theorem was supplied or proved.",
+  "non_claim": "No theorem excluding an actual whole-degree class or proving u integral over R is established."
+}

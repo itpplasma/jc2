@@ -1,0 +1,43 @@
+{
+  "task": "ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925",
+  "base_commit": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/result-v2.md",
+  "candidate_sha256": "8ce7766e9514376c43bf156814326103f04b541971bb6e45c2c520e5fb7190ef",
+  "patch": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/repair-20260925/candidate.patch",
+  "patch_basis": "unified diff from the original result.md to result-v2.md",
+  "patch_sha256": "26e6b3ee49adbde12a325e178facd80652d424c80d674451bfc5c7d651a225d1",
+  "review_state": "scope repair after independent Luna Max FAIL WITH SCOPE; not yet independently reviewed",
+  "scope_note": "Only the separate repair directory is added. Original packet and shared coordination records are unchanged.",
+  "sources": [
+    {
+      "path": "research/coord-20260922/w9r2-r7-sole-active-stein-trace/proof.md",
+      "ref": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+      "sha256": "164c1a898584c9b3c1017a6b04f30fa6130ba7e05f9d528f4b396d8c12befe8b",
+      "use": "Exact F_red budget, o | 1+u_C, and Theorem O(a)-(d) gates"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/result.md",
+      "ref": "workspace at frozen base commit",
+      "sha256": "127b643548fcb2a8f035ceb2c53f6ced0d2e7146e5dc5ff063d3f8c5f3061f4c",
+      "use": "Original comparison packet; patch base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/review-luna-max/review.md",
+      "ref": "workspace at frozen base commit",
+      "sha256": "daff44e015d8847e4d958c0ef4f9426aca0a9aeb07738571bd5ed659a73fd4ba",
+      "use": "Independent scope audit and prescribed correction"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/central-fibre-transfer/freeze.json",
+      "ref": "workspace at frozen base commit",
+      "sha256": "5f60296a9fa03e5e6464dbd61ca248ef828da237b59606bcbece7c023897650d",
+      "use": "Original packet source pins and historical crosswalk archive ref c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7"
+    },
+    {
+      "path": "research/final-assembly-20260921/12-coverage-refresh-20260923e.md",
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c872e4171e6db5baac0700d90bc935123fa0c810f203b5311ae2fb83abf978e4",
+      "use": "Historical crosswalk as immutably archived and pinned by the original freeze"
+    }
+  ]
+}

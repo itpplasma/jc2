@@ -1,0 +1,20 @@
+{
+  "prime": 8209,
+  "sources": {
+    "kernel.cpp": "e617c7d2a6ab5f53bb5e435826352d1819221a35e0974e4226ca744dd3e6d554",
+    "intersection_kernel.cpp": "3088f72a261ef8f0aa76f0c23b570f2b868721759160249962cae5046965f2de",
+    "wave2/planes/kernel.cpp": "05531e6b35b7f74fb306833fef39b96ad0155d477f2b65d015e3aa6bfce61e7a",
+    "wave2/planes/build.py": "a44a5823c33d4e0d7596d6803d4f556b1876bebefa9ab4348051eba40a578d29"
+  },
+  "binary_sha256": "56449ecae1d19eb8f4985145a8d3f9a70fa57bfdc1a4cd3eac82852a09d848b7",
+  "command": [
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-I",
+    "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/planes/build/8209",
+    "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/planes/kernel.cpp",
+    "-o",
+    "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/planes/build/8209/planes"
+  ]
+}

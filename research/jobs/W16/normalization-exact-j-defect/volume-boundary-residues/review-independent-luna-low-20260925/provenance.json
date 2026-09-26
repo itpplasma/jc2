@@ -1,0 +1,13 @@
+{
+  "reviewer_agent": "/root/w16_volume_residue_review",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "date": "2026-09-25",
+  "base_commit": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "result_sha256": "d3fbc4883523595a76377b049f7eb61b933b657ff6587387f51644d21e1c2bf7",
+  "candidate_patch_sha256": "1e141d024d47ff85125fc81d03dba3906efac065267d251dcf5c376aec2ca35b",
+  "review_sha256": "d58fae57f28723efd9da0a689d5d228205fd3fe52c62646a4c89eeb4a5889e72",
+  "disposition": "PASS WITH SCOPE",
+  "graph_worktree_drift": "docs/proof-graph.yaml was changed after the frozen base; its base-blob hash matches.",
+  "graph_or_queue_changed_by_reviewer": false
+}

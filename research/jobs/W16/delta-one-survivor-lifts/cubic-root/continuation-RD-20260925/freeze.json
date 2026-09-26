@@ -1,0 +1,43 @@
+{
+  "task": "W16/delta-one-survivor-lifts/cubic-root: first forced power rows",
+  "base_commit": "c8d7a6242c18bb60aed82d528b612e6ab1519f2f",
+  "scope": "Selected q_chart=1,n=3,beta=s cubic-root carrier; fixed d=6,h=2,k=3; exact R28-R31 and endpoint-deficit formulas only",
+  "disposition": "scoped narrowing; no full-array verdict",
+  "result": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/result.md",
+  "result_sha256": "11c63211d2a7a3702c9bce58dcf420ee0bbbc94fb3629fe8efa0455b20d5ee1e",
+  "verifier": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/verify_rd.py",
+  "verifier_sha256": "ff36ba22f2410d809eaa04ea324cfc6223020bceef7eac3cd94cc186f613131f",
+  "worktree_patch": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/worktree.patch",
+  "worktree_patch_sha256": "3312eb05dec4beb64b1bf2fa163376b4cce5068646745e0376e3b5a548426baf",
+  "patch_contents": [
+    "continuation-RD-20260925/result.md",
+    "continuation-RD-20260925/verify_rd.py"
+  ],
+  "inputs": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/queue/w16.yaml": "25b943191489073ac7bfc24240d2a2d9cb7e2200af4c5dcff808c196714a9e1c",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/freeze.json": "fddb2833ce94e03da3455d42b4aa51d2cc294a160857f845c585b1b452b071a3",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-20260925-z3.md": "a63a99655b348ccededff2174604ea025375cf24b7abe935b0aabcf156df8e8a",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/review-continuation-luna-low-20260925/review.md": "468baef5afe3c6dfe573ad3b78a1e26ead8c0bd46d286070d9f3e9534a0f31a8",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/children/independent-luna-20260925/review.md": "93aefbe60b23d0c94c68ab83b0f3ff05f225aa75f536234731dacd05e1acbf93",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md": "62fc765c03a0abb258d4b5c5cfd5874f39b48f888cbfa6db2e24c18728422096",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py": "cb66bee558c2ccd0f5fb67f737ce3b249aad8878b846b444c5b80095ad9078eb"
+  },
+  "coefficient_field": "Q(lambda,A0,...,A12,B0,...,B18); checked expressions lie in its polynomial subring, and the interpretation specializes lambda=beta^2/alpha^3",
+  "variable_order": ["z", "lambda", "A0", "...", "A12", "B0", "...", "B18"],
+  "denominators": "None in verifier; the inherited nonzero G1 formula assumes alpha,beta,c0,sigma nonzero and kappa != 0",
+  "localization_or_saturation": "None",
+  "verifier_run": "python3 research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/verify_rd.py",
+  "verifier_result": "PASS: direct symbolic expansion agrees with R28-R31 and all endpoint-deficit rows D through D+w; deliberate R29 term omission is detected",
+  "hostile_control": "The reviewed exact-profile delta-one control has complete power and membership rows but kappa=0; it is not evidence for this cubic-root nonzero-kappa system.",
+  "limits": [
+    "Does not solve the intervening power rows R0-R27",
+    "Does not solve R28-R36 simultaneously with any Jacobian or membership rows",
+    "Does not establish or exclude a full nonzero-kappa array",
+    "No source admission, chart transfer, promotion, or JC2 conclusion"
+  ]
+}

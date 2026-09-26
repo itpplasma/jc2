@@ -1,0 +1,32 @@
+{
+  "task": "W16/strict-delta-one/inhomogeneous-z",
+  "artifact": "complete rational-solvability shape classification",
+  "status": "AUTHOR-PROOF ADDENDUM; independent review pending",
+  "base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "scope": "ODE (1) only: 2*S*Z' + S'*Z = eta != 0, S in C[s] nonzero, degree at most six. No W16 parent promotion.",
+  "frozen_inputs": [
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md",
+      "revision": "670b24bf5e4f6ebf5f52db5346c65fbf9086dd5a",
+      "sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/freeze.json",
+      "revision": "670b24bf5e4f6ebf5f52db5346c65fbf9086dd5a",
+      "sha256": "031867fce95dd9e2678e666a83c18a47b6ce6c6d39cec747b62dede17db8ed85"
+    }
+  ],
+  "output": {
+    "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md",
+    "sha256": "169155d82882f7b069f45585166cc37ba524f7493d90d5c3cc1cdb6a0e3436dc"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/candidate-classification.patch",
+    "sha256": "6b40f31e75dbc327ab9af9c172f3394b815a67416913609b84161bc7b0639113"
+  },
+  "check": "Exact symbolic substitutions of all eight displayed positive-degree solution families passed. This is an algebraic consistency check; the classification proof is in the artifact.",
+  "nonclaims": [
+    "No listed shape is asserted to extend to a full W16 coefficient pair.",
+    "No delta=1, W16_INTEGRALITY, source-admission, or unrestricted JC2 closure is claimed."
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "anchors": [
+    {
+      "s": 7,
+      "q": "4*t**7/21 - 16*t**5/15 + 4*t**3/3",
+      "H": "t**3/3 - t",
+      "complement": "-(u - 2)**2*(u + 2)**2*(5*u**2 - 6)/210",
+      "opposite": "4*y**2/21 - 16*y/15 + 4/3",
+      "nodes": 4,
+      "genus_residual": 4,
+      "checks": {
+        "degree": true,
+        "derivative_identity": true,
+        "outer_A4": true,
+        "middle_A2": true,
+        "distinct_cusp_images": true,
+        "complement_squarefree": true,
+        "complement_away_diagonal_and_opposite": true,
+        "opposite_squarefree": true,
+        "opposite_away_cusps": true,
+        "no_triple": true,
+        "genus_oracle": true
+      }
+    },
+    {
+      "s": 9,
+      "q": "2*t**9/225 + 4*t**7/25 - 26*t**5/25 + 4*t**3/3",
+      "H": "t**5/50 + 3*t**3/10 - t",
+      "complement": "(u - 2)**2*(u + 2)**2*(u**4 - 44*u**2 + 52)/1800",
+      "opposite": "2*y**3/225 + 4*y**2/25 - 26*y/25 + 4/3",
+      "nodes": 7,
+      "genus_residual": 7,
+      "checks": {
+        "degree": true,
+        "derivative_identity": true,
+        "outer_A4": true,
+        "middle_A2": true,
+        "distinct_cusp_images": true,
+        "complement_squarefree": true,
+        "complement_away_diagonal_and_opposite": true,
+        "opposite_squarefree": true,
+        "opposite_away_cusps": true,
+        "no_triple": true,
+        "genus_oracle": true
+      }
+    },
+    {
+      "s": 11,
+      "q": "2*t**11/385 - 8*t**9/525 + 106*t**7/525 - 16*t**5/15 + 4*t**3/3",
+      "H": "t**7/70 - t**5/50 + t**3/3 - t",
+      "complement": "(u - 2)**2*(u + 2)**2*(15*u**6 + 62*u**4 - 2228*u**2 + 2648)/92400",
+      "opposite": "2*y**4/385 - 8*y**3/525 + 106*y**2/525 - 16*y/15 + 4/3",
+      "nodes": 10,
+      "genus_residual": 10,
+      "checks": {
+        "degree": true,
+        "derivative_identity": true,
+        "outer_A4": true,
+        "middle_A2": true,
+        "distinct_cusp_images": true,
+        "complement_squarefree": true,
+        "complement_away_diagonal_and_opposite": true,
+        "opposite_squarefree": true,
+        "opposite_away_cusps": true,
+        "no_triple": true,
+        "genus_oracle": true
+      }
+    },
+    {
+      "s": 13,
+      "q": "2*t**13/585 - 32*t**11/3465 + 2*t**9/315 + 4*t**7/21 - 16*t**5/15 + 4*t**3/3",
+      "H": "t**9/90 - t**7/70 + t**3/3 - t",
+      "complement": "-(u - 2)**2*(u + 2)**2*(77*u**8 - 816*u**6 - 1032*u**4 + 34576*u**2 - 41232)/1441440",
+      "opposite": "2*y**5/585 - 32*y**4/3465 + 2*y**3/315 + 4*y**2/21 - 16*y/15 + 4/3",
+      "nodes": 13,
+      "genus_residual": 13,
+      "checks": {
+        "degree": true,
+        "derivative_identity": true,
+        "outer_A4": true,
+        "middle_A2": true,
+        "distinct_cusp_images": true,
+        "complement_squarefree": true,
+        "complement_away_diagonal_and_opposite": true,
+        "opposite_squarefree": true,
+        "opposite_away_cusps": true,
+        "no_triple": true,
+        "genus_oracle": true
+      }
+    },
+    {
+      "s": 15,
+      "q": "2*t**15/825 - 8*t**13/1287 + 2*t**11/495 + 4*t**7/21 - 16*t**5/15 + 4*t**3/3",
+      "H": "t**11/110 - t**9/90 + t**3/3 - t",
+      "complement": "-(u - 2)**2*(u + 2)**2*(273*u**10 + 1330*u**8 - 17640*u**6 - 10640*u**4 + 344880*u**2 - 412064)/14414400",
+      "opposite": "2*y**6/825 - 8*y**5/1287 + 2*y**4/495 + 4*y**2/21 - 16*y/15 + 4/3",
+      "nodes": 16,
+      "genus_residual": 16,
+      "checks": {
+        "degree": true,
+        "derivative_identity": true,
+        "outer_A4": true,
+        "middle_A2": true,
+        "distinct_cusp_images": true,
+        "complement_squarefree": true,
+        "complement_away_diagonal_and_opposite": true,
+        "opposite_squarefree": true,
+        "opposite_away_cusps": true,
+        "no_triple": true,
+        "genus_oracle": true
+      }
+    },
+    {
+      "s": 17,
+      "q": "2*t**17/1105 - 16*t**15/3575 + 2*t**13/715 + 4*t**7/21 - 16*t**5/15 + 4*t**3/3",
+      "H": "t**13/130 - t**11/110 + t**3/3 - t",
+      "complement": "(u - 2)**2*(u + 2)**2*(1155*u**12 - 22008*u**10 + 13020*u**8 + 349440*u**6 + 122640*u**4 - 3903040*u**2 + 4668864)/163363200",
+      "opposite": "2*y**7/1105 - 16*y**6/3575 + 2*y**5/715 + 4*y**2/21 - 16*y/15 + 4/3",
+      "nodes": 19,
+      "genus_residual": 19,
+      "checks": {
+        "degree": true,
+        "derivative_identity": true,
+        "outer_A4": true,
+        "middle_A2": true,
+        "distinct_cusp_images": true,
+        "complement_squarefree": true,
+        "complement_away_diagonal_and_opposite": true,
+        "opposite_squarefree": true,
+        "opposite_away_cusps": true,
+        "no_triple": true,
+        "genus_oracle": true
+      }
+    }
+  ],
+  "mutated_outer_cusp_rejected": true
+}

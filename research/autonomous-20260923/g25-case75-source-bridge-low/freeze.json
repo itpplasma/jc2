@@ -1,0 +1,11 @@
+{
+  "base_commit": "b454c04101e9c9720838376d6b28ececc89c9d8f",
+  "patch_sha256": "3a5d597fd5af4128b206c10d23841913e111faa82ca806dd3aa4af34ac5e0d7b",
+  "proof_sha256": "5dac4d3d0c8fe47494dfcdc31740beb660dd26569c2826e850568aaae97537fc",
+  "sources": {
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1406.0886v3.pdf": "503bfa2366c4459849360b826239dcda2c1275a33449f62a18b979f7d0cd9335"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review pending"
+}

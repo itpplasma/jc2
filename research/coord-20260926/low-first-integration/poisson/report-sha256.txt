@@ -1,0 +1,15 @@
+c487cab18235823489b6efd5b5b78fe1be139e38f6d9a67158d9d57e33e590d6  research/jobs/POISSON/noninvertibility-design/algebraic-points/low-first-20260926/result.md
+e5f38119fb463208b29d411cd31e3231dc9b785e43fe2f5c883739b80af21fa9  research/jobs/POISSON/noninvertibility-design/certificate-compatibility/low-first-20260926/result.md
+646236ebba8f40e3de6ba82cb768408560b872b4237cbe409a854d591b00c211  research/jobs/POISSON/noninvertibility-design/collision-design/low-first-20260926/result.md
+954ed912e6d24fddd9781cb0ac585bac77418243c732dd0b38142d1dbda415e4  research/jobs/POISSON/noninvertibility-design/field-degree-design/low-first-20260926/result.md
+d2c9891867c443988a486c755e9f46d27e4ae484086113d87f634640bf66b10a  research/jobs/POISSON/noninvertibility-design/inverse-obstruction/low-first-20260926/result.md
+78613ca599e03488d114dfca1cac388c34583f34d86949196842f49a3ac75ac6  research/jobs/POISSON/noninvertibility-design/negative-controls/low-first-20260926/result.md
+b85e29595c4913682248455b608e8471742fa47435ed3d5c39a79c2065a2fd68  research/jobs/POISSON/noninvertibility-design/nonproperness-design/low-first-20260926/result.md
+8467e05c1375e4b8a5dd1480e22616ca4120f54df759c21fc9cac491e2ae1c3a  research/jobs/POISSON/polynomial-decoder/affine-denominators/low-first-20260926/result.md
+64aeb4837a787d9459f6b4d3a8ef2ad49298fd1b3858ba7a409636ed1f813011  research/jobs/POISSON/polynomial-decoder/all-chart-membership/low-first-20260926/result.md
+f93289107b163d067b3cd8eb81ddbb1cde12f9f6e8fbc7bd5643576f3f3470e8  research/jobs/POISSON/polynomial-decoder/decoder-controls/low-first-20260926/result.md
+de59d0555b139e49cc53a4b3990d1f8ba449bd8c6fe442a9a1caa128627ec5b4  research/jobs/POISSON/polynomial-decoder/exceptional-decoder/low-first-20260926/result.md
+03867f656e8f8e1d461988a5f650a4a94fc835bf229b5153e430fa7d78739a23  research/jobs/POISSON/polynomial-decoder/jacobian-transfer/low-first-20260926/result.md
+a82af0882a21412bd2ebbc7c88c1a6df93abaabcee1b6b36fc66df8c16f63789  research/jobs/POISSON/polynomial-decoder/ring-injection/low-first-20260926/result.md
+19f9b7ea4b49b62239d71a34d51dbfb59c2c3781be27846609511fa40073cac1  research/jobs/POISSON/polynomial-decoder/source-domain/low-first-20260926/result.md
+abf7b4f41590664d5ac29b0570b9673347e839ba3a05a77892865e9317320219  research/jobs/POISSON/witness-scope-audit/poisson-gate/low-first-20260926/result.md

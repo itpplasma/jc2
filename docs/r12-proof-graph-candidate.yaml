@@ -1,0 +1,493 @@
+schema: jc2-r12-controller-candidate-v1
+date: '2026-09-16'
+branch: worker/r12-ctl-synthesis-20260916
+paper_base: 4e547206fa4cb54efb3dbe521851959da1bd8575
+formal_read_pin: 9041c0f1a3bb5aaa60e16571205904d546fce368
+scope: SHA-pinned per-lane reads during one controller run, not an atomic live snapshot
+main_write_authorized: false
+promotion_policy: No new Gate-F promotions. Inherited review statuses are not revoked. Presence is not
+  theorem truth.
+canonical_frontier:
+- H9_FULL_SOURCE
+- H10_ALL_STRATA
+formal_construction_debt:
+- LEAN_CORE_PROVIDER
+- LEAN_COVERAGE
+independence_claim: Dependency frontier only; no assertion of logical independence or equivalence of H9/H10.
+nodes:
+  FRONTEND:
+    classification: CONDITIONAL
+    truth: Inherited reviewed/quoted front-end pieces at exact scopes; actual full marked coverage not
+      constructed here.
+    presence: &id001
+      repo: itpplasma/jc2
+      ref: 4e547206fa4cb54efb3dbe521851959da1bd8575
+      path: docs/proof-graph.yaml
+    review: Inherited status only; not a new full upstream audit.
+    gate_f_promotion_granted: false
+    depends_on: []
+  H6_U1:
+    classification: CONDITIONAL
+    truth: Inherited source algebra and normal forms; completeness and source adapters retain exact hypotheses.
+    presence: *id001
+    review: Inherited reviewed infrastructure; no new promotion.
+    gate_f_promotion_granted: false
+    depends_on:
+    - FRONTEND
+  RADIAL_BOUNDARY:
+    classification: CONDITIONAL
+    truth: Repaired radial routing reported independently reviewed, freeze pending.
+    presence: *id001
+    review: Preserve reported PASS/freeze distinction; no formal producer supplied.
+    gate_f_promotion_granted: false
+    depends_on:
+    - H6_U1
+  KELLER_LIE_FRAME:
+    classification: CONDITIONAL
+    truth: Structural derivation identities, not an exclusion theorem.
+    presence: *id001
+    review: Author proofs on main; formal low-risk lane separate.
+    gate_f_promotion_granted: false
+    depends_on: []
+  KEY_SYSTEM:
+    classification: CONDITIONAL
+    truth: Finite key and leading-form structure do not yet provide dynamic termination.
+    presence: *id001
+    review: Inherited AUTHOR-PROOF/review-gated status.
+    gate_f_promotion_granted: false
+    depends_on:
+    - KELLER_LIE_FRAME
+  SOURCECLASS:
+    classification: CONDITIONAL
+    truth: Literal source reconstruction and nonreduced calibration; no universal marked survival.
+    presence: *id001
+    review: Inherited canonical reconstruction retains review debt.
+    gate_f_promotion_granted: false
+    depends_on:
+    - H6_U1
+  R12_10_ROW_SPLIT:
+    classification: REVIEWED-CANDIDATE
+    truth: Split exact row sequence over any Q-algebra with the displayed Bezout identity and unit-leading
+      multipliers; angular defects unrestricted.
+    presence: &id002
+      repo: itpplasma/jc2
+      ref: fa11a81b95530f01250a1d89bd75148a7f40bcc4
+      path: research/general-pq-carry-20260911/r12/10-sourceclass-saturation/
+    review: Controller reconstructed kernel, division and explicit section in C11. Actual contact realization
+      remains separately scoped.
+    gate_f_promotion_granted: false
+    depends_on:
+    - SOURCECLASS
+  R12_10_TRIANGULAR_COORDINATES:
+    classification: CONDITIONAL
+    truth: Triangular all-ring source coordinate change given the exact canonical lower-row recurrence;
+      arbitrary caps need not be stable.
+    presence: *id002
+    review: Algebraic recursion checked as an implication; upstream recurrence/decoder not independently
+      frozen.
+    gate_f_promotion_granted: false
+    depends_on:
+    - R12_10_ROW_SPLIT
+  R12_10_MARKED_TRANSPORT:
+    classification: CONDITIONAL
+    truth: Equality of literal row ideals and transport of unchanged marks conditional on faithful decoder
+      and complete stopping bounds; no unit certificate created.
+    presence: *id002
+    review: Universal quotient proof preserves nilpotents; actual-source application remains review-gated.
+    gate_f_promotion_granted: false
+    depends_on:
+    - R12_10_TRIANGULAR_COORDINATES
+  R12_10_SCALAR_TAIL_IDEAL:
+    classification: REVIEWED-CANDIDATE
+    truth: Displayed scalar-defect family has exact source and tail ideal (lambda^e) with e=min(floor(NF/2)+1,floor(NG/2)+1).
+    presence: *id002
+    review: Source checked by independent rational differentiation; two ideal containments follow from
+      all-order binomial coefficients. Not full marked incidence.
+    gate_f_promotion_granted: false
+    depends_on: []
+  R12_10_UNIT_DESCENT_MARK:
+    classification: REVIEWED-CANDIDATE
+    truth: Finite Laurent expression on a unit-leading centre chart L>R with strict lower angular growth
+      has forbidden unit coefficient h0*(-aL)^A.
+    presence: *id002
+    review: Controller reconstructed top-degree proof and equality-boundary falsifier C11. No claim all
+      actual candidates satisfy strict growth.
+    gate_f_promotion_granted: false
+    depends_on: []
+  PLACE_CORRECTION_REWRITE:
+    classification: REVIEWED-CANDIDATE
+    truth: For fixed E,W on one curve, EC_s=ord_s(t^W/F_delta^E); sum is signed, not effective.
+    presence: &id003
+      repo: itpplasma/jc2
+      ref: cb59b23c13217fa6f25a24177bcd2cad4dd5847b
+      path: research/general-pq-carry-20260911/r12/11-place-fibre-cancellation/01-global-correction-and-effective-different.md
+    review: Direct symbolic reconstruction and exact full-source control C01.
+    gate_f_promotion_granted: false
+    depends_on: []
+  ORIGINAL_CHART_CORRECTION_DESCENT:
+    classification: REVIEWED-CANDIDATE
+    truth: F_delta=t^R P_x and t^H=y^-1 imply Theta^H=pi^*(y^(ER-W)/P_x^(EH)).
+    presence: *id003
+    review: Exact identity; connected-component degree h not silently H. Geometric specialization not
+      nonreduced descent.
+    gate_f_promotion_granted: false
+    depends_on:
+    - PLACE_CORRECTION_REWRITE
+  FINITE_DIFFERENT_BUDGET:
+    classification: CONDITIONAL
+    truth: At finite Q, corrected excess r_s=e_s(pi)*(e_x(Q)-1); under smooth-curve foundations Bcorr=2g-2+d+r_infinity>=d-1.
+    presence: *id003
+    review: Local-parameter calculation reconstructed; global different/Riemann-Hurwitz foundations remain
+      explicit. No upper bound proved.
+    gate_f_promotion_granted: false
+    depends_on:
+    - ORIGINAL_CHART_CORRECTION_DESCENT
+  MARKED_CORRECTION_UPPER_BOUND:
+    classification: OPEN
+    truth: Complete actual source marks force Bcorr<1 or another adequate original finite-different upper
+      bound.
+    presence:
+      state: no producer in inspected returns
+    review: R12-01 producer, R12-11 comparison, R12-08 global constraints.
+    gate_f_promotion_granted: false
+    depends_on:
+    - FINITE_DIFFERENT_BUDGET
+  HOMOGENIZED_SOURCE_INTERFACE:
+    classification: REVIEWED-CANDIDATE
+    truth: For S=R[g,h]/(Tg-bh), affine scheme emptiness is equivalent to h nilpotent. Absence of an R-valued
+      solution is weaker.
+    presence:
+      repo: itpplasma/jc2
+      ref: 158ff88c371694f8a073ad2d956f618814d54a4e
+      path: research/general-pq-carry-20260911/r12/03-h10-allstrata-separator/00-check-predictions.md
+    review: Controller localization proof and all-q telescoping certificate C10; not an actual H10 certificate.
+    gate_f_promotion_granted: false
+    depends_on: []
+  H10_EULER_RECURRENCE:
+    classification: DUPLICATE
+    truth: Differentiating the Euler/residue form recovers existing recurrence, not a new source equation.
+    presence: *id001
+    review: Inherited explicit negative scope.
+    gate_f_promotion_granted: false
+    depends_on:
+    - KELLER_LIE_FRAME
+  CAPPED_RESPONSE_MINOR:
+    classification: CONDITIONAL
+    truth: R12-15 predicts determinant product(k-theta) on degree<d response coordinates; only d=2 discriminator
+      independently checked here.
+    presence:
+      ref: 5afdd815ed353f902cc516b345f649f46acd67e5
+      path: research/general-pq-carry-20260911/r12/15-universal-certificate-discovery/00-working-packet.md
+    review: All-degree proof not returned at inspected pin; not the full raw marked T.
+    gate_f_promotion_granted: false
+    depends_on: []
+  FULL_MARKED_CAP_COMPARISON:
+    classification: OPEN
+    truth: Transport the capped response/full raw map and every nonlinear/affine mark without changing
+      the fibre.
+    presence:
+      state: not supplied at exact full-system scope
+    review: Owners 10 transport / 15 block / 03 actual certificate.
+    gate_f_promotion_granted: false
+    depends_on:
+    - R12_10_MARKED_TRANSPORT
+    - CAPPED_RESPONSE_MINOR
+  H9_FULL_SOURCE:
+    classification: OPEN
+    truth: Every actual complete positive-contact incidence ideal is kappa-saturated unit, including all
+      source and endpoint strata.
+    presence: *id001
+    review: No universal producer returned. Relative to exact reviewed routing and source coverage.
+    gate_f_promotion_granted: false
+    depends_on:
+    - H6_U1
+    - RADIAL_BOUNDARY
+  H10_ALL_STRATA:
+    classification: OPEN
+    truth: Complete literal raw marked source nonmembership or faithfully sufficient incidence certificate
+      on every actual post-H9 fibre.
+    presence: *id001
+    review: Same nonlinear G variables, affine source, caps, nilpotents and rank drops retained.
+    gate_f_promotion_granted: false
+    depends_on:
+    - H9_FULL_SOURCE
+    - H6_U1
+  STABLE_LATTICE_BRIDGE:
+    classification: OPEN
+    truth: Actual marked-system stable lattice/sublinear-growth/different producer implying the exact
+      H9/H10 interfaces.
+    presence: *id001
+    review: Local model or finite normalization alone does not construct it.
+    gate_f_promotion_granted: false
+    depends_on:
+    - SOURCECLASS
+    - FINITE_DIFFERENT_BUDGET
+  FORMAL_TO_RATIONAL_EIGENFUNCTION:
+    classification: OPEN
+    truth: Produce nonzero Y in original C(x,y) with the shared translated V0 eigenvalue -H/D and leading
+      term t^-H.
+    presence: *id001
+    review: R12-04 working packet only; algebraization and deck descent insufficient.
+    gate_f_promotion_granted: false
+    depends_on:
+    - H6_U1
+  SOL_NO_GLOBAL_EIGENFUNCTION:
+    classification: CONDITIONAL
+    truth: Nonexistence of that exact source-rational normalized eigenfunction after an admissible generic
+      translation.
+    presence:
+      ref: 4e547206fa4cb54efb3dbe521851959da1bd8575
+      path: research/general-pq-carry-20260911/r11/gordian-knot-sol/08-generic-translation-closed-invariant-and-no-global-terminal-eigenfunction.md
+    review: AUTHOR-PROOF dependent on quoted/frozen inputs; R12-05 final review not returned.
+    gate_f_promotion_granted: false
+    depends_on: []
+  POLYNOMIAL_CURVE_LINE_CONTROL:
+    classification: REVIEWED-CANDIDATE
+    truth: Every affine line meets a polynomially parametrized image not contained in a line.
+    presence: &id004
+      repo: itpplasma/jc2
+      ref: this controller checkpoint
+      path: docs/r12-conflict-ledger.md
+    review: Root-free pullback polynomial must be constant; controller reconstructed C12. Keller application
+      retains external hypotheses.
+    gate_f_promotion_granted: false
+    depends_on: []
+  NONPROPERNESS_LINE:
+    classification: OPEN
+    truth: Required Keller-specific avoiding-line existence is not proved; retained-sheet pivot is a different
+      producer.
+    presence: *id001
+    review: No generic rational-curve inference; no contradiction to JC2 claimed.
+    gate_f_promotion_granted: false
+    depends_on:
+    - POLYNOMIAL_CURVE_LINE_CONTROL
+  RETAINED_PROPER_SHEET:
+    classification: OPEN
+    truth: Produce one actual inverse-line component proper across every target puncture, with reviewed
+      degree-one consumer.
+    presence:
+      ref: 65a15654a6d85b42b1a91f37d4d8fcbe93e9f4a1
+      path: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/00-working-packet.md
+    review: Working pivot only; fixed monodromy does not prove finite source limits.
+    gate_f_promotion_granted: false
+    depends_on: []
+  FABLE_LINE_IMPLIES_MU1:
+    classification: CONDITIONAL
+    truth: Exact Fable avoiding-line implication into degree one under all its assumptions.
+    presence: *id001
+    review: AUTHOR-PROOF; independent R12-16 review not returned. Not an existence theorem.
+    gate_f_promotion_granted: false
+    depends_on: []
+  KEY_DESCENT:
+    classification: OPEN
+    truth: Dynamic well-founded strict decrease for actual complete marked source transformations.
+    presence: *id001
+    review: Fixed Euler iteration and necessary angular escape are not descent.
+    gate_f_promotion_granted: false
+    depends_on:
+    - KEY_SYSTEM
+    - R12_10_UNIT_DESCENT_MARK
+  RAMIFICATION_BOUND:
+    classification: OPEN
+    truth: Correctly normalized coupled global ramification bound sufficient for the descent/degree consumer.
+    presence: *id001
+    review: Retain source cover factor and connected-component degree; no universal upper bound returned.
+    gate_f_promotion_granted: false
+    depends_on: []
+  EULER_PENCIL:
+    classification: OPEN
+    truth: Full actual pencil infinity corrections supply an explicit degree-one or retained-sheet criterion.
+    presence: *id001
+    review: No returned R12-09 proof at inspected base ref.
+    gate_f_promotion_granted: false
+    depends_on: []
+  B16_M0_ZERO:
+    classification: OPEN
+    truth: Uniform emptiness on exact fixed-source m0=0 sector for all d>=5 and paired leading roots.
+    presence:
+      ref: ac179c3e5d851e0766a728883b8e7739b7ed3880
+      path: research/general-pq-carry-20260911/r12/13-b16-m0-zero/00-working-packet.md
+    review: Norm/square identities not exclusion.
+    gate_f_promotion_granted: false
+    depends_on: []
+  B16_M0_NONZERO:
+    classification: OPEN
+    truth: Uniform emptiness on exact fixed-source algebra localized at m0, with mixed boundaries retained.
+    presence:
+      ref: 9ab7a5692581f1c62504a92c08547083b4581509
+      path: research/general-pq-carry-20260911/r12/14-b16-m0-nonzero/00-working-packet.md
+    review: Complete c=-3b forcing indispensable.
+    gate_f_promotion_granted: false
+    depends_on: []
+  B16_COMBINATION:
+    classification: CONDITIONAL
+    truth: Combining sector exclusions closes B16 at their common exact scope, not unrestricted JC2 without
+      coverage.
+    presence: *id001
+    review: Leading-root signs agree; field partition differs from arbitrary-ring localization/nilpotent
+      gluing.
+    gate_f_promotion_granted: false
+    depends_on:
+    - B16_M0_ZERO
+    - B16_M0_NONZERO
+  SIGNED_CORRECTION_CONTROL:
+    classification: NEGATIVE CONTROL
+    truth: Exact Astra source has positive and negative C_s and nonzero effective finite different.
+    presence: *id004
+    review: Exact scope and independent argument in C01-C02
+    gate_f_promotion_granted: false
+    depends_on: []
+  LITERAL_SOURCE_CONTROL:
+    classification: NEGATIVE CONTROL
+    truth: T=[lambda^2], b=lambda has nonzero literal class invisible to scalar dual and all field-valued
+      fibres.
+    presence: *id004
+    review: Exact scope and independent argument in C03/C10
+    gate_f_promotion_granted: false
+    depends_on: []
+  RATIONAL_COMPLETION_CONTROL:
+    classification: NEGATIVE CONTROL
+    truth: Later defect rows kill fixed-line obstruction but yield rational/non-descended tails before
+      full marks.
+    presence: *id004
+    review: Exact scope and independent argument in C04/C11
+    gate_f_promotion_granted: false
+    depends_on: []
+  CAP_MISMATCH_CONTROL:
+    classification: NEGATIVE CONTROL
+    truth: d=2 capped response vanishes at resonance, while uncapped source section uses degree two outside
+      cap.
+    presence: *id004
+    review: Exact scope and independent argument in C05
+    gate_f_promotion_granted: false
+    depends_on: []
+  KOSZUL_PRIMITIVE_CONTROL:
+    classification: NEGATIVE CONTROL
+    truth: Tensoring an ordinary source nullhomotopy does not make its class nonzero.
+    presence: *id004
+    review: Exact scope and independent argument in C06
+    gate_f_promotion_granted: false
+    depends_on: []
+  ANGULAR_EQUALITY_CONTROL:
+    classification: NEGATIVE CONTROL
+    truth: F=tz+z^2 with z=(x-t^2)/t descends; equality row cancels forbidden top coefficient.
+    presence: *id004
+    review: Exact scope and independent argument in C11
+    gate_f_promotion_granted: false
+    depends_on: []
+  FORBIDDEN_PROMOTIONS:
+    classification: INVALID
+    truth: Signed-sum-to-effectivity, uncapped-to-capped surjectivity, base nonmembership-to-scheme emptiness,
+      formal-to-rational, and primitive-to-nonzero-class implications are not valid in stated generality.
+    presence: *id004
+    review: Controls defeat these inferences, not the restricted Keller target.
+    gate_f_promotion_granted: false
+    depends_on: []
+  SATURATION_ALGEBRA:
+    classification: CONDITIONAL
+    truth: For any ideal I, I:kappa^infinity=R iff some kappa^N belongs to I. This does not construct
+      the actual certificate.
+    presence: *id004
+    review: Elementary localization argument reconstructed; N may depend on stratum.
+    gate_f_promotion_granted: false
+    depends_on: []
+  INVERSE_ASSEMBLY:
+    classification: CONDITIONAL
+    truth: Exact complete reduction and H9/H10 exclude nonautomorphisms; degree-one Keller consumer yields
+      all four polynomial identities.
+    presence: *id001
+    review: No universal missing premise discharged in this checkpoint.
+    gate_f_promotion_granted: false
+    depends_on:
+    - FRONTEND
+    - H9_FULL_SOURCE
+    - H10_ALL_STRATA
+  JC2_UNRESTRICTED:
+    classification: OPEN
+    truth: For every polynomial Keller pair, polynomial g1,g2 satisfy all four inverse identities without
+      restrictions.
+    presence: *id001
+    review: Canonical terminal consumer remains conditional.
+    gate_f_promotion_granted: false
+    depends_on:
+    - INVERSE_ASSEMBLY
+  LEAN_CORE_PROVIDER:
+    classification: OPEN
+    truth: Construct U1InitialFormNonzeroCoreProvider from the actual reviewed marked source carrier.
+    presence: &id005
+      repo: itpplasma/jc2-formal
+      ref: 9041c0f1a3bb5aaa60e16571205904d546fce368
+      path: JC2Formal/Atlas/FullJC2FaithfulAssembly.lean
+    review: Endpoint accepts provider; wrapper does not construct it.
+    gate_f_promotion_granted: false
+    depends_on: []
+  LEAN_COVERAGE:
+    classification: OPEN
+    truth: Construct CoversAllCounterexamples from an arbitrary Keller counterexample and reviewed front-end/source
+      theorems.
+    presence: *id005
+    review: No complete marked solution may be assumed as the coverage constructor.
+    gate_f_promotion_granted: false
+    depends_on: []
+  LEAN_FULL_JC2:
+    classification: OPEN
+    truth: Kernel-checked JC2Challenge.Unrestricted with no unresolved project premise and all four identities.
+    presence: *id005
+    review: No new compilation, kernel audit or Gate-F promotion performed.
+    gate_f_promotion_granted: false
+    depends_on:
+    - JC2_UNRESTRICTED
+    - LEAN_CORE_PROVIDER
+    - LEAN_COVERAGE
+candidate_compositions:
+- id: source_place_lattice
+  requires:
+  - SOURCECLASS
+  - FINITE_DIFFERENT_BUDGET
+  - MARKED_CORRECTION_UPPER_BOUND
+  target: STABLE_LATTICE_BRIDGE
+  enabled: false
+  blocker: Actual upper/growth producer and literal-family comparison absent.
+- id: dual_nilpotent_h10
+  requires:
+  - HOMOGENIZED_SOURCE_INTERFACE
+  - FULL_MARKED_CAP_COMPARISON
+  target: H10_ALL_STRATA
+  enabled: false
+  blocker: Actual complete-source certificate absent; comparison alone does not prove nilpotence.
+- id: globalization_sol
+  requires:
+  - FORMAL_TO_RATIONAL_EIGENFUNCTION
+  - SOL_NO_GLOBAL_EIGENFUNCTION
+  - FRONTEND
+  target: JC2_UNRESTRICTED
+  enabled: false
+  blocker: Shared translation/leading interface, independent Sol review and global coverage needed.
+- id: line_fable
+  requires:
+  - NONPROPERNESS_LINE
+  - FABLE_LINE_IMPLIES_MU1
+  target: JC2_UNRESTRICTED
+  enabled: false
+  blocker: Avoidance not produced; retained-sheet replacement needs its own consumer.
+- id: key_ramification
+  requires:
+  - KEY_DESCENT
+  - RAMIFICATION_BOUND
+  - FRONTEND
+  target: JC2_UNRESTRICTED
+  enabled: false
+  blocker: Dynamic strict decrease and normalized upper bound absent.
+- id: cas_to_full_separator
+  requires:
+  - CAPPED_RESPONSE_MINOR
+  - FULL_MARKED_CAP_COMPARISON
+  target: H10_ALL_STRATA
+  enabled: false
+  blocker: All-degree response identity plus comparison still needs a nonzero full source pairing.
+validation:
+  command: python3 scripts/check_r12_synthesis.py --graph docs/r12-proof-graph-candidate.yaml
+  record: docs/r12-synthesis-checks.json
+  scope: 43 exact control assertions and 6 graph-integrity checks, not universal theorem verification
+  repository_gate: NOT RUN
+  lean_kernel_audit: NOT RUN

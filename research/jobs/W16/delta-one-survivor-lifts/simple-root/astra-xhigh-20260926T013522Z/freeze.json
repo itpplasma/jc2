@@ -1,0 +1,44 @@
+{
+  "status": "AUTHOR-LEVEL; fresh independent Astra xhigh review required",
+  "consumer": "W16_INTEGRALITY",
+  "job": "W16/delta-one-survivor-lifts/simple-root",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "proof_inputs_sha256": {
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md": "9d936589de1e9d8670f733ef067b683f20c34c513128d085192c036700d9bb47"
+  },
+  "context_inputs_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/result.md": "97894891adcf2c50e76c9de082b4950e731bbf2cdd468c5c33acb7ec4f249474",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/review-independent-luna-max-20260925/review.md": "637932c78694f3004bcbdab8080189dcf5b460863d47ad6f14e1a10172e98cbc",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e4-root-coupling-20260925/result.md": "83899ff800785359f863cd01e7874a39c9df91ce18a2e7dc4dc0cb1779f414bf",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e4-root-coupling-20260925/review-independent-luna-low-20260925/review.md": "f7871ef05e70ccead5cc01a5d7953f5c9c8b98bae8bd37078c99aa77c982a704"
+  },
+  "control_inputs_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md": "f473360e0622d8d38c63bd408531f1a704645973911d055fcf77ae50f1c9e189",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/verify_prefix.py": "fc6b3f687a50a491ba0276817d535c3f4838304ecd05e0a3f9abb16f120e784f"
+  },
+  "outputs_sha256": {
+    "result.md": "9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977",
+    "verify.py": "0945de2ede93cccdecf369508761df48df8a8bf33a19b3906f908abb0ab68aff",
+    "oracle.txt": "87d573c417fd926973ec8a884ca06fcc4106b9037b44fab89545829667f54941"
+  },
+  "worktree_patch": "candidate.patch",
+  "worktree_patch_sha256": "7685fb11f028b54131eaec6fbc40fecc423b54843b0b8c03972f262b157b13ac",
+  "patch_scope": "Additions of result.md, verify.py, oracle.txt only; no shared mutations.",
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/verify.py",
+    "exit_code": 0,
+    "sympy_version": "1.14.0",
+    "arithmetic": "QQ and rational function fields; no modular or numeric evidence"
+  },
+  "nonclaims": [
+    "Independent review",
+    "Source/chart admission",
+    "Universal W16 closure",
+    "Profiles without a simple ODE root"
+  ]
+}

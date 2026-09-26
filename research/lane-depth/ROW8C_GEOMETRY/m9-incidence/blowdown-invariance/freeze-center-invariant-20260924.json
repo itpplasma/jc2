@@ -1,0 +1,66 @@
+{
+  "status": "AUTHOR-PROOF; independent review pending",
+  "base_commit": "06d08b08e42b43ca7d16b8492f40c9781ff07461",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result-center-invariant-20260924.md",
+    "sha256": "b09cc4eca57904124a2143eb230e8fb8c308d807caf3a89f3ac16c2c4bf4baf4"
+  },
+  "inputs": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "3a032bff813fb61dd911141e90031d6dd6a04bb07f77c3a439461061dce55a8d"
+    },
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "1339d69e143fa39d743854f7fc77633105752fb8977fea6e03561343cac31cf1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md",
+      "sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md",
+      "sha256": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/after-separation-synthesis-20260924.md",
+      "sha256": "8145d680e8384c42754827ea834f0c0607f49421cc8cfdc95f6ca80a72ee2f4b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md",
+      "sha256": "f1da15eb2192e1c303d17c927b5a0a3b23c7c970813c8acac09ab72b6bca38d5"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-tree/after-separation-20260924.md",
+      "sha256": "338286e64dd43a756a982e329bef95a126585f691bf551282f37d6a3d3c6c57e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/after-separation-20260924.md",
+      "sha256": "438d532abe4baa4f05734ea79b468286fc4fa9206ee241f032e8d31713ff3918"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/after-separation-20260924.md",
+      "sha256": "3bcbe022c47b0ba092c74f311a84fa0e8ceca8df3ae0c4146c1cb69b3ddf615f"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/result.md",
+      "sha256": "f5bd15e9db2c03416515c34f598f983bb56717352c109a2ffdbff1d36c676e00"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/trace-rank/review-luna-low/review.md",
+      "sha256": "268bd91c0f02d0540e3cb1913cb3c97af18f3501e247750b31796adccd10321c"
+    }
+  ]
+}

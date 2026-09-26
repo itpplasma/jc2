@@ -1,0 +1,8 @@
+{
+  "base": "a0d4852ddcf61ae5a54efc71c3ff89e1dc7ffc7a",
+  "status": "STRATEGY-ONLY; no proof or review promotion",
+  "strategy_sha256": "36bf383acc1c974a4ef9e42a314614010b523cf1f5aa37c6a74e689b1bc20f92",
+  "source_pins_sha256": "d57156a1f2f3a6781a098e5768f90c5fc2aa2bca2b557d53112939a08cdf9f7a",
+  "candidate_patch_sha256": "fe1aae57ed39234446e9bd58a97a15adc9e2613164af16a585b3dc938c73d10e",
+  "source_count": 24
+}

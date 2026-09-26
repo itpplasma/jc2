@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "identity_and_control_checks": 48,
+  "positive_critical_controls": 3,
+  "symbolic_degree_Z": 11,
+  "symbolic_degree_Q": 6,
+  "sympy_version": "1.14.0",
+  "script_sha256": "9d3bd06a7d9bbf0cc24fc8d63352b0049f339be11466512ba8b4203ad8e8d0f1",
+  "scope": "exact algebra and controls; uniform proof is in result.md"
+}

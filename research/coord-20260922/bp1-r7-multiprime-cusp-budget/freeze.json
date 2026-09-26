@@ -1,0 +1,19 @@
+{
+  "base_commit": "f0e267b64388be03f8f80da2a9e8ca9b8738d035",
+  "proof": "research/coord-20260922/bp1-r7-multiprime-cusp-budget/proof.md",
+  "proof_sha256": "149d3098064ee59029409c3fb9c41a726eeac9ba7d653a3c3fa5cd2997d12456",
+  "patch": "research/coord-20260922/bp1-r7-multiprime-cusp-budget/candidate.patch",
+  "patch_sha256": "522d5cf92281ff333ee64deb4c4bbc03917fe834168ef03dd184bec58c114c9d",
+  "patch_scope": "Exact proof.md addition only; metadata files are not proof inputs.",
+  "inputs": {
+    "research/coord-20260922/bm2-r7v-sole-active-r3-mu7/proof.md": "f88c717a65f4101197b65d4ce6e2604a128a26dc6ee9fa608adb3ed1d6db2939",
+    "research/coord-20260922/bm2-r7v-sole-active-r3-mu7/review-opus/review.md": "98e9301ae67195fdc134cab404f275681b969f62e0a9d285245008aca0675719",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+    "research/coord-20260922/genus-drop-attack/proof.md": "6f59a9ac5f01bfb142130fbb7e36b3631a40b13a0b5e07672c8397b9a9cf7b79",
+    "research/coord-20260922/genus-drop-attack/review-theoremA-sonnet/review.md": "f9f74db9a04fa10a0b497263d9d0d2831889ad983094cd1ed23a7b0e59153e35",
+    "research/coord-20260922/bp1-r7-1806-prime-homogeneity/result.md": "1bc12986d1c1193ac17e076aa9ea630b255fe152b90b455abd002fd261bede97",
+    "research/coord-20260922/bp1-r7-1806-prime-homogeneity/review-luna-max/review.md": "748552e4df47d0283dbc4477e4a0290affa938e249c935610eb133993cc337df",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  }
+}

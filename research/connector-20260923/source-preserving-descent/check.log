@@ -1,0 +1,17 @@
+{
+  "branch_factor_group_fixtures": 16,
+  "filling_orders": 874,
+  "mutations_rejected": [
+    "overlapping ramification supports",
+    "generation retained after independent rewhiskering",
+    "fold-cusp etale locus treated as Euler-one plane"
+  ],
+  "nonnegative_euler_stratifications": 22344,
+  "polynomial_controls": {
+    "C293_resultant": "8*(t + 1)**2*(3*t**6 - 6*t**5 + 8*t**4 + 20*t**3 - 12*t**2 - 4*t + 92)",
+    "fold_cusp_jacobian": "-w - 3*z**2"
+  },
+  "positive_euler_set_families": 3644,
+  "set_families": 108782
+}
+PASS exact controls; NOT an independent topology/source review.

@@ -1,0 +1,9 @@
+{
+  "base_commit": "c1feaf2b07555dfc8c2b5c1da993b1c67edcf508",
+  "result_sha256": "be664bcaac251124027e97a81969860dc8641b898544e24773c3355bd0225069",
+  "candidate_patch": "candidate.patch",
+  "patch_sha256": "7e63d122a899b4752323008ba4a21ae9b751760102cbbfcd53eee71f5f31ccd1",
+  "input_manifest": "Exact source hashes and revisions are embedded in result.md; parent freeze.json also records inspected sources.",
+  "review_status": "Author-level; no independent review or promotion claimed.",
+  "metadata_note": "Controller added this sidecar without changing the finished child proof."
+}

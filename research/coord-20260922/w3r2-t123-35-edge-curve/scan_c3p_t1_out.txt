@@ -1,0 +1,13 @@
+action 1 mu=6 |Fix(sigma)|=3 nOrbits(Gamma on Fix)=1 b1(H)=2 F1(torsion-free ab)=true F3(retained sheet exists)=true any_R_passes_C3P=false any_R_passes_C3P_and_T1=false
+action 2 mu=6 |Fix(sigma)|=2 nOrbits(Gamma on Fix)=1 b1(H)=3 F1(torsion-free ab)=true F3(retained sheet exists)=true any_R_passes_C3P=false any_R_passes_C3P_and_T1=false
+action 3 mu=5 |Fix(sigma)|=1 nOrbits(Gamma on Fix)=1 b1(H)=2 F1(torsion-free ab)=false F3(retained sheet exists)=true any_R_passes_C3P=false any_R_passes_C3P_and_T1=false
+action 4 mu=6 |Fix(sigma)|=1 nOrbits(Gamma on Fix)=1 b1(H)=1 F1(torsion-free ab)=false F3(retained sheet exists)=true any_R_passes_C3P=true any_R_passes_C3P_and_T1=false
+action 5 mu=2 Fix(sigma)=EMPTY -> F3 fails (no retained sheet), C3P/T1 vacuous b1(H)=1 F1(torsion-free ab)=true
+action 6 mu=3 Fix(sigma)=EMPTY -> F3 fails (no retained sheet), C3P/T1 vacuous b1(H)=1 F1(torsion-free ab)=true
+action 7 mu=4 Fix(sigma)=EMPTY -> F3 fails (no retained sheet), C3P/T1 vacuous b1(H)=1 F1(torsion-free ab)=true
+action 8 mu=5 Fix(sigma)=EMPTY -> F3 fails (no retained sheet), C3P/T1 vacuous b1(H)=1 F1(torsion-free ab)=true
+action 9 mu=6 Fix(sigma)=EMPTY -> F3 fails (no retained sheet), C3P/T1 vacuous b1(H)=1 F1(torsion-free ab)=true
+action 10 mu=7 Fix(sigma)=EMPTY -> F3 fails (no retained sheet), C3P/T1 vacuous b1(H)=1 F1(torsion-free ab)=true
+action 11 mu=8 Fix(sigma)=EMPTY -> F3 fails (no retained sheet), C3P/T1 vacuous b1(H)=1 F1(torsion-free ab)=true
+action 12 mu=6 Fix(sigma)=EMPTY -> F3 fails (no retained sheet), C3P/T1 vacuous b1(H)=1 F1(torsion-free ab)=true
+action 13 mu=5 Fix(sigma)=EMPTY -> F3 fails (no retained sheet), C3P/T1 vacuous b1(H)=1 F1(torsion-free ab)=false

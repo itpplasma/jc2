@@ -1,0 +1,14 @@
+{
+  "task": "W16 simple-root resonant fibre line no-go and exact line control",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "scope": "Resonant q_chart=1 actual-source simple-root profile only; no full-array exclusion.",
+  "inputs_hash_file": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/input-hashes.txt",
+  "result": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/result.md",
+  "result_sha256": "73135a13b38a50f5bae600988a2b10b49471af5f4dba7ca65f53fcb2818a2108",
+  "verifier": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/verify_control.py",
+  "verifier_sha256": "a77aee7e37050ebf2d2d29f7750fccb2cc1dc2a65bc21521089cbb06f073c3bd",
+  "candidate_patch": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/candidate.patch",
+  "candidate_patch_sha256": "b22000d7c1baa003b01a7da097c9cef5e14fc606445e9272ed661e08964311b3",
+  "evidence": "AUTHOR-PROOF scoped no-go plus exact symbolic line control; independent review required before promotion.",
+  "graph_queue_plan_edits": false
+}

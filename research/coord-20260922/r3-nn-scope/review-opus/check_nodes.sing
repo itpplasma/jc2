@@ -1,0 +1,10 @@
+LIB "normal.lib"; LIB "sing.lib";
+ring r = (0,a),(u,v),dp; minpoly = a^2-2;
+poly R = u^3+2*a*u; poly G = v^2-R;
+poly f = G^3+2*a*G - u;
+print(factorize(f,2));
+ideal S = f, diff(f,u), diff(f,v);
+ideal SS = std(S);
+print(vdim(SS));          // total Tjurina number of affine singularities
+print(genus(f));
+quit;

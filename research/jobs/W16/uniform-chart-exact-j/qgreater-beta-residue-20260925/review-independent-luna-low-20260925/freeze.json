@@ -1,0 +1,65 @@
+{
+  "task": "W16/uniform-chart-exact-j/qgreater-beta-residue-20260925 independent review",
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "candidate": {
+    "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md",
+    "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/candidate.patch",
+    "sha256": "b39ecf98d09c914e09e23d8a1100d49d75749fd4a166e00944f393399c6057a9",
+    "scope": "Adds result.md only"
+  },
+  "source_freeze": {
+    "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/freeze.json",
+    "sha256": "fff9ddcc75e4bfe63160f8fa69eaf01d70c919a6af549fd263db68aa3825c67f"
+  },
+  "review": {
+    "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md",
+    "sha256": "9e69e8fd7951c1f501f497ef539cc6caa9715f0f8eb07bcd7a7f14682be0e6b1",
+    "verdict": "PASS WITH SCOPE"
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/result.md",
+      "sha256": "4b1d2150e8c25db92a7ba0aae66902ead2136a1439361820871818addcb2fbf3"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/review-independent-luna-low-20260925/review.md",
+      "sha256": "4e3d49355f43208f17811228674afcba20854929b5084cd9a0cb1e118489e7e2"
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-greater-one/result.md",
+      "sha256": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md",
+      "sha256": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/general-beta/result.md",
+      "sha256": "aab6f2fe4368d6875e3db3d879d115d4b5e1de3e18bdb8090ad6723404256d4f"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/general-beta/review-independent-luna/review.md",
+      "sha256": "1d7a81c4914c8ce17ab2d5c10e88585387305f60f3875f859cf6359b0ef15ac7"
+    },
+    {
+      "path": "literature/borisov-gabber-vasiu-2026-endomorphisms.pdf",
+      "sha256": "814c3f2572f660a47778663384077d6357e9947f1585c1e16372f6cdbe138425",
+      "source_location": "Theorem 11.2(1),(3.a),(3.c), printed pages 52-54; local PDF read"
+    }
+  ],
+  "review_scope": "Independent audit of support/gcd arithmetic, q=2 cells, universal profile witnesses, marked beta action, and exact cited input scope. No source realization/exclusion claim.",
+  "authoritative_state_changed": false,
+  "candidate_or_graph_edited": false,
+  "commit_or_push": false
+}

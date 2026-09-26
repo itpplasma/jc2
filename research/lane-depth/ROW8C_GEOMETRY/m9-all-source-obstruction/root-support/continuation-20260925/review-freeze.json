@@ -1,0 +1,67 @@
+{
+  "kind": "independent_partition_ledger_review",
+  "base_commit": "784e9df58475816e482952e86088ec9897f1a29b",
+  "base_tree": "40eb7f2b1edb8633ffe88c05e69b2f2067295d6a",
+  "current_main_observed_not_used": "8ea8158a8ed56833230d6611f9e0c802bda778fa",
+  "current_main_note": "Per controller, the only added theorem node is an unrelated M7 vertical-ledger template/queue pointer; this review uses the requested base and frozen inputs.",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md",
+    "sha256": "899fc321d7779126727c3c77a285642bcb4352ac3f94abe209b327d7d87a0cfe"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/candidate.patch",
+    "sha256": "cea23ac014c1e18f4c0b096bc8384cd7a5a081d3526cc5d461e8a5fc629d37f6",
+    "scope": "continuation.md only"
+  },
+  "candidate_freeze": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/freeze.json",
+    "sha256": "8f8123e3ae9078f59f6fdba8c22da534b4e5fec296d8c7215eefcc03e7ee9be1",
+    "input_count": 19,
+    "verified_hash_comparisons": 40,
+    "mismatches": 0
+  },
+  "evidence": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-20260925.md",
+      "sha256": "684bc9ff33abc35cbe5a39e4280dccfabb95581c018bdc8d1ca7cb498e8c4dde"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/review-luna-independent-20260925/review.md",
+      "sha256": "75dc767fdda7af6009c11afd44fd1319b28097bf907043c8cac619038cd35684"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md",
+      "sha256": "e3d9fc49ecea68669c06f6a3a19e000ebc0ef3c381cb3a050ffc94f7538489fe"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md",
+      "sha256": "3af536cde1598ba4b8653173d468bbba9df0046401925e1c089c04397ec6eccc"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md",
+      "sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md",
+      "sha256": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/result.md",
+      "sha256": "513c17804a49014db3c13403eda65105ec77e83c4cbcc9149926b7eccd432722"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/review-luna-max/review.md",
+      "sha256": "d0d384d68da432283a45876a86fadab7f25027f6056458237b98382ff924fa49"
+    }
+  ],
+  "verdict": "PASS WITH SCOPE",
+  "review_scope": "Necessary all-partitions ledger, cyclic degree-three curve controls, squarefree composition degree consequence, capacity and Bézout bounds; no actual source construction or partition exclusion."
+}

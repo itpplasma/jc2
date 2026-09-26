@@ -1,0 +1,20 @@
+{
+  "base": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "status": "AUTHOR_NARROWING_UNREVIEWED",
+  "input_sha256": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260926/idea-bank/POISSON.jsonl": "222d7fafb0fe4cc1ffd04688d01975a1d3a9d2b074cbe0b30c56f9e006a0c11d"
+  },
+  "input_tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output_sha256": {
+    "research/jobs/POISSON/cubic-residue-defects/critical-elimination/astra-ultra-wave-20260926/result.md": "ac8a80adb3616196f7f54e52b30305d540e39051116413249572f2b1d98ce02f",
+    "research/jobs/POISSON/cubic-residue-defects/critical-elimination/astra-ultra-wave-20260926/certificate.py": "12c062d3bef46a7f71cab39420baa1c80e9bd87a0d589ed06e4e2d03619ec5aa",
+    "research/jobs/POISSON/cubic-residue-defects/critical-elimination/astra-ultra-wave-20260926/certificate-output.json": "8ca60acdd0c4b1204dda3c39271a721e3585f85c7fc0deb617e705aa0d1c0e39"
+  },
+  "output_patch_sha256": "3a7d7928d04800aee510c64e47f0ac48900f9ab71aafe30f8db671badc34f77d",
+  "output_patch_recipe": "Concatenate git diff --no-index --binary -- /dev/null PATH stdout for sorted output_sha256 paths; SHA256 of bytes. Files are frozen uncommitted additions.",
+  "verification": "python3 research/jobs/POISSON/cubic-residue-defects/critical-elimination/astra-ultra-wave-20260926/certificate.py",
+  "verification_exit_code": 0
+}

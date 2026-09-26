@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "field": "Q(symbolic parameters)",
+  "localized_ring": "C[u,t,t^-1]; t inverted, no source/chart transport",
+  "next_weight_oracle": [
+    {
+      "M": 1,
+      "coefficient_t1": "2*H*b/a"
+    },
+    {
+      "M": 2,
+      "coefficient_t1": "4*H*b*u/a"
+    },
+    {
+      "M": 3,
+      "coefficient_t1": "6*H*b*u**2/a"
+    },
+    {
+      "M": 6,
+      "coefficient_t1": "12*H*b*u**5/a"
+    },
+    {
+      "M": 9,
+      "coefficient_t1": "18*H*b*u**8/a"
+    }
+  ],
+  "hostile_prefix_line_K": "-(2440*t**4 + 2920*t**3 - 2325*t**2 + 32*t + 31)/512",
+  "hostile_prefix_line_K_degree": 4,
+  "boundary_controls": [
+    "H=0 first integral",
+    "b=0 eigenfunction",
+    "constant line Wronskian with Jacobian normal 1-jet",
+    "nonconstant Jacobian changes Euler divergence"
+  ],
+  "universal_proof": "result.md; finite checks are not its proof"
+}

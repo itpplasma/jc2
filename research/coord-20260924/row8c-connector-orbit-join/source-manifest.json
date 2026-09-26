@@ -1,0 +1,66 @@
+{
+  "packet": "row8c-connector-orbit-join",
+  "date": "2026-09-24",
+  "sources": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/result.md",
+      "sha256": "f022bbda26ca9dd490e411b996eb7bfbbd7802bc6407543bce90f806d9e2d2b4",
+      "role": "reviewed arbitrary-subset orbit/cost inequality"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md",
+      "sha256": "95e4ad2f0282251b270b105941c5e261de04ca7463f352db7c306f4842896da7",
+      "role": "independent review of the subset consumer"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md",
+      "sha256": "884c550906c41d8bf4e43714bb81ef985469257588cf395498756dbe548e500f",
+      "role": "complete based P-fibre frame and split-prime cycle support"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/review-luna/review.md",
+      "sha256": "c075928f68240e2dd0b4f5a2437881b3fcea4f4db48885c0724e3c3075889fca",
+      "role": "independent review of the complete-frame result"
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/proof.md",
+      "sha256": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+      "role": "distinct split images force a third active component"
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md",
+      "sha256": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+      "role": "independent review of the split adapter"
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/result.md",
+      "sha256": "f976de35b473b77d77813db63590fecd8747df9ac8a6006ab4bea9adc6d63a6a",
+      "role": "reviewed path-versus-loop and fixed-core boundary"
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/review-luna/review.md",
+      "sha256": "55fe09faac827f03055f76e3d0f059d1ac21a4e715a9617dc2216f720bc36520",
+      "role": "independent review of the connector-frame boundary"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/proof.md",
+      "sha256": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+      "role": "same-normalizer budget and fixed-core consumer"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/review-luna/review.md",
+      "sha256": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+      "role": "independent review of the saturation theorem"
+    },
+    {
+      "path": "research/connector-20260924/odd-cycle-cusp-obstruction/odd-orbit-parity.md",
+      "sha256": "38ea50b4a369ef68769867c83921ea6144810b2505cea8ffd7f6b38909407bd3",
+      "role": "odd-orbit local cusp parity theorem"
+    },
+    {
+      "path": "research/connector-20260924/odd-cycle-cusp-obstruction/review-odd-orbit-luna-max/review.md",
+      "sha256": "5790fa969393355c72cc73389041d9ed8b056100eb6556e54720340304ff7c8f",
+      "role": "independent review of odd-orbit parity and source scope"
+    }
+  ]
+}

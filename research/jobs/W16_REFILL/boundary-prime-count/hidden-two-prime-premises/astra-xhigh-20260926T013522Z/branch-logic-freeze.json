@@ -1,0 +1,14 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "read_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "input_sha256": {
+    "docs/proof-graph.yaml": "36c8b8df21436eb2eeee6538f2458c8df252fd32c7fd67dbdb139f74893f66fa",
+    "docs/lane-queue.yaml": "ff06d08409c59bc03341a41170be7bccca16754027f00fa95bbcea04ba39e78f",
+    "docs/queue/w16.yaml": "f8940baa71d88045ef958327138050443d397acedfca58822245859d4d30becd",
+    "docs/queue/w16-refill.yaml": "c04731f779f008efe8ba0fc60c1aad21d220c4ccf3c27f361b5e5a03042a191e",
+    "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md": "0d3fcf1da2d8466f23eed0aabcf990acea3063451be2d26d5b0190418a2cc3d4",
+    "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md": "28cc4a72e61e31ed9b906e4006f3420497f9773d9f3e2015db88239d19fb9913"
+  },
+  "result_sha256": "a3e8042c8afbd7acf483cee134fec24e9dc56257a69d108ddfe321db51d8fe11",
+  "worktree_patch_sha256": "d3320a3b0c9a219e65a2e1c31a351926c36819ec92ae921e5680c5fb00b95f8a"
+}

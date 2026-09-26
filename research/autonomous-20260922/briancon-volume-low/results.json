@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "field": "Q(U), characteristic zero",
+  "quartic": "36*U*p**4 - 36*U*p**3 + 64*p**4 - 64*p**3 + 8*p + 1",
+  "discriminant": "-559872*U**2*(9*U + 16)**2",
+  "volume": "-3 dp/w",
+  "geometric_punctures": 3,
+  "genus": 1,
+  "sign_mutation": "rejected",
+  "full_coefficient_ideal": "unit: 1 belongs to M",
+  "full_B_basis": [
+    "1",
+    "p",
+    "6p^2s-8p+4"
+  ],
+  "source_degrees": [
+    0,
+    3,
+    8
+  ],
+  "RR_dimension": 3,
+  "pole_oracle": "p=0 both signs and both infinity branches"
+}

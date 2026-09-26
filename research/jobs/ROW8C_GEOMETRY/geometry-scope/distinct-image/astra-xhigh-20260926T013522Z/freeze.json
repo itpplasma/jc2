@@ -1,0 +1,124 @@
+{
+  "status": "AUTHOR-LEVEL; independent review pending",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/result.md",
+      "sha256": "24cb85b45d7eb2ea074acfa19f6558baf2bf57e5c8a3e03c1fbd9c0ec24ef69d",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/review-independent-luna/review.md",
+      "sha256": "fd18045b4603bca51b2d5fb7cafb25ac15a6e354cf196be847f95530b638b648",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/result.md",
+      "sha256": "07479d920cce281125a79303c6ab5046b87cb5440d66ca0237978ce6c5d3d05d",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-contact-complement-20260925/review-independent-luna-max/review.md",
+      "sha256": "e16026392711e63148b1e8b1efb01627c963f28b7bf010e0387fdf0e66ac2e79",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/continuation.md",
+      "sha256": "b13df3cffbcd1d9a107342d76de3983594c47e9ea04541c76386d4f4ff309f14",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-20260925/review-luna-independent/review.md",
+      "sha256": "16b2e5f57dce8ca706457d1169bbb2997b1946c992bc70560aba5cb887deaaf2",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/critical-level-fibration/result.md",
+      "sha256": "d468814a6534df398060ef4600ff5154a13ee56e7c6c7e7e880ce17e62c7aa1b",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/result.md",
+      "sha256": "1d3382c086432f9b6b5d3efbfa86332c732b940bb4bedc9ef3713da8c0724318",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/review-luna-low/review.md",
+      "sha256": "163083ca27d244ca623778c112c8e15eef753dbdd45e2b32c9987634f49c3bb3",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/result.md",
+      "sha256": "4cffc20a759f97a71b98feadcb565e7e248121a9e35efb3ae7b50ace2da7ab56",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/finite-flat-basechange/review-luna-low/review.md",
+      "sha256": "0a3d2eb495aa13a1e5a9dbdfdb8b51a6ab2cb2335ed21c70d91b7c5853bd68be",
+      "matches_frozen_base": true
+    }
+  ],
+  "dispatched_capsule": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-6/worker-7-scratch/capsule.yaml",
+    "sha256": "7a5f4545ff3bc5bd2af0504ab75c502a7fa47a4f818d8145aea17723e988a6dd"
+  },
+  "outputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/check.py",
+      "sha256": "234efc0146f488215ee437fb6d3cb5402749d308f05679538eddc566bb67a59a"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "587a1d717bda8dc995ae31c5f8a8b2ac61759760431633ee5556c51d64d405f7"
+    }
+  ],
+  "patch_sha256": "74f65b255072953b001bcfcb857680fa94fdfcda8856be673ea3eac00211b0bb",
+  "patch_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-6/worker-7-scratch/candidate.patch",
+  "patch_recipe": {
+    "cwd": "/home/ert/proj/jc2",
+    "concatenate_stdout_in_order": [
+      "research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/check.py",
+      "research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/result.md"
+    ],
+    "argv_per_path": [
+      "git",
+      "diff",
+      "--no-index",
+      "--",
+      "/dev/null",
+      "PATH"
+    ],
+    "excludes": "freeze.json to avoid self-reference"
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/check.py",
+    "result": "PASS",
+    "scope": "Exact identity/local-model/control checks; universal conclusions use the written proofs."
+  },
+  "external_reference": {
+    "url": "https://stacks.math.columbia.edu/tag/00I2",
+    "item": "Lemma 10.47.8, read in full 2026-09-26",
+    "use": "Relative algebraic closure implies geometric irreducibility; characteristic zero supplies geometric reducedness."
+  }
+}

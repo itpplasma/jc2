@@ -1,0 +1,22 @@
+{
+  "task": "W16/delta-one-survivor-lifts/cubic-root independent review",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "work_product": "review.md",
+  "work_product_sha256": "93aefbe60b23d0c94c68ab83b0f3ff05f225aa75f536234731dacd05e1acbf93",
+  "worktree_patch_sha256": "ebb4717bf7652143fa21fcdf4c9b79a9898e8a850c0ee5d404b7872af3e533ad",
+  "inputs": {
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece",
+    "research/jobs/W16/delta-one-survivor-lifts/cubic-root/freeze.json": "fddb2833ce94e03da3455d42b4aa51d2cc294a160857f845c585b1b452b071a3",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+    "research/jobs/W16/strict-delta-one/strict-membership/freeze.json": "ea4b176ab7ebb1eeb828eb70b627461cea6bc1b0ac744a6ad749b3004c144bf6",
+    "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md": "169155d82882f7b069f45585166cc37ba524f7493d90d5c3cc1cdb6a0e3436dc",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review-freeze.json": "29782abbdca728401b001a10bd6a8936b2d0939b445ad44baeea6fcc8b042f36",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/freeze-provenance.json": "67c7c1931fcdda92b9f619fd2ae8a1a518c8f529bc0918d74080086cb630f571"
+  },
+  "verdict": "PASS_WITH_SCOPE",
+  "scope": "Independent audit plus exact first-jet nonzero-kappa control; no full-array verdict or promotion."
+}

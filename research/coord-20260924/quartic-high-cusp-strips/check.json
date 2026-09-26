@@ -1,0 +1,150 @@
+{
+  "scope": "small exact controls, not the universal proof",
+  "rows": [
+    {
+      "a": 3,
+      "k": 1,
+      "s": 11,
+      "epsilon": "1/100",
+      "nodes": 10,
+      "checks": {
+        "derivative": true,
+        "outer_A2": true,
+        "distinct_outer_images": true,
+        "middle_isolated": true,
+        "opposite_simple": true,
+        "no_triples": true,
+        "complement_simple": true,
+        "complement_away_diagonal": true,
+        "independent_genus_oracle": true
+      }
+    },
+    {
+      "a": 3,
+      "k": 2,
+      "s": 13,
+      "epsilon": "1/100",
+      "nodes": 13,
+      "checks": {
+        "derivative": true,
+        "outer_A2": true,
+        "distinct_outer_images": true,
+        "middle_isolated": true,
+        "opposite_simple": true,
+        "no_triples": true,
+        "complement_simple": true,
+        "complement_away_diagonal": true,
+        "independent_genus_oracle": true
+      }
+    },
+    {
+      "a": 3,
+      "k": 3,
+      "s": 15,
+      "epsilon": "1/100",
+      "nodes": 16,
+      "checks": {
+        "derivative": true,
+        "outer_A2": true,
+        "distinct_outer_images": true,
+        "middle_isolated": true,
+        "opposite_simple": true,
+        "no_triples": true,
+        "complement_simple": true,
+        "complement_away_diagonal": true,
+        "independent_genus_oracle": true
+      }
+    },
+    {
+      "a": 3,
+      "k": 4,
+      "s": 17,
+      "epsilon": "1/100",
+      "nodes": 19,
+      "checks": {
+        "derivative": true,
+        "outer_A2": true,
+        "distinct_outer_images": true,
+        "middle_isolated": true,
+        "opposite_simple": true,
+        "no_triples": true,
+        "complement_simple": true,
+        "complement_away_diagonal": true,
+        "independent_genus_oracle": true
+      }
+    },
+    {
+      "a": 4,
+      "k": 1,
+      "s": 13,
+      "epsilon": "1/100",
+      "nodes": 12,
+      "checks": {
+        "derivative": true,
+        "outer_A2": true,
+        "distinct_outer_images": true,
+        "middle_isolated": true,
+        "opposite_simple": true,
+        "no_triples": true,
+        "complement_simple": true,
+        "complement_away_diagonal": true,
+        "independent_genus_oracle": true
+      }
+    },
+    {
+      "a": 4,
+      "k": 2,
+      "s": 15,
+      "epsilon": "1/100",
+      "nodes": 15,
+      "checks": {
+        "derivative": true,
+        "outer_A2": true,
+        "distinct_outer_images": true,
+        "middle_isolated": true,
+        "opposite_simple": true,
+        "no_triples": true,
+        "complement_simple": true,
+        "complement_away_diagonal": true,
+        "independent_genus_oracle": true
+      }
+    },
+    {
+      "a": 4,
+      "k": 3,
+      "s": 17,
+      "epsilon": "1/100",
+      "nodes": 18,
+      "checks": {
+        "derivative": true,
+        "outer_A2": true,
+        "distinct_outer_images": true,
+        "middle_isolated": true,
+        "opposite_simple": true,
+        "no_triples": true,
+        "complement_simple": true,
+        "complement_away_diagonal": true,
+        "independent_genus_oracle": true
+      }
+    },
+    {
+      "a": 4,
+      "k": 4,
+      "s": 19,
+      "epsilon": "1/100",
+      "nodes": 21,
+      "checks": {
+        "derivative": true,
+        "outer_A2": true,
+        "distinct_outer_images": true,
+        "middle_isolated": true,
+        "opposite_simple": true,
+        "no_triples": true,
+        "complement_simple": true,
+        "complement_away_diagonal": true,
+        "independent_genus_oracle": true
+      }
+    }
+  ],
+  "mutated_outer_cusp_rejected": true
+}

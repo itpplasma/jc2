@@ -1,0 +1,24 @@
+{
+  "review_type": "fresh independent proof audit",
+  "candidate": "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/result.md",
+  "candidate_sha256": "9cadb9963be858e03e861c2f5d72cdb9026dde8c2f07568ad71d0e7f3d34f16b",
+  "candidate_result_only_patch_sha256": "722e6bf33ec0d7e6e7c891eb238ad3d8a87fe0b996a11eb4115c1d280b952156",
+  "author_freeze": "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/freeze.json",
+  "author_freeze_sha256": "6486ba64d2b94b824ee59a9b6fa1ab84761a8c97ed0bf6b17dcb5e005353c247",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "base_branch": "main",
+  "base_check": {
+    "HEAD": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+    "main": "7e1db32b30944d129a72fed76bbfc66fb66c661d"
+  },
+  "source_hash_verification": {
+    "method": "Read each listed input blob with git show BASE:path and compare SHA-256 to author freeze",
+    "listed_inputs_checked": 17,
+    "result_and_patch_checks": 2,
+    "total_checks": 19,
+    "passed": 19
+  },
+  "verdict": "PASS",
+  "scope": "q=1, e=2, n=3, beta=s+lambda*s^2 (lambda!=0); exact t-degree profile (2,3), constant nonzero leading coefficients; conditional on actual per-prime chart admission",
+  "promotion": "none"
+}

@@ -1,0 +1,15 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/residue-extensions",
+  "status": "narrowed",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result.md",
+  "artifact_sha256": "e7efb3d5bea307f8d7d10af0bb0aa8a25d9236fde5b5cfab31185e64fef17626",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/m9-incidence/residue-extensions/candidate.patch",
+  "worktree_patch_sha256": "e883dffd2409641dac18ef5ed5448d3da478d49f2dae099f15136f668a209d69",
+  "inputs": [
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/result.md","sha256":"df171344bc2f54aa1f27a61ae38ebc3318434e929c47ad5733edf5d45c1a351e","base_commit":"fa05a2d86e2c48285ea1786edc3142394d5947f4","packet_patch_sha256":"c40cd3f8d9611163a7a964b352ff0f1adeee6eccdb260cda04ba9c7ce882eed2"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/review-independent-luna-max/review.md","sha256":"f481670e076a1f1bf8030a9dae3cae1d793b1abf542a6e2bbdaabda99d7ffc19","verdict":"PASS WITH SCOPE; direct independent audit"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/freeze.json","sha256":"326dc34cac20106566e8426e9246c6330bdc885955f2c6b74012acb778ee564b"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/review-independent-luna-max/review-freeze.json","sha256":"cea3f983f605b6c938a6f8e6ac8431497be6860e7334446ca63f96d285372602"}
+  ]
+}

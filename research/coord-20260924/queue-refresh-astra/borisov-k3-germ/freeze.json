@@ -1,0 +1,30 @@
+{
+  "base_commit": "3e89702f16759a9f54ebf6515aa87fe062489340",
+  "status": "NARROWED; local extension awaits fresh independent review; complete-diagram entrance remains conditional",
+  "proof": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/result.md",
+  "proof_sha256": "109774e0ef71461bdc9fb6f1eef3ce04207d427355fe6442874b56fb069f038e",
+  "candidate_patch": "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/candidate.patch",
+  "candidate_patch_scope": "new result.md only; supporting computation is separately hash-pinned",
+  "candidate_patch_sha256": "82dc721fd0a8d3ce818fd9da3047110870a3d843d728882d672a49c1e7c993e7",
+  "supporting_files_sha256": {
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/series-certificate.py": "03180d20d6650d776d082dbf90b85f1b3a65a82cfde0853adeb9499e19a17d89",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3-germ/series-certificate.txt": "39f25001ed7a898f45768b728bf63fe9e42c6d6087a6b615aa4d6456699be5bc"
+  },
+  "screen_result_sha256_exact": "11dcacabf50a6da372fb5afb4e272af30a3ad2a7deb24032579d4ec719f9ba81",
+  "screen_review_sha256": "864a7172a0d2650107511b9dddc918607f1ad744b80d14cce8b80c8fd02dc3b5",
+  "dependencies_sha256": {
+    "research/coord-20260924/queue-refresh-astra/borisov-k3/result.md": "11dcacabf50a6da372fb5afb4e272af30a3ad2a7deb24032579d4ec719f9ba81",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3/candidate.patch": "561d0601ecd46f6afdf961608f56b1e3394e7e81a51163f59cd1ade008b5b065",
+    "research/coord-20260924/queue-refresh-astra/borisov-k3/review-luna-max/review.md": "864a7172a0d2650107511b9dddc918607f1ad744b80d14cce8b80c8fd02dc3b5",
+    "research/a1-20260923/cyclic-chart-local-surplus/proof.md": "383781ecb9ef1bcbb0fa6c4bda8346675d2860d36309441a125dff5dd7a5e6bb",
+    "research/a1-20260923/cyclic-chart-local-surplus/review-astra/review.md": "e388c0dfd0436f044c67c88793aef6faf58b5ffc3e28e555d10876a45db68d93",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+    "research/connector-20260923/torus-cusp-residue/proof.md": "bbb35f1a05709166032c7f669350eb8dcb40eb2793aab38032e27448ad233290",
+    "research/connector-20260923/torus-cusp-residue/review-luna/review.md": "a3e0039df6cf3e0a4287ab156226e6207a4a95366e92dba45c8a38144583d662",
+    "research/coord-20260924/queue-refresh-astra/literature/borisov-frameworks-2020.pdf": "e8058e3aa7968198880031171ebc94242bca0016b57705e22771ac2e7147a855"
+  },
+  "computation": "python3 series-certificate.py; exact SymPy rational Lagrange-inversion coefficients; completeness is proved in result.md",
+  "topology_reference": "Milnor, Singular Points of Complex Hypersurfaces, \u00a710, Corollary 10.2; https://doi.org/10.1515/9781400881819",
+  "controller_owns_promotion": true
+}

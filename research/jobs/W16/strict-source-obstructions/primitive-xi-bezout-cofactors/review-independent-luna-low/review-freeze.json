@@ -1,0 +1,16 @@
+{
+  "review": "review.md",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "target_result_sha256": "94615c8dbb85039d7397d3141eaedd6aa6191ea8cc49623c82bbbf97e2f5c499",
+  "target_patch_sha256": "d47f15bd88051cc5fa1f2128079f7b737aa01d316ffeadad45e2caa4a66885d8",
+  "inputs": {
+    "research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/result.md": "4a5c1a56ca69475d0c4a3c26a2a0a1de4192d3e5659abad16c497662a62a020c",
+    "research/jobs/W16/strict-source-obstructions/continuation-20260925/primitive-xi-cofactors/review-independent-luna-low-20260925/review.md": "8392473465f852899e43ee9c2050d449d0ac43c80252f52cde00be4c9fa47a67",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+  },
+  "scope": "Independent audit of the frozen primitive-xi-bezout-cofactors result only; no shared-state promotion.",
+  "first_invalid_bridge": null
+}

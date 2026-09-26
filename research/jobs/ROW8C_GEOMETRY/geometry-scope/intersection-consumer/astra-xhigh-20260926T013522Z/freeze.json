@@ -1,0 +1,85 @@
+{
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review pending",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "inputs": {
+    "worker_rules": {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e"
+    },
+    "lead_synthesis": {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+    },
+    "mathematical_contract": {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "m7_source_ledger": {
+      "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md",
+      "sha256": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa"
+    },
+    "m7_source_ledger_review": {
+      "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md",
+      "sha256": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373"
+    },
+    "m7_marked_cross_ledger": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/result.md",
+      "sha256": "3c743f12f7145b33ff229a6b33f721b05823be6febebb0d2eed00722414d8a24"
+    },
+    "m7_marked_cross_review": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925/review-independent-luna/review.md",
+      "sha256": "bd754af100f921df6efbb928170bc619d8e3e32fe81920c2e4d05c2de0fdddc9"
+    },
+    "m9_all_roots": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458"
+    },
+    "m9_all_roots_review": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c"
+    },
+    "signed_factors": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/result.md",
+      "sha256": "2b3578521083513c8c635e0a6ab2c4e58502b77f552f0029a5f4631cd115607f"
+    },
+    "signed_factors_review": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/review.md",
+      "sha256": "19995686281ec3517c5d0c76d7c8a7b583becd9287537d7164056d74b76531eb"
+    },
+    "canonical_incidence": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/result.md",
+      "sha256": "a52e6858b47d424e62aaeae176b8710b3b4a54dafefebc4928a302f08a8fcc04"
+    },
+    "canonical_incidence_review": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/canonical-incidence/review-luna-low-20260925/review.md",
+      "sha256": "1c133e8080d45d793ed5e3490ff94a3a7e6ccfa29fe8ae7726fdb40240fe7c5e"
+    },
+    "cross_factor_no_go": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-04-cross-factor-ramification/result.md",
+      "sha256": "b116bdd143f7a9c30ff89e717ab79a33e1a2fa980cce18e221186f6ebdf5090d"
+    },
+    "cusp_correction": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/corrigendum-20260925.md",
+      "sha256": "d5f25839a0e1bf5400a0ae42c2b2e84860556da9655d48920fa0b1cabc4765e3"
+    },
+    "cusp_correction_review": {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-05-double-root-cusp/review-second-independent/review.md",
+      "sha256": "5f55348ad6a739813fadffa7332165e49b0d69da6a30acffa755d59a38752135"
+    }
+  },
+  "outputs": {
+    "result.md": "4c732d793be708cc8dea21a520d6f79ac05dcb7df852113aa494d7988a656802",
+    "oracle.py": "ab410105697f65e9622ae2c285faadaeb8e650185dd8425864fd670b4b6b3516"
+  },
+  "owned_addition_patch": {
+    "sha256": "c40b6e2665c279be745ef4c4744a874f4626391d232ac43600c23c97149a6870",
+    "recipe": "From repository root concatenate stdout of git diff --no-index --no-ext-diff --no-color -- /dev/null PATH for result.md then oracle.py in this output directory; git returns 1 for each addition. The freeze itself is excluded."
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/oracle.py",
+    "exit_code": 0,
+    "stdout_sha256": "81e4cf7fe4e6d80d0b117f86f54dd3dc083fa49e0447a55a360f18be61ccf753",
+    "claims": "Exact finite calibration only; universal statement is proved in result.md."
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "current_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review required; no promotion",
+  "capsule": "W16_REFILL/d1-obstruction-operator/rank-drop-stratification",
+  "capsule_snapshot_sha256": "d2295b6764d7dc67a437b762b5778d9124c7f6577dfc6a3dea5b31c2f4d04d88",
+  "worktree_patch_sha256": "5087f371e984f7ec2f3bbe4a5efd3de009692afe8659c601a1b89c15e29e9fd2",
+  "patch_scope": [
+    "result.md",
+    "verify.py"
+  ],
+  "input_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "matches_base": true
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "matches_base": true
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "matches_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+      "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/result.md",
+      "sha256": "840a15d38a73c10db5743746fbfa923568bd231172461536ef0a06d1e9c49cec",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-family-j2-transfer-independent-luna-low-20260925/review.md",
+      "sha256": "6cda16d71d59059667ff0c159dfc4a61c5a3878c350da3679ad1f0494e55a11f",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-j2-valuation-obstruction-20260925/result.md",
+      "sha256": "6b3b2786ed328282d068b2e77bca287f189d5564ee4bc898e31dab50563b5b8d",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-j2-valuation-obstruction-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "145d88fe915f29359171ee13b2fa342a2877b430784b326f100ea21dd7e1cc0a",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/result.md",
+      "sha256": "46f5081dda034ad7f8f62443d6f993afd7d6a7aa71565414dd1bc3344c8b8549",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/result.md",
+      "sha256": "b197e5ac9b07b7c139c235dcfc5edceb810f8766dc2fa0c0b890e89b73fcaf7c",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-current/review.md",
+      "sha256": "b53501d8e899e0c68289244c6d8444239b699bc4a0465f671afe69e396d1d57f",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md",
+      "sha256": "352799ad3140c3868e95c5698e3579bdd44722070ae95365dfe19cb871eb2f6a",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "ff11d498f57a23f8f483c932d43e6a27368a26c5f6a608d8d9d2a444806eb9b0",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-boundary-20260925/result.md",
+      "sha256": "9a0cfb3648cfbce68055d327c1788f9cc3f16c03005c9e808f4d263778d8fa26",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/result.md",
+      "sha256": "0dc6bfe634949da8f834fb0932d9afed8b71a6c7b742586b91e7cf1a2e406b74",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/children/j2-full-a1-family-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "93fa63a02d434b8472c7b61a585c6ef485d61fbedd9f8804f8036e96b1db6ea1",
+      "matches_base": true
+    }
+  ],
+  "artifact_sha256": {
+    "result.md": "5af70713a623765bc7520cb984c605b67efc1f6b6d2ad9055288e43c991a062a",
+    "verify.py": "b8ffbe6facfaebdd63eb487846df305c29900f9295183a2c545ceebeb6b53640",
+    "candidate.patch": "5087f371e984f7ec2f3bbe4a5efd3de009692afe8659c601a1b89c15e29e9fd2"
+  },
+  "verification": {
+    "command": "timeout 120 python3 verify.py",
+    "exit_code": 0,
+    "log_sha256": "7888ae1ea57af96245485dc722fc3b09d10b9fe510af683905ed7844e4dcabfc",
+    "summary": [
+      "PASS symbolic raw-J coefficient identity, arbitrary p,w,A0,A1,A2,G1",
+      "PASS square e=0,2,3; arbitrary resonance C, A1=0, homogeneous C2; old-weight mutation fails",
+      "PASS reviewed cubic bad jet rejected; good J2 jet retained; A2=0 membership failure retained",
+      "PASS quintic cancellation stratum retained; insufficient H and R2-preserving mutation rejected",
+      "LIMIT: finite controls do not test later power/J/H rows or endpoints"
+    ]
+  },
+  "nonclaims": [
+    "No later R/J/H rows or endpoints solved",
+    "No source admission or W16/JC2 conclusion",
+    "Finite controls are not a universal proof"
+  ]
+}

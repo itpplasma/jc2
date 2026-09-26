@@ -1,0 +1,9 @@
+{
+  "base_commit": "e39a9f6f4b80f6e6ba16d90effbc9971315e6e80",
+  "patch_sha256": "31f1725af6b7d727eda325329505466dbd280dc00d43baca63e51c63fa0ce5aa",
+  "files": {
+    "research/coord-20260924/r4-a1-mate-constraint/proof.md": "8b248fed94c3c462c910090f770c366500ec9c8cdc3535613d7c28be8da96366",
+    "research/coord-20260924/r4-a1-mate-constraint/check.py": "532f544c336ca16da2ac36faff76150c5e18b0c408ae149a699d73e84b5a6d0e"
+  },
+  "scope": "All constant quadratic cusp graphs in pole partition (1,1,9); no actual-source admission or R4 closure."
+}

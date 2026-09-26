@@ -1,0 +1,41 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/residue-extensions",
+  "base_commit": "06d08b08e42b43ca7d16b8492f40c9781ff07461",
+  "status": "AUTHOR-PROOF; actual retained-prime local extension criterion; independent review requested",
+  "result_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md",
+  "result_sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+  "scope": "At each reviewed m=9 marked simple-root point, classify the prime through that point in the unchanged finite normalizer; distinguish retained from missing; derive local residue ramification and preserve all prime/root data. No global degree-three extension or JC2 claim.",
+  "review_request": [
+    "Verify the U_i-to-Y open chart and the simple intersection order on M_i.",
+    "Check that effectivity gives a unique coefficient-one retained component B_i through each marked point.",
+    "Reconstruct the local full-J calculation yielding e=3, beta=0, and T=0.",
+    "Audit the boundary-neighbor r_C>=3 transfer: confirm it applies to missing/boundary primes and not retained primes.",
+    "Check the distinct/same B_0,B_1 alternatives, RH accounting, generic DVR sum, and all stated nonclaims.",
+    "Confirm the local finite-cover model is not represented as an A^2 Keller source or global m=9 normalizer."
+  ],
+  "inputs": {
+    "docs/proof-graph.yaml": "3a032bff813fb61dd911141e90031d6dd6a04bb07f77c3a439461061dce55a8d",
+    "docs/queue/row8c-geometry.yaml": "1339d69e143fa39d743854f7fc77633105752fb8977fea6e03561343cac31cf1",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result.md": "a1f89575f4ae09fd4fc228c4ff9eeabe0db2e7b164dc1fea1bcaabd945740fa6",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-pins.json": "d9b320c092269a48b626eaeb1844cea2fa2312dedecb04a0370feec26085812f",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/after-separation-synthesis-20260924.md": "8145d680e8384c42754827ea834f0c0607f49421cc8cfdc95f6ca80a72ee2f4b",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/result.md": "c2f1a4345d216e363c011b9b2730212a64a54149f57c0a8a52d389321e746f82",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/review-luna-low/review.md": "24908a63fc1ce50d6171123b95fcddabebed0d2b48514caa1d0123a2fcd827df",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/local-rings/freeze.json": "bf6ff0f990e8b85d9c9b2ed7daa195677c1eaf68fa8d53ffee32e82e60df6545",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+    "research/coord-20260924/queue/contact/m9-split-prime/result.md": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30",
+    "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94"
+  },
+  "candidate_patch_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/candidate.patch",
+  "candidate_patch_sha256": "46311aa41cf0c52cdb7d12412b2556bb2631a49fe074f84c39da7022f748a347",
+  "base_input_policy": "All input digests refer to blobs at base_commit; later controller worktree edits are excluded."
+}

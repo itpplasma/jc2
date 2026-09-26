@@ -1,0 +1,13 @@
+residual degrees: 8 generically; exactly 7 when 4h^4-108h^2-81=0
+degree-drop u=h^2 roots: [9/2*sqrt(10) + 27/2, -9/2*sqrt(10) + 27/2]
+all four h values are admissible against h,B,A and critical-collision exclusions
+anchor resultant/discriminant: exact; 2 A2 cusps, 1 fold, 3 ordinary nodes
+certified x-projection affine presentation: Finitely presented group < x0 |  >
+K=0 reduced discriminant has six simple roots off the retained excluded h-set
+projective infinity audit: one preimage; multiplicity 2; finite delta 5, so pair (2,11)
+PASS
+research/coord-20260924/r6-noneven-k0/bm-x-anchor.sobj strands 4 relators 18
+simplified generators [ f1 ]  relators [  ]
+abelian invariants [ 0 ]
+y-projection braids: [[2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 1, 3, 2, 4, 5, -2, -5, -5, -4, -5, 3, 4, 5, -3, -1, -5, -2, -4, -5, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 1, 3, -5, -4, -3, 5, 4, 5, 3, -1, 4, 5, -3, -4, -5, -2, -4, -5, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 4, 3, -5, -4, 1, -3, 5, 3, -1, 5, 5, 4, 5, -3, -4, -5, -2, -4, -5, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 5, 4, 2, 5, 4, 3, -5, -4, -5, -5, -2, 4, -3, -4, -2, -1, -3, -2], [2, 3, 1, 2, 4, 3, -4, 2, 2, -3, -4, 3, -2, -1, -3, -2], [2, 3, 1, 2, -3, 4, 3, -2, 1, -3, 2, -4, 3, 4, 3, -4, -3, 2, -1, 3, 2, -3, -4, 3, -2, -1, -3, -2], [2, 3, 1, 2, -3, 4, 3, -2, -3, 1, -2, 3, 4, -1, 2, -3, 1, -3, 2, -1, 3, -2, -1, -3, -2], [2, 3, 1, 2, -3, 1, -2, 3, -1, 3, -2, 1, -3]]
+y affine full group: Finitely presented group < x0 |  > abelian: (0,)

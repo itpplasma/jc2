@@ -1,0 +1,80 @@
+{
+  "oracle": "finite cover, repeated roots, and both endpoints",
+  "coefficient_field": "QQ; generic fibre over QQ(tau)",
+  "degrees": [
+    {
+      "degree": 2,
+      "source_J": "-1",
+      "chart_J": "u",
+      "fibre_gcd": "-tau + v",
+      "missing_sheet_degree": 2,
+      "retained_sheet_degree": 0,
+      "strict_deficit_passes": false,
+      "P_endpoint_pole_residue": "1",
+      "Q_endpoint_value": "1",
+      "pole_removal_breaks_constant_J": true
+    },
+    {
+      "degree": 3,
+      "source_J": "-1",
+      "chart_J": "u",
+      "fibre_gcd": "-tau + v",
+      "missing_sheet_degree": 2,
+      "retained_sheet_degree": 1,
+      "strict_deficit_passes": true,
+      "P_endpoint_pole_residue": "1",
+      "Q_endpoint_value": "1",
+      "pole_removal_breaks_constant_J": true
+    },
+    {
+      "degree": 4,
+      "source_J": "-1",
+      "chart_J": "u",
+      "fibre_gcd": "-tau + v",
+      "missing_sheet_degree": 2,
+      "retained_sheet_degree": 2,
+      "strict_deficit_passes": true,
+      "P_endpoint_pole_residue": "1",
+      "Q_endpoint_value": "1",
+      "pole_removal_breaks_constant_J": true
+    },
+    {
+      "degree": 5,
+      "source_J": "-1",
+      "chart_J": "u",
+      "fibre_gcd": "-tau + v",
+      "missing_sheet_degree": 2,
+      "retained_sheet_degree": 3,
+      "strict_deficit_passes": true,
+      "P_endpoint_pole_residue": "1",
+      "Q_endpoint_value": "1",
+      "pole_removal_breaks_constant_J": true
+    },
+    {
+      "degree": 7,
+      "source_J": "-1",
+      "chart_J": "u",
+      "fibre_gcd": "-tau + v",
+      "missing_sheet_degree": 2,
+      "retained_sheet_degree": 5,
+      "strict_deficit_passes": true,
+      "P_endpoint_pole_residue": "1",
+      "Q_endpoint_value": "1",
+      "pole_removal_breaks_constant_J": true
+    },
+    {
+      "degree": 11,
+      "source_J": "-1",
+      "chart_J": "u",
+      "fibre_gcd": "-tau + v",
+      "missing_sheet_degree": 2,
+      "retained_sheet_degree": 9,
+      "strict_deficit_passes": true,
+      "P_endpoint_pole_residue": "1",
+      "Q_endpoint_value": "1",
+      "pole_removal_breaks_constant_J": true
+    }
+  ],
+  "polynomial_Keller_control_fails_chart": true,
+  "universal_proof_claimed_by_computation": false
+}

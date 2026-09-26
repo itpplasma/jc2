@@ -1,0 +1,113 @@
+audit_date: 2026-09-15
+r30_update_date: 2026-09-18
+research_snapshot: 4a7add6104d021c2f2f3b0e903f66d15096b56c9
+formal_snapshot: 7d8b06100b393e86e69b888b97faecf7e865c843
+human_bibliography: research/general-pq-carry-20260911/LITERATURE-FULL-AUDIT-20260915.md
+human_provenance: research/general-pq-carry-20260911/PROVENANCE-FULL-AUDIT-20260915.md
+policy:
+  negative_search_is_not_novelty: true
+  finite_computation_is_not_uniform_proof: true
+  formal_proof_is_not_novelty_certificate: true
+  plane_scope_required_after_2026_dimension3_counterexample: true
+techniques:
+  approximate_roots:
+    project: [R1, root_configurations, Tschirnhausen]
+    status: inherited
+    closest_sources: [Abhyankar-Moh-1973-I-II, Moh, Biggers-Moh-Fried-1983]
+  newton_polygon_faces:
+    project: [R1, R2, signed_strip, corner_machine]
+    status: inherited_plus_project_sharpening
+    closest_sources: [Cheng-Wang-1991, Oka-1983, GGV-2017, GGV-lower-side-2026]
+  adapted_cyclic_chart:
+    project: [R3, H6, JC2Formal-Atlas-CornerNormalChart]
+    status: close_prior_mechanism_project_specific_marks
+    closest_sources: [Zoladek-2008, Oka-1983, Abhyankar-Moh]
+  fractional_root_projection:
+    project: [R4, ChartSystem-root-projection, H8-normal-form]
+    status: close_prior_mechanism_candidate_new_combination
+    closest_sources: [Magnus-1954, Magnus-1955, Nakai-Baba-1977, Magnus-Revisited-I, Magnus-Revisited-II, Magnus-Revisited-III, Magnus-Revisited-IV]
+    publication_warning: compare statement-by-statement with Magnus IV before novelty wording
+  finite_moments_residue:
+    project: [finite-moment-coordinates, JC2Formal-Corner-Moments]
+    status: classical_residue_project_application
+    closest_sources: [classical-residue-calculus, Magnus-series]
+  ode_wronskian_rigidity:
+    project: [LemmaP, r-collapse, source-contact-ODE]
+    status: close_prior_mechanism
+    closest_sources: [Zoladek-2008, Alcazar-Hermoso-2026, PalomarArchive-dcposch-TheoremA]
+  ggv_b16_scalar_system:
+    project: [Res_j, C_d, RouteB]
+    status: inherited_problem_class_project_specific_corrected_residual
+    closest_sources: [GGV-differential-2013, GGV-system-2014, Valqui-Solorzano-2014, Ramirez-Valqui-2025]
+  regular_sequence_ci:
+    project: [CI_d, R8-CI-free-cover]
+    status: standard_commutative_algebra_project_specific_rows
+    closest_sources: [Eisenbud, Bruns-Herzog]
+  finite_free_frobenius_pairing:
+    project: [R8-CI-perfect-pairing]
+    status: classical_duality_explicit_project_basis
+    closest_sources: [complete-intersection-duality, Scheja-Storch]
+  macauley_inverse_system:
+    project: [R7-apolarity, Hilbert-Betti]
+    status: standard_tool_project_application
+    closest_sources: [Iarrobino-Kanev, Elias-Rossi]
+  fitting_support:
+    project: [ten-generator-relative-module, R8-Fitting]
+    status: standard_tool_project_application
+    closest_sources: [Northcott, Stacks-Fitting]
+  froberg_hilbert:
+    project: [Hilbert-fingerprint, MR_d]
+    status: prior_framework_uniform_equality_open
+    closest_sources: [Froberg-1985]
+  maximal_rank_lefschetz:
+    project: [MR_d]
+    status: inspiration_only_not_a_proof
+    closest_sources: [Stanley-1980, Harima-Migliore-Nagel-Watanabe-2003]
+  rational_q_catalan:
+    project: [formal-CI-Hilbert-factorization]
+    status: known_combinatorial_family_project_occurrence
+    closest_sources: [Armstrong-Rhoades-Williams-2013, rational-q-Catalan-literature]
+  groebner_residual:
+    project: [R7-Groebner, T9, fixed-system-CAS]
+    status: standard_method_related_GGV_prior
+    closest_sources: [Valqui-Solorzano-2014, Ramirez-Valqui-2025]
+  valuation_key_polynomial:
+    project: [H9, source-key-polynomial, contact-termination]
+    status: classical_framework_project_source_identities
+    closest_sources: [MacLane-1936, Vaquie-2007, Herrera-Olalla-Spivakovsky-2007, Mahboub-2013, Favre-Jonsson-2004]
+  generative_polynomial_centralizer:
+    project: [H10-composition-strata]
+    status: external_theorem_project_specific_marked_consequences
+    closest_sources: [Arzhantsev-Petravchuk-2006, Efimov-Petravchuk-Sydorov-2023]
+  formal_lean:
+    project: [jc2-formal]
+    status: verification_infrastructure
+    closest_sources: [Lean4-CADE-2021, mathlib-CPP-2020, Palomar]
+  computational_algebra:
+    project: [T9, msolve-int64, Singular, Macaulay2, FLINT]
+    status: external_software_exact_fixed_system_evidence
+    closest_sources: [msolve-ISSAC-2021, SINGULAR, Macaulay2, FLINT]
+  r30_global_polar_hermite:
+    project: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET, R30_PRIMARY_INFINITY_FORMULA, R30_HERMITE_ABSORPTION_GAP]
+    status: classical_polar_and_infinity_framework_plus_project_specific_candidate_combination
+    closest_sources: [Teissier-1977, Le-Weber-1994, Cassou-Nogues-Dimca-1999, Gwozdziewicz-Ploski-2001, Gwozdziewicz-Ploski-2002-infinity, Gwozdziewicz-Ploski-2002-polar, Joe-2010, Artal-Cassou-Nogues-Maugendre-2003, Garcia-Barroso-Gwozdziewicz-2010, Gwozdziewicz-Lenarcik-Ploski-2010, Guccione-Guccione-Horruitiner-Valqui-2017]
+    provenance: research/r30-general-polar-rules/02-literature-prior-art-and-provenance.md
+    novelty_warning: "No exact shared finite-degree band / simultaneous Hermite-jet compatibility theorem was located. Negative search is not novelty evidence."
+open_negative_searches:
+  - full_marked_H6_atlas
+  - finite_two_endpoint_marked_root_projection_package
+  - all_d_actual_B16_CI_regular_sequence
+  - uniform_ten_generator_Fitting_origin_support
+  - H9_initial_form_contact_to_whole_pair_exclusion
+  - H10_uniform_noncomposite_same_pair_A_B_incompatibility
+  - joint_H9_H10_global_dichotomy
+high_risk_overlap_to_recheck_before_submission:
+  - Zoladek-2008
+  - Magnus-Revisited-I-IV
+  - GGV-2017-and-lower-side-2026
+  - Valqui-Solorzano-2014
+  - Ramirez-Valqui-2025
+  - Alcazar-Hermoso-2026
+  - Arzhantsev-Petravchuk-2006
+  - MacLane-Vaquie-key-polynomial-literature
+  - PalomarArchive-dcposch-jc2-lean

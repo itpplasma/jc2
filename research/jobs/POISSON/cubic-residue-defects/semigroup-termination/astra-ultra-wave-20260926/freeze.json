@@ -1,0 +1,20 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "input_hashes": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+  },
+  "artifact_hashes": {
+    "result.md": "3276df5becd62730dde306d56e668fcb927767930be422bb288b8f6910fb8448",
+    "certificate.py": "28b55d5bd67aab02176fc7f774be94a03a4cd5851d05f8c51ac27fe05320df37",
+    "certificate-results.json": "4142903d72e51b6b3123b178a5126756fcf2103e66cfcab45abc806341af2432"
+  },
+  "patch_sha256": "dd1252aa60aa9052275252684a40097392dad8610201c09cb47d5944db80bc8b",
+  "patch_scope": "Exact uncommitted artifacts in this worker directory; freeze.json excluded to avoid self-reference.",
+  "ambient_tracked_worktree_patch_sha256": "d8dacb6bb38578c647d1cfa84c1c687d1223cb3f128760559963cc63aac7f871",
+  "claim": "Bottom nonsquare H of degree >=2 excludes finite polynomial-Laurent bracket-one mates; cubic family has H=lambda*w^3*(w-1).",
+  "review_status": "Worker candidate; fresh independent Luna review and controller promotion remain required.",
+  "no_changes": "No Git index, commit, push, shared state, or unrelated path edits."
+}

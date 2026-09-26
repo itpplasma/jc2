@@ -1,0 +1,145 @@
+{
+  "task": "G14 quartic profile admission / conditional mixed-fold consumer",
+  "status": "AUTHOR-PROOF; independent review required; no source admission or JC2 claim",
+  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "candidate_patch": {
+    "path": "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/candidate.patch",
+    "sha256": "60ee2d65c1ba8b0dedafda4516d374c4744e71bd4cf51e149317d2d43c1822e3",
+    "format": "unified diff adding the listed untracked files"
+  },
+  "candidate_files": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md",
+      "sha256": "e9baa03879edc3a745c6584d11d40de7ecd32b98531404917eb7934b11d7f58c"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/profile-check.py",
+      "sha256": "a0e433db2453b29fe8ae67b0c8aaef5a3234d0da592f9e01637dd28a6152c8ef"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/check.log",
+      "sha256": "a0fa48897137a78cd23e0d03ada0ca6fbaf9ae4f1944c067923b91557cae59c1"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "e4fce935d314717cf9c60becd08b7fb67db00fb6663d954a6e333649ae74ffba"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "51e83c9d5d0de3858b4244ae1526b96eb6c46569b680d8aac6395a3ab971f98d"
+    },
+    {
+      "path": "docs/strategy-review-20260924-coordinator.md",
+      "sha256": "6d0c797452f1338de11ccd95418ac2d56a66733fbc7d408085e78e015ebc7b34"
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "sha256": "0e8711e54af09700c32fbaada2d77495e1bf784a9f8b49ca72cb0921e096fa27"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "7e70f3a211838809cd6c5ff775a43dc66358e1a89bc7fef6ea950f09da099458"
+    },
+    {
+      "path": "docs/route-ledger.md",
+      "sha256": "da58f59b3b49e4cc7d22404c077b4ad17090d9fd47125699862d76fec5e59141"
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "dc4f4c3203b7ccab6111b141d2c6799906648565a5d4eea5a425170870801022"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe"
+    },
+    {
+      "path": "docs/literature.md",
+      "sha256": "6a12f50bce018eeac97912186a95f3ed7ddcfd355ec05175626c935f92b1426f"
+    },
+    {
+      "path": "docs/literature-statements.yaml",
+      "sha256": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b"
+    },
+    {
+      "path": "literature/chau-2004.pdf",
+      "sha256": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af"
+    },
+    {
+      "path": "research/coord-20260924/mixed-common-r/proof.md",
+      "sha256": "37012be8aac1e9a784cc537e80b6a4306224def139c3f4884866d355876e1b56"
+    },
+    {
+      "path": "research/coord-20260924/mixed-common-r/review-luna-low.md",
+      "sha256": "7f3f41ea43d2576176457d0961179e484af7a72ff1b6b0058dd3d01f905d99fc"
+    },
+    {
+      "path": "research/coord-20260924/mixed-common-r/freeze.json",
+      "sha256": "c76ba5309c844df586484dac873119766c9d04b3edeace790c60c26ff417d593"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T05/result.md",
+      "sha256": "727da6835ed4a1a58d45563e42cf4c0be92c05b70c0fac07a8b6a9a67a8dc715"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T05/review-luna-low/review.md",
+      "sha256": "c0b417bc8c4156686b9741888ae2e380045a433765dcf152c39d763aa6154975"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T05/freeze.json",
+      "sha256": "e0d3cfdd3424a5ff88acc0bb503d1f7b3a03391e6420536fad8f099987dee308"
+    },
+    {
+      "path": "research/coord-20260924/higher-r-folds/proof.md",
+      "sha256": "e075d5f233cd74d3d8e5f5ed7bd6fb1025f9a68fc71920e357a8411c12f9bb22"
+    },
+    {
+      "path": "research/coord-20260924/higher-r-folds/review-luna-low.md",
+      "sha256": "767de4b9d9c533d9f9227e66dcbd1845eea1276052f3d84cbb437bbbe5d38511"
+    },
+    {
+      "path": "research/coord-20260924/higher-r-folds/freeze.json",
+      "sha256": "760d509a4a9ad87c26b9b07b9612e3b66b1219bc81574b6335108c3c2962ee89"
+    },
+    {
+      "path": "research/coord-20260924/quartic-all-contact-source/proof.md",
+      "sha256": "ec3c318fbe6d8f4f6a233cbe3a9b3bc06b46e13878fda3567aa2f9a284011b6d"
+    },
+    {
+      "path": "research/coord-20260924/quartic-all-contact-source/review-luna-low/review.md",
+      "sha256": "afa7b63082903bf3f94e78503faf16c50c7ade706ed6ba875876de46fd394a98"
+    },
+    {
+      "path": "research/coord-20260924/quartic-all-contact-source/freeze.json",
+      "sha256": "e1fe9eceeb206cf1072d5d832387bf5720b66b2612208f98e3205e64b092fc0c"
+    },
+    {
+      "path": "research/coord-20260924/quartic-arbitrary-cusp-profile/proof.md",
+      "sha256": "af8ed03720348af4e548d2b843382986cdf0196a4b9f142ffcdb0b495629f77e"
+    },
+    {
+      "path": "research/coord-20260924/quartic-arbitrary-cusp-profile/review-luna-low/review.md",
+      "sha256": "78263577329dabfb3e95f60f8d4ef17a3865600f3931586e95245510690ca65c"
+    },
+    {
+      "path": "research/coord-20260924/quartic-high-cusp-strips/proof.md",
+      "sha256": "2f0e29e452deccc92393d64604d05b616bfad8820c1120a59a8bec41a3927b0b"
+    },
+    {
+      "path": "research/coord-20260924/quartic-high-cusp-strips/review-luna-low/review.md",
+      "sha256": "1a944f111c097ed5d08c3edd66158f23671d2c84c91fa8eb65a7dacdf09cfea6"
+    }
+  ],
+  "provided_control": {
+    "source": "parent task payload",
+    "formula": "(a,b) -> (a,b^3+a*b)",
+    "note": "not a repository file; retained as the smooth-source/nonabelian-cusp adverse control"
+  },
+  "verification": {
+    "command": "timeout 120 python3 research/coord-20260924/strategy-execution/G14-quartic-profile-admission/profile-check.py",
+    "exit_code": 0,
+    "output_path": "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/check.log",
+    "output_sha256": "a0fa48897137a78cd23e0d03ada0ca6fbaf9ae4f1944c067923b91557cae59c1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "base_commit": "3b455ae1cb7dda56aad4e6fce8a3cca7a5420094",
+  "current_head_at_freeze": "742043426588a88c79c7b669a161ac49a3980de1",
+  "source_pins": "source-pins.json",
+  "source_pins_sha256": "da019aef89aef0484b6ff40e1c7c0dcb1133a58f3b3c7d7c55ef8284a625c51b",
+  "input_pin_set_sha256": "d172f95cd8280fb0eb49abd7dec8295819966a6c46e4b4dee3e5bad5109427e6",
+  "candidate": "result.md",
+  "candidate_sha256": "80f9fd4a8fbfb69860cfb8f434f12a63739772b24a105e91427cce975a7eb85a",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "02b20b5cdc0f7d5b2b69c8dfd6af29aa863c70ba94bfb6e4bf2d536157b2f752",
+  "review_status": "author derivation; independent review pending",
+  "scope": "branch-labelled logarithmic residue identity on every actual prime over Gamma_3 in reviewed m=7/m=9 carriers; no parent promotion"
+}

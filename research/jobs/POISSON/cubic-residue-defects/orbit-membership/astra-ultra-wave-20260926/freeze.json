@@ -1,0 +1,44 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "created_utc": "2026-09-26T02:14:39.307486+00:00",
+  "consumer": "POISSON_CANDIDATE_ADMISSION",
+  "status": "AUTHOR_PROOF_REQUIRES_FRESH_INDEPENDENT_LUNA_REVIEW",
+  "patch_sha256": "f19e2acc8c7c0964b88793a567f11a26070b8f94b5808e5aa9e5235c82543221",
+  "patch_path": "research/jobs/POISSON/cubic-residue-defects/orbit-membership/astra-ultra-wave-20260926/candidate.patch",
+  "patch_scope": "All new result.md, check.py, certificate.json files only; freeze.json and candidate.patch excluded to avoid recursion",
+  "files": {
+    "research/jobs/POISSON/cubic-residue-defects/orbit-membership/astra-ultra-wave-20260926/result.md": "8c0eb9a16495266b16d203b4caa24607f9324ae2f2a0af827691a58aba28dc9c",
+    "research/jobs/POISSON/cubic-residue-defects/orbit-membership/astra-ultra-wave-20260926/check.py": "6e8dc0add383463d87856b8c64ceacb441b077098a8701e136ac79ae1aa6d605",
+    "research/jobs/POISSON/cubic-residue-defects/orbit-membership/astra-ultra-wave-20260926/certificate.json": "374975227498f88e2079480bf1baf5afeb0b15decf26aca753d4270dc3be3d7d"
+  },
+  "current_inputs": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+  },
+  "archive": {
+    "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+    "read_scope": "Relevant theorem, family definition, review verdict, and decoder excerpts",
+    "files": {
+      "research/frontier-parallel-20260920/D0/01-two-layer-critical-algebra.md": "d41beb8a191f20aded136b50f5756bfc48ee2e1e728e5371c7fc36a1976dc5af",
+      "research/frontier-parallel-20260920/D0/02-two-layer-critical-algebra-luna-review.md": "e69db1972ffb4cc38f7291adbf98febf720ba3adad31aefe77a61840ef3ca2fb",
+      "research/frontier-parallel-20260920/D0/02-balanced-three-layer-no-mate.md": "29ab76daa6b62708f3006fa6fe73a930591d41f5f8d37b99bd07022d55f7539b",
+      "research/frontier-parallel-20260920/D0/02-balanced-three-layer-no-mate-luna-review.md": "1004b6981a0d030e72679089dbabb961b6465bb4aea6f5acf930144ca948bf56",
+      "research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md": "eb9ebce6db269f8ace31931e129a6474ba8fb141a90e55f32bd82abfbe9d658d",
+      "research/general-pq-carry-20260911/r14/c0-terminal-contract/review-late-constructors.md": "35a7f5bef0df8a9331be682414a506d59e535a3b58ef27480d5a6b4c27e5df83"
+    }
+  },
+  "command": "python3 research/jobs/POISSON/cubic-residue-defects/orbit-membership/astra-ultra-wave-20260926/check.py",
+  "timeout_seconds": 120,
+  "checker_result": "PASS",
+  "nonclaims": [
+    "No candidate admission",
+    "No full native automorphism classification",
+    "No Poisson mate or no-mate theorem",
+    "No external theorem used",
+    "No protected hosts touched",
+    "No commit, staging, push, or shared-state changes"
+  ]
+}

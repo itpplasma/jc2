@@ -1,0 +1,292 @@
+{
+  "status": "STRATEGY DRAFT; no mathematical promotion",
+  "frozen_at_utc": "2026-09-24T06:40:39.823408+00:00",
+  "head": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "independent_strategy_base": "0993a6938316401812e1a04fd3f74966e276080c",
+  "independent_responses_unchanged": true,
+  "files": [
+    {
+      "path": "research/coord-20260924/strategy-round/prompt.md",
+      "sha256": "5c2ef69ed83faf2457890fa91e0373ed7a7088e2bfa56c7f51762b18ae2d0433",
+      "expected_sha256": "5c2ef69ed83faf2457890fa91e0373ed7a7088e2bfa56c7f51762b18ae2d0433",
+      "expected_match": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round/result.md",
+      "sha256": "06a542b926ecf975f50fa9e1fe4e307d2f8482915a152273b30e2def0f1f455f",
+      "expected_sha256": "06a542b926ecf975f50fa9e1fe4e307d2f8482915a152273b30e2def0f1f455f",
+      "expected_match": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round/opus-result.md",
+      "sha256": "01fbc7b1a4c958c36ce30a5c41ad3e11a4ed118e30a9d449855ed77e190f6fc8",
+      "expected_sha256": "01fbc7b1a4c958c36ce30a5c41ad3e11a4ed118e30a9d449855ed77e190f6fc8",
+      "expected_match": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round/fable-result.md",
+      "sha256": "14a31b63198099796f1c8163faeda6ab83879832f9d1bc578be91e22f6ce7184",
+      "expected_sha256": "14a31b63198099796f1c8163faeda6ab83879832f9d1bc578be91e22f6ce7184",
+      "expected_match": true
+    },
+    {
+      "path": "research/coord-20260924/repo-stall-lessons/proposal.md",
+      "sha256": "5ea655a030b85d7ad7977a53ceb888206ead1a02ee74ac271ba62fe4c449de53",
+      "expected_sha256": "5ea655a030b85d7ad7977a53ceb888206ead1a02ee74ac271ba62fe4c449de53",
+      "expected_match": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T01/result.md",
+      "sha256": "6d43d4c5a6720c7cf584cc3edea7ccaf1655350d00921f7b174e3989f678b51b",
+      "expected_sha256": "6d43d4c5a6720c7cf584cc3edea7ccaf1655350d00921f7b174e3989f678b51b",
+      "expected_match": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T03/result.md",
+      "sha256": "48c230a321571d9a2985a15ee964013586695c5f3df7509c98c6b2690ec74fd3",
+      "expected_sha256": "1e8514358e53019cafbc65eb122206da07f8268ab520a5c0a4cbc2c226c8f31a",
+      "expected_match": false
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T04/result.md",
+      "sha256": "a07b188445ef7548d8f470e7af25a92e6f5a63aa443a526289f1c57649f22098",
+      "expected_sha256": "11576fe95936278dc13f3d41e2284136153b99fb1efea0b01fd943f0684b5f02",
+      "expected_match": false
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T05/result.md",
+      "sha256": "727da6835ed4a1a58d45563e42cf4c0be92c05b70c0fac07a8b6a9a67a8dc715",
+      "expected_sha256": "727da6835ed4a1a58d45563e42cf4c0be92c05b70c0fac07a8b6a9a67a8dc715",
+      "expected_match": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/T06/result.md",
+      "sha256": "703ace79353c78a66095138cd4cef1000f53a08b4085be1f776af8e3b732ef01",
+      "expected_sha256": "703ace79353c78a66095138cd4cef1000f53a08b4085be1f776af8e3b732ef01",
+      "expected_match": true
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "51f9963a2fa153d50aa631625cd840e75c759b5a1a4e25d87b8990fa87edc497"
+    },
+    {
+      "path": "docs/full-normalization-ruling.md",
+      "sha256": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c"
+    },
+    {
+      "path": "research/coord-20260922/bp1-normalizer-ruling-pilot/review-luna-max/review.md",
+      "sha256": "091d8053fa3ed1c49a1871c4d68d6f784247246f64f1e9a435b91252d3b0393d"
+    },
+    {
+      "path": "research/connector-20260924/marked-shear-normal-form/proof.md",
+      "sha256": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec"
+    },
+    {
+      "path": "research/coord-20260924/row8c-width-orbit/review-luna-low/review.md",
+      "sha256": "e3566faa199dbb0ad565594a85b71bbf524548ecad7aff58792fd021c2757951"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "7e70f3a211838809cd6c5ff775a43dc66358e1a89bc7fef6ea950f09da099458"
+    },
+    {
+      "path": "docs/external-source-and-copyright-policy.md",
+      "sha256": "0b5e6873d8ab8a7abb76cd2a167d050594f41dce58f5e5960c2bea82386ef0ab"
+    },
+    {
+      "path": "literature/tono-2009.pdf",
+      "sha256": "21f7320b81f6a10aa10bc5c82eafc3131a5233a92308b32c330185d3c5a9507a"
+    },
+    {
+      "path": "literature/palka-2012-cuspidal-curves.pdf",
+      "sha256": "b0db9eaa348c7d6db9231ae9f6b1195551b5b60f98d372f21cea3a6f6b20d030"
+    },
+    {
+      "path": "literature/koras-palka-2014-complex-planar-curves.pdf",
+      "sha256": "234ca92efa847b44326afd6236da6795bb66b3e77f501e4bd7ec0285a2976fae"
+    },
+    {
+      "path": "literature/koras-palka-2017-coolidge-nagata.pdf",
+      "sha256": "c033e64e07ea76d5c6648cb7e3a8949e82b71112a4eb39d56f15b4140085e60f"
+    },
+    {
+      "path": "literature/artal-dimca-2015-fundamental-groups-complements.pdf",
+      "sha256": "3812016b069418fc99f47166432bf02d3ee544976fa233c266a3c052cf471340"
+    },
+    {
+      "path": "literature/orevkov-2017-remark-tono.pdf",
+      "sha256": "23c38780472c58c13adfef25846f665702b4819c9cc3539f10cb5ecb43055828"
+    },
+    {
+      "path": "research/coord-20260924/strategy-round/synthesis/literature-extracts/artal-cassou-maugendre-2003.pdf",
+      "sha256": "21b7c38131cafa3e69e640cdddb535d317642ea04915b8efe69ae4a1add8c308"
+    }
+  ],
+  "reported_active_without_outcome": [
+    "T02",
+    "F01",
+    "global-contact-pilot",
+    "marked-shear-independent-review"
+  ],
+  "newer_scope": {
+    "S18": "INDEPENDENT-PASS-WITH-SCOPE, scoped affine/orbit result only",
+    "marked-shear": "AUTHOR-PROOF; independent review pending",
+    "T01": "unreviewed rational mate-equation checkpoint; source adapter open",
+    "T03": "unreviewed actual-source application of reviewed degree invariant; no exclusion; supplied hash drift recorded",
+    "T04": "AUTHOR-PROOF topology diagnostic; source admission and review pending",
+    "T05": "conditional composition; intrinsic quartic profile gap",
+    "T06": "unreviewed scope/control checkpoint; no full stabilizer"
+  },
+  "subsequent_addenda": {
+    "frozen_at_utc": "2026-09-24T07:03:54.752826+00:00",
+    "files": [
+      {
+        "path": "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md",
+        "sha256": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+        "snapshot": "input-snapshots/research__coord-20260924__marked-shear-normal-form__review-luna-max__review.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/F01/result.md",
+        "sha256": "8f8fcb85f7105f0f34fb9f7b59a7cc7ac68722e52fb36aba50edeca476e33c49",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__F01__result.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/F01/review-luna/review.md",
+        "sha256": "2af5ae037e19cfd7490417f9d6176af9ce3cf3081588114ac11182c4ebbaa58d",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__F01__review-luna__review.md"
+      },
+      {
+        "path": "research/coord-20260922/genus-drop-attack/review-sonnet/review.md",
+        "sha256": "0e5b0522a02c0a7f73f5198c033d6d44df0074a30ec2bfc3b3490f080e7341ca",
+        "snapshot": "input-snapshots/research__coord-20260922__genus-drop-attack__review-sonnet__review.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T02/result.md",
+        "sha256": "bf8493395a693627db5a00831d1f3ea87a3b1a14c4955b0757b53af430336c8a",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T02__result.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T02/review-luna-low/review.md",
+        "sha256": "716b7a78638556b79ee4f2023b0787bf34ea93c087dc54308aa26e1d60175d28",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T02__review-luna-low__review.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/global-contact-pilot/result.md",
+        "sha256": "b3d35636be806391c05f7a76da34982e50c46e98ac114da9268771cc7fc5a0b9",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__global-contact-pilot__result.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/global-contact-pilot/review-luna-low/review.md",
+        "sha256": "7b0eab8081493c04bf9b30f436919b40f1ff5fb7487606c36e032fed766ec243",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__global-contact-pilot__review-luna-low__review.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T04/result.md",
+        "sha256": "62f3090ad12367877af1b2fc7df7538f19081e86432d2d3083f32e371cfe4953",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T04__result.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T04/review-luna-low/review.md",
+        "sha256": "5f70ff52e5acb9864f036a2e340401dcab19ca11b876cf9372f3c72df279104e",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T04__review-luna-low__review.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T05/review-luna-low/review.md",
+        "sha256": "c0b417bc8c4156686b9741888ae2e380045a433765dcf152c39d763aa6154975",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T05__review-luna-low__review.md"
+      }
+    ],
+    "research_scope_only": true,
+    "now_scoped_pass": [
+      "marked-shear subgroup",
+      "F01 convention-specific completion countermodel",
+      "T02 structural reduction and single-fibre control",
+      "T04 exact unequal-r cone topology",
+      "T05 conditional quartic composition",
+      "global-contact conditional lemma/R4 application/S12 adapter diagnosis"
+    ],
+    "still_active_no_outcome": [
+      "G01 clean completion"
+    ],
+    "provenance_repairs": [
+      "T04 current reviewed candidate is 62f3090ad12367877af1b2fc7df7538f19081e86432d2d3083f32e371cfe4953; earlier handed-off/live hashes are retained in intake record.",
+      "F01 recorded an incorrect S05 B-E review hash. Actual bytes are 0e5b0522a02c0a7f73f5198c033d6d44df0074a30ec2bfc3b3490f080e7341ca; its scoped review remains valid."
+    ],
+    "not_consumed": [
+      "T04/sirocco-gap-addendum.md: unreviewed supplemental computational replay"
+    ]
+  },
+  "late_addendum": {
+    "frozen_at_utc": "2026-09-24T07:13:02.809593+00:00",
+    "files": [
+      {
+        "path": "research/coord-20260924/strategy-execution/G01-ufc-clean-completion/result.md",
+        "sha256": "8a578d3662dbe565e6b518dd9a050c758a1baa7850d40342d084d546302fc52d",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__G01-ufc-clean-completion__result.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/G01-ufc-clean-completion/review-freeze.json",
+        "sha256": "224948311e1444dfc50e490b4d82df8fde18383c85f7eab175a90098bb4a4aa7",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__G01-ufc-clean-completion__review-freeze.json"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/G01-ufc-clean-completion/review-luna-low/review.md",
+        "sha256": "b14770c41b34182cb38ab5632723402be670bcfeac9d2542549c52ce20f06441",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__G01-ufc-clean-completion__review-luna-low__review.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T03/result.md",
+        "sha256": "48c230a321571d9a2985a15ee964013586695c5f3df7509c98c6b2690ec74fd3",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T03__result.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T03/review-freeze.json",
+        "sha256": "931859954c3a361c9efff60f377c3eb25a8266cc6b9f8fe7bdc34ad2c6c9044b",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T03__review-freeze.json"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T03/review-luna-low/review.md",
+        "sha256": "cb40458ae52ee212255861df5d790b97178191a4f582fef8f8d5beab11a64e8a",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T03__review-luna-low__review.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T01/result.md",
+        "sha256": "6d43d4c5a6720c7cf584cc3edea7ccaf1655350d00921f7b174e3989f678b51b",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T01__result.md"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T01/review-freeze.json",
+        "sha256": "24a9a5490f88b7c14481d0c00d2a549d67867507a8c3a9acca97676765d0f63f",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T01__review-freeze.json"
+      },
+      {
+        "path": "research/coord-20260924/strategy-execution/T01/review-luna-low/review.md",
+        "sha256": "39e4ca6416aa2e30a72db3bd16eceb123a24a433045809d52dae1a263b1760b3",
+        "snapshot": "input-snapshots/research__coord-20260924__strategy-execution__T01__review-luna-low__review.md"
+      }
+    ],
+    "freeze_replay": {
+      "G01-ufc-clean-completion": {
+        "files": 10,
+        "all_hashes_match": true
+      },
+      "T03": {
+        "files": 11,
+        "all_hashes_match": true
+      },
+      "T01": {
+        "files": 6,
+        "all_hashes_match": true
+      }
+    },
+    "scope": {
+      "G01": "Fresh scoped PASS for existence of clean finite-base completion by boundary modifications fixing the full resolved normalizer and infinity fibre; no JC2 consequence",
+      "T03": "Fresh scoped PASS for conditional target-frame obstruction and source transport; no exclusion of the actual-source class",
+      "T01": "Fresh scoped PASS for exact rational S12 consequences; global coordinate/valuation/source-complement adapter remains open"
+    },
+    "reported_active_without_outcome": [
+      "G03"
+    ],
+    "visual_followup": "T01 text verifies saturated degree-two/local-degree-one stratum; G11 first checkpoint narrowed, no source exclusion."
+  }
+}

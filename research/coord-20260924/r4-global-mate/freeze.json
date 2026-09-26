@@ -1,0 +1,12 @@
+{
+  "base": "0a1a239997ab16068ce03f3622cc853ceff9be40",
+  "patch_sha256": "859c54da418a15b3f98b282bb540aa176d45e40ac5db430be650ab25ccd00ed5",
+  "files": {
+    "research/coord-20260924/r4-global-mate/proof.md": "f68d1009cb0776d602f640ce074e450c6be7b530e35409f9e3d78b9a977d5929",
+    "research/coord-20260924/r4-global-mate/check.py": "e185bc4db889cb5a41a40b403c969aefe3e138ebe4653d3cfd5212a72106dffc"
+  },
+  "dependencies": {
+    "research/coord-20260924/r4-joint-triad-incidence/proof.md": "3076c64944dabcbe2c680e8dcf4e8fb4f7a60d0ef57bd5e3c009836cbda6bbf4",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06"
+  }
+}

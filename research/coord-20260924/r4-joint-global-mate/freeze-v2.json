@@ -1,0 +1,32 @@
+{
+  "base": "356f339fa3d8b03c48f4e94ffa21b0cd3f82a15c",
+  "patch_sha256": "eaa2e66469b64abdc270cf248d5988966f118c9bbf41ad6e6a1213ec35503456",
+  "patch_recipe": "git diff --no-index -- /dev/null research/coord-20260924/r4-joint-global-mate/proof-v2.md (exit 1 expected); hash stdout bytes. This new-file patch is intentionally independent of unrelated shared-checkout edits and the index.",
+  "files": {
+    "research/coord-20260924/r4-joint-global-mate/proof-v2.md": "2a9cfd1c439b06c67c656b6190f9574baf72ce97c1eff9b3dff04daba9e97b82"
+  },
+  "dependencies": {
+    "docs/cubic-ramification-and-residue-cover-bound.md": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+    "docs/audits/cubic-ramification-luna-20260923.md": "fab03e23aafc0840d3d5a5d1900107b432b8980cc2264dc28f03751ed4b82818",
+    "research/connector-20260923/torus-cusp-residue/source-applications.md": "07fbb8d75eac2816b42af7f009e0863caba98fef6aca5b23020c8a7a24aa4f7a",
+    "research/connector-20260923/torus-cusp-residue/review-luna/review.md": "a3e0039df6cf3e0a4287ab156226e6207a4a95366e92dba45c8a38144583d662",
+    "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+    "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md": "ba29e05c10395a95249ae09e266e95e28464bde231c93be8b5cc9d37e0367aa2",
+    "research/coord-20260924/r4-joint-triad-incidence/proof.md": "3076c64944dabcbe2c680e8dcf4e8fb4f7a60d0ef57bd5e3c009836cbda6bbf4",
+    "research/coord-20260924/r4-joint-triad-incidence/review-luna-low/review.md": "ceebda2e31e52867eab27a4abf22f9dfd74e3632dd7755bfc5420a74f28e1ecb",
+    "research/autonomous-20260922/rational-three-polar-model/obstruction.md": "61e90303c1f443c33b490f050282ddc8e9e46401359824f7fd7a1ff0f2ac86c9",
+    "research/autonomous-20260922/rational-three-polar-model/review-astra/review.md": "546b72eba79abcfab3067ea984ea485a03eb2d89a722d7bd4c37bb370d678eed",
+    "research/coord-20260924/r4-global-mate/proof.md": "f68d1009cb0776d602f640ce074e450c6be7b530e35409f9e3d78b9a977d5929",
+    "research/coord-20260924/r4-global-mate/review-luna-low/review.md": "f40a1f233d885f3fc12b3a2c10e70d4114aea1639edc5d5d890e436f80e29580",
+    "research/autonomous-20260922/two-polar-source-sections/proof.md": "fe535bb6f1f41070a07826738f65cda8a76a47e4cf0c508297fb73c24a30d837",
+    "research/autonomous-20260922/two-polar-source-sections/review-astra/review.md": "01c2c65055768bc8b3a7de6364c6a03c190f0e2e957bcd2e4eedb08315d92350",
+    "research/autonomous-20260922/two-polar-source-sections/review-source-astra/review.md": "a9a49d50b460c2418d65996756458be2a106856d86a6139877901b6973469629"
+  },
+  "prior_frozen_proof_sha256": "a366b95980007da682d8d6d0559156a87d7b8da7f6f96ff9daeeb0d7ab8f9a27",
+  "prior_review_sha256": "6754df8348b14367cc5f3746b6947a3c0572d084db48123fe6f20451d2963519",
+  "status": "AUTHOR-PROOF v2; independent review required",
+  "change": "Explicit entire polar Cartier preimage; finiteness excludes vertical components, principal ideal theorem excludes isolated points, exactly three generic polar points exhaust all components. Frozen v1 preserved.",
+  "computation": "None; elementary local algebra and unchanged reviewed source inputs."
+}

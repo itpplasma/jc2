@@ -1,0 +1,15 @@
+ring r=0,(x,y),dp;
+poly B=x3y2;
+poly W=x2y;
+poly S=x*(1-B)+W^3*(B-1)^2;
+poly K=29/729;
+poly L=15883/839808;
+poly M=-69853933/2754990144;
+poly A=S^2-y+3/2*x^4*y*(B-1)^4+K*x^3*y*(B-1)^2-L*x*(B-1)^2+M*x^5*y^3*(B-1);
+poly Ax=diff(A,x);
+"degree(Ax)",degree(Ax);
+LIB "absfact.lib";
+def Sabs=absFactorize(Ax);
+setring Sabs;
+absolute_factors;
+quit;

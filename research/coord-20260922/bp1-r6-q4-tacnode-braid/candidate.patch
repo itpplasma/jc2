@@ -1,0 +1,230 @@
+diff --git a/research/coord-20260922/bp1-r6-q4-tacnode-braid/SHA256SUMS b/research/coord-20260922/bp1-r6-q4-tacnode-braid/SHA256SUMS
+new file mode 100644
+index 0000000000000000000000000000000000000000..1b031d25a9d63573121826880f069284472438dc
+--- /dev/null
++++ b/research/coord-20260922/bp1-r6-q4-tacnode-braid/SHA256SUMS
+@@ -0,0 +1,5 @@
++b728b130bfd9a073274dc9ea2983dd246e8e2b1deaa8576b08400c8215bfd473  research/coord-20260922/bp1-r6-q4-tacnode-braid/result.md
++8825cdfcf2db217840b448a69c4594bfb56ffde981ba9c651ed6367c58387feb  research/coord-20260922/bp1-r6-q4-tacnode-braid/check.py
++411d54b638269d731b0325a5706241110b96b51353e105c82d3ea9f4a8c8ae99  research/coord-20260922/bp1-r6-q4-tacnode-braid/check.log
++651b2a34f0224c8edbfea21d237aab17972068e1f28ecbe90a46fd025a6c5279  research/coord-20260922/bp1-r6-q4-marked-cover/result.md
++77e3ab0d9d7d8957e90ebac93ea8aa77f6c901d664f2f250102fa60dc876e626  research/coord-20260922/bp1-r6-q4-marked-cover/review-luna-max/review.md
+diff --git a/research/coord-20260922/bp1-r6-q4-tacnode-braid/check.log b/research/coord-20260922/bp1-r6-q4-tacnode-braid/check.log
+new file mode 100644
+index 0000000000000000000000000000000000000000..05f88686f7e54463112dda13c609815313e8bf95
+--- /dev/null
++++ b/research/coord-20260922/bp1-r6-q4-tacnode-braid/check.log
+@@ -0,0 +1,4 @@
++PASS transitive tuple; tacnode orbit partition 2+2+2+2+1
++PASS internal conjugacy; conjugacy orbit size 378
++PASS transported sanity cases 259
++PASS wrong-contact mutation rejected; local-only transitivity rejected
+diff --git a/research/coord-20260922/bp1-r6-q4-tacnode-braid/check.py b/research/coord-20260922/bp1-r6-q4-tacnode-braid/check.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..fe145babbd141e7d0ad253e3929a4acdacab616a
+--- /dev/null
++++ b/research/coord-20260922/bp1-r6-q4-tacnode-braid/check.py
+@@ -0,0 +1,82 @@
++#!/usr/bin/env python3
++"""Exact control for one connector-conjugated tacnode relation; no geometry."""
++from itertools import product
++
++ID = tuple(range(1, 10))
++def mul(p, q):
++    return tuple(p[j-1] for j in q)
++def inv(p):
++    return tuple(p.index(j)+1 for j in ID)
++def perm(*pairs):
++    p = list(ID)
++    for i, j in pairs:
++        p[i-1], p[j-1] = p[j-1], p[i-1]
++    return tuple(p)
++def conj(p, q):
++    return mul(mul(p, q), inv(p))
++def hurwitz(t, letter):
++    t = list(t)
++    i = abs(letter)-1
++    a, b = t[i:i+2]
++    t[i:i+2] = (conj(a,b), a) if letter > 0 else (b, conj(inv(b),a))
++    return tuple(t)
++def act(t, word):
++    for l in word:
++        t = hurwitz(t,l)
++    return t
++def reverse(word):
++    return tuple(-l for l in word[::-1])
++def orbit(t, seed):
++    seen, todo = {seed}, [seed]
++    while todo:
++        i = todo.pop()
++        for g in t:
++            j = g[i-1]
++            if j not in seen:
++                seen.add(j); todo.append(j)
++    return seen
++
++a = perm((1,2),(3,4))
++b = perm((5,6),(7,8))
++c = perm((1,3),(5,9))
++d = perm((2,7),(4,6))
++t = (a,b,c,d)
++assert mul(a,b) == mul(b,a)
++assert orbit(t,1) == set(ID)
++assert act(t,(1,)*4) == t
++assert sorted(len(orbit((a,b),i)) for i in ID) == [1]+[2]*8
++# Independent direct edge connectivity oracle, without permutation composition.
++edges = ((1,2),(3,4),(5,6),(7,8),(1,3),(5,9),(2,7),(4,6))
++vertices = {1}
++for _ in range(9):
++    for u,v in edges:
++        if u in vertices or v in vertices:
++            vertices.update((u,v))
++assert vertices == set(ID)
++# All four meridians are conjugate INSIDE the generated subgroup.
++seen, todo = {a}, [a]
++while todo:
++    g = todo.pop()
++    for h in t:
++        k = conj(h,g)
++        if k not in seen:
++            seen.add(k); todo.append(k)
++assert all(g in seen for g in t)
++# Finite sanity checks of the universally proved transport, not its proof.
++n = 0
++for length in range(4):
++    for word in product((1,2,3,-1,-2,-3), repeat=length):
++        base = act(t, reverse(word))
++        assert act(base, word+(1,)*4+reverse(word)) == base
++        assert orbit(base,1) == set(ID)
++        assert all(mul(g,g)==ID and sum(u!=v for u,v in zip(g,ID))==4 for g in base)
++        n += 1
++# Mutation violates the A3 relation: product of these involutions has order 3.
++bad = (perm((1,2),(4,5)),perm((2,3),(5,6)),c,d)
++assert act(bad,(1,)*4) != bad
++# Existing fixed-sheet phenomenon remains an independent negative control.
++assert orbit((a,b),9) == {9}
++print('PASS transitive tuple; tacnode orbit partition 2+2+2+2+1')
++print('PASS internal conjugacy; conjugacy orbit size',len(seen))
++print('PASS transported sanity cases',n)
++print('PASS wrong-contact mutation rejected; local-only transitivity rejected')
+diff --git a/research/coord-20260922/bp1-r6-q4-tacnode-braid/result.md b/research/coord-20260922/bp1-r6-q4-tacnode-braid/result.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..f113c1bc6edd88bb97807aa8b1a13b96fef4541b
+--- /dev/null
++++ b/research/coord-20260922/bp1-r6-q4-tacnode-braid/result.md
+@@ -0,0 +1,115 @@
++# A single Q4 tacnode braid cannot exclude the degree-nine action
++
++Status: **AUTHOR-PROOF / exact control**, awaiting independent review.
++Base: `ef77dcf055aff0aba66da8d315bf4ddb1cf5f5a6`.
++Owner: `q4_tacnode_braid`; scope: the isolated tacnode checkpoint.
++
++## Result
++
++For every braid connector in B4, the presentation on four fibre meridians
++with only its connector-conjugated ordinary-tacnode relation admits a
++transitive degree-nine permutation action. Each meridian has cycle type
++`2^2 1^5`; all four meridians are conjugate within their generated subgroup;
++the transported local tacnode pair has disjoint moved supports and orbit
++partition `2+2+2+2+1`.
++
++Consequently, computing the exact Q4 tacnode connector alone cannot exclude
++the carrier by these tests. This is an obstruction to the proposed isolated
++test, not a claim that its computation is impossible or useless. Its braid
++can become decisive together with other actual relations.
++
++The original carrier is the reviewed degree-eleven Q4 parameter orbit in
++`../bp1-r6-q4-source-filter/proof.md`, with four generic projection punctures,
++two cusps, eight nodes and one tacnode. The theorem is independent of the
++embedding, so it applies in particular to the real embedding approximately
++11.8539415175582. It constructs no actual Q4 connector, cover or Keller source.
++
++## Exact universal transport proof
++
++Use the Hurwitz action
++
++`T_i(...,a,b,...)=(...,aba^-1,a,...)`.
++
++Its inverse sends `(a,b)` to `(b,b^-1 a b)`. Each move preserves the subgroup
++generated by the tuple: the new elements belong to the old group, and the
++inverse formula proves the reverse inclusion. It also preserves individual
++conjugacy classes up to permutation. Thus transitivity and the condition
++that all entries are conjugate inside the generated group are preserved.
++
++For a local adjacent pair `(a,b)`, `T_i^2` conjugates both entries by `ab`.
++The relation `T_i^4(tuple)=tuple` is therefore equivalent to
++
++`(ab)^2=(ba)^2`.
++
++Indeed centralization of `a` by `(ab)^2` yields precisely this equation;
++the equation implies centralization of both `a` and `b`. Other generators
++are fixed. This is the exact local A3 relator, and it holds whenever `a,b`
++commute.
++
++In the local frame choose
++
++```
++a=(1 2)(3 4), b=(5 6)(7 8),
++c=(1 3)(5 9), d=(2 7)(4 6).
++```
++
++The first two entries reproduce the reviewed local tacnode witness. Their
++supports are disjoint and their common fixed sheet is 9. The complete tuple
++is transitive: its transposition edges form the connected tree
++
++`9--5--6--4--3--1--2--7--8`.
++
++For orbit connectivity each listed transposition edge is realized by applying
++its containing double transposition to either endpoint. This proves
++transitivity despite simultaneous action on the other edge. Every generator
++has exactly two disjoint transpositions. The exact checker additionally
++enumerates the conjugacy orbit of `a` under these four generators (378
++elements), which contains `b,c,d`; this finite calculation certifies their
++conjugacy inside the generated subgroup.
++
++Let H denote the automorphism of tuples given by any connector word, with
++composition read as ordinary function composition. The actual based local
++braid has form `H^-1 T_i^4 H`, after choosing the corresponding local
++geometric fibre basis. Put `v=H^-1(t)`, where t is the displayed local tuple
++(reordered to place a,b in positions i,i+1). Then
++
++`(H^-1 T_i^4 H)(v)=H^-1 T_i^4(t)=H^-1(t)=v`.
++
++The preceding invariance proves all assertions for v. On transport back
++to the tacnode frame the pair is exactly `(a,b)`, so the required support
++separation holds there. No assertion of disjointness of arbitrary *base*
++meridians is required. The other two local-frame meridians are the spectator
++punctures. This proof covers every connector; it does not infer one from
++numerics or choose a connector after fixing a global representation.
++
++## Computation and controls
++
++`timeout 120 python3 check.py` passes in less than one second. It uses exact
++integer permutations on nine letters, checks the relation, orbit partition,
++transitivity and internal conjugacy, and tests 259 short connector words as
++implementation sanity checks. The universal assertion is proved above,
++not extrapolated from these words. Independent graph connectivity supplies
++a separate transitivity oracle. A mutated cusp pair has product of order
++three and fails the tacnode relation; the original two-entry pair fixes
++sheet 9 and fails the global transitivity condition.
++
++The reviewed closest control is `../bp1-r6-q4-marked-cover/result.md` and
++its Luna Max review. That control only supplies a nontransitive collection
++of local labels. The new information is a transitive completion for the
++single tacnode relation, uniformly under every connector, also satisfying
++internal meridian conjugacy. The completion need not satisfy either cusp
++relation or any node relation in the *actual common frame*. It does not
++extend the entire previous local-witness assignment simultaneously.
++
++## Consumer and remaining gap
++
++Retire only this implication: “the isolated actual tacnode braid, plus
++meridian cycle type, internal conjugacy, local support separation and global
++transitivity, excludes degree nine.” A next meaningful checkpoint must
++couple at least one additional geometrically fixed relation or actual prime
++marking to the tacnode frame. Whether that suffices is open. The complete
++twelve-braid complement presentation and source cap remain open.
++
++The prior stage-1 coefficient-conversion timeout is not treated as a
++mathematical obstruction. No new timed ZVK run was needed for this exact
++universal control. No authoritative repository state was changed.

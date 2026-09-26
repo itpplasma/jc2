@@ -1,0 +1,66 @@
+{
+  "status": "AUTHOR-LEVEL; no independent review or promotion",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "capsule": {
+    "command": "python3 scripts/proof_context.py job W16_REFILL/boundary-prime-count/hidden-two-prime-premises",
+    "scratch_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/worker-7-scratch/capsule.yaml",
+    "sha256": "c2387a0be02545ba3f2a3d256b2dbbe262d315b323650cd176a5d2c9794588b5"
+  },
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "literature/borisov-gabber-vasiu-2026-endomorphisms.pdf": "814c3f2572f660a47778663384077d6357e9947f1585c1e16372f6cdbe138425",
+    "literature/chau-1999.pdf": "febddbecb4c54d354fefca1a7e7730fcc18c0e2807fe3e03b5af8017b1d59d39",
+    "literature/chau-2004.pdf": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/result.md": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b",
+    "research/jobs/W16/chart-coverage/actual-overlap/result.md": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6",
+    "research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md": "1afdb5c24ab505c7c89c99cbab5ed4ac937893f5de69c41e8e96df8ff3cdb12c",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+    "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md": "28cc4a72e61e31ed9b906e4006f3420497f9773d9f3e2015db88239d19fb9913",
+    "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md": "1ab32ac4b1e6f34a9ae2447afe12514f4963dae8847c4e7bb58b321867e38192",
+    "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md": "0d3fcf1da2d8466f23eed0aabcf990acea3063451be2d26d5b0190418a2cc3d4",
+    "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md": "15d45e4f31eb15199ab4baa5611fbfa4bbd325a320d1e05ee31b31aa5d68d361",
+    "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+    "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/result.md": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/review-independent-luna-low-20260925/review.md": "25270d888f313ea9d1db53d49f239183a34335ad25e0bec8eca2b48f469ec354",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/result.md": "be9977830bce77c808379002de4e56d9c7366afbcce6ae01a742f3f8193770a6",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/review-independent-luna-low-20260925/review.md": "d5fbf531ed10f377201aa4ea53f9534593d1f4047196d308206d5d1b6ba1cffc",
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md": "116f82f01dc3780654feac735fbfd47192056ada7bb98556233cd0d5802ace67",
+    "research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/result.md": "e50fe7d04e16e496bcb479a75452a83c309d8349d29f91f731ead04e0bc2adef",
+    "research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/review-independent-luna-low/review.md": "c0c742a1dca926d69723e82ca2af74620a8a864a16b6caaffafe2a51d89dcbce",
+    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219",
+    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md": "f4ab8ed997b7f5b706b93d62a14d171e133cff8aa9a21f3d1b4926b77e53c634",
+    "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/branch-logic.md": "a3e8042c8afbd7acf483cee134fec24e9dc56257a69d108ddfe321db51d8fe11"
+  },
+  "input_worktree_patch": {
+    "command": "git diff --binary BASE -- [inputs in manifest order]",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "artifacts": {
+    "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/control-output.json": "e3431079c00d5a8c3131fa544bfb8e0bb24391e409704108a1b4bcf25cbd48ba",
+    "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/result.md": "802f07be2576d6059d22763c5be99d18d364a8109ba75100afebd205d605de4f",
+    "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/verify_control.py": "b2d81dcaa7cf5723de1f2bb00f05fdeeeb524d9c727251ab9a4c3f1bf283d789"
+  },
+  "artifact_patch": {
+    "algorithm": "Concatenate stdout of git diff --no-index --binary -- /dev/null PATH, run at repo root, for artifact paths in listed order; exit status 1 is expected. freeze.json excluded to avoid recursion.",
+    "sha256": "885b21e052df805f1878b9f30402500546fee28f2bc6beebbf18e3ba05f45c8e",
+    "bytes": 15991
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/verify_control.py",
+    "outcome": "PASS exact characteristic-zero polynomial identities; not source existence or a universal claim"
+  },
+  "concurrent_lead_note": {
+    "path": "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/branch-logic.md",
+    "provenance": "branch-logic-freeze.json; author is lead 5, not worker 5.7"
+  }
+}

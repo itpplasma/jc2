@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "field": "Q(i)",
+  "simultaneous_control": [
+    {
+      "component": "plus",
+      "point": "zero",
+      "e": 2,
+      "eta": 0,
+      "H": -1,
+      "Delta": 1
+    },
+    {
+      "component": "plus",
+      "point": "i",
+      "e": 1,
+      "eta": 0,
+      "H": 2,
+      "Delta": -2
+    },
+    {
+      "component": "plus",
+      "point": "minus_i",
+      "e": 1,
+      "eta": 0,
+      "H": 2,
+      "Delta": -2
+    },
+    {
+      "component": "plus",
+      "point": "infinity",
+      "e": 2,
+      "eta": -2,
+      "H": -3,
+      "Delta": 1
+    },
+    {
+      "component": "minus",
+      "point": "zero",
+      "e": 2,
+      "eta": 0,
+      "H": -1,
+      "Delta": 1
+    },
+    {
+      "component": "minus",
+      "point": "i",
+      "e": 1,
+      "eta": 0,
+      "H": 2,
+      "Delta": -2
+    },
+    {
+      "component": "minus",
+      "point": "minus_i",
+      "e": 1,
+      "eta": 0,
+      "H": 2,
+      "Delta": -2
+    },
+    {
+      "component": "minus",
+      "point": "infinity",
+      "e": 2,
+      "eta": -2,
+      "H": -3,
+      "Delta": 1
+    }
+  ],
+  "generic_center_repair": {
+    "each_finite_missing": {
+      "eta": -1,
+      "H": -2,
+      "Delta": 1,
+      "e": 2
+    },
+    "each_infinity": {
+      "eta": 2,
+      "H": 2,
+      "Delta": 0,
+      "e": 1
+    }
+  },
+  "positive_polynomial_calibration": "identity pair; inherited cusp Delta=-2",
+  "mutated_negative_J": "4/5",
+  "scope": "Exact rational localized controls only; no original-source sign proof."
+}

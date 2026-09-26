@@ -1,0 +1,17 @@
+FINITE DOUBLE-COVER CONTROL
+R=C[P,Q] -> A=C[z,Q], P=z^2; theta=z; F(T)=T^2-P
+F_T(theta)=2z; N_deltaP(theta)=F_P(theta)=-1
+delta_P(theta)=-N/F_T=1/(2z)
+v_(z)(N)=0, v_(z)(F_T)=1, v_(z)(delta_P theta)=-1
+Norm(2z)=-4P; Disc(T^2-P)=4P; sign=(-1)^(2*1/2)=-1
+Jac(z^2,Q)=2z, so this is not a Keller pair.
+
+EXACT-J IDENTITY CONTROL
+P=x, Q=y, kappa=1; delta_P=partial_x
+n | coefficient of x^(-n-1) | v_(x=0)(delta_P^n(1/x))
+0 | 1 | -1
+1 | -1 | -2
+2 | 2 | -3
+3 | -6 | -4
+4 | 24 | -5
+5 | -120 | -6

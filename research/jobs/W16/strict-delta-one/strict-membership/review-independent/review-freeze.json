@@ -1,0 +1,30 @@
+{
+  "task": "W16/strict-delta-one/strict-membership",
+  "reviewer": "independent-review",
+  "base_commit": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "candidate_patch_sha256": "4ad80c309e926b287fbb32812643d6fc9b1677e026e030876ec68a3b6e714c8c",
+  "result_sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+  "frozen_inputs": [
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md",
+      "sha256": "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md",
+      "sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/review-independent-luna-low/review.md",
+      "sha256": "1bf43a61530a3e4d5befe2996284dafe6bd8f72cf73c0a84dd5c4a340a5084b6"
+    }
+  ],
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Exact common-power coefficient identity, complete Jacobian identity and all coefficient rows, and exact selected-chart I-membership formulas for the same P,Q; ODE usage as a necessary delta-one control. Does not solve or exclude the full system.",
+  "first_invalid_implication": null,
+  "review": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+  "review_sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"
+}

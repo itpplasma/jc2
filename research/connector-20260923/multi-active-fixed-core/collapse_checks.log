@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "scope": "Exact rational algebra, not source/topology certification",
+  "counts": {
+    "depression_centre": 36,
+    "prescribed_collapse_locus": 36,
+    "direct_specialization": 36,
+    "shear_invariant_locus": 36,
+    "twist_multi_normalization_collapse": 1,
+    "three_distinct_normalization_points": 1,
+    "projection_not_shifted_pure_power": 1,
+    "implicit_triple_fibre": 1,
+    "implicit_filter_detects_twist": 1,
+    "cuspidal_twist_collapse": 1,
+    "cuspidal_twist_implicit_fibre": 1,
+    "twist_singular_parameter_points": 1,
+    "multi_active_joint_collapse": 1,
+    "mutation_distinct_centres_not_joint_collapse": 1,
+    "graph_all_fibres_collapse": 1,
+    "radical_not_full_fibre_multiplicity": 1,
+    "mutation_rational_twist_rejected": 1,
+    "mutation_invalid_equation_rejected": 2,
+    "local_degree_budget_bound": 56868,
+    "fold_cusp_fibre_length_three": 1,
+    "mutation_fold_cusp_wrong_source_Euler": 1
+  },
+  "total_assertions": 57029,
+  "twist_implicit_equation": "-x**4 - 3*x**2*y + y**3",
+  "twist_certificate": {
+    "degree": "3",
+    "centre": "0",
+    "collapse_polynomial": "x**2"
+  },
+  "cuspidal_twist_certificate": {
+    "degree": "3",
+    "centre": "2*x",
+    "collapse_polynomial": "x**2"
+  },
+  "joint_certificate": {
+    "degree": "5",
+    "centre": "0",
+    "collapse_polynomial": "x**3"
+  }
+}

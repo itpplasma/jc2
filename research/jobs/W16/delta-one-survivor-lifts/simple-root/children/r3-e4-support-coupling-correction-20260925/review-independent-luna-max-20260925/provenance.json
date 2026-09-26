@@ -1,0 +1,53 @@
+{
+  "reviewer": "gpt-6-luna (fresh independent mathematical review)",
+  "capsule_job": "W16/delta-one-survivor-lifts/simple-root",
+  "target_base_commit": "b16ccaa51b28fce3bd21aa82c21215c774082b1b",
+  "checkout_head_at_review": "5ed8a7a4833eb1dbbf535b8dfe984fedaf14e996",
+  "source_ref": "Working tree; all relied-on files bound by exact SHA-256 inputs below.",
+  "base_commit_exists": true,
+  "base_is_ancestor_of_checkout": true,
+  "inputs": {
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/freeze.json": "ab812bc9793c214d4aef970f712a584d98d52f248e999256409fbf59617d536e",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/result.md": "97894891adcf2c50e76c9de082b4950e731bbf2cdd468c5c33acb7ec4f249474",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/verify_correction.py": "d794a802045ec611d5d3a4c83dc24f9b2c4b8b651f9595be821a3d666bd4155e",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/candidate.patch": "e40c54802fb6b5b332febfd91a0ab4f2178dcbd4debfe3d49b36e46469896be9",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/review-independent-luna-max-20260925/review.md": "637932c78694f3004bcbdab8080189dcf5b460863d47ad6f14e1a10172e98cbc",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/freeze.json": "a6714cac8b2d88a46f3cb2323aaa030e001b6d5673c4bc483180226c69614643",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md": "9d936589de1e9d8670f733ef067b683f20c34c513128d085192c036700d9bb47",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/result.md": "7eb205a193485906b983a64f483729a30ce8f6d1b5f4e443653180ab9b72fda8",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/freeze.json": "c16039218a7863ac337cf08d4ac1eef5ed898ee0a90b199495a2f281fcd00cdf",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e2-e3-a2-coupling-20260925/review-independent-luna-low-20260925/review.md": "1e70d7ae18225c7cc8cd653239620904f1a925cbf9d4c798b6c95dca7df0364e",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e4-root-coupling-20260925/result.md": "83899ff800785359f863cd01e7874a39c9df91ce18a2e7dc4dc0cb1779f414bf",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e4-root-coupling-20260925/freeze.json": "0f730f9174052b1ba791f5c66b16dfc1ed58851b0843f57b8f32ad9a5bd7a513",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/e4-root-coupling-20260925/review-independent-luna-low-20260925/review.md": "f7871ef05e70ccead5cc01a5d7953f5c9c8b98bae8bd37078c99aa77c982a704",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/result.md": "decd800d434b04350d2b94b75a9cbe447c2f6a6b93010d80de7001ea71f533b6",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/freeze.json": "16ec1bbc157c605110a521a65b606c905f29ebab564c3fe2f1fab33801668bc6",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/verify_coupling.py": "d0cf2d2db4ec0fab17e7b9849d0b79ff74fe909c77eba72f510a9a61af154910",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/candidate.patch": "070274f883f37d40b41e26ee27e889eaa0aebce5e3ab46b8b0e5683da847f95c",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/review-independent-luna-max-20260925/review.md": "0737ea7271015a58aafaa6c00b21f5fc2e299e038cdb72d625490308a812c241",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-20260925/review-independent-luna-max-20260925/provenance.json": "37ba336e7ba3cb667cb1dd1a1a9b9b9b36e14595768be702613905cabecfe986",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/result.md": "3533e7e5b0d71d5094cf138672e5761ec2c42595a1a7f94cc2a88ef5fc9b92ee",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/freeze.json": "8709d5f044f5b35b4bdc433f5b82e110dd6ecfef692eb2f9470f5945287f94a7",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/verify_support_rows.py": "10f98bf9a8360ac1742e6552e6a0bf0eac94ad87b91a7e234822ce5f62ecc6d7",
+    "research/jobs/W16/strict-delta-one/strict-one-certificate/result.md": "e54d70021b11e748cf8d13aa0a6dc36b7c04b742b19308856a9b975df34be0fd",
+    "research/jobs/W16/strict-delta-one/strict-one-certificate/verify_controls.py": "ca8c3ae067222962b34fafe0d5590e91b924cacf742525c5be7ab10bb7364553",
+    "research/jobs/W16/strict-delta-one/strict-one-certificate-review-independent-20260925/review.md": "1e7080646d13b0a4baad0657a73cb6f3a6ef5c6703c8ae08e319282ad11528ab",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py": "cb66bee558c2ccd0f5fb67f737ce3b249aad8878b846b444c5b80095ad9078eb",
+    "research/lane-depth/W16/all-row-algebra/resultant-integrality/result.md": "3af7965bac3e2c33bd42201956ee9066aaefbb7658498531da222023c7e7c82c",
+    "research/lane-depth/W16/all-row-algebra/resultant-integrality/review-independent-luna-max/review.md": "d8433a27adbdf6d09ad6ae2da85937755056c9b1426358065d3f47938c686f7e"
+  },
+  "output": {
+    "review.md": "637932c78694f3004bcbdab8080189dcf5b460863d47ad6f14e1a10172e98cbc"
+  },
+  "disposition": "PASS WITH SCOPE",
+  "verification": {
+    "command": "python3 research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/verify_correction.py",
+    "exit_status": 0,
+    "output": "PASS: full E3 retains the m=6 A3*G0' term; m=6 solves for A3(a), and m=7,8,12 have the nonzero coefficient required by the cut."
+  },
+  "state_changes": "Review files only. No candidate, shared docs, stage, commit, push, or promotion changes."
+}

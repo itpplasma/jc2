@@ -1,0 +1,41 @@
+{
+  "base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "source_ref": "working-tree at base commit; exact input content digests below",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/continuation-20260925.md",
+    "sha256": "3d81f98c4dad7b9669632a09dd07ad107706b0d5fe4cde82ca56014ee1fea83a",
+    "state": "new untracked author artifact; content digest freezes the uncommitted result"
+  },
+  "disposition": "NARROWED; author proof; independent review pending",
+  "claim": "For one actual Keller source, affine irreducible factors of f_3(P,Q) are exactly the retained places over Gamma_3, with their full residue fields. The factor containing each marked point decides whether B_0=B_1. A cubic slot is a whole place only under exact degree-three field identification; if both cubic slot fields are intermediate in one same-place residue field, its degree is divisible by 9.",
+  "first_gap": "No source P,Q factorization of f_3(P,Q), marked factor assignment, normalized factor fields, or complete same-source decomposition of v_3 in L/K is supplied. Thus the test does not decide whether a distinct-retained or merged-retained profile occurs.",
+  "consumer": "NORMALIZER_DIVISOR_BRIDGE",
+  "review": "No independent review was run; controller will assign one when available.",
+  "inputs": [
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/result.md", "sha256": "ffa72c4f31773bffd6d44070ea0b7951d8ad263a706b23a76ffc2f1e1e0fe646"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/review-luna/review.md", "sha256": "4440acc1ae319adecaae0a766edaba264d9bca7066185bfede5264e2e1fc7a34"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/after-separation-synthesis-20260924.md", "sha256": "8145d680e8384c42754827ea834f0c0607f49421cc8cfdc95f6ca80a72ee2f4b"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/review-luna-low/review.md", "sha256": "f1da15eb2192e1c303d17c927b5a0a3b23c7c970813c8acac09ab72b6bca38d5"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md", "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md", "sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md", "sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md", "sha256": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md", "sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md", "sha256": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md", "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md", "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md", "sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md", "sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d"},
+    {"path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md", "sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec"},
+    {"path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md", "sha256": "227bdb083c7457458e5870731cd22b6883dfcbbf6ec90bfe1847103af00cfb8c"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md", "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md", "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md", "sha256": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706"}
+  ],
+  "unexecuted_prompt": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/realization-certificate/luna-validation-20260925/prompt-unexecuted.md",
+    "sha256": "3403f29d906fc7337f42520ee20e71708df21d10f47c452aa12cee2cec4608ac",
+    "executed": false,
+    "used_as_mathematical_input": false
+  }
+}

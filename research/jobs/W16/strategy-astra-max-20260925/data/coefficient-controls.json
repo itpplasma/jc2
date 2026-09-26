@@ -1,0 +1,696 @@
+[
+  {
+    "m": 2,
+    "D": 5,
+    "first_J_defect": 4,
+    "first_boundary_coefficient": 5,
+    "J_support": [
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "boundary_support": [
+      5,
+      7,
+      9
+    ],
+    "Phi_support": [
+      {
+        "s": 0,
+        "X": 5,
+        "Y": 0,
+        "coefficient": "27"
+      },
+      {
+        "s": 1,
+        "X": 4,
+        "Y": 0,
+        "coefficient": "-81"
+      },
+      {
+        "s": 2,
+        "X": 3,
+        "Y": 0,
+        "coefficient": "81"
+      },
+      {
+        "s": 3,
+        "X": 2,
+        "Y": 0,
+        "coefficient": "-59"
+      },
+      {
+        "s": 6,
+        "X": 1,
+        "Y": 1,
+        "coefficient": "192"
+      },
+      {
+        "s": 4,
+        "X": 1,
+        "Y": 0,
+        "coefficient": "64"
+      },
+      {
+        "s": 9,
+        "X": 0,
+        "Y": 2,
+        "coefficient": "-256"
+      },
+      {
+        "s": 7,
+        "X": 0,
+        "Y": 1,
+        "coefficient": "-192"
+      },
+      {
+        "s": 5,
+        "X": 0,
+        "Y": 0,
+        "coefficient": "-32"
+      }
+    ],
+    "H": "27*X**5 - 81*X**4 + 81*X**3 - 59*X**2 + 192*X*Y + 64*X - 256*Y**2 - 192*Y - 32",
+    "boundary_factor": "-32*(2*Y + 1)*(4*Y + 1)",
+    "seconds": 0.045,
+    "oracles": [
+      "source derivative Jacobian",
+      "eliminant substitution",
+      "boundary factorization"
+    ]
+  },
+  {
+    "m": 3,
+    "D": 8,
+    "first_J_defect": 6,
+    "first_boundary_coefficient": 8,
+    "J_support": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "boundary_support": [
+      8,
+      10,
+      12
+    ],
+    "Phi_support": [
+      {
+        "s": 0,
+        "X": 8,
+        "Y": 0,
+        "coefficient": "729"
+      },
+      {
+        "s": 1,
+        "X": 7,
+        "Y": 0,
+        "coefficient": "-2916"
+      },
+      {
+        "s": 2,
+        "X": 6,
+        "Y": 0,
+        "coefficient": "4374"
+      },
+      {
+        "s": 3,
+        "X": 5,
+        "Y": 0,
+        "coefficient": "-2916"
+      },
+      {
+        "s": 6,
+        "X": 4,
+        "Y": 1,
+        "coefficient": "-3456"
+      },
+      {
+        "s": 4,
+        "X": 4,
+        "Y": 0,
+        "coefficient": "729"
+      },
+      {
+        "s": 7,
+        "X": 3,
+        "Y": 1,
+        "coefficient": "6912"
+      },
+      {
+        "s": 8,
+        "X": 2,
+        "Y": 1,
+        "coefficient": "-3456"
+      },
+      {
+        "s": 6,
+        "X": 2,
+        "Y": 0,
+        "coefficient": "768"
+      },
+      {
+        "s": 9,
+        "X": 1,
+        "Y": 1,
+        "coefficient": "-4096"
+      },
+      {
+        "s": 7,
+        "X": 1,
+        "Y": 0,
+        "coefficient": "-1536"
+      },
+      {
+        "s": 12,
+        "X": 0,
+        "Y": 2,
+        "coefficient": "4096"
+      },
+      {
+        "s": 10,
+        "X": 0,
+        "Y": 1,
+        "coefficient": "4096"
+      },
+      {
+        "s": 8,
+        "X": 0,
+        "Y": 0,
+        "coefficient": "768"
+      }
+    ],
+    "H": "729*X**8 - 2916*X**7 + 4374*X**6 - 2916*X**5 - 3456*X**4*Y + 729*X**4 + 6912*X**3*Y - 3456*X**2*Y + 768*X**2 - 4096*X*Y - 1536*X + 4096*Y**2 + 4096*Y + 768",
+    "boundary_factor": "256*(4*Y + 1)*(4*Y + 3)",
+    "seconds": 0.061,
+    "oracles": [
+      "source derivative Jacobian",
+      "eliminant substitution",
+      "boundary factorization"
+    ]
+  },
+  {
+    "m": 4,
+    "D": 11,
+    "first_J_defect": 8,
+    "first_boundary_coefficient": 11,
+    "J_support": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "boundary_support": [
+      11,
+      13,
+      15
+    ],
+    "Phi_support": [
+      {
+        "s": 0,
+        "X": 11,
+        "Y": 0,
+        "coefficient": "19683"
+      },
+      {
+        "s": 1,
+        "X": 10,
+        "Y": 0,
+        "coefficient": "-98415"
+      },
+      {
+        "s": 2,
+        "X": 9,
+        "Y": 0,
+        "coefficient": "196830"
+      },
+      {
+        "s": 3,
+        "X": 8,
+        "Y": 0,
+        "coefficient": "-196830"
+      },
+      {
+        "s": 4,
+        "X": 7,
+        "Y": 0,
+        "coefficient": "98415"
+      },
+      {
+        "s": 5,
+        "X": 6,
+        "Y": 0,
+        "coefficient": "-19683"
+      },
+      {
+        "s": 6,
+        "X": 5,
+        "Y": 0,
+        "coefficient": "-13824"
+      },
+      {
+        "s": 9,
+        "X": 4,
+        "Y": 1,
+        "coefficient": "138240"
+      },
+      {
+        "s": 7,
+        "X": 4,
+        "Y": 0,
+        "coefficient": "41472"
+      },
+      {
+        "s": 10,
+        "X": 3,
+        "Y": 1,
+        "coefficient": "-276480"
+      },
+      {
+        "s": 8,
+        "X": 3,
+        "Y": 0,
+        "coefficient": "-41472"
+      },
+      {
+        "s": 11,
+        "X": 2,
+        "Y": 1,
+        "coefficient": "138240"
+      },
+      {
+        "s": 9,
+        "X": 2,
+        "Y": 0,
+        "coefficient": "-2560"
+      },
+      {
+        "s": 12,
+        "X": 1,
+        "Y": 1,
+        "coefficient": "81920"
+      },
+      {
+        "s": 10,
+        "X": 1,
+        "Y": 0,
+        "coefficient": "32768"
+      },
+      {
+        "s": 15,
+        "X": 0,
+        "Y": 2,
+        "coefficient": "-65536"
+      },
+      {
+        "s": 13,
+        "X": 0,
+        "Y": 1,
+        "coefficient": "-81920"
+      },
+      {
+        "s": 11,
+        "X": 0,
+        "Y": 0,
+        "coefficient": "-16384"
+      }
+    ],
+    "H": "19683*X**11 - 98415*X**10 + 196830*X**9 - 196830*X**8 + 98415*X**7 - 19683*X**6 - 13824*X**5 + 138240*X**4*Y + 41472*X**4 - 276480*X**3*Y - 41472*X**3 + 138240*X**2*Y - 2560*X**2 + 81920*X*Y + 32768*X - 65536*Y**2 - 81920*Y - 16384",
+    "boundary_factor": "-16384*(Y + 1)*(4*Y + 1)",
+    "seconds": 0.087,
+    "oracles": [
+      "source derivative Jacobian",
+      "eliminant substitution",
+      "boundary factorization"
+    ]
+  },
+  {
+    "m": 5,
+    "D": 14,
+    "first_J_defect": 10,
+    "first_boundary_coefficient": 14,
+    "J_support": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ],
+    "boundary_support": [
+      14,
+      16,
+      18
+    ],
+    "Phi_support": [
+      {
+        "s": 0,
+        "X": 14,
+        "Y": 0,
+        "coefficient": "531441"
+      },
+      {
+        "s": 1,
+        "X": 13,
+        "Y": 0,
+        "coefficient": "-3188646"
+      },
+      {
+        "s": 2,
+        "X": 12,
+        "Y": 0,
+        "coefficient": "7971615"
+      },
+      {
+        "s": 3,
+        "X": 11,
+        "Y": 0,
+        "coefficient": "-10628820"
+      },
+      {
+        "s": 4,
+        "X": 10,
+        "Y": 0,
+        "coefficient": "7971615"
+      },
+      {
+        "s": 5,
+        "X": 9,
+        "Y": 0,
+        "coefficient": "-3188646"
+      },
+      {
+        "s": 6,
+        "X": 8,
+        "Y": 0,
+        "coefficient": "531441"
+      },
+      {
+        "s": 9,
+        "X": 7,
+        "Y": 1,
+        "coefficient": "-1492992"
+      },
+      {
+        "s": 10,
+        "X": 6,
+        "Y": 1,
+        "coefficient": "4478976"
+      },
+      {
+        "s": 11,
+        "X": 5,
+        "Y": 1,
+        "coefficient": "-4478976"
+      },
+      {
+        "s": 9,
+        "X": 5,
+        "Y": 0,
+        "coefficient": "552960"
+      },
+      {
+        "s": 12,
+        "X": 4,
+        "Y": 1,
+        "coefficient": "-2488320"
+      },
+      {
+        "s": 10,
+        "X": 4,
+        "Y": 0,
+        "coefficient": "-1658880"
+      },
+      {
+        "s": 13,
+        "X": 3,
+        "Y": 1,
+        "coefficient": "7962624"
+      },
+      {
+        "s": 11,
+        "X": 3,
+        "Y": 0,
+        "coefficient": "1658880"
+      },
+      {
+        "s": 14,
+        "X": 2,
+        "Y": 1,
+        "coefficient": "-3981312"
+      },
+      {
+        "s": 12,
+        "X": 2,
+        "Y": 0,
+        "coefficient": "-225280"
+      },
+      {
+        "s": 15,
+        "X": 1,
+        "Y": 1,
+        "coefficient": "-1572864"
+      },
+      {
+        "s": 13,
+        "X": 1,
+        "Y": 0,
+        "coefficient": "-655360"
+      },
+      {
+        "s": 18,
+        "X": 0,
+        "Y": 2,
+        "coefficient": "1048576"
+      },
+      {
+        "s": 16,
+        "X": 0,
+        "Y": 1,
+        "coefficient": "1572864"
+      },
+      {
+        "s": 14,
+        "X": 0,
+        "Y": 0,
+        "coefficient": "327680"
+      }
+    ],
+    "H": "531441*X**14 - 3188646*X**13 + 7971615*X**12 - 10628820*X**11 + 7971615*X**10 - 3188646*X**9 + 531441*X**8 - 1492992*X**7*Y + 4478976*X**6*Y - 4478976*X**5*Y + 552960*X**5 - 2488320*X**4*Y - 1658880*X**4 + 7962624*X**3*Y + 1658880*X**3 - 3981312*X**2*Y - 225280*X**2 - 1572864*X*Y - 655360*X + 1048576*Y**2 + 1572864*Y + 327680",
+    "boundary_factor": "65536*(4*Y + 1)*(4*Y + 5)",
+    "seconds": 0.13,
+    "oracles": [
+      "source derivative Jacobian",
+      "eliminant substitution",
+      "boundary factorization"
+    ]
+  },
+  {
+    "m": 6,
+    "D": 17,
+    "first_J_defect": 12,
+    "first_boundary_coefficient": 17,
+    "J_support": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36
+    ],
+    "boundary_support": [
+      17,
+      19,
+      21
+    ],
+    "Phi_support": [
+      {
+        "s": 0,
+        "X": 17,
+        "Y": 0,
+        "coefficient": "14348907"
+      },
+      {
+        "s": 1,
+        "X": 16,
+        "Y": 0,
+        "coefficient": "-100442349"
+      },
+      {
+        "s": 2,
+        "X": 15,
+        "Y": 0,
+        "coefficient": "301327047"
+      },
+      {
+        "s": 3,
+        "X": 14,
+        "Y": 0,
+        "coefficient": "-502211745"
+      },
+      {
+        "s": 4,
+        "X": 13,
+        "Y": 0,
+        "coefficient": "502211745"
+      },
+      {
+        "s": 5,
+        "X": 12,
+        "Y": 0,
+        "coefficient": "-301327047"
+      },
+      {
+        "s": 6,
+        "X": 11,
+        "Y": 0,
+        "coefficient": "100442349"
+      },
+      {
+        "s": 7,
+        "X": 10,
+        "Y": 0,
+        "coefficient": "-14348907"
+      },
+      {
+        "s": 9,
+        "X": 8,
+        "Y": 0,
+        "coefficient": "-5971968"
+      },
+      {
+        "s": 12,
+        "X": 7,
+        "Y": 1,
+        "coefficient": "83607552"
+      },
+      {
+        "s": 10,
+        "X": 7,
+        "Y": 0,
+        "coefficient": "23887872"
+      },
+      {
+        "s": 13,
+        "X": 6,
+        "Y": 1,
+        "coefficient": "-250822656"
+      },
+      {
+        "s": 11,
+        "X": 6,
+        "Y": 0,
+        "coefficient": "-35831808"
+      },
+      {
+        "s": 14,
+        "X": 5,
+        "Y": 1,
+        "coefficient": "250822656"
+      },
+      {
+        "s": 12,
+        "X": 5,
+        "Y": 0,
+        "coefficient": "7962624"
+      },
+      {
+        "s": 15,
+        "X": 4,
+        "Y": 1,
+        "coefficient": "15482880"
+      },
+      {
+        "s": 13,
+        "X": 4,
+        "Y": 0,
+        "coefficient": "41803776"
+      },
+      {
+        "s": 16,
+        "X": 3,
+        "Y": 1,
+        "coefficient": "-198180864"
+      },
+      {
+        "s": 14,
+        "X": 3,
+        "Y": 0,
+        "coefficient": "-47775744"
+      },
+      {
+        "s": 17,
+        "X": 2,
+        "Y": 1,
+        "coefficient": "99090432"
+      },
+      {
+        "s": 15,
+        "X": 2,
+        "Y": 0,
+        "coefficient": "9633792"
+      },
+      {
+        "s": 18,
+        "X": 1,
+        "Y": 1,
+        "coefficient": "29360128"
+      },
+      {
+        "s": 16,
+        "X": 1,
+        "Y": 0,
+        "coefficient": "12582912"
+      },
+      {
+        "s": 21,
+        "X": 0,
+        "Y": 2,
+        "coefficient": "-16777216"
+      },
+      {
+        "s": 19,
+        "X": 0,
+        "Y": 1,
+        "coefficient": "-29360128"
+      },
+      {
+        "s": 17,
+        "X": 0,
+        "Y": 0,
+        "coefficient": "-6291456"
+      }
+    ],
+    "H": "14348907*X**17 - 100442349*X**16 + 301327047*X**15 - 502211745*X**14 + 502211745*X**13 - 301327047*X**12 + 100442349*X**11 - 14348907*X**10 - 5971968*X**8 + 83607552*X**7*Y + 23887872*X**7 - 250822656*X**6*Y - 35831808*X**6 + 250822656*X**5*Y + 7962624*X**5 + 15482880*X**4*Y + 41803776*X**4 - 198180864*X**3*Y - 47775744*X**3 + 99090432*X**2*Y + 9633792*X**2 + 29360128*X*Y + 12582912*X - 16777216*Y**2 - 29360128*Y - 6291456",
+    "boundary_factor": "-2097152*(2*Y + 3)*(4*Y + 1)",
+    "seconds": 0.163,
+    "oracles": [
+      "source derivative Jacobian",
+      "eliminant substitution",
+      "boundary factorization"
+    ]
+  }
+]

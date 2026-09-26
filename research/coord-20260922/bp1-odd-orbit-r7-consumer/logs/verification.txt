@@ -1,0 +1,12 @@
+2026-09-24 exact consumer verification
+
+gcc -O3 -std=c99 witness.c -> /tmp/r7-odd-witness-final: PASS
+named first-witness replay: 11 rows, positive=3, zero_or_even=8
+independent cellular check: defect == N+1-rank_F2(D) for every emitted odd component
+
+all-mode named-row replay: 2888 rows, status=PASS
+U7/n7 nontrivial occurrence counts and constant outcomes:
+  orbit 7978: 56, cycle types (5,1,1);(7);(2,2,1,1,1), defect=2, b1=2
+  orbit 8073: 56, cycle types (5,1,1);(7);(2,2,1,1,1), defect=2, b1=2
+  orbit 1806: 252, cycle types (3,2,1,1);(7);(2,2,2,1), defect=0, b1=0
+  orbit 1805: 28, cycle types (5,1,1);(7);(2,2,1,1,1), defect=2, b1=2

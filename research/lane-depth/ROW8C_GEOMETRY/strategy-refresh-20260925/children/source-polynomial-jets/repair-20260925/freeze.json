@@ -1,0 +1,77 @@
+{
+  "task": "ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925",
+  "base_commit": "2bbc15bc041e8fed4a4b961c449d4336924e81e5",
+  "workspace_head_at_freeze": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+  "status": "AUTHOR-PROOF ADDENDUM; fresh independent review requested",
+  "disposition": "Repair only; original frozen result, original candidate patch, and prior source reviews remain unchanged.",
+  "scope": "Correct the finite-jet lifting argument for B=A intersect C[x,y] by triangular residual division. Preserve the finite-stage source-polynomial Jacobian construction and give a valid N-dependent degree recurrence. No exact global Keller pair or complete normalizer conclusion.",
+  "repair": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/repair.md",
+    "sha256": "ded5c4fafe4398499937685c8dc6fcc01869e1fd9bfc645348fd4445af386157"
+  },
+  "corrected_result": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/corrected-result.md",
+    "sha256": "1075bfb0487b3a900f1a758ea3e923b76109b82d58540ad7d82fd069c61b778c"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/candidate.patch",
+    "sha256": "40ed414c52012fe62b917a3fbadd6783bff406f3078fef48b4562e97e4dd7670",
+    "base_content_path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md",
+    "base_content_sha256": "f2a832e2b44074cba0031be8938e6c49231f4fc6f1e9c79368897f0a06fbbcc8"
+  },
+  "preserved_original_pins": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md",
+      "sha256": "f2a832e2b44074cba0031be8938e6c49231f4fc6f1e9c79368897f0a06fbbcc8",
+      "role": "Frozen original result; retained unchanged as the repair patch base."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/candidate.patch",
+      "sha256": "48ecc31cc25d8e3540c40efc1fdf825f255be6bad9b66df57b80e6251217276e",
+      "role": "Frozen original candidate patch; retained unchanged."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/freeze.json",
+      "sha256": "4e992ec52d355fb98a52d57ac3256779d628ac4bf63c6969f74ad32bc5cfc2b2",
+      "role": "Original provenance manifest; retained unchanged."
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+      "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71",
+      "role": "Reviewed order-zero embedded-source boundary lift, explicit witnesses, and seven-root incidence."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md",
+      "sha256": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc",
+      "role": "Independent PASS WITH SCOPE audit of the order-zero source calculation."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b",
+      "role": "Reviewed chart carrier, boundary adapters, and common-ring finite-order Jacobian argument."
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md",
+      "sha256": "6900d8e01c63dca4089cd3ad27bb3afd686a82d6ab033bcb9bb55a0510ca6cd8",
+      "role": "Independent PASS WITH SCOPE audit of the chart-level calculation; source-ring extension requires this repair."
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "0c6021c3865b1cacf923cf4091691ec1d4c8e59e0f8b370576f012261abab873",
+      "role": "Graph-node context only; no authority files are edited."
+    }
+  ],
+  "corrected_claim": "For every N, the embedded ring B=A intersect C[x,y] maps onto the two chart jet rings modulo t^N by a triangular residual construction using only the order-zero lift L and t=xy. Thus every finite Jacobian correction stage, including initialization at N=4, can be realized by actual source polynomials and retains the seven boundary adapters.",
+  "degree_qualification": "For target coefficient degrees at most d, define D(m)=max(17m,8), m0=d, D0=D(m0), and m_j=max(d,max_{k<j}(D(m_k)+floor((j-k)/2))), D_j=D(m_j). The triangular lift has degree at most max_{j<N}(2j+D_j), with no uniform-in-N degree ceiling.",
+  "jacobian_qualification": "After the N=4 initialization, the step-n Jacobian cancellation uses only order-zero restrictions for its source-polynomial corrections.",
+  "consumer": "Extend ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY to every finite embedded-source jet order; refine ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL so finite stages are identified as source-polynomial realizations.",
+  "first_missing_implication": "One fixed source-polynomial pair with the exact global Jacobian identity and a complete retained, missing, and exceptional normalizer ledger.",
+  "review_request": "Fresh independent Luna proof audit of the triangular quotient induction and degree recurrence; do not reuse the author lineage.",
+  "nonclaims": [
+    "No exact global Keller identity for a finite-stage pair.",
+    "No claim that the formal completion lies in C[x,y].",
+    "No full-normalizer exhaustion, prime partition exclusion, m=9 exclusion, or JC2 conclusion."
+  ]
+}

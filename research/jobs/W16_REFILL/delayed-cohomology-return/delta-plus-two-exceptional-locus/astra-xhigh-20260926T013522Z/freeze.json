@@ -1,0 +1,81 @@
+{
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review required",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "job": "W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus",
+  "created_utc": "2026-09-26T01:44:47.187771+00:00",
+  "input_files": {
+    "AGENTS.md": {
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "matches_base_blob": true
+    },
+    "research/AGENTS.md": {
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "matches_base_blob": true
+    },
+    "docs/agent/rules.md": {
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "matches_base_blob": true
+    },
+    "docs/agent/mathematical-contract.md": {
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_base_blob": true
+    },
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/result.md": {
+      "sha256": "c95725b85c47b1b4f42b1b0b519159e7a825a0b0189d86341b3e82ea5cf93a4a",
+      "matches_base_blob": true
+    },
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/review-independent-luna-low/review.md": {
+      "sha256": "9316db75d236e674a28967ceacb6c86c90c51f7a15dde8bc3ef5aea454889a67",
+      "matches_base_blob": true
+    },
+    "research/jobs/W16/strict-delayed/common-root-network/result.md": {
+      "sha256": "ef71071760133d0ecb0517e8a8a8a91ffd6420959cdf7d718438dae540194a4a",
+      "matches_base_blob": true
+    },
+    "research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md": {
+      "sha256": "ca0607aaa0424adce8d90959b1fda023c680c681928112454d7c20c4fbb1fdd4",
+      "matches_base_blob": true
+    },
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md": {
+      "sha256": "afc135d253daa7055f8e25253e005d6ce95e3224b70133537100bd99113a0375",
+      "matches_base_blob": true
+    },
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md": {
+      "sha256": "7f7ba1fa0a334159660acf2f67977dd0ae2387e8221151cfcdd0285dfab3ea07",
+      "matches_base_blob": true
+    },
+    "research/jobs/W16/strict-delayed/strict-tail-control/result.md": {
+      "sha256": "33f82685b03d9f3707cc9dc679ba0e946c23b1673f803ab5589ffbaf1636e675",
+      "matches_base_blob": true
+    },
+    "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md": {
+      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626",
+      "matches_base_blob": true
+    },
+    "research/jobs/W16_REFILL/delayed-cohomology-return/next-class-mod-exacts/astra-xhigh-20260926T013522Z/result.md": {
+      "sha256": "911ef81813b35e81f7d0e71ce618825204f4ebe9152327a209933c51cb9524ff",
+      "matches_base_blob": false
+    }
+  },
+  "capsule_snapshot": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-4/worker-6-scratch/capsule.yaml",
+    "sha256": "c92ca4d53f3840c72d9561d2f5d40dff48ddaa66ae1ddb8e7c56011cc7b849b5"
+  },
+  "output_files": {
+    "result.md": "a10c11a01ecc4a9431674542d87df135b00680736dd64dbf32c194d0a50d9af5",
+    "verify.py": "aafff8d628cbfbfbe37780db9785bd7df53b3b6372f73d994fb474eb7d0c9f9e",
+    "candidate.patch": "26bb86aa389675bd91ce0128468ecfb7ba67b095ab6cbc86e12a3594aea1e2f4"
+  },
+  "patch_scope": "only new result.md and verify.py; unrelated working-tree edits excluded",
+  "oracle": {
+    "command": "timeout 120 python3 verify.py",
+    "exit_code": 0,
+    "sample_d": [
+      4,
+      5,
+      7
+    ],
+    "scope": "exact substitution and hostile/mutated controls; universal proofs in result.md"
+  }
+}

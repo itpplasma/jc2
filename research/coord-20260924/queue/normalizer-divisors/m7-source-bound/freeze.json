@@ -1,0 +1,48 @@
+{
+  "task": "m7-source-bound",
+  "date": "2026-09-24",
+  "base_commit": "f234d6a9b68c81b3aea432897b4703a3766816de",
+  "branch": "main",
+  "author_status": "AUTHOR-PROOF",
+  "disposition": "NARROWED",
+  "candidate": {
+    "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md",
+    "sha256": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "patch_path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/candidate.patch",
+    "patch_sha256": "ee2bad28b91a561bbc22f3a500e6a403ef43eac768c1d14fe8d6874e5efee982"
+  },
+  "source_pin": {
+    "current_base": "f234d6a9b68c81b3aea432897b4703a3766816de",
+    "historical_split_carrier_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+    "input_manifest_sha256": "d03c2dedfc0677bf5a56eb1a570b171e4e827686f720c0507d3d70c23c550c6a"
+  },
+  "inputs": {
+    "research/coord-20260924/strategy-execution/row8c-intersection-budget/result.md": "32a57d8e69e2dbb60f8a9f7f18ed26911e65fee8f2c7a1cc0a51bfe18e7205d0",
+    "research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md": "a8893a7c58969df4852a6c88ad44853c1ad416a5ebdb5fbced13da2e952ef116",
+    "research/coord-20260924/strategy-execution/row8c-intersection-budget/freeze.json": "de5dafbda7ff47e57164a28704011995fb6021cbf31f0f4062c3e69862587b82",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/freeze.json": "328bd683c114291a359172b216f6dd183911688bba47d3128fefe11c868a55b8",
+    "research/coord-20260924/row8c-actual-adapter/proof.md": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+    "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+    "research/coord-20260924/row8c-actual-adapter/freeze.json": "aacc6e1e7f395e5677ef03157c457569d9f4e42ded73bc38a4f827516bbe5ec4",
+    "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134",
+    "research/coord-20260924/row8c-global-active-support/freeze.json": "ff72b4feb41b35ccd084beb67d2caa0e7bcc8d7ac61b0fee3031b3796f318f91",
+    "research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md": "73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364",
+    "research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md": "0cd88995106692784482d23efaad7dba5d1efd8684bbda6bc20a1b64b9fe6af7",
+    "research/coord-20260924/strategy-execution/row8c-third-component-geometry/freeze.json": "b9efa9d9bd4116ec5e59c6b5dd411f367a568eef58b7dc216f0c49e9bee505a6",
+    "literature/chau-2004.pdf": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-index-placement-max/application.md": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-index-placement-max/proof.md": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d"
+  },
+  "review": {
+    "status": "INDEPENDENT-PASS-WITH-SCOPE",
+    "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md",
+    "sha256": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "receipt_path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-freeze.json",
+    "receipt_sha256": "e8b1971dbd6a85084c64b334e5b33e8cf024e25a097aadffdfc85e9340f1a80a",
+    "reviewed_freeze_sha256": "a072548657d6fb3dbc15a4c35038b4f9ab4ce3cdca94bd4d96ff5a70f869b654"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "task": "W16 simultaneous original-source linear frame for finitely many actual missing primes",
+  "base_commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+  "preexisting_tracked_worktree_diff_sha256": "50a425b248a63ce8fbce802c8fdfedf621e6be3d82ecd0f971aeead56534d5d1",
+  "preexisting_worktree_note": "The repository already contained numerous unrelated modified and untracked files. The preexisting diff digest records git diff --binary HEAD, which does not include untracked files; none were altered outside this child.",
+  "inputs": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/autonomous-20260922/singular-chart/review-luna/review.md": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/result.md": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+    "research/jobs/W16/chart-coverage/actual-overlap/result.md": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6",
+    "research/jobs/W16/strategy-astra-max-20260925/children/kummer-common-cover/result.md": "58b52732de6d61558b634de7d0f5ecb61f0c7148a9196f912b6d21909187268b",
+    "research/jobs/W16/strategy-astra-max-20260925/sources/bgv-local.txt": "5c6289400332d114d8adfade5535ffc71d677026ba85b28610545428071c8dfa"
+  },
+  "output": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md",
+  "output_sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+  "candidate_patch_sha256": "749c57959e552200c388614d41ddf5888ebbdd3931e1d1dd40ac1590ea0b0326",
+  "status": "conditional proof; no promotion"
+}

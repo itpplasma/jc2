@@ -1,0 +1,50 @@
+{
+  "status": "AUTHOR-LEVEL; independent review required",
+  "role": "Astra xhigh research worker 1.6; no independent review performed",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "capsule": {
+    "id": "W16/delta-one-survivor-lifts/quartic-two-simple",
+    "snapshot": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-1/worker-6-scratch/capsule.yaml",
+    "sha256": "38d2a9f73762ea890044e828c8116f42bd7317607e9b589f801cfddbc9af0636"
+  },
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md": "31fb4d7ff374a9552fb4bc3308d8612bed0fc19842e8a790664efe5b3d25efec",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/result.md": "a3996dda0c6c84794e041ea6e0b368f74c245617224312fbfa7584c57779073b",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/correction-r2-solved-formula-20260925/result.md": "394604ee170a40a1f3bfe00ee29bf244a487486b75cd464d12720ae750533e6c",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-coupled-prefix-20260925/result.md": "584c2ab0b4dace3b20f24de83bf7b291dd5a97bf08e30cbfc6fd964e2f1e20f4",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/result.md": "78eb5077b12c5e0a27bd38cc8c11a68d2a70d218cb1c5b6004fe0e2e511f878d",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/review-independent-luna-max-20260925/review.md": "4bea2c7b9124dbcc08ad147691bbc8fbc4bba89156968b5cc57509daa8f87e00",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/result.md": "c62579155e0f249ce7cab1498f00120d06b069f640bb26766c81b48dd252f0e7",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/review-independent-luna-20260925/review.md": "34418c8bd4eaf89385b6f77833a9b8d6e6bca2f60b04aaf60b401228a3ec1c5e",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r21-r27-wronskian-20260925/result.md": "0749f8a16123a593fa4adc43ed9afec3debed3ce7a8bb99606cc9a027b2deb0e",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r21-r27-wronskian-20260925/review-independent-luna-review-20260925/review.md": "1738fa75368a68e71bb953555d8d728f6fad8f49ee3f449269bbff3c1d8132d9",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r21-r27-modular-lift-20260925/result.md": "d50302499ed8f6dd7e6caa2d52f7803cae0ec0b0df178f063da5c330abdbbc49"
+  },
+  "artifacts_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/result.md": "5e327436953229a50417f7c2d587d5cd856c6aecc94954a4cf21b9baf75ec609",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/verify_first_layer_obstruction.py": "dce2f72261c4f7dd64cf1f7d551d808d2e15d46dac1ca6af80ed6ada97afd9ef"
+  },
+  "patch": {
+    "sha256": "3759c5c8be78e045ee908947be6c456ec1db3f74648141eb680b225ac2dc696c",
+    "bytes": 11750,
+    "scope": [
+      "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/result.md",
+      "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/verify_first_layer_obstruction.py"
+    ],
+    "recipe": "Concatenate git diff --no-index --binary -- /dev/null RELATIVE_PATH in sorted path order from repo root; freeze.json is metadata and excluded."
+  },
+  "verification": {
+    "command": "timeout 120s python3 research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/verify_first_layer_obstruction.py",
+    "exit_code": 0,
+    "result": "PASS: universal Xi1 algebra; repaired R1/J1; three marked positions; old and weak repairs rejected; content signs and zero-J control checked.",
+    "scope": "Exact algebra and bounded controls; universal proof is in result.md."
+  }
+}

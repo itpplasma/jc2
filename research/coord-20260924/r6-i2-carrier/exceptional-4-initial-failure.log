@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/usr/bin/sage", line 5, in <module>
+    from sage.cli.__main__ import main
+  File "/usr/lib/python3.14/site-packages/sage/cli/__main__.py", line 9, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/usr/lib/python3.14/site-packages/sage/cli/__init__.py", line 56, in main
+    return RunFileCmd(options).run()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/sage/cli/run_file_cmd.py", line 50, in run
+    eval(compile(open(input_file, 'rb').read(), input_file, 'exec'), sage_globals())
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/sage_3rhobe5n/exceptional7q0o1jid.sage.py", line 8, in <module>
+    v=QQbar(sys.argv[_sage_const_1 ]) if sys.argv[_sage_const_1 ]!='sqrt2' else QQbar(_sage_const_2 ).sqrt()
+      ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sage/structure/parent.pyx", line 899, in sage.structure.parent.Parent.__call__
+    return mor._call_(x)
+  File "sage/structure/coerce_maps.pyx", line 92, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_
+    raise
+  File "sage/structure/coerce_maps.pyx", line 87, in sage.structure.coerce_maps.DefaultConvertMap_unique._call_
+    return C._element_constructor(x)
+  File "/usr/lib/python3.14/site-packages/sage/rings/qqbar.py", line 1647, in _element_constructor_
+    return AlgebraicNumber(x)
+  File "/usr/lib/python3.14/site-packages/sage/rings/qqbar.py", line 4910, in __init__
+    AlgebraicNumber_base.__init__(self, QQbar, x)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/sage/rings/qqbar.py", line 3737, in __init__
+    raise TypeError("Illegal initializer for algebraic number")
+TypeError: Illegal initializer for algebraic number

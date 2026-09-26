@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "sampled_n_exact_checks": [
+    {
+      "n": 1,
+      "P_at_boundary": 5,
+      "P_x2": "-15",
+      "residue_xdy": "-45*c"
+    },
+    {
+      "n": 2,
+      "P_at_boundary": 8,
+      "P_x2": "-36",
+      "residue_xdy": "-108*c"
+    },
+    {
+      "n": 3,
+      "P_at_boundary": 11,
+      "P_x2": "-66",
+      "residue_xdy": "-198*c"
+    },
+    {
+      "n": 5,
+      "P_at_boundary": 17,
+      "P_x2": "-153",
+      "residue_xdy": "-459*c"
+    }
+  ],
+  "selected_factor_primitive": "xy-(2/5)PQ",
+  "mutated_primitive_rejected": true,
+  "zero_complementary_residue_rejected": true,
+  "positive_Keller_cusp_control": "PASS",
+  "non_Keller_all_factor_reverse_control": "PASS",
+  "polynomial_differential_divisibility_oracles": "PASS",
+  "universal_scope": "All n>=1 by the symbolic argument in result.md"
+}

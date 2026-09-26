@@ -1,0 +1,6 @@
+s= 3 original intersection= -t**2*(3*t**4 + 12*t**2 - 4*t + 12)
+ translated: all 6 mutual points smooth/transverse; both cusps avoided
+ exact nonabelian cusp quotient, disjoint smooth factor, mutant rejected
+s= 5 original intersection= -t**2*(3*t**8 + 20*t**6 + 40*t**4 - 4*t**3 + 40*t**2 + 20)
+ translated: all 10 mutual points smooth/transverse; both cusps avoided
+ exact nonabelian cusp quotient, disjoint smooth factor, mutant rejected

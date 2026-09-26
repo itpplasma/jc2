@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "source_base": "612b3d6b92735ffec6d5ba4c898695a4e0d53cf2",
+  "command": "python check.py --output verification.json",
+  "environment": "Python 3; SymPy 1.14.0",
+  "proof_status": "AUTHOR-PROOF; independent review pending",
+  "scope": "Finite exact regression only. Universal proof is in proof.md. This compact report summarizes the full reproducible JSON printed by check.py.",
+  "cellular_comparisons": 4266,
+  "relative_pairs": 1422,
+  "exponents": "N, 3*N, 5*N for each enumerated pair",
+  "cases": [
+    {"N":5,"e":3,"pairs":6,"genera":{"0":6}},
+    {"N":5,"e":4,"pairs":4,"genera":{"0":4}},
+    {"N":7,"e":4,"pairs":24,"genera":{"0":24}},
+    {"N":7,"e":5,"pairs":20,"genera":{"0":20}},
+    {"N":7,"e":6,"pairs":36,"genera":{"0":6,"1":30}},
+    {"N":9,"e":5,"pairs":120,"genera":{"0":120}},
+    {"N":9,"e":6,"pairs":120,"genera":{"0":120}},
+    {"N":9,"e":7,"pairs":252,"genera":{"0":42,"1":210}},
+    {"N":11,"e":7,"pairs":840,"genera":{"0":840}}
+  ],
+  "integer_smith_examples_at_n_N": [
+    {"N":5,"e":3,"free_rank":0,"torsion":[]},
+    {"N":5,"e":4,"free_rank":0,"torsion":[2,2]},
+    {"N":7,"e":4,"free_rank":0,"torsion":[]},
+    {"N":7,"e":5,"free_rank":0,"torsion":[2,2]},
+    {"N":7,"e":6,"free_rank":0,"torsion":[2,2,2,2]},
+    {"N":9,"e":5,"free_rank":0,"torsion":[]},
+    {"N":9,"e":6,"free_rank":0,"torsion":[2,2]},
+    {"N":9,"e":7,"free_rank":0,"torsion":[2,2,2,2]},
+    {"N":11,"e":7,"free_rank":0,"torsion":[2,2]}
+  ],
+  "nontrivial_center_hypothesis_test": "N=9,e=6,n=3 representation correctly rejected",
+  "independent_review": "NOT PERFORMED",
+  "formal_verification": "NOT PERFORMED"
+}

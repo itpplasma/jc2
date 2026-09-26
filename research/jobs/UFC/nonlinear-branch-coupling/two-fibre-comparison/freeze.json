@@ -1,0 +1,25 @@
+{
+  "job": "UFC/nonlinear-branch-coupling/two-fibre-comparison",
+  "base": "770d870f66b58c6869f3ddec12554760425113af",
+  "source_ref": "working-tree; base is checkout HEAD at task start",
+  "claim_scope": "The difference of complete Abel defects is zero on any two smooth fibres; singular component Picard classes have no canonical cross-fibre identification in the stated data; whole-fibre numerical comparison recovers RH-P. This is a no-go for that proposed invariant from cited identities, not a no-go for additional source geometry or every nonlinear consequence.",
+  "result": "research/jobs/UFC/nonlinear-branch-coupling/two-fibre-comparison/result.md",
+  "result_sha256": "ff349d4916af9a83952999ab52ef746a522e77f3ffe72581efff3890d57e2e81",
+  "candidate_patch": "research/jobs/UFC/nonlinear-branch-coupling/two-fibre-comparison/candidate.patch",
+  "candidate_patch_sha256": "4be4ca46072be354a91f2ad26476e788c0a44e56257a8a8cafee560fa0559bcc",
+  "inputs_worktree": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "9ddb945372c689e036c80f2d8e0e3a3e4bc79003d4f2dbd76875174b6ba87451",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/UFC/relative-picard/normal-function/result.md": "1321639234485699ac498aab0e78820e120643b2512eb6b65e6f3745499929cd",
+    "research/jobs/UFC/relative-picard/normal-function/review-independent-luna-low/review.md": "86a7592457bba4345b0983575fbacc9501dc017ccf8afd7959b732084b95ba60",
+    "research/jobs/UFC/relative-picard/specialization/result.md": "06191385ce803f7516718f1fecd46953d81ca7ea3e14ff8596a30d86575343a3",
+    "research/coord-20260924/queue/ufc/vertical-specialization/result.md": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+    "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82",
+    "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176",
+    "research/jobs/UFC/pointwise-gamma/gamma-control/result.md": "caad3f77397337a6704bd905c39714a6e75e06bca799d66075b3a7a32b5a4511",
+    "research/jobs/UFC/pointwise-gamma/gamma-control/review-independent-luna-low/review.md": "a038fbb2492888a1e1ce332e5d26d75d0b819df83b017952ecbd972e436ce86a"
+  },
+  "review_status": "No new independent review claimed; exact prior Luna reviews and source/input hashes are cited."
+}

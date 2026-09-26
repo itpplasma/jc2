@@ -1,0 +1,6 @@
+{
+  "base": "22ab5f66124dcb48d133a94acf256a33e9284522",
+  "candidate_patch_sha256": "4e540b04ae05a0ffb7c94acc7451eb4d5fefb5e03c27f2949011de9831c42ed1",
+  "proof": "research/coord-20260924/row8c-width-orbit/orbit-result.md",
+  "scope": "scoped source-coordinate orbit analysis; not a Keller source construction"
+}

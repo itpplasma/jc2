@@ -1,0 +1,19 @@
+{
+  "kind": "m7_actual_conductor_dualizing_module_extension",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "base_tree": "1420464920b9d6c7c088f3132f6369faa9384669",
+  "scope": "ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation; actual m=7 carrier only; formal cusp isolated",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/result.md",
+  "sha256_artifact": "da5ca2172842629aa4704b3b797cf70048eb8ff7891ed2c31dd47075330f8e40",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/candidate.patch",
+  "sha256_worktree_patch": "f238de862f54c5dcced1da8bf3f173ca0ada6fea2238db988cad8a249a8dcda3",
+  "review_status": "author derivation; independent read-only audit PASS-WITH-SCOPE (review-independent-audit.md); not a Luna promotion review",
+  "inputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b"
+  },
+  "reviews": {
+    "review-independent-audit.md": "cf35242cb3d39dfc2b0992d2626b518fab086d84c2a2db6b0765d7abf24b2175"
+  }
+}

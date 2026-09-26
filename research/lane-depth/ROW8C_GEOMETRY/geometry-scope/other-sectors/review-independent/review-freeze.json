@@ -1,0 +1,47 @@
+{
+  "status": "FROZEN INDEPENDENT REVIEW INPUTS",
+  "review_scope": "Exact same-source complete-support and prime-marking transport from the reviewed distinct-image split-chart carrier to the registered G14 singleton (4,5) sector and the R4 mu=11, r=5 carrier.",
+  "base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "observed_head": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/other-sectors/result-20260925.md",
+    "sha256": "34cb1a0d35027428f746f3a22d6c2439ada55496853be4b22c81e32716aabad6",
+    "patch_format": "SHA-256 of git diff --no-index -- /dev/null candidate",
+    "patch_sha256": "966a25fbb6a87cedaa9c6035c131a454dbd84181b17618f537d831915cff492e"
+  },
+  "packet_freeze": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/other-sectors/freeze-20260925.json",
+    "sha256": "06da97fb8dceba54ba7fc33b56b0a12f3bef2890517ffb1c2ca20b693cfad5b0",
+    "input_pins_verified": 21,
+    "input_pin_mismatches": 0
+  },
+  "supplemental_primary_inputs_sha256": {
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/freeze.json": "328bd683c114291a359172b216f6dd183911688bba47d3128fefe11c868a55b8",
+    "research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md": "73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364",
+    "research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md": "0cd88995106692784482d23efaad7dba5d1efd8684bbda6bc20a1b64b9fe6af7",
+    "research/coord-20260924/strategy-execution/row8c-third-component-geometry/freeze.json": "b9efa9d9bd4116ec5e59c6b5dd411f367a568eef58b7dc216f0c49e9bee505a6",
+    "research/coord-20260924/row8c-actual-adapter/proof.md": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+    "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+    "research/coord-20260924/row8c-actual-adapter/freeze.json": "aacc6e1e7f395e5677ef03157c457569d9f4e42ded73bc38a4f827516bbe5ec4",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e",
+    "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/result-v2.md": "19117306e947c4c02004f78b0e546c8f882d10cc52eff1a65156f40e22d9e69b",
+    "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/review-luna-independent/review.md": "d54de0e66d6773b4690b836dfbc1193628ce49fe6f64f514376dd87a814d7112",
+    "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/m7-m9-cover/repair-20260925/freeze.json": "36bafb482d8dc707e17d17b76c42d418a8ea0ff4852b195945b32a4b77a62daa",
+    "research/coord-20260924/G14-source-critical-value/result.md": "4e30c5d7bbae6534202ae1d53feb01edfb1c181af3c397f5e42aaccbc9140aaf",
+    "research/coord-20260924/G14-source-critical-value/review-luna-low/review.md": "3efe063b5df772d54590b1a0f7f96f730176108f1a207b40ff887c6f7cb9b186",
+    "research/coord-20260924/G14-source-critical-value/freeze.json": "69802f17dda5c638924b45fa4223eccf9c7eca804c48f7dd614a1bd39867a202",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md": "e9baa03879edc3a745c6584d11d40de7ecd32b98531404917eb7934b11d7f58c",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md": "fe535170a5419c51b6eddb3d27237c74d68e7c16be491aace4d093a8d0961d16",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/freeze.json": "2250040b7f747c419b29c35d2c89e210fa708633d1b2bee14d980bc8ad15d0d9",
+    "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md": "f3c9e423b6a42b417c7b1f7b74b953b5bc6fec7b258bc4c8e80a88c34203fcbf",
+    "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/review-luna/review.md": "236dfd0211af536c045db163ea3ea02f58c2fd5d2bc1e9675052691d539de653",
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/review-luna-low.md": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+    "research/coord-20260924/r4-r5-coverage/dependencies.md": "0c0af46bcac96608865c6d105512f4fc976a09a35228c89c4aad202fc6b3d28f",
+    "research/coord-20260924/r4-r5-coverage/freeze.json": "392735e1032c04787a55f13c771cead8316bfbd89b5c9851e1b51d21c74decd9"
+  }
+}

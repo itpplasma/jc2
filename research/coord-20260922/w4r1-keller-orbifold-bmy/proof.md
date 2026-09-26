@@ -1,0 +1,63 @@
+# Orbifold BMY on the Keller source pair: exact mixture form (**), and the lc wall along Z
+
+Card (Opus frontier author, 23 Sep 2026, base 61145f7e; writes only this directory; first checkpoint)
+- Claim: for S_F = Gamma irreducible polynomial curve, if the source pair (Y, D_inf^Y + Zbar + a Sigmabar) is lc and T_a Q-effective, Langer's BMY gives EXACTLY
+  (**) (mu-d)[T_1^2 - 3 e(A^2\Gamma)] <= d sL(a) + 3 sum_p (n_p-d) e_loc(p;a) + (1-a)^2 J,  sL(a) = 3e_orb_tgt(a) - T_a^2, J = sum_i m_i Zbar_i.Sigmabar.
+  (i)-(iii) of the task are correct as stated; (iii)+Theorem Sigma turn the source into a d : (mu-d) MIXTURE of the target at weight a and at weight 1.
+- Delta_Z verdict: NOT free. Zbar_i^2 = (e_i Gamma~^2 - J_i)/m_i exactly; J_i is a sum of local intersection numbers at finite escape points over Sing Gamma only (none at infinity: the local group at Gamma~ ∩ D_inf is Z^2, local covers are toric).
+- Status: (i)-(iii), (**), Zbar_i^2 formula AUTHOR-PROOF; BMY = Langer 2003 Thm 0.1, QUOTED-CHECKED only from the arXiv abstract/intro page (math/0012180), full paper not read. Identities EXACT-COMPUTATION-SCOPED (check_bmy_bookkeeping.py, sha256 24ea2f3bf6df..., "ALL OK").
+- New wall (not in the sketch): lc with coefficient 1 on Zbar forces every Z_i to be a SMOOTH curve (a unibranch lc boundary germ is normal) and (X_x, Z_x + a Sigma_x) lc at escape points. On the fold cusp this forces a <= 1/2 while T_a is Q-effective only for a >= 2/3: BMY never applies there.
+- Depends on: Theorem A/(B) (IPWS), Theorem Sigma (AP), retained-section-loops (E)(iv) (AP), Langer 2003 Thm 0.1, (0.2.1), Cor 3.7.
+- Dismissal (playbook C3 l.169): kappa-bar(C^2) = -inf concerns the pair with reduced boundary only. Here the interior is the ORBIFOLD (C^2, a Sigma): K_Y+B_src >= pi^*T_a is big once (A^2, a Gamma) is of orbifold log general type, a property of Gamma alone. So the dismissal does not cover (**); it DOES cover every Gamma with T_a not Q-effective for lc a (e.g. AMS lines: PP control).
+- Controls: PP (C* x C): (iii) holds with chi=0 (line 3.3); (**) vacuous, T_a never Q-effective (A^2\Gamma = C*xC), fails at the BMY hypothesis (sect. 4). Fold cusp (chi=0): (iii) exact (-3 e_loc); fails at lc along Z (sect. 5). RK D_4: Omega != C^2 and S_G reducible with Gamma~ = C*; (iii) needs chi(source)=1 and the one-place-at-infinity toric step (sect. 3.4) both fail. C3 control: (**) uses c_1^2 <= 3c_2 on a SURFACE and toric local covers of a curve complement (sect. 3-4); no 3-dimensional analogue is invoked. Briancon: no mate, no pi. Henon: mu=1, d=mu, (**) is 0 <= d sL.
+- First gap: evaluate (**) on B_4 (3,4), L5 (3,5) and the one-component d>=2 profile: needs T_1^2, sL(a), e_loc and J_x (local-cover data) plus the lc check at Z-points over the cusps. Sign of T_1^2 - 3e(A^2\Gamma) decides whether (**) can bound mu-d at all.
+- Flag: progress (no exclusion claimed).
+
+## 1. Setting and notation
+
+F: C^2 -> C^2 Keller, degree mu, S_F = Gamma irreducible, normalization A^1, singular points p with r_p branches, R = sum_p r_p, P = #Sing Gamma, so chi(Gamma) = 1 - sum(r_p-1), chi(Gamma°) = 1 - R, chi(A^2\Gamma) = sum(r_p - 1).
+sigma: W -> P^2 log resolution of Gammabar ∪ L_inf over L_inf only; D_inf reduced total transform of L_inf; Gamma~ strict transform (still singular at finite p); q_inf = Gamma~ ∩ D_inf is ONE transversal point (one place at infinity). T_a = K_W + D_inf + a Gamma~.
+pi: Y -> W normalization in C(source); pi^{-1}(A^2) = X = C^2 ⊔ Z (Theorem A), Z_i ≅_normalization A^1, generic index m_i, e_i = deg(Z_i -> Gamma~); d = mu - sum m_i e_i (retained sheets). Sigma = F^{-1}(Gamma) ⊂ C^2, n_p = #F^{-1}(p). J_i := Zbar_i . Sigmabar (Mumford), J := sum m_i J_i.
+
+## 2. (i) Log ramification (verified)
+
+pi is etale over W \ (Gamma~ ∪ D_inf) (source etale, Z lies over Gamma). Hurwitz K_Y = pi^*K_W + sum_C (e_C - 1) C, so for a curve C over a boundary curve of coefficient b the coefficient in pi^*(K_W + B) - K_Y is 1 - e_C(1-b). Over D_inf (b=1): 1. Over Gamma~ (b=a): Zbar_i has e = m_i -> 1 - m_i(1-a); Sigmabar has e = 1 (F local iso) -> a. Hence
+  pi^*T_a = K_Y + D_inf^Y + sum_i (1 - m_i(1-a)) Zbar_i + a Sigmabar.   (i)  [task sign correct]
+(ii) B_src := D_inf^Y + sum Zbar_i + a Sigmabar, K_Y + B_src = pi^*T_a + (1-a) Zsum, Zsum := sum m_i Zbar_i. Correct.
+
+## 3. Intersection numbers and (iii)
+
+3.1 Projection formula. pi^*Gamma~ = Zsum + Sigmabar, pi_* Zbar_i = e_i Gamma~, pi_*Sigmabar = d Gamma~. Hence Zbar_i . pi^*Gamma~ = e_i Gamma~^2 and, Zbar_i being pairwise disjoint (below),
+  m_i Zbar_i^2 = e_i Gamma~^2 - J_i,   Zsum^2 = (mu-d) Gamma~^2 - J,   Sigmabar^2 = d Gamma~^2 - J.
+3.2 Where curves over Gamma~ meet. Over a smooth point of Gamma (finite) the local group is Z, local covers cyclic, each local component contains ONE branch over Gamma. Over q_inf (normal crossing Gamma~ + D_inf component) the local group is Z^2; each connected local cover is normal toric (cyclic quotient) and the preimage of the Gamma~-axis in it is irreducible. So two distinct branches over Gamma~ never meet over q_inf or over smooth finite points. Zbar_i ∩ Zbar_j = ∅ (Theorem A in X, plus this at infinity). J_i is therefore a finite sum of local numbers (Z_i . Sigma)_x at points x ∈ Z over Sing Gamma where Sigma-sheets escape (Lemma E(iv): r_p(d - n_p) escaping branch-sheets at p). Each (Z_i.Sigma)_x is determined by the local cover of (B_p, Gamma) given by the G_p-orbit O_x (topological linking data). So Zbar_i^2 is LOCAL + Gamma~^2: not free.
+3.3 (iii) Euler. e_orb(C^2, a Sigma) = e(C^2\Sigma) + (1-a) e(Sigma \ Sing) + sum_{x ∈ Sing Sigma} e_loc(x;a). Here e(C^2\Sigma) = mu e(A^2\Gamma) (finite etale), e(Sigma) = chi(source) - mu e(A^2\Gamma), Sing Sigma = n_p points over each p, each germ ≅ (Gamma,p). Subtracting mu e_orb_tgt(a):
+  e_orb_src - mu e_orb_tgt = -(1-a)(mu - chi(source)) + sum_p (mu-n_p)((1-a) - e_loc(p;a)).   (iii) [task correct for chi = 1]
+With Theorem Sigma (sum_p [mu - n_p - r_p(mu-d)] = d - 1) and chi(Gamma°) = 1 - R this is equivalent to
+  e_orb_src = d e_orb_tgt(a) + (mu-d) e(A^2\Gamma) + sum_p (n_p - d) e_loc(p;a).   (iii')
+Checked symbolically (3 singular points, all r_p, n_p, e_loc symbolic) in check_bmy_bookkeeping.py.
+3.4 Where the plane enters: chi(source) = 1 in (iii) and in Theorem Sigma; Theorem A (Z_i unibranch, disjoint, A^1-normalized) in 3.1-3.2; one place at infinity of Gamma (Theorem A + polynomial curve) for the single toric point q_inf. RK D_4 fails 3.4: Gamma~ = C* has two places at infinity and chi(Omega) != 1.
+
+## 4. BMY statement used, and the exact mixture form (**)
+
+Langer 2003 (Proc. LMS 86, 358-396), Thm 0.1, as quoted on arXiv math/0012180 (abstract/intro only, NOT the full proof read): X normal projective surface, D = sum a_i D_i, 0 <= a_i <= 1, (X,D) log canonical, some multiple of K_X + D effective. Then 3 e_orb(X,D) >= (K_X+D)^2. (0.2.1): at an lc point that is not a quotient singularity e_orb(x) = 0; Cor 3.7: e_orb multiplicative under finite maps with K_Y + D' = pi^*(K_X+D). Status QUOTED-CHECKED (intro statement only). Not used: Megyesi (Kollar et al., Flips and Abundance ch. 10), Kobayashi-Nakamura-Sakai, Miyaoka 2008 (the Zariski positive-part version P^2 <= 3 e_orb); none read. Langer's form uses (K+D)^2, not vol, which makes the source side EXACT: no Zariski decomposition, no Delta_Z estimate.
+Hypotheses on the source: (H1) T_a Q-effective (then K_Y + B_src = pi^*T_a + (1-a)Zsum is). (H2) (Y, B_src) lc. Over q_inf and over D_inf the local covers are toric with toric boundary: lc. Over smooth points of Gamma: cyclic covers of a smooth germ, lc. At Sigma-points over p: lc iff a <= lct(Gamma,p) (same as target). At Z-points x over p: (LC_x) (X_x, Z_x + a Sigma_x) lc. (LC_x) with coefficient 1 on Z_x forces Z_x normal (inversion of adjunction: an lc centre curve of coefficient 1 is seminormal; unibranch + seminormal = smooth). So (H2) requires EVERY Z_i SMOOTH at every point, plus a local threshold at escape points. This is a new, checkable local condition.
+Since B_src's coefficient-1 part is D_inf^Y ∪ Zbar and e_orb vanishes on lc points of it, e_orb(Y,B_src) = e_orb(C^2, a Sigma) given (iii'). Expanding with 3.1,
+  (K_Y+B_src)^2 = mu T_a^2 + 2(1-a)(mu-d) T_a.Gamma~ + (1-a)^2[(mu-d)Gamma~^2 - J] = d T_a^2 + (mu-d) T_1^2 - (1-a)^2 J,
+where T_1 = T_a + (1-a)Gamma~ = K_W + D_inf + Gamma~ (identity checked). Langer's inequality becomes
+  (**) (mu-d)[T_1^2 - 3 e(A^2\Gamma)] <= d sL(a) + 3 sum_p (n_p - d) e_loc(p;a) + (1-a)^2 J.
+Reading: the source is a d : (mu-d) mixture of the target pair at weight a (retained sheets) and the target at weight 1 WITHOUT point terms (Z-sheets, whose points carry e_orb 0), corrected by the n_p point terms and the escape intersections J >= 0. The task's form with Delta_Z is equivalent: Delta_Z (Langer version) = 2(1-a)(mu-d)T_a.Gamma~ + (1-a)^2((mu-d)Gamma~^2 - J) exactly; the first-order gain uses T_a.Gamma~ (not P_a.Gamma~; P_a enters only in a vol-version). The "Zariski-negative absorption" is exactly the -(1-a)^2 J term, local at escapes.
+
+## 5. Controls, exact
+
+Fold cusp W(z,w) = (z^3+wz, w), X = C^2, Z = {w = -3z^2} (smooth, m=2, e=1), Gamma = {4w^3+27u^2=0}, mu=3, d=1, chi(source)=0. Exact: W^*(4w^3+27u^2) = (w+3z^2)^2 (4w+3z^2), so Sigmabar = {4w+3z^2=0}; resultant in z is -9z^2, so J_0 = 2 at the single escape point 0 over the cusp (n_0 = 0). (iii) with chi=0: -(1-a)3 + 3((1-a) - e_loc) = -3 e_loc; direct count: e(source\Sigma) = 0, e(Sigma = C*) = 0 so e_orb_src = 0, e_orb_tgt = e_loc(cusp) (e(A^2\Gamma) = 0, e(Gamma\0) = 0): difference -3 e_loc. MATCH. (LC_0): Z and Sigma smooth with contact 2, second blow-up has log discrepancy 1 - 2a, so lc iff a <= 1/2. T_a pushes to (3a-2)L on P^2, so (H1) needs a >= 2/3. Hence NO a satisfies (H1)+(H2): the fold control fails at (H2), sect. 4. (It also fails (iii') because (iii') used chi(source)=1.) Good: a real map never violates (**) through this door.
+PP u = z^m+w^2+w^3, v = w on C* x C: Gamma = {u = v^2+v^3} ≅ A^1 smooth, d = 0, Sigma empty, P = 0. (iii) chi=0: -(1-a)mu; direct: e_orb_src = e(C*xC) = 0, mu e_orb_tgt = mu(1-a). MATCH. (H1) fails for all a < 1 (and a = 1): A^2\Gamma ≅ C* x C by AMS, so K+D+aGamma is never Q-effective (else pi^*T_a <= K_Y + B_src would make kappa-bar(C*xC) >= 0). This is exactly where the playbook's kappa-bar = -inf dismissal applies.
+RK D_4 G = tau_2 o (x+y^2,y) o tau_2: S_G ⊇ {16 s t^4 = 1} ≅ C* (two places at infinity), S_G reducible, Omega != C^2: sect. 1 setting and 3.4 fail (no single toric q_inf, chi(Omega) != 1). Not evaluated numerically here.
+Oracle limits: the checks are algebraic identities plus one explicit map; the only independent behavioural check is the direct fold/PP Euler count against (iii). Target quantities T_1^2, sL(a), e_loc were NOT computed (parallel Sonnet task).
+
+## 6. Decision at the checkpoint
+
+(a) (*) does NOT reduce to the target BMY: by (**) it adds the weight-1 term (mu-d)[T_1^2 - 3 e(A^2\Gamma)], a pure invariant of Gamma, and it bounds mu - d whenever
+  kappa(Gamma) := T_1^2 - 3 e(A^2\Gamma) > 0:  mu - d <= [d sL(a) + 3 sum_p (n_p-d) e_loc(p;a) + (1-a)^2 J]/kappa(Gamma).
+Note T_1 is on W WITHOUT resolving the finite singularities. On the full log resolution W' of Gamma ∪ L, log BMY for A^2\Gamma (if of log general type) bounds (K_{W'}+D')^2 <= 3 e(A^2\Gamma), and T_1^2 = (K_{W'}+D')^2 + sum_p c_p with c_p := -(sum_E a_E E)^2 >= 0, a_E = A(E) - mult_E(Gamma) the log discrepancies of (C^2,Gamma) at p (K'+D' = sigma^*T_1 + sum a_E E, exceptional lattice negative definite); c_p > 0 iff some a_E != 0, e.g. ordinary cusp: a = 0,0,-1, c_p = 1. So kappa(Gamma) > 0 is possible exactly because of cusps: the sign is decided by the local cusp defects vs the global log slack of A^2\Gamma. This is new, and specific to the curve.
+(b) The price: (H2) needs all Z_i smooth and (LC_x) at escape points; the fold control shows this can cut a below the Q-effectivity threshold. With intermediate coefficient c_i in [1 - m_i(1-a), 1] on Zbar_i the interior becomes the orbifold (X, c Z + a Sigma); (iii) then uses chi(X) = 1 + s (Theorem A) and (B) directly, and (H2) weakens. This interpolation is the natural repair and is not done here.
+(c) Nothing is excluded yet. Next decisive test (owner: next author, needs the Sonnet s(a) data): for B_4, L5 and the L5-type d=3 profile compute T_1^2, e(A^2\Gamma) = sum(r_p-1), sL(a) at a = 1-1/k below lct, the local covers at the cusps (smoothness of Z_x, J_x, LC_x) from the reviewed rho data, and evaluate (**). A strict violation on an admissible profile would be a claimed exclusion; kappa(Gamma) <= 0 with sL >= 0 makes (**) empty for that curve.

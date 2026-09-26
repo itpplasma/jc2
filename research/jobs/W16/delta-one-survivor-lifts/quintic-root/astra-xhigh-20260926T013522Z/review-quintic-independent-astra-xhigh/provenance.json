@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "verdict": "PASS",
+  "reviewed_scope": "Conditional exclusion of all quintic-root strict delta-one profiles for the same constant-nonzero-Jacobian polynomial pair in I=C[t,st,s^2*t,s^3*t+s], including every even d>=6 and both exponent orientations in the assigned capsule; no chart admission or W16/JC2 conclusion.",
+  "first_bad_bridge": null,
+  "reviewer": {
+    "role": "fresh independent mathematical reviewer",
+    "requested_model": "gpt-6-astra",
+    "requested_reasoning_effort": "xhigh",
+    "user_explicit_override": true,
+    "subagents_used": false,
+    "other_reviews_consulted": false,
+    "author_consensus_used": false
+  },
+  "time": {
+    "started_utc": "2026-09-26T01:45:31Z",
+    "mathematical_audit_completed_utc": "2026-09-26T01:51:12.186513+00:00",
+    "budget_seconds": 1200,
+    "artifacts_verified_utc": "2026-09-26T01:52:10.749824+00:00"
+  },
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_final_verification": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "candidate": {
+    "frozen_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-1/review-quintic/candidate-frozen.md",
+    "sha256": "baa5b3d745f92ca64f4b9f3ab0d7209b7f56a97b4b64d02a8a9de7749d6926b8",
+    "freeze_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-1/review-quintic/freeze.json",
+    "freeze_sha256": "f7fb766920596dbf3bf7be39bb84c1f48b55367c29c3ce314228278ea54c76f6",
+    "metadata_hash_matches": true,
+    "source_path": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/lead-quintic-exclusion.md",
+    "source_absent_at_base": true,
+    "canonical_addition_patch_sha256": "ea0d3f2b3d184240406832ffbee05e0fa16d2fae3e41581a872505bfec85d7c7",
+    "patch_construction": "Python: 'diff --git a/'+source+' b/'+source+'\\nnew file mode 100644\\n' + ''.join(difflib.unified_diff([],candidate_text.splitlines(keepends=True),fromfile='/dev/null',tofile='b/'+source)); UTF-8 bytes.",
+    "patch_scope": "Exact reviewed candidate addition reconstructed from frozen bytes at the supplied base; excludes unrelated worktree edits."
+  },
+  "read_inputs": [
+    {
+      "path": "AGENTS.md",
+      "base_sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "worktree_equals_base": true
+    },
+    {
+      "path": "research/AGENTS.md",
+      "base_sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "worktree_equals_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "base_sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "worktree_equals_base": true
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "base_sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "worktree_equals_base": true
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "base_sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+      "worktree_equals_base": true
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md",
+      "base_sha256": "e6895ed331f8c95e5515156f1248159d16a255f841ab4c13177bbc8603fa6fb6",
+      "worktree_equals_base": true
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "base_sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+      "worktree_equals_base": true
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md",
+      "base_sha256": "169155d82882f7b069f45585166cc37ba524f7493d90d5c3cc1cdb6a0e3436dc",
+      "worktree_equals_base": true
+    }
+  ],
+  "read_depth": {
+    "AGENTS.md": "full",
+    "research/AGENTS.md": "full; no deeper applicable AGENTS.md found",
+    "docs/agent/mathematical-contract.md": "full, applying Source or carrier transfer and Exact computation or universalization",
+    "docs/agent/rules.md": "Evidence section only",
+    "scripts/proof_context.py": "executed assigned job only; not read as mathematical evidence",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md": "full base-commit capsule; reconstructed its adapter directly",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "lines 1-100 at base, including complete power and Jacobian definitions and ODE coefficient conventions",
+    "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md": "first 85 lines at base; classification is not required for the conditional exclusion"
+  },
+  "skill": {
+    "path": "/home/ert/.codex/skills/proof-audit/SKILL.md",
+    "sha256": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d"
+  },
+  "algebra": {
+    "coefficient_field": "C for the theorem; exact rational-function arithmetic over Q in independent formal symbols for the oracle",
+    "variables": "x,t for the shifted vector field; u,v for the original marked chart; z for the full reversed-t polynomials; C,H,T,B,b1,b0 and other named coefficients are formal parameters",
+    "denominators": "kappa!=0 throughout; C!=0 after quintic specialization; B_0 inverted only in C(s)[[z]]; a(x) inverted only on x!=0. b0=0, beta=H with both c cases, and every residual degree are handled separately.",
+    "saturation": "No saturation or Groebner computation is used.",
+    "degree_cutoff": "deg N<=6 is proved by the global residue identity; finite checks do not establish this bound.",
+    "independent_behavioral_oracle": "Reconstructs Euler identities, chart transport, elimination numerator and determinant from differential operations; does not compare repository text or patch state.",
+    "oracle_source_sha256": "ccc5e494cf5317d5a3b1f62bb587c4a5d601dee2e8a22ede4e168c3c3f2f1b32",
+    "oracle_source": "import sympy as S\nimport json\nx,t,u,v,z=S.symbols('x t u v z')\nC,H,T,B,b1,b0,h,k,kap,lam=S.symbols('C H T B b1 b0 h k kap lam')\nchecks=[]\ndef zero(name,expr):\n    assert S.simplify(S.expand(expr))==0, (name,S.simplify(expr))\n    checks.append(name)\ndef nonzero(name,expr):\n    assert S.simplify(expr)!=0, name\n    checks.append(name)\nP=S.Function('P')(x,t);Q=S.Function('Q')(x,t)\nJ=S.diff(P,x)*S.diff(Q,t)-S.diff(P,t)*S.diff(Q,x)\nf=(h*P*S.diff(Q,t)-k*S.diff(P,t)*Q)/kap\ng=(k*Q*S.diff(P,x)-h*P*S.diff(Q,x))/kap\nzero('Euler P from exact J',f*S.diff(P,x)+g*S.diff(P,t)-h*P*J/kap)\nzero('Euler Q from exact J',f*S.diff(Q,x)+g*S.diff(Q,t)-k*Q*J/kap)\nzero('Euler divergence',S.diff(f,x)+S.diff(g,t)-(h+k)*J/kap)\nA=S.Function('A')(z);BB=S.Function('B')(z)\nR=BB**h-lam*A**k\nOm=k*S.diff(A,z)*BB-h*A*S.diff(BB,z)\nzero('power differential identity',BB**(h-1)*Om-k*S.diff(A,z)*R+A*S.diff(R,z))\nfor hh,kk,dd in [(2,3,2),(3,2,2)]:\n    pp,qq=dd*hh,dd*kk\n    AA=sum(S.Integer(i+2)*z**i for i in range(pp+1))\n    AB=sum(S.Integer(2*i+3)*z**i for i in range(qq+1))\n    oo=S.Poly(kk*S.diff(AA,z)*AB-hh*AA*S.diff(AB,z),z)\n    assert oo.degree()<=pp+qq-2\n    zero('endpoint cancellation '+str((hh,kk)),oo.nth(pp+qq-2)-(hh*AA.coeff(z,pp)*AB.coeff(z,qq-1)-kk*AA.coeff(z,pp-1)*AB.coeff(z,qq)))\na6,a5,a4,a3,a2,a1,a0,b4,b3,b2,bb1,bb0,c1,c0=S.symbols('a6 a5 a4 a3 a2 a1 a0 b4 b3 b2 bb1 bb0 c1 c0')\naa=a6*x**6+a5*x**5+a4*x**4+a3*x**3+a2*x**2+a1*x+a0\nbb=b4*x**4+b3*x**3+b2*x**2+bb1*x+bb0\nff=aa*t+bb; gg=-S.diff(aa,x)*t**2/2+(H-S.diff(bb,x))*t+c1*x+c0\nV=x**3*t+x\nev=S.expand((ff*S.diff(V,x)+gg*S.diff(V,t)).subs(t,(v-x)/x**3))\nexpected=x**3*(c1*x+c0)+(2*aa-x*S.diff(aa,x)/2)/x**2+x*S.diff(bb,x)-2*bb-x*H\nzero('marked chart constant coefficient',ev.coeff(v,0)-expected)\nzero('chart coefficient s4',S.expand(expected.subs(b4,a6)).coeff(x,4)-(a6+c1))\nzero('chart coefficient s3',S.expand(expected).coeff(x,3)-(-a5/2+b3+c0))\nzero('chart coefficient s2',S.expand(expected).coeff(x,2))\nzero('chart Jacobian',S.det(S.Matrix([[S.diff(1/u,u),0],[S.diff(u**3*v-u**2,u),u**3]]))+u)\na=C*x**5;b=T*x**3+B*x**2+b1*x+b0;c=C/2-T\nf=a*t+b;g=-S.diff(a,x)*t**2/2+(H-S.diff(b,x))*t+c\nN=S.cancel(a**2*g.subs(t,-b/a))\njac=S.det(S.Matrix([[S.diff(f,x),S.diff(f,t)],[S.diff(g,x),S.diff(g,t)]]))\nzero('elimination numerator',N-(a*a*c+a*b*S.diff(b,x)-H*a*b-S.diff(a,x)*b*b/2))\nzero('off-root determinant identity',jac.subs(t,-b/a)+S.diff(N,x)/a-2*S.diff(a,x)*N/a**2)\nzero('degree 10',S.expand(N).coeff(x,10)-C*(T-C)**2/2)\nzero('degree 9',S.expand(N).coeff(x,9))\nzero('degree 8',S.expand(N).coeff(x,8)+C*(B**2+2*T*(H+b1))/2)\nzero('degree 7',S.expand(N).coeff(x,7)+C*(B*H+2*B*b1+2*T*b0))\nzero('order 4',S.expand(N).coeff(x,4)+5*C*b0**2/2)\nzero('order 6 with b0 zero',S.expand(N.subs(b0,0)).coeff(x,6)+C*b1*(H+S.Rational(3,2)*b1))\ny=B**2/C; b1red=-H-y/2;b0red=B*(H+y)/(2*C)\nred=N.subs({T:C,b1:b1red,b0:b0red})\nA2=-H**2/2-S.Rational(5,2)*H*y-S.Rational(15,8)*y*y\nA1=(3*H+2*y)*b0red;A0=-S.Rational(5,2)*b0red**2\nzero('all reduced coefficients',red-C*x**4*(A2*x*x+A1*x+A0))\nY=S.symbols('Y')\nA2Y=-H**2/2-S.Rational(5,2)*H*Y-S.Rational(15,8)*Y*Y\nzero('quadratic residual constant',A2Y.subs(Y,-3*H/2)+31*H**2/32)\nzero('linear residual equation',-8*A2Y-(15*Y*Y+20*H*Y+4*H*H))\nzero('linear determinant sign',A1*A1/A0+S.Rational(2,5)*(3*H+2*y)**2)\nzero('origin eigenvalues',jac.subs({x:0,b0:0})-b1*(H-b1))\n# Positive control: actual invertible polynomial coordinates, not a selected-carrier example.\npc=x+t*t;qc=t;hp=S.Integer(2);kp=S.Integer(3)\nfp=hp*pc*S.diff(qc,t)-kp*S.diff(pc,t)*qc\ngp=kp*qc*S.diff(pc,x)-hp*pc*S.diff(qc,x)\njp=S.Matrix([[S.diff(fp,x),S.diff(fp,t)],[S.diff(gp,x),S.diff(gp,t)]])\nzero('positive conjugacy determinant',jp.subs({x:0,t:0}).det()-hp*kp)\nassert set(jp.subs({x:0,t:0}).eigenvals())=={hp,kp};checks.append('positive conjugacy eigenvalues')\n# Negative control: a vector field with the permitted shape but without actual eigenfunction data.\nfn=f.subs({C:1,T:S.Rational(1,2),B:0,b1:0,b0:S.Rational(1,2),H:5})\ngn=g.subs({C:1,T:S.Rational(1,2),B:0,b1:0,b0:S.Rational(1,2),H:5})\nnn=S.cancel(x**10*gn.subs(t,-(x**3+1)/(2*x**5)))\nzero('negative control actual equilibrium',nn.subs(x,-1))\nzero('negative control determinant is 21/4',S.det(S.Matrix([[S.diff(fn,x),S.diff(fn,t)],[S.diff(gn,x),S.diff(gn,t)]])).subs({x:-1,t:0})-S.Rational(21,4))\nnonzero('negative control rejects hk=6',S.Rational(21,4)-6)\n# Mutation controls test the decisive signs and constants.\nnonzero('mutated coefficient 15/8 to 13/8 rejected',S.cancel(red/(C*x**4))-(A2+y*y/4)*x*x-A1*x-A0)\nnonzero('mutated determinant sign rejected',S.Rational(21,4)-(S.diff(nn,x)/x**5).subs(x,-1))\nnonzero('mutated chart constant C/2 to -C/2 rejected',(-a5/2+b3+c0).subs({a5:C,c0:-C/2-b3}))\nprint(json.dumps({'status':'PASS','sympy':S.__version__,'check_count':len(checks),'checks':checks},indent=2))\n",
+    "oracle_output": {
+      "status": "PASS",
+      "sympy": "1.14.0",
+      "check_count": 32,
+      "checks": [
+        "Euler P from exact J",
+        "Euler Q from exact J",
+        "Euler divergence",
+        "power differential identity",
+        "endpoint cancellation (2, 3)",
+        "endpoint cancellation (3, 2)",
+        "marked chart constant coefficient",
+        "chart coefficient s4",
+        "chart coefficient s3",
+        "chart coefficient s2",
+        "chart Jacobian",
+        "elimination numerator",
+        "off-root determinant identity",
+        "degree 10",
+        "degree 9",
+        "degree 8",
+        "degree 7",
+        "order 4",
+        "order 6 with b0 zero",
+        "all reduced coefficients",
+        "quadratic residual constant",
+        "linear residual equation",
+        "linear determinant sign",
+        "origin eigenvalues",
+        "positive conjugacy determinant",
+        "positive conjugacy eigenvalues",
+        "negative control actual equilibrium",
+        "negative control determinant is 21/4",
+        "negative control rejects hk=6",
+        "mutated coefficient 15/8 to 13/8 rejected",
+        "mutated determinant sign rejected",
+        "mutated chart constant C/2 to -C/2 rejected"
+      ]
+    },
+    "oracle_exit_code": 0,
+    "oracle_invocation": "Execute the exact UTF-8 oracle_source as a Python 3 program with SymPy 1.14.0.",
+    "positive_control": "Polynomial automorphism P=x+t^2,Q=t with weights 2,3 verifies conjugacy and determinant 6.",
+    "negative_control": "Permitted vector-field shape C=1,H=5,T=1/2,B=b1=0,b0=1/2 has equilibrium (-1,0) with determinant 21/4, rejecting an unsupported hk=6 assumption.",
+    "mutated_controls": [
+      "Reverse the determinant sign",
+      "Replace 15/8 by 13/8 in the residual quadratic",
+      "Replace the chart constant C/2 by -C/2"
+    ],
+    "pilot_correction": {
+      "output": "Traceback (most recent call last):\n  File \"<stdin>\", line 76, in <module>\n  File \"<stdin>\", line 7, in zero\nAssertionError: ('negative control actual equilibrium', -1/2)\n",
+      "reason": "The initial negative-control fixture T=1,b0=1 was incorrectly assumed to vanish at (-1,0); its second component equals -1/2. Corrected to T=1/2,b0=1/2, which gives c=0 and an actual equilibrium. This was an oracle fixture error, not a candidate gap."
+    }
+  },
+  "artifact": {
+    "review_path": "research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/review-quintic-independent-astra-xhigh/review.md",
+    "review_sha256": "b3101a15e82748748c71ba48d8c6c28186dc98f4a8dfe7198e45cbc64600bc3d"
+  },
+  "write_scope": {
+    "only_requested_review_directory": true,
+    "files_written": [
+      "review.md",
+      "provenance.json"
+    ],
+    "author_edits": false,
+    "shared_state_or_scripts_edits": false,
+    "commits": false,
+    "pushes": false,
+    "protected_hosts": false
+  }
+}

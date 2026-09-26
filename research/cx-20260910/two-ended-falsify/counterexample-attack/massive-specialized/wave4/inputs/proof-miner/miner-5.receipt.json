@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/home/ert/jc2-runs/20260910-continuation/venv/bin/python",
+    "/home/ert/jc2-runs/20260910-continuation/wave2/proof-miner/mine.py",
+    "--source-dir",
+    "/home/ert/jc2-runs/20260910-continuation/locus-runs",
+    "--certificate-dir",
+    "/home/ert/jc2-runs/20260910-continuation/locus-runs",
+    "--output",
+    "/home/ert/jc2-runs/20260910-continuation/wave2/proof-miner-runs/miner-5.json",
+    "--seconds",
+    "1740",
+    "--seed",
+    "5",
+    "--max-loci",
+    "8"
+  ],
+  "budget": 1800,
+  "status": "PROCESS_COMPLETE",
+  "returncode": 0,
+  "seconds": 1684.1077490132302,
+  "output_sha256": "07ed3eb44ed79c2d47a2e2048bef4771605dd3fc30775ea44e591b2c3c962bd6"
+}

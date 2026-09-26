@@ -1,0 +1,42 @@
+{
+  "initial_base": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "inputs": [
+    {
+      "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md",
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
+    },
+    {
+      "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md",
+      "sha256": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1"
+    },
+    {
+      "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md",
+      "sha256": "7d6f92297f260e4f8f6684613577c4f40ba37a9234d3b25981c8762ff390c2b1"
+    },
+    {
+      "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md",
+      "sha256": "c72521bc037147938dc13873ccb64b10297d63944afa5c11a2eeba94a5402c1f"
+    },
+    {
+      "file": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "file": "/Users/ert/.codex/skills/math-frontier/SKILL.md",
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6"
+    },
+    {
+      "file": "/tmp/jc2-low-first-20260926/B0-archived-review.md",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    },
+    {
+      "file": "research/jobs/B0/nonlinear-sign-mechanisms/positive-cone/astra-ultra-wave-20260926/result.md",
+      "sha256": "c57dbf1646fcfdd0284f7befbc7fae90f797510e9711e706f24d3bcedb5cf339"
+    },
+    {
+      "file": "research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md",
+      "sha256": "10817aad6fb9d424f82c1520ecbbfc4d26a0b9ae555dc759a9b10d50577262c7"
+    }
+  ]
+}

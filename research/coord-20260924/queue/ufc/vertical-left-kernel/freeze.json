@@ -1,0 +1,33 @@
+{
+  "package": "UFC_SIGN-vertical-left-kernel",
+  "base_commit": "3450a34d4f6a132eb9520a61b72d3ab3b33fd60b",
+  "source_ref": "3450a34d4f6a132eb9520a61b72d3ab3b33fd60b",
+  "proof_context_query": "python3 scripts/proof_context.py --node UFC_SIGN --deps 1",
+  "source_node": "UFC_SIGN",
+  "specialization_node": "UFC_VERTICAL_SPECIAL_FIBRE_ACCOUNTING",
+  "inputs": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "docs/proof-graph.yaml": "2091040151fdfb6ad0bc8f71d78b9059d7cd971dfa4180026110c71191298c61",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/queue-lifecycle.md": "8532bcd31eb7908cfcb87ef3fcc57677a410c56c11b0657d444de516dc2dc911",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "docs/agent/repo-safety.md": "72c2edd49416b76f4e9ac477b2a8d3c17596ff11ed6be208abea59fe9b4e4d3e",
+    "docs/agent/blocker-sharpness.md": "916f012e753ee987ab3ecf20bfabe9a9a02592d14b18573875b958a63ee4ee48",
+    "research/coord-20260924/queue/ufc/vertical-specialization/result.md": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+    "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd",
+    "research/coord-20260924/queue/ufc/vertical-specialization/freeze.json": "b40111e02138f9a7734b7a96e35ff692637be3cd8322e27411bd6b80ef4276a9",
+    "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/freeze.json": "456c220a70d92608f8fa0dd1ad142f262b8d55c5df78f2d6f296963c3ff25c78"
+  },
+  "result": "research/coord-20260924/queue/ufc/vertical-left-kernel/result.md",
+  "result_sha256": "9129b3b926162f4e42e4bc62818e3490251bff37dbb943b3d0b7f30485dadd82",
+  "claim_status": "PROVED checkpoint / NO-GO for the stated identity-only bound inference",
+  "review": "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/review.md",
+  "review_sha256": "f60cce2f77eee588b0bc18c745a56f05c12cb9dfdf82c1c35d911978c2e67176",
+  "review_freeze": "research/coord-20260924/queue/ufc/vertical-left-kernel/review-luna-high/freeze.json",
+  "review_freeze_sha256": "da1e510b2506b1c8c31487e0a9f89307b2abb5595ffd4c25d5048b88d9b11603",
+  "review_status": "CONDITIONAL: core math passes; no-go limited to stated rational linear-projection inference",
+  "model_only_example": "The chain/contact vector in result.md is explicitly not asserted to be an actual surface or Keller source.",
+  "authority_files_edited": false,
+  "commit_or_push": false,
+  "concurrent_state_note": "After the frozen base was captured, shared HEAD advanced to e5dffa3bc6f362477e281c156e6b3f68782eba08 and docs/proof-graph.yaml became modified; this package uses the frozen 3450a34 context and leaves that concurrent edit untouched."
+}

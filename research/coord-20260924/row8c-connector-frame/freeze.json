@@ -1,0 +1,13 @@
+{
+  "base_commit": "67437d63ddfd2cb5b5b9182b9365fee6d95db0a8",
+  "observed_main_at_freeze": "eda429d19935a4e1aae6192c3c98057ce0e1236f",
+  "candidate": "research/coord-20260924/row8c-connector-frame/result.md",
+  "candidate_sha256": "f976de35b473b77d77813db63590fecd8747df9ac8a6006ab4bea9adc6d63a6a",
+  "patch": "research/coord-20260924/row8c-connector-frame/candidate.patch",
+  "patch_sha256": "1333dfeb88b4ab3415357dc530f0416456e88c29c84184dcaeb89fa23249d1da",
+  "source_manifest": "research/coord-20260924/row8c-connector-frame/source-manifest.json",
+  "source_manifest_sha256": "11a477d524bff66b4c7c39fb1b1728ed50e1a017c3f5ff62a86a78a541788ce5",
+  "scope": "Route-level no-go for applying the reviewed affordable-core consumer to a nontransitive subset plus connector augmentation; no source-compatible countermodel or JC2 conclusion.",
+  "status": "AUTHOR-PROOF; independent review pending",
+  "integration": "Worker packet only. No stage, commit, plan/graph/ledger edit, or promotion."
+}

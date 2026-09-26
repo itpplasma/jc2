@@ -1,0 +1,98 @@
+{
+  "task": "W16/delta-one-survivor-lifts/square-resonance",
+  "status": "NARROWED; FULL NONZERO-J ARRAY UNRESOLVED",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "scope": "Selected q_chart=1,n=3,beta=s coefficient carrier; one unchanged P,Q; d>=3; square ODE profiles S_ode=c, c*(s-a)^4, c*(s-a)^6; full R/J/H system retained.",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "revision": "working tree",
+      "sha256": "e0c7e1e58b5c531bbd2c6356aef2f010c5bce98cf9e958d00683c27b4115ef25"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+      "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/power-subcases/result.md",
+      "sha256": "d0221ae7dd9ad6c3cd126835dd4e8b47f1f60722fced31d970692f836ad5b758"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/power-subcases-independent-review-20260925/review.md",
+      "sha256": "f2c37662345d39c26382264efb724ee62e0e01cf33c2b039cf6a2f43c4bdc07d"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md",
+      "sha256": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md",
+      "sha256": "62fc765c03a0abb258d4b5c5cfd5874f39b48f888cbfa6db2e24c18728422096"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md",
+      "sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md",
+      "sha256": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/quadratic-source-scope/result.md",
+      "sha256": "be664bcaac251124027e97a81969860dc8641b898544e24773c3355bd0225069",
+      "review_status": "unreviewed; conditional adapter only"
+    },
+    {
+      "path": "literature/moskowicz-2018-variation-on-magnus-v2.pdf",
+      "sha256": "4790578517ab09c7b36ce408271489c21fd8b1a6b2a64ee0dd5cb643236227e9"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-degree-descent/result.md",
+      "sha256": "af64bfcfb254d0830fa620ef813615089f77070b89467812704e188e9a9f3f2b"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-degree-descent/review-independent-audit/review.md",
+      "sha256": "7b7812a7683eae25e5310e1ae0ff0c39781d1955eb3b39b7c8ab40fcee021995"
+    }
+  ],
+  "source_worktree_patch": {
+    "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+    "scope": "git diff --binary HEAD -- docs/queue/w16.yaml; all other tracked mathematical input files are unchanged from base; untracked adapter/PDF are pinned by content hash above",
+    "sha256": "900350ae3d247165629dfba56eeec256b663fb52948b807b18160b5c07ef94b5"
+  },
+  "candidate": {
+    "result": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/result.md",
+      "sha256": "5ab559b475f32e88b3527ca7358498d050ee0eee04a4a856de6e505b0f70fc60"
+    },
+    "patch": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/candidate.patch",
+      "sha256": "5fa222a948603ad895fc9458fe0dd2d294e403f88a3e34ece790e06429e1935f"
+    }
+  },
+  "result": "For each square ODE profile, the first forced correction has an exact particular-plus-C/rho form. After coupling the z^1 power/Jacobian rows and first membership rows, the first uneliminated equations are R2, J2, the p-2/q-2 membership rows, and the actual endpoint equations. No all-row obstruction, full nonzero-J control, or all-row resonance classification is established.",
+  "first_gap": "Eliminate or solve R2 and J2 on the same arrays together with all remaining membership rows and actual endpoint equations; determine whether any resonance constant C extends to a full finite nonzero-kappa solution.",
+  "controls": [
+    "Reviewed full-system encoding with exact R, all J_m, and all membership rows for one pair.",
+    "Reviewed ODE classification and square-case homogeneous C/rho correction.",
+    "Reviewed zero-J exact family and first-order tangent no-go; neither witnesses kappa!=0.",
+    "Moskowicz source adapter is an unreviewed conditional input and covers only d=1,2 in the requested square profiles."
+  ],
+  "nonclaims": [
+    "No selected resonance constant is asserted to survive all R/J/H and endpoint rows.",
+    "No full kappa!=0 pair, source admission, q_chart>1 transfer, target descent, W16, or JC2 conclusion.",
+    "No canonical queue/graph/PLAN edit, promotion, commit, or push."
+  ]
+}

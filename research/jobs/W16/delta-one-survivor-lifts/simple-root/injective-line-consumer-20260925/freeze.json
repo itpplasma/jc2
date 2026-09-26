@@ -1,0 +1,19 @@
+{
+  "task": "W16 simple-root delta-one injective-line alternative consumer",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "scope": "Exact exclusion of the nonresonant s=a fibre branch; resonant branch remains open.",
+  "inputs": {
+    "simple_root_result": "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md",
+    "simple_root_result_sha256": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "literature_statement": "docs/literature-statements.yaml#GWOZDZIEWICZ93-INJECTIVE-LINE",
+    "literature_statement_sha256": "1a3e26be7f5c0f5edebb6592cfd587a0bb6cc7a62aed33aa37709d78d072df84",
+    "primary_pdf": "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf",
+    "primary_pdf_sha256": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a"
+  },
+  "result": "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md",
+  "result_sha256": "4c261b7f68df93ab2de876762dfce789eef0ce1ffa30f31c72502e578cd5a8a6",
+  "candidate_patch": "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/candidate.patch",
+  "candidate_patch_sha256": "dceb6511d3d9f96100a0fb2ab2038568e1cab37c5f8cf4ef1f955ff2b7168bf6",
+  "evidence": "AUTHOR-PROOF scoped adapter; independent review required before promotion.",
+  "no_graph_queue_or_plan_edits": true
+}

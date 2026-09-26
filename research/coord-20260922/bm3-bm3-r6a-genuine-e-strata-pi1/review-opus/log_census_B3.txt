@@ -1,0 +1,9 @@
+n=1 classes=1 transitive_homs=1 subgroups_of_index_n=1 image_orders: 1
+n=2 classes=1 transitive_homs=1 subgroups_of_index_n=1 image_orders: 2
+n=3 classes=2 transitive_homs=8 subgroups_of_index_n=4 image_orders: 3 6
+n=4 classes=3 transitive_homs=54 subgroups_of_index_n=9 image_orders: 24 4 12
+n=5 classes=2 transitive_homs=144 subgroups_of_index_n=6 image_orders: 60 5
+n=6 classes=8 transitive_homs=2640 subgroups_of_index_n=22 image_orders: 18 24 6 60 24 24 12 6
+n=7 classes=7 transitive_homs=30960 subgroups_of_index_n=43 image_orders: 168 168 7 42 42 5040 5040
+n=8 classes=10 transitive_homs=246960 subgroups_of_index_n=49 image_orders: 336 48 336 48 8 168 24 24 24 24
+n=9 classes=18 transitive_homs=5241600 subgroups_of_index_n=130 image_orders: 1512 1512 324 504 9 432 432 362880 504 18 162 54 54 162 362880 181440 648 162

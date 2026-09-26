@@ -1,0 +1,29 @@
+{
+  "job": "W16/strict-delayed/nonpower-rigidity",
+  "continuation": "continuation-20260925",
+  "scope": "d=2, R=s^3(s-1), h=2, k=3, p=4, q=6, delta=3, D=6; complete same-pair power, exact Jacobian, and literal membership system",
+  "base_commit": "6c4dfbdfcd75a21ccd19b882005b4906bbb1ccf5",
+  "worktree_patch_digest": "sha256:e01ad3df7be6eb64f9051761f56a633dd2076135ee672b0cd773298d92b636cc",
+  "patch_digest_method": "SHA-256 of concatenated sorted `git diff --no-index --binary /dev/null <path>` patches for candidate files; freeze.json excluded to avoid self-reference.",
+  "candidate_files": {
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/fixed_profile_system.py": "fc0747c03f7f2f83c3a29d4ffb6567a75e7541ef6d2dde0996eec73d0790a29c",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/fixed_profile_system.sing": "c7084e18116829c804047833a46dbe9954d1f7b8f9db6501c3a8d0ecefc66ed4",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/fixed_profile_system_reduced.sing": "e5ffef34f31e88c7f7380b08cfec96cd0c04d76caec350cc2ffc7d89d9813d48",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/continuation-20260925/result.md": "35b6c62b19c0008ee54e01ab21439e526cbe817d6510cf372703dc57f76db767"
+  },
+  "input_hashes": {
+    "research/jobs/W16/strategy-astra-max-20260925/data/fixed-profile-membership.json": "d646f0d132552f5b1780ea14dee3694515e8a327d10409de165f6db608c4b348",
+    "research/jobs/W16/strategy-astra-max-20260925/membership_parameterization.py": "21b9ebed41aca158e22b3d800e023141d3c7896e459e553355528ae550d75ce4",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/review-independent-v2/review.md": "e2c04fc5de56ab2cfedd00218599d21ee9dd7b1534ca0a83fae5624c5994a7a1",
+    "research/jobs/W16/strict-delayed/strict-tail-control/result.md": "33f82685b03d9f3707cc9dc679ba0e946c23b1673f803ab5589ffbaf1636e675",
+    "research/jobs/W16/strict-delayed/strict-tail-control/review-independent-luna/review.md": "2705e2b69db77b25bf1321bffcec15a680716874fbc194f3aa24cd53584280f2"
+  },
+  "exact_checks": [
+    "fixed_profile_system.py ran: 73 membership parameters; 6 power rows; 9 complete source Jacobian rows; 296 distinct coefficient equations; direct source substitution polynomial for all parameterized coefficients; top cancellations W_t12=0 and J_t9=0.",
+    "The exact reduced Singular input keeps all power and membership constraints and only J_t0..t3 by the proved identity J(P,Q^2-P^3)=2QJ(P,Q) and deg_t J(P,Q)<=3; 202 distinct coefficient equations.",
+    "python3 -m py_compile fixed_profile_system.py passed.",
+    "Singular saturation of full and reduced inputs by gamma*kappa each timed out at 90 seconds with exit 124 and empty stdout; neither run yields a verdict."
+  ],
+  "status": "Exact narrowed system; no inconsistency verdict or nonzero-kappa witness."
+}

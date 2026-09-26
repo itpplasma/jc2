@@ -1,0 +1,16 @@
+{
+  "disposition": "PASS WITH SCOPE",
+  "reviewer": "independent review",
+  "base_commit": "6e35546e9a7f8ddf790db44a454f2db52398d515",
+  "inputs": [
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/result.md", "sha256": "a31d9be0f1e51d0354595d76f624b39afff6670733fdc15104e98013ba47016b"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/verify_r2_j2.py", "sha256": "974633cbac99f7caace3c2cae38f993e0599eec207c0aa8b3805cef357dac74e"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/freeze.json", "sha256": "5b521724b6aab12a774a081155d266fe3bfba201727c64bd7b10df5922e2974b"},
+    {"path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-first-layer-20260925/result.md", "sha256": "a3996dda0c6c84794e041ea6e0b368f74c245617224312fbfa7584c57779073b"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/result.md", "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"}
+  ],
+  "verifier_run": "python3 research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/verify_r2_j2.py",
+  "verifier_result": "PASS; exact symbolic expansion of generic R2/J2 coefficient rows",
+  "patch_digest": "No candidate patch: review reads untracked frozen artifacts anchored by base commit and content hashes.",
+  "limits": ["No same-array elimination", "No full-array existence or exclusion", "No W16 or JC2 conclusion"]
+}

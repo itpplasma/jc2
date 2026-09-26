@@ -1,0 +1,2 @@
+PASS: quotient-ring Wronskian formula; mutated formula rejected; raw pair reduction; missing-cusp negative control; degree-four two-cusp nodal positive control.
+Positive H= -u*(3*u + 2)*(3*u + 4)/12 J= x*(27*x - 4)/12 residual= -u/4 - 1/6

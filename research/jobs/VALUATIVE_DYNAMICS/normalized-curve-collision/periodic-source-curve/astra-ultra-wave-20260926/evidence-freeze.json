@@ -1,0 +1,69 @@
+{
+  "status": "unreviewed worker candidate; fresh independent Luna review required",
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "created_utc": "2026-09-26T02:13:40.437097+00:00",
+  "scope": "Exact proof dependencies and worker output frozen relative to base. Untracked evidence is included as full new-file additions; unrelated files are excluded.",
+  "review_patch": "review-inputs.patch",
+  "review_patch_sha256": "f8cb6189470ae4890ca6eb90c3997d87d2637acb32a11d6304fb917936bbae6b",
+  "review_patch_bytes": 47506,
+  "tracked_worktree_diff_sha256_at_freeze": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "files": {
+    "docs/agent/mathematical-contract.md": {
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "bytes": 4381,
+      "role": "input",
+      "present_in_base": true
+    },
+    "research/coord-20260926/replenishment/freeze.json": {
+      "sha256": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+      "bytes": 541,
+      "role": "input",
+      "present_in_base": true
+    },
+    "research/coord-20260926/replenishment/normalized-curves-proposal.md": {
+      "sha256": "4b039cc4ae0f7f52e331ba9b447234ddb59ffa3fc3f20861ce8382ded0c6ed89",
+      "bytes": 17148,
+      "role": "input",
+      "present_in_base": true
+    },
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md": {
+      "sha256": "4081a1921f0f864ee658ff0f8798d629eacb7c09200156e0610f85e65d379414",
+      "bytes": 11538,
+      "role": "input",
+      "present_in_base": false
+    },
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/conductor-cocycle-proof/astra-ultra-wave-20260926/result.md": {
+      "sha256": "e9812c7720404c041074c328df59210964979192fe35a062aa89cafe3aff6d86",
+      "bytes": 13730,
+      "role": "input",
+      "present_in_base": false
+    },
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/result.md": {
+      "sha256": "cbb8bc4ab01e5e266c2e845fce035588ad2d76a7c8e089a5f67fa7f65144dc9d",
+      "bytes": 13554,
+      "role": "output",
+      "present_in_base": false
+    },
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/controls.py": {
+      "sha256": "373d1c1753d6e1e95a80bd1b6c0638118ecb612213188dd306eaa3c719796d4f",
+      "bytes": 3527,
+      "role": "output",
+      "present_in_base": false
+    },
+    "research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/controls-output.json": {
+      "sha256": "c45defbbf20f721a53fa2b478ca07e40c13cf57fb120696a287acaf6c7b21575",
+      "bytes": 3390,
+      "role": "output",
+      "present_in_base": false
+    }
+  },
+  "validation": {
+    "executable": "controls.py",
+    "result": "controls-output.json",
+    "exact_behavioral_checks": 28,
+    "all_passed": true
+  },
+  "git_mutations": false,
+  "protected_hosts_touched": false
+}

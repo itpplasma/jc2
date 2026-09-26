@@ -1,0 +1,237 @@
+{
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "review_role": "fresh independent mathematical reviewer",
+  "requested_configuration": {
+    "model": "Astra",
+    "reasoning_effort": "xhigh",
+    "subagents_spawned": 0
+  },
+  "created_utc": "2026-09-26T01:51:28.871256+00:00",
+  "authority": "review artifacts only; candidates remain AUTHOR-LEVEL pending controller integration; no promotion",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "freeze": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-3/review-curves-inputs/freeze.json",
+    "sha256": "c184aac8f9a468b523ac10b4401f55438005d6b57b78e8728e364fc0ec7d9d4b"
+  },
+  "patch": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-3/review-curves-inputs/candidate.patch",
+    "sha256": "82c45c293de6fa16413331b2400706f57ad877a9938219d7f1a6707063641ef9",
+    "verified": true,
+    "all_additions_equal_frozen_copies": true,
+    "repository_root_replay_strip_components": 5
+  },
+  "candidates": [
+    {
+      "worker": 2,
+      "original": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-line-norm-restriction/astra-xhigh-20260926T013522Z/result.md",
+      "frozen": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-3/review-curves-inputs/worker-2-result.md",
+      "sha256": "0a8b23d8c5df413e059f02c71e6c68ed4f2f3026d90b742f0fc0d913a593a0cd",
+      "hash_verified": true,
+      "statement_read_from": "frozen copy only",
+      "verdict": "PASS",
+      "first_bad_bridge": null
+    },
+    {
+      "worker": 3,
+      "original": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/astra-xhigh-20260926T013522Z/result.md",
+      "frozen": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-3/review-curves-inputs/worker-3-result.md",
+      "sha256": "bcc7d992c4cadc27d73ab0af8cc287ab78317a90f618132b970269f09b59ac36",
+      "hash_verified": true,
+      "statement_read_from": "frozen copy only",
+      "verdict": "PASS",
+      "first_bad_bridge": null
+    },
+    {
+      "worker": 6,
+      "original": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/result.md",
+      "frozen": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-3/review-curves-inputs/worker-6-result.md",
+      "sha256": "0767136097e25434f00168acdca7ac02ca8a6ba3b714423e7b25cd5a78f1b66b",
+      "hash_verified": true,
+      "statement_read_from": "frozen copy only",
+      "verdict": "PASS",
+      "first_bad_bridge": null
+    }
+  ],
+  "worker_manifests": [
+    {
+      "worker": 2,
+      "path": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-line-norm-restriction/astra-xhigh-20260926T013522Z/freeze.json",
+      "sha256": "ba53ec840034195730d749e879af37beacba8211d9c8da1c85bd5df7fa1af1e8",
+      "base_input_entries_checked": 17,
+      "all_matched": true,
+      "read_scope": "metadata only"
+    },
+    {
+      "worker": 3,
+      "path": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/astra-xhigh-20260926T013522Z/freeze.json",
+      "sha256": "8d20f5c280cf75407ea9621c44fba64948fbb1f4054ca0734abe2bbeca6cda21",
+      "base_input_entries_checked": 15,
+      "all_matched": true,
+      "read_scope": "metadata only"
+    },
+    {
+      "worker": 6,
+      "path": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/freeze.json",
+      "sha256": "6357414ebf40441ec592aa34b1d7d311b825979069506c8399a4b0818edd61df",
+      "base_input_entries_checked": 12,
+      "all_matched": true,
+      "read_scope": "metadata only"
+    }
+  ],
+  "base_input_hash_verification": {
+    "total_entries": 44,
+    "unique_paths": 25,
+    "all_matched": true,
+    "hashes": {
+      "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+      "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+      "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/result.md": "deb8e45113cf30944376bb6ba41c7932e7ed2a463224fc0421ced6a9c9936cb9",
+      "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/review.md": "21004557661e6ffc47fcd15b0d8e27347203976399a446a570beaa930a6ee7a9",
+      "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/result.md": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41",
+      "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/review-independent-luna-low-20260925/review.md": "25270d888f313ea9d1db53d49f239183a34335ad25e0bec8eca2b48f469ec354",
+      "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/result.md": "be9977830bce77c808379002de4e56d9c7366afbcce6ae01a742f3f8193770a6",
+      "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/review-independent-luna-low-20260925/review.md": "d5fbf531ed10f377201aa4ea53f9534593d1f4047196d308206d5d1b6ba1cffc",
+      "research/jobs/W16/normalization-exact-j-defect/integral-generator-20260925/result.md": "da1f9669dfaaba7e65404641821fd75aa24a746100d747cd50d1fc530a9b3b82",
+      "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md": "121aa85747cd97fe5f22b6a3730c988b9252338370b55d4d2b03a7b5219a72ab",
+      "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md": "116f82f01dc3780654feac735fbfd47192056ada7bb98556233cd0d5802ace67",
+      "research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md": "e61cc4acc768ae8e2b57edb368d80bd035d2b303e121b2145b75a95ae87d307c",
+      "research/jobs/W16/injective-line-one-bottom-zero-20260925/review-independent-luna-low/review.md": "d20bb165f57cad411fd74afd52ddc71410e52fcf51abf8a0540a386b900053d2",
+      "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md": "8c3c0aeec1950ccc8657d1e1a79a4faab0e3349fa19d4f57ece6f7420aaf38f8",
+      "research/jobs/W16_REFILL/q2-even-diagonal/retained-line-3jets/result.md": "eec6dad163f18e1975b3e3d9aa559043f457d7a6e3f454dd6d2557a3082d16a0",
+      "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/result.md": "d001003d4ca3258869f59341ad5f6ef9207269e9a0493f7ce1a087f3c6da63fc",
+      "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/review-independent-luna-low/review.md": "bd488fd3531a75645fde630520ce415909b043744330fed2dc00d5e474c82e67",
+      "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/result.md": "73135a13b38a50f5bae600988a2b10b49471af5f4dba7ca65f53fcb2818a2108",
+      "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/review-independent-luna-low/review.md": "b5918cad086883da3409b53df5651e3bc59f103ebcf42f4e061c4dd9ad5413d3",
+      "research/autonomous-20260922/secant-canonical-residue-max/proof.md": "bb5a75b9c442af422bd356364b8158361a91a3e584e8fcb17d25dfd81ed0487c",
+      "research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md": "a10d0221f3917a6864eb0867606d4d600977bfc1f939b244837743a475d8bca0"
+    }
+  },
+  "premises_read": [
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/result.md",
+      "sha256": "deb8e45113cf30944376bb6ba41c7932e7ed2a463224fc0421ced6a9c9936cb9",
+      "revision": "8d79d4c75b1371c08145689836c485408e20c8ab",
+      "read_depth": "full text"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/review.md",
+      "sha256": "21004557661e6ffc47fcd15b0d8e27347203976399a446a570beaa930a6ee7a9",
+      "revision": "8d79d4c75b1371c08145689836c485408e20c8ab",
+      "read_depth": "full text"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/result.md",
+      "sha256": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41",
+      "revision": "8d79d4c75b1371c08145689836c485408e20c8ab",
+      "read_depth": "full text"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md",
+      "sha256": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+      "revision": "8d79d4c75b1371c08145689836c485408e20c8ab",
+      "read_depth": "full text"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md",
+      "sha256": "8c3c0aeec1950ccc8657d1e1a79a4faab0e3349fa19d4f57ece6f7420aaf38f8",
+      "revision": "8d79d4c75b1371c08145689836c485408e20c8ab",
+      "read_depth": "full text"
+    },
+    {
+      "path": "research/jobs/W16/injective-line-one-bottom-zero-20260925/review-independent-luna-low/review.md",
+      "sha256": "d20bb165f57cad411fd74afd52ddc71410e52fcf51abf8a0540a386b900053d2",
+      "revision": "8d79d4c75b1371c08145689836c485408e20c8ab",
+      "read_depth": "full text"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/result.md",
+      "sha256": "d001003d4ca3258869f59341ad5f6ef9207269e9a0493f7ce1a087f3c6da63fc",
+      "revision": "8d79d4c75b1371c08145689836c485408e20c8ab",
+      "read_depth": "full text"
+    }
+  ],
+  "proof_dependency_boundary": "The reviewed injective-line theorem is accepted at its frozen reviewed statement; no new primary-literature audit. No previous verdict on any of these three candidates was read.",
+  "skill": {
+    "path": "/home/ert/.codex/skills/proof-audit/SKILL.md",
+    "sha256": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d"
+  },
+  "exact_oracles": [
+    {
+      "worker": 2,
+      "script": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-line-norm-restriction/astra-xhigh-20260926T013522Z/verify_controls.py",
+      "sha256": "dafff682b87a78d02f5c890166314580d4ed7ff6534912265b30628a84c4384d",
+      "command": [
+        "python3",
+        "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-line-norm-restriction/astra-xhigh-20260926T013522Z/verify_controls.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "21b6f5406ee700f8f0ba954e563f480d862c97f9f2a5333449d6c4437b96b6f2",
+      "stderr": "",
+      "scope": "exact control identities and negative controls; not a universal theorem test"
+    },
+    {
+      "worker": 3,
+      "script": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/astra-xhigh-20260926T013522Z/verify_curve_control.py",
+      "sha256": "45a96d168a749b7f1d2fef3e3c9c5048f003b32ec2e894610eb35e6c66b2270e",
+      "command": [
+        "python3",
+        "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/astra-xhigh-20260926T013522Z/verify_curve_control.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "0ee0adaa64a291fae043ff65fab6ee232ec51fb9a60a76c09efa9d2a6923a6b8",
+      "stderr": "",
+      "scope": "exact control identities and negative controls; not a universal theorem test"
+    },
+    {
+      "worker": 6,
+      "script": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/verify.py",
+      "sha256": "80eed329357d43dee694c9ec5676eb5759a6dbae92092299b0e3fb71ee966bb4",
+      "command": [
+        "python3",
+        "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/verify.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "074d45cc37dbcc602c291ce23f32de76355765352d474b3765fe8b1baf291caf",
+      "stderr": "",
+      "scope": "exact control identities and negative controls; not a universal theorem test"
+    }
+  ],
+  "independent_residual_order_oracle": {
+    "status": "PASS",
+    "field": "Q",
+    "order": "T[z]/(z^2-u^2*(u^5-u+1))",
+    "normalization": "T[w]/(w^2-u^5+u-1), z=u*w",
+    "geometric_input": "Five distinct finite branch points and one infinity branch point give genus 2 by Riemann-Hurwitz. ord_infty(u,w,z)=(-2,-5,-7).",
+    "index_length_at_zero": 1,
+    "discriminant": "4*u^2*(u^5-u+1)",
+    "split_element": "(u^3,z)",
+    "norm": "-u^5*(u^5-u+1)",
+    "quotient": "-u^3/4",
+    "negative_controls": [
+      "omit 2*eta",
+      "omit 2*g"
+    ],
+    "initial_harness_issue": "SymPy structural equality compared a factored and an expanded expression; corrected to expand(difference)==0, then passed.",
+    "reproduction_python": "import sympy as s\nu,z=s.symbols(\"u z\"); f=u**5-u+1\nassert s.gcd(f,s.diff(f,u))==1 and f.subs(u,0)==1\npoly=z**2-u**2*f\nMz=s.Matrix([[0,u**2*f],[1,0]])\nMnorm=s.diag(u**3,1,1); Mnorm[1:3,1:3]=Mz\ngram=s.Matrix([[2,s.trace(Mz)],[s.trace(Mz),s.trace(Mz**2)]])\ndisc=s.factor(gram.det()); norm=s.factor(Mnorm.det()); quotient=s.cancel(norm/disc)\nassert s.expand(disc-s.discriminant(poly,z))==0\nassert s.cancel(quotient+u**3/4)==0\nassert s.degree(disc,u)==7\nassert s.diag(1,u).det()==u\nn,b_infty,g,components,eta=2,1,2,1,1\nassert s.degree(disc,u)==n+b_infty+2*g-2*components+2*eta\nassert s.degree(quotient,u)==3-(-7)-s.degree(disc,u)\nassert s.degree(disc,u)!=n+b_infty+2*g-2*components\nassert s.degree(disc,u)!=n+b_infty-2*components+2*eta\n",
+    "scope": "Curve-algebra control only; neither a Keller source nor an actual finite normalizer."
+  },
+  "review_artifact": {
+    "path": "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-line-norm-restriction/astra-xhigh-20260926T013522Z/review-independent-astra-xhigh-curves/review.md",
+    "sha256": "4b633aa8c0fe96ffe37af4d4f867197106cedc7dc67aa774d45ec35b5848cca1"
+  },
+  "changes": {
+    "written_files": [
+      "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-line-norm-restriction/astra-xhigh-20260926T013522Z/review-independent-astra-xhigh-curves/review.md",
+      "/home/ert/proj/jc2/research/jobs/W16_REFILL/interior-cancellation-obstruction/source-line-norm-restriction/astra-xhigh-20260926T013522Z/review-independent-astra-xhigh-curves/provenance.json"
+    ],
+    "candidates_edited": false,
+    "shared_state_edited": false,
+    "commits": false,
+    "pushes": false,
+    "protected_hosts_touched": false
+  }
+}

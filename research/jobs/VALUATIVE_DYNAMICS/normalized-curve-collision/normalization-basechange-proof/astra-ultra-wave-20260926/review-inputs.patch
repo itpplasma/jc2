@@ -1,0 +1,569 @@
+diff --git a/research/coord-20260926/replenishment/normalized-curves-proposal.md b/research/coord-20260926/replenishment/normalized-curves-proposal.md
+new file mode 100644
+index 00000000..63989335
+--- /dev/null
++++ b/research/coord-20260926/replenishment/normalized-curves-proposal.md
+@@ -0,0 +1,283 @@
++# Low-priority new-mechanism proposal, 26 September 2026
++
++Read-only strategy and author mathematics; no controller promotion. Base inspected:
++`8d79d4c75b1371c08145689836c485408e20c8ab`, tracked patch SHA256
++`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`.
++Read target, lead synthesis, mathematical contract, current status, and the
++25 September strategy synthesis. Read the archived iteration packet at
++`c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7`.
++This is not a literature novelty claim. No bounded-degree hypothesis is used.
++
++## A. Exact candidate lemma: no degree loss on an A1-normalized curve
++
++Let F:A2_C -> A2_C be polynomial and étale, and let C be an irreducible
++closed curve whose normalization is A1. Let D be the reduced closed image
++F(C). Then the induced morphism C^nu -> D^nu is an isomorphism.
++This DOES NOT say C -> D is injective: distinct points can acquire a node.
++
++Author proof:
++1. Write the normalization parametrization gamma=(a(t),b(t)). At least
++one coordinate of F gamma is nonconstant, since F is quasi-finite. A
++nonconstant polynomial p(t) makes t integral over C[p(t)]; therefore
++F gamma:A1 -> D is finite and surjective. The induced normalization map
++h:C^nu -> D^nu is finite and surjective.
++2. Put E=F^{-1}(D)_red. Since E -> D is the base change of the étale map
++F, E is already reduced and étale over D. The component C is a component
++of E (both have dimension one).
++3. The finite morphism E x_D D^nu -> E is its normalization: its source
++is smooth, because it is étale over the smooth curve D^nu; it is finite
++and birational on every component, checked over the dense smooth locus
++of D. The component C^nu -> D^nu is consequently étale. Component
++selection occurs AFTER normalization, so crossing components of E cause
++no open/closed-component mistake.
++4. D^nu is a smooth affine rational curve dominated by A1. Its smooth
++projective completion is P1. It has exactly one point at infinity: it
++has at least one because it is affine; if it had two or more, its ring
++would have a nonconstant unit, pulling back to a nonconstant unit of
++C[t]. Thus D^nu is A1.
++5. The finite étale map h:A1 -> A1 is given by a polynomial with no zero
++of h'; in characteristic zero h is affine linear. This proves the claim.
++
++Independent audit targets: step 1 finiteness after normalization; step 3
++componentwise birationality when E is reducible; step 4 the unit argument.
++An alternative proof of step 4 uses extension A1 -> D^nu to a surjective
++map P1 -> smooth completion and the fact that every point at infinity
++must have all preimages in the singleton infinity of A1.
++
++Difference from archive: the archived equation a(C)=r*a(F(C)), with
++ a(C)=1+deg gcd(a',b'), proves only bounded products of normalization
++degrees and eventual r=1. The normalization-base-change argument proposes
++r=1 at EVERY step. The stronger statement requires fresh review. It may
++be standard; it is still a concrete sharpening of that packet's interface.
++
++## B. Exact candidate conductor increment
++
++For a reduced affine plane curve Z define delta_aff(Z) as the sum of
++lengths of O_(Z^nu)/O_Z over finite singular points. With C,D as above,
++identify their normalization parameters using h. For each z in D and
++branches beta of C at points of F^{-1}(z) cap C, F takes beta isomorphically
++as an analytic branch germ onto a DISTINCT branch of D at z. Then
++
++ delta_aff(D)-delta_aff(C)
++ = sum_z sum_{unordered pairs beta,beta' lying over distinct source points}
++       I_z(F(beta),F(beta')) >= 0.                         (B1)
++
++Proof skeleton: the plane-curve formula delta(union branches) equals the
++sum of individual-branch deltas plus all unordered pairwise intersection
++multiplicities. Étaleness preserves each branch germ and pairwise contact
++for branches based at the SAME source point. The normalization isomorphism
++makes every target branch appear exactly once. Subtract. The surviving
++terms are precisely the newly identified branch pairs. All sums are finite.
++No infinity contribution is silently included in delta_aff.
++
++Iterating C_n=F^n(C) gives an EXACT nondecreasing affine-conductor sequence.
++Equality holds precisely when F:C_n -> C_(n+1) identifies no distinct
++points. This is more data than the derivative gcd, scalar curve degree,
++or a prescribed local jet: it remembers the global equivalence relation
++on the common normalization A1 and every contact between equivalence classes.
++
++Hard gap: nonproperness of F does not yet force ANY collision on a specified
++nonproper-value component or its orbit. Even unbounded positive increments
++need an independent upper bound before giving a contradiction. Hénon
++iterates can move degree/genus defect to infinity; degree growth alone is
++not such a bound. Do not announce this as a JC2 obstruction.
++
++## C. Six screened pivot cards
++
++1. **Normalized forward-curve rigidity** — VALUATIVE_DYNAMICS.
++Claim and maps: lemma A for every actual A1-normalized nonproper component
++and every iterate F^n. Source admission: entire polynomial F, étaleness
++on every finite point, actual normalization parametrization. First bridge:
++fresh audit of normalization/base change. Quick falsifier: explicit étale
++polynomial F and primitive polynomial curve with normalization map degree>1.
++Control exclusion: rational H7 and torus T omit affine points and do not
++supply an étale map on the entire parametrized A1. Require the exact
++removed parameters, not merely the label 'nonpolynomial'. Novel delta:
++strengthens the archived eventual-degree-one interface; no scalar growth
++or local volume identity can prove componentwise normalization étaleness.
++
++2. **Collision-conductor cocycle** — VALUATIVE_DYNAMICS.
++Claim: B1, with every finite analytic branch retained. First bridge after
++B1: prove a collision on an actual escaping component, or exhibit a carrier
++where no such collision is forced. Quick falsifier of a claimed forcing
++lemma: an explicitly marked carrier with zero new pair identifications.
++Tests: compute both sides on polynomial curve maps with an intentional
++node merger, a cusp, a tacnode and pre-existing multiple branches. These
++non-Keller tests validate the formula only when the local map is étale at
++every relevant point. Difference: nonlinear partition/contact data, not
++only number of branches or degree. Admission status: exact identity may
++survive; collision forcing is OPEN, not a queued theorem claim.
++
++3. **Periodic-curve equivalence-relation rigidity** — VALUATIVE_DYNAMICS.
++Scoped claim: if F^m(C)=C set-theoretically, B1 implies no new point
++identifications anywhere in the finite orbit; F^m|C is an isomorphism.
++The induced normalization automorphism t -> at+b preserves the complete
++finite singular-parameter set and all branch contact data. If that set
++has at least two points, some further iterate fixes its points (finite
++permutation), and an affine automorphism fixing two points is the identity.
++First bridge: no evidence forces periodicity of a nonproper curve; do not
++assume it. Quick falsifier: construct a singular periodic-curve control
++satisfying the same map data; determine whether fixed restriction provides
++any additional source consequence. Difference from scalar dynamics: this
++is a pointwise curve identity conditional on a finite orbit. It is a
++narrowing, not a universal finite-orbit theorem.
++
++4. **Finite branch-identification data before infinity budgets** —
++G14_GLOBAL_INPUT / B0_NEW_GLOBAL_INPUT, separate consumer jobs only.
++Task: on an ACTUAL source curve, form the finite equivalence relation on
++its normalization, with complete local conductor ideals and pairwise
++contacts. Ask whether the G14 fold comparison or B0 factor gluing needs
++this algebra rather than only its total length. Exact datum:
++ O_C subset nu_*O_(C^nu), with its multiplication and conductor, transported
++by the original F; not a freshly chosen finite length module.
++First bridge: identify the actual curve and prove its map is a restriction
++of F; the G14 normal-section map is not automatically such a restriction.
++Quick falsifier: two realizations with identical complete conductor algebra
++and distinct permitted fold values. The card stays deferred until that
++adapter exists; no new scalar discriminant rewrite is admitted.
++
++5. **Transported-mark groupoid instead of pointwise stabilizers** —
++SOURCE_AUTOMORPHISM.
++Exact task: for phi in Aut(A2), compare marked source (F,M) with
++(F composed phi, phi^{-1}M), transporting actual valuations, branches,
++residue maps and consumer equations. Establish a naturality square for
++ONE named consumer; then state exactly which of its marks must remain
++literal and which are intrinsic. Quick falsifier: a consumer equation
++whose literal R-subring or chosen projection cannot be transported.
++First gap: a useful one-sided canonical selection after lawful transport;
++no decrease on every bidirectional move is claimed. Difference: the old
++full-chart stabilizer is zero and finite-jet stabilizers cycle; here the
++object is a groupoid of marked presentations, not a larger stabilizer.
++This may remove an artificial restriction but supplies no normal-form
++exclusion. Avoid seven cosmetic variants of 'change the coordinates'.
++
++6. **Two-coordinate polynomialization certificate on one resolution** —
++NEWTON_SOURCE_MARKS / OPEN_SURFACE, separate consumer jobs only.
++Exact task: retain on ONE smooth completion the morphisms x,y to P1,
++all blowup centres/proximity relations, the original open A2, and the
++pullbacks of P,Q. Their generic fibre classes satisfy L_x^2=L_y^2=0,
++L_x.L_y=1, but the certificate must include actual sections and their
++basepoint clusters, not just this intersection matrix. Reconstruct both
++zero-fibre links and the complete nonproper support from this same data.
++First gap: deriving a restricting effectivity/section condition not already
++encoded by polynomiality. Quick falsifier: run H7 and T through a full
++resolution and locate their exact affine pole divisor; an infinity-only
++certificate accepting them is rejected immediately. H5 must fail actual
++two-coordinate polynomialization, not merely a numerical rank check.
++Difference: explicit algebraic sections and proximity centres; equal dual
++graphs or ledger entries are insufficient. This is a certificate/interface
++pilot, not a proposed proof of algebraicity from a negative-definite graph.
++
++## D. One coherent seven-job package worth fresh screening
++
++Package `normalized-curve-collision`, consumer VALUATIVE_DYNAMICS.
++All jobs keep the original unrestricted Keller source; there is no degree
++cutoff, surrogate source, priority score, or worker self-promotion.
++Do not split this into seven packages or count routine coefficient variants
++as distinct ideas. Jobs 1-4 are useful theorem/audit capsules; 5-7 explicitly
++probe the still-open producer rather than presuming it.
++
++1. `normalization-basechange-proof`: independently prove/refute A for
++reducible E=F^{-1}(D), singular C,D and every finite branch. Return the
++first invalid bridge or a complete proof; negative oracle is a degree>1
++map on normalized A1 curves. Check the archive for prior stronger scope.
++2. `rational-control-adapter`: for H7 and T, take explicit parametrized
++curves whose images are nonconstant and compute where the rational map
++is undefined or not étale; identify the exact removed finite parameter
++preventing the finite-étale-A1 argument. Also use an everywhere polynomial
++nonconstant-J map such as (x^2,y) on the x-axis to force normalization
++degree2 and verify the derivative/étaleness hypothesis detects its failure.
++3. `conductor-cocycle-proof`: independently derive B1 using the complete
++normalization algebra and the plane-branch delta formula. Treat nodal,
++unibranch and mixed multibranch germs; distinguish contact from intrinsic
++branch excess. Reject any expression counting only derivative gcds.
++4. `periodic-source-curve`: prove the precise conclusion in card3,
++including isomorphy of the singular curve, not merely its normalization.
++Determine the residual with zero or one singular normalization parameter.
++Do not infer periodicity or import a line theorem for a singular curve.
++5. `escaping-orbit-collision-producer`: for an actual nonproper component
++D with normalization A1, determine whether mu>1 forces any pair of
++normalization parameters to merge under some F^n. If not derivable,
++isolate the missing intersection of the off-diagonal fibre product with
++D_n x D_n; dimension counts alone do not force intersection in affine space.
++6. `infinity-compensation-control`: compute exact degree and finite/infinite
++delta for a fixed cuspidal curve under a Hénon automorphism, parametrized
++symbolically by the iterate recurrence. Use it to refute any alleged
++finite-conductor bound based only on plane degree or invariant branch
++semigroups. Find a different bound only if it uses mu>1 and actual source
++nonproperness. This is a uniform recurrence target, not a large numeric run.
++7. `same-source-consumer`: combine only proved outputs 1-6 and state the
++weakest additional producer that would exclude one surviving dynamical
++class. Compare with the archived r-product bound and retire duplicates.
++A result of 'degree-one orbit with no forced collision' is a precise
++narrowing/block, not an inverse theorem. Fresh independent Luna review
++is required before any controller promotion of A or B1.
++
++## E. Bank screening and anti-duplication schema
++
++Every idea record should contain:
++ id, lane, consumer, mechanism_family, exact_claim, source_objects,
++ maps_and_directions, hypothesis_used, first_unsupported_bridge,
++ quickest_falsifier, hostile_controls, nearest_retired_inference,
++ difference_from_that_inference, next_information_target,
++ scope_if_successful, nonclaims, admission_state.
++No numerical ranking, success probability, job score or per-lane quota.
++Idea-bank entries are not ready jobs and do not count as mathematical
++progress. Suggested admission states are `unexamined`, `control_failed`,
++`duplicate`, `adapter_missing`, `bounded_test_ready`, `fresh_review_needed`.
++
++Use a semantic duplicate key:
++ (consumer, source object, claimed implication, missing hypothesis,
++  distinguishing observable).
++Changing theory names, coefficients, projection direction, contact order,
++review role or software is not a new mechanism if this key is unchanged.
++
++For hundreds of candidate entries, meaningful diversity axes are:
++- source object: an actual curve, its normalized branch partition, complete
++  normalization algebra, original polynomial pair, paired coordinate
++  pencils, or full finite-map/source inclusion;
++- operation: pullback, image, normalization, conductor comparison,
++  transported coordinate change, finite base change, actual contraction;
++- output: exact lemma, source adapter, excluded subclass, scoped no-go,
++  explicit control, or one named missing external theorem;
++- lost datum being restored: finite affine poles, analytic branch identity,
++  pairwise contacts, retained/missing labels, multiplication in a conductor
++  algebra, source sections, or a full nonabelian attaching map.
++Cartesian products are prompts for brainstorming, not automatically
++independent ideas. A strong entry has a specified equation and falsifier;
++a weak entry just names a mathematical domain.
++
++Immediate bank rejection: another local volume recurrence, scalar
++norm/Fitting rewrite, degree sequence, arbitrary finite-jet stabilizer,
++one-prime theorem applied to many primes, infinity-only topological battery,
++or a carrier with no exhibited polynomial source map. Revive only if the
++entry names a new prerequisite defeating the exact recorded obstruction.
++
++Result: six pivot cards, ONE mathematically concrete package. The first
++three share one developing mechanism and should not be counted as three
++independent proposed proofs. No universal obstruction or terminal result
++is claimed. Cards4-6 remain adapter/interface candidates, not ready proof
++packages. The important new test is whether normalization rigidity plus
++the COMPLETE finite branch-identification cocycle can force a collision
++on the actual nonproper orbit; if it cannot, retire that producer rather
++than manufacture hundreds of conductor-named variants.
++
++### Explicit hostile control separating the new lemma's hypothesis
++
++For T(x,y)=(x^10/y,y^2/x^9), J_T=11 on (C*)^2, take the primitive
++polynomial curve gamma(t)=(t,t^10). Its source normalization is A1.
++For t != 0,
++
++ T(gamma(t))=(1,t^11).
++
++Thus the extended parametrization of the image line has normalization
++degree ELEVEN. The sole missing source parameter is t=0: T is undefined
++at gamma(0)=(0,0). The map t -> t^11 is étale on C* and ramifies at precisely
++the removed finite parameter. This is an exact control, not merely the
++observation that T is rational. It preserves constant Jacobian on its
++actual open domain and defeats any attempted extension of lemma A from
++whole-plane étaleness to étaleness only on a dense open of the curve.
++It also shows why transporting only generic divisorial data misses the
++normalization-base-change obstruction. No software calculation is needed:
++the exponents are 10-10=0 and 20-9=11, and gamma is primitive because its
++first coordinate is t. Record this control in the eventual review packet.
+diff --git a/research/coord-20260926/replenishment/freeze.json b/research/coord-20260926/replenishment/freeze.json
+new file mode 100644
+index 00000000..70908fa5
+--- /dev/null
++++ b/research/coord-20260926/replenishment/freeze.json
+@@ -0,0 +1,9 @@
++{
++  "base": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
++  "files": {
++    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
++    "research/coord-20260926/replenishment/normalized-curves-proposal.md": "4b039cc4ae0f7f52e331ba9b447234ddb59ffa3fc3f20861ce8382ded0c6ed89"
++  },
++  "patch_sha256": "f6af0c714dd2673f01166e0f3bbdf4237e91af7d841215320c51da7ef191079e",
++  "scope": "Astra author proposals only; independent review required. No accepted mathematics implied."
++}
+diff --git a/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md b/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md
+new file mode 100644
+index 00000000..c5254616
+--- /dev/null
++++ b/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md
+@@ -0,0 +1,218 @@
++# Normalization rigidity: complete proof and branch audit
++
++Status: unreviewed worker proof candidate, for fresh independent Luna review.
++Job: `VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof`.
++No mathematical status is promoted by this artifact.
++
++## Exact claim
++
++Let F:A²_C→A²_C be polynomial and étale, let C be an irreducible reduced
++closed curve with normalization Cν≅A¹_C, and let D be the reduced Zariski
++closure of F(C). The induced map h:Cν→Dν is finite étale and is an
++isomorphism. In particular Dν≅A¹_C.
++
++**A normalization isomorphism does not imply that C→D is injective.**
++Distinct normalization parameters can remain distinct on Dν while mapping
++to the same singular point of D. The assertion compares normalizations,
++not the equivalence relations defining their singular quotients.
++
++The claim remains true if F is only assumed étale at every point of C.
++The entire source curve, including every finite normalization parameter,
++is still required. The proof of this precise refinement is given below.
++
++## Complete proof
++
++1. **Existence and finiteness of h.** Choose the actual normalization
++parametrization γ(t)=(a(t),b(t)), with a,b∈C[t], and write
++Fγ=(p(t),q(t)). At least one of p,q is nonconstant: otherwise the
++positive-dimensional curve C lies in one fibre of the quasi-finite F.
++Relabel to make p nonconstant. Put A_D=C[p,q]⊂C[t]; this is the coordinate
++ring of D. If c is the leading coefficient of p, the monic equation
++c⁻¹(p(T)−p(t))=0 shows that t is integral over A_D. Thus C[t]=A_D[t]
++is a finite A_D-module, and A¹→D is finite and surjective.
++
++Let A_D^nor be the integral closure of A_D in Frac(A_D). The field
++inclusion Frac(A_D)⊂C(t) embeds A_D^nor into C[t]: its elements are
++integral over A_D, hence integral over C[t], and C[t] is integrally
++closed. This produces h. Any finite A_D-module generating set of C[t]
++also generates it over the intermediate ring A_D^nor. Hence h is finite;
++the integral inclusion gives surjectivity. Normalization of a finite-type
++affine curve over C is finite, so Dν is a smooth affine curve.
++
++2. **The whole pullback is reduced and all its components dominate D.**
++Use the scheme-theoretic pullback E=A²×_{A²}D. Its map f:E→D is étale,
++by base change. It is reduced, since an étale scheme over a reduced
++scheme is reduced; thus it agrees with the author's E=F⁻¹(D)_red.
++For an algebraic check, the affine coordinate ring B_E is flat over the
++domain A_D, hence injects into B_E⊗_{A_D}Frac(A_D). The latter is an
++étale algebra over a field, hence a product of finite separable field
++extensions and reduced. Therefore B_E is reduced.
++
++Every irreducible component Z of E dominates D. Indeed, remove the
++other finitely many components to obtain a nonempty open subset of E
++contained in Z. Its image is a nonempty open subset of D because étale
++maps are open. Since D is irreducible, that image is dense. E is pure
++of dimension one, and C is a closed irreducible curve inside E; hence
++C is one of its irreducible components.
++
++3. **Normalize before selecting the component.** Form
++
++    N = E ×_D Dν,        π:N→E,        g:N→Dν.
++
++The map π is finite, being a base change of the finite normalization
++Dν→D. The map g is étale, so N is smooth over C and therefore normal.
++Let V=D_reg. Over V the normalization Dν→D is an isomorphism, and so
++π is an isomorphism over E_V. This open subset is dense in every
++component of E by step 2. There are no extra components of N over the
++finite singular set of D: the same open-map argument applied to g
++shows that every component of N dominates Dν. Therefore π is finite
++and birational on every component, with precisely one generic component
++above each component of E. A finite normal scheme with this common total
++ring of fractions is the normalization of E. Consequently N=Eν.
++
++In a Noetherian normal scheme the irreducible components are disjoint
++and open and closed. Select now the component N_C lying over C. Its
++finite birational map to C identifies N_C with Cν. The restriction
++g|N_C is étale because N_C is open in N; it is precisely the map h
++constructed in step 1, by agreement on the generic point and separatedness.
++Thus h is étale. This argument retains all branches of E, normalizes
++them all, and selects C only afterward. It never calls C an open
++component of the unnormalized E.
++
++Notice the distinct finiteness statements: π:N→E is finite by base
++change; g:N→Dν need not be finite. Finiteness of its selected component
++h was proved separately in step 1.
++
++4. **Rationality and exactly one infinity point.** Let Dbar be the
++smooth projective completion of Dν. The nonconstant map h extends to
++a nonconstant map hbar:P¹→Dbar; a rational map from a smooth complete
++curve to a proper curve extends across its finitely many missing points.
++This map is finite and surjective. Riemann–Hurwitz in characteristic zero
++gives
++
++    −2 = deg(hbar)·(2 genus(Dbar)−2) + total_ramification.
++
++The ramification term is nonnegative, so genus(Dbar)=0 and Dbar≅P¹.
++The finite set T=Dbar\Dν is nonempty because Dν is a positive-dimensional
++affine curve. Since h(A¹)⊂Dν, all preimages under hbar of points in T
++belong to the singleton {∞}. Every point of T has a preimage by
++surjectivity, and different points have disjoint fibres. Hence |T|=1.
++Therefore Dν≅A¹. This argument does not discard any infinity point.
++
++Equivalently, once rationality is known, two distinct omitted points
++would supply a nonconstant unit on Dν; its injective pullback to C[t]
++would be a nonconstant unit, impossible. The author’s unit argument is
++valid provided rationality has first been established.
++
++5. **Degree one.** Under the two A¹ identifications h is a nonconstant
++polynomial r(t). Its étaleness says r′ has no zero in C. Thus r′ is a
++nonzero constant, and characteristic zero gives r(t)=αt+β, α≠0.
++This proves the claim.
++
++## Exact scope of étaleness
++
++Suppose F is polynomial and étale at every point of C, with no assumption
++away from C. Let U be its étale locus, so C⊂U. Repeat steps 2–3 with
++E_U=U×_{A²}D. It is still a reduced curve étale over D; C is still a
++closed irreducible component, because C was closed in A² and U contains
++all of C. Its full normalization component is still the entire Cν,
++not a punctured open subset. The same normalization/base-change proof
++makes h étale. Step 1 still applies to the polynomial parametrization
++of the complete C: étaleness at its points rules out a positive-dimensional
++fibre containing C. Steps 4–5 are unchanged. Thus this is an immediate
++valid refinement, not a claim that global étaleness can be inferred from
++curve behavior.
++
++For example G(x,y)=(x,xy²+y) restricts to the identity on C={x=0}, and
++J_G=1+2xy equals one everywhere on C. It satisfies this refined lemma
++on the whole fixed curve although G is not étale on the whole plane.
++Normalization rigidity on an orbit therefore cannot by itself detect
++Jacobian defects away from that orbit.
++
++## Independent controls
++
++These are exact hand-checkable geometric oracles, not checks that the
++repository state matches this proof.
++
++* **Required negative oracle, over C.** Let F₀(x,y)=(x²,y) and C={y=0}.
++  Then Cν=Dν=A¹, and h(t)=t² has degree two. The failed hypothesis is
++  exactly J_F₀(0,0)=0, with h′(0)=0. Here E is already smooth, and
++  normalization alone does not restore étaleness. Removing t=0 makes
++  t²:C*→C* finite étale of degree two; that removes a required finite
++  parameter and also violates the A¹-normalization hypothesis.
++* **Positive singular-curve oracle.** Let F₁(x,y)=(x,y+x²) and
++  C={y²=x³}, with normalization γ(t)=(t²,t³). The image parametrization
++  is (t²,t³+t⁴), and its function field contains
++  t=((t³+t⁴)−(t²)²)/t². Its integral closure is C[t], so h(t)=t.
++  J_F₁=1. The vanishing of γ′ at zero is harmless: ramification of a
++  singular parametrization is different from ramification of h.
++* **Deliberately mutated characteristic.** In characteristic p>0 the
++  entire map (x,y)↦(x^p−x,y) has Jacobian −1. On the x-axis its induced
++  normalization map is finite étale of degree p. This breaks only the
++  characteristic-zero conclusion in step 5 and confirms that the base
++  change argument alone cannot give degree one in arbitrary characteristic.
++
++### Explicit reducible étale pullback and every branch
++
++For this local-algebra control only, use X={x≠0}, Y={u≠0}, and the
++étale map (x,y)↦(u,v)=(x²,y). Let
++
++    D: v²=u(u−1)²,             Dν=C*,
++    ν_D(s)=(s²,s(s²−1)),       s≠0.
++
++D is irreducible: u is not a square in C(u). Its normalization is as
++displayed because s is integral (s²=u), lies in its fraction field
++(s=v/(u−1)), and C[s,s⁻¹] is normal. D has a node at (u,v)=(1,0),
++with the two normalization parameters s=1 and s=−1.
++
++The full pullback is
++
++    E=E_+∪E_−,     E_±: y=±x(x²−1),     x≠0.
++
++Its two components meet at (x,y)=(1,0) and (−1,0), with distinct slopes
++±2 at each meeting. Thus neither component is open and closed in E.
++The full normalization base change has coordinate ring
++
++    C[x,x⁻¹,s,s⁻¹]/(x²−s²)
++      ≅ C[x,x⁻¹] × C[x,x⁻¹],
++
++where the two factors have s=x and s=−x. The factors are comaximal
++because (s+x)−(s−x)=2x is a unit. Each resulting open-and-closed
++component maps isomorphically to Dν. Above the two crossing points of E
++there are all four pairs (x,s)∈{1,−1}². No finite branch was lost.
++This is a control of component selection, not an entire-plane Keller
++counterexample: the ambient map was restricted to x≠0.
++
++## Audit outcome, predecessor, and remaining boundary
++
++There is no invalid implication in author lemma A after spelling out
++the density/no-extra-component argument in step 3 and supplying
++rationality before the unit argument in step 4. These are completed
++justifications, not unresolved hypotheses.
++
++The archived predecessor, read at exactly
++`c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/keller-iteration-discrepancy-20260909.md`,
++final section “A bounded curve repair and its own endpoint”, proves
++a(C)=r·a(F(C)) and only eventual r=1 along an orbit. The present argument
++gives r=1 at every step. It does not overturn the archived warning that
++growth of plane-coordinate degree does not force growth of r.
++
++Conditional suffix: for every actual whole-plane étale F and every
++such C, all forward closed images C_n have normalization A¹ and all
++successive normalization maps have degree one. This follows inductively
++from the proved lemma. No collision, finite orbit, conductor upper bound,
++injectivity of a singular curve map, or ambient inverse follows.
++
++The first remaining bridge outside this lemma is a producer of actual
++distinct-point identifications, or another global restriction, on the
++same unrestricted Keller source. The next distinct mathematical test is
++whether the off-diagonal fibre product of F meets C_n×C_n for an actual
++specified orbit; normalization rigidity alone supplies no such meeting.
++The conductor identity and collision forcing are other workers’ scopes.
++
++Inputs and exact hashes are frozen in `evidence-freeze.json`. Since the
++author proposal and its freeze file were untracked, `input-evidence.patch`
++includes their full new-file additions: the empty ordinary tracked diff
++was not misrepresented as their complete evidence patch. No external
++literature novelty claim is made. Fresh independent review is required
++before controller promotion.
+diff --git a/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/evidence-freeze.json b/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/evidence-freeze.json
+new file mode 100644
+index 00000000..63abf9d9
+--- /dev/null
++++ b/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/evidence-freeze.json
+@@ -0,0 +1,35 @@
++{
++  "status": "unreviewed worker evidence; controller promotion only",
++  "base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
++  "source_files": [
++    {
++      "path": "research/coord-20260926/replenishment/normalized-curves-proposal.md",
++      "sha256": "4b039cc4ae0f7f52e331ba9b447234ddb59ffa3fc3f20861ce8382ded0c6ed89",
++      "bytes": 17148,
++      "tracked": false
++    },
++    {
++      "path": "research/coord-20260926/replenishment/freeze.json",
++      "sha256": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
++      "bytes": 541,
++      "tracked": false
++    },
++    {
++      "path": "docs/agent/mathematical-contract.md",
++      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
++      "bytes": 4381,
++      "tracked": true
++    }
++  ],
++  "tracked_evidence_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
++  "complete_evidence_patch": "input-evidence.patch",
++  "complete_evidence_patch_sha256": "dce4ec16d2c9106dcdd98b1ff606882606ce2d6757a6119359018523b782eece",
++  "patch_scope": "exact three input paths; untracked inputs represented as new-file additions",
++  "reproduction": "At base_commit, apply input-evidence.patch to reproduce exact source bytes; source hashes independently identify every input.",
++  "archive_evidence": {
++    "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/keller-iteration-discrepancy-20260909.md",
++    "sha256": "53505c58e6a85589ca5f6501763e7e4455bcd64b2fc8f9aac751cc4823fbf897",
++    "read_scope": "final section: A bounded curve repair and its own endpoint",
++    "bytes": 9037
++  }
++}

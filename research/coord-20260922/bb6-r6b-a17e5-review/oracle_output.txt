@@ -1,0 +1,9 @@
+SURVIVE k=1 t=3 outer=(1, 1, 4) count=5
+SURVIVE k=1 t=3 outer=(1, 2, 3) count=5
+SURVIVE k=3 t=2 outer=(1, 7) count=30
+SURVIVE k=3 t=2 outer=(3, 5) count=30
+SURVIVE k=5 t=1 outer=(10,) count=120
+failing (k,t) classes: [(0, 1), (0, 2), (0, 3), (1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (4, 1)]
+total transitive reps: 516
+records passing H1(Q)=Z  (L,D,r): [((1, 1, 0), 1), ((3, 5, 2), 1)]
+records failing: []

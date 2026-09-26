@@ -1,0 +1,642 @@
+{
+  "kind": "Astra Max strategy and proposed theorem tasks; not proof evidence or independent review",
+  "base_commit": "1073459e7022bdc998d67676587638ee3ccc27ea",
+  "frozen_at_utc": "2026-09-23T17:59:11.146384+00:00",
+  "strategy_sha256": "1ff1af28e5b56f0accbe793e2813d0ea422b59e92f1c1c349b0b3b19fdfd8c15",
+  "bounded_tasks_sha256": "0901a32edc20b1c8c004e13f3bbce7ac6caab7796b31c27759274f4e04d6ef3f",
+  "strategy_patch_sha256": "5cb1dd49a4eb5c6fb8207270afb06d4d5112df32224dcb9857ad857a9694207f",
+  "source_inputs_patch_sha256": "89d0ebe46429eb795f4a923dcaed480ec206b4d423ebbdd2ebf46b8a1b8d8c61",
+  "source_files": [
+    {
+      "path": "docs/control-normalization.md",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "in_base": true
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/freeze.json",
+      "sha256": "bba59e3687fafd64a550cb52ef8e9ea8082bdd84cd6a28cf8b30cba2dccf8d25",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md",
+      "sha256": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md",
+      "sha256": "bf0608eadc446fddb8c7e8349cad8bc2f63b123151e1821db5cdd2db96389df7",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources.json",
+      "sha256": "9e22f303c04627ed6df5a248f93e84b7e7f20b0ee42b948a0c57a30cf202421a",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1406.0886v3.pdf",
+      "sha256": "503bfa2366c4459849360b826239dcda2c1275a33449f62a18b979f7d0cd9335",
+      "in_base": false,
+      "uncommitted_binary": "Pinned local artifact; retained in the inherited frozen dossier."
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf",
+      "sha256": "c3828c7911619aff1c3ffa86bdb00f3822ab30c4f4af23f6abdb2baff6a4afab",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/strategy.md",
+      "sha256": "b1a76d6a2b1b9980a7abde6553e8d382503770253bb697751516d62807b19af1",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-g1-j7/sources.json",
+      "sha256": "027a3ee4aef6fccf5b256b8e1636a298f61d6126beb37d05b4cbaf6e7f23aebd",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-g1-j7/strategy.md",
+      "sha256": "1c7be8ea6d9f0fcd25522191b5d5d3a7d9926b3f23ce9eca4ba5903eaf7f1e8d",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/g44-followup/sources.json",
+      "sha256": "b46110709dd5ce9623fb3e669d03e60f299d44ded5735f9f0621139560cf84e6",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/g44-followup/strategy.md",
+      "sha256": "9477c8dd6c7f9d6cd639e8801233a055a0597bb8a2a64e9a48c40e2c8300f81a",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/sources.json",
+      "sha256": "cbc17333a974f8c4555d30c5ee036bd720edb94bfb645f7d151f1100317f034a",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/strategy.md",
+      "sha256": "0ecb36df7a0cd4e85815579d4c689262c3ab5e8c1e1070cc07e29d295b98e19f",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/common-chart-first-d22-low/freeze.json",
+      "sha256": "c06baf156aa4c571833eb161217cc1bddfefaeedcd1a99cf46eda31b3434d225",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/common-chart-first-d22-low/proof.md",
+      "sha256": "fcec9565af4e4de24c08b0fe952ae3ea9d8ce3d9b74bdd924349c6d57df40c37",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md",
+      "sha256": "90a14469a808525b1ef2d313c003095df25498c43f92c52a1d409c3f7cb8f19a",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md",
+      "sha256": "db25a62559c785bb03986fb1d1e949a084cc66a14b31798df55f4f7fef9e9a5d",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md",
+      "sha256": "3bae0b34d2ae9cf1b909147b0063f8e38f21164546d38a53813fb3bc11ea2acf",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md",
+      "sha256": "8774fc0c9600aa8dde90865846b3afc03a9494938d3ed3a3c0dcb2219b67776e",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-corrected-scoped-results-low/freeze.json",
+      "sha256": "f694350d8be5bf6cd3867350d769b0549661592d8969e5a19f84bc5595a9f0a9",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-corrected-scoped-results-low/proof.md",
+      "sha256": "903ee6cb33b2b566fa94352e997796984f8c07097c19b5650e576168d55d555f",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md",
+      "sha256": "6664e8e7cbc25465824964b3de342171da351c2d883cd9f740ec513de6086c34",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/review-luna/review.md",
+      "sha256": "715826bdd554ec9d5fac3016c8a87bc340238f39187447a4bc06114931d2a228",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
+      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf",
+      "sha256": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf",
+      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-u-degree-transport-low/proof.md",
+      "sha256": "37c60dd88838afdeaa3a282c595ad5d15fceea4f96b4748adcd52517360db5b6",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md",
+      "sha256": "f8dd96106fe51f23ec2192a53bfa45f9bbb98db60ff0053c228f1e605b6ff8e3",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/lat-multiple-missing-low/freeze.json",
+      "sha256": "12b85f69e9e9f63715ff67ccf65c1c166a4567c4236e34cef2c4b0f83a1c79ac",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/lat-multiple-missing-low/proof.md",
+      "sha256": "1c29e9d751b79d06113d79c9967de0a995446369e933026a25ba320f200f6040",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/lat-multiple-missing-low/review-luna/review.md",
+      "sha256": "335b8ecc7c41afc46f7f602c3f30fe786697b1eed51ea8d8b87eb0eddc9aea8c",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/n3-certified-topology-low/proof.md",
+      "sha256": "82f59fff88ac07bc125de7e5db94b2e08fdfb4a088ca9437deef3ba348aa64db",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/n3-certified-topology-low/review-luna/review.md",
+      "sha256": "82d4e64e4ffd48d6ff86c2f8fc0ac65a49205053db09e5668cecac02c5c016fa",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/proof.md",
+      "sha256": "a1f616d2ca6ab8824af9fc0307fda2cdcbaff0876f39af77e0ffa7469d7218ba",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md",
+      "sha256": "e5051adc47b4128eb8b25d81e3419afceb240000aef4e796eea821f1159a0366",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md",
+      "sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md",
+      "sha256": "f95a907e081ba115467bb03535c0a7826073a7de1ce158659dbfff9eea14440a",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-generic-410-cap-low/composition/proof.md",
+      "sha256": "268db971a196132245ad8d16b9f1bf56f34c50d5810f1accb436eb3bd4fb3ad5",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-generic-410-cap-low/composition/review-luna/review.md",
+      "sha256": "e98794d3f3bc9a6c4590bcde7ce76b6c8442dddc5cf345687a64d7cf9102c894",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-generic-410-cap-low/proof.md",
+      "sha256": "78bdb3ec6f657b2d8d6dc37a52b91b4c5790a4bc91a1ddde2ffe010ddf454931",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-generic-410-cap-low/review-luna/review.md",
+      "sha256": "d6232736e005a6b80197ec48b1b6789ba861042e8f6171215faa905e3b01aa3a",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j13-zero-b-low/freeze.json",
+      "sha256": "5c3e49579f520831fe7d757de00663aee947567485d79ce8b44e0239dcf38c7d",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j13-zero-b-low/inputs.json",
+      "sha256": "e83642b591369747ecac0c0285aaff148509efc59d00e06e32d0c4176bebcf07",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j13-zero-b-low/proof.md",
+      "sha256": "7a6c749b1e472e644756ec671a952265eafee01756f88014c395a3fcefa914a9",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j13-zero-b-low/review-luna/review.md",
+      "sha256": "788c4c285c5eccd38f246bfd9ac5282950899ceb9282a29e9c112c8c2ab7edff",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/composition/proof.md",
+      "sha256": "fa38042df9e2501e8a3bb60f3ec060baca7eb3ce03e6affc31a8e4fea2d51928",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/composition/review-luna/review.md",
+      "sha256": "18a191c3de2c9d6f7bf3ca1b0797fe0917eaad3586b0c23f36d446c1c71402d7",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/proof.md",
+      "sha256": "2c56cc1e0931f2f8388947ab6460d52ade295b10ae9b4ef95fe4f07e2c2c6f9b",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/review-luna/review.md",
+      "sha256": "3fd2bbef1a43d558db3c1e335bbaf006dcf80531f237d5e1dbb37e10bfa7d3b8",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j7-cap-low/freeze.json",
+      "sha256": "fd4a82d0689e2ee677858dc86f990d01c5721eabc921f37b2c7ca67f8cb4a093",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j7-cap-low/proof.md",
+      "sha256": "1603b0aefbd02b5c351bad9b00ac525c8f2399c35e4b07272ba036c761bdfc61",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j7-cap-low/review-luna/review.md",
+      "sha256": "baa593a1e7aecc7482cc875326c94f991cbdb0b696bad8876bd577a2cebbfb16",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j9-cap-low/freeze.json",
+      "sha256": "b52f4b670087102774bf06956f758942bde47b41629b3d92edfd516bf45a0bc3",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j9-cap-low/proof.md",
+      "sha256": "158a9328e57c81ddb828c4febd037a7eab9eb7c7ed043418c2d5e11918adc631",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-j9-cap-low/review-luna/review.md",
+      "sha256": "8175fa92648c96f8323f5b4d288321209c7f8d664d851d380dab3dd4d1a80a33",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-remaining-j-uniform-low/freeze.json",
+      "sha256": "37f1bc613a18769ea7bb5a1c2b091e26b04e446481a56b507a92028796e9a7da",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-remaining-j-uniform-low/proof.md",
+      "sha256": "879993a740bd5c1e2bf2bcd93c32db60e8b8ca10962ba2a1fa7564ed3d5e6129",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-remaining-j-uniform-low/review-luna/review.md",
+      "sha256": "8a8d6205daa84a790ef60436e7bb211c74f871663d57689537443ee4ff629f91",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-a6-all-n-link-low/proof.md",
+      "sha256": "4c01aacc7f4d332dcf8220f29be66f2091a2ba6ae07a51a0b7d95de21cd96673",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md",
+      "sha256": "64d73e444bd968092cfdd7dab2164f5071dfabd7cf73d6bd5a68ca68bdbb3cc1",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-connector-producer-low/proof.md",
+      "sha256": "18d0900d7d81871e50e6c3b040cd490218a7fbac0b689022578edc5208650361",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md",
+      "sha256": "45aea42b7b26e07ffac432573fe1626eb67a66226099bf3ca252ad362fefb479",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md",
+      "sha256": "4ba472c104dc33e811391921de2f7f16e951247c8fe3ea706388cd35d085dd40",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md",
+      "sha256": "0d3e3188421204b3a82ce628334ca55a6dbbb4430dc376af958b2f7f4e5c29ae",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-order4-pencil-ob-low/freeze.json",
+      "sha256": "5763d2193b634f4795ae582ef178a07554ef2d79fba5e45bdf67904ff05e2167",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-order4-pencil-ob-low/proof.md",
+      "sha256": "91b10ed994bb86462332385a3b1c7bd3c567390e9312fbbf67d46397c0f8c224",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-order4-pencil-ob-low/review-luna/review.md",
+      "sha256": "3b127ca1ae2682056d23d00a76df3562f8cb9bad1423d3b351265fb32ef980b7",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-three-active-ob-low/freeze.json",
+      "sha256": "fe29a827a0dce0a4cd69592638291d8942781c6d86f1fc222cd6513bf1e91a90",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-three-active-ob-low/proof.md",
+      "sha256": "d0a7040985fa47e02d747bad04f6f448f0fc0d1c1e1af0ce0e248dbbdde4e66c",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-three-active-ob-low/review-luna/review.md",
+      "sha256": "ccf2cb05fd095b76666506bef0f581b65784e24c77d433c6fdd4834b301110bb",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md",
+      "sha256": "0bfc821f6212f4bbe1e2f71f8733c550d2fd16d8cf1a0ec0de95946f0c91e286",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md",
+      "sha256": "2ebc63f5c03263bb6d67061e6530a548a206321e791f99658433023cd840273f",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-e1-face-low/freeze.json",
+      "sha256": "58a49bc1be3ad5561ef6adf43a44904f0df5e6df447452f5b678fbfdab6b9306",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-e1-face-low/proof.md",
+      "sha256": "d6a77daacbc64aa116a770dbbaa542c7d14ff9a37b7d7ee62f552775195a3413",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-e1-face-low/review-luna/review.md",
+      "sha256": "ed7d23ccccebbff0e9bfbbd1e5a4301e50ed46bd98e3c037a7afc3ff88330c40",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-original-frame-low/freeze.json",
+      "sha256": "1dd191486603fd00eeb98411371383937f43fca2acd59d441ad5934099aad6ea",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-original-frame-low/proof.md",
+      "sha256": "023699db74877ef11a2464bc1bfa3de591567f0e5e586ee02982aee37fdfb3a5",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md",
+      "sha256": "0754758c0c2030124be629473413dd41c46279c4c014d37b2ac95c36d3895ed1",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/freeze.json",
+      "sha256": "a030b57c1a24ecaf55c020c60d8eb03a7b278c1f9ceef580031b634bc1d1ed94",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md",
+      "sha256": "0233b4666d06241cae4d8bb55ec81e361bb4afd2c87a1e573f58cc981a7958cb",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/review-luna/review.md",
+      "sha256": "e72bf1a608e8dd62b4aa99a19f2e02ba0c263be6bcb9c71fa83d87f55eecc3d5",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md",
+      "sha256": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md",
+      "sha256": "f332f8511d762192267bf2cc6dfd53fa216863b58dfdef69d97ccdcfa3578e1b",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md",
+      "sha256": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md",
+      "sha256": "fca347ff5847200fbf7d5d95f4671822cc0d89a35e5683c050ff2a8678d1874a",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-nq-e2-adapter-low/freeze.json",
+      "sha256": "b9581d7d0cb03bd786d024670529d2c1a077aa9f484e78c05b971becc6d26471",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-nq-e2-adapter-low/proof.md",
+      "sha256": "517debb95bd2aea53d370c5ff2f558c650407b56b1659d5d17920b47b8b2ac51",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-nq-e2-adapter-low/review-luna/review.md",
+      "sha256": "6c616ca8ee9ec34a4c891c030746c1ab8bd8fe54cd01523a05c08b74c019c8ec",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-stub-producer-low/proof.md",
+      "sha256": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md",
+      "sha256": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
+      "in_base": true
+    },
+    {
+      "path": "research/connector-20260923/r6-c25-a17-e5/extension.md",
+      "sha256": "a9d31b2a73ab74b55376af42c43957dd7d9bd83c54ed4318ec337214f995306c",
+      "in_base": true
+    },
+    {
+      "path": "research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md",
+      "sha256": "0ba1334c479935494d2b133d71c8ef71ec53c6766bcb0b0b5f1dd6568cae37a0",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md",
+      "sha256": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bb3-r8c-keller-leading-forms/proof.md",
+      "sha256": "6c4090fad60d2cb85b88d5cfba6124fa2418cd8c5b9677294bafd7a1c08864df",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md",
+      "sha256": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bb7-c3-faber-prime-degree/proof.md",
+      "sha256": "4c860ea1de5d19a4d9f1e8fe14a43714ee6f58559eb6bb6af499abadcfa00365",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bb7-c3-faber-prime-degree/review-opus/review.md",
+      "sha256": "4d5eea60a406abfe3b12b0cf9873df251657931b3698424d114b467e5f6c4d0a",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md",
+      "sha256": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md",
+      "sha256": "1e0f01079841a3da2bcab9f01473f30fe1c6e1b64c23079f395c2cb38c8c1105",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md",
+      "sha256": "730745bc339eba4c51f7a879a63a6d53ac132f13c5098f95ef3cc81456029e96",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r6a-u12-independent-check/proof.md",
+      "sha256": "efc12a81037e6ad945e34c37049253f86b0f96ecd47992c1cfa52227ee9d0af5",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/proof.md",
+      "sha256": "aa943e779f5370ca82b6b55e138414f345234c504468b0f9c6c0e6d6a6774cc1",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/review-opus/review.md",
+      "sha256": "c9a11b2954558becc634defa607732e6935b57612bcfcd52b01dd3414bfb890c",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r7v-a6-d10-dual-tree/proof.md",
+      "sha256": "e237a2011a6a6cbe73b3276a6ab989c7a44626b013567818f30972e807d5487e",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r7v-a6-d10-dual-tree/review-opus/review.md",
+      "sha256": "943350ea57a2947e9dd1e3b653509f07d63b847f0645cdea7a7721d7a410f910",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r8c-b1-keyroot-hN8/proof.md",
+      "sha256": "82f4e50b8dbffce8c26659d8e730416a8a2d7c277de4d02df7404a0a25ad3de0",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r8c-b1-keyroot-hN8/review-opus/review.md",
+      "sha256": "aa526527c8c0a4fb6ce973826fa84088a63dc9e1f6ae52c241ae5b43450da84a",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/proof.md",
+      "sha256": "d39bd4513de727ab01847f72b879c275458286a87e32ecf749e98ac40aa3e08d",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/review-opus/review.md",
+      "sha256": "8e178101209f041187df48e978704e04611bab430f498417ac45736c627e27e8",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl3-review-c410-cusp-ceiling/review.md",
+      "sha256": "a9926b64e06f42e6656474dc601238104c622525b294f84f3db1291a5a467a25",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-r6a-c0-trefoil-deck/proof.md",
+      "sha256": "c2d54766c855852eaeff91db255a97c07238a6ceeb0c9e968b87988e012fe5f9",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-r6a-c0-trefoil-deck/review-opus/review.md",
+      "sha256": "e8120d94be98bde700435931535678fe1ce639076d6150ed7dc82a5f585b63dc",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-r6b-generic-410-companion/proof.md",
+      "sha256": "b0e5c77d0b8ef0e6b7aebcfaa8ecb4051594d4f174ef76f010a2cd5a9773025c",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-r6b-generic-410-companion/review-opus/review.md",
+      "sha256": "ae38667053566ce04b32eb7005bd1c451c5d270c9192f7f39d96b97a4141f7e3",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-r7-iii-star-delta-zvk/proof.md",
+      "sha256": "afc7c72bc6c9230daa2532351d5b4bdae25700f464b7f2f9664a147a60bc0f03",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/proof.md",
+      "sha256": "8e8492522a4f6737b3bcc62664181e93f50a4fc54d73024b3cc37c3f09d081bb",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/review-opus/review.md",
+      "sha256": "339244f394682d490494dbd2bb2ac4f02b05d166e87f53931bf107b9b728e8b2",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-r8c-b1-degree-two-line/proof.md",
+      "sha256": "f8ff4f2ed42f189da44afc1e0623d974bd003381ce74de3f13e4eb4f2bd55799",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-review-u12-constancy/review-opus/review.md",
+      "sha256": "7345a7b80baa44cff3bbf6525410ed5a7c6e40deef373685c3042997e262cb40",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bm1-review-u12-constancy/review.md",
+      "sha256": "8668199782c218921c84b54a98a68a1d2798c928584701e0a57583a03eca0cd2",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/w4r1-mixed-type-union-product/proof.md",
+      "sha256": "090baf31e3b14c5a37b151341ff699d6a880497bce216fe0e1911505b20a9f29",
+      "in_base": true
+    },
+    {
+      "path": "research/final-assembly-20260921/18-coverage-refresh-20260923-loop3.md",
+      "sha256": "95e93e39d0ec05ea727dbfb417f326bd6ba05b918aa824bbe79558d93ff39ac9",
+      "in_base": true
+    },
+    {
+      "path": "research/final-assembly-20260921/19-coverage-refresh-20260923-loopB1.md",
+      "sha256": "96165e44caf16c8f67c0ff7d25ae86a6514696c9e659082267effafc4cbbb4f4",
+      "in_base": true
+    },
+    {
+      "path": "research/final-assembly-20260921/adjudication-20260923/review-r-nm/review.md",
+      "sha256": "28568a370961ab5197770422d85e78c0fd722e875eb1995b58bd53c2a8eb2856",
+      "in_base": true
+    }
+  ]
+}

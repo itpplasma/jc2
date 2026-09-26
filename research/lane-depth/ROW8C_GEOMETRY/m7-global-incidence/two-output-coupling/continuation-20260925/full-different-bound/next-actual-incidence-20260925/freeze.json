@@ -1,0 +1,60 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/next-actual-incidence-20260925",
+  "base_commit": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+  "scope": "One hypothetical original polynomial Keller pair and its full finite normalizer in the reviewed m=7 incidence sector; derive an actual-source marked-intersection restriction at unramified finite cubic zeros and test the complete all-prime ledger.",
+  "authoring_lineage": "/root/m7_unramified_incidence",
+  "review_status": "Two independent Luna audits: local coefficient identity PASS WITH SCOPE; affine global cross-ledger identity PASS WITH SCOPE. The global audit does not independently review the separate two-output line trichotomy or claim a T_iB upper bound.",
+  "proof_context": {
+    "commands": [
+      "python3 scripts/proof_context.py --node ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION --tree 1",
+      "python3 scripts/proof_context.py --node ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION --deps 1 --list-files"
+    ],
+    "dependencies": [
+      "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "ROW8C_M7_SOURCE_FIBRE_LEDGER"
+    ],
+    "proof_certificate": false
+  },
+  "authority_inputs_from_base_commit": {
+    "docs/proof-graph.yaml": "0c6021c3865b1cacf923cf4091691ec1d4c8e59e0f8b370576f012261abab873",
+    "docs/queue/row8c-geometry.yaml": "4eaf057003f516b68c0a91720732a44a861cacab3c72c25668de2ffa3daaade2"
+  },
+  "authority_note": "The shared worktree authority files changed during this run. Their exact task-base versions are pinned here; concurrent worktree edits were left untouched and are not inputs to this result.",
+  "worktree_inputs": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "scripts/proof_context.py": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-packet.md": "edc45ca9a4c84125b66ed4ae4e7f9ede67c1ecd54840f63e09b85e45990847b1",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/review-luna-low/review.md": "5d1a8c4e4f17d736523db64167f02c3a807ac33c21028accf5a862e24a78e325",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md": "e1a9a1ee1765e28012e49d1db5e7ef0279ee73e13c8a84d7bdb02c7f0d6f2a99",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md": "1f6d5d721cb1275d72b8aaf5ebcae026383c60aa5d1083a916f45fb17ba725e9",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/review.md": "973592e70b40edebd5e72e0272eb5293842439b1a841714e0312511a2fb2d164",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/review-luna-independent/kummer-audit.md": "64c60ba82be05a1f84fd7dbe2f2de3e44d8e49a1b235ac7871553beec76b9a1a",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/adversarial/result.md": "9938a8238cb24d7094163dcb6f5da0ac569d419c073efe2c3ccfbf597528d3bc",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/result.md": "f012c10aef419c05dc63fbc772b5e6f56fbc0eccb4fa780ee5f6dadeeb12bc7e",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/review-independent-luna-20260925/review.md": "d72878f059178cfa9717c0c5ed39b59d5b6c4a667f5d6f81be401987f61becfe",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/full-different-bound/repair-20260925/freeze.json": "249ff947b6e73999c2f023936afc4eb1315d000d81a65d1f431701f5d8da09d5",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373"
+  },
+  "outputs": {
+    "result.md": "3c743f12f7145b33ff229a6b33f721b05823be6febebb0d2eed00722414d8a24",
+    "review-independent-luna/review.md": "bd754af100f921df6efbb928170bc619d8e3e32fe81920c2e4d05c2de0fdddc9",
+    "review-local-coefficient-luna/response.md": "c1f1924570c5a8d0f35657322ace5dcdd058e1e93a29edc02aa110d69d4f47f9"
+  },
+  "worktree_patch_digest": {
+    "algorithm": "sha256 over sorted relative output paths, NUL separators, 8-byte big-endian content lengths, and file bytes",
+    "sha256": "825a5f06b68105f8212c4b53b95092f099b16b1ef955a056041a0db0799dea2a"
+  },
+  "disposition": "SOURCE-VALID RESTRICTION; sum of marked contacts over all missing primes above Gamma_3 is at most d_i (at most 6n-1), with retained and exceptional terms present in the exact identity. No upper bound on the complete T_iB residual and no parent closure.",
+  "controls": [
+    "Affine finite divisor only; preserve projective poles and infinity corrections separately.",
+    "All retained/missing primes, signed a_B, residue degrees, conductor/bad-locus, and source-resolution exceptional terms remain in the ledger.",
+    "Kummer and target-curve examples are controls, not actual original-plane Keller sources.",
+    "No Wronskian-to-cubic-contact identification is asserted."
+  ]
+}

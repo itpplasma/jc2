@@ -1,0 +1,59 @@
+{
+  "headers": [
+    "Witness stratum",
+    "q",
+    "e; n=q+e",
+    "beta(w)",
+    "g: stabilizer /\nchart tangential degree",
+    "f: boundary\nresidue degree",
+    "Function fields",
+    "Scoped algebra",
+    "Literal-ring producer"
+  ],
+  "rows": [
+    [
+      "Selected q=1 cell",
+      "1",
+      "e=2; n=3",
+      "w",
+      "1",
+      "arbitrary positive",
+      "K_cover=K_source",
+      "Exact I and key-form\nstrict system reviewed",
+      "OPEN"
+    ],
+    [
+      "Other q=1 witnesses",
+      "1",
+      "e>=1; n=1+e",
+      "arbitrary;\nselected cell excluded",
+      "1",
+      "arbitrary positive",
+      "K_cover=K_source",
+      "General n,beta leading\nreduction reviewed",
+      "OPEN"
+    ],
+    [
+      "q>1; smooth V_i",
+      ">1",
+      "e>=1",
+      "arbitrary subject\nto g=1 condition",
+      "1",
+      "arbitrary positive;\nf is not g",
+      "[K_cover:K_source]=q",
+      "Cover intersection;\nsource adapter retained",
+      "OPEN"
+    ],
+    [
+      "q>1; singular V_i",
+      ">1",
+      "e>=g+1",
+      "arbitrary subject\nto displayed gcd",
+      "g>=2; g|q;\ngcd(g,e)=1",
+      "arbitrary positive;\nf is not g",
+      "[K_cover:K_source]=q",
+      "One quotient point\ntype 1/g(1,-e)",
+      "OPEN"
+    ]
+  ]
+}

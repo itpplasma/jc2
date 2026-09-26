@@ -1,0 +1,136 @@
+{
+  "packet": "G18-row8c-subset-continuation",
+  "created_utc_date": "2026-09-24",
+  "base_commit": "baabf6758a012b6841e4b931ce729b1131c8a92f",
+  "origin_main_at_freeze": "baabf6758a012b6841e4b931ce729b1131c8a92f",
+  "source_scope": "literal row-8c split-first-free actual-source carrier; selected generic P-fibre meridians; full complement retained",
+  "sources": [
+    {
+      "path": "PLAN.md",
+      "sha256": "80dc5244519a3eb5a993d6013cb471d140d00753840bb25998992f9dfc35129c",
+      "role": "current row-8c task and frontier"
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "dee34da5ebf3870592122a69dfe062c9f7a11a561dc812beec29cef6cfc3c85e",
+      "role": "live row-8c frontier and route boundary"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "e310ac8a525861340e3c10d18f3f85931054a5c376b24cfb9e21f2b190781a79",
+      "role": "scoped status/dependency index"
+    },
+    {
+      "path": "docs/strategy-review-20260924-coordinator.md",
+      "sha256": "9a0f6321dbe16e790fc5c1d44fce5590c156fecf4e7be2c8540cd536e03dd12d",
+      "role": "current strategy context"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "role": "carrier-transfer and evidence contract"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md",
+      "sha256": "884c550906c41d8bf4e43714bb81ef985469257588cf395498756dbe548e500f",
+      "role": "reviewed full-complement and full-family theorem"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/review-luna/review.md",
+      "sha256": "c075928f68240e2dd0b4f5a2437881b3fcea4f4db48885c0724e3c3075889fca",
+      "role": "independent scoped review of full-family theorem"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/freeze.json",
+      "sha256": "ff648d40314575fd33004287c48b7c2ab91920041ab69868d6b0a9c3dd33aeda",
+      "role": "prior exact review freeze"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/proof.md",
+      "sha256": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+      "role": "same-normalizer active-support identity and affordable-core consumer"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/review-luna/review.md",
+      "sha256": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+      "role": "independent review of identity and consumer"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-fixed-core/proof.md",
+      "sha256": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
+      "role": "based-frame fixed-core criterion and generation boundary"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-fixed-core/review-luna/review.md",
+      "sha256": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8",
+      "role": "independent criterion scope review"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/proof.md",
+      "sha256": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88",
+      "role": "split-face root-multiplicity result"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/application.md",
+      "sha256": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+      "role": "literal split-face source adapter and Q54 boundary"
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md",
+      "sha256": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
+      "role": "independent split-face application review"
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/proof.md",
+      "sha256": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+      "role": "distinct-image third-active-component application"
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md",
+      "sha256": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+      "role": "independent distinct-image application review"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/result.md",
+      "sha256": "d2289e91e9262dca5a70a2ced4f29ac3a0a19c8f553ff2f1211a785e88b8b12d",
+      "role": "conditional coincident-image nodal packet; its four-orbit claim is not used"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/review-luna-max/review.md",
+      "sha256": "641e7454d206955de2c50e632e134a5daa1017bdf6097b1f7a2bfadbcdab27a7",
+      "role": "scoped review of conditional coincident-image packet; non-input to this theorem"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-correction-word/result.md",
+      "sha256": "3ed472f8689f9fa7626e36aee95dd7c432c9044d87e56772d5ffc8e62ba22f78",
+      "role": "six-sheet correction-word hostile control"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md",
+      "sha256": "ea520f698e33ed9518f2a666857f5aca2613ba851fba207ba679f9c681b906cd",
+      "role": "independent review of correction-word control"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md",
+      "sha256": "f540e1c9d860b3f881e3bf353ed67fc0e4a489c848a39c876de6db264e807596",
+      "role": "reviewed same-prime tube relation; local conditional suffix only"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md",
+      "sha256": "5804e04ee2ce7f57d988dcec2858700aaaa60f867a278bb92d0f1f0185428d09",
+      "role": "independent review of same-prime tube relation"
+    }
+  ],
+  "independent_child_artifacts": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/cost-audit.md",
+      "sha256": "1abbf649f75c01914fc3863b7b04340b823a65f392d0935272af356a848b9cf7",
+      "role": "independent orbit-graph and cost audit; generated from e6fb098a5fe70c4ef5fcb75f86e20593569e0a4b"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/braid-audit.md",
+      "sha256": "2e45f7483726d33532dd56c8e1e44a29ab19efed4766bf43ceaf13e4ef6913f5",
+      "role": "independent based-braid/connector audit; generated from e6fb098a5fe70c4ef5fcb75f86e20593569e0a4b"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C/280: j=9 gcd(m',j)=1 delta2=3 m'rs-j=3 match=True sep(min,pred)=(0.0833, 0.0833)
+generic46: j=1 gcd(m',j)=1 delta2=11 m'rs-j=11 match=True sep(min,pred)=(1.3297, 1.3333)
+46b: j=3 gcd(m',j)=1 delta2=9 m'rs-j=9 match=True sep(min,pred)=(1.9849, 2.0)
+(6,9) m'=3: j=4 gcd(m',j)=1 delta2=14 m'rs-j=14 match=True sep(min,pred)=(1.6743, 1.7321)
+(6,9) m'=3 deep: j=5 gcd(m',j)=1 delta2=13 m'rs-j=13 match=True sep(min,pred)=(1.7292, 1.7321)
+(6,10)m'=2 r=3,s=5: j=5 gcd(m',j)=1 delta2=25 m'rs-j=25 match=True sep(min,pred)=(1.997, 2.0)
+(8,12)m'=4: j=7 gcd(m',j)=1 delta2=17 m'rs-j=17 match=True sep(min,pred)=(1.4119, 1.4142)

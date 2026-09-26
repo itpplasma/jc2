@@ -1,0 +1,27 @@
+# Checkpoint notes: Domrina-Orevkov four-sheeted maps; Oka-Sakamoto product theorem
+
+## Card (15 lines)
+
+- ITEM 1a (Domrina-Orevkov 1998, Part I, Mat. Zametki 64:6=Math.Notes 64:6, 732-744): QUOTED-PARTIAL (abstract only, via mathnet.ru mzm1464).
+- ITEM 1b (Domrina 2000, Part II, Izv. Math. 64:1, pp.1-33, sole author): QUOTED-PARTIAL (abstract only, via mathnet.ru im273). Part II EXISTS and is "the general case".
+- Part I abstract (verbatim): "There is no four-sheeted polynomial mapping whose Jacobian is a nonzero constant such that after the resolution of the indeterminacy points at infinity there is only one added curve whose image is not a point and does not belong to infinity." (Keller maps only; hypothesis = single relevant added curve at infinity, the irreducible-branch-locus subcase.)
+- Part II abstract (verbatim, full): "In this paper we prove that there are no four-sheeted polynomial mappings of C^2 into itself whose Jacobian is a non-zero constant." No stated subclass restriction — reads as the unconditional degree-4 case.
+- DECISION item 1: (a)-plus. Part I alone only covers the irreducible-ramification subclass named in Theorem X1's Corollary. But Part II (Domrina 2000, Izv. Math., not previously logged in docs/literature.md) states the FULL mu=4 exclusion with no irreducibility restriction in its abstract, which if it holds at full-proof level closes ALL mu=4 Keller maps, not just irreducible E=1. This is a MAJOR consumer-relevant find: full text of Part II NOT YET READ, so the exact hypotheses (Keller-pair definition used, genericity, any excluded degenerate stratum) are UNVERIFIED beyond the abstract. Flag as claimed-exclusion pending full-text check, do not promote status.
+- Control (fold-cusp W=(z^3+wz,w), mu=3): does NOT apply — Domrina-Orevkov/Domrina classify degree-4 ("four-sheeted") maps only; W is degree 3, wrong sheet-count class, outside the theorem's stated scope on its face (independent of the source-A^2 issue).
+- ITEM 2 (Oka-Sakamoto 1978, JMSJ 30(4), 599-602): QUOTED-CHECKED, full 4-page text read (free J-Stage PDF via helpy_pdf).
+- Theorem (verbatim core, p.599): "Let C1 and C2 be plane algebraic curves in C^2. Assume that the intersection C1∩C2 consists of distinct d1*d2 points where di (i=1,2) are respective degrees of C1 and C2. Then pi_1(C^2 - C1∪C2) is isomorphic to the product of pi_1(C^2-C1) and pi_1(C^2-C2)."
+- Applicability to item 2's question: YES, applies to two polynomial curves with different asymptotic directions, PROVIDED all d1*d2 Bezout intersections land affinely and transversally (distinct points) — which is exactly what "different asymptotic directions with no shared point at infinity" guarantees by Bezout (total intersection = d1*d2 counted in P^2; if none is at infinity, all d1*d2 are affine and automatically simple/transverse).
+- Extension found: p.601 sec.3 REMARK gives the PROJECTIVE version (C1,C2 in CP^2, line at infinity in general position): central extension 1->Z->pi_1(C^2-C1∪C2)->pi_1(CP^2-C1∪C2)->1, citing Oka 1976 (JLMS 12, 239-252) for reducible-curve pi_1 in P^2. No k>2-curve generalization is stated IN THIS PAPER; only [2] Oka 1976 is cited as the reducible-curve precedent. No "same-direction" (non-transversal-at-infinity) generalization found in this paper or its 2 references.
+
+## Sources and provenance
+
+- Domrina-Orevkov Part I: https://www.mathnet.ru/eng/mzm1464 (DOI 10.4213/mzm1464; Eng transl DOI 10.1007/BF02313031). Abstract fetched via web_fetch on mathnet.ru page 2026-09-23. Full PDF NOT fetched (time budget).
+- Domrina Part II: https://www.mathnet.ru/eng/im273 (DOI 10.1070/IM2000v064n01ABEH000273), Izv. Math. 64:1 (2000) 1-33. Confirmed via Crossref (`10.1070/im2000v064n01abeh000273`) that Part II is titled "...II. The general case", single author A. V. Domrina. This record is NOT currently in docs/literature.md (only Part I is logged there, row "Domrina, Orevkov 1998"); Part II should be added.
+- A related short note also surfaced on Crossref: Domrina, Math. Notes 64:6 wait — actually a second short item, DOI 10.1007/bf02675082, "...The general case", Math. Notes, 1999, pp.386-389, sole author A.V. Domrina — likely a short announcement of the Part II result (different page range/venue than the 33-page Izv. Math. paper); NOT read, relationship to Part II not confirmed beyond title match.
+- Oka-Sakamoto: full text read from https://www.jstage.jst.go.jp/article/jmath1948/30/4/30_4_599/_pdf (free access), via `helpy_pdf action=read mode=text` on the downloaded PDF at /tmp/oka_sakamoto.pdf (scratch, not committed). DOI 10.2969/jmsj/03040599.
+
+## Gaps / next steps (not done, time budget)
+
+- Fetch and read Part I and Part II FULL TEXT (mathnet.ru "Full-text PDF" links, or Izv. Math. English PDF via IOP/Turpion) to verify: (i) whether Part I's "single added curve" hypothesis is literally equivalent to "irreducible S_F" as used in Theorem X1's Corollary (genus/transposition-meridian/G=S_4 data), (ii) Part II's exact hypotheses and whether any degenerate case is excluded from its "general case" claim, (iii) page numbers for the specific statements.
+- Check DOI 10.1007/bf02675082 (Math. Notes 1999, 386-389) against Part II (Izv. Math 2000, 1-33) — likely the same result announced twice; needs a read to confirm they are not a different, narrower claim.
+- Update docs/literature.md to add the Part II (and possibly the 1999 short-note) row; currently only Part I is logged.

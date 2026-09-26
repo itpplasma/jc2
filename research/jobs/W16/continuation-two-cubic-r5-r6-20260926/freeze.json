@@ -1,0 +1,43 @@
+{
+  "base_commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s coefficient carrier; h=2,k=5; d=2n>=4; same-array R5 and R6 at marked roots",
+  "claim": "For arbitrary polynomial same-array coefficients and a marked root r with ord_r(A0)=6n, ord_r(B0)=15n, R5 polynomiality forces ord_r(A1)>=3n. At equality, R6 polynomiality is equivalent to ord_r((4*A0*A2-A1^2)/A1^2)>=n, i.e. A0*A2-A1^2/4 vanishes to order >=7n. Under the reviewed top-cap locus, the free A2 polynomial can satisfy both root conditions while retaining both H caps.",
+  "controls": {
+    "source_scope": "docs/queue/w16.yaml and docs/lane-queue.yaml separate conditional q=1 coefficient profiles from source admission; no source-level conclusion is claimed",
+    "one_family_r5_control": "continuation-r5-residual-family-20260925: reviewed obstruction only for nu=ceil(9n/4)<3n family",
+    "r4_control": "continuation-uniform-r4-obstruction-20260925: reviewed local cutoff nu<9n/4",
+    "hostile_membership_control": "continuation-top-membership-obstruction-20260925: A2=0 family fails both top membership rows"
+  },
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/proof-graph.yaml": "36c8b8df21436eb2eeee6538f2458c8df252fd32c7fd67dbdb139f74893f66fa",
+    "docs/lane-queue.yaml": "ff06d08409c59bc03341a41170be7bccca16754027f00fa95bbcea04ba39e78f",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "docs/queue/w16.yaml": "8bb1d55a94c1f570bcf3a86bda9d7c5a14fe3451a2abb6f6739021e4bc36955d",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/result.md": "4bc5fca4adc4299bf6b37a412b9c9746c0e6de7a031d1b7e679d4d63aa9b4256",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/freeze.json": "8e884c10425d76b73ee991f07164aae6db397d1032db6049f477a60c8ed00863",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/verify_uniform_r4.py": "44503c22ea8d2deffd693f8d8f6af5cbcb528e9f0b1c64976e904f10b49e3c58",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/review-independent-luna-current/review.md": "70cf8f99e4e65bd9c44733c1d85bbecf997c0c6712354ce7b8229cb15771b61c",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/result.md": "b197e5ac9b07b7c139c235dcfc5edceb810f8766dc2fa0c0b890e89b73fcaf7c",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/freeze.json": "daa8aa3a876aa8dd4e7a96aada4be92586fcb5b0eadb54509be025a416dc0fa1",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/verify_residual_r5.py": "50299ab3455c2d0c6ad65cdc28231085bd2c0a5a99093ddaa8fa0e0f182f422e",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-current/review.md": "b53501d8e899e0c68289244c6d8444239b699bc4a0465f671afe69e396d1d57f",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/result.md": "840a15d38a73c10db5743746fbfa923568bd231172461536ef0a06d1e9c49cec",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/freeze.json": "6109014a098afc3ec40aee0ca0db4094bbe1e2b24300ee5719479b7384dfceee",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/verify_family_j2.py": "30b925923b0afb641ed6b8f66dbcafaee865f21785392c34a7b0a2ae95ea10d4",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-family-j2-transfer-independent-luna-low-20260925/review.md": "6cda16d71d59059667ff0c159dfc4a61c5a3878c350da3679ad1f0494e55a11f",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/result.md": "46f5081dda034ad7f8f62443d6f993afd7d6a7aa71565414dd1bc3344c8b8549",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/freeze.json": "6ef467d129fb1ad74752e6ae3eec878702d342d5ae4377231836fd0393d376f9",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/verify_top_membership.py": "aadcef8fae2237efb9e4a91e5fee7b2d5034c1b65e58ff8b1e3812b51c1295d4",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/review-independent-luna-low-20260925/review.md": "0f363687f5556310eafd629fd5c9d9dd2d7b5203a1e2d1c2bbd0af3afd36a1ff"
+  },
+  "artifacts_sha256": {
+    "result.md": "2684744ae56c5d7fa4cf7acd914e282b8b97a0c77d0abca5d50d1d17431ebf1b",
+    "verify_r5_r6.py": "23d11736b7f36fd3cc9c32979e1579dfaf128075f63698b8807987b4487cdda3",
+    "candidate.patch": "e664a142cc76744d34af85214e7b384a69b594d0477ba89d4d8c24a79bdafbf9"
+  },
+  "worktree_patch_sha256": "e664a142cc76744d34af85214e7b384a69b594d0477ba89d4d8c24a79bdafbf9",
+  "verification": "python3 research/jobs/W16/continuation-two-cubic-r5-r6-20260926/verify_r5_r6.py: PASS exact SymPy coefficient expansion through z^6; R6 polar carrier factors as 5*(4*y-1)^3/1024",
+  "limits": "No source admission, chart admission, full R/J/H array, W16 or JC2 conclusion; no R6 classification for nu>3n"
+}

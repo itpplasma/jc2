@@ -1,0 +1,10 @@
+{
+  "review": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low/review.md",
+  "reviewer": "independent Luna Low audit",
+  "result": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/result.md",
+  "result_sha256": "a15b5aed90eb3d4a7ccb99481aed1974996549e78bcae804132c7b76b620eb15",
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "observed_head": "a71c1c3b97618b502ab90ccf5fa34847ddbfddf3",
+  "verdict": "FIRST GAP: parity coefficient ceiling reversed; other requested checks pass",
+  "scope": "Audit only; no result, queue, graph, PLAN, or promotion edits"
+}

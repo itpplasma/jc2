@@ -1,0 +1,5 @@
+l=1: b=2/3; affine solutions (al,be) of f(al k+be)=f(k): [{al: 1, be: 0}]
+l=1: 6 branch pairs in S_3; max |centralizer of <a,b>| = 1
+l=2: b=3/4 + sqrt(15)*I/20; affine solutions (al,be) of f(al k+be)=f(k): [{al: 1, be: 0}]
+l=2: 120 branch pairs in S_5; max |centralizer of <a,b>| = 1
+ALL PASS

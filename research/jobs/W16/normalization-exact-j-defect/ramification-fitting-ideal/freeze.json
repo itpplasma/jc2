@@ -1,0 +1,51 @@
+{
+  "task": "W16/normalization-exact-j-defect/ramification-fitting-ideal",
+  "base_commit": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "head_at_freeze": "a49fa8585de6c2513b23cbd4e6d954533e34fe73",
+  "head_matches_base": true,
+  "scope": "One hypothetical actual Keller pair, its finite normalization, source-open Fitting pullback, all actual boundary-chart saturations, quotient-point caveat, and weighted boundary-class restriction.",
+  "result": "result.md",
+  "result_sha256": "8c3c0aeec1950ccc8657d1e1a79a4faab0e3349fa19d4f57ece6f7420aaf38f8",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "32ab0f24b05d1a1c7348ab3aac12b92d51624d1f12bf1c533ffee67a132085d5",
+  "dispatch_snapshot": "dispatch.txt",
+  "dispatch_sha256": "da5b9fafa2a4abb62ca8b346bf3c65e54acebfedeaeb185b4cf7092313d34ba1",
+  "workspace_context_at_freeze": {
+    "tracked_diff_sha256": "50a425b248a63ce8fbce802c8fdfedf621e6be3d82ecd0f971aeead56534d5d1",
+    "index_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "Shared-worktree context only; unrelated existing edits were preserved. Candidate packet patch and input hashes freeze this task evidence."
+  },
+  "inputs_sha256": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/proof-graph.yaml": "ded38285b3fa6ed4ebd1386f7ba97e604fcce3d641af5dbca93cfbefd053d6f1",
+    "docs/lane-queue.yaml": "9d4adae9bb781d796f7a2426c782e4267b48adb2180e04f81e6d85fecfce7998",
+    "scripts/proof_context.py": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+    "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md": "1049853fb4941e486af7fda0b81120e060ecdf11f8782b2b25b35cd5661c718a",
+    "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+    "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+    "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+    "research/lane-depth/W16/chart-coverage/q-greater-one/result.md": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+    "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1",
+    "research/jobs/W16/chart-coverage/singular-points/result.md": "5f440de433ab8b62252c697b61effa3158e87a3af009a192c99bd4178c0c1830",
+    "research/jobs/W16/chart-coverage/singular-points/review-independent-luna/review.md": "1b0afa786f793bc2f9335917f0354ecf64f4b9fd493c8e91eb1cdfbb3a986d5e",
+    "research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/result.md": "aa9767393d24b479d12c5f17616314b92a010c59f9d92a3b59ae10ab7c1a163e",
+    "research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/review-independent-root-20260925/review.md": "62c7168f1a8d9e8cbf97cc6a3eff2b0532188fb76d5b6d26880f12dae9b5daf9",
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md": "121aa85747cd97fe5f22b6a3730c988b9252338370b55d4d2b03a7b5219a72ab",
+    "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md": "116f82f01dc3780654feac735fbfd47192056ada7bb98556233cd0d5802ace67"
+  },
+  "independent_review_of_this_packet": "not obtained; no promotion requested",
+  "authoritative_state_changes": false,
+  "review_status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "review": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/review-independent-luna-low-20260925/review.md",
+    "sha256": "5bc7b92d2c71a5dd3bf75692bb2204fd387baefcfa3dd5e7c230014bada75751"
+  },
+  "reviewer_provenance": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/review-independent-luna-low-20260925/provenance.json"
+}

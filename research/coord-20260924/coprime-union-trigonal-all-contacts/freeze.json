@@ -1,0 +1,21 @@
+{
+  "base": "64d9bb08ad73d5e51ca739b196fe63312561f139",
+  "candidate_patch_sha256": "d0494318b53b5f0c39b462188a1219e9b2012c2601eec53cf596e158926fb453",
+  "files": {
+    "research/coord-20260924/coprime-union-trigonal-all-contacts/proof.md": "ea32a71dbe97ac47d422750a92525df43ff50ccdb6f897e269dc2faaf0a1195a"
+  },
+  "dependencies": {
+    "research/coord-20260924/coprime-union-singular-contacts/proof.md": "ef5a388b67eb7dd8c0f91b04b1cb3d5c68852d9cf81246ffbb300d9c531e2166",
+    "research/coord-20260924/coprime-union-singular-contacts/review-luna-low/review.md": "a92944d0fdf681226531f91ef9f4ae025345aa1c3501ce04cbc3d4b58b4f0ae6",
+    "research/coord-20260924/r7-nodal-quotient-gate/proof.md": "d1ada349b903a29f4111b323d74453bdce589ec247346c59b9472db91675bb78",
+    "research/coord-20260924/r7-nodal-quotient-gate/review-luna-algebra/review.md": "c0653e1f2c780acca434fa8f47203f4a1535b14157f3e850343dcc5c967701ff",
+    "research/coord-20260924/r7-nodal-quotient-gate/review-luna-topology/review.md": "1da004f9a5a05a3b7b34fb284a607e0a8064d65d33222f5ed407e44574c6db0d",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+    "research/connector-20260923/multi-active-fixed-core/proof.md": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
+    "research/connector-20260923/multi-active-fixed-core/review-luna/review.md": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8",
+    "research/coord-20260924/coprime-union-trigonal-exclusion/proof.md": "b5a2fd2bb6d64aae3f0a07b274d421d5c486dc25096b653bb23941d75c3dbc5d",
+    "research/coord-20260924/coprime-union-trigonal-exclusion/review-luna-low/review.md": "3301392a3bd39293894a2ebfb18474d451596957e8f8adc3863ab4de3742c13f",
+    "research/frontier-global-20260920/C/126-luna-review-t123-branch-separation.md": "6bfe38cca99e767a51f7e40a375e3cc380ac8a3215eed668cca2c63748389065"
+  }
+}

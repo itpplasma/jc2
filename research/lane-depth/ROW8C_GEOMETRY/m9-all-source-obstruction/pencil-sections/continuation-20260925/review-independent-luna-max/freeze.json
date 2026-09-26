@@ -1,0 +1,37 @@
+{
+  "base_commit": "5c9c0c366e59439176a9131c6fcb939174ffd7f8",
+  "author_freeze": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/freeze.json",
+  "author_freeze_sha256": "9e3adfb854a50efa0de7dfbddf6c7b722dfdbfb2faaba3edc71530eb0b365b88",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md",
+  "candidate_sha256": "352dfac12aa0e7539c26f8a26e4fe09356105117344ef2fc15cffd2764ae97df",
+  "sections": [
+    {
+      "id": "KUMMER_FINITE_NORMALIZER_GLUE",
+      "start": "## Claim and exact scope",
+      "end_exclusive": "## Separate rational-map control for the boundary RH budget",
+      "sha256": "93be6bd522bd16d388dd83236137db3204bc5893750a082c84706b451d0b8080"
+    },
+    {
+      "id": "RATIONAL_HURWITZ_CURVE_CONTROL",
+      "start": "## Separate rational-map control for the boundary RH budget",
+      "end_exclusive": "## First gap, falsifier, and scope wall",
+      "sha256": "4b5a0106ee321f4394b550f8c62faefd455ae7faf85609e6ffb502a5c73f94df"
+    }
+  ],
+  "pinned_inputs": {
+    "count": 32,
+    "matched": 32,
+    "mismatches": []
+  },
+  "historical_graph_check": {
+    "command": "git show 5c9c0c366e59439176a9131c6fcb939174ffd7f8:docs/proof-graph.yaml | sha256sum",
+    "sha256": "93eb4cf1fda78d9e043e5766bacb8d18e13803e000379b9cad06cfad5c46944c",
+    "expected_sha256": "93eb4cf1fda78d9e043e5766bacb8d18e13803e000379b9cad06cfad5c46944c",
+    "matched": true
+  },
+  "review": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-max/review.md",
+  "review_sha256": "2e8c82acb424c7da0feda46edea2c90820d99d1f4bbd3f7f7be1e7dc9214b710",
+  "verdict": "PASS-WITH-SCOPE",
+  "independent_derivation_preceded_prior_luna_low_read": true,
+  "scope_note": "The two controls remain separate. C0 denotes the smooth normalization of the displayed Kummer function-field model. Neither control supplies an actual Keller source or source-valid bound."
+}

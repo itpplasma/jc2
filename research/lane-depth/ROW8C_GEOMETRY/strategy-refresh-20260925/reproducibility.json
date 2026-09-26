@@ -1,0 +1,35 @@
+{
+  "python": "3.14.7",
+  "libraries": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "sympy": "1.14.0",
+    "PIL": "12.3.0",
+    "yaml": "6.0.3"
+  },
+  "same_environment_second_render_identical": true,
+  "changed": [],
+  "figure_hashes": {
+    "00-overview-gray.png": "89c5c7bdc632090206d3377e4be19c2ae710eab6f9d2c15410377d71e781d341",
+    "00-overview.pdf": "8af3ab135ec1a672b00a6f8daa6ffc270e374638a51da46ef467e6175018bed3",
+    "00-overview.png": "d5ceef820a6c72fb4a4ecc77d8d3a18db9d1a3b0f0d8be2c82825f1c604be27e",
+    "00-overview.svg": "244551761281b5abbf44b2e783afc099837cc45e7727658445753e709ca61aaf",
+    "01-live-structure-gray.png": "d1cc390dd8f95a23f8151fc24dd7dc97ca0f7934f6f8027c57d864838d5e5812",
+    "01-live-structure.pdf": "b1426385596fd451aa3b804d24c53ada04e4b00a2ccca982ae30a1fe992674c9",
+    "01-live-structure.png": "8030718656022d10189bc2b58c76806f62c25b7217f20f2db2876d694917c0e9",
+    "01-live-structure.svg": "6f3ef15c128b82bf08a0f80d95ab4a94f491de51404e78563f85d6df4b8e520d",
+    "02-m9-root-ledgers-gray.png": "58447080fce3cd065304ad4d00cf64fd5b3c2d4052b6d4620611ee7bbd943b1d",
+    "02-m9-root-ledgers.pdf": "1779f6de04f8144c4d7bcf64c1de3c923190bb9b76e4490b68c5f722ba3e05b1",
+    "02-m9-root-ledgers.png": "f92895fe0b47c963f045adc2bb59c5204ed8482bff9da92025a8dab049e94fc5",
+    "02-m9-root-ledgers.svg": "9753df437a7743a06a1c321f85282165df831f788fa971dbb0f816f35911a3b7",
+    "03-m7-different-incidence-gray.png": "8134e85ff446246ac58aaf86bbbdd8a3b2424c645b86fb5ae2cf7a42d07754dc",
+    "03-m7-different-incidence.pdf": "99b542cf4613541818b1e273f66a1d67b3dacef462b103a8ecd9631f8832cefd",
+    "03-m7-different-incidence.png": "68ebd2e6e34cf374115c02a6c01b27e0fd3f6f0f3aaa5dc6fae38257c6482349",
+    "03-m7-different-incidence.svg": "b57d526299e800aff2f78e8e2675429c01006560fc02595b15cba39d76bfe557",
+    "04-d0-contact-strata-gray.png": "8cb0b84bf3489e5bd2604b30c3f585b44c5fc7af240a633d1f072a3e925d7142",
+    "04-d0-contact-strata.pdf": "3d5659d3822481b7b281eb57f98a9f29fcb2e8a72b2d08d58ff677d0fe305f1d",
+    "04-d0-contact-strata.png": "80199614788b1593fb501361b04b71a7387cefadd517c3d460a13db455ea7a9a",
+    "04-d0-contact-strata.svg": "de1738a1192c8fa0cd0026899147dbfd8dbf0eaab24940b5b0f26da10fea27ac"
+  },
+  "limitation": "Byte identity is checked in this environment; fonts/library versions can change rendering elsewhere."
+}

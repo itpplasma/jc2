@@ -1,0 +1,4 @@
+F:=FreeGroup("a","b");; a:=F.1;; b:=F.2;;
+U:=Subgroup(F,[a*b*a^-1*b^-1*a^-1*b^-1*a^-1,a*b*a^-1*a^-1*a^-1*a^-1*a^-1,a*b*a^-1*b^-1*b^-1*b^-1*a^-1,a*b*a^-1*b*b*a^-1*b*b*a^-1,a*b*b,a*b*a^-1*a^-1*b*a^-1*b*a^-1*a^-1,a*b*a^-1*b*a^-1*b*b*a^-1*b*a^-1,a*b*a^-1*b*b*b*a^-1,a*b*a^-1*b^-1*a^-1*b^-1*a^-1*b^-1*a^-1,a*b*a^-1*b^-1*b^-1*a^-1*b^-1*b^-1*a^-1,a,a*b*b*b,a*b*a^-1,a*b*a,a*b*a^-1*a^-1,a*b,a*b*a^-1*a^-1*b*a^-1*a^-1,a*b*a*b*a,a*b*a^-1*b^-1*a^-1,a*b*a^-1*a^-1*a^-1,a*b*a^-1*b*b*a^-1,a*b*b*a*b,a*b*a^-1*b*a^-1*b*a^-1*b*a^-1,a*b*a^-1*b^-1*a^-1*a^-1*b^-1*a^-1,a*b*a^-1*b^-1*a*b^-1*a^-1,a*b*a^-1*a^-1*a^-1*a^-1,a*b*a^-1*b^-1*b^-1*a^-1,a*b*a^-1*b*a^-1*b*a^-1,a*b*a^-1*b*a^-1,a*b*a^-1*a^-1*b*a^-1*a^-1*b*a^-1*a^-1,a*b*a^-1*a^-1*a^-1*b*a^-1*a^-1*a^-1]);;
+Print("v=a*b*a^-1*a^-1 a in U: ", a in U, " b in U: ", b in U, "\n");
+QUIT;

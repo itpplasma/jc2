@@ -1,0 +1,29 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "job": "COVERING_GLOBAL/central-gate/distinct-admission",
+  "consumer": "COVERING_ROW8C_GATE",
+  "status": "AUTHOR PROOF; fresh independent Luna review required",
+  "candidate_patch_sha256": "6cd774ee2e8ce43fab371420f1d33d5f7406843c3765212310bebabbc5fdd648",
+  "payload": [
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/distinct-admission/astra-ultra-wave-20260926/result.md",
+      "sha256": "a8f1a33a9b78b0eef79325af5f9698e56840df5947ad9536563024ceb4c350d4"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/distinct-admission/astra-ultra-wave-20260926/check.py",
+      "sha256": "73899a8a6916c388620380ead9204b73f1f836e1ff2105984fdefa2dca27b164"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/distinct-admission/astra-ultra-wave-20260926/check-results.json",
+      "sha256": "1c7b3a5e38cafe5fecee9bb86d6fa6b608b0455e6b1e15d5ab469462ad6ae529"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/distinct-admission/astra-ultra-wave-20260926/source-manifest.json",
+      "sha256": "fca557d066f71d9e6ff20fe9f5c1036c76b70919f069c535e340a34131750be8"
+    }
+  ],
+  "validation": "Exact independent resultant equality oracle (96 models, 4656 comparisons) and local infinity graph oracle (m=3,4,5,6,7,9); node/cusp/sign and quartic-shear controls pass.",
+  "no_promotion": true,
+  "no_source_realization": true
+}

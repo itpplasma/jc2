@@ -1,0 +1,84 @@
+{
+  "coefficient_field": "Q(i), with formal quadratic branch symbols",
+  "variables": [
+    "x",
+    "y",
+    "t"
+  ],
+  "source": "C[x,y,1/(x(x^2+1))]",
+  "checks": {
+    "full_J_equals_one": true,
+    "unshifted_complete_factorization": true,
+    "shifted_prime_and_unit": true,
+    "quadratic_discriminant": true,
+    "quartic_squarefree": true,
+    "quartic_degree_four": true,
+    "cusp_roots_retained": true,
+    "bidegree_16_2": true,
+    "normalization_Q_is_t_cubed": true,
+    "normalization_F_vanishes": true,
+    "normalization_fraction_fields": true,
+    "Tstar_y_on_normalization": true,
+    "F_y_on_normalization": true,
+    "full_adjunction": true,
+    "eta_Tstar_is_dt_over_t_squared": true,
+    "residue_H_reduced": true,
+    "dual_derivation_finite_prime_pole": true,
+    "source_volume_wedge_chain_rule": true,
+    "finite_normalization_monic_equation": true,
+    "finite_normalization_not_a_Keller_replacement": true,
+    "old_contact_at_zero_coefficient": true,
+    "old_contact_at_i_coefficient": true,
+    "new_contact3_at_zero": true,
+    "new_nodes_have_nonzero_linear_difference": true,
+    "infinity_plus_pole5_coefficient": true,
+    "infinity_minus_pole9_coefficient": true,
+    "infinity_contact5": true,
+    "six_finite_positive_missing_defects": true,
+    "eta_degree_zero": true,
+    "H_degree_zero": true,
+    "Riemann_Hurwitz_degree4_genus1": true,
+    "arithmetic_genus_and_complete_delta": true,
+    "triangular_polynomial_J": true,
+    "triangular_cusp_parameterization": true,
+    "triangular_eta_is_dt_over_t_squared": true,
+    "identity_cusp_exceptional_dt_coefficient": true,
+    "identity_cusp_exceptional_dv_coefficient": true,
+    "twisted_strict_residue_minus_one_sixth": true,
+    "twisted_exceptional_residue_zero": true,
+    "nonconstant_J_mutation_rejected": true
+  },
+  "valuation_rows": [
+    {
+      "mark": "x=0",
+      "count": 2,
+      "eta_F": -3,
+      "H_F": -4,
+      "defect": 1
+    },
+    {
+      "mark": "x=+i or -i",
+      "count": 4,
+      "eta_F": -1,
+      "H_F": -2,
+      "defect": 1
+    },
+    {
+      "mark": "x=infinity",
+      "count": 2,
+      "eta_F": 9,
+      "H_F": 8,
+      "defect": 1
+    },
+    {
+      "mark": "retained t=0",
+      "count": 4,
+      "eta_F": -2,
+      "H_F": 0,
+      "defect": -2
+    }
+  ],
+  "mutation_J": "4*x**3 + 4*x**3/(4*x**3 + 4*x) + 4*x + 4*x/(4*x**3 + 4*x)",
+  "passed": 40,
+  "scope": "Exact finite controls and algebraic identity inputs only."
+}

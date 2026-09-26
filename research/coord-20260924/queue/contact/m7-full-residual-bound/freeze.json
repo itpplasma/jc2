@@ -1,0 +1,47 @@
+{
+  "task": "m7-full-residual-bound",
+  "date": "2026-09-24",
+  "disposition": "NARROWED",
+  "author_status": "AUTHOR-PROOF",
+  "base_commit": "9cb0cf676775211a0059017a3c33ab6022ecb489",
+  "candidate": {
+    "path": "research/coord-20260924/queue/contact/m7-full-residual-bound/result.md",
+    "sha256": "5241801143dbcb5e8eb4e9851b3a35f353a006c1a4e12a43f63866683d9c83c4"
+  },
+  "patch": {
+    "path": "research/coord-20260924/queue/contact/m7-full-residual-bound/candidate.patch",
+    "sha256": "6abe86b542659fd492e2ae3ef8493b1b4bbff2ffe7085b8aa4d7e8ff9a60c183",
+    "scope": "addition of result.md only"
+  },
+  "source_pin": {
+    "head_at_freeze": "9cb0cf676775211a0059017a3c33ab6022ecb489",
+    "working_tree_inputs": "content-hashed below; no source, plan, or proof-graph edits"
+  },
+  "inputs": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "research/AGENTS.md": "1330ff78c699c7c44eb22091efef9fd9074392179f0f6062ab408fb8c8fc41cd",
+    "docs/frontier-index.md": "f7a3027b610f92de93b9d1f3dfd69a3b5379f762ddc0269df8bc3860ef75cf86",
+    "PLAN.md": "6a5e6cd43a278e565abd119ed37a4768976fbabf44b1f80db0448c2eeef4d4b1",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/repo-safety.md": "72c2edd49416b76f4e9ac477b2a8d3c17596ff11ed6be208abea59fe9b4e4d3e",
+    "docs/agent/queue-lifecycle.md": "8532bcd31eb7908cfcb87ef3fcc57677a410c56c11b0657d444de516dc2dc911",
+    "docs/proof-graph.yaml": "1f5c574f010e1ba80da422a8f59ad8d34e6606719ca64bdb0d35fc728c64c356",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/freeze.json": "d3b5e4ef388e09eb8c9051452e9c45708917b8ee88bf0fcddd4cfcf09c6c23bc",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/freeze.json": "370216178f84792643f37a5dece53ebf4cf0a91879000efb8b4bdcc21f96a659",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/freeze.json": "4b8a7fd9e620da7cbd8155e12d5be092e63ac14c504a6a241a9545f7b41ad84a",
+    "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2"
+  },
+  "control_check": {
+    "method": "exact symbolic substitution over Q with SymPy 1.x",
+    "result": "At z^2=-1/3, h0=h1=R(q)=-1/9; this is a target-curve control, not an actual Keller source."
+  },
+  "review": null,
+  "review_note": "No fresh independent review was performed. The result makes no source-bound claim and does not promote graph status."
+}

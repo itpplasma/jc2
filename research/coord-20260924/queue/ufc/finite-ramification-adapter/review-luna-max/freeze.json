@@ -1,0 +1,35 @@
+{
+  "base_commit": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+  "checks": {
+    "candidate_freeze_sha256": "60224ea8633e1ff21d73c37095ce17cc468a8df165e9299436b4fc85f1b269f4",
+    "candidate_frozen_inputs_match": true,
+    "candidate_patch_sha256": "813354910f8173e4f3cef98c8669d0b7d043457d0c5196ffd8a8144e481e6396",
+    "candidate_result_sha256": "fc855fc1c00ab06f3212092cd24dfa3ba1cf3f4f3a7b54ce0f2ed5d32a611be7",
+    "nested_G10b_inputs_match": true,
+    "nested_fiber_rh_budget_inputs_match": true,
+    "patch_reconstructed_byte_for_byte": true,
+    "proof_graph_matches_base": true,
+    "result_absent_at_base": true
+  },
+  "inputs_sha256": {
+    "candidate.patch": "813354910f8173e4f3cef98c8669d0b7d043457d0c5196ffd8a8144e481e6396",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/repo-safety.md": "72c2edd49416b76f4e9ac477b2a8d3c17596ff11ed6be208abea59fe9b4e4d3e",
+    "docs/agent/review-and-evidence.md": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3",
+    "docs/proof-graph.yaml": "70dcdb2ec05fb31c5a300fd5c56881f0d42bebe1b9331fe3d6e54e6be2ae67d2",
+    "freeze.json": "60224ea8633e1ff21d73c37095ce17cc468a8df165e9299436b4fc85f1b269f4",
+    "result.md": "fc855fc1c00ab06f3212092cd24dfa3ba1cf3f4f3a7b54ce0f2ed5d32a611be7",
+    "review-luna/prompt.md": "2f8769af1366f0583a74539c1b52c158d8f7f12381f759452f006c0b7b9b95df"
+  },
+  "reviewed_dependency_sha256": {
+    "G10b/freeze.json": "a8d0f91a1646163c7ac01cbc63afdae3643b05726e88241527b7e69f40ece876",
+    "G10b/result.md": "22be379e76a0c4d072625cd0c62411e20a535507aceb36812cb585a09db97e07",
+    "G10b/review-luna/review.md": "a437201328efd12a67962f198e42b39e9ca39d88cc1adf671d248e1640102274",
+    "fiber-rh-budget/freeze.json": "59de06e21513770ec53ce9f0f0eb241ad04c42866c8eda8e2c1953bba75fdd65",
+    "fiber-rh-budget/result.md": "60fd85ee0c407645b4a521a55855a1a61e897a64f8b2aa05a560160ac459ae4c",
+    "fiber-rh-budget/review-luna-low/review.md": "a5f823f82e66abbfce236a4e96665ed6abf19f7abcab1f3f1f8dd6a60b2236db"
+  },
+  "source_commit": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+  "task": "Independent audit of UFC finite-valued dicritical ramification adapter",
+  "verdict": "PASS WITH SCOPE"
+}

@@ -1,0 +1,17 @@
+{
+  "review": "review.md",
+  "review_scope": "Independent hash and mathematical audit of the W16 singular-points packet; no promotion or shared-state edit",
+  "base_commit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "head_at_review": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "inputs_checked": {
+    "research/jobs/W16/chart-coverage/singular-points/result.md": "5f440de433ab8b62252c697b61effa3158e87a3af009a192c99bd4178c0c1830",
+    "research/jobs/W16/chart-coverage/singular-points/candidate.patch": "18a49784c2b16f84d1587e5a0165e2227cca957a73dc812083e6a8a6dd557896",
+    "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324",
+    "research/autonomous-20260922/singular-chart/review-luna/review.md": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/result.md": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+    "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "literature/borisov-gabber-vasiu-2026-endomorphisms.pdf": "814c3f2572f660a47778663384077d6357e9947f1585c1e16372f6cdbe138425"
+  },
+  "literature_read": "Local BGV PDF, Theorem 11.2 and proof, printed pp. 52-54; Corollary 11.4, printed p. 54. Text extracted with pdftotext for local inspection.",
+  "environment_note": "Worktree contained unrelated staged and untracked changes. They were preserved."
+}

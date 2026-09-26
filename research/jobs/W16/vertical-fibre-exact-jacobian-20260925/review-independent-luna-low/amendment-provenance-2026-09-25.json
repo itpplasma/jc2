@@ -1,0 +1,13 @@
+{
+  "amendment_review": "amendment-2026-09-25.md",
+  "prior_review_preserved": "review.md",
+  "base_commit": "886aeacd8f61ab7ee22c2b37270cc9670a735f25",
+  "candidate_patch_sha256": "fd838369500379c5c3339843ad7de36d3cf2ebace3b1a5e37969f562fa310a9a",
+  "candidate_result_sha256": "4b7f5afe1b3f0d085d94a61aa3eae0e9edf89501a60416cee6819f6006de4cd1",
+  "candidate_verifier_sha256": "0d3b333df04cf8c18ba37ed17fd52ba396d28f94b352aa3f75550df62b9a4870",
+  "frozen_input_hashes_verified": 16,
+  "verification_command": "python3 research/jobs/W16/vertical-fibre-exact-jacobian-20260925/verify_exact_prefix.py",
+  "verification_result": "PASS",
+  "disposition": "PASS WITH SCOPE",
+  "scope": "Fixed (2,3) profile: P-zero branch excluded; fixed swapped (3,2) profile: Q-zero branch excluded; remaining orientations and global W16/JC2 status not decided."
+}

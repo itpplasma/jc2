@@ -1,0 +1,5 @@
+D=18; p=8; q=12; D+1=19
+N[z^(D-1)]=144 (formula 144)
+N[z^D]=47 (formula 47)
+formal B coefficient at q+1=-6783/262144
+formal B coefficient at D=22670161/17179869184; actual support ends at q=12

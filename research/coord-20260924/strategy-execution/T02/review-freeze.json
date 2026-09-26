@@ -1,0 +1,13 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/T02/result.md",
+  "files": {
+    "research/coord-20260924/r4-r5-coverage/dependencies.md": "0c0af46bcac96608865c6d105512f4fc976a09a35228c89c4aad202fc6b3d28f",
+    "research/coord-20260924/r4-r5-coverage/freeze.json": "392735e1032c04787a55f13c771cead8316bfbd89b5c9851e1b51d21c74decd9",
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/review-luna-low.md": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+    "research/coord-20260924/strategy-execution/T02/result.md": "bf8493395a693627db5a00831d1f3ea87a3b1a14c4955b0757b53af430336c8a"
+  },
+  "purpose": "Independent Luna proof-audit freeze; non-authoritative.",
+  "worktree_patch_digest": "8144a98da07e07303cbbe658a7edb724ca3fff392a10e418680639f62c7dcb5e"
+}

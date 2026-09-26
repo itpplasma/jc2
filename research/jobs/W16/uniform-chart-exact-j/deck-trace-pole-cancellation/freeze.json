@@ -1,0 +1,30 @@
+{
+  "task": "W16_SCOPE_ASSEMBLY / uniform-chart-exact-j / deck-trace-pole-cancellation",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "requested_base_commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+  "base_note": "The controller's docs-only commit 7e1db32 corrects W16 pole wording: x=t_i^(-L) has a pole at missing chart boundary t_i=0, while 1/x has a pole along retained z=0. The correction is used here; mathematical inputs otherwise match the requested base.",
+  "preexisting_tracked_worktree_diff_sha256": "50a425b248a63ce8fbce802c8fdfedf621e6be3d82ecd0f971aeead56534d5d1",
+  "preexisting_worktree_note": "The shared worktree contained unrelated tracked and untracked changes before this worker output. The digest covers git diff --binary HEAD only. No unrelated paths were changed.",
+  "inputs": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7",
+    "docs/queue/w16.yaml": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+    "research/lane-depth/W16/chart-coverage/q-greater-one/result.md": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+    "research/jobs/W16/chart-coverage/q-greater-one/review-independent/review.md": "35310257d1808b0b677f19699a28f8c0973ede775aa3d3e688b994391abf5bc1",
+    "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md": "d18e8502faae4fb9769abdce683eb82c18a923b4b58bb87e08cc5e0ca260ceb1",
+    "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+    "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md": "efbb551e0ec17e6893bebb5e83238cc48dfeb348c0df36f5de4ed93068d8555a",
+    "research/jobs/W16/all-row-algebra/resultant-integrality/result.md": "0c07b446424322a03da254dbcf0bad8bd2dbdc9fb36aea9e8239b5622090a193"
+  },
+  "output": "research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/result.md",
+  "output_sha256": "00a5fe4cd8bdfa3f588074bff4cd7cd549bd121aec70596ed3cb3c816f2077d2",
+  "candidate_patch_sha256": "66c3f98a49d1b46d22f730ce1f56de81f22c5d304b16293001bdbff4aa6fdb02",
+  "status": "scoped trace calculation and no-go; no promotion"
+}

@@ -1,0 +1,234 @@
+{
+  "kind": "Astra Max strategy; pending author candidates and proposed tests are not reviewed proof evidence",
+  "base_commit": "746eb72e5f863a38c30e88fd042fc5e0032cbeab",
+  "frozen_at_utc": "2026-09-23T19:04:16.833521+00:00",
+  "strategy_sha256": "1fdb8bfde0e0818d5c84e89a927cc96306960ea7f55e45c75caf9333d7a04c9b",
+  "strategy_patch_sha256": "d0fccaf58121c60ca6a35a82296a1e373885a9424425474bd11a70c5c76ec818",
+  "source_inputs_patch_sha256": "adf8a391e4d55fc054368d3893c35f26f4d324d43662a94271e902785c320841",
+  "source_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "c37fd3619c9314c660c7b91d2bab9ed0dacf7aa9507f0f98293069f7c512ca27",
+      "in_base": true
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "ab086318c994e8a576b7a1909c594df1db8d1624e7cfd00007d1ef792b4681c3",
+      "in_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "in_base": true
+    },
+    {
+      "path": "docs/control-normalization.md",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "in_base": true
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "f7fef9300d53b8cd70b42a9bc90a119c328499bf7938c6770a1f0242c586fd38",
+      "in_base": true
+    },
+    {
+      "path": "docs/literature.md",
+      "sha256": "fafe2507ac49922727036383dbcf8d9bb0c0c6e0209a94cbce4cf2e3e90a68cd",
+      "in_base": true
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "sha256": "5dccc8e081a74f1f59fa9f48bca6e7fe1a18259ed99ffa4ed67043d595b95065",
+      "in_base": true
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "03aa9a318ab17520d24d408b826c9ba09500693efe5e9c7f4ca4e46338cfcc35",
+      "in_base": true
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-h77-rnf/sources.json",
+      "sha256": "b2db216275c4139d35e34ee67ec9bbcb6f8ea18a2cb1782e97e40471c32a0b98",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-h77-rnf/strategy.md",
+      "sha256": "d7b6d2cc250105cfe6496ccec8d961165f7c17eda928201696df3a4a6f53736a",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/claude-g44-e1-return-luna-review/review-original.md",
+      "sha256": "be364fcba72711cc68400cd8cf88d4dd7595e53cd567a6dae0dffec4a5f1cf69",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/common-chart-first-d22-low/freeze.json",
+      "sha256": "c06baf156aa4c571833eb161217cc1bddfefaeedcd1a99cf46eda31b3434d225",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/common-chart-first-d22-low/proof.md",
+      "sha256": "fcec9565af4e4de24c08b0fe952ae3ea9d8ce3d9b74bdd924349c6d57df40c37",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md",
+      "sha256": "90a14469a808525b1ef2d313c003095df25498c43f92c52a1d409c3f7cb8f19a",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/common-chart-lower-power-pole-low/freeze.json",
+      "sha256": "37952ef6d2477f55a3400a26e8e19f777ec5188bbf94f2e5ea3ff48dbb779966",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/common-chart-lower-power-pole-low/proof.md",
+      "sha256": "8f166014e25e21e3fa365d67729c0ab16dc097b080979c2b31bfdbc25930c850",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
+      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-mu11-r3-global-source-low/freeze.json",
+      "sha256": "185233239d6c6505134cac64243a2c79070cb020eaa64966c2832d53c792e9bc",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-mu11-r3-global-source-low/proof.md",
+      "sha256": "d92ced37224ef221a7adb0d70468b75e9aaff2da1c3254fec7454647c0f20729",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-mu11-r3-global-source-low/review-luna/review.md",
+      "sha256": "781a11539ee67e05944b5cd1a7ce39ffc3f97db4cfb3b9dbb26f9234f968e3c6",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-prime-actual-source-bridge-max/freeze.json",
+      "sha256": "7c84c1d9546094898da95088d3e39f696ce881202f7d1d926cfa7874a62a44a6",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-prime-actual-source-bridge-max/proof.md",
+      "sha256": "b40017d9b72a1a774d5e8352bd39030cb86598a014cf839041051e8de6b8f7fc",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r6-prime-actual-source-bridge-max/review-luna/review.md",
+      "sha256": "6f98a8ee83cd0e9db416eba845d1830f714c9ab5878071a8acc2c783e593d31f",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/freeze.json",
+      "sha256": "ea9f8ddc0f951751c21757f938c6809360fe13482a98d6a4e33f41f11a2caf8f",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/proof.md",
+      "sha256": "d1c0a733a1bd4923c14cfeb542512585a00c3eb3f88fb0535c4bdeab6ffd0fb6",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/review-luna/review.md",
+      "sha256": "26007384f65751d4f1ff59e4884a7f1624e2df771103e57df48504351f5ea497",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-admission-max/freeze.json",
+      "sha256": "57b3e2d2dd9132971dbd3ba2b1d1011fa394636535142968a041e1863d9b72aa",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-admission-max/proof.md",
+      "sha256": "c66f37f63c04976d25c0c60faba70d84ef578d2b1026f0108baefc785cda5513",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-admission-max/review-luna/review.md",
+      "sha256": "cdadcab0429fc01cfe71e20ce3486d459329271b78e9fca3336a14cb784392d2",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-multichart-support-low/freeze.json",
+      "sha256": "ed18f0e45993b9533fac8ed5ea46a8740f22b5e0b099d090216d29a8b8985c70",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-multichart-support-low/proof.md",
+      "sha256": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md",
+      "sha256": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-nonmonomial-poleone-max/freeze.json",
+      "sha256": "af22f66b8dbb5da042e6d17b0579a7c421de37a77f3aa5723809077839c93de3",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md",
+      "sha256": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md",
+      "sha256": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-second-leading-integral-low/freeze.json",
+      "sha256": "8e65b6b9402fa7e080baff49a51363825c967f225eefd7d19869327a3fcff7a6",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-second-leading-integral-low/proof.md",
+      "sha256": "c5c710ff56dfb97cb99b176c489c1a963163431beec419e5c073f6e9f2d81c4c",
+      "in_base": false
+    },
+    {
+      "path": "research/connector-20260923/g44-e1-return-obstruction/proof.md",
+      "sha256": "f732756a5cfe251c1d205339bdcccb04baf6accfdd8da1c5650490c8f8589dbd",
+      "in_base": true
+    },
+    {
+      "path": "research/connector-20260923/nq-e1-chart-transport/proof.md",
+      "sha256": "1b1106cfb9232b81b38ba6d3825aaf5cb50332aa5548c04d6e1a6744d89ebc41",
+      "in_base": true
+    },
+    {
+      "path": "research/connector-20260923/nq-e1-chart-transport/review-luna/review.md",
+      "sha256": "71c8691051162bfa2d547796c97f26bfb17fa8141996c8235ff3e60f381e7179",
+      "in_base": true
+    },
+    {
+      "path": "research/final-assembly-20260921/20-coverage-refresh-20260923-loopB2.md",
+      "sha256": "cc8e8f4200d0d0cf156988ff85ef7dd09c7ade55a76a175098cf3476d1c552c5",
+      "in_base": true
+    }
+  ],
+  "external_primary_reads": [
+    {
+      "url": "https://www.math.univ-toulouse.fr/~orevkov/jci-e.pdf",
+      "read": "Sections 4.1-4.2, equation (24), Lemma 4.2; source comparison also independently reviewed in pinned multichart packet"
+    },
+    {
+      "url": "https://arxiv.org/html/alg-geom/9305008v1",
+      "read": "Theorem 1.1; unchanged reviewed line-injectivity consumer"
+    },
+    {
+      "url": "https://arxiv.org/abs/1401.1784v3",
+      "read": "Theorem 2.6, Proposition 7.3 and Corollary 7.4; local primary PDF pinned"
+    }
+  ]
+}

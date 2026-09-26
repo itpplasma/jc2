@@ -1,0 +1,1435 @@
+{
+  "source_sha256": "0c6021c3865b1cacf923cf4091691ec1d4c8e59e0f8b370576f012261abab873",
+  "base": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+  "nodes": [
+    {
+      "id": "ROW8C_DISTINCT_IMAGE_SECTOR",
+      "statement": "Exclude the distinct-image literal split-chart sector, covering both m=7 and m=9 at the declared source hypotheses."
+    },
+    {
+      "id": "ROW8C_SECTOR",
+      "statement": "Exclude the full literal row-8c source sector; not an exhaustive reduction of unrestricted JC2 by itself."
+    },
+    {
+      "id": "ROW8C_CONNECTOR",
+      "statement": "Construct an actual source-marked full-complement connector action with a valid consumer, or replace that consumer."
+    },
+    {
+      "id": "ROW8C_PROJECTION_LASSO_NO_GO",
+      "statement": "Determine whether projection-base lasso connectors can change the source action or transported labels in the literal split first-free row-8c carrier."
+    },
+    {
+      "id": "ROW8C_FULL_J_WORD_NO_GO",
+      "statement": "Determine whether the frozen G18 frame or a generic relative module/path-groupoid supplies the missing source-marked active connector word."
+    },
+    {
+      "id": "ROW8C_SOURCE_LIFTED_PATH_CLASS",
+      "statement": "From one retained sheet in an affordable fixed core, construct a same-endpoint source-lifted connector path class and a full-complement disk factorization under the literal split first-free G18 hypotheses."
+    },
+    {
+      "id": "ROW8C_CONTACT",
+      "statement": "Exploit the actual m=7 or m=9 split-cubic restriction, with every active component retained."
+    },
+    {
+      "id": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "statement": "Constrain the local terms over roots of H and H+kappa on each actual missing boundary prime B contained in Y minus X and dominating Gamma3 in the reviewed m=9 source."
+    },
+    {
+      "id": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "statement": "Derive the pointwise residue-ramification identity from the unchanged full Jacobian at normalized roots of H and H+kappa on an actual finite-normalizer prime over Gamma3."
+    },
+    {
+      "id": "ROW8C_M9_FULL_J_LOCAL_ORDER",
+      "statement": "Derive a full-Jacobian necessary order and complete divisor-restriction formulas at finite transverse target-branch points, retaining every source component."
+    },
+    {
+      "id": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+      "statement": "Test whether the combined m=9 pointwise full-J identities, complete divisor-contact sums, and per-prime Riemann-Hurwitz budget force an all-root contradiction."
+    },
+    {
+      "id": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "statement": "Exclude the reviewed degree-three m=9 equation profile's two selected simple-root incidences from lying on one actual missing boundary prime B contained in Y minus X over Gamma3."
+    },
+    {
+      "id": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "statement": "Determine whether distinct actual missing primes in the reviewed finite-normalizer source can meet over the affine target, including the marked M_i crossings in the split m=9 ledger."
+    },
+    {
+      "id": "ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND",
+      "statement": "Derive the source-conditional degree cost of a finite smooth transverse crossing between the coincident split-chart image Gamma and another active component Gamma3."
+    },
+    {
+      "id": "ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT",
+      "statement": "Classify every finite branch-contact stratum between the two marked coincident-image primes and another active component in the same d=0 source."
+    },
+    {
+      "id": "ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL",
+      "statement": "Classify the complete d=0 profile when an actual active component Gamma3 has no finite intersection with the coincident marked image Gamma."
+    },
+    {
+      "id": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "statement": "Sum the complete m=9 finite-root divisor contacts over every actual prime above \u03933, keeping transverse multiplicity, residue degree, and residue ramification distinct."
+    },
+    {
+      "id": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+      "statement": "Test whether source-tree topology, the blowup intersection form, or the same-field DVR degree formula alone excludes remaining m=9 no-crossing profiles after actual missing-prime separation."
+    },
+    {
+      "id": "ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE",
+      "statement": "Classify actual generic primes over Gamma_3 as retained or missing from the two original source-coordinate valuations, and track their source centers and complete contacts through permitted blowdowns."
+    },
+    {
+      "id": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "statement": "Classify the prime over Gamma_3 through each marked simple-root point in the unchanged m=9 finite normalizer, distinguishing retained from missing primes."
+    },
+    {
+      "id": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "statement": "Determine the finite-target ramification support of the retained m=9 primes through the marked simple roots and test whether Riemann-Hurwitz separates the same-prime and distinct-prime cases."
+    },
+    {
+      "id": "ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL",
+      "statement": "Test whether the two marked retained-root restrictions, shared target-curve equation, and any fixed finite-order transverse Jacobian condition force a polynomial extension obstruction."
+    },
+    {
+      "id": "ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL",
+      "statement": "Determine whether the exact two-chart common ring and the seven m=9 boundary root adapters force a finite-jet or chartwise formal Jacobian obstruction."
+    },
+    {
+      "id": "ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY",
+      "statement": "Characterize the embedded source-polynomial intersection A intersect C[x,y] on the specified U0/U1 carrier and test whether its two boundary restrictions obstruct the seven m=9 adapters."
+    },
+    {
+      "id": "ROW8C_M9_SPLIT_PRIME_LEDGER",
+      "statement": "Test whether the full m=9 root/contact/Riemann-Hurwitz equations permit the two selected simple-root incidences on separate degree-three curve slots, while keeping the actual-prime and retained/missing distinction explicit."
+    },
+    {
+      "id": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+      "statement": "Bound the generic divisor cost of two distinct missing boundary primes of residue degree three whose strict transforms meet M0 and M1 in the reviewed m=9 source completion."
+    },
+    {
+      "id": "ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE",
+      "statement": "Derive an original-source plane-degree constraint for a retained prime over Gamma3 carrying marked roots from the two reviewed charts, retaining every blowup contribution."
+    },
+    {
+      "id": "ROW8C_M9_BEZOUT_CONTACT_CAPACITY",
+      "statement": "Couple the complete all-prime m=9 finite-root contact ledger to generic source-plane Bezout data for the same polynomial Keller pair."
+    },
+    {
+      "id": "ROW8C_M7_M9_FULL_SOURCE_CANCELLATION",
+      "statement": "Substitute the generic source-plane Bezout identity into the complete same-source m=7 and m=9 normalizer/contact ledgers."
+    },
+    {
+      "id": "ROW8C_TOPO_SCOPE",
+      "statement": "Certify coverage and charged connector action in the full based consumer on the complete row-8c source."
+    },
+    {
+      "id": "ROW8C_GEOM_CONSUMPTION",
+      "statement": "Supply the finite-intersection upper bound/divisor bridge and cover both m=7 and m=9."
+    },
+    {
+      "id": "NORMALIZER_DIVISOR_BRIDGE",
+      "statement": "Constrain the uncontrolled residue-map degrees and all nonmarked local intersection terms in the now-reviewed complete finite-normalizer divisor correspondence."
+    },
+    {
+      "id": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "statement": "Derive the m=7 same-source marked-cubic difference, complete finite-normalizer pullback ledger, and positive-xy capacity bound in the exact reviewed carrier."
+    },
+    {
+      "id": "ROW8C_SPLIT_CHART_TWO_PRIME_GLUING",
+      "statement": "Derive simultaneous two-output coefficient and contact restrictions for the literal split-first-free chart with two root-produced missing primes."
+    },
+    {
+      "id": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "statement": "Derive the complete one-variable source-fibre divisor and Riemann-Hurwitz ledger for the common m=7 cubic zero divisor, and test whether it supplies the missing incidence to each actual B-line divisor."
+    },
+    {
+      "id": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "statement": "Determine the exact scheme-theoretic intersection of the two cubic pullbacks with P=x* on the full m=7 finite normalizer and each actual normalized B-line divisor."
+    },
+    {
+      "id": "ROW8C_M7_NORMALIZED_LINE_ROOT_INCIDENCE",
+      "statement": "Derive the pointwise common-resolution incidence on every normalized line point of each actual missing m=7 prime B and the paired residual overlap for both marked cubics."
+    },
+    {
+      "id": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "statement": "Derive the codimension-one two-output Jacobian/Wronskian identity and complete signed normalizer capacities on actual m=7 primes over Gamma3."
+    },
+    {
+      "id": "ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION",
+      "statement": "Separate the curve-different contribution from the marked-incidence defect in the m=7 cubic residual, without mixing affine zeros with projective poles."
+    },
+    {
+      "id": "ROW8C_NATURAL_RELATIVE_PICARD_NO_GO",
+      "statement": "Test whether the natural Picard and Weil classes of the two marked m=7/m=9 cubic pullbacks on actual boundary primes give a new source-global constraint."
+    },
+    {
+      "id": "ROW8C_LOGARITHMIC_RESIDUE_IDENTITY",
+      "statement": "Test whether branch-labelled logarithmic residues for both output divisors add a source restriction beyond the complete m=7 and m=9 prime ledgers."
+    },
+    {
+      "id": "ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE",
+      "statement": "Establish finite flatness of the actual finite normalizer and compare the full-fiber dualizing/codifferent data after base change to a marked curve."
+    },
+    {
+      "id": "ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION",
+      "statement": "Extract the marked B-component from whole-fiber relative duality and extend its comparison to the normalized projective branch through a complete common-resolution formula, retaining every bad-point, conductor, exceptional, and infinity term."
+    },
+    {
+      "id": "ROW8C_DIFFERENT_NORM_SIGNED_LEDGER",
+      "statement": "Determine whether the norm of the different and componentwise adjunction yield a new source bound for the complete m=7/m=9 contact ledgers."
+    },
+    {
+      "id": "ROW8C_M7_RESULTANT_COMMON_ZERO",
+      "statement": "Compute the resultant of the two common-frame m=7 cubic restrictions and determine its exact consequence on every actual normalized B over Gamma_3."
+    },
+    {
+      "id": "ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY",
+      "statement": "Test whether the reviewed m=7 common-frame cubic equations and Chau-normalized target data alone give a cover-independent bound for individual off-line cubic zeros."
+    },
+    {
+      "id": "ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL",
+      "statement": "Determine the actual-source allocation forced by a simple off-line m=7 root, and test whether preserving both cubic restrictions plus the local full Jacobian excludes it."
+    },
+    {
+      "id": "ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION",
+      "statement": "Classify the finite fibers of the split-face m=9 cubic pencil and its restriction to the distinct rational third component."
+    },
+    {
+      "id": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "statement": "Determine the full-J orders of the two marked cubic equations at the named actual first-exceptional primes in the m=9 chart."
+    },
+    {
+      "id": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+      "statement": "Write the complete finite-normalizer pullback divisor identity over Gamma3 and audit whether the two named order-three primes control it."
+    },
+    {
+      "id": "ROW8C_G18_TUBE_CLASS_INTERFACE",
+      "statement": "Determine whether the current G18 source producer specifies the independently intended component-tube relative class and marked source action required by the orbit-joining consumer."
+    },
+    {
+      "id": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "statement": "Define the same-resolution branch correspondence between every actual m=7 B-line point and completed affine-fibre branches, retaining vertical-missing and exceptional contributions."
+    },
+    {
+      "id": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+      "statement": "At an actual m=7 B-line point with no completed affine-fibre branch, derive the two-cubic contact trichotomy and the complete common cubic zero divisor on each nonexceptional vertical missing prime."
+    },
+    {
+      "id": "ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE",
+      "statement": "For a fixed admitted m=7 source and one common resolution, record the complete indexed incidence at each missing-B point over P=x_* and derive its contribution to both cubic ledgers."
+    },
+    {
+      "id": "ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL",
+      "statement": "Test whether the full branch-labelled pointwise Jacobian/divisor identities coupled with per-prime Riemann-Hurwitz force root triplicity in the residual m=9 profiles."
+    },
+    {
+      "id": "ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO",
+      "statement": "Determine whether complete ample-divisor pairings on the m=9 completed source yield a source-wide contact-capacity ceiling."
+    },
+    {
+      "id": "ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER",
+      "statement": "Compute the complete Riemann-Hurwitz and end-degree ledger over all horizontal components of the m=9 cubic pencil on the finite normalizer."
+    },
+    {
+      "id": "ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL",
+      "statement": "Test whether trace rank, residue-algebra length, or conductor corrections add a capacity ceiling beyond the full m=9 DVR/contact identity."
+    },
+    {
+      "id": "ROW8C_M9_MARKED_CONDUCTOR_ZERO",
+      "statement": "Determine the conductor correction at the marked finite roots of the frozen m=9 third-component curve and test the complete divisor and ramification equations on the two retained-prime profiles."
+    },
+    {
+      "id": "ROW8C_M9_RESIDUE_MOD3_DESCENT",
+      "statement": "Derive the finite-curve divisibility descent from complete root-fibre contacts when the residue degree is prime to three or a root fibre has a ramification index prime to three."
+    },
+    {
+      "id": "ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE",
+      "statement": "Derive the complete rootwise contact/index constraints forced on each actual m=9 prime over the seven roots, and separate retained-prime from missing-prime ramification bounds."
+    },
+    {
+      "id": "ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE",
+      "statement": "Classify the actual-source incidence at all distinct roots of the two reviewed cubic-pencil restrictions, not only the two initially marked simple roots."
+    },
+    {
+      "id": "ROW8C_M9_ROOT_PARTITION_LEDGER",
+      "statement": "Derive the necessary all-partitions contact, Riemann-Hurwitz, source-degree, and B\u00e9zout ledger for the seven forced retained m=9 root branches on the same hypothetical Keller source."
+    },
+    {
+      "id": "ROW8C_M9_BASED_NODAL_MONODROMY",
+      "statement": "Compute the based Picard-Lefschetz presentation and braid action for the complement of the two finite nodal fibres in the reviewed m=9 cubic pencil."
+    },
+    {
+      "id": "ROW8C_M9_PENCIL_MULTISECTION",
+      "statement": "Determine the map to the resolved m=9 elliptic-pencil base induced by every actual retained or missing prime B over Gamma3."
+    },
+    {
+      "id": "ROW8C_M7_FIRST_COEFFICIENT_BOUND_NOGO",
+      "statement": "Test whether the full-normalizer different, dualizing base change, relative Picard, Riemann-Hurwitz, and whole-source capacity ledger bound the first nonzero transverse Wronskian coefficient on each actual m=7 prime B."
+    },
+    {
+      "id": "ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY",
+      "statement": "Derive source-valid componentwise Wronskian and cubic-residual capacities for every actual prime over Gamma3 in the m=7 carrier."
+    },
+    {
+      "id": "ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL",
+      "statement": "Audit the exact m=7 branch-incidence identities and test whether they determine the actual B-line table and complete cubic residual."
+    },
+    {
+      "id": "ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION",
+      "statement": "Factor the preimage of the smooth target cubic under the original m=7 Keller source through finite normalization and identify exactly what this controls about source incidence."
+    },
+    {
+      "id": "ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES",
+      "statement": "Verify the actual U0/U1 chart pair, common source field, exact pulled-back Jacobian identities, and seven forced retained branches for the m=9 source-polynomiality packet."
+    },
+    {
+      "id": "ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR",
+      "statement": "Audit the distinct-image literal split-chart carrier at m=7 and m=9, preserving all active components and the actual missing-versus-retained prime marking."
+    },
+    {
+      "id": "ROW8C_CENTRAL_FIBRE_TRANSFER_SCOPE_REPAIR",
+      "statement": "Repair the central-fibre budget transfer by distinguishing irreducible global support from sole-active reducible support."
+    },
+    {
+      "id": "ROW8C_M9_C24_EQUATION_LEDGER_CONTROL",
+      "statement": "Do the complete m=9 local contact, source-Jacobian, Riemann-Hurwitz, and DVR equations plus absence of finite marked crossings force mu<24?"
+    },
+    {
+      "id": "ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED",
+      "statement": "Does the source-boundary rationality and Riemann-Hurwitz estimate for missing primes apply to every actual prime over Gamma3, including retained B_i?"
+    },
+    {
+      "id": "ROW8C_M9_ALL_ROOT_EQUATION_CONTROL",
+      "statement": "Test whether the m=9 all-root curve contact and Riemann-Hurwitz equations force marked-root ramification or marked-divisor contact."
+    },
+    {
+      "id": "ROW8C_FULL_NORMALIZER_TRACE_EXTENSION",
+      "statement": "Extend both marked polynomial outputs simultaneously as sections of the full relative dualizing module of the same finite normalizer using the field trace."
+    }
+  ],
+  "edges": [
+    {
+      "source": "ROW8C_PROJECTION_LASSO_NO_GO",
+      "target": "ROW8C_CONNECTOR",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_FULL_J_WORD_NO_GO",
+      "target": "ROW8C_CONNECTOR",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_G18_TUBE_CLASS_INTERFACE",
+      "target": "ROW8C_CONNECTOR",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_FULL_J_WORD_NO_GO",
+      "target": "ROW8C_SOURCE_LIFTED_PATH_CLASS",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_SPLIT_CHART_TWO_PRIME_GLUING",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "target": "ROW8C_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+      "target": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "target": "ROW8C_M9_FULL_J_LOCAL_ORDER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "target": "ROW8C_M9_FULL_J_LOCAL_ORDER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "target": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "target": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+      "target": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SPLIT_PRIME_LEDGER",
+      "target": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "target": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SPLIT_PRIME_LEDGER",
+      "target": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+      "target": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "target": "ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND",
+      "target": "ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL",
+      "target": "ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "target": "ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M9_COINCIDENT_IMAGE_FINITE_CONTACT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COINCIDENT_IMAGE_CROSSING_BOUND",
+      "target": "ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_NO_CROSSING_CRITICAL_LEVEL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+      "target": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+      "target": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+      "target": "ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_CENTER_BLOWDOWN_INVARIANCE",
+      "target": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "target": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "target": "ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_FINITE_ORDER_POLYNOMIAL_LIFT_CONTROL",
+      "target": "ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES",
+      "target": "ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMMON_RING_FORMAL_JACOBIAN_CONTROL",
+      "target": "ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES",
+      "target": "ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_SOURCE_INTERSECTION_BOUNDARY_SURJECTIVITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+      "target": "ROW8C_M9_SPLIT_PRIME_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "target": "ROW8C_M9_SPLIT_PRIME_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_SPLIT_PRIME_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SPLIT_PRIME_LEDGER",
+      "target": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "target": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+      "target": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_FULL_J_LOCAL_ORDER",
+      "target": "ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "ROW8C_M9_BEZOUT_CONTACT_CAPACITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_BEZOUT_CONTACT_CAPACITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_BEZOUT_CONTACT_CAPACITY",
+      "target": "ROW8C_M7_M9_FULL_SOURCE_CANCELLATION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "target": "ROW8C_M7_M9_FULL_SOURCE_CANCELLATION",
+      "kind": "evidence"
+    },
+    {
+      "source": "NORMALIZER_DIVISOR_BRIDGE",
+      "target": "ROW8C_GEOM_CONSUMPTION",
+      "kind": "required",
+      "logic": "/any/all"
+    },
+    {
+      "source": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_FULL_J_LOCAL_ORDER",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ALL_ROOT_LEDGER_COMPATIBILITY",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_PAIRED_INCIDENCE_NO_GO",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_NATURAL_RELATIVE_PICARD_NO_GO",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_DIFFERENT_NORM_SIGNED_LEDGER",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_LOGARITHMIC_RESIDUE_IDENTITY",
+      "target": "NORMALIZER_DIVISOR_BRIDGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_SPLIT_CHART_TWO_PRIME_GLUING",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_SPLIT_CHART_TWO_PRIME_GLUING",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_M7_NORMALIZED_LINE_ROOT_INCIDENCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_NORMALIZED_LINE_ROOT_INCIDENCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "target": "ROW8C_M7_NORMALIZED_LINE_ROOT_INCIDENCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "target": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "target": "ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_NATURAL_RELATIVE_PICARD_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_NATURAL_RELATIVE_PICARD_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+      "target": "ROW8C_NATURAL_RELATIVE_PICARD_NO_GO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_LOGARITHMIC_RESIDUE_IDENTITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_LOGARITHMIC_RESIDUE_IDENTITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_LOGARITHMIC_RESIDUE_IDENTITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "target": "ROW8C_LOGARITHMIC_RESIDUE_IDENTITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+      "target": "ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE",
+      "target": "ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_DIFFERENT_NORM_SIGNED_LEDGER",
+      "target": "ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+      "target": "ROW8C_FINITE_FLAT_ALL_POINT_COMPLETION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE",
+      "target": "ROW8C_DIFFERENT_NORM_SIGNED_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_DIFFERENT_NORM_SIGNED_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_CORRESPONDENCE_AUDIT",
+      "target": "ROW8C_DIFFERENT_NORM_SIGNED_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_M7_RESULTANT_COMMON_ZERO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_RESULTANT_COMMON_ZERO",
+      "target": "ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY",
+      "target": "ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "target": "ROW8C_M7_SIMPLE_ROOT_SOURCE_GERM_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_CONNECTOR",
+      "target": "ROW8C_G18_TUBE_CLASS_INTERFACE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_OFFLINE_ZERO_DEGREE_FAMILY",
+      "target": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "target": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "target": "ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+      "target": "ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL",
+      "target": "ROW8C_M7_SAME_SOURCE_VERTICAL_LEDGER_TEMPLATE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_M9_COMPLETE_LEDGER_NONTRIPLICITY_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+      "target": "ROW8C_M9_RELATIVE_AMPLE_CAPACITY_NOGO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M9_ELLIPTIC_FIBRE_END_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RESIDUAL_INCIDENCE_CONTROLS_NO_GO",
+      "target": "ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_M9_MARKED_CONDUCTOR_ZERO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_MARKED_CONDUCTOR_ZERO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_MARKED_CONDUCTOR_ZERO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_TRACE_RANK_CONDUCTOR_CONTROL",
+      "target": "ROW8C_M9_MARKED_CONDUCTOR_ZERO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_M9_RESIDUE_MOD3_DESCENT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_RESIDUE_MOD3_DESCENT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_RESIDUE_MOD3_DESCENT",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RESIDUE_MOD3_DESCENT",
+      "target": "ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_BRANCH_SUPPORT",
+      "target": "ROW8C_M9_RESIDUE_MOD3_CONTACT_TABLE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE",
+      "target": "ROW8C_M9_ROOT_PARTITION_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_ROOT_PARTITION_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_ROOT_PARTITION_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_JACOBIAN_INCIDENCE",
+      "target": "ROW8C_M9_ROOT_PARTITION_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_BEZOUT_CONTACT_CAPACITY",
+      "target": "ROW8C_M9_ROOT_PARTITION_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "ROW8C_M9_ROOT_PARTITION_LEDGER",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION",
+      "target": "ROW8C_M9_BASED_NODAL_MONODROMY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_BASED_NODAL_MONODROMY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_BASED_NODAL_MONODROMY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_PENCIL_FIBRE_CLASSIFICATION",
+      "target": "ROW8C_M9_PENCIL_MULTISECTION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_PENCIL_MULTISECTION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "target": "ROW8C_M7_FIRST_COEFFICIENT_BOUND_NOGO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_M7_FIRST_COEFFICIENT_BOUND_NOGO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_FIRST_COEFFICIENT_BOUND_NOGO",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "target": "ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_NORMALIZER_BUDGET",
+      "target": "ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "target": "ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_VERTICAL_ONLY_CONTACT_TRICHOTOMY",
+      "target": "ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL",
+      "target": "ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL",
+      "target": "ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION",
+      "target": "ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_SOURCE_FIBRE_LEDGER",
+      "target": "ROW8C_M7_ZARISKI_MAIN_CURVE_COMPLETION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE",
+      "target": "ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_CROSS_CHART_SOURCE_IDENTITIES",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SPLIT_PRIME_SOURCE_BOUNDARY_COST",
+      "target": "ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY",
+      "target": "ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_COMPLETE_FINITE_SHEET_BUDGET",
+      "target": "ROW8C_M9_C24_EQUATION_LEDGER_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_ACTUAL_MISSING_PRIME_SEPARATION",
+      "target": "ROW8C_M9_C24_EQUATION_LEDGER_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_PENCIL_MULTISECTION",
+      "target": "ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_M9_RETAINED_RH_TRANSFER_REFUTED",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_DIVISOR_ORDER",
+      "target": "ROW8C_M9_ALL_ROOT_EQUATION_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_SOURCE_BOUNDARY_RH",
+      "target": "ROW8C_M9_ALL_ROOT_EQUATION_CONTROL",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_FINITE_FLAT_DIFFERENT_BASECHANGE",
+      "target": "ROW8C_FULL_NORMALIZER_TRACE_EXTENSION",
+      "kind": "evidence"
+    },
+    {
+      "source": "ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER",
+      "target": "ROW8C_FULL_NORMALIZER_TRACE_EXTENSION",
+      "kind": "evidence"
+    }
+  ],
+  "unknown": [
+    {
+      "target": "ROW8C_GEOM_CONSUMPTION",
+      "requirement": "source-specific-intersection-upper-bound",
+      "logic": "/any/all"
+    },
+    {
+      "target": "ROW8C_GEOM_CONSUMPTION",
+      "requirement": "paired-fibre-source-obstruction-for-both-remaining-cases",
+      "logic": "/any"
+    }
+  ],
+  "consumer_logic": {
+    "any": [
+      {
+        "all": [
+          "NORMALIZER_DIVISOR_BRIDGE",
+          {
+            "unknown": "source-specific-intersection-upper-bound"
+          }
+        ]
+      },
+      {
+        "unknown": "paired-fibre-source-obstruction-for-both-remaining-cases"
+      }
+    ]
+  }
+}

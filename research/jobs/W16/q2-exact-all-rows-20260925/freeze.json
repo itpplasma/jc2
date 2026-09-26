@@ -1,0 +1,18 @@
+{
+  "base_commit": "107132bda1cfc9f85fab2b3e7a4468c36c4b3212",
+  "scope": "Exact conditional exclusion of q=2,e=1,n=3,beta=w^2; terminal source profile d=3,R=3,h=2,k=3; no actual chart realization claimed.",
+  "result": "research/jobs/W16/q2-exact-all-rows-20260925/result.md",
+  "result_sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2",
+  "candidate_patch": "research/jobs/W16/q2-exact-all-rows-20260925/candidate.patch",
+  "candidate_patch_sha256": "f32f37ec5656361c8c6bc4798cf96c63417bbe6c28b05b51e32e3b872e83bc70",
+  "inputs": {
+    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219",
+    "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+    "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/result.md": "0fcd420ea86edf114c7c28bf7d2c528b4017bef2494f738bd7b4ada9d8036eac",
+    "research/lane-depth/W16/chart-coverage/q-greater-one/result.md": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+    "docs/queue/w16.yaml": "bda966670d47661f7ea71b3e3022dbf21ecb4dad2276bcbccb259d99eb059411",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+  },
+  "method": "Exact coefficient algebra; no CAS.",
+  "status": "AUTHOR-DERIVATION / CONDITIONAL; independent review required."
+}

@@ -1,0 +1,4 @@
+Base commit: ac36b41d138a18c1bd7b271cf16a739c26e01915
+Candidate proof SHA-256: 5833c6bd37e0da6fb83d1d2135f0fabdffeb4af4e92470ac4e48d28884883622
+Candidate patch SHA-256: 6c3dfa5da9e10d39bc84e4ba4c427f0e0ddf7a416497dc1cc86ea8e55ac44b80
+The patch adds only proof.md; the reviewed upstream inputs are cited there.

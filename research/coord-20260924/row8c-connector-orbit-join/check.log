@@ -1,0 +1,6 @@
+explicit pair: (3,3,1) meridians; T(2,7) relation PASS
+independent orbit oracles: selected has 3 orbits; augmented is transitive
+connector conjugator: h=(ab)^3; odd-orbit parity defect=2
+bounded scan: candidates=280; transitive relation hits=36
+all hits: k=3 mod ord(ab)=7; central blocks=7; parity defect=2
+scope: falsifier/search only; no source admission or universal theorem

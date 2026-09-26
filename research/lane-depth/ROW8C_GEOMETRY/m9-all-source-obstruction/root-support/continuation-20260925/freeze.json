@@ -1,0 +1,145 @@
+{
+  "kind": "frozen_scoped_allocation_continuation",
+  "base_commit": "784e9df58475816e482952e86088ec9897f1a29b",
+  "base_tree": "40eb7f2b1edb8633ffe88c05e69b2f2067295d6a",
+  "workspace_head_at_freeze": "8ea8158a8ed56833230d6611f9e0c802bda778fa",
+  "workspace_tree_at_freeze": "e9bdfda8836fbc325b7d5d6865bb928b8cf78a5e",
+  "branch": "main",
+  "reference_commit_requested_by_controller": "e1da60420cbd1b98d0f41d08f72f8a59f48199e3",
+  "scope": "Simultaneous necessary allocation ledger for the seven m=9 root branches; no actual source construction, partition exclusion, or parent promotion.",
+  "nodes": [
+    "ROW8C_M9_SEVEN_ROOT_RETAINED_INCIDENCE",
+    "ROW8C_M9_RETAINED_PRIME_SOURCE_DEGREE",
+    "ROW8C_M9_BEZOUT_CONTACT_CAPACITY",
+    "ROW8C_M9_RESIDUE_MOD3_DESCENT"
+  ],
+  "continuation": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md",
+    "sha256": "899fc321d7779126727c3c77a285642bcb4352ac3f94abe209b327d7d87a0cfe",
+    "lines": 281
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/candidate.patch",
+    "sha256": "cea23ac014c1e18f4c0b096bc8384cd7a5a081d3526cc5d461e8a5fc629d37f6",
+    "scope": "continuation.md only",
+    "lines": 287
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256_at_base": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+      "sha256_worktree": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256_at_base": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+      "sha256_worktree": "9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256_at_base": "5a49556ea906925c9d5782ca58b44e96794e308e3cd62d908ef65049c6060877",
+      "sha256_worktree": "aea7660eb00b29d5d2bb2220b3f1420b5c2983cc2849c264ec24a840a827c32d",
+      "state": "changed-since-base"
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "sha256_at_base": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690",
+      "sha256_worktree": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256_at_base": "c6196ad5768f0c5d9fc4ffb00ccb6e184734211db156826a21f00b3f59fd99c8",
+      "sha256_worktree": "9803e9ee1dddb51ccb31552efff0b3cbc227adf84cce8ba5a260f6b514dd7f79",
+      "state": "changed-since-base"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256_at_base": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842",
+      "sha256_worktree": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/context.txt",
+      "sha256_at_base": "e0c73842011966ea1b0790c9c5bd3b0c269aa8e125f677160a9ab0e58f5bfc25",
+      "sha256_worktree": "e0c73842011966ea1b0790c9c5bd3b0c269aa8e125f677160a9ab0e58f5bfc25",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256_at_base": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458",
+      "sha256_worktree": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256_at_base": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c",
+      "sha256_worktree": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/freeze.json",
+      "sha256_at_base": "442627b43f59d5320f263ed81ad5d6472a9271453431a6927dca1934f33618b6",
+      "sha256_worktree": "442627b43f59d5320f263ed81ad5d6472a9271453431a6927dca1934f33618b6",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-20260925.md",
+      "sha256_at_base": "684bc9ff33abc35cbe5a39e4280dccfabb95581c018bdc8d1ca7cb498e8c4dde",
+      "sha256_worktree": "684bc9ff33abc35cbe5a39e4280dccfabb95581c018bdc8d1ca7cb498e8c4dde",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/continuation-freeze-20260925.json",
+      "sha256_at_base": "1a90dc245abc320a2d361f0138b20e9b76d0d8b97955c1195788a214eb4c5e7e",
+      "sha256_worktree": "1a90dc245abc320a2d361f0138b20e9b76d0d8b97955c1195788a214eb4c5e7e",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/review-luna-independent-20260925/review.md",
+      "sha256_at_base": "75dc767fdda7af6009c11afd44fd1319b28097bf907043c8cac619038cd35684",
+      "sha256_worktree": "75dc767fdda7af6009c11afd44fd1319b28097bf907043c8cac619038cd35684",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md",
+      "sha256_at_base": "e3d9fc49ecea68669c06f6a3a19e000ebc0ef3c381cb3a050ffc94f7538489fe",
+      "sha256_worktree": "e3d9fc49ecea68669c06f6a3a19e000ebc0ef3c381cb3a050ffc94f7538489fe",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/freeze-20260925.json",
+      "sha256_at_base": "7a2aca6faa2972d275f3ecfdbd393215dc3c12dc9e1a59cf84bb1c1c9e922227",
+      "sha256_worktree": "7a2aca6faa2972d275f3ecfdbd393215dc3c12dc9e1a59cf84bb1c1c9e922227",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md",
+      "sha256_at_base": "3af536cde1598ba4b8653173d468bbba9df0046401925e1c089c04397ec6eccc",
+      "sha256_worktree": "3af536cde1598ba4b8653173d468bbba9df0046401925e1c089c04397ec6eccc",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/result.md",
+      "sha256_at_base": "513c17804a49014db3c13403eda65105ec77e83c4cbcc9149926b7eccd432722",
+      "sha256_worktree": "513c17804a49014db3c13403eda65105ec77e83c4cbcc9149926b7eccd432722",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/freeze.json",
+      "sha256_at_base": "39b6159f1f287177ce2bb5bd57a7d2f4f476e62342d27d22451f47ba0e4b2146",
+      "sha256_worktree": "39b6159f1f287177ce2bb5bd57a7d2f4f476e62342d27d22451f47ba0e4b2146",
+      "state": "tracked-clean-at-base"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/residue-mod-three/review-luna-max/review.md",
+      "sha256_at_base": "d0d384d68da432283a45876a86fadab7f25027f6056458237b98382ff924fa49",
+      "sha256_worktree": "d0d384d68da432283a45876a86fadab7f25027f6056458237b98382ff924fa49",
+      "state": "tracked-clean-at-base"
+    }
+  ],
+  "independent_review": null,
+  "review_boundary": "Check all-partitions block totals, complete root fibers and divisor contacts, finite and infinity RH terms, source degree/factorization consequences, Bézout capacity, and the distinction between abstract curve covers and a source realization."
+}

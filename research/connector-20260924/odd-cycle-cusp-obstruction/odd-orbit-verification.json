@@ -1,0 +1,159 @@
+{
+  "cellular_comparisons": 22103,
+  "cellular_helper_git_blob": "c54066dd802a9011bf9c4a54a2b3bf984d7f733a",
+  "checks_sha256": "83e03cd4622fe04b75b1fab6aecb484730bec19f0b1d3a9943602db94cdd954d",
+  "command": "python odd_orbit_check.py --output odd-orbit-verification.json",
+  "controls": [
+    {
+      "N": 9,
+      "base_degree": 3,
+      "base_genus": 0,
+      "cycles_a": 2,
+      "cycles_c": 1,
+      "cycles_x": 2,
+      "fibre_order": 3,
+      "free_rank": 0,
+      "half_twist_fixed_blocks": 1,
+      "n": 3,
+      "predicted_b1_mod2": 0,
+      "torsion": []
+    },
+    {
+      "N": 9,
+      "base_degree": 9,
+      "base_genus": 0,
+      "cycles_a": 3,
+      "cycles_c": 3,
+      "cycles_x": 5,
+      "fibre_order": 1,
+      "free_rank": 0,
+      "half_twist_fixed_blocks": 1,
+      "n": 3,
+      "predicted_b1_mod2": 0,
+      "torsion": [
+        3
+      ]
+    },
+    {
+      "N": 5,
+      "base_degree": 1,
+      "base_genus": 0,
+      "cycles_a": 1,
+      "cycles_c": 1,
+      "cycles_x": 1,
+      "fibre_order": 5,
+      "free_rank": 0,
+      "half_twist_fixed_blocks": 1,
+      "n": 3,
+      "predicted_b1_mod2": 0,
+      "torsion": []
+    }
+  ],
+  "exhaustive_small_actions": [
+    {
+      "N": 3,
+      "all_transitive_labelled_actions": 8,
+      "n": 3
+    },
+    {
+      "N": 3,
+      "all_transitive_labelled_actions": 2,
+      "n": 5
+    },
+    {
+      "N": 3,
+      "all_transitive_labelled_actions": 2,
+      "n": 7
+    },
+    {
+      "N": 3,
+      "all_transitive_labelled_actions": 8,
+      "n": 9
+    },
+    {
+      "N": 5,
+      "all_transitive_labelled_actions": 144,
+      "n": 3
+    },
+    {
+      "N": 5,
+      "all_transitive_labelled_actions": 624,
+      "n": 5
+    },
+    {
+      "N": 5,
+      "all_transitive_labelled_actions": 24,
+      "n": 7
+    },
+    {
+      "N": 5,
+      "all_transitive_labelled_actions": 144,
+      "n": 9
+    }
+  ],
+  "fixed_product_families": [
+    {
+      "all_involutions_giving_transitivity": 2620,
+      "exponents": [
+        9,
+        27,
+        45
+      ],
+      "product_shape": [
+        9
+      ]
+    },
+    {
+      "all_involutions_giving_transitivity": 1836,
+      "exponents": [
+        3,
+        9,
+        15
+      ],
+      "product_shape": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "all_involutions_giving_transitivity": 1500,
+      "exponents": [
+        15,
+        45,
+        75
+      ],
+      "product_shape": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "all_involutions_giving_transitivity": 1092,
+      "exponents": [
+        7,
+        21,
+        35
+      ],
+      "product_shape": [
+        7,
+        1,
+        1
+      ]
+    }
+  ],
+  "formal_verification": "NOT PERFORMED",
+  "independent_review": "NOT PERFORMED",
+  "outcomes_excluding_controls": {
+    "rejected": 16330,
+    "survives_parity": 5770
+  },
+  "proof_status": "AUTHOR-PROOF; independent review pending",
+  "python_version": "3.13.5",
+  "report_type": "Compact executed-run summary; full JSON is reproducible with --output.",
+  "scope": "finite exact regression for the general all-degree proof",
+  "source_base": "799f1a6236c3406d08f7ea286593c016c192ce7d",
+  "status": "PASS",
+  "sympy_version": "1.14.0"
+}

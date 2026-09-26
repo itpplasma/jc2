@@ -1,0 +1,88 @@
+{
+  "status": "PASS controls only",
+  "line_cover_controls": [
+    {
+      "control": "rational four-polar",
+      "finite_ramification": 13,
+      "infinity_product_cycles": [
+        [
+          1,
+          6,
+          4,
+          8
+        ],
+        [
+          2,
+          11,
+          10,
+          9
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          7
+        ]
+      ],
+      "genus": 0,
+      "poles": 4
+    },
+    {
+      "control": "elliptic two-polar",
+      "finite_ramification": 13,
+      "infinity_product_cycles": [
+        [
+          1,
+          11,
+          10,
+          9,
+          2,
+          7,
+          6,
+          4,
+          8
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "genus": 1,
+      "poles": 2
+    }
+  ],
+  "cross_ratio_controls": {
+    "linear": {
+      "degree": 1,
+      "finite_boundary_degree": 2,
+      "infinity_boundary_degree": 1,
+      "simple": true
+    },
+    "quadratic_four_finite": {
+      "degree": 2,
+      "finite_boundary_degree": 4,
+      "infinity_boundary_degree": 2,
+      "simple": true
+    },
+    "quadratic_five_finite": {
+      "degree": 2,
+      "finite_boundary_degree": 5,
+      "infinity_boundary_degree": 1,
+      "simple": true
+    },
+    "cubic_exceeds_five": {
+      "degree": 3,
+      "finite_boundary_degree": 6,
+      "infinity_boundary_degree": 3,
+      "simple": true
+    },
+    "double_zero_mutation": {
+      "degree": 2,
+      "finite_boundary_degree": 4,
+      "infinity_boundary_degree": 2,
+      "simple": false
+    }
+  },
+  "scope": "No original-plane source, no relative mate, no special-fibre census constructed."
+}

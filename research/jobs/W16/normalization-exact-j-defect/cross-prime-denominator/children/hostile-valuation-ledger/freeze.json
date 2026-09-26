@@ -1,0 +1,25 @@
+{
+  "task": "W16 cross-prime denominator hostile valuation ledger",
+  "base_commit": "833717f0135066a6b0e11a473b77b2f3be62327a",
+  "scope": "Formal compatibility of the reviewed codimension-one scalar/divisor and exact-J denominator constraints; not an actual Keller source construction.",
+  "result": "result.md",
+  "result_sha256": "e5f1ed3ef00c06268cde7e182c5853dd3f6f17201f9cc39693972127d7d45b05",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "f501bd73f8416a81bfe232432a944d2f0f87236729b5a3cf7c9a6e83c53d1432",
+  "revision_note": "Audited fixed-derivation leading normal poles: the two order-one generators at p2 now share delta_P order -2. Added explicit local tame frames; updated F'_2 and D_b orders to preserve monic-equation denominator inequalities.",
+  "inputs": {
+    "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+    "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+    "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md": "1049853fb4941e486af7fda0b81120e060ecdf11f8782b2b25b35cd5661c718a",
+    "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+    "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md": "8c3c0aeec1950ccc8657d1e1a79a4faab0e3349fa19d4f57ece6f7420aaf38f8",
+    "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/review-independent-luna-low-20260925/review.md": "5bc7b92d2c71a5dd3bf75692bb2204fd387baefcfa3dd5e7c230014bada75751",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/result.md": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41",
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md": "7b1b4d6d7bdd34eea9846674c64c5b3effa6d26fa30ae3453a19f7230a5822d6",
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/review.md": "d18aad952101367df731147dbd0a93245d5ee228ac2a4b908bcea35b7a6520f5"
+  }
+}

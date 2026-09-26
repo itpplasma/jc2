@@ -1,0 +1,24 @@
+{
+  "base_commit": "061ec7d2c27abf19288bc585be142a29ab13d451",
+  "worktree_patch": "research/coord-20260924/strategy-execution/G16-coincident-images/candidate.patch",
+  "patch_sha256": "f9db12a5d2749c1bd58167157b6b6cfaddb3b3c1520f9ad268757e8aae8bfda2",
+  "source_manifest": {
+    "path": "research/coord-20260924/strategy-execution/G16-coincident-images/source-manifest.json",
+    "sha256": "c6b48701f401ada327ee978de8ff26a4e70f370a382704670db5378a3004440a"
+  },
+  "candidate_files": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/result.md",
+      "sha256": "d2289e91e9262dca5a70a2ced4f29ac3a0a19c8f553ff2f1211a785e88b8b12d"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/subaudit/four-orbit-audit.md",
+      "sha256": "64dabb13635ad111c0c3866f480bfb873d1f3755dae76f7547479424a82a5b43"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G16-coincident-images/subaudit-degree/audit.md",
+      "sha256": "55d3de5b334b402a76ac7665635fd8a702a7f2ec661a5e52bd5800291d3a6985"
+    }
+  ],
+  "evidence_status": "AUTHOR-PROOF; independent review of final assembly pending. Existing cited results retain their recorded scoped evidence status."
+}

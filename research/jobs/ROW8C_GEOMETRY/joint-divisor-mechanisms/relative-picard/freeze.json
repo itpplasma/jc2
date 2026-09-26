@@ -1,0 +1,14 @@
+{
+  "job": "ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard",
+  "status": "narrowed",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/result.md",
+  "artifact_sha256": "150c8a1c4d366f678c6ca8360b3b94f4c29883572a8377fd4fc7e19f4c13db1a",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/candidate.patch",
+  "worktree_patch_sha256": "54f0b120f6c758e03f8ebb5b7d7d7974feb84a9dc575672840e25e4b34206d47",
+  "inputs": [
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/result.md","sha256":"cde183eb42df219bd7420f0a8d243171b30ccd24fed2ce931b87e2c89088978b","base_commit":"7cbec3cf9e09ff3fbeab7935191d982dea2bfb44","patch_sha256":"2f8572bf14024f51c59d5a3487be97184baed94b976b00a4293acd6dbbc89187"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/review-luna-low/review.md","sha256":"f60210df5b71a7fee1f09b325d08ca7594d72c0c306514fa07b10e5bc65cc12b","verdict":"PASS-WITH-SCOPE"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/joint-divisor-mechanisms/relative-picard/freeze.json","sha256":"99c3cfb35b3d0470aa026bfe6807ca0237d0d45e938fafa4ce68c3ba382cab5a"}
+  ]
+}

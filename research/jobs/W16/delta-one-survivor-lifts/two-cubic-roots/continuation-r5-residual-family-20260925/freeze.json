@@ -1,0 +1,46 @@
+{
+  "base_commit": "6e4f0fe925b8df5bccea5e9601a4ccfc3a7354af",
+  "scope": "W16_INTEGRALITY; two-cubic carrier h=2,k=5, even d=2n>=4, distinct marked roots; explicit residual first-jet family with exact R1-R4 and R2/J2/H_(p-2)/H_(q-2), then R5 obstruction",
+  "claim": "For every n>=2 and a!=b, the exhibited A1 with both orders N=ceil(9n/4) is compatible with exact low rows and extends as a polynomial same-array power prefix through R4. Its forced R5 coefficient has pole order 15n-5N>0 at each root, independent of polynomial A2,A3,A4,A5. This does not classify all residual first jets or prove full-array exclusion.",
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/frontier-index.md": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/queue/w16.yaml": "6e000d1611ea681d020e766a89f2f4230b6a7512f6fd0b181a187ddf3c4279a9",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/result.md": "840a15d38a73c10db5743746fbfa923568bd231172461536ef0a06d1e9c49cec",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/freeze.json": "6109014a098afc3ec40aee0ca0db4094bbe1e2b24300ee5719479b7384dfceee",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/verify_family_j2.py": "30b925923b0afb641ed6b8f66dbcafaee865f21785392c34a7b0a2ae95ea10d4",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-family-j2-transfer-independent-luna-low-20260925/review.md": "6cda16d71d59059667ff0c159dfc4a61c5a3878c350da3679ad1f0494e55a11f",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/result.md": "4bc5fca4adc4299bf6b37a412b9c9746c0e6de7a031d1b7e679d4d63aa9b4256",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/freeze.json": "8e884c10425d76b73ee991f07164aae6db397d1032db6049f477a60c8ed00863",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/verify_uniform_r4.py": "44503c22ea8d2deffd693f8d8f6af5cbcb528e9f0b1c64976e904f10b49e3c58",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/review-independent-luna-current/review.md": "70cf8f99e4e65bd9c44733c1d85bbecf997c0c6712354ce7b8229cb15771b61c",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/result.md": "46f5081dda034ad7f8f62443d6f993afd7d6a7aa71565414dd1bc3344c8b8549",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-top-membership-obstruction-20260925/verify_top_membership.py": "aadcef8fae2237efb9e4a91e5fee7b2d5034c1b65e58ff8b1e3812b51c1295d4"
+  },
+  "artifacts_sha256": {
+    "result.md": "b197e5ac9b07b7c139c235dcfc5edceb810f8766dc2fa0c0b890e89b73fcaf7c",
+    "verify_residual_r5.py": "50299ab3455c2d0c6ad65cdc28231085bd2c0a5a99093ddaa8fa0e0f182f422e",
+    "review-amendment.md": "70f6ec1c6b9b73f43b4e28038177ba10b1343cf9dbc88c7f36d0adca34cd680e",
+    "candidate.patch": "7807dc90334681af6c126e02f0b05c7452d42753b6300ef5a100bff3936c6be0"
+  },
+  "worktree_patch_sha256": "7807dc90334681af6c126e02f0b05c7452d42753b6300ef5a100bff3936c6be0",
+  "verification": "python3 research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/verify_residual_r5.py: PASS exact n=2 sample; raw-convolution and binomial coefficient oracles agree; low rows and R4 polynomiality pass; R5 has exact pole order 5N-15n=-5.",
+  "review": "fresh independent Luna Low PASS for mathematical claim; sample-count prose corrected by amendment without changing mathematics",
+  "first_gap": "This constructs one residual first jet and proves its R5 failure; it does not show every cap-compatible residual A1 has the same R5 obstruction, nor test lower membership rows or endpoints.",
+  "review_evidence": {
+    "review_path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-current/review.md",
+    "review_sha256": "b53501d8e899e0c68289244c6d8444239b699bc4a0465f671afe69e396d1d57f",
+    "provenance_path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-current/provenance.json",
+    "provenance_sha256": "0d64eb87f63a8875206308798372a3900fb815b5c206463248ce96813a2eec21",
+    "amendment_path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-amendment.md",
+    "amendment_sha256": "70f6ec1c6b9b73f43b4e28038177ba10b1343cf9dbc88c7f36d0adca34cd680e"
+  },
+  "prior_reviewed_candidate": {
+    "result_sha256": "eae303f7c5ae2a75495714fd185ef991258e90df269d025c70fd9279cbb57719",
+    "candidate_patch_sha256": "fcf4a1ab67c6579378cd2c8ef6d5843da753608acbd84fc708e6e12741537319",
+    "correction": "verification-sentence sample count only; verifier unchanged; no mathematical text changed"
+  }
+}

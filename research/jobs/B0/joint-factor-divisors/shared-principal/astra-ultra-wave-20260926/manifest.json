@@ -1,0 +1,25 @@
+{
+  "schema": "worker-evidence-v1",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "job": "B0/joint-factor-divisors/shared-principal",
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "evidence_archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "worktree_patch_scope": "research/jobs/B0/joint-factor-divisors/shared-principal/astra-ultra-wave-20260926",
+  "worktree_patch_sha256": "4eb5a58aeb36a51b34938e9134f1fa99da2c42df5852a895b3daf06bc674fecb",
+  "sha256": {
+    "result.md": "88d2157501691da4ee481f0bf6d523863134a597d5c704113b78b3c8c55e52e4",
+    "certificate.py": "3f7033149226e00040c25fa0cf40e8b987367ed51ea5fc9119c9825f18ddffc6",
+    "certificate-output.json": "6b60bcfe322b46f6d72ae7f8c57ec75bc4dae7aacbb66b8527d17fa05bc449bf",
+    "candidate.patch": "4eb5a58aeb36a51b34938e9134f1fa99da2c42df5852a895b3daf06bc674fecb"
+  },
+  "review_status": "UNREVIEWED worker packet; controller promotion only",
+  "mode_result": "FALSIFY/REPAIR: scoped no-go, exact polynomial lifting criterion",
+  "command": "python3 research/jobs/B0/joint-factor-divisors/shared-principal/astra-ultra-wave-20260926/certificate.py",
+  "arithmetic": "Q; Q(i) for exact boundary evaluations",
+  "source_controls_separate": true,
+  "not_claimed": [
+    "B0 closure",
+    "polynomial Keller counterexample",
+    "global infinity no-go"
+  ]
+}

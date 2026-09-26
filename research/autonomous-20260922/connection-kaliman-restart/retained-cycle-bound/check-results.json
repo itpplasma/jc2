@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "assertions": 94,
+  "period_determinant_order": 2,
+  "scope": "exact author controls; universal detection not proved"
+}

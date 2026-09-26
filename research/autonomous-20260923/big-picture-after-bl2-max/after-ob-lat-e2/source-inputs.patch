@@ -1,0 +1,2069 @@
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources.json b/research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources.json
+@@ -0,0 +1,327 @@
++{
++  "kind": "strategy refresh; proposals are not evidence; no independent review",
++  "base_commit": "f64d2345a44326655ef3c262a30a1fcd062b2c77",
++  "frozen_at_utc": "2026-09-23T17:08:59.398521+00:00",
++  "strategy_sha256": "b1a76d6a2b1b9980a7abde6553e8d382503770253bb697751516d62807b19af1",
++  "strategy_patch_sha256": "327961612d65a92d828dc88345c6eab37a926f23635924321989cfa24f39a958",
++  "source_inputs_patch_sha256": "57f646e85d1d5defc80d3c69545aedccccacdb3b1f13c9b1b62a30139f87d712",
++  "source_files": [
++    {
++      "path": "docs/control-normalization.md",
++      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
++      "in_base": true
++    },
++    {
++      "path": "docs/target.md",
++      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/freeze.json",
++      "sha256": "bba59e3687fafd64a550cb52ef8e9ea8082bdd84cd6a28cf8b30cba2dccf8d25",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md",
++      "sha256": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1406.0886v3.pdf",
++      "sha256": "503bfa2366c4459849360b826239dcda2c1275a33449f62a18b979f7d0cd9335",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf",
++      "sha256": "c3828c7911619aff1c3ffa86bdb00f3822ab30c4f4af23f6abdb2baff6a4afab",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/sources.json",
++      "sha256": "cbc17333a974f8c4555d30c5ee036bd720edb94bfb645f7d151f1100317f034a",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/strategy.md",
++      "sha256": "0ecb36df7a0cd4e85815579d4c689262c3ab5e8c1e1070cc07e29d295b98e19f",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md",
++      "sha256": "db25a62559c785bb03986fb1d1e949a084cc66a14b31798df55f4f7fef9e9a5d",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md",
++      "sha256": "3bae0b34d2ae9cf1b909147b0063f8e38f21164546d38a53813fb3bc11ea2acf",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md",
++      "sha256": "8774fc0c9600aa8dde90865846b3afc03a9494938d3ed3a3c0dcb2219b67776e",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md",
++      "sha256": "6664e8e7cbc25465824964b3de342171da351c2d883cd9f740ec513de6086c34",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/review-luna/review.md",
++      "sha256": "e6a924f62ed4549363526229f809ba2ab5e34d6192895d2f60e994e7e40d83f7",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
++      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf",
++      "sha256": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf",
++      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-u-degree-transport-low/proof.md",
++      "sha256": "37c60dd88838afdeaa3a282c595ad5d15fceea4f96b4748adcd52517360db5b6",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md",
++      "sha256": "f8dd96106fe51f23ec2192a53bfa45f9bbb98db60ff0053c228f1e605b6ff8e3",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/n3-certified-topology-low/proof.md",
++      "sha256": "82f59fff88ac07bc125de7e5db94b2e08fdfb4a088ca9437deef3ba348aa64db",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/n3-certified-topology-low/review-luna/review.md",
++      "sha256": "82d4e64e4ffd48d6ff86c2f8fc0ac65a49205053db09e5668cecac02c5c016fa",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/proof.md",
++      "sha256": "a1f616d2ca6ab8824af9fc0307fda2cdcbaff0876f39af77e0ffa7469d7218ba",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md",
++      "sha256": "e5051adc47b4128eb8b25d81e3419afceb240000aef4e796eea821f1159a0366",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md",
++      "sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md",
++      "sha256": "f95a907e081ba115467bb03535c0a7826073a7de1ce158659dbfff9eea14440a",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-generic-410-cap-low/composition/proof.md",
++      "sha256": "268db971a196132245ad8d16b9f1bf56f34c50d5810f1accb436eb3bd4fb3ad5",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-generic-410-cap-low/composition/review-luna/review.md",
++      "sha256": "e98794d3f3bc9a6c4590bcde7ce76b6c8442dddc5cf345687a64d7cf9102c894",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-generic-410-cap-low/proof.md",
++      "sha256": "78bdb3ec6f657b2d8d6dc37a52b91b4c5790a4bc91a1ddde2ffe010ddf454931",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-generic-410-cap-low/review-luna/review.md",
++      "sha256": "d6232736e005a6b80197ec48b1b6789ba861042e8f6171215faa905e3b01aa3a",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/composition/proof.md",
++      "sha256": "fa38042df9e2501e8a3bb60f3ec060baca7eb3ce03e6affc31a8e4fea2d51928",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/composition/review-luna/review.md",
++      "sha256": "18a191c3de2c9d6f7bf3ca1b0797fe0917eaad3586b0c23f36d446c1c71402d7",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/proof.md",
++      "sha256": "2c56cc1e0931f2f8388947ab6460d52ade295b10ae9b4ef95fe4f07e2c2c6f9b",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/review-luna/review.md",
++      "sha256": "3fd2bbef1a43d558db3c1e335bbaf006dcf80531f237d5e1dbb37e10bfa7d3b8",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j7-cap-low/freeze.json",
++      "sha256": "fd4a82d0689e2ee677858dc86f990d01c5721eabc921f37b2c7ca67f8cb4a093",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j7-cap-low/proof.md",
++      "sha256": "1603b0aefbd02b5c351bad9b00ac525c8f2399c35e4b07272ba036c761bdfc61",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r7-a6-all-n-link-low/proof.md",
++      "sha256": "4c01aacc7f4d332dcf8220f29be66f2091a2ba6ae07a51a0b7d95de21cd96673",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md",
++      "sha256": "64d73e444bd968092cfdd7dab2164f5071dfabd7cf73d6bd5a68ca68bdbb3cc1",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-connector-producer-low/proof.md",
++      "sha256": "18d0900d7d81871e50e6c3b040cd490218a7fbac0b689022578edc5208650361",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md",
++      "sha256": "45aea42b7b26e07ffac432573fe1626eb67a66226099bf3ca252ad362fefb479",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md",
++      "sha256": "4ba472c104dc33e811391921de2f7f16e951247c8fe3ea706388cd35d085dd40",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md",
++      "sha256": "0d3e3188421204b3a82ce628334ca55a6dbbb4430dc376af958b2f7f4e5c29ae",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md",
++      "sha256": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md",
++      "sha256": "f332f8511d762192267bf2cc6dfd53fa216863b58dfdef69d97ccdcfa3578e1b",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md",
++      "sha256": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md",
++      "sha256": "fca347ff5847200fbf7d5d95f4671822cc0d89a35e5683c050ff2a8678d1874a",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-stub-producer-low/proof.md",
++      "sha256": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md",
++      "sha256": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
++      "in_base": true
++    },
++    {
++      "path": "research/connector-20260923/r6-c25-a17-e5/extension.md",
++      "sha256": "a9d31b2a73ab74b55376af42c43957dd7d9bd83c54ed4318ec337214f995306c",
++      "in_base": true
++    },
++    {
++      "path": "research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md",
++      "sha256": "0ba1334c479935494d2b133d71c8ef71ec53c6766bcb0b0b5f1dd6568cae37a0",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md",
++      "sha256": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md",
++      "sha256": "730745bc339eba4c51f7a879a63a6d53ac132f13c5098f95ef3cc81456029e96",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r6a-u12-independent-check/proof.md",
++      "sha256": "efc12a81037e6ad945e34c37049253f86b0f96ecd47992c1cfa52227ee9d0af5",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/proof.md",
++      "sha256": "aa943e779f5370ca82b6b55e138414f345234c504468b0f9c6c0e6d6a6774cc1",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/review-opus/review.md",
++      "sha256": "c9a11b2954558becc634defa607732e6935b57612bcfcd52b01dd3414bfb890c",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r7v-a6-d10-dual-tree/proof.md",
++      "sha256": "e237a2011a6a6cbe73b3276a6ab989c7a44626b013567818f30972e807d5487e",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r7v-a6-d10-dual-tree/review-opus/review.md",
++      "sha256": "943350ea57a2947e9dd1e3b653509f07d63b847f0645cdea7a7721d7a410f910",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r8c-b1-keyroot-hN8/proof.md",
++      "sha256": "82f4e50b8dbffce8c26659d8e730416a8a2d7c277de4d02df7404a0a25ad3de0",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r8c-b1-keyroot-hN8/review-opus/review.md",
++      "sha256": "aa526527c8c0a4fb6ce973826fa84088a63dc9e1f6ae52c241ae5b43450da84a",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/proof.md",
++      "sha256": "d39bd4513de727ab01847f72b879c275458286a87e32ecf749e98ac40aa3e08d",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/review-opus/review.md",
++      "sha256": "8e178101209f041187df48e978704e04611bab430f498417ac45736c627e27e8",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-review-c410-cusp-ceiling/review.md",
++      "sha256": "a9926b64e06f42e6656474dc601238104c622525b294f84f3db1291a5a467a25",
++      "in_base": true
++    },
++    {
++      "path": "research/final-assembly-20260921/18-coverage-refresh-20260923-loop3.md",
++      "sha256": "95e93e39d0ec05ea727dbfb417f326bd6ba05b918aa824bbe79558d93ff39ac9",
++      "in_base": true
++    },
++    {
++      "path": "research/final-assembly-20260921/adjudication-20260923/review-r-nm/review.md",
++      "sha256": "28568a370961ab5197770422d85e78c0fd722e875eb1995b58bd53c2a8eb2856",
++      "in_base": true
++    }
++  ],
++  "primary_pdf_urls": {
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "https://arxiv.org/pdf/2204.14178v1",
++    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1406.0886v3.pdf": "https://arxiv.org/pdf/1406.0886v3",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "https://arxiv.org/pdf/1401.1784v3",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "https://arxiv.org/pdf/1708.07936v1",
++    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf": "https://arxiv.org/pdf/1605.09430v2"
++  }
++}
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/strategy.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/strategy.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/strategy.md
+@@ -0,0 +1,247 @@
++# Strategy after bl3: turn complete source constraints into exclusions
++
++23 September 2026. Dedicated Astra Max strategy assessment, independent of
++Claude's allocation. **STRATEGY and explicit proposals; no promotion or
++self-review.** The terminal target remains the four polynomial inverse
++identities in [target.md](../../../../docs/target.md). Source hashes and the
++exact base are in `sources.json`. FA17 and FA18 are coverage snapshots;
++the proofs and scoped reviews pinned here supersede their stale cells.
++
++**The covering route has the better near-term prospect toward unrestricted
++JC2.** Its latest successes exclude actual source sectors at every index:
++the `(4,10), I=1` ends `j=1,3,5` and the sole-active A6 PIN datum. The
++successful information is global: marked companion fibres inside the
++source S3, or the unimodular boundary lattice of the original plane.
++Row-8c admission remains the widest shared structural blocker and deserves
++one sustained independent author. Admission alone would still leave h=19,
++the `(11,33)` chart chain and other row-8c attachments. Neither route is
++close to a verified universal conclusion on the present evidence.
++
++The best next large attack is to carry these global source constraints into
++a residual complete-support configuration. Keep one small R6 closure and
++one bounded chart-source repair running alongside it. Raising numerical
++floors, repeating finite jets, or computing an unmarked group will not
++provide the missing implication to degree one.
++
++## Newly closed source sectors
++
++- [R6 j=5 composition](../../r6-j5-cap-companion-low/composition/review-luna/review.md)
++  is fresh Luna IPWS. The first useful test of the cap-only survivor
++  `e=8` is already decisive: its required finite cusp is `(2,15)`, whereas
++  C410 gives `N<=11` at this same literal end. Thus `e=8` never enters the
++  actual `(4,10),j=5` sector. The lower indices exhaust it. Do not start
++  another abstract e=8 cover census for that consumer.
++- [Generic R6 j=1](../../r6-generic-410-cap-low/composition/review-luna/review.md)
++  is also fresh Luna IPWS at every index. Its last arithmetic e=9 record
++  required a degree-15 `T(2,5)` companion. The new fibre-shift character
++  contradicts its actual outer and retained markings; relaxed covers
++  exist with a different outer fibre order. This is a reusable marked
++  obstruction. It is stronger than another list of impossible integers.
++- [A6 PIN at every degree](../../r7-a6-all-n-link-low/review-luna/review.md)
++  is fresh Luna IPWS: the local four-sheet link has
++  `H1=Z/(2n/3)` for every `n=3 mod 6`. Its two even discriminant groups
++  cannot inject into `Q/Z`. The rational-fibre dichotomy and further
++  finite n scans are unnecessary inside PIN. General R7 admission to
++  PIN is not proved.
++- [NQ source-line floor](../../row8c-line-injectivity-floor-low/review-luna/review.md)
++  excludes all h<19 at its original-plane contract. K7, K8 and K9 remain
++  independent key-root mechanisms, with useful noncancellation statements
++  beyond those small integers. Their finite table does not exclude every
++  h through 30. [H19](../../row8c-h19-first-survivor-low/review-luna/review.md)
++  has exactly three numerical triples and an immersed nodal source-line
++  image. Its exact formal Keller control passes every finite f-adic jet.
++- [R4 VOB](../../r4-vertical-orbit-bound-low/review-luna/review.md)
++  removes every vertical partner of degree at most two at mu=11,
++  regardless of x-degree or contact. The [r=3 control](../../r4-r3-local-orbit-low/review-luna/review.md)
++  realizes the local cusp braid on eight sheets and connects eleven with
++  three transpositions. No local orbit-count extension survives it.
++- [N3](../../n3-certified-topology-low/review-luna/review.md)
++  is IPWS on the exact U5/U7 strata. The [mixed III* line](../../../coord-20260922/bl3-r7-iii-star-mixed-line-b23/review-opus/review.md)
++  is IPWS off its genuine exceptional parameters. Neither statement
++  covers every nodal discriminant stratum or supports with a third active
++  component.
++
++The independent Low [R6 j=7 proof](../../r6-j7-cap-low/proof.md) is frozen
++at base `f64d2345` and in fresh Luna review. Treat it as pending; the frozen
++evidence above closes j=1,3,5 only.
++
++## Separate the local D18 repair from the numerical floor
++
++The [normalization review](../../gghv-per-pair-scope-repair-low/review-luna/review.md)
++now passes `G=aM+bN`, `G0=a+b<=G`, its nonlinear gap, the standard-pair
++table scope, and the G40 repair using GGV16 Remark 3.20 and Proposition
++3.29. The earlier G40 minimality objection is resolved at that cited
++scope. The compound floor still fails: case 75 inherits an unproved
++preliminary reduction in GGHV14 §5. The independent
++[R-NM review](../../../final-assembly-20260921/adjudication-20260923/review-r-nm/review.md)
++identifies the same H5-std gap. Cases 84 and 99 retain their separate
++unverified polygon-to-system producers below. Thus neither the literal arbitrary-pair
++GGHV22 quotation nor a normalization formula alone supplies the old d18
++“first numerical cell” assertion.
++
++The [repaired G3](../../d18-g3-weighted-jacobian-low/review-luna-repair/review.md)
++has a fresh Luna pass. It uses GGV lower-side Corollary 1.6 to rule out a
++genuine slope-one edge, without the former unsupported noncancelling
++endpoint. It proves `beta4=[f^2]b17=0` and the needed Q coefficients at
++the exact `(72,108)`, u-degree `(18,27)` chart.
++
++The separate [G1′ packet](d18-g1-author/proof.md) is **AUTHOR-PROOF, under
++fresh Luna audit**. It reconstructs the original polynomial frame from
++GGHV17 Theorem 2.20(13), rather than treating a later fractional corner
++as an original vertex. At the swapped vertical face the polynomial
++auxiliary element is `F=Yr(X)`. Its identity
++`18 A r'-A'r=A`, with `ord A=48,deg A=54`, forces `deg r=3` and therefore
++the extra Corollary 7.4 parameter `q=9`. The reviewed injective-line
++theorem makes `P(f,0)` nonconstant; its axis monomial supplies positive
++valuation over the entire needed interval. Corollary 7.4 then forces
++the missing endpoint and the eighteenth power edge. The packet supplies
++the full polygon and both edge forms entering GGHV22 Proposition 4.1.
++
++The exact `(72,108)` chart exclusion must wait for the fresh review of
++that adapter and its Proposition 4.1–Corollary 5.7 composition. It uses
++no case-75 elimination, nonminimal numerical floor, or global chart
++admission. Even a pass would not prove that this is the first numerical
++cell of every chart or that every row-8c source has this chart.
++
++There is a cheaper path to a **small-d chart filter** than repairing all
++of H5-std. The [u-degree review](../../gghv-u-degree-transport-low/review-luna/review.md)
++passes the transport `g=ap+bq`: either `g>=G0`, or one inverse coordinate
++has zero u-degree and `g=a` or `g=b`. It separately passes the d20
++exclusion and d22 filter, conditional on the reviewed normalization
++input. Keeping every raw standard row through sum 45 gives:
++
++| Chart value | Raw predecessor compatible with u-degree and `G<=4g+1` | Remaining producer |
++|---|---|---|
++| `d=2g`, `g=4,5,6` | None | Exact transport and the raw published census; no case-75 discard |
++| `g=7` | `(7,21)`, `G=28`, affine inverse | Case 84: original standard-chain shape into the reduced polynomial system of GGHV22 §6, Theorem 6.1 |
++| `g=8` | `(8,24)`, `G=32`, affine inverse | GGHV17 Proposition 6.1, already stated for standard pairs |
++| `g=9` | `(9,24)`, `G=33`, or `(9,27)`, `G=36`; affine inverses | Case 99: GGHV22 Proposition 4.2 into Theorem 5.1; and the separate G1′/G3 D18 composition |
++| `g=10` | None | Reviewed direct d20 filter, retaining G40 in the census |
++| `g=11` | `(11,33)`, `G=44`, affine inverse | Reviewed numerical filter only; the chain to `(19/4,8)` is not excluded |
++
++This is a proposed assembly, **not a promoted d22 floor**. The first useful
++case-84/99 falsifier is source scope: reconstruct the exact starting
++corner, auxiliary F parameter, positive interval and polynomiality after
++each Laurent change. Merely reaching the same total degrees is
++insufficient. For 84, inspect the reduction into Theorem 6.1 before
++replaying its polynomial system. For 99, all three outputs of Proposition
++4.2 must meet Theorem 5.1's endpoint conditions. Use an actual polynomial
++source automorphism as the transport control. A formal Laurent pair
++passing the reduced equations cannot justify an original-frame adapter.
++Proposed owner: the existing source-scope Low author, then a fresh Luna.
++
++The normalization reviewer has identified and corrected a sentence calling
++33 prime: `33=3*11`, so the prime-gcd result cannot support case 99.
++Preserve the valid normalization proof and require the explicit Proposition
++4.2–Theorem 5.1 check. The reviewer also leaves the case-84 F9-to-polynomial
++system bridge open. **G25, G28 and G33 are separate OPEN producers** here.
++Raw table completeness remains a published enumeration import,
++independently of all these repairs.
++
++### Priority and exact first test for G25
++
++The case-75 source bridge is worth one bounded Low attempt, below the
++actual-source covering extension and the narrower small-d chart assembly,
++but above another scan of larger degree bounds. A proof would repair a
++widely used numerical premise; it would neither admit a row-8c chart nor
++exclude its unbounded residual. The small-d table above bypasses G25
++entirely, so its repair is not a mandatory predecessor to that assembly.
++
++The exact starting object is an **already standard** pair with normalized
++corner `(5,20)` and reduced degree ratio 2:3, allowing output exchange.
++GGHV17 §5 lists F2 with `A0'=(1,0), A1=(7/5,2)` at `(m,n)=(2,3)`, and
++F3 with `A1=(8/5,3)` at `(m,n)=(3,2)`. Check the original-frame regular
++corner using Theorem 2.20(13), then identify the chosen-root invariant
++`gamma=m_lambda/m` in GGV's discussion before Proposition 6.4 with the
++second coordinate of A1 in Theorem 2.20(8). This predicts gamma 2 or 3
++without assuming the unproved sketch. Check whether that is the same root
++choice required by the later reduction; existence of an unrelated root
++would not suffice.
++
++The decisive producer is then an explicit sequence of lawful substitutions
++yielding **polynomial** `P1,Q1` with degrees `(10,15)` and bracket `x^2`,
++including all face and coefficient restrictions used afterward. This is
++the omitted implication in [GGHV14v3 §5](https://arxiv.org/pdf/1406.0886v3),
++printed pp.21–22. Its subsequent gamma-dependent Laurent systems are
++conditional consumers, not a proof of that implication. The first cheap
++falsifier is to track exponent lattices, Jacobian factors and minimum
++exponents at every map. The displayed maps `x->xy^3,y->y^-2` and
++`x->xy^2,y->y^-3` have exponent determinants -2 and -3: they are injective
++Laurent substitutions, not Laurent-ring automorphisms as printed. A
++forward contradiction could still use them, but no inverse or descent
++step may be inferred. Do this check before a large coefficient solve.
++
++If a missing support restriction admits a Laurent control satisfying the
++previously acquired equations, freeze that exact failed implication and
++preserve the reduced-system suffix. Do not label the original degree-75
++case refuted or solved from that control. A citation repeating its claimed
++exclusion does not repair the source bridge.
++
++## Decisive next checkpoints on the surviving routes
++
++All proposed owners are author roles for the controller to assign. Each
++new theorem goes to a fresh Luna; unchanged scoped reviews are reused.
++
++| Blocker and proposed implication | Carrier, information beyond the closest control, and first decisive test | Owner / consumer |
++|---|---|---|
++| **Global R7 source constraint:** extend LAT to r missing curves and find a residual support violating its rank bound. | Keep the actual normalizer containing A2. Pair a sum of exceptional dual-lattice classes with **all r** strict missing curves. The same unimodular-basis argument suggests an injection of the sum of local discriminant groups into `(Q/Z)^r`. First test the two-missing-curve case with three forced even **finite discriminant groups**; nonzero mod-2 link cohomology alone is insufficient. The meaningful producer is those actual germs and incidences, not the easy abstract rank inequality. Smooth Y escapes. | Surface/cover Low author; general R7 singular normalizers, beyond A6 PIN. |
++| **Row 8c admission:** full marked Keller/cable data force a pole-one coordinate, the known chart, or an actual injective source line. | The reviewed stub control already has original A2, a retained leaf, volume order two and dependent `(2,3)` outputs; its coordinate valuations are `{0,5} union -3N`. Test the full finite target map and marked corner correction against that obstruction. A positive lemma must name where J nonzero and complete cable data force new coordinate information. A negative result must realize those extra hypotheses, not repeat the weak geometric control. | Sustained admission author, Max after a concrete Low failure; row 8c and the R6 depth gate. |
++| **R6 remaining `(4,10), I=1` ends:** finish the finite level set rather than extend a dead j5 census. | C410 leaves e=5,6 at every j>=5; e<=4 is reviewed at every literal level. The j7 source-star calculation is now AUTHOR-PROOF. Its decisive e6 check is `h0=7d-3hC`, N=1, hence `q=gcd(ell,7)`; the companion equation leaves only `q=1,r=0`. After its review, treat the remaining odd j as one scoped task. The first structural change is **j=13**, `a=7`, `B=13-j=0`: derive the actual missing filling and H1 before applying any positive-cone formula. A surviving fully marked filling is the appropriate falsifier. | Independent cap Low author; R6(b). No claim here closes j9..19 or other degree types. |
++| **R6(a′), I=2, id-12 c=0:** use the complete nonabelian group and empty-cusp fibre. | The exact sample has `pi1=B3`, so LC's abelian consumer is unavailable. Reconstruct its marked generators and degree-nine action, then test the source fibre/missing-orbit restrictions against **every** relevant B3 action. A quotient or an unmarked group is inadequate. For U12, separately prove the parameter-stratum isotopy with its complete nine-curve exception set; sample agreement is still ECS. | Independent topology/cover Low author; then other residue curves, ids 7/8. |
++| **R6 I>=2 and depth>=2:** supply SP1/SP3 or a whole-trace inequality. | The two-prime I2 scalar control survives the I1 squeeze. On the first g=2 end retain one actual glued trace, all neighbouring pieces, orientations and Chern pairing. Decide whether its true source constraints force the proposed inequality or exhibit a complete gluing control. Per-side Euler terms cannot be reintroduced by summation. | Boundary Low author; R6 depth and higher-I cells. |
++| **R6(c), Q3/Q4:** exclude a marked algebraic orbit. | Produce one certified braid presentation at an exact algebraic embedding and use the reviewed marked Galois transfer. A genuinely different projection or presentation supplies the oracle. Floating roots, a timeout or a finite quotient without its peripheral labels is no decision. | Exact-CAS Low author; protected-rigid `(4,14)` and the eight quadratic values. |
++| **R4 mu11, r=3:** exclude the complete cusp/partner source. | The local eleven-sheet action is a control. Use a complete five-puncture vertical presentation for an actual immersed `(deg x,deg y)=(4,3)` partner, including every self-node and mutual-contact relation, plus the full source Euler budget. A surviving action retires only that complete presentation/budget implication. For mu>=12 first derive its changed carrier. | R4 monodromy Low author; f=2 residual. |
++| **R7 mixed III* exception `27e0^2=-2`:** establish centrality of the nodal-component meridian from exact relators. | The profile matches `Z x B3` computationally but centrality is not proved there. Derive the cusp-on-component local relations in the full marked complement and reduce the commutators symbolically. At `-1` a triple point makes the previous centrality claim false; test its three-branch local action separately. | III* topology Low author; two-component residual, with all-mu consumer if successful. |
++| **R7 third components, equal kappa, E=0 and r0>=3:** force a common-frame relation using complete support. | Start with an excluded III* pair plus one smooth active component. Compute all third-component connector relations and charge every source defect. Deleting it gives only a quotient. The tube-longitude and fixed-core controls prevent local acquisition or setwise preservation from being assumed. First decide that full three-component carrier, then seek an invariant that survives adding components. | Global-transport Low author; R7 and row-8c reducible attachments. |
++| **NQ h19 and row-8c attachments:** use a global polynomial condition absent from the formal control. | At h19 the line image is `(u^2,u^3+eta*u)`, eta nonzero, so injectivity does not apply. Keep the E1 and retained-M data in a polynomial mate/descent argument. For the j2 `(1,2,3)` cable, the Q-side degree-54 transport already exists: require the complementary P pieces, Kc/Kp and their simultaneous marked gluing. Nodal o=3 and j>=3 need their own source entrance. | NQ/global chart author and separate complete-cover author; no more support-only jet scans. |
++
++The LAT extension is the preferred generalizing experiment because the
++reviewed A6 result demonstrates its source sensitivity. Its failure to
++produce enough singular germs in a residual carrier is useful allocation
++information; do not manufacture such germs from a local passport. The
++other promising general mechanism is the fibre-shift character of a
++central torus-knot fibre: keep its actual peripheral order while varying
++the degree profile, before investing in another large census.
++
++## Other lanes, controls, and stopping rules
++
++The unchanged lane assessments reuse the source dossier of the
++[earlier frozen strategy](../strategy.md); the current packet replaces its
++superseded numerical and covering checkpoints above.
++
++R5(ii) and the reviewed smooth one-prime residue-one R1–R3 contracts stay
++closed at their full hypotheses. Reopening them needs a concrete defect
++or a named removed hypothesis. The F-surface route remains a counterexample
++hedge: its next useful object is a polynomial regular submersion outside
++all reviewed separated/bounded/additive/mixed classes, with both retained
++line degrees at least two, followed by a regular mate. No universal
++reduction puts arbitrary Keller data on that surface.
++
++Literal-integrality A1 still needs a monic identity in the original
++polynomial source, or a lawful descent that keeps it. Finite moments,
++local/formal inverse coefficients and a field root do not supply this.
++The corrected odd-s coefficient theorem gives genuine divisibility, but
++its reviewed repeated-root control blocks full later divisibility from
++the same radical information. A further coefficient attack needs an
++all-degree consumer or chart-free source input. Kaliman/genus-drop,
++triad/two-map and asymmetric C retain their exact conditional consumers;
++no new producer in this batch makes them nearer than the covering route.
++DC2/HC4 remain parked at their reduction back to JC2. Formal work should
++encode a newly reviewed adapter that removes an actual assembly step.
++
++Retire only the implications tested: weak source geometry to short stub;
++local cusp braid data to R4 r3 intransitivity; N/E3 support plus finitely
++many f-jets to h19 impossibility; local tubes to global fixed-core
++preservation; an abstract peripheral cover to the actual marked companion;
++and arbitrary-coordinate degree-list transfer without normalization.
++Keep their valid strengthened successors. In particular the G40 scope
++repair survives the case-75 failure, and the G1′ candidate is independent
++of the numerical H5-std claim.
++
++Every proposed route to the four inverse identities must still produce
++degree one, whole-source integrality followed by finite-etale triviality,
++or a complete injective source line. The dimension-two step here is a
++surface intersection lattice, a plane-curve complement with actual S3
++source boundary, or the plane injective-line theorem. The documented C3
++control has none of those complete contracts; smooth finite normalization,
++volume preservation and local monodromy alone remain insufficient.
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-g1-j7/sources.json b/research/autonomous-20260923/big-picture-after-bl2-max/after-g1-j7/sources.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-g1-j7/sources.json
+@@ -0,0 +1,467 @@
++{
++  "kind": "strategy and bounded author tasks; proposals are not evidence; no independent review",
++  "base_commit": "3b450b37f4eb5cf7e227326eb9d2e531506301ee",
++  "frozen_at_utc": "2026-09-23T17:33:35.621605+00:00",
++  "strategy_sha256": "1c7be8ea6d9f0fcd25522191b5d5d3a7d9926b3f23ce9eca4ba5903eaf7f1e8d",
++  "bounded_tasks_sha256": "0d3ff0387a9b30c3464f9ce8e36b0e2c2bc12062acd7271c07dd623463961be7",
++  "strategy_patch_sha256": "d9047ce495cf6d1eac58305d6817932e98c29332c3b120ab54f7adc977664354",
++  "source_inputs_patch_sha256": "e52ccf4e072206b3b5f7a70a76fad9575eb6c9f354e8c64e4739a7d45a6339ae",
++  "source_files": [
++    {
++      "path": "docs/control-normalization.md",
++      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
++      "in_base": true
++    },
++    {
++      "path": "docs/target.md",
++      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/freeze.json",
++      "sha256": "bba59e3687fafd64a550cb52ef8e9ea8082bdd84cd6a28cf8b30cba2dccf8d25",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md",
++      "sha256": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md",
++      "sha256": "bf0608eadc446fddb8c7e8349cad8bc2f63b123151e1821db5cdd2db96389df7",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources.json",
++      "sha256": "9e22f303c04627ed6df5a248f93e84b7e7f20b0ee42b948a0c57a30cf202421a",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1406.0886v3.pdf",
++      "sha256": "503bfa2366c4459849360b826239dcda2c1275a33449f62a18b979f7d0cd9335",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf",
++      "sha256": "c3828c7911619aff1c3ffa86bdb00f3822ab30c4f4af23f6abdb2baff6a4afab",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/strategy.md",
++      "sha256": "b1a76d6a2b1b9980a7abde6553e8d382503770253bb697751516d62807b19af1",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/sources.json",
++      "sha256": "cbc17333a974f8c4555d30c5ee036bd720edb94bfb645f7d151f1100317f034a",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/strategy.md",
++      "sha256": "0ecb36df7a0cd4e85815579d4c689262c3ab5e8c1e1070cc07e29d295b98e19f",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/common-chart-first-d22-low/freeze.json",
++      "sha256": "c06baf156aa4c571833eb161217cc1bddfefaeedcd1a99cf46eda31b3434d225",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/common-chart-first-d22-low/proof.md",
++      "sha256": "fcec9565af4e4de24c08b0fe952ae3ea9d8ce3d9b74bdd924349c6d57df40c37",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md",
++      "sha256": "90a14469a808525b1ef2d313c003095df25498c43f92c52a1d409c3f7cb8f19a",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md",
++      "sha256": "db25a62559c785bb03986fb1d1e949a084cc66a14b31798df55f4f7fef9e9a5d",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md",
++      "sha256": "3bae0b34d2ae9cf1b909147b0063f8e38f21164546d38a53813fb3bc11ea2acf",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md",
++      "sha256": "8774fc0c9600aa8dde90865846b3afc03a9494938d3ed3a3c0dcb2219b67776e",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-corrected-scoped-results-low/freeze.json",
++      "sha256": "f694350d8be5bf6cd3867350d769b0549661592d8969e5a19f84bc5595a9f0a9",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-corrected-scoped-results-low/proof.md",
++      "sha256": "903ee6cb33b2b566fa94352e997796984f8c07097c19b5650e576168d55d555f",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md",
++      "sha256": "6664e8e7cbc25465824964b3de342171da351c2d883cd9f740ec513de6086c34",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/review-luna/review.md",
++      "sha256": "715826bdd554ec9d5fac3016c8a87bc340238f39187447a4bc06114931d2a228",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
++      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf",
++      "sha256": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf",
++      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-u-degree-transport-low/proof.md",
++      "sha256": "37c60dd88838afdeaa3a282c595ad5d15fceea4f96b4748adcd52517360db5b6",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md",
++      "sha256": "f8dd96106fe51f23ec2192a53bfa45f9bbb98db60ff0053c228f1e605b6ff8e3",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/n3-certified-topology-low/proof.md",
++      "sha256": "82f59fff88ac07bc125de7e5db94b2e08fdfb4a088ca9437deef3ba348aa64db",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/n3-certified-topology-low/review-luna/review.md",
++      "sha256": "82d4e64e4ffd48d6ff86c2f8fc0ac65a49205053db09e5668cecac02c5c016fa",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/proof.md",
++      "sha256": "a1f616d2ca6ab8824af9fc0307fda2cdcbaff0876f39af77e0ffa7469d7218ba",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md",
++      "sha256": "e5051adc47b4128eb8b25d81e3419afceb240000aef4e796eea821f1159a0366",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md",
++      "sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md",
++      "sha256": "f95a907e081ba115467bb03535c0a7826073a7de1ce158659dbfff9eea14440a",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-generic-410-cap-low/composition/proof.md",
++      "sha256": "268db971a196132245ad8d16b9f1bf56f34c50d5810f1accb436eb3bd4fb3ad5",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-generic-410-cap-low/composition/review-luna/review.md",
++      "sha256": "e98794d3f3bc9a6c4590bcde7ce76b6c8442dddc5cf345687a64d7cf9102c894",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-generic-410-cap-low/proof.md",
++      "sha256": "78bdb3ec6f657b2d8d6dc37a52b91b4c5790a4bc91a1ddde2ffe010ddf454931",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-generic-410-cap-low/review-luna/review.md",
++      "sha256": "d6232736e005a6b80197ec48b1b6789ba861042e8f6171215faa905e3b01aa3a",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j13-zero-b-low/freeze.json",
++      "sha256": "5c3e49579f520831fe7d757de00663aee947567485d79ce8b44e0239dcf38c7d",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j13-zero-b-low/inputs.json",
++      "sha256": "e83642b591369747ecac0c0285aaff148509efc59d00e06e32d0c4176bebcf07",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j13-zero-b-low/proof.md",
++      "sha256": "7a6c749b1e472e644756ec671a952265eafee01756f88014c395a3fcefa914a9",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j13-zero-b-low/review-luna/review.md",
++      "sha256": "788c4c285c5eccd38f246bfd9ac5282950899ceb9282a29e9c112c8c2ab7edff",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/composition/proof.md",
++      "sha256": "fa38042df9e2501e8a3bb60f3ec060baca7eb3ce03e6affc31a8e4fea2d51928",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/composition/review-luna/review.md",
++      "sha256": "18a191c3de2c9d6f7bf3ca1b0797fe0917eaad3586b0c23f36d446c1c71402d7",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/proof.md",
++      "sha256": "2c56cc1e0931f2f8388947ab6460d52ade295b10ae9b4ef95fe4f07e2c2c6f9b",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j5-cap-companion-low/review-luna/review.md",
++      "sha256": "3fd2bbef1a43d558db3c1e335bbaf006dcf80531f237d5e1dbb37e10bfa7d3b8",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j7-cap-low/freeze.json",
++      "sha256": "fd4a82d0689e2ee677858dc86f990d01c5721eabc921f37b2c7ca67f8cb4a093",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j7-cap-low/proof.md",
++      "sha256": "1603b0aefbd02b5c351bad9b00ac525c8f2399c35e4b07272ba036c761bdfc61",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-j7-cap-low/review-luna/review.md",
++      "sha256": "baa593a1e7aecc7482cc875326c94f991cbdb0b696bad8876bd577a2cebbfb16",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-a6-all-n-link-low/proof.md",
++      "sha256": "4c01aacc7f4d332dcf8220f29be66f2091a2ba6ae07a51a0b7d95de21cd96673",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-a6-all-n-link-low/review-luna/review.md",
++      "sha256": "64d73e444bd968092cfdd7dab2164f5071dfabd7cf73d6bd5a68ca68bdbb3cc1",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-connector-producer-low/proof.md",
++      "sha256": "18d0900d7d81871e50e6c3b040cd490218a7fbac0b689022578edc5208650361",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md",
++      "sha256": "45aea42b7b26e07ffac432573fe1626eb67a66226099bf3ca252ad362fefb479",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md",
++      "sha256": "4ba472c104dc33e811391921de2f7f16e951247c8fe3ea706388cd35d085dd40",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md",
++      "sha256": "0d3e3188421204b3a82ce628334ca55a6dbbb4430dc376af958b2f7f4e5c29ae",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md",
++      "sha256": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md",
++      "sha256": "f332f8511d762192267bf2cc6dfd53fa216863b58dfdef69d97ccdcfa3578e1b",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md",
++      "sha256": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md",
++      "sha256": "fca347ff5847200fbf7d5d95f4671822cc0d89a35e5683c050ff2a8678d1874a",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-stub-producer-low/proof.md",
++      "sha256": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md",
++      "sha256": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
++      "in_base": true
++    },
++    {
++      "path": "research/connector-20260923/r6-c25-a17-e5/extension.md",
++      "sha256": "a9d31b2a73ab74b55376af42c43957dd7d9bd83c54ed4318ec337214f995306c",
++      "in_base": true
++    },
++    {
++      "path": "research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md",
++      "sha256": "0ba1334c479935494d2b133d71c8ef71ec53c6766bcb0b0b5f1dd6568cae37a0",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md",
++      "sha256": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md",
++      "sha256": "730745bc339eba4c51f7a879a63a6d53ac132f13c5098f95ef3cc81456029e96",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r6a-u12-independent-check/proof.md",
++      "sha256": "efc12a81037e6ad945e34c37049253f86b0f96ecd47992c1cfa52227ee9d0af5",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/proof.md",
++      "sha256": "aa943e779f5370ca82b6b55e138414f345234c504468b0f9c6c0e6d6a6774cc1",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r7-iii-star-mixed-line-b23/review-opus/review.md",
++      "sha256": "c9a11b2954558becc634defa607732e6935b57612bcfcd52b01dd3414bfb890c",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r7v-a6-d10-dual-tree/proof.md",
++      "sha256": "e237a2011a6a6cbe73b3276a6ab989c7a44626b013567818f30972e807d5487e",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r7v-a6-d10-dual-tree/review-opus/review.md",
++      "sha256": "943350ea57a2947e9dd1e3b653509f07d63b847f0645cdea7a7721d7a410f910",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r8c-b1-keyroot-hN8/proof.md",
++      "sha256": "82f4e50b8dbffce8c26659d8e730416a8a2d7c277de4d02df7404a0a25ad3de0",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r8c-b1-keyroot-hN8/review-opus/review.md",
++      "sha256": "aa526527c8c0a4fb6ce973826fa84088a63dc9e1f6ae52c241ae5b43450da84a",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/proof.md",
++      "sha256": "d39bd4513de727ab01847f72b879c275458286a87e32ecf749e98ac40aa3e08d",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-r8c-b2-g16-minimal-by-heitmann/review-opus/review.md",
++      "sha256": "8e178101209f041187df48e978704e04611bab430f498417ac45736c627e27e8",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl3-review-c410-cusp-ceiling/review.md",
++      "sha256": "a9926b64e06f42e6656474dc601238104c622525b294f84f3db1291a5a467a25",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-r6a-c0-trefoil-deck/proof.md",
++      "sha256": "c2d54766c855852eaeff91db255a97c07238a6ceeb0c9e968b87988e012fe5f9",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-r6a-c0-trefoil-deck/review-opus/review.md",
++      "sha256": "e8120d94be98bde700435931535678fe1ce639076d6150ed7dc82a5f585b63dc",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-r6b-generic-410-companion/proof.md",
++      "sha256": "b0e5c77d0b8ef0e6b7aebcfaa8ecb4051594d4f174ef76f010a2cd5a9773025c",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-r6b-generic-410-companion/review-opus/review.md",
++      "sha256": "ae38667053566ce04b32eb7005bd1c451c5d270c9192f7f39d96b97a4141f7e3",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-r7-iii-star-delta-zvk/proof.md",
++      "sha256": "afc7c72bc6c9230daa2532351d5b4bdae25700f464b7f2f9664a147a60bc0f03",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/proof.md",
++      "sha256": "8e8492522a4f6737b3bcc62664181e93f50a4fc54d73024b3cc37c3f09d081bb",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-r7-iii-star-e0-special-deck/review-opus/review.md",
++      "sha256": "339244f394682d490494dbd2bb2ac4f02b05d166e87f53931bf107b9b728e8b2",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-r8c-b1-degree-two-line/proof.md",
++      "sha256": "f8ff4f2ed42f189da44afc1e0623d974bd003381ce74de3f13e4eb4f2bd55799",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-review-u12-constancy/review-opus/review.md",
++      "sha256": "7345a7b80baa44cff3bbf6525410ed5a7c6e40deef373685c3042997e262cb40",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm1-review-u12-constancy/review.md",
++      "sha256": "8668199782c218921c84b54a98a68a1d2798c928584701e0a57583a03eca0cd2",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/w4r1-mixed-type-union-product/proof.md",
++      "sha256": "090baf31e3b14c5a37b151341ff699d6a880497bce216fe0e1911505b20a9f29",
++      "in_base": true
++    },
++    {
++      "path": "research/final-assembly-20260921/18-coverage-refresh-20260923-loop3.md",
++      "sha256": "95e93e39d0ec05ea727dbfb417f326bd6ba05b918aa824bbe79558d93ff39ac9",
++      "in_base": true
++    },
++    {
++      "path": "research/final-assembly-20260921/19-coverage-refresh-20260923-loopB1.md",
++      "sha256": "96165e44caf16c8f67c0ff7d25ae86a6514696c9e659082267effafc4cbbb4f4",
++      "in_base": true
++    },
++    {
++      "path": "research/final-assembly-20260921/adjudication-20260923/review-r-nm/review.md",
++      "sha256": "28568a370961ab5197770422d85e78c0fd722e875eb1995b58bd53c2a8eb2856",
++      "in_base": true
++    }
++  ],
++  "primary_pdf_urls": {
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "https://arxiv.org/pdf/2204.14178v1",
++    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1406.0886v3.pdf": "https://arxiv.org/pdf/1406.0886v3",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "https://arxiv.org/pdf/1401.1784v3",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "https://arxiv.org/pdf/1708.07936v1",
++    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf": "https://arxiv.org/pdf/1605.09430v2"
++  },
++  "pending_at_freeze": [],
++  "reviewed_since_previous_strategy": [
++    "j7 full sector",
++    "D18 exact chart",
++    "M* mixed line",
++    "id-12 U12 and nonmembers",
++    "j13 full sector",
++    "G28/G33 source routes",
++    "exact TD/T d>=22 first-cell composition"
++  ],
++  "not_consumed": [
++    "FA19 bl4 residue/[ALG] untracked twins absent from this checkout",
++    "G25 case-75 omitted source reduction"
++  ]
++}
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-g1-j7/strategy.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-g1-j7/strategy.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-g1-j7/strategy.md
+@@ -0,0 +1,239 @@
++# Strategy after the D18, j7 and bm1 closures
++
++23 September 2026. Dedicated Astra Max assessment of the unrestricted
++[four-inverse-identity target](../../../../docs/target.md). **Strategy and
++proposals, not a theorem or independent review.** Exact source bytes and
++base are pinned in `sources.json`. This supersedes the allocation and
++pending-result descriptions in [after-bl3](../after-bl3/strategy.md), while
++preserving that frozen packet. [FA19](../../../final-assembly-20260921/19-coverage-refresh-20260923-loopB1.md)
++is a coverage index; current exact proofs and scoped reviews govern.
++
++**The covering route still has the better near-term prospect toward
++unrestricted JC2.** It now has three reusable sources of information:
++actual companion-fibre slopes in the source S3; the original surface's
++unimodular boundary lattice; and local branch-orbit separation combined
++with complete global complement relations. They have excluded entire
++sectors at all indices. The next large attack should transport one of
++these constraints through a residual complete support, with every missing
++and retained component present.
++
++Keep row8c admission as a sustained parallel attack. The successful D18
++bridge proves that exact chart geometry can reach a contradiction, but
++admission alone would still leave NQ h19, the G44 chain, and other
++attachments. The new global nodal-preimage curve is a useful narrower
++experiment, not yet a reason to rank chart admission above covering.
++Neither route presently supplies unrestricted coverage. A finite list of
++new exclusions is useful only with a producer that eventually exhausts
++the remaining source configurations.
++
++## Results to subtract before assigning work
++
++- **R6 `(4,10), I=1`: j=1,3,5,7,13 are closed.** The
++  [j7 Luna review](../../r6-j7-cap-low/review-luna/review.md) checks the
++  entire literal j7/a2=13 sector, including its regular `A=1` missing
++  filling and every companion sheet. The [j1 composition](../../r6-generic-410-cap-low/composition/review-luna/review.md)
++  and independent [bm1 source-star proof](../../../coord-20260922/bm1-r6b-generic-410-companion/review-opus/review.md)
++  overlap. Do not duplicate them. At [j5](../../r6-j5-cap-companion-low/composition/review-luna/review.md),
++  the proposed e8 survivor needs a finite `(2,15)` cusp, while C410 gives
++  `N<=11`; it never enters the actual source sector. The old abstract
++  e8-cover task is retired for this consumer. The new
++  [j13 Luna pass](../../r6-j13-zero-b-low/review-luna/review.md) also closes
++  its whole sector: the zero-B fibre filling has
++  `H1=Z^(2b+t) + (Z/2)^v`; the actual S3 forces `b=v=0`, and literal
++  slope 13 plus all retained sheets gives the companion contradiction.
++  No positive-cone formula was continued through zero.
++- **The exact admitted D18 chart is closed.** The
++  [G1′ Luna pass](../after-bl3/d18-g1-author/review-luna/review.md), following
++  [G3](../../d18-g3-weighted-jacobian-low/review-luna-repair/review.md),
++  excludes u-degrees `(18,27)` and ordinary degrees `(72,108)` under the
++  exact original-plane TD/T hypotheses. Original-frame corners,
++  Corollary 7.4 positivity, both sloping power edges, and GGHV22
++  Proposition 4.1 to Corollary 5.7 are checked. This uses no case-75
++  elimination. It does not exclude all degree-`(72,108)` Keller pairs or
++  admit arbitrary row8c sources.
++- **The whole mixed III* line `b=-2/3` is closed at its two-component
++  ramified-support contract.** [M*](../../../coord-20260922/bm1-r7-iii-star-e0-special-deck/review-opus/review.md)
++  closes `27e0^2=-1,-2`; M and L cover the rest. Its important reusable
++  input is OB: each local normalization orbit is moved by at most one
++  local target branch. Distinct-branch meridians and their local
++  conjugates therefore have disjoint supports. Together with the full
++  marked relations this forces a ramified meridian to be trivial. No
++  degree census or abelian-group assumption is used. Off-line strata and
++  additional active components remain separate.
++- **R6(a′) id-12 U12 is closed; c=0 and s=0 are nonmembers.**
++  [U12](../../../coord-20260922/bm1-review-u12-constancy/review-opus/review.md)
++  has reviewed `pi1=Z` off the complete nine-curve exception set.
++  [Nonbirationality](../../../coord-20260922/bm1-r6a-c0-trefoil-deck/review-opus/review.md)
++  removes c=0/s=0 from the birational `(4,6)` carrier; their image is an
++  affine cuspidal cubic. Do not spend another B3-action census on these
++  purported cell members.
++- **Other unchanged closures retain full reviewed scope:**
++  [A6 PIN at every degree](../../r7-a6-all-n-link-low/review-luna/review.md),
++  [N3 U5/U7](../../n3-certified-topology-low/review-luna/review.md),
++  [R4 mu11 vertical degree r<=2](../../r4-vertical-orbit-bound-low/review-luna/review.md),
++  and [NQ h<19](../../row8c-line-injectivity-floor-low/review-luna/review.md).
++  K7/K8/K9 keep their independent key-root content; they do not exclude
++  all h through 30. R5(ii), both `(4,6), I=1` infinity alternatives, and
++  the reviewed smooth one-prime residue-one contracts stay closed.
++
++## A chart filter that bypasses case 75
++
++The latest [source-scope review](../../gghv-per-pair-scope-repair-low/review-luna/review.md)
++passes nonminimal rectangle normalization, G16 for every ratio `(2,s)`,
++and standard-pair table applicability. Its corrected case-specific
++checks pass G28 by **GGHV22 §3 and Moh Theorem 7.3**, and G33 by
++**Proposition 4.2 to Theorem 5.1**. Thus G28/G33 are no longer open
++producers at that reviewed scope. G28's §6 polygon bridge is unnecessary
++for this route. `33=3*11`; no prime-gcd argument is used. G40 has the
++Remark 3.20/admissible-chain repair, but the raw filter below retains it.
++The [author scope correction](../../gghv-corrected-scoped-results-low/proof.md)
++preserves these distinctions.
++
++The [u-degree review](../../gghv-u-degree-transport-low/review-luna/review.md)
++passes `g=ap+bq` for the same actual inverse source automorphism. Either
++both weights are positive and `g>=G0=a+b`, or one weight vanishes and
++`g=a` or `g=b`. On TD/T, `d=2g` and `G0<=G<=4g+1`. The raw ratio-2:3
++corners through sum 45 are
++
++`(5,20), (7,21), (8,24), (9,24), (8,28), (9,27), (8,32),
++(7,35), (12,30), (11,33), (9,36), (12,33)`.
++
++I re-read the pinned GGHV17v1 §§5–6, printed pp.25,27–28, for the strategy
++checkpoint. The family table and all three complete-chain tables give
++this list, allowing output exchange. F1 contributes no missing 2:3 row:
++its ratios are `(2j+3,3j+4)`, j>=0, with neither entry 2. Since
++`3G0<=135`, the maximum-degree-150 census covers the cutoff. Its
++completeness remains an imported published enumeration, not a new
++independent implementation of Algorithm 8.
++
++| g, with d=2g | Raw corner compatible with both degree constraints | Consumer |
++|---|---|---|
++| 4,5,6 | None | G25 has coordinate 5, but `25>4*5+1`; no case-75 discard |
++| 7 | `(7,21)`, affine inverse, G28 | Reviewed §3 intersection-number route |
++| 8 | `(8,24)`, affine inverse, G32 | GGHV17 Proposition 6.1, standard-pair scope |
++| 9 | `(9,24)` G33 or `(9,27)` G36, affine inverses | Reviewed case 99 and the exact D18 chart exclusion |
++| 10 | None | Already reviewed d20 filter, even with G40 retained |
++| 11 | `(11,33)`, affine inverse, G44 | Already reviewed d22 numerical filter only |
++
++The [separate composition now has a fresh Luna pass](../../common-chart-first-d22-low/review-luna/review.md),
++integrated at `3b450b37`: **d>=22, with first numerical cell d22/G44**,
++ordinary degrees `(88,132)` and u-degrees `(22,33)`, on the exact TD/T
++chart. That review checks the same original pair through normalization,
++every raw table row and each lower-cell consumer. H5-std, the broad
++G36-or-G>=42 assertion, G40 elimination and global minimality are not
++dependencies. This replaces FA19's older chart floor. Arbitrary chart
++admission and realization or exclusion of the G44 cell remain open.
++
++For G44, first reconstruct the original regular edge from the unique
++chain `(11,33)->(19/4,8)`. Check Theorem 2.20(13) before using the table
++as an original polygon. The proposed lower-end calculation gives
++direction `(4,-1)`, endpoint `(3,1)`, and P-face
++`U^6 V^2 (UV^4-alpha)^16`. This is a **checkpoint to prove**, not an
++imported result. Then test whether the actual E1 coefficient constraints
++and polynomial auxiliary F force an upper edge as at D18. Reusing only
++the lower-edge auxiliary identity is insufficient; the missing upper
++corner and a polynomial consumer must be supplied explicitly.
++
++An **unreviewed auxiliary check survives** at this proposed lower face.
++For `T=UV^4`, the candidate `F=UV r(T)`,
++`r=(T-alpha)(-11T/(52alpha^2)+1/(4alpha))`, satisfies the proposed
++equation `(44T+4alpha)r-22T(T-alpha)r'=T-alpha`. Have the G44 author
++verify it against the exact source theorem. This is a local auxiliary
++control, not a Keller realization or a G44 exclusion; it is distinct
++from the reviewed d22 numerical filter.
++
++### The remaining G25 source problem
++
++G25/H5-std remains OPEN for arbitrary standard degree-`(50,75)` pairs.
++Give it one bounded source-reconstruction attempt after the small-d
++composition, below a complete-support covering attack. A new citation
++repeating the exclusion cannot replace the omitted reduction.
++
++GGHV17 §5 F2/F3 give `(5,20)`, `(1,0)` and next corners `(7/5,2)` or
++`(8/5,3)`, with output order exchanged. The first useful source lemma
++identifies **the same chosen root** in Theorem 2.20(8) and the invariant
++`gamma=m_lambda/m` preceding GGV Proposition 6.4, then lawfully produces
++the polynomial `(10,15)` pair with bracket `x^2` and all later support
++restrictions. That is the missing producer in
++[GGHV14v3 §5](https://arxiv.org/pdf/1406.0886v3), printed pp.20–22.
++
++The cheapest falsifier tracks exponent lattices, Jacobian factors and
++minimum exponents through every printed map. The displayed substitutions
++`x->xy^3,y->y^-2` and `x->xy^2,y->y^-3` have determinants -2 and -3;
++they are injective Laurent substitutions, not automorphisms. A forward
++contradiction might survive, but inverse/descent steps need proof. If a
++Laurent control survives the acquired restrictions, freeze the exact
++failed implication and retain the reduced-system suffix. It neither
++refutes JC2 nor closes the original G25 row.
++
++## Decisive checkpoints for the remaining covering and admission blockers
++
++These are proposed author assignments, not evidence. Reuse unchanged
++scoped reviews; submit each new decisive implication to a fresh Luna.
++
++| Blocker | First useful implication and falsifier on the actual carrier | Proposed owner and consumer |
++|---|---|---|
++| **R6 `(4,10), I=1`, remaining j** | Finish j9/11/15/17 after the reviewed j13 closure. C410 gives e<=6; e<=4 is reviewed at every literal level. First test **j9,e6**: `a=11,B=4,N=3,A=2`; derive all outer-orbit and retained-leaf possibilities using the literal splice relation `h0=9d-4hC`, `d=6m0+ell0`, and full source totals. A fully marked surviving companion is the falsifier. For j15/17 derive the signed filling instead of treating negative B as a positive cone without checking slopes. A proposed genus refinement, to verify from literal characteristic `(6,10,10+j)`, gives finite delta `(27-j)/2` and e at most that number: e5/6 at j9/11/15, e5 at j17, none above e4 at j19. | Existing independent cap Low author; whole residual `(4,10), I=1` sector, not general R6. |
++| **R6(a′) genuine id-12 residues** | The reviewed U12 correction leaves `c in {8/81,-2,4/3,-32,-3/4,-12}`. Each is **one C* scaling orbit**, so one certified marked complement calculation per c suffices; no new LC constancy theorem is needed. For a nonabelian group, prove one-unibranch-point generation and every multibranch defect sign before using Lemma T, or test the complete mu9 source action. Abelianization alone fails. Then handle ids7/8 and the other genuine strata separately. | Exact topology Low author; R6(a′) I2. FA19's four-Z/two-nonabelian reports are unconsumed ECS because their bl4 files are absent locally. |
++| **R6 depth>=2, I>=2 and other degree types** | On the first g2 end, retain one whole glued trace, orientations, neighbouring pieces and Chern pairing; prove SP1/SP3 or the complete trace inequality. The reviewed two-prime I2 scalar control survives the I1 squeeze. An actual complete gluing realizing those scalars is the decisive negative test; summing unproved per-side Euler signs is not a repair. | Boundary Low author; depth gate and `(4,14)`, `(6,9)`, higher-I sectors. |
++| **R6(c), Q3/Q4 and eight quadratic values** | Obtain a certified braid presentation at one exact algebraic embedding, retain peripheral labels, and apply the reviewed marked Galois transfer. Use a genuinely different presentation/projection for verification. A float root, timeout or unmarked finite quotient does not decide the carrier. | Exact-CAS Low author; protected-rigid R6. |
++| **R4 f2, mu11, r>=3** | The [r3 local control](../../r4-r3-local-orbit-low/review-luna/review.md) already connects eleven sheets. First test an actual immersed `(deg x,deg y)=(4,3)` partner using its full five-puncture vertical presentation, every self-node and mutual-contact relation, OB where applicable, and the full source Euler budget. A surviving marked action retires only that complete set of constraints. At mu>=12 derive its different cusp carrier before counting. | Independent R4 monodromy Low author; no further local-orbit-bound extension. |
++| **R7 nodal Delta off b=-2/3** | On each of the three genuine components, compute the restricted discriminant with a complete exceptional-point list, fixed degree and squarefree-root count; then prove LC and apply the exact marked consumer. [bm1 samples](../../../coord-20260922/bm1-r7-iii-star-delta-zvk/proof.md) are ECS, not constancy. Its two projections use the same sirocco engine. At the order-four point `(-4/3,0)`, first obtain an independently verified marked presentation, then apply OB to both self-node pairs and their global transport. These curves are disjoint fibres of `H=y^2-x(x+1)^2`; there are no mutual-contact relations. The richer subgroup profile is no exclusion. Include the remaining artefact strata and isolated `(-5,5),(-16/3,4)` separately. | Topology Low author; all-degree two-active III* consumer. |
++| **R7 extra active components, equal kappa, E0, r0>=3** | First use an excluded III* pair **plus one actual active component**, with every connector relation and defect. Test whether OB still forces a ramified meridian trivial in the whole group. Deleting the third component gives only a quotient. In parallel test LAT for two missing curves: the desired injection of finite local discriminant groups into `(Q/Z)^2` must pair against both strict curves. Three forced even factors would obstruct it; producing those germs is the hard step. | Global covering/surface Low author; `(B_k), k>=3`, singular partners and general R7. Tube-longitude and fixed-core controls remain active. |
++| **R7 sole-active outside PIN** | At r3, mu7, first pin the actual image group and peripheral representation; only then compute local link homology and apply LAT. A passport or nonzero mod-2 cohomology does not supply a finite discriminant factor. r>=4 needs its own entrance. | Cover/link Low author; unbounded sole-active classes. No more A6 PIN degree scans. |
++| **Arbitrary row8c admission** | Full marked Keller/cable data must force a pole-one coordinate, TD/NQ, or an injective complete source line. The [stub control](../../row8c-stub-producer-low/review-luna/review.md) already has original A2, a retained volume-order-two leaf and dependent `(2,3)` outputs. A positive producer must identify exactly where the nonzero joint Jacobian and full finite target map defeat its coordinate valuation obstruction. A stronger negative control must realize those additional hypotheses. | Sustained admission author, Max escalation after a concrete Low failure; row8c and the depth gate. |
++| **NQ h19 and the degree-two line band** | [Props U/N/S](../../../coord-20260922/bm1-r8c-b1-degree-two-line/proof.md) are AUTHOR-PROOF/ECS only. They propose a global `H in C[f,u]` from `g(P,Q)=fH`, with `H(0,u)=-kappa(u^2+eta)`. First count all places at infinity of `V(H)` using actual E1/M and N/E3 data, starting with h19 triple `(0,4,0)`. Its normalization being unramified over A1 is insufficient: `C* -> A1` is a control. Prove completeness or a place-count contradiction, allowing all support-permitted higher u-terms. The [formal H19 control](../../row8c-h19-first-survivor-low/review-luna/review.md) already realizes all finite jets and local node branches. | NQ/global polynomial Low author; h19 first, potentially the seven h<=28 values if the normal-form reduction is reviewed. |
++| **Row8c attachments beyond the chart** | For the j2 `(1,2,3)` cable, complement the reviewed Q-side degree54 transport by P-side pieces, Kc/Kp and simultaneous marked gluing. For `(1,1,4)`, nodal o3 and j>=3, establish the separate source entrance before reusing the consumer. A formal cover for one side is an active control. | Complete-cover Low author; residual attachments, alongside admission. |
++
++The preferred broad experiment now combines **OB with complete support
++relations**; LAT is the independent geometric hedge. Both use information
++that survived the latest successful reviews. The bounded R6 level closure
++and G44 chart attack can advance concurrently without being mistaken
++for unrestricted producers. Raising a numerical floor or adding unmarked
++group samples is lower priority.
++
++[Three bounded theorem tasks](bounded-tasks.md) specify an exact
++order-four carrier, a third active component through a node, and the
++stronger componentwise LAT checkpoint with several disjoint missing
++curves. They include the source information, controls and falsifiers.
++
++## Other lanes and the terminal dependency
++
++The [earlier strategy dossier](../strategy.md) still supplies the unchanged
++controls for A1, F, C, Kaliman/genus-drop and the triad routes. A1 needs a
++monic identity in the original polynomial source, or a lawful source
++descent with a well-founded measure and an inversion consumer. The odd-s
++divisibility theorem is useful, but its repeated-root control prevents
++promoting radical divisibility to the next full coefficient. Target-only
++degree descent is already retired on the nondividing carriers. First test
++any new producer on that repeated-root control before extending a
++coefficient computation.
++
++F remains a counterexample hedge: construct a regular polynomial
++submersion outside the excluded separated/additive/mixed classes, with
++both retained-line degrees at least two, then find a regular mate or an
++exact obstruction. C/triad/two-map mechanisms still need the original
++source compatibility that their formal and one-map controls omit. The
++Kaliman/genus-drop checkpoint is an actual same-pencil vanishing-cycle or
++integrality producer; a local drop without global transport does not
++reach its consumer. None has acquired a closer unconditional producer in
++this batch. DC2/HC4 stay parked at their reduction back to JC2. Formal
++work should encode a newly reviewed adapter that removes an actual
++assembly step.
++
++Retire only the failed implications: weak source geometry to a short
++stub; local cusp braid data to R4 r3 intransitivity; finite jets or local
++nodal branches to h19 impossibility; unmarked covers to actual companion
++fillings; tube data to global fixed-core preservation; and literal
++arbitrary-coordinate degree-list transfer without normalization. Their
++stronger successors remain live. G25 is an unproved source bridge, not a
++refuted theorem, and does not invalidate the independent D18 result.
++
++Every route must eventually produce degree one, whole-source integrality
++followed by finite-etale triviality, or a complete injective source line,
++and then assemble all four polynomial inverse identities. The relevant
++dimension-two ingredients are the actual S3 source boundary, the full
++surface intersection lattice, plane-curve complement relations, and the
++plane injective-line theorem. The [C3 control](../../../../docs/control-normalization.md)
++does not supply those contracts. Smooth normalization, local étaleness
++and volume preservation alone cannot replace them.
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/g44-followup/sources.json b/research/autonomous-20260923/big-picture-after-bl2-max/g44-followup/sources.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/g44-followup/sources.json
+@@ -0,0 +1,50 @@
++{
++  "kind": "technical strategy; column adapter and face test proposed, not independently reviewed",
++  "base_commit": "d6673f415d599404a02e7cc53dd2f18ef7ca069e",
++  "frozen_at_utc": "2026-09-23T17:45:42.911339+00:00",
++  "strategy_sha256": "9477c8dd6c7f9d6cd639e8801233a055a0597bb8a2a64e9a48c40e2c8300f81a",
++  "patch_sha256": "2e52d9f9182bde4a4eaf1d4ed38528203d8184a4c0d6dada909969df717c19c9",
++  "source_inputs_patch_sha256": "b879ccc033e948ac395e70d54bfd42ea85a3098ae0b00bcfea79e069c279dc43",
++  "sources": [
++    {
++      "path": "research/autonomous-20260923/row8c-g44-original-frame-low/proof.md",
++      "sha256": "023699db74877ef11a2464bc1bfa3de591567f0e5e586ee02982aee37fdfb3a5",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-g44-original-frame-low/review-luna/review.md",
++      "sha256": "0754758c0c2030124be629473413dd41c46279c4c014d37b2ac95c36d3895ed1",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-g44-original-frame-low/freeze.json",
++      "sha256": "1dd191486603fd00eeb98411371383937f43fca2acd59d441ad5934099aad6ea",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/proof.md",
++      "sha256": "0233b4666d06241cae4d8bb55ec81e361bb4afd2c87a1e573f58cc981a7958cb",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-g44-polynomial-consumer-low/freeze.json",
++      "sha256": "a030b57c1a24ecaf55c020c60d8eb03a7b278c1f9ceef580031b634bc1d1ed94",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
++      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf",
++      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf",
++      "sha256": "c3828c7911619aff1c3ffa86bdb00f3822ab30c4f4af23f6abdb2baff6a4afab",
++      "in_base": true
++    }
++  ]
++}
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/g44-followup/strategy.md b/research/autonomous-20260923/big-picture-after-bl2-max/g44-followup/strategy.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/g44-followup/strategy.md
+@@ -0,0 +1,92 @@
++# G44: the next polynomial consumer
++
++23 September 2026. Astra Max technical strategy. The
++[G44 edges now have a fresh Luna pass](../../row8c-g44-original-frame-low/review-luna/review.md).
++The [polynomial reduction](../../row8c-g44-polynomial-consumer-low/proof.md)
++is frozen AUTHOR-PROOF in fresh review. The next steps below remain
++conditional on that reduction. This is not an independent review or a
++new proof. The earlier frozen strategy is unchanged.
++
++**The polynomiality producer is now frozen; do not duplicate it.** It
++uses one edge-removing shear and a toric inversion, before reconstructing
++the entire original polygon. In swapped coordinates `(X,Y)=(V,U)`, set
++
++`phi(X)=X, phi(Y)=Y+beta X^-2`,
++`psi(X)=x^-1, psi(Y)=x^3 y`.
++
++Both are automorphisms of the relevant Laurent polynomial ring. The
++first preserves the bracket; the second has Jacobian `-x`. Its decisive
++assertion, currently under review, is
++
++`v_(1,-3)(phi(P))=v_(1,-3)(phi(Q))=0`.
++
++It implies that `P*=psi phi(P)` and `Q*=psi phi(Q)` are **polynomials**
++with bracket a nonzero scalar times x. The surviving lower edge then
++gives, without assuming a full polygon,
++
++`deg(P*,Q*)=(22,33)`,
++`P*_top=c y^6(y-alpha x)^16`,
++`Q*_top=c' y^9(y-alpha x)^24`.
++
++This is the smallest concrete polynomial system currently in reach.
++The author reconstructs the argument of GGV17 Proposition 8.1 without
++importing its special numerical hypotheses: phi removes the `(1,-2)` edge while preserving
++the `(-1,4)` edge and its auxiliary endpoint factor `p/q=3/11`. If a
++new edge occurred strictly between `(1,-2)` and `(1,-3)`, Corollary 7.4
++would require its root to have endpoints `(3,1)` and `(k,0)` with
++`0<k<1`. The review must verify the full positive-valuation interval and
++unchanged degree ratios after phi. This is the decisive source check; an
++untracked negative x-power cannot be discarded because its Laurent
++ancestor had polynomial coefficients.
++
++**Next restrict the reduced x-columns before solving coefficients.**
++The lower shear `Y -> Y+alpha X^-4` corresponds under psi to the lawful
++linear shear `y -> y+alpha x`. Its candidate lower endpoint is `(21,8)`
++in normalized Laurent coordinates. GGV17 Proposition 8.2 is a plausible
++finite producer for x-degrees `(6,9)`: aligned successor corners must
++satisfy
++
++`0<=b'<8, 4b'-a'<11, 21b'-8a'>0`,
++`21b'-8a' divides 13 gcd(21-a',8-b')`.
++
++The integer filter leaves `(5,2),(13,5)`. A Low author should reconstruct
++the auxiliary-divisibility premise and subsequent nonaligned-endpoint
++step, as in GGHV22 Proposition 4.1; the arithmetic filter alone is not
++that proof. The expected nonaligned endpoints are `(2,1),(-1,0)` at
++direction `(-3,8)`. Their polynomial images would pin the first columns
++and the exact leading coefficient `C3(y)=constant*y^8`.
++
++**The literal published consumer does not yet apply.** GGHV22 Theorem
++5.1 requires `C3=y^8(y+1)`, with an x-leading vertical edge from `(6,16)`
++to `(6,18)` and its Q counterpart. G44 instead leads toward a monomial
++column and total degrees 22,33. Do not rename these data into that
++theorem. Also, `(3,1)` is explicitly allowed as a possible last lower
++corner by GGV16 Remark 3.19; the corner alone cannot give a contradiction.
++
++The cheapest subsequent falsifier is the exact reduced face equation.
++If the proposed column adapter passes, write the `(3,-1)` faces as
++`x y A(z)` and `x B(z)`, `z=xy^3`, with degrees 5 and 8. The bracket
++condition becomes
++
++`2z A B' - 3z A' B - A B = kappa`.
++
++Test this bounded polynomial identity first. A solution retires only
++the face-only exclusion; it must still extend to the full polynomial
++pair, with bracket exactly proportional to x and the prescribed total
++top forms. A unit ideal with an independently checked exact certificate
++would be decisive once the adapter is proved. Do not replace x by
++`x+g(y)` without checking that the weaker consumer still excludes its
++own controls.
++
++**Priority stays covering first, chart admission in parallel.** G44 now
++deserves one bounded polynomial-reduction author, conditional on the
++edge review. A positive reduction would make its remaining algebra much
++smaller. Even a G44 exclusion leaves arbitrary chart admission and the
++unbounded chart residual, so this does not outrank complete-support OB
++or the new componentwise LAT source obstruction.
++
++Source passages read: GGV17 arXiv:1401.1784v3, Proposition 8.1 and
++Proposition 8.2, printed pp.51–54; GGV16 arXiv:1605.09430v2, Remark 3.19,
++printed p.13; GGHV22 arXiv:2204.14178v1, Proposition 4.1, pp.5–7 and
++Theorem 5.1, p.14. The local primary PDFs and exact G44 input hash are
++pinned in `sources.json`. No authoritative document was edited.
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/sources.json b/research/autonomous-20260923/big-picture-after-bl2-max/sources.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/sources.json
+@@ -0,0 +1,336 @@
++{
++  "kind": "strategy source freeze; no independent theorem review",
++  "frozen_at_utc": "2026-09-23T16:18:37.104571+00:00",
++  "initial_read_base": "9fbd1c8909319be24c07cba410bffe8d12d918a2",
++  "base_commit": "58e7287e69c3db917db6239a50d2407e6de11249",
++  "strategy_sha256": "0ecb36df7a0cd4e85815579d4c689262c3ab5e8c1e1070cc07e29d295b98e19f",
++  "strategy_patch_sha256": "d6ab523adcc6d1111b2bbece3da17b4ad707fccebcee54f860cd69caadd6fbea",
++  "source_inputs_patch_sha256": "c1d354eb33da9038c2c668eaca1a25e735c828392709702221418aa37d42446c",
++  "source_files": [
++    {
++      "path": "docs/target.md",
++      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/frontier-index.md",
++      "sha256": "0247de618b8233a5d850abd23d25aeb80259f65298aa55e0292d2fbb4d91a197",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/repo-atlas.md",
++      "sha256": "5dccc8e081a74f1f59fa9f48bca6e7fe1a18259ed99ffa4ed67043d595b95065",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "PLAN.md",
++      "sha256": "c2fb07e256a77c422a9b9b9b506c15026afd8637e7b28d759c3328eb86e979dc",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/strategy-review-20260922-coordinator.md",
++      "sha256": "84d292c493356f39c31e4d64873d3cccb9fd4db43c98a24e7b3810409e1ce52c",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/agent/mathematical-contract.md",
++      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/control-normalization.md",
++      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/results-registry.md",
++      "sha256": "d192eae3c636d3129162908326fbcd297978d2582119a27e6a8d3c1668c7c87e",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/literature-statements.yaml",
++      "sha256": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/final-assembly-20260921/17-coverage-refresh-20260923-loop2.md",
++      "sha256": "f295ffae0392f795bc117fc524bb6b5f6de8ae61fa3109b5a87db4a3e34c5b8d",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md",
++      "sha256": "6664e8e7cbc25465824964b3de342171da351c2d883cd9f740ec513de6086c34",
++      "in_base": false,
++      "changed_from_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl2-r8c-72-108-leading-form/proof.md",
++      "sha256": "288e8ba953ae3dc82ac6f2b387cc46b784911d1d04be74e7db4f059836970f40",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r8c-72-108-leading-form/review-luna/review.md",
++      "sha256": "671921f69cf920e7c39888b9d630a8051cbb6c0e6c1560851cf6ad412ebd46c4",
++      "in_base": false,
++      "changed_from_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl2-review-chart-combination-72-108/review.md",
++      "sha256": "6814210685dec4ae2353bcd90cb09dda811ffffa4921303ea5210a6cfb6e9fe9",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bb3-r8c-keller-leading-forms/proof.md",
++      "sha256": "6c4090fad60d2cb85b88d5cfba6124fa2418cd8c5b9677294bafd7a1c08864df",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md",
++      "sha256": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md",
++      "sha256": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md",
++      "sha256": "1e0f01079841a3da2bcab9f01473f30fe1c6e1b64c23079f395c2cb38c8c1105",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/proof.md",
++      "sha256": "ae62e9971bcca65ae60f515d4235374c965dae7d2309ed36e4940f5e31824a8e",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/review-opus/review.md",
++      "sha256": "f7b9baeaea90ecc5ab5b8d0e23fc864d5981723de10f46b3acbb54579e08416e",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h8-h9-low/proof.md",
++      "sha256": "a305289f250fc3280d3e570496cf72d6c7e34713def3634cd9e8accbfe523fed",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h8-h9-low/review-luna/review.md",
++      "sha256": "caaf824c52342d56c4b9ef6108bc19a312afbd53084ca0a748887897723eabf5",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md",
++      "sha256": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md",
++      "sha256": "fca347ff5847200fbf7d5d95f4671822cc0d89a35e5683c050ff2a8678d1874a",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md",
++      "sha256": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
++      "in_base": false,
++      "changed_from_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-stub-producer-low/proof.md",
++      "sha256": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md",
++      "sha256": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md",
++      "sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md",
++      "sha256": "f95a907e081ba115467bb03535c0a7826073a7de1ce158659dbfff9eea14440a",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/proof.md",
++      "sha256": "a1f616d2ca6ab8824af9fc0307fda2cdcbaff0876f39af77e0ffa7469d7218ba",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md",
++      "sha256": "e5051adc47b4128eb8b25d81e3419afceb240000aef4e796eea821f1159a0366",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/corrected-first-coefficient.md",
++      "sha256": "f8985e87090178d8818e40c8c0cd38c7468d7d913502bba217e5dccbf8bad4ce",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/next-coefficient.md",
++      "sha256": "10a248bdc9fc9ac4c80231c0f7e31a95efae8ad1f5893de5e9c05179f9e70e58",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/review-luna/review.md",
++      "sha256": "8061969119653ee843bee7a42880d6d01c2145f36a4e94deea9cbcf72c9b5f91",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/review-luna-next/review.md",
++      "sha256": "f9352f7f4994dcaa746090e196cab02d8823ff912e6ac83b3cea191382af9194",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bb3-r6b-lemma-w-all-types/proof.md",
++      "sha256": "c865ec360baf38c4ddef1d6a594f3ddb1dc4d4a3c1575156ca209830e7c187c4",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md",
++      "sha256": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md",
++      "sha256": "730745bc339eba4c51f7a879a63a6d53ac132f13c5098f95ef3cc81456029e96",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/connector-20260923/r6-c25-a17-e5/extension.md",
++      "sha256": "a9d31b2a73ab74b55376af42c43957dd7d9bd83c54ed4318ec337214f995306c",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md",
++      "sha256": "0ba1334c479935494d2b133d71c8ef71ec53c6766bcb0b0b5f1dd6568cae37a0",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r7v-rational-fibre-adapter/proof.md",
++      "sha256": "e078b099c8649c7c429333c35f251aa3576c5dbd48a81f37f28541cb6cf6fe57",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/proof.md",
++      "sha256": "99ae35a492496f124d29b73de9dcd816dea4db9aa344f7dac775a4ecc69f3597",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/review-opus/review.md",
++      "sha256": "3681a0e48cb20d03c96ed45e59d75d1ee66ca36e2b3f0c35f2b0be57cbc23ce1",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/review-luna/review.md",
++      "sha256": "2a12b2e14db4eed6bd872051bd2db2d191e35fee4577971c43991db1d252e848",
++      "in_base": false,
++      "changed_from_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl1-r7-L-deck-budget-lemma/proof.md",
++      "sha256": "3b7c09cbeeb65ff27a58dd0264e43948a974911f34f062ae4d72d558aaf0a378",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl1-r7-L-deck-budget-lemma/review-opus/review.md",
++      "sha256": "901165d3347c6fd494a0f3cb4b329570305c4aca0d4d4969f21f195ff5e930fe",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md",
++      "sha256": "4ba472c104dc33e811391921de2f7f16e951247c8fe3ea706388cd35d085dd40",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r7-connector-producer-low/proof.md",
++      "sha256": "18d0900d7d81871e50e6c3b040cd490218a7fbac0b689022578edc5208650361",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260922/danielewski-all-degree-time-obstruction/boundary-line-obstruction.md",
++      "sha256": "1306f08e862c8dee911dbbd1d982d11145351a12ec76be799a83a066357b621d",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md",
++      "sha256": "afed61bacddfd7d3089039a135f868bbf608ec05b8b5a19f919f3552420e8368",
++      "in_base": true,
++      "changed_from_base": false
++    }
++  ],
++  "primary_sources": [
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
++      "url": "https://arxiv.org/pdf/1401.1784v3",
++      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++      "read_depth": "Definition 4.3 and Proposition 4.7 statement/proof, printed pp.15\u201318"
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf",
++      "url": "https://arxiv.org/pdf/1708.07936v1",
++      "sha256": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
++      "read_depth": "Theorem 2.20, Remarks 2.22\u20132.24, sections 5\u20136, printed pp.12\u201317 and 24\u201329; tables read, algorithms not independently replayed"
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf",
++      "url": "https://arxiv.org/pdf/2204.14178v1",
++      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++      "read_depth": "Theorem 2.1, p.3 table, Proposition 4.1; section 5 theorem/corollary statements; not a fresh proof audit of all eliminations"
++    },
++    {
++      "url": "https://arxiv.org/pdf/alg-geom/9305008v1",
++      "read_depth": "Primary two-page theorem and proof read through web PDF extraction; existing source-pinned reviewed project import reused."
++    }
++  ],
++  "scope_note": "Authority documents are routing indexes. Exact proofs and existing scoped reviews govern statements. Changed or untracked text inputs are recoverable from source-inputs.patch over base_commit. Proposed two-degree normalization adapter is not reviewed."
++}
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/strategy.md b/research/autonomous-20260923/big-picture-after-bl2-max/strategy.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/strategy.md
+@@ -0,0 +1,81 @@
++# Strategy after bl2: use the original source in the remaining chart and covering problems
++
++- Reader: the JC2 controller; assessment independent of Claude's next strategy.
++- Mode: DISCOVER / route selection, with proposed adapters kept separate from reviewed conclusions.
++- Terminal claim: the four polynomial inverse identities in `docs/target.md`, or an exact characteristic-zero Keller counterexample with a noninvertibility certificate.
++- Status: STRATEGY, not a theorem review or authority update. JC2 remains OPEN.
++- Initial read base: `9fbd1c8909319be24c07cba410bffe8d12d918a2`; source freeze is recorded in `sources.json`.
++- Established inputs: exact proofs and scoped reviews listed in `sources.json`; FA17 is a historical coverage snapshot.
++- First global gaps: row-8c source admission and complete-support monodromy transport; chart calculations do not produce either.
++- Decisive controls: the retained valuation with no pole-one coordinate, the R4 degree-three orbit action, the R7 connector controls, and the repeated-root first-output family.
++- New information to exploit: an actual source affine line, both degrees of an actual inverse source automorphism, and relations in the whole branch complement.
++- No authority files, existing proofs, commits, remote branches, or protected hosts are changed by this packet.
++
++The next batch should first consume the source information already available. The newly reviewed source-line adapter replaces a run of small NQ cases, and the standard-pair tables can replace the d=8 coefficient chase **within the chart**, if the pending normalization review passes. The next original proof attempt should then couple the same chart's E1 valuation to the actual standard-pair corner chain. Increasing a numerical bound alone will leave the same unrestricted obstruction.
++
++The most useful parallel covering task is the mixed nodal/cuspidal III* line and then a genuinely complete three-component support. R4's new orbit bound does not extend by counting alone. Its reviewed degree-three control realizes the cusp braid action on eight sheets and becomes transitive on eleven after three partner transpositions. A further R4 exclusion must use relations involving those partner meridians.
++
++## Primary-source correction and immediate consumers
++
++I read the actual primary texts: GGV [1401.1784v3](https://arxiv.org/pdf/1401.1784v3), Definition 4.3 and Proposition 4.7, printed pp.15–18; GGHV [1708.07936v1](https://arxiv.org/pdf/1708.07936v1), Theorem 2.20, Remarks 2.22–2.24, and §§5–6, printed pp.12–17 and 24–29; and GGHV [2204.14178v1](https://arxiv.org/pdf/2204.14178v1), Theorem 2.1, the p.3 table, Proposition 4.1 and §5's stated exclusion.
++
++Theorem 2.20 and the admissible-chain restrictions apply to every **standard** `(m,n)`-pair. The surrounding discussion of the minimum B does not restrict that theorem. Section 5's sum-16 corner has only the family `(4,12)`, with ordered ratios `(2j+3,3j+4)` or their exchange; §6 contains the two sum-36 corners `(8,28)` and `(9,27)`. Thus table applicability to an already standard pair is available. Transfer from arbitrary original coordinates still needs its own argument. The quoted literal arbitrary-pair statement of GGHV22 does not resolve the shear objection.
++
++The frozen [Low repair](../gghv-per-pair-scope-repair-low/proof.md) supplies a proposed nonminimal source normalization with rectangle corners `m(a,b), n(a,b)` and `G=aM+bN >= G0=a+b`. Its new transfer is AUTHOR-PROOF pending fresh Luna review. If it passes, its scoped conclusions exclude the entire Theorem-T d=8 chart, not just odd `s=3,5,7`, and recover the ratio-2:3 alternative `G=36` or `G>=42`. The [fresh Luna review of Thm D](../../coord-20260922/bl2-r8c-72-108-leading-form/review-luna/review.md) passes the chart-to-standard-pair dictionary and the direct `(9,27)` corner application. It retains the stated literature consumer excluding that exact chart cell, and supplies no universal numerical floor. Neither result supplies a chart for an arbitrary row-8c source.
++
++The reviewed [injective-source-line consumer](../../autonomous-20260922/danielewski-all-degree-time-obstruction/boundary-line-obstruction.md) gives a shorter NQ checkpoint. Under the actual NQ/TD contract, `L0={f=0}` is an affine line in the original plane and `19 deg(P|L0)<=p_N=2h_N`. A noninvertible Keller pair must have `deg(P|L0)>=2`: degree one makes the restriction injective; if P is constant there, restriction of the Jacobian forces Q to be affine linear. Gwozdziewicz's [Theorem 1.1](https://arxiv.org/pdf/alg-geom/9305008v1) then makes the map invertible. The separately authored [h_N>=19 adapter now has fresh Luna IPWS](../row8c-line-injectivity-floor-low/review-luna/review.md). It uses no E2 degree identity. The reviewed h=7,8,9 proofs remain valid, but no further one-integer-at-a-time campaign below 19 is needed.
++
++The same consumer disposes of case (i) of the author-level rational-fibre lemma RF, conditional on RF's claimed source rectification: its `C1=A1` is carried to an actual affine source line by a polynomial source automorphism and Q restricts with degree one. RF case (ii), with `C1=C*`, remains a different problem. A rational first component with reducible fibres is not covered by the rational/irreducible-fibre theorem.
++
++## Best next chart attack
++
++**Proposed implication.** Exclude every actual common TD/T chart with reduced u-degree ratio 2:3 by incompatibility between its E1 expansion and its complete standard-pair corner chain. Retain the original carrier `C[f,u]`, the actual retained line, and the polynomial Jacobian equation throughout. The first new lemma should transport **both** ordinary degree and u-degree under the same source automorphism, rather than use another unqualified degree list.
++
++Assume the Low normalization lemma has passed and write its inverse as `(A(f,u),B(f,u))`. Put `p=deg_u A`, `q=deg_u B`. A rectangle corner gives
++
++    deg_u(P,Q)=(m g,n g),  g=ap+bq.
++
++If p and q are positive, the corner is the unique monomial of maximal u-weight, so `g>=a+b=G0`. If q=0, B is a polynomial coordinate depending only on f, hence affine in f; the Jacobian of the source automorphism makes A affine in u, so `(p,q)=(1,0)` and `g=a`. The other zero case gives `g=b`. In the zero-weight case the top column cannot disappear: its nonzero coefficient polynomial is evaluated at a transcendental affine coordinate. This is a proposed elementary adapter, **not independently reviewed here**.
++
++The cheapest falsifier is a genuine polynomial automorphism applied to a rectangle polynomial: test both positive u-weights and each zero-weight case, including nonconstant leading coefficients and translations. This is a behavioral identity, not a reproduction of a degree table. Its consumer is the whole common chart, not a chosen coefficient family. Proposed owner: the existing GGHV Low author after its current review, with a fresh Luna reviewer for the changed adapter.
++
++The first numerical checkpoint is `d=22, g=11`. At `G=42`, the relevant standard sum-42 corners in §6 are `(7,35)` and `(12,30)`; g=11 is neither coordinate and is below G0. A normalized sum-36 exception cannot raise its total gcd to 42 by a nonlinear inverse because its least corner coordinate is at least eight. Thus the proposed adapter should remove this cell and isolate `G=44, A0=(11,33)`, with degrees `(88,132)`, subject to checking every possible normalized predecessor. **This is a candidate checkpoint, not a new certified floor.**
++
++At `(11,33)`, the table's next corner is `(19/4,8)`. Read and reconstruct its actual characteristic chain, then impose the E1 expansion `lambda=f^3u+f^-2 beta(f)`, `deg beta<=4`, and the bound on the Laurent coefficients of P. The information target is a contradiction in a lower joint-Jacobian coefficient or a proved impossible source-line restriction. If the complete constraints admit a formal or polynomial non-Keller model, record exactly which further source condition is missing. An unbounded induction needs a decreasing invariant of **actual** source/target polynomial data.
++
++Two tempting continuations are currently unjustified. Replacing a proper-power leading generator `m=g^k` by g changes the exponents of the initial pair to `(2k,3k)` and does not make g a polynomial output or preserve the NQ contract. Likewise, even polynomiality of every quartic approximate-root coefficient would not put that root in `C[P,Q]`. These are missing producers, not refutations of all key-polynomial methods.
++
++## Decisive checkpoints across the residual covering cells
++
++Owners below are proposed author roles; the controller assigns them. Existing scoped reviews are reused. Every genuinely new theorem or source application goes to a fresh Luna reviewer.
++
++| Residual and exact next implication | Information beyond the closest control; first decisive checkpoint | Proposed owner and consumer |
++|---|---|---|
++| **Row 8c admission:** actual full cable/finite-normalizer data force the needed source chart or an alternative injective source line. | The reviewed stub control has original A2, volume order two, and retained degrees `(2,3)`, yet every coordinate pole is divisible by three. Test the full marked corner correction and finite map against this **intrinsic coordinate-pole obstruction** before another boundary contraction argument. Pole one is a necessary chart condition, not by itself a sufficient stub theorem. | Source-admission Low author; row 8c (b1),(b2), and the R6 depth gate. |
++| **Row 8c (b1) at h=19:** use global polynomiality and the E1/M conditions on the first nodal line configuration. | The new H19 author packet gives three twig data, line degrees `(2,3)`, and an immersed nodal cubic. Its exact formal control `P=u²+c(f), Q=u³+(3/2)c(f)u`, `c²=4/9+4f/3`, has J=1 and every N/E3 support bound. Thus further finite f-adic scans cannot supply the needed contradiction. Derive a global polynomial-mate obstruction retaining E1 and M; review H19 before promoting its no-go. | NQ author, Max after this explicit Low obstruction; source-line/key-polynomial mechanism. |
++| **Row 8c topological realizations:** exclude or realize the full j=2 `(1,2,3)` assembly. | Q-side transport is already realized at degree 54. Supply the complementary P1/P2 cover, marked gluing and Kc/Kp simultaneously. An isolated Q slope or an S3 filling is insufficient. Other `(1,1,4)` and j>=3 cells need their own same-source entrance. | Full-cover Low author; row 8c (a),(c),(d). |
++| **R4 f=2:** exclude the complete cusp-plus-partner carrier at vertical degree three. | The reviewed SL2(F3)-type eight-sheet action defeats cusp-only intransitivity. Use a complete five-puncture vertical presentation of an immersed `(deg x,deg y)=(4,3)` partner, with actual self-node/mutual-contact relations and all eleven-sheet source budget markings. A surviving full action retires only those constraints, not the Keller source. | R4 monodromy Low author; r>=3 at mu=11, then mu>=12 only with a new carrier. |
++| **R5(ii):** retain the closed sector. | Non-special coprime marked ends are already excluded for every missing-prime count. Any extension must name the removed special-infinity, reducibility, or marked-end hypothesis; no repeat trace classification is warranted. | Controller routes genuine extensions to R6/R7. |
++| **R6(a'), I=2:** extend the id-12 sample theorem with a faithful parameter-stratum argument. | Review the symbolic U12 extension independently; then use a genuinely changed projection on its eight residual curves and ids 7,8. Constancy requires a proved equisingular locus and complete exceptional set, not two matching samples. Higher I and multiplicity-three cases do not inherit this census. | Existing stratum author; actual mu=9 survivor. |
++| **R6 depth>=2:** prove a source-faithful level-one subtree inequality. | Keep one actual glued trace, its orientations and Chern pairing. The retired per-side Euler identity cannot be summed back into validity. First test the g=2 primitive end with all adjoining pieces retained, or return a full gluing control. | Boundary/cover author; consumes row-8c admission where required. |
++| **R6(b):** use the reviewed type-independent entrance and close one remaining cap assembly after C410 review. | The bb3 scoped review already supplies `mu=2e`, cusp `(2,2e-1)`, and excludes e<=4 at every `(4,10)` end level. Thus C410 would leave j=5 at e=5,6 and generic e=5..9. First decide the literal `C_(2,15)(T(2,5))` marked cover at e=5, mu=10, retaining every companion. The sharp ceiling itself closes no cell; I=2 needs distinct source input. | Independent cap/companion Low author; R6(b), not all degree types. |
++| **R6(c):** decide one Q3/Q4 algebraic orbit without losing the marked finite quotient. | Reuse the reviewed Galois/profinite transfer only at its precise marked scope. Obtain one certified braid calculation in an algebraic embedding and a genuinely separate projection or presentation check. A numerical root or timeout is not an orbit exclusion. | Exact-CAS Low author; Q3, Q4 and the eight quadratic values. |
++| **R7 nodal III*:** extend N3 over each genuine remaining stratum. | Separate projection artifacts from mutual tangencies, node incidences, the order-four point and the mixed line `b=-2/3`. A generic projection may remove the artifact; on the mixed line derive the cusp/node relation using the full support and retain the source Euler excess. Neither N3's abelian argument nor Thm L's deck symmetry is automatic there. | III* Low author; all mu in that two-component support, also some R4 partners. |
++| **R7 k>=3, equal kappa, E=0 chains and r0>=3:** obtain a common-frame global relation. | Start with an excluded III* pair plus a smooth third component and compute the complete complement presentation. Test whether the third connector preserves the same fixed core once all source defects are charged. Deleting that component only produces a quotient group. The reviewed local tube and five-sheet controls forbid inferring invariance locally. Then test the `(3,9,3)` chain and the `(3,4)` cusp support only if the relation actually applies. | Global-transport Low author, Max after a concrete failure; general R7 and row-8c multicomponent support. |
++| **R7 sole-active A6:** remove the two C* components left by RF. | First review RF and apply the injective-line consumer to its A1 alternative. At d=10, keep both fibres P=±2 in one SNC completion, with the two polar sections and the trisection. Test the multiplicity/intersection equations and the actual affine C* embeddings. Fibre Euler characteristics and Q-degrees already admit the model. | Rational-fibre/source-boundary Low author; A6 d>=10, not all rational P. |
++
++The R6 proposal is independent of the chart programme and has a precise finite first test. Its [bb3 review](../../coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md) explicitly covers every actual irreducible `(4,10), I=1, e<=4` end level, including `a2=15`, and reconstructs the general entrance. Reuse that proof instead of reopening it through C410's cautious wording. For `a2=15,e=5`, transport the actual peripheral slopes into the [j=3 companion method](../../connector-20260923/r6-c25-a17-e5/extension.md), retaining its reviewed bound `D_i<=5L_i/3`, then solve the whole Hermite-lattice, source-homology and simultaneous-filling conditions. An empty complete specification excludes the cell; a surviving full record identifies the first geometric condition still unused. Extending to e=6 is a distinct continuation after the e=5 result. Keep an independently derived presentation or filling calculation as the oracle; do not rerun the same characterizations in two scripts.
++
++## Other live lanes and exact retirements
++
++The covering route remains first in unrestricted reach because it constrains the complete finite normalizer and the simply connected plane source. The chart route now has stronger consumers but still requires admission. Their interaction is the strongest allocation: an actual chart can rule out a covering survivor, while a covering theorem can remove the need for a chart in an entire support class.
++
++The literal-integrality A1 route still needs `u in integral closure of C[A,B]` in the same chart. Trace extension, finite moments and a fixed Jacobian jet are defeated at their reviewed scopes. Reopen it for a monic identity produced by the joint equations or lawful polynomial descent that preserves the source; do not transfer an auxiliary field root as an output. The odd-s coefficient repair is valid new source information: `alpha|p7` and radical divisibility of the next coefficient. The family `P_e=(f^e u^4+4u^3)^2+f u^6+u` attains the remaining pole `ord(t2)=1-e`. Thus root-divisor nonsingularity plus the acquired leading face cannot supply the missing e−1 orders. If d=8 is excluded in the chart by the literature adapter, another quartic coefficient theorem needs a chart-free consumer or an all-g mechanism before receiving a long continuation.
++
++The F surface route is a counterexample hedge with no universal reduction into its surface. All separated, bounded-coordinate, additive and stated mixed families are already excluded at their full reviewed hypotheses. Its next meaningful test is an actual regular submersion with **both** retained-line restriction degrees at least two, outside those classes; `(2,1)` is already realized. Even such a submersion would still need a regular mate. More seed-orbit searches or polar counts inside the reviewed families add no new obstruction.
++
++The Kaliman genus-drop formulation is an exact terminal reformulation, not an easier numerical producer. Connection finiteness, local tangency exclusion and target-line counts cannot be promoted from their existing controls. The two-map/triad and asymmetric C lanes retain conditional consumers, but lack coverage into a useful Kaliman direction or full kernel invariance. Formal work should encode a newly reviewed adapter that removes an actual assembly dependency; completing a conditional shell does not change the frontier.
++
++The following narrow retirements should be carried into the controller's ledger after the relevant fresh reviews: arbitrary-coordinate GGHV degree transfer without normalization; weak geometric stub production; extending VOB to r=3 from cusp types and braid alone; excluding `(2:3)` data by leading forms alone; obtaining full repeated-root divisibility from radical divisibility plus root-divisor nonsingularity; and, if H19 passes, excluding its nodal line using N/E3 support and finitely many f-adic Jacobian equations. Preserve their valid suffixes: standard-pair tables, the short-stub coordinate theorem, VOB at r<=2, source-assisted key roots with full global data, and the corrected Faber/section estimates.
++
++Every universal proposal above uses a plane-specific bridge: embedded affine lines and Newton polygons, surface boundary intersections, or the complete complement of plane curves with actual missing-curve markings. The three-dimensional constant-Jacobian control has no such bridge. Nothing here supplies a dimension-free implication from a smooth finite normalization, an exact volume form, or a local action to inversion.
+diff --git a/research/autonomous-20260923/gghv-corrected-scoped-results-low/freeze.json b/research/autonomous-20260923/gghv-corrected-scoped-results-low/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/gghv-corrected-scoped-results-low/freeze.json
+@@ -0,0 +1,38 @@
++{
++  "base_commit": "b454c04101e9c9720838376d6b28ececc89c9d8f",
++  "patch_sha256": "315711a1055f41b4fbcfb9f55704a6d4c7195300d2bff9811b8c1fd2f006dd67",
++  "files": {
++    "research/autonomous-20260923/gghv-corrected-scoped-results-low/proof.md": "903ee6cb33b2b566fa94352e997796984f8c07097c19b5650e576168d55d555f"
++  },
++  "dependencies": {
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md": "6664e8e7cbc25465824964b3de342171da351c2d883cd9f740ec513de6086c34",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/review-luna/review.md": "715826bdd554ec9d5fac3016c8a87bc340238f39187447a4bc06114931d2a228",
++    "research/autonomous-20260923/gghv-u-degree-transport-low/proof.md": "37c60dd88838afdeaa3a282c595ad5d15fceea4f96b4748adcd52517360db5b6",
++    "research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md": "f8dd96106fe51f23ec2192a53bfa45f9bbb98db60ff0053c228f1e605b6ff8e3",
++    "research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md": "db25a62559c785bb03986fb1d1e949a084cc66a14b31798df55f4f7fef9e9a5d",
++    "research/final-assembly-20260921/adjudication-20260923/review-r-nm/review.md": "28568a370961ab5197770422d85e78c0fd722e875eb1995b58bd53c2a8eb2856",
++    "research/coord-20260922/bb7-c3-faber-prime-degree/proof.md": "4c860ea1de5d19a4d9f1e8fe14a43714ee6f58559eb6bb6af499abadcfa00365",
++    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
++    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
++    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md": "bf0608eadc446fddb8c7e8349cad8bc2f63b123151e1821db5cdd2db96389df7"
++  },
++  "status": "Author scope correction; retained claims already independently passed at stated scope",
++  "decisive_map_changed": false,
++  "withdrawn": [
++    "G=36 or G>=42 compound arbitrary-pair filter",
++    "numerical d>=18 floor",
++    "d22 is first survivor"
++  ],
++  "retained": [
++    "normalization inequality",
++    "G16 ratio(2,s) exclusion",
++    "u-degree transport",
++    "raw d20 exclusion",
++    "raw d22 G44/(11,33) filter"
++  ],
++  "tests": "No rerun: no changed proof map or code; prior exact probes are corroborative.",
++  "update": "Exact admitted d18,G36 cell separately excluded by fresh reviewed G3+G1 result; no new adapter claimed here."
++}
+diff --git a/research/autonomous-20260923/gghv-corrected-scoped-results-low/proof.md b/research/autonomous-20260923/gghv-corrected-scoped-results-low/proof.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/gghv-corrected-scoped-results-low/proof.md
+@@ -0,0 +1,142 @@
++# Corrected scope of normalization and chart degree transport
++
++23 September 2026. Author correction after independent scoped reviews.
++This document supersedes the conclusions, not the frozen bytes, of
++`../gghv-per-pair-scope-repair-low/proof.md` and
++`../gghv-u-degree-transport-low/proof.md`.
++No new decisive map, proof lemma, authority edit, or promotion is introduced.
++The claims retained below are exactly the independently passed restrictions
++of those packets. Their source dependencies and reviews are hash-pinned in
++`freeze.json`.
++
++## 1. Retained normalization and G=16 exclusion
++
++Let (P,Q) be a noninvertible plane Keller pair over C with ordinary degree
++ratio m:n in lowest terms, m,n>1. The nonminimal normalization lemma gives
++a standard pair (P0,Q0) with attained support rectangle corners m(a,b),
++n(a,b), where 0<a<b, and an actual polynomial inverse source map (A,B).
++If M=deg A, N=deg B, then
++
++    G=gcd(deg P,deg Q)=aM+bN, G0=a+b<=G.
++
++The positive weights (M,N) make the corner uniquely maximal; its substituted
++leading product is nonzero, so it cannot cancel. The standardizing translation
++preserves the rectangles and corners. Thus reduced ratio is preserved,
++and normalization does not increase either degree. A nonlinear inverse gives
++G>=G0+min(a,b). This uses the primary rectangle theorem quoted in GGV
++arXiv:1401.1784v3, Proposition4.7 proof, pp.16–18, and Proposition5.20,
++p.29; it does not extend Proposition4.7's degree equality beyond minimal pairs.
++
++GGHV arXiv:1708.07936v1 Theorem2.20 applies to every standard (m,n)-pair.
++Its sections5–6 tables therefore apply to G0. They are imported printed
++necessary filters; the algorithms have not been independently rerun.
++
++For G=16 and ratio (2,s), odd s>1, the per-pair Heitmann bound and
++G0<=G imply G0=16. Section5's sole sum16 family is F1 at (4,12), with
++ratios (2j+3,3j+4) or their exchange, j>=0. Neither entry is2. Hence no
++such noninvertible pair exists. This uses the unbounded F1 family and is
++unaffected by the disputed small-degree eliminations below.
++
++The independent source-scope review in
++`../gghv-per-pair-scope-repair-low/review-luna/review.md` passes both these
++claims and the standard-pair table scope. The geometric rectangle theorem,
++Heitmann bound, and printed tables remain explicit external dependencies.
++
++## 2. Retained u-degree transport and raw filters
++
++Keep the original ring C[f,u]. Put p=deg_u A, q=deg_u B. For any attained
++rectangle corner (c,e),
++
++    deg_u R(A,B)=cp+eq.
++
++Positive p,q make that corner uniquely maximal. If q=0, the constant
++automorphism determinant -A_u B_f forces B=beta f+gamma and
++A=alpha u+h(f), alpha beta nonzero. The top-column coefficient
++alpha^c r_c(beta f+gamma) cannot vanish. The other zero case is symmetric.
++Therefore, for the pair,
++
++    g=gcd(deg_u P,deg_u Q)=ap+bq,
++
++and either g>=G0 (both weights positive), g=a (p,q)=(1,0), or g=b
++(p,q)=(0,1). Both weights cannot vanish. These are the same actual source
++map and the same u, not degrees in a substituted chart.
++
++In the common exact TD/T chart, the reviewed input is d=2g, reduced ratio
++2:3, and G<=4g+1. GGHV17 section6 gives the following complete RAW
++predecessor list through G0<=45, allowing output exchange:
++
++| G0 | Corners |
++| --- | --- |
++| 25 | (5,20) |
++| 28 | (7,21) |
++| 32 | (8,24) |
++| 33 | (9,24) |
++| 36 | (8,28), (9,27) |
++| 40 | (8,32) |
++| 42 | (7,35), (12,30) |
++| 44 | (11,33) |
++| 45 | (9,36), (12,33) |
++
++Every row is retained irrespective of later exclusions, including sum25
++and sum40. The cutoff is legitimate: 3G0<=135 lies within the table's150.
++
++At d=20, g=10 and G0<=G<=41. Positive weights are impossible, and no
++listed corner has coordinate10. Thus this exact chart cell is excluded.
++
++At d=22, g=11 and G0<=G<=45. Only corner (11,33) has coordinate11.
++It gives (p,q)=(1,0) and G=11M+33N<=45, hence M=N=1 and G=44.
++Thus the only numerical possibility at d=22 has u-degrees(22,33),
++ordinary degrees(88,132), and normalized predecessor(11,33). Inverse
++normalization is affine. This is a filter, not a Keller realization.
++
++The fresh review in `../gghv-u-degree-transport-low/review-luna/review.md`
++passes the transport, raw census, d20 exclusion, and d22 filter at this
++scope. These conclusions use no GGHV22 small-case elimination, H5-std,
++Corollary D, or universal 125-or-exception assertion. The previous21 exact
++substitution probes are retained only as corroboration; no new computation
++or repeated test is required for this restriction of scope.
++
++## 3. Source-audit boundaries and withdrawn conclusions
++
++The compound arbitrary-pair statement G=36 or G>=42 is not established by
++the earlier packet. Sum25, degrees(50,75), is a raw standard-pair row.
++Its cited GGHV14 section5 route omits the preliminary source reduction to
++its Laurent cases and gamma dichotomy. That H5-std bridge remains OPEN.
++The inverse-automorphism gap alone cannot justify silently dropping this
++predecessor. No numerical d>=18 floor is claimed here.
++
++The other case-specific source routes are recorded separately, not used
++as premises for the retained filters:
++
++- Sum28, degrees(56,84): the fresh source-scope review points to GGHV22
++  section3's intersection-number contradiction using Moh Theorem7.3.
++  Section6 is not a direct substitute without matching its different
++  polygon/source hypotheses.
++- Sum33 is composite. Its proposed exclusion uses GGHV22 Proposition4.2
++  and section5 Theorem5.1, not a prime-gcd theorem. The fresh review accepts
++  that row-specific route; this correction makes no new source application.
++- Sum40: the fresh review supplies a possible-lower-corner repair via
++  GGV16 Remark3.20, Definition3.17, and Proposition3.29, after the GGHV22
++  section3 translation. Earlier summaries described a narrower minimal
++  scope. The raw filters above retain sum40 and are independent of resolving
++  that source-scope disagreement.
++
++These are source-audit statements conditional on their exact imported
++hypotheses, not author promotion of a compound numerical exclusion.
++
++The exact admitted d18,G36 cell, with degrees(72,108) and u-degrees(18,27),
++is now excluded by the separately reviewed G3 and G1' producer, integrated
++as C_20260923_ROW8C_D18_CHART_CELL_EXCLUSION at commit8d081663.
++The relevant proof and fresh review are
++`../big-picture-after-bl2-max/after-bl3/d18-g1-author/{proof.md,review-luna/review.md}`.
++They supersede the earlier reconciliation's open G1' diagnosis at this exact
++chart scope. They do not prove a numerical d>=18 floor or arbitrary chart
++admission. Those remain open in this packet, and d22 is not claimed to be
++the first surviving value. No complete lower-degree floor is asserted here.
++
++H108 and the full arbitrary-pair 125-or-exception statement have not been
++independently established by either author packet. A literal primary theorem
++quotation does not repair the missing source applications; neither statement
++is a premise here. No conclusion about unrestricted JC2 or chart production
++is drawn. The old frozen proofs and reviews remain unchanged so the first
++invalid bridges and the surviving results remain reproducible.

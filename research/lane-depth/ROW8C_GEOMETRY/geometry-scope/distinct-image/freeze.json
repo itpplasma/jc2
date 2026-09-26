@@ -1,0 +1,31 @@
+{
+  "task": "ROW8C_GEOMETRY/geometry-scope/distinct-image",
+  "base_commit": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+  "candidate": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/result.md",
+  "candidate_sha256": "6240e968ff0a77776d84c580f55794045adf10ebab35382fb1c961a5304e03f3",
+  "candidate_patch_sha256": "6ebbca2bae10e8a1213c26d428f4da8bd85621bd97b6815f401facb4d90b61f9",
+  "review_state": "author scope audit; this identifies a missing adapter and proves no source exclusion; independent review required before use as a proved transfer",
+  "source_state": "all inputs frozen at the current worktree; base is current main; unrelated untracked files excluded",
+  "inputs": [
+    {"path":"AGENTS.md","sha256":"572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531"},
+    {"path":"PLAN.md","sha256":"9a01dd2a14c52487352e34b5ea6d25cb7873013268178214a37b7e75cbf56ae8"},
+    {"path":"docs/agent/queue-lifecycle.md","sha256":"c7bb06d646f92328c73fd7fa10795c890c981773ff2469fd01a9335ea0b597e4"},
+    {"path":"docs/agent/blocker-sharpness.md","sha256":"1378f05b9c8b01ca2cbe7475191607c88da6daafacda8682a9db6cfb9c8745f4"},
+    {"path":"docs/agent/mathematical-contract.md","sha256":"9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"},
+    {"path":"docs/lane-queue.yaml","sha256":"854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690"},
+    {"path":"docs/proof-graph.yaml","sha256":"cd100c67cde63dbb9eb15db24e03711c5bd7bbd7f99e964ca2c54922b53fccd7"},
+    {"path":"docs/queue/row8c-geometry.yaml","sha256":"c8a23230637017b0a0685d3393a77f2833715b0e578aa5a4dbcd9ca8f1a3a8a0"},
+    {"path":"scripts/proof_context.py","sha256":"6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842"},
+    {"path":"research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md","sha256":"5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2"},
+    {"path":"research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md","sha256":"eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94"},
+    {"path":"research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md","sha256":"73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364"},
+    {"path":"research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md","sha256":"0cd88995106692784482d23efaad7dba5d1efd8684bbda6bc20a1b64b9fe6af7"},
+    {"path":"research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md","sha256":"fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f"},
+    {"path":"research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md","sha256":"12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md","sha256":"78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915"},
+    {"path":"research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md","sha256":"0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7"},
+    {"path":"research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md","sha256":"e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa"},
+    {"path":"research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md","sha256":"fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373"}
+  ],
+  "scope_note": "No historical central-fibre or unrestricted JC2 implication is claimed. Distinct-image m=7/m=9 source evidence is consumed only at its stated same-source hypotheses. The coefficient-level d=0 case is not an actual Keller-source counterexample."
+}

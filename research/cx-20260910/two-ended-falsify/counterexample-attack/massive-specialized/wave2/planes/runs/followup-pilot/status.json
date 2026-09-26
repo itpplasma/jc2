@@ -1,0 +1,11 @@
+{
+  "rational_lifts_checked": 3,
+  "exact_exclusions": 3,
+  "exact_systems_or_timeouts_pending": 0,
+  "next_id": 2729,
+  "input_end": 4096,
+  "queue_prefix_complete": false,
+  "complex_line_attempts": 0,
+  "seconds": 0.23048150003887713,
+  "plane_candidates_verified": 0
+}

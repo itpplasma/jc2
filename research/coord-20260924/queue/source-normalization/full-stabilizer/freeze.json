@@ -1,0 +1,32 @@
+{
+  "base_commit": "2ea28830635fb6ad9b5c69d73004a268e487e998",
+  "candidate": "result.md",
+  "candidate_sha256": "337a52ad0d78b73aa422d6e26d9d9d56edb42fca65925c4507d91ea22fa30412",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "ed866773ec12df8f450b5692410434d66d06bcdfb4d03418f062b2539e8eaeec",
+  "patch_files": [
+    "result.md"
+  ],
+  "worktree_input_patch_sha256": "b674bcda34d709e902f3929f865192f7cec5e3376df1e8f065f925710ec7572b",
+  "input_manifest_sha256": "471918d73bce2c3c7c7fd4ba36c18da05c958cf36ef0560cd48e2e2c7f23cb88",
+  "input_sha256": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/proof-graph.yaml": "32425dcad3335fdda3cc8022a6e7b2e15a9a311eec1853ced681d82099d20f81",
+    "research/connector-20260924/marked-shear-normal-form/proof.md": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+    "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+    "research/coord-20260924/row8c-shear-width-control/proof.md": "ce02e79f8cbcd2ad43083d25ac640d625bf162036217aa4e8dea75780b926812",
+    "research/coord-20260924/row8c-shear-width-control/review-luna-low.md": "962d2756c26f18b706e40e2f870f1e095175d50fc98dc47d9505c7295d4f87bb",
+    "research/coord-20260924/row8c-width-orbit/orbit-result.md": "b0ac132e74db1fd46194defccc5a0b6f56672e8a40b578069af726c76e8d04b5",
+    "research/coord-20260924/row8c-width-orbit/review-luna-low/review.md": "e3566faa199dbb0ad565594a85b71bbf524548ecad7aff58792fd021c2757951",
+    "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/result.md": "12f33f6e156b31c4f3719837c789bc421a12a778bd077742fad47f69c143ee34",
+    "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/review-luna-low/review.md": "cedc9d9c0ed7c7a0e727088293b6b7178728c7699ce5eae1eaba4d21e4b96662",
+    "research/coord-20260924/strategy-execution/G05b-two-factor-stabilizer/result.md": "87b47ac90aa973cd3ebc86cfb8d8e8df1eee8f5ea21e62e091484d6b3b73984b",
+    "research/coord-20260924/strategy-execution/G05b-two-factor-stabilizer/review-luna-low/review.md": "efe4071b02ace46157d1bcd0010629321d958389466d97b7a181f9958ec92b51",
+    "research/coord-20260924/strategy-execution/G05c-lul-word/result.md": "fd47be22f6cbd96785195757877ea6f31bb464a4f7ee4d490d17d0ac07a0997c",
+    "research/coord-20260924/strategy-execution/G05c-lul-word/review-luna-low/review.md": "fff4566d962227e9fcb2ca74ea3f4a13891dd30b413dd07c83307cd9aef5f8ff"
+  },
+  "status": "AUTHOR-PROOF; fresh independent Luna review pending",
+  "scope": "All lengths and degrees for alternating additive U_f/L_g words with every factor degree >=2; any lower factor fails the ordered D0 mark. No unrestricted Jung-word claim."
+}

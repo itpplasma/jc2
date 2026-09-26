@@ -1,0 +1,29 @@
+{
+  "job": "UFC/vertical-target-points/vertical-only",
+  "base_commit": "80932048f0b64c9ab831334902cac7f1c68e458f",
+  "source_ref": "working tree based at the exact stated base commit",
+  "inputs": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "PLAN.md": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "3b9d3e7c1b3c4979abef13f114dd9fb51cffa908737e1277d7f32da5d5103565",
+    "docs/lane-queue.yaml": "4071744dcca346c32a96ec654d28eecce92c005cf09678b4ec56d904b424b3f5",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/ufc/vertical-specialization/result.md": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19",
+    "research/coord-20260924/queue/ufc/vertical-specialization/review-luna-low/review.md": "f79d06a32d0f5d0d6347006d033fafd7efaf5797c529b9f1889381b7ef6a1afd",
+    "research/coord-20260924/queue/ufc/finite-ramification-adapter/result.md": "e80158fd63a140ceaa4c0034f87e74dfa2abca8621a639579682d7d7b5e70eba",
+    "research/jobs/UFC/shear-invariant-budget/intersection-covariance/result.md": "17d8a7bbb0c8b9fb9a25cb3c7510efe9346ed9e0a182b11b59d0e02f4dfebc12",
+    "research/jobs/UFC/shear-invariant-budget/pole-gap/result.md": "d73e7eef8cedc6d640bff7838968bd7ed3589348379db36ee9bcb01cadef3928",
+    "research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0"
+  },
+  "result": "result.md",
+  "result_sha256": "1834c157a380cd1b4508ac6682c3e6bc5e01808607ff197fbf855ba9e86496f8",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "ebe301db63f52f44c70464b4ff99e4af5a8ddcc14b0eacdd29276e5a4401e9a4",
+  "patch_scope": "adds only result.md",
+  "claim_status": "SOURCE-VALID ORBITAL NO-GO WITH SCOPE; UFC_SIGN remains open",
+  "review_status": "not independently reviewed",
+  "authority_files_edited": false,
+  "commit_or_push": false,
+  "scope": "Conditional actual-source shear and boundary-blowup theorem; no G10b-profile preservation or UFC_SIGN conclusion."
+}

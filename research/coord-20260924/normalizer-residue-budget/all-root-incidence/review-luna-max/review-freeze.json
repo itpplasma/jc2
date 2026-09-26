@@ -1,0 +1,111 @@
+{
+  "review": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+  "review_sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+  "verdict": "INDEPENDENT-PASS-WITH-SCOPE",
+  "base_commit": "4b1bdcf1f5c95e14fe54e33b8bdc119e0ba376c6",
+  "candidate": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+  "candidate_sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+  "candidate_patch": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/candidate.patch",
+  "candidate_patch_sha256": "b44aa72161cd2d7b3f4e745a274d9a189b711c92eee06cd66c0a2e57001b1beb",
+  "candidate_freeze": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json",
+  "candidate_freeze_sha256": "e52892cb9b7d168798250638fc890a9ebc3d57bc194146fae1a86e9145f1224f",
+  "candidate_patch_reconstructs_candidate_byte_for_byte": true,
+  "frozen_inputs_verified": [
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "verified_from": "worktree:research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json",
+      "sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd",
+      "verified_from": "worktree:research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "verified_from": "worktree:research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+      "verified_from": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-global-20260920/C/201-actual-keller-source-interface.md"
+    },
+    {
+      "path": "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md",
+      "sha256": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+      "verified_from": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "verified_from": "worktree:research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "verified_from": "worktree:research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md",
+      "sha256": "73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364",
+      "verified_from": "worktree:research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md",
+      "sha256": "0cd88995106692784482d23efaad7dba5d1efd8684bbda6bc20a1b64b9fe6af7",
+      "verified_from": "worktree:research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66",
+      "verified_from": "worktree:research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8",
+      "verified_from": "worktree:research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "verified_from": "worktree:research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+      "verified_from": "worktree:research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md",
+      "sha256": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174",
+      "verified_from": "worktree:research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md",
+      "sha256": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706",
+      "verified_from": "worktree:research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/result.md",
+      "sha256": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213",
+      "verified_from": "worktree:research/coord-20260924/normalizer-residue-budget/result.md"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/freeze.json",
+      "sha256": "84c365f10288dc225fecfe2b5fccdc4f672b9bcbeb4b0e4a5da0d2732ec4bdcf",
+      "verified_from": "worktree:research/coord-20260924/normalizer-residue-budget/freeze.json"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md",
+      "sha256": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d",
+      "verified_from": "worktree:research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md"
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/candidate.patch",
+      "sha256": "a17d98ed4e4e0971ef34faaa2e6e4240c42cffa59b0b1e30e4851d2502245c41",
+      "verified_from": "worktree:research/coord-20260924/normalizer-residue-budget/candidate.patch"
+    }
+  ],
+  "review_method": "Direct mathematical audit; no model wrapper or fallback invoked."
+}

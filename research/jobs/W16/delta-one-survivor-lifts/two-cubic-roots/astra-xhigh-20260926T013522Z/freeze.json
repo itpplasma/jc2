@@ -1,0 +1,107 @@
+{
+  "status": "AUTHOR-LEVEL; independent review pending",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "created_utc": "2026-09-26T01:50:16.460929+00:00",
+  "job": "W16/delta-one-survivor-lifts/two-cubic-roots",
+  "consumer": "W16_INTEGRALITY",
+  "capsule_command": "python3 scripts/proof_context.py job W16/delta-one-survivor-lifts/two-cubic-roots",
+  "capsule_sha256": "2d1c531e46e21837ff29afbb11888ec12b75ea8f2327fa2def5d59d8d4f8649f",
+  "input_files": {
+    "AGENTS.md": {
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/AGENTS.md": {
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "docs/agent/rules.md": {
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "docs/agent/mathematical-contract.md": {
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/continuation-two-cubic-r5-r6-20260926/result.md": {
+      "sha256": "2684744ae56c5d7fa4cf7acd914e282b8b97a0c77d0abca5d50d1d17431ebf1b",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/continuation-two-cubic-r5-r6-20260926/review-independent.md": {
+      "sha256": "b70b0407ed946b458951781c66efe3db271769426b4fff1f10477ad9c8b024f8",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": {
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/result.md": {
+      "sha256": "840a15d38a73c10db5743746fbfa923568bd231172461536ef0a06d1e9c49cec",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-family-j2-transfer-independent-luna-low-20260925/review.md": {
+      "sha256": "6cda16d71d59059667ff0c159dfc4a61c5a3878c350da3679ad1f0494e55a11f",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md": {
+      "sha256": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/review-independent-luna/review.md": {
+      "sha256": "7243d2dbcaee0d543bb568a702ad844f1502ec6ddbdc56a1d2b73b12cf10c23d",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": {
+      "sha256": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md": {
+      "sha256": "e61cc4acc768ae8e2b57edb368d80bd035d2b303e121b2145b75a95ae87d307c",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "research/jobs/W16/injective-line-one-bottom-zero-20260925/review-independent-luna-low/review.md": {
+      "sha256": "d20bb165f57cad411fd74afd52ddc71410e52fcf51abf8a0540a386b900053d2",
+      "present_at_base": true,
+      "matches_base": true
+    },
+    "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf": {
+      "sha256": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a",
+      "present_at_base": false,
+      "matches_base": null
+    }
+  },
+  "artifact_sha256": {
+    "result.md": "901f4e0ac981eb10915c1a5b56ba741f82939ddd83089ce43afd4aa2461a7119",
+    "verify.py": "40590260ff3af09ba6de9ccc51f6ae8689ee98136ce5b68cbaf736ba1e321e5c",
+    "equilibrium-certificate.sing": "7ac437a3a920faa2ca7e9f2983528353af488d3c6ca46c05215599ba01046c9f"
+  },
+  "worktree_patch_sha256": "7c643ab6923d1ecfcb94a2fed7655ba882a3371231734a4093fe4d63ab830db2",
+  "patch_paths": [
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z/result.md",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z/verify.py",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z/equilibrium-certificate.sing"
+  ],
+  "patch_definition": "Concatenate git diff --no-index -- /dev/null PATH stdout, in patch_paths order, from the repository root. All three paths are absent at base.",
+  "oracles": [
+    "timeout 120 python3 verify.py",
+    "timeout 120 Singular -q equilibrium-certificate.sing"
+  ],
+  "result": "All symbolic identities and all four exact original-ideal multiplier certificates passed.",
+  "field_and_order": "QQ[e,d,c2,b,rho,zeta], degree reverse lexicographic",
+  "saturation": "zeta*rho*Vhat(1)*Vhat(-1)-1 for degree cases 0,1,2; degree case 3 is the unit ideal without saturation",
+  "primary_theorem_read": "Gwozdziewicz arXiv:alg-geom/9305008v1, Theorem 1.1 p.1 and proof pp.1-2; used on original source line s=r.",
+  "primary_file_note": "The existing literature PDF is local and absent from Git base; its exact input bytes are frozen by SHA-256 above. It was not altered or duplicated."
+}

@@ -1,0 +1,128 @@
+{
+  "package": "M9_ACTUAL_PRIME_ADMISSION",
+  "subclaim": "The frozen M9 source package does not transfer two equation-level degree-three slots to distinct actual normalizer primes and does not supply a source-valid mu<24 bound.",
+  "base_commit": "1438fad0608a57f81dfb561c9d7a735971924fc7",
+  "candidate": "research/coord-20260924/queue/contact/m9-actual-prime-admission/result.md",
+  "candidate_sha256": "055fda7045ceb8ecdc3d8f77074bb24c4924c6c2b6f4603c8374e8b979973e53",
+  "candidate_patch": "research/coord-20260924/queue/contact/m9-actual-prime-admission/candidate.patch",
+  "candidate_patch_sha256": "596b213a6bb362a37d018ebfd6bfbbd580823ffea51d21c3baafa220ac98a22d",
+  "status": "AUTHOR-PROOF; scoped no-go for the current inference; fresh independent review pending",
+  "result_class": "No-go for the current slot-to-prime and mu<24 inferences; no actual-source countermodel, exclusion, or promotion.",
+  "review_scope": "Audit the exact source hypotheses, all-root divisor restriction and full-J identities, the distinction between actual q_B maps and the equation-level degree-three controls, and the non-claims about source realization and upper bounds.",
+  "inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "0e7b82c90dc2cc8366637c1e5f6df01e90d99b8c878d443e705faf62743a52b0",
+      "use": "Current scoped M9 claims, evidence references, conditional source-boundary cost, and open next test."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "use": "Actual row-8c source chart, named source primes, and target-curve endpoint hypotheses."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "use": "Independent scoped audit of the source chart and its limits."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/freeze.json",
+      "sha256": "328bd683c114291a359172b216f6dd183911688bba47d3128fefe11c868a55b8",
+      "use": "Pinned inputs and source provenance for the actual chart."
+    },
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "snapshot_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+      "use": "Archived same-source smooth completion and boundary blowup interface, as pinned by the reviewed source-tree result."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "use": "Actual order-three restrictions on M0 and M1; conditional cube route and its exact missing all-branches correspondence."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+      "use": "Independent scoped review of the source-divisor result."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md",
+      "sha256": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174",
+      "use": "Exact full local divisor restriction identity and unassigned actual delta_B and component terms."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md",
+      "sha256": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706",
+      "use": "Independent audit of the exact accounting identity and the modulo-three limitation."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "use": "Actual rational q_B maps, full pullback intersection sum, and per-prime RH identity."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "use": "Independent audit of actual normalizer-prime correspondence, complete components, and scope."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json",
+      "sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd",
+      "use": "Pinned proof provenance for the source-boundary RH result."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/result.md",
+      "sha256": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213",
+      "use": "Pointwise full-J identity and conditional local implication at an actual simple-root M_i incidence."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/review-luna-max/review.md",
+      "sha256": "b668ca9402bc5040b29b9f8595dd954bc04809b7a7e7f14bc721eebec17ac63d",
+      "use": "Independent scoped review of the pointwise source-Jacobian result."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+      "use": "All-root equations, complete residual terms, and degree-three curve-level ledger that passes them."
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+      "use": "Independent audit confirms the profile is curve-level and does not realize a Keller source."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/result.md",
+      "sha256": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074",
+      "use": "Source boundary graph no-go for one B meeting both M0 and M1."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md",
+      "sha256": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807",
+      "use": "Independent review confirms the one-B exclusion and permits separate B primes."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/result.md",
+      "sha256": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30",
+      "use": "Two-slot degree-three equation ledger; explicit nonclaim that it is not an actual source realization."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md",
+      "sha256": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f",
+      "use": "Independent audit of all roots, RH terms, and the equation-level-only status."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/result.md",
+      "sha256": "0e3913c543b49c803995f2d6fad7e5aac260b6000fc08d091a514d72d88c4aec",
+      "use": "Conditional mu>=24 cost for distinct actual marked degree-three primes."
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m9-split-primes-source-adapter/review-luna-low/review.md",
+      "sha256": "227bdb083c7457458e5870731cd22b6883dfcbbf6ec90bfe1847103af00cfb8c",
+      "use": "Independent audit confirms the lower bound remains conditional and provides no upper bound."
+    }
+  ],
+  "first_gap": "An actual all-root, all-prime incidence theorem linking the curve slots to q_B maps while retaining every rho, beta, k, contact, and exceptional term; separately, a source-valid mu<24 bound.",
+  "next_test": "Resolve one selected simple root on a common source completion and compute all actual components over Gamma_i and Gamma_3, including retained-source, missing, and exceptional terms.",
+  "independent_reviewer": "pending; controller will queue a fresh Luna review when a thread is free"
+}

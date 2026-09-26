@@ -1,0 +1,24 @@
+{
+  "reviewer": "independent Luna Low",
+  "verdict": "PASS",
+  "base_commit": "b0570961b84f500bc7c2e01f92714d3a2ed9152a",
+  "packet": "../",
+  "review_sha256": "70cf8f99e4e65bd9c44733c1d85bbecf997c0c6712354ce7b8229cb15771b61c",
+  "artifact_hashes_verified": {
+    "result.md": "4bc5fca4adc4299bf6b37a412b9c9746c0e6de7a031d1b7e679d4d63aa9b4256",
+    "verify_uniform_r4.py": "44503c22ea8d2deffd693f8d8f6af5cbcb528e9f0b1c64976e904f10b49e3c58",
+    "candidate.patch": "802f271b0d7b93df8cade25415d7628e06950f0e8d9220ec4a602a6a0fe822fa"
+  },
+  "input_hashes": "All input hashes in packet freeze.json match git show <base>:<path>.",
+  "patch_replay": "candidate.patch applies in detached worktree at base and recreates result.md and verify_uniform_r4.py byte-for-byte.",
+  "verifier": "timeout 120s python3 research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/verify_uniform_r4.py",
+  "verifier_exit_code": 0,
+  "verifier_elapsed_seconds": 15.5,
+  "verifier_output": [
+    "PASS: (2, 2, 5) (22, 58, -10)",
+    "PASS: (3, -1, 2) (34, 88, -15)",
+    "PASS: (4, 1, 4) (46, 118, -16)",
+    "LIMIT: exact family is obstructed at R4; residual local range nu>=ceil(9n/4)"
+  ],
+  "status": "Review only; no promotion or push."
+}

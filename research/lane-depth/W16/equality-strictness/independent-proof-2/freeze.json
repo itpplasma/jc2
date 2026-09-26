@@ -1,0 +1,20 @@
+{
+  "base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "candidate": "research/controller-20260925/w16-equality-strictness/candidate.md",
+  "candidate_sha256": "bc684b0404a95068a39320fdd4724ab635b2dbd1173ad7e97c2109c583c54382",
+  "candidate_checker": "research/controller-20260925/w16-equality-strictness/check_candidate.py",
+  "checker_sha256": "ba4e35ecae1de8e573ddb77b6961f60a674593997ece4f565475942dee0edf2d",
+  "queue_capsule": "docs/queue/w16.yaml",
+  "target": "docs/target.md",
+  "review": "research/lane-depth/W16/equality-strictness/independent-proof-2/review.md",
+  "review_sha256": "7f48d60ab64b47cd3899fa766ae46e338fb2b4598adf668b037c89f34aa8aca8",
+  "verdict": "PASS WITH EXACT SCOPE",
+  "checker_result": "48 exact algebra/control checks passed; independent proof review: PASS WITH EXACT SCOPE.",
+  "nonclaims": [
+    "No W16 graph node accepted or closed",
+    "No source/chart admission",
+    "No unrestricted JC2 result",
+    "No novelty claim",
+    "Checker is only a consistency check"
+  ]
+}

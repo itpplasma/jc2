@@ -1,0 +1,48 @@
+// Necessary exact system for the (3,9,3) Lemma-R chain.
+// Parameter translation places the marked simple root at s=0.
+// Intermediate-u and x translations set the constant terms of E and B to 0.
+// The auxiliary square-root coefficients are eliminated recursively.
+ring R=0,(s,a2,a1,b2,b1,e2,e1),dp;
+poly E=s^3+e2*s^2+e1*s;
+poly B=E^3+b2*E^2+b1*E;
+poly X=s+B;
+poly A=X^3+a2*X^2+a1*X;
+poly Y=A+E;
+matrix Cy=coeffs(Y,s);
+if (nrows(Cy)!=28) { ERROR("wrong Y degree"); }
+poly D=Y/s;
+matrix Cd=coeffs(D,s); // ascending powers of s
+if (nrows(Cd)!=27) { ERROR("wrong quotient degree"); }
+list h;
+h[14]=poly(1); // coefficient of s^13
+int d,k,i,j;
+poly known;
+for (d=25; d>=13; d=d-1)
+{
+  k=d-13;
+  known=0;
+  for (i=0; i<=13; i=i+1)
+  {
+    j=d-i;
+    if (j>=0 && j<=13 && i<=j && i!=k && j!=k)
+    {
+      if (i==j) { known=known+h[i+1]*h[j+1]; }
+      else { known=known+2*h[i+1]*h[j+1]; }
+    }
+  }
+  h[k+1]=(Cd[d+1,1]-known)/2;
+}
+poly H=0;
+for (i=0; i<=13; i=i+1) { H=H+h[i+1]*s^i; }
+poly Remainder=D-H^2;
+matrix Cr=coeffs(Remainder,s);
+ideal I;
+for (i=1; i<=13; i=i+1) { I=I,Cr[i,1]; }
+I=simplify(I,2);
+print("necessary ideal has 13 generators in 6 effective parameters (plus unused s):");
+print(size(I));
+ideal G=std(I);
+print("standard basis size:"); print(size(G));
+if (size(G)==1 && G[1]==1) { print("UNIT IDEAL over Q"); }
+else { print("NONUNIT ideal over Q; candidate relaxation survives"); }
+quit;

@@ -1,0 +1,103 @@
+{
+  "field": "Q(i)(a), a nonzero; residues specialized to a=1",
+  "localizations": {
+    "A": "D(x*(x^2+1))",
+    "B0,B1,B2": "D(x)"
+  },
+  "variables": [
+    "x",
+    "y",
+    "a",
+    "z",
+    "u",
+    "v"
+  ],
+  "check_count": 44,
+  "checks": [
+    "polynomial_positive_J",
+    "polynomial_positive_area",
+    "A_J",
+    "A_factorization",
+    "A_G_dx",
+    "A_G_dy",
+    "A_H",
+    "A_plus_P",
+    "A_plus_Q",
+    "A_plus_area",
+    "A_minus_P",
+    "A_minus_Q",
+    "A_minus_area",
+    "A_all_boundary_indices",
+    "A_deleted_gluing_mismatch",
+    "B0_J",
+    "B0_area",
+    "B1_J",
+    "B1_factor",
+    "B1_no_affine_x0",
+    "B1_normalization",
+    "B2_J",
+    "B2_factor",
+    "B2_no_affine_x0",
+    "B2_normalization",
+    "B2_G_dx",
+    "B2_G_dy",
+    "B2_H_canonical",
+    "B2_recover_x",
+    "B2_recover_y",
+    "B2_inverse_identity",
+    "B2_polynomial_lift",
+    "B0_complete_area",
+    "B1_log_area",
+    "B2_complete_area",
+    "complete_unweighted_residues_all_controls",
+    "retained_1/(z-i)_1",
+    "retained_1/(z-i)_-1",
+    "retained_z_1",
+    "retained_z_-1",
+    "B2_complete_weighted_residues",
+    "B2_all_marks_and_ramification",
+    "mutated_J_rejected",
+    "mutated_primitive_rejected"
+  ],
+  "point_order": [
+    "finite_missing_i",
+    "finite_missing_minus_i",
+    "infinity_u0",
+    "infinity_uinf"
+  ],
+  "unweighted_residues": {
+    "B0": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "B1": [
+      "-1",
+      "-1",
+      "1",
+      "1"
+    ],
+    "B2": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "B2_weighted_residues": {
+    "1/(z-i)": {
+      "finite_missing_i": "4",
+      "finite_missing_minus_i": "0",
+      "infinity_u0": "-2",
+      "infinity_uinf": "-2"
+    },
+    "z": {
+      "finite_missing_i": "0",
+      "finite_missing_minus_i": "0",
+      "infinity_u0": "-2",
+      "infinity_uinf": "2"
+    }
+  },
+  "scope": "Exact controls and identities; no polynomial Keller counterexample."
+}

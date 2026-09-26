@@ -1,0 +1,100 @@
+{
+  "task": "W16/delta-one-survivor-lifts/square-resonance",
+  "date": "2026-09-25",
+  "status": "ENDPOINT-LOCAL CONTROL; FULL ARRAY UNRESOLVED",
+  "base_commit": "b16ccaa51b28fce3bd21aa82c21215c774082b1b",
+  "scope": "Low ordinary-t endpoint for one same pair in the selected carrier. Derives the Bezout criterion and proves membership-level first-jet freedom; the explicit control fails target source degrees and full power support.",
+  "inputs": [
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "56711e1272fa58a7c86ab12e9556636eef29b42244008e80a1384bf5ad9626d6"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/result.md",
+      "sha256": "5ab559b475f32e88b3527ca7358498d050ee0eee04a4a856de6e505b0f70fc60"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/freeze.json",
+      "sha256": "2a617029d9113ad093f8f7757dc7467adf4d52d3ad4c9d836f18e06bf2e615a3"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md",
+      "sha256": "352799ad3140c3868e95c5698e3579bdd44722070ae95365dfe19cb871eb2f6a"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/freeze.json",
+      "sha256": "60d3b1c2f878ce73b43ceae17e27f6a3c7a5ae9696139d026b7c60a7e5561538"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/reproduce.py",
+      "sha256": "67cbafa1b4aa15fe28fc496d3fc26a7091b442c6431d2bc2a93fc8824bdfbf21"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "ff11d498f57a23f8f483c932d43e6a27368a26c5f6a608d8d9d2a444806eb9b0"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-boundary-20260925/result.md",
+      "sha256": "9a0cfb3648cfbce68055d327c1788f9cc3f16c03005c9e808f4d263778d8fa26"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-boundary-20260925/freeze.json",
+      "sha256": "fa61e24f6bff811653fba3c1cfcd097ad1a6e6091e9ac289bf2d8393f6d8971b"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-endpoint-chain-20260925/result.md",
+      "sha256": "3bb4bfcedfd16521252fcf88c2cf0d0a7da0889e76a8c2938ea8b2e0479b6b5b"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-endpoint-chain-20260925/freeze.json",
+      "sha256": "2e09a913c47cceb43d93dac32840d7bb94b6f0862faa591d77075892e88d7880"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-endpoint-chain-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "cebb8566015c59b9f8abbf9a8aa9f145dd59de33acd52185087fce240c4b5b96"
+    }
+  ],
+  "source_worktree_patch": {
+    "base_commit": "b16ccaa51b28fce3bd21aa82c21215c774082b1b",
+    "scope": "Only the two new candidate files result.md and verify_low_endpoint.py, exactly as represented by candidate.patch; no shared or pre-existing source files are edited.",
+    "sha256": "c93d8e5f87be478e05a0e150df7f489d0de1ff980cdd0e8513b4cb54a1b7772b"
+  },
+  "candidate": {
+    "result": {
+      "path": "result.md",
+      "sha256": "ce456d7b13d505ba5a17b525ba86e9490bce2d51f5e6b6d3eebd5d3f4557174e"
+    },
+    "verifier": {
+      "path": "verify_low_endpoint.py",
+      "sha256": "f77d667a19f192aaa046c66988faa45794674a9e44168245ee09e04b538b1267"
+    },
+    "patch": {
+      "path": "candidate.patch",
+      "sha256": "c93d8e5f87be478e05a0e150df7f489d0de1ff980cdd0e8513b4cb54a1b7772b"
+    }
+  },
+  "result": "For f=P(s,0), u=P_t(s,0), g=Q(s,0), v=Q_t(s,0), the endpoint is f*v-u*g=kappa and is a Bezout equation with a free polynomial parameter when gcd(f',g')=1. The selected ring realizes arbitrary first jets locally. A nonzero-kappa witness satisfies the bottom power coefficients and membership but fails the target degrees/support.",
+  "first_gap": "Couple the low ordinary-t endpoint to full power support, all Jacobian rows, all literal membership rows, and the retained high leading profiles on one same pair.",
+  "verification": {
+    "command": "python3 research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-low-endpoint-jets-20260925/verify_low_endpoint.py",
+    "oracle": "Exact SymPy coefficient extraction for the local endpoint, W0/W1 and sample padded H rows; the proof of the general Bezout criterion is stated in result.md."
+  },
+  "review_request": "Check the Bezout solution family, the ring first-jet lift, the exact sample H and power calculations, and the stated carrier mismatch. No full-array verdict is claimed.",
+  "nonclaims": [
+    "No full nonzero-kappa source-profile array or exclusion.",
+    "No uniform all-array result for any of the three profiles.",
+    "No source admission, W16 closure, or JC2 conclusion."
+  ]
+}

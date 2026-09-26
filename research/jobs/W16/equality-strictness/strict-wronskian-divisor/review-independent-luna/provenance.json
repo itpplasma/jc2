@@ -1,0 +1,29 @@
+{
+  "review_type": "fresh independent mathematical audit",
+  "reviewed_result": "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md",
+  "reviewed_result_sha256": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+  "reviewed_patch": "research/jobs/W16/equality-strictness/strict-wronskian-divisor/candidate.patch",
+  "reviewed_patch_sha256": "eff65fd062d224ba001246c4593e557527a18a7ef9385e82082e063f1dd9fdd4",
+  "pinned_base_commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+  "base_commit_exists": true,
+  "result_path_at_base": false,
+  "patch_scope": "additive new-file result.md; patch digest matches git diff --no-index /dev/null result.md",
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Conditional on terminal key-form hypotheses and all-r equality exclusion; selected q_chart=1, n=3, beta(s)=s coefficient carrier only.",
+  "fresh_review_prompt": "Independently reconstruct strict degree ranges, Wronskian factorization/sign/endpoints, common-power deduction including constant r, all Jacobian and membership rows, and root-specialized equations; directly check post-review additions; report first invalid bridge or PASS WITH SCOPE.",
+  "input_hashes_verified": {
+    "research/controller-20260925/w16-equality-strictness/candidate.md": "bc684b0404a95068a39320fdd4724ab635b2dbd1173ad7e97c2109c583c54382",
+    "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626",
+    "research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md": "591477998e0838d248bfb89851633ce24e0c7d2de8c341e775cecb6be4040605",
+    "research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json": "c1e01e8af77ed7c68c0d53824ac96c96f4e5d2c70a71817e563aa1e6de9f7e87",
+    "research/coord-20260924/queue/w16/terminal-keyform/result.md": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05",
+    "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479",
+    "research/coord-20260924/queue/w16/terminal-keyform/freeze.json": "51bf22899ed32fe105dc05eda682750f24aeefb2927204dc6517f9cbd413fdb3",
+    "research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md": "57e1c3edaf6a8babf6fe0077ba98321183378696f24c378b51a0daa24b272aa7",
+    "research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-max/review.md": "53c46fd0de8666bdb078f7f520d85dfca3c2a8678cd74ef0d5cdc8ccccc830fa",
+    "research/coord-20260924/queue/w16/first-loss-membership-coupling/candidate.patch": "30c92e73fc4f0af82ecd99e1c77c819eee87c68f8cd1589dbb8125b955fb6e98",
+    "research/coord-20260924/queue/w16/first-loss-membership-coupling/freeze.json": "fd6513d4dfc7eab810c53b2de5b05f8e2e287343f1fdbddb2a926cb018b78dd7"
+  },
+  "review_file": "review.md",
+  "author_embedded_review_claims_used_as_evidence": false
+}

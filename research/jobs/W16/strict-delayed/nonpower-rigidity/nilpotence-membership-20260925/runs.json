@@ -1,0 +1,31 @@
+{
+  "singular_version": "4.4.1",
+  "coefficient_field": "Q, via Singular characteristic-zero ring R=0",
+  "runs": [
+    {
+      "input": "power_membership.sing",
+      "ideal": "unsaturated 59-variable quotient isomorphic to the original ideal modulo its 16 independent linear pivot relations",
+      "algorithm": "modStd(I,1), dp; query powers 1 through 8 and lift a rational certificate on a zero remainder",
+      "limit_seconds": 120,
+      "exit_status": 124,
+      "stdout": "empty",
+      "verdict": "no basis or power membership result"
+    },
+    {
+      "input": "radical_power_membership.sing",
+      "ideal": "unsaturated 50-variable, 177-generator nilpotent quotient",
+      "algorithm": "modStd(I,1), dp; query image(gamma*kappa) powers 1 through 8 and lift a rational certificate on a zero remainder",
+      "limit_seconds": 120,
+      "exit_status": 124,
+      "stdout": "empty",
+      "verdict": "no basis or power membership result"
+    }
+  ],
+  "independent_checks": {
+    "python_compile": "pass",
+    "linear_quotient_builder": "pass: 296 source rows, 37 homogeneous linear rows, rank 16, 59 variables, 239 generators",
+    "nilpotence_checker": "pass: exponents 2,2,4,6; coordinate ideal power 11",
+    "radical_quotient_builder": "pass: 50 variables, 177 generators, unique Rabinowitsch row removed"
+  },
+  "certificate_files_written": []
+}

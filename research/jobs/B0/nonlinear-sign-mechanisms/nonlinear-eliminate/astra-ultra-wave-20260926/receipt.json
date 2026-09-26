@@ -1,0 +1,100 @@
+{
+  "field": "Q for executable examples; C for theorem",
+  "sympy_version": "1.14.0",
+  "variable_order": [
+    "y",
+    "x"
+  ],
+  "runtime_base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "checker_sha256": "e5fedfbb7370aca4f51da8fc276a32f1cd2e47e4d675777d3707fa384068a2be",
+  "checks": {
+    "five_original_y_rows": true,
+    "cubic_full_jacobian": true,
+    "cubic_constant_coefficient": true,
+    "recurrence_replay_1_to_12": true,
+    "pole_replay_1_to_12": true,
+    "polynomial_positive_control": true,
+    "rational_positive_control": true,
+    "polynomial_truncation_negative_control": true,
+    "rational_exactness_repeated_root": true,
+    "mutation_detected": true,
+    "whole_source_T_identity": true
+  },
+  "rational_control_jacobian": "-3/16",
+  "truncated_control_jacobian": "3*x**6*y/8",
+  "recurrence_replays": [
+    {
+      "n": 1,
+      "recurrence": true,
+      "pole_leading_coefficient": "-1/2",
+      "pole_formula": true
+    },
+    {
+      "n": 2,
+      "recurrence": true,
+      "pole_leading_coefficient": "3/8",
+      "pole_formula": true
+    },
+    {
+      "n": 3,
+      "recurrence": true,
+      "pole_leading_coefficient": "-5/16",
+      "pole_formula": true
+    },
+    {
+      "n": 4,
+      "recurrence": true,
+      "pole_leading_coefficient": "35/128",
+      "pole_formula": true
+    },
+    {
+      "n": 5,
+      "recurrence": true,
+      "pole_leading_coefficient": "-63/256",
+      "pole_formula": true
+    },
+    {
+      "n": 6,
+      "recurrence": true,
+      "pole_leading_coefficient": "231/1024",
+      "pole_formula": true
+    },
+    {
+      "n": 7,
+      "recurrence": true,
+      "pole_leading_coefficient": "-429/2048",
+      "pole_formula": true
+    },
+    {
+      "n": 8,
+      "recurrence": true,
+      "pole_leading_coefficient": "6435/32768",
+      "pole_formula": true
+    },
+    {
+      "n": 9,
+      "recurrence": true,
+      "pole_leading_coefficient": "-12155/65536",
+      "pole_formula": true
+    },
+    {
+      "n": 10,
+      "recurrence": true,
+      "pole_leading_coefficient": "46189/262144",
+      "pole_formula": true
+    },
+    {
+      "n": 11,
+      "recurrence": true,
+      "pole_leading_coefficient": "-88179/524288",
+      "pole_formula": true
+    },
+    {
+      "n": 12,
+      "recurrence": true,
+      "pole_leading_coefficient": "676039/4194304",
+      "pole_formula": true
+    }
+  ],
+  "all_passed": true
+}

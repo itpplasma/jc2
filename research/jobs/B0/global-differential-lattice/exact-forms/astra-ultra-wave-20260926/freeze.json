@@ -1,0 +1,55 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "patch_sha256": "742f0acfc72f41c95058884a5fe81d856296fb6c9bbc9919585a544f68ee1410",
+  "patch_scope": "Only result.md, certificate.py, certificate.json in this worker subtree; freeze metadata excluded to avoid self-reference",
+  "files": {
+    "result.md": "29c28e6143b673b5b93da3558d9f771beab447d464fb7a2a850d194a27236f6e",
+    "certificate.py": "fe7d6db98183cda5c14fa6a23666109ba34193174e5e7fafc9e420014af154eb",
+    "certificate.json": "f20cb7f913b8d05b5005e351fedbb696c7b775a756ced0a071bfd8c567a4828b"
+  },
+  "inputs": [
+    {
+      "path": "/Users/ert/.codex/skills/math-frontier/SKILL.md",
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "/Users/ert/proj/jc2/scripts/proof_context.py",
+      "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b"
+    },
+    {
+      "path": "/tmp/jc2-low-first-20260926/B0-42.md",
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
+    },
+    {
+      "path": "/tmp/jc2-low-first-20260926/B0-52.md",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    }
+  ],
+  "archive_inputs": [
+    {
+      "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md",
+      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
+    },
+    {
+      "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md",
+      "sha256": "883590e8b3768af60732c160b1d9b1ce693f2990e99c4ffaef884f8ce8a935a7"
+    },
+    {
+      "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md",
+      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+    }
+  ],
+  "job_output_sha256": "d059154dbcf4e6ba263dd8b6c1476f90ebb2a4700d95e5ff6c0613a429e20b7f",
+  "coefficient_field": "Q(x,y); point valuations over Q(i); shifted curve Q(x)[t]/(t^2-(x^2+1)^2+2)",
+  "localization": "C[x,y,1/(x(x^2+1))]",
+  "independent_review": "pending; worker does not promote",
+  "validation": "70 exact checks; polynomial positive, logarithmic negative, nonconstant-J deliberate mutation"
+}

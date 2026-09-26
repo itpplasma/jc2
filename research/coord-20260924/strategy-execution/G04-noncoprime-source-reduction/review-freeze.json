@@ -1,0 +1,10 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "origin_main_at_freeze": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/G04-noncoprime-source-reduction/result.md",
+  "candidate_sha256": "b0bd6b19bf0b111aace4e58b62fd9f72e7677ff033693aeba61c2ba6e4c3aea9",
+  "candidate_new_file_patch_sha256": "20939c68c18065746764b36419b35b2716e3246d169ec20e83695231d0b950c0",
+  "patch_hash_method": "sha256sum of `git diff --no-index --binary /dev/null research/coord-20260924/strategy-execution/G04-noncoprime-source-reduction/result.md` output",
+  "scope": "Discovery/no-go delimitation: pole-semigroup control and source-Jacobian adapter for the specified noncoprime degree class; no actual-source exclusion or JC2 conclusion.",
+  "unrelated_worktree_state": "Pre-existing untracked research preserved; HEAD and origin/main matched at freeze."
+}

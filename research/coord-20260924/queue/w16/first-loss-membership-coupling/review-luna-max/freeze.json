@@ -1,0 +1,49 @@
+{
+  "review_path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-max/review.md",
+  "review_sha256": "53c46fd0de8666bdb078f7f520d85dfca3c2a8678cd74ef0d5cdc8ccccc830fa",
+  "disposition": "PASS WITH SCOPE",
+  "reviewer": "independent Luna Max reconstruction",
+  "author_base_commit": "608cbe36ec7d0fa6b5958ff065f3b2368058a3eb",
+  "immutable_result_commit": "9d70ff7919097756f093bb479e51e565ed7570ff",
+  "review_inputs": [
+    {
+      "path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md",
+      "sha256": "57e1c3edaf6a8babf6fe0077ba98321183378696f24c378b51a0daa24b272aa7"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/candidate.patch",
+      "sha256": "30c92e73fc4f0af82ecd99e1c77c819eee87c68f8cd1589dbb8125b955fb6e98"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/freeze.json",
+      "sha256": "fd6513d4dfc7eab810c53b2de5b05f8e2e287343f1fdbddb2a926cb018b78dd7"
+    },
+    {
+      "path": "AGENTS.md",
+      "revision": "author base commit",
+      "sha256": "8fbe9cac3fb4699ab3bbe15bdb517503c95c22c1ee0b0b3a8cb12e5998b00140"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/deeper-one-root/result.md",
+      "sha256": "2a453a9565b9e207150efb49e0a3f4559c47134f90091d7956d3bfe91fedf035"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/equality-repair-v2/result.md",
+      "sha256": "1e8870d93f1e77ca6bca5623c41a9ebcf39e3522051fe84acc07b88de4784411"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/lower-jacobian-membership/result.md",
+      "sha256": "dfcec39b42b61aa98ced7f0f18b6d7b570991726f9525898a58f540b3ac7adbf"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    }
+  ],
+  "independence_note": "The existing Luna Low review was not used as mathematical evidence.",
+  "scope": "Selected q_chart=1, n=3, beta=s positive-M lower-bound equality coefficient system only; no chart admission, M=0, strict degree, q_chart>1, literal integrality, or unrestricted JC2."
+}

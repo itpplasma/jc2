@@ -1,0 +1,22 @@
+{
+  "task": "W16/equality-strictness/hostile-algebra",
+  "base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "candidate": {
+    "path": "research/controller-20260925/w16-equality-strictness/candidate.md",
+    "sha256": "bc684b0404a95068a39320fdd4724ab635b2dbd1173ad7e97c2109c583c54382"
+  },
+  "checker": {
+    "path": "research/controller-20260925/w16-equality-strictness/check_candidate.py",
+    "sha256": "ba4e35ecae1de8e573ddb77b6961f60a674593997ece4f565475942dee0edf2d"
+  },
+  "starting_proof": {
+    "path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md",
+    "blob_at_base": "1efa8eebb76e13f70202718f4111aed3d9a49a1c"
+  },
+  "output": {
+    "path": "research/lane-depth/W16/equality-strictness/hostile-algebra/result.md",
+    "sha256": "ef598ab944436c7523b619a098180c0329a40033dcc359ac5ed7fb45c7c29e83"
+  },
+  "disposition": "PASS of checked algebra; no symbolic counterexample found. Not the independent full proof review; no promotion.",
+  "replay": "python3 research/controller-20260925/w16-equality-strictness/check_candidate.py; 48 exact algebra/control checks passed"
+}

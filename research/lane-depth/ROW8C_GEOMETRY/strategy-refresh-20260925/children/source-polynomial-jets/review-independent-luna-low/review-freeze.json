@@ -1,0 +1,20 @@
+{
+  "reviewer": "independent Luna Low",
+  "verdict": "PASS WITH SCOPE",
+  "review": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/review-independent-luna-low/review.md",
+  "review_sha256": "d0474f7c4623fbfbab918197eed5788d9cb5854eb9e547727b68afb788a7f12c",
+  "base_commit": "99e6908c17286b38e0cc497e09fe5fe709efb00a",
+  "author_base_commit": "2bbc15bc041e8fed4a4b961c449d4336924e81e5",
+  "candidate_inputs": [
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/result.md", "sha256": "f2a832e2b44074cba0031be8938e6c49231f4fc6f1e9c79368897f0a06fbbcc8", "status": "untracked at review freeze"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/candidate.patch", "sha256": "48ecc31cc25d8e3540c40efc1fdf825f255be6bad9b66df57b80e6251217276e", "status": "untracked at review freeze"}
+  ],
+  "source_pins_verified": [
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md", "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71", "ref": "2bbc15bc041e8fed4a4b961c449d4336924e81e5"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md", "sha256": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc", "ref": "2bbc15bc041e8fed4a4b961c449d4336924e81e5"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md", "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b", "ref": "2bbc15bc041e8fed4a4b961c449d4336924e81e5"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md", "sha256": "6900d8e01c63dca4089cd3ad27bb3afd686a82d6ab033bcb9bb55a0510ca6cd8", "ref": "2bbc15bc041e8fed4a4b961c449d4336924e81e5"},
+    {"path": "docs/proof-graph.yaml", "sha256": "025373e649d0fdd1aef3517bd27695dc03293be6", "ref": "99e6908c17286b38e0cc497e09fe5fe709efb00a", "role": "non-premise context"}
+  ],
+  "patch_scope": "Only review.md and review-freeze.json under review-independent-luna-low/; no candidate, graph, queue, shared document, commit, or push changes."
+}

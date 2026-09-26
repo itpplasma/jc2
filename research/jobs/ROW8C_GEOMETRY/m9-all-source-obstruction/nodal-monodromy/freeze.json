@@ -1,0 +1,50 @@
+{
+  "packet": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy",
+  "date": "2026-09-25",
+  "assignment_base_commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+  "candidate_base_commit": "7780bc1ca9b4e31a2990592e04a98e46a3de68cf",
+  "claim_scope": "Same-source inclusion U=A2\\S into W=A2\\D0 for the fixed hypothetical Keller source; kernel generators from E=S\\D0 and exact missing meridian data for deciding source monodromy factorization.",
+  "disposition": "SCOPED BLOCK: exact normally generating meridians and factorization criterion identified; actual E components and source permutations unavailable in frozen source data.",
+  "result": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md",
+    "sha256": "4254e1c395fb90ef678beaff8e9b2e9e6e4bd1a0169b0b3b6fbef72255aca327"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/candidate.patch",
+    "sha256": "fa54b7d18f840d843fb33710c655b0c349333e626433c9e6d80d8540f6242992",
+    "scope": "Add-only result.md; no shared state or prior capsule edited."
+  },
+  "mathematical_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925-source-factorization/result.md",
+      "sha256": "2c5d734bcf6f83a50f31a5e591c0e8f07b6049131d3b1dadbffa6820614c42e8"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925-source-factorization/freeze.json",
+      "sha256": "f3786ecd3d8f7567e1d60711984a46d7b08cf82e631b40ed578b8c64eb83ca15"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md",
+      "sha256": "cad81a9bcaf37763576e807245740cde7e53b3b7395dc1918a76a76a01200ffe"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-independent-luna-low/review.md",
+      "sha256": "ef789e7406c9dc60cf28292b2ea151f47f7f303c40f3e34a2470d0cca271face"
+    }
+  ],
+  "independent_review": "Not performed. No exact oracle run; this packet records the topological kernel criterion and a source-data block.",
+  "nonclaims": [
+    "No enumeration of E or proof that E is empty.",
+    "No actual-source meridian permutation, factorization, or nonfactorization.",
+    "No seven global based paths or common labelled sheet action.",
+    "No m=9 exclusion, Keller counterexample, or JC2 result."
+  ]
+}

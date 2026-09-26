@@ -1,0 +1,8 @@
+posB_x3_x1 reached layer 2 branches 1 live 3 - 3 t 0.1 verdict {'NONEMPTY': 1}
+posA_x4_x2 reached layer 4 branches 2 live 5 - 5 t 0.1 verdict {'NONEMPTY': 1, 'EMPTY': 1}
+negC_x5_x2 reached layer 5 branches 1 live 6 - 6 t 0.1 verdict {'EMPTY': 1}
+posD_x6_x3 reached layer 7 branches 5 live 6 - 8 t 0.1 verdict {'NONEMPTY': 1, 'EMPTY': 4}
+posE_x8_x4 reached layer 10 branches 13 live 7 - 11 t 0.9 verdict {'NONEMPTY': 2, 'EMPTY': 11}
+posF_x6_x4 reached layer 8 branches 3 live 6 - 9 t 0.1 verdict {'EMPTY': 3}
+neg_6_9_xy2 reached layer 13 branches 1 live 8 - 8 t 0.1 verdict {'EMPTY': 1}
+neg_6_9_x2y reached layer 13 branches 2 live 7 - 8 t 0.1 verdict {'EMPTY': 2}

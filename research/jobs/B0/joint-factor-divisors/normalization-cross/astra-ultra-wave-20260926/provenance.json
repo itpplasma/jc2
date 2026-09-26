@@ -1,0 +1,19 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "inputs_sha256": {
+    "research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd",
+    "research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec",
+    "research/jobs/B0/joint-factor-divisors/source-cross/astra-ultra-wave-20260926/result.md": "16c5358ad1c005429723bfe0202a4658a4618a77e8924d3a8b6e49e768c1a0a7"
+  },
+  "files_sha256": {
+    "result.md": "0514c3e2a0ecef0fb99f3ee655a0c8df734248a42276cf264e2014938715555d",
+    "certificate.py": "e34239df26608a46cc71f433ccb0ef3e81f5de024e7f33624b48512b1aebec61",
+    "certificate-output.json": "34f02a2adbf75d137f55377ea7ef4882ec6b3d83225847727e0fb3c70165589c"
+  },
+  "worktree_patch_sha256": "80ba2a7090f589ef9b6363ee647538c8b2fc952b1f090852ac1cb21a8580d624",
+  "patch_file": "candidate.patch",
+  "patch_definition": "Ordered no-index patches for result.md, certificate.py, certificate-output.json; provenance and patch exclude themselves.",
+  "verification": "certificate.py PASS; conductor also derived by local Puiseux branch/intersection argument in result.md.",
+  "review": "Fresh independent Luna review required; no promotion."
+}

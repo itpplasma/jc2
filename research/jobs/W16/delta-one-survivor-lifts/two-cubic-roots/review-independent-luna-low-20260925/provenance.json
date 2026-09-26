@@ -1,0 +1,43 @@
+{
+  "review": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-independent-luna-low-20260925/review.md",
+  "base_commit": "4be11e71dc62b745ac4cbd9ecc73cadc80a9d408",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s; fixed d=4,h=2,k=5,a=2,b=5; R2 coefficient only",
+  "disposition": "PASS WITH SCOPE",
+  "frozen_inputs": {
+    "new_result": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-R2-20260925/result.md",
+      "sha256": "53be937c1e3ee591d7ab7f8a4d9af1671a22ce2667f229736d20d1268d1edfc5"
+    },
+    "parent_result": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/result.md",
+      "sha256": "a16f942efbb3c418d0c7b99a70a4578ce8acc2c4220297b269d9ef881b62766a"
+    },
+    "parent_verifier": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/verify_first_rows.py",
+      "sha256": "1e91c780dedc6c21a8f342a7a4a086521c7b30fc9766c246634d86a3e1db0365"
+    }
+  },
+  "source_context": [
+    "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md"
+  ],
+  "checks": [
+    {
+      "command": "git rev-parse --verify 4be11e71dc62b745ac4cbd9ecc73cadc80a9d408^{commit}",
+      "outcome": "base commit resolves exactly"
+    },
+    {
+      "command": "sha256sum <new-result> <parent-result> <parent-verifier>",
+      "outcome": "all three SHA-256 hashes match frozen values"
+    },
+    {
+      "command": "python3 research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/children/dual-root-20260925/verify_first_rows.py",
+      "outcome": "PASS: shared two-root ODE; R1; marked top-two P/Q/W rows; a,b retained; no higher R/J/H rows tested"
+    },
+    {
+      "command": "independent inline Python exact-integer polynomial convolution (low-to-high coefficient lists), truncate B^2-A^5 through z^2 and extract its z^2 coefficient",
+      "outcome": "PASS; deg(Q_A)=22, remainder R^4 mod s^2=1000000000000-8400000000000*s; B^2 coefficient and A^5 coefficient both equal 640 R^12 Q_A^2"
+    }
+  ],
+  "limits": "No J2, membership-row, later-row, full-array, chart-admission, source-transfer, or JC2 conclusion."
+}

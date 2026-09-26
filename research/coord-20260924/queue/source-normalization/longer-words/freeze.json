@@ -1,0 +1,42 @@
+{
+  "base_commit": "8c323cc2c1ef730da32a274d1510796bc0b1d03d",
+  "status": "AUTHOR-PROOF; independent review not requested; no authority edits",
+  "scope": "D0 valuation obstruction for every reduced Jung word of syllable length at least three, over C, in Aff *_S E with each affine syllable outside S and each triangular syllable nonlinear.",
+  "input_sha256": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "research/AGENTS.md": "1330ff78c699c7c44eb22091efef9fd9074392179f0f6062ab408fb8c8fc41cd",
+    "PLAN.md": "eaced3d072a305d9a15bcac2565eb7f37a5da7e18258f4517b1c9ec8b261f405",
+    "docs/proof-graph.yaml": "3d4e4b2b2550302501c930b8e19828446e81c22de0ddeec9bb5decd223cf6a21",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/result.md": "ac306cac8cce0ed42561b0f8872183b5eb4edb4abd3916cce271fbab21eb838d",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/review-luna/review.md": "014fb73431d7d84d581c8eacab0b83e5c2eebc10e1b5cd6ce6443ee8ccdcb4a9",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/freeze.json": "3c6ba922b97418df855e37cee3ffd0cfa465964baf3f9829bc4a43d89eda11cd",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/candidate.patch": "f842a77c6545584940013a17685a6a6013c370e3f5bfdaf0347833d98020563f",
+    "research/coord-20260924/queue/source-normalization/aff-tri-aff/result.md": "d9d5dbf409674976bf7d594ee1887cc097dfb0cf7757cc432c4816d1d8ce4a81",
+    "research/coord-20260924/queue/source-normalization/aff-tri-aff/review-luna/review.md": "40de4614379b27a133d54c37586c885437b2c3017a94a1fce78f03dc318b1d09",
+    "research/coord-20260924/queue/source-normalization/aff-tri-aff/freeze.json": "48828f1f5f7ed0dacde9ed5af4e2631e31cc081f28f4b54eb24b7c5b9451e726"
+  },
+  "input_provenance": {
+    "all_inputs_committed_at_base": true,
+    "one_affine_factor_packet_base": "3450a34d4f6a132eb9520a61b72d3ab3b33fd60b",
+    "aff_tri_aff_packet_base": "cb30d45f1e5ae7d82311c610c0e0a0989f24d840"
+  },
+  "notes": [
+    "The SOURCE_AUTOMORPHISM card was queried from this frozen docs/proof-graph.yaml at this base.",
+    "The two reviewed length-three packets and their frozen manifests were read from the committed input paths pinned above.",
+    "This is an author proof only; no independent review, promotion, queue change, or proof-graph edit is part of this packet.",
+    "candidate.patch contains the exact result.md addition against the frozen base; unrelated shared-worktree changes are excluded.",
+    "The freeze manifest does not self-hash."
+  ],
+  "candidate": "result.md",
+  "candidate_sha256": "8f9298d8dd4c47271bc703b7662910195ccbdbd5117d326690eaafed257b9374",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "862f2a186b1bb7e49c8c468f2845d1ebf76f6a97264757209da9937a38cc6f25",
+  "worktree_patch_sha256": "862f2a186b1bb7e49c8c468f2845d1ebf76f6a97264757209da9937a38cc6f25",
+  "patch_files": [
+    "result.md"
+  ],
+  "output_sha256": {
+    "result.md": "8f9298d8dd4c47271bc703b7662910195ccbdbd5117d326690eaafed257b9374"
+  }
+}

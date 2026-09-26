@@ -1,0 +1,55 @@
+// Exact elimination and syzygy computation for I=C[t,st,s^2*t,s^3*t+s].
+ring r=0,(s,t,a,b,c,d),dp;
+ideal source=a-t,b-s*t,c-s^2*t,d-s^3*t-s;
+ideal K=std(eliminate(source,1..2));
+print("elimination kernel Groebner basis:");
+K;
+print("syzygies of the three displayed kernel generators:");
+syz(K);
+
+ring q=0,(a,b,c,d),dp;
+ideal L=c^2-b*d+c,b*c-a*d+b,b^2-a*c;
+ideal G=std(L);
+print("target-ring Groebner basis:");
+G;
+print("leading exponent vectors in variable order (a,b,c,d):");
+leadexp(G[1]); leadexp(G[2]); leadexp(G[3]);
+print("syzygies:");
+syz(G);
+
+ring src=0,(s,t),dp;
+poly x=t;
+poly y=s*t;
+poly z=s^2*t;
+poly w=s^3*t+s;
+print("source brackets in order {x,y},{x,z},{x,w},{y,z},{y,w},{z,w}:");
+diff(x,s)*diff(y,t)-diff(x,t)*diff(y,s);
+diff(x,s)*diff(z,t)-diff(x,t)*diff(z,s);
+diff(x,s)*diff(w,t)-diff(x,t)*diff(w,s);
+diff(y,s)*diff(z,t)-diff(y,t)*diff(z,s);
+diff(y,s)*diff(w,t)-diff(y,t)*diff(w,s);
+diff(z,s)*diff(w,t)-diff(z,t)*diff(w,s);
+print("cross-multiplied checks for {y,w}=-2*w+y/x and {z,w}=-y*w/x:");
+x*(diff(y,s)*diff(w,t)-diff(y,t)*diff(w,s))+2*x*w-y;
+x*(diff(z,s)*diff(w,t)-diff(z,t)*diff(w,s))+y*w;
+poly r1=z^2-y*w+z;
+poly r2=y*z-x*w+y;
+poly r3=y^2-x*z;
+print("kernel relations and both source derivatives (all must be zero):");
+r1; diff(r1,s); diff(r1,t);
+r2; diff(r2,s); diff(r2,t);
+r3; diff(r3,s); diff(r3,t);
+
+ring fib=0,(b,c,d),dp;
+ideal J0=b^2,b*(c+1),c*(c+1)-b*d;
+ideal P1=b,c;
+ideal P2=b^2,c+1+b*d;
+ideal components=intersect(P1,P2);
+ideal J0gb=std(J0);
+ideal componentsgb=std(components);
+print("x=0 fiber Groebner basis:"); J0gb;
+print("intersection of prime (b,c) and primary (b^2,c+1+b*d):"); componentsgb;
+print("fiber/component ideal equality remainders (all must be zero):");
+reduce(J0[1],componentsgb); reduce(J0[2],componentsgb); reduce(J0[3],componentsgb);
+for (int k=1; k<=size(componentsgb); k++) { reduce(componentsgb[k],J0gb); }
+quit;

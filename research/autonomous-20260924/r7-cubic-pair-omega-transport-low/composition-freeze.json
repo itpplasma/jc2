@@ -1,0 +1,7 @@
+{
+  "base": "008ccc7c5b396f4910d3e938f1f2c3f15261c4b1",
+  "patch_sha256": "ee2d95487e5ec36f48770c8a9b0b5b26aa7b275cb01d6c1c302207b311399e92",
+  "files": {
+    "composition.md": "d199b52a9937c58ebe2ab6bad73cb74b8f7c8f4722f70b1805de25cf28cea31a"
+  }
+}

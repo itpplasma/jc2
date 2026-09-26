@@ -1,0 +1,14 @@
+Command: timeout 120 python3 research/coord-20260924/strategy-execution/G12-elliptic-source-lift/check.py
+Exit: 0
+
+deg(U)=5; deg(U')=4; U' is square-free
+critical values are pairwise distinct; one is 1, none is 0
+independent squarefree reduction: gcd(R,R') mod 17 has degree 0
+independent squarefree reduction: gcd(U',U'') mod 17 has degree 0
+U(2)=1, U'(2)=0, U''(2)!=0
+U^{-1}(1): z=2 (multiplicity 2), z=-203/256, 0, 203/256 (simple)
+P'(x)=15/256*(x^2-4)^2; P(2),P(-2),P(-1),P(0),P(1)=1,-1,-r,0,r
+
+Scope: exact polynomial and critical-value checks only. The mod-17 gcd
+certificates imply the corresponding characteristic-zero squarefreeness;
+they do not construct a family or a Keller source.

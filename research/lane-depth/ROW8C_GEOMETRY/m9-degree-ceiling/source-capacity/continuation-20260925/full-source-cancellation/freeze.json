@@ -1,0 +1,67 @@
+{
+  "package": "ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity",
+  "subtask": "full-source-cancellation",
+  "branch": "main",
+  "head_at_freeze": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "result": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/result.md",
+  "result_sha256_after_review_repairs": "aea3fc5e7db8f4325beb9654ca4c4a33381a90d825346dc1f55833d4ba818c75",
+  "reviewed_result_sha256_before_wording_repairs": "beb617320bbdbb36d3ad6be63bbdd04b8d17df2c90e535ee5f64e03a5ac9d0ce",
+  "review_repairs": [
+    "Changed conclusion to 'no uniform bound is derivable from the pinned inputs.'",
+    "Spelled out source and target affine coordinates in the F=(P,Q) domain notation.",
+    "The source-infinity term remains explicit in equations (1), (4), and (6); signed a_Z remains separate from m=9 contact."
+  ],
+  "independent_review": {
+    "verdict": "PASS-WITH-SCOPE",
+    "first_bad_bridge": "none",
+    "reviewer_model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "execution": "codex exec --ephemeral via /home/ert/code/prompts/scripts/gpt-delegate.sh",
+    "thread_id": "01a0d66e-7959-7ef2-9085-67dcbb204816",
+    "prompt": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/review-prompt.md",
+    "prompt_sha256": "0bfe80032be46c236746e252ff307ee47c7190f5a3bd726fba20c487e8cb552f",
+    "output": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/review.md",
+    "output_sha256": "6628df0189e85625f7bc7116789595b3dc1d5cafab3f50474a878d1cc400e286",
+    "jsonl_log": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/review-events.jsonl",
+    "jsonl_sha256": "211a3391e28f8d6bb183dc2e483cddf406d79cb7e5fa909f7e3e261e437dc613",
+    "stream_log": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/review-stream.log",
+    "stream_sha256": "11f59e1e2022f5d60e8e2af1b3223ce2d98cda310b16f5ead26b826f5409999c",
+    "stream_log_note": "Ignored by the repository's *.log rule and retained in the originating workspace; the committed review.md and review-events.jsonl are the review record.",
+    "scope": "Same hypothetical Keller source, actual finite normalizer, and registered distinct-image m=7/m=9 carriers; no source realization or JC2 conclusion."
+  },
+  "source_artifacts": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md",
+      "sha256": "e3d9fc49ecea68669c06f6a3a19e000ebc0ef3c381cb3a050ffc94f7538489fe"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md",
+      "sha256": "3af536cde1598ba4b8653173d468bbba9df0046401925e1c089c04397ec6eccc"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md",
+      "sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/result.md",
+      "sha256": "7f5abb82833145cdd05c662726f5191bd4f57ac94bad90f926e31ae4525f8ee1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/result.md",
+      "sha256": "c6c97355e6134f4c81ea9741f269e92df8acc9af6d008184f15e1ba67dde0bef"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md",
+      "sha256": "f386219903cf448fb99f0f6448cac6a39543350617c3e915fc848313fc09017b"
+    },
+    {
+      "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md",
+      "sha256": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/result.md",
+      "sha256": "cf1ea67b79a7bb01cd689f1c8db0412ffd0b12901a3658ba7441fa3b252a2cde"
+    }
+  ],
+  "disposition": "NARROWED; exact source-valid cross-ledger residual identities, no uniform ceiling from pinned inputs."
+}

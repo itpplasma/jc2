@@ -1,0 +1,26 @@
+{
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "freeze_scope": "Exact artifact contents; controller freezes encompassing worktree patch before review. No promotion.",
+  "inputs_sha256": {
+    "/Users/ert/.codex/skills/math-frontier/SKILL.md": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md": "883590e8b3768af60732c160b1d9b1ce693f2990e99c4ffaef884f8ce8a935a7",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "proof_context.py job B0/global-differential-lattice/log-lattice stdout": "79e356337196793e7f38f79d2d3208f8dfe5294b94b3f5baf21b2d57185f04b5",
+    "research/jobs/UFC/global-differentials/log-lattice/result.md": "6343985f7625e2ab2ddb2594fbb4afb649812baae4dc70146a835d733852a636"
+  },
+  "ordered_output_manifest_sha256": "575898a45a9728c10cd98a728c70fc41fbc93b724ea5a86bb67afd47a7e8cdb8",
+  "outputs_sha256": {
+    "certificate.json": "0c5f058a6a9a16e9d27f196d47a506e62430ff7e3edd3efc8caa2ab62f0af06e",
+    "certificate.py": "4d3c9da78332eee8332a864c67e2a5d5321f413518d449c45782abce3d216ba0",
+    "result.md": "b0ad445b1c578871ad41a98d41628ee9637a4dc2954b8a31d0730e2efacfec9d"
+  },
+  "python": "3.14.6",
+  "status": "author-level scoped no-go; fresh independent review required",
+  "sympy": "1.14.0",
+  "task": "B0/global-differential-lattice/log-lattice"
+}

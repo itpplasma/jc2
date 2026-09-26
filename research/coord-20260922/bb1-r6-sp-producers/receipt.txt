@@ -1,0 +1,6 @@
+p= t**4 - 2*t**2  q= t**6 + t**3
+I=deg gcd(p',q') = 1  delta2 = 9  delta(oracle A: gaps) = 6
+resultant in t, factors: [(1, 2), (4, 1), (6, 1)]
+t-roots off the cusp: 10  unordered double-point pairs: 5
+distinct image points (by x): 4  -> multibranch points N >= 1: True
+cusp at t=0: ord p' = 1 , ord q' = 2  -> (2,3) cusp, delta 1; oracle B total delta = 1 + pairs = 6

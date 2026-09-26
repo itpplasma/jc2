@@ -1,0 +1,41 @@
+{
+  "base_commit": "6b873915d00f6c70edf8d09a14684ee74e97df5c",
+  "candidate": "result.md",
+  "candidate_sha256": "9455f3cfd22595623308d884231443a1d6449b779e09208d24d8a13511ce7c35",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "b8744764553a51397ca061d3774fcd95671136def1bf0313ecc00016ccec9302",
+  "worktree_patch_sha256": "b8744764553a51397ca061d3774fcd95671136def1bf0313ecc00016ccec9302",
+  "patch_files": [
+    "result.md"
+  ],
+  "input_sha256": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "research/AGENTS.md": "1330ff78c699c7c44eb22091efef9fd9074392179f0f6062ab408fb8c8fc41cd",
+    "PLAN.md": "e22009def7a8ab7c34312c397757043bf629544f368b2d73fb7cf32ee7b51907",
+    "docs/proof-graph.yaml": "5e354f48e4adaae5921e8c646963c3a56cae681f99b8f229daccfd0d68e3acca",
+    "research/connector-20260924/marked-shear-normal-form/proof.md": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+    "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/result.md": "ac306cac8cce0ed42561b0f8872183b5eb4edb4abd3916cce271fbab21eb838d",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/freeze.json": "3c6ba922b97418df855e37cee3ffd0cfa465964baf3f9829bc4a43d89eda11cd",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/candidate.patch": "f842a77c6545584940013a17685a6a6013c370e3f5bfdaf0347833d98020563f",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/review-luna/review.md": "014fb73431d7d84d581c8eacab0b83e5c2eebc10e1b5cd6ce6443ee8ccdcb4a9",
+    "research/coord-20260924/queue/source-normalization/aff-tri-aff/result.md": "d9d5dbf409674976bf7d594ee1887cc097dfb0cf7757cc432c4816d1d8ce4a81",
+    "research/coord-20260924/queue/source-normalization/aff-tri-aff/freeze.json": "48828f1f5f7ed0dacde9ed5af4e2631e31cc081f28f4b54eb24b7c5b9451e726",
+    "research/coord-20260924/queue/source-normalization/aff-tri-aff/review-luna/review.md": "40de4614379b27a133d54c37586c885437b2c3017a94a1fce78f03dc318b1d09",
+    "research/coord-20260924/queue/source-normalization/longer-words/result.md": "8f9298d8dd4c47271bc703b7662910195ccbdbd5117d326690eaafed257b9374",
+    "research/coord-20260924/queue/source-normalization/longer-words/freeze.json": "0e3e919c0c2a811ed65f65dbe901e3f802586a6b439291db89060ab516237325",
+    "research/coord-20260924/queue/source-normalization/longer-words/candidate.patch": "862f2a186b1bb7e49c8c468f2845d1ebf76f6a97264757209da9937a38cc6f25",
+    "research/coord-20260924/queue/source-normalization/longer-words/review-luna-low-rerun/review.md": "7676576e5c2c733cc280577401d6d88c9d1c8cb7e2cb8bfa5c74d8a8063fa130"
+  },
+  "input_provenance": {
+    "all_inputs_committed_at_base": true,
+    "source_commit": "6b873915d00f6c70edf8d09a14684ee74e97df5c"
+  },
+  "status": "AUTHOR-PROOF; fresh independent review pending; no authority edits",
+  "scope": "Complete coefficient-and-translation classification of reduced Jung words of syllable length one or two that satisfy v(XY)=1 in the literal generic D0 chart; no full marked-stabilizer or source-normalization claim.",
+  "notes": [
+    "The candidate is additive and uncommitted; only result.md is included in candidate.patch.",
+    "Reviewed length-three controls and the longer-word induction are frozen by their exact content digests above.",
+    "The freeze manifest does not self-hash."
+  ]
+}

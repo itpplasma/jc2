@@ -1,0 +1,62 @@
+{
+  "fibre_types": [
+    {
+      "kind": "irreducible",
+      "contracted": 0,
+      "omitted": false
+    },
+    {
+      "kind": "double",
+      "contracted": 1,
+      "omitted": false
+    },
+    {
+      "kind": "chain",
+      "contracted": 2,
+      "omitted": false
+    },
+    {
+      "kind": "triple",
+      "contracted": 3,
+      "omitted": true
+    }
+  ],
+  "passports": [
+    {
+      "a": 0,
+      "b": 0,
+      "s": 2,
+      "n": 6
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "s": 1,
+      "n": 5
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "s": 0,
+      "n": 4
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "s": 1,
+      "n": 5
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "s": 0,
+      "n": 4
+    },
+    {
+      "a": 4,
+      "b": 0,
+      "s": 0,
+      "n": 4
+    }
+  ]
+}

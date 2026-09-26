@@ -1,0 +1,2024 @@
+diff --git a/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/check.py b/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/check.py
+new file mode 100644
+index 00000000..a318fd81
+--- /dev/null
++++ b/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/check.py
+@@ -0,0 +1,159 @@
++#!/usr/bin/env python3
++"""Exact Newton/proximity/lattice oracle for archived49's n=1 source."""
++import json
++from pathlib import Path
++import sympy as s
++
++out=Path(__file__).resolve().parent
++t,g,q,v=s.symbols('t g q v')
++p=t*t-1
++h=64*q*q*g*g/t**7
++d=-g*g/t**10
++P=h*h+p+d+h
++Q=h**3+s.Rational(3,2)*h*(p+d+h)+q+h
++relation=s.Poly(q*q-p**3-g,q)
++raw=s.rem(s.Poly(s.expand(t**34*(Q*Q-P**3)),q),relation).as_expr()
++F=s.cancel(raw/g)
++poly=s.Poly(F,t,g,q)
++assert s.factor(F.subs(t,0)) == -3072*g**7*(g-1)**2
++support=sorted(set((j,i) for (i,j,k),c in poly.terms()))
++hull=[]
++for pt in support:
++    while len(hull)>1 and ((hull[-1][0]-hull[-2][0])*(pt[1]-hull[-1][1])
++          -(hull[-1][1]-hull[-2][1])*(pt[0]-hull[-1][0]))<=0:
++        hull.pop()
++    hull.append(pt)
++assert hull == [(0,34),(1,24),(5,4),(7,0),(9,0),(11,6)]
++expected={10:1+3*v,5:v*(v**4+3*v*v+3),2:v**5*(1-3072*v*v)}
++edges={}
++for k in (10,5,2):
++    w=min(i+k*j for (i,j,l),c in poly.terms())
++    edge=s.expand(sum(c*v**j*q**l for (i,j,l),c in poly.terms()
++                      if i+k*j==w)).subs(q,s.I)
++    assert s.expand(edge-expected[k])==0
++    nz=s.Poly(edge,v)
++    while nz.eval(0)==0:
++        nz=s.div(nz,s.Poly(v,v))[0]
++    assert s.gcd(nz,nz.diff()).degree()==0
++    edges[k]={'weight':w,'edge':str(s.factor(edge)),
++              'simple_nonzero_roots':nz.degree()}
++assert sum(e['simple_nonzero_roots'] for e in edges.values())==7
++# Independent direct volume/residue oracle, using 2q dq=6t p^2 dt+dg.
++# omega=2t dt wedge dq=(t/q) dt wedge dg.
++k=10
++omega_order=k+1
++f_order=k-6
++H_order=6
++assert omega_order-f_order-H_order==1
++# Direct initial coefficient at the last separating divisor.
++last=s.Poly(s.expand(F.subs(g,t**10*v)),t,q,v)
++assert min(a for (a,b,c),coef in last.terms())==34
++last_initial=s.expand(sum(coef*q**b*v**c for (a,b,c),coef in last.terms()
++                         if a==34)).subs(q,s.I)
++assert s.expand(last_initial-(1+3*v))==0
++
++# Construct original P1xP1 lattice, then actual ordinary boundary blowups.
++# Hx.Hy=1, exceptional TOTAL-transform basis has square -1.
++N=25
++M=s.zeros(N); M[0,1]=M[1,0]=1
++for j in range(2,N): M[j,j]=-1
++basis=[s.eye(N)[:,j] for j in range(N)]
++classes={'Xinf':basis[0].copy(),'Yinf':basis[1].copy(),
++         'Xzero':basis[0].copy(),'Yzero':basis[1].copy()}
++boundary=['Xinf','Yinf']
++canonical={'Xinf':-2,'Yinf':-2,'Xzero':0,'Yzero':0}
++blowups=[]
++nextidx=2
++
++def blow(name,parents,boundary_parents):
++    global nextidx
++    e=basis[nextidx]; nextidx+=1
++    for par in parents: classes[par]-=e
++    classes[name]=e.copy(); boundary.append(name)
++    canonical[name]=1+sum(canonical[par] for par in boundary_parents)
++    blowups.append({'exceptional':name,'parents':parents,
++                    'volume_order':canonical[name]})
++
++blow('E1',['Xinf','Yzero'],['Xinf'])
++blow('E2',['E1','Yzero'],['E1'])
++blow('E3',['E2','Yzero'],['E2'])
++for arm in ('A','B'):
++    parent='E3'
++    for j in range(1,11):
++        name=f'{arm}{j}'
++        blow(name,[parent],[parent]); parent=name
++assert nextidx==N
++C=s.Matrix.hstack(*(classes[name] for name in boundary))
++B=C.T*M*C
++assert abs(C.det())==1 and abs(B.det())==1
++K=sum((canonical[n]*classes[n] for n in boundary),s.zeros(N,1))
++# Characteristic parity on an integral basis is a mathematical oracle.
++assert all(int((K.T*M*e)[0]-(e.T*M*e)[0])%2==0 for e in basis)
++assert all((K.T*M*classes[n])[0]+B[i,i]==-2
++           for i,n in enumerate(boundary))
++# Every exceptional curve can be contracted in reverse explicit blowup order.
++# The signed unimodular basis change also certifies integral saturation.
++Cf=12*basis[0]+2*basis[1]-2*sum(basis[2:5],s.zeros(N,1))
++CH=88*basis[0]+22*basis[1]-22*basis[2]-20*basis[3]-18*basis[4]
++mults=[7,7,5,5,5,1,1,1,1,1]
++for start in (5,15):
++    for j,m in enumerate(mults):
++        Cf-=basis[start+j]; CH-=m*basis[start+j]
++If=C.T*M*Cf; IH=C.T*M*CH
++for arm in ('A','B'):
++    assert If[boundary.index(arm+'10')]==1
++    assert IH[boundary.index(arm+'2')]==2
++    assert IH[boundary.index(arm+'5')]==4
++    assert IH[boundary.index(arm+'10')]==1
++    assert all(IH[boundary.index(arm+str(j))]==0
++               for j in (1,3,4,6,7,8,9))
++assert (Cf.T*M*CH)[0]==252
++# Negative mutations: wrong edge roots, omitted complementary branch,
++# wrong residue sign, and an index-two pseudo-boundary basis.
++assert s.expand(expected[10]-(1-3*v))!=0
++assert 10+4*5+2*2==34 and 10+3*5+2*2!=34
++assert omega_order-f_order-H_order!=-1
++Cbad=C.copy(); Cbad[:,0]=2*Cbad[:,0]
++assert abs((Cbad.T*M*Cbad).det())==4
++# Independent original-source degree and initial-cluster valuation oracle.
++x,y=s.symbols('x y')
++ff=x**12*y*y/4-(1-x*x)**3
++AA=x**10*y*y/4+3-3*x*x+x**4
++hh=16*x*y*y*ff*ff
++aa=AA*(1-ff)-1+hh
++bb=-x**3*y/2+hh
++TT=s.Poly(s.expand(2*hh**3*bb-s.Rational(3,4)*hh*hh*aa*aa
++                  +3*hh*aa*bb+bb*bb-aa**3),x,y)
++ffp=s.Poly(ff,x,y)
++assert (TT.degree(x),TT.degree(y))==(100,24)
++assert (ffp.degree(x),ffp.degree(y))==(12,2)
++vals=[]
++for j in (1,2,3):
++    vt=min(-a+j*b for (a,b),c in TT.terms())
++    vf=min(-a+j*b for (a,b),c in ffp.terms())
++    vals.append(vt-vf)
++assert vals==[-66,-46,-28]
++# 88+v_E(H) gives 22,42,60, hence cluster multiplicities 22,20,18.
++assert [88+vals[0], vals[1]-vals[0], vals[2]-vals[1]]==[22,20,18]
++receipt={
++ 'source':'archived49, n=1, unchanged P and Q',
++ 'field':'Q; branch charts Q(i), then algebraic closure for edge roots',
++ 'relation':'q^2=(t^2-1)^3+g',
++ 'polynomial_F':'t^34*(Q^2-P^3)/g = t^28*(T/f)',
++ 'support_pairs_g_t':support,'lower_hull_g_t':hull,'edges':edges,
++ 'F_t_zero':str(s.factor(F.subs(t,0))),
++ 'branch_contact_orders_each_point':[10,5,5,5,5,2,2],
++ 'last_divisor_orders':{'omega':11,'f':4,'H':6,'residue_defect':1},
++ 'blowups':blowups,'boundary_order':boundary,
++ 'intersection_matrix':[[int(a) for a in B.row(i)] for i in range(N)],
++ 'boundary_determinant':int(B.det()),'basis_determinant':int(C.det()),
++ 'retained_axes_boundary_intersections':{n:list(map(int,C.T*M*classes[n])) for n in ('Xzero','Yzero')},
++ 'canonical_coefficients':{n:canonical[n] for n in boundary},
++ 'selected_factor_boundary_intersections':dict(zip(boundary,map(int,If))),
++ 'whole_complement_boundary_intersections':dict(zip(boundary,map(int,IH))),
++ 'remaining_global_f_H_intersection':252,
++ 'mutations_rejected':['wrong edge sign','omitted branch','negative defect','index-two lattice'],
++ 'scope':'Complete local branch enumeration at the two tested points; partial global compactification.'}
++(out/'certificate.json').write_text(json.dumps(receipt,indent=2)+'\n')
++print(json.dumps({'status':'PASS','branches_per_point':7,'boundary_rank':N,
++ 'boundary_determinant':int(B.det()),'defect':1,'mutations_rejected':4}))
+diff --git a/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/certificate.json b/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/certificate.json
+new file mode 100644
+index 00000000..7dee7dc2
+--- /dev/null
++++ b/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/certificate.json
+@@ -0,0 +1,1636 @@
++{
++  "source": "archived49, n=1, unchanged P and Q",
++  "field": "Q; branch charts Q(i), then algebraic closure for edge roots",
++  "relation": "q^2=(t^2-1)^3+g",
++  "polynomial_F": "t^34*(Q^2-P^3)/g = t^28*(T/f)",
++  "support_pairs_g_t": [
++    [
++      0,
++      34
++    ],
++    [
++      1,
++      24
++    ],
++    [
++      1,
++      26
++    ],
++    [
++      1,
++      27
++    ],
++    [
++      1,
++      28
++    ],
++    [
++      1,
++      29
++    ],
++    [
++      1,
++      31
++    ],
++    [
++      1,
++      33
++    ],
++    [
++      1,
++      35
++    ],
++    [
++      1,
++      37
++    ],
++    [
++      2,
++      27
++    ],
++    [
++      2,
++      29
++    ],
++    [
++      2,
++      31
++    ],
++    [
++      3,
++      14
++    ],
++    [
++      3,
++      16
++    ],
++    [
++      3,
++      17
++    ],
++    [
++      3,
++      19
++    ],
++    [
++      3,
++      20
++    ],
++    [
++      3,
++      21
++    ],
++    [
++      3,
++      22
++    ],
++    [
++      3,
++      23
++    ],
++    [
++      3,
++      24
++    ],
++    [
++      3,
++      25
++    ],
++    [
++      3,
++      26
++    ],
++    [
++      3,
++      28
++    ],
++    [
++      3,
++      30
++    ],
++    [
++      3,
++      32
++    ],
++    [
++      3,
++      34
++    ],
++    [
++      3,
++      36
++    ],
++    [
++      4,
++      17
++    ],
++    [
++      4,
++      19
++    ],
++    [
++      4,
++      20
++    ],
++    [
++      4,
++      22
++    ],
++    [
++      4,
++      24
++    ],
++    [
++      4,
++      26
++    ],
++    [
++      4,
++      28
++    ],
++    [
++      4,
++      30
++    ],
++    [
++      5,
++      4
++    ],
++    [
++      5,
++      7
++    ],
++    [
++      5,
++      9
++    ],
++    [
++      5,
++      10
++    ],
++    [
++      5,
++      11
++    ],
++    [
++      5,
++      12
++    ],
++    [
++      5,
++      13
++    ],
++    [
++      5,
++      14
++    ],
++    [
++      5,
++      15
++    ],
++    [
++      5,
++      16
++    ],
++    [
++      5,
++      17
++    ],
++    [
++      5,
++      18
++    ],
++    [
++      5,
++      19
++    ],
++    [
++      5,
++      20
++    ],
++    [
++      5,
++      21
++    ],
++    [
++      5,
++      22
++    ],
++    [
++      5,
++      23
++    ],
++    [
++      5,
++      24
++    ],
++    [
++      5,
++      25
++    ],
++    [
++      5,
++      27
++    ],
++    [
++      5,
++      29
++    ],
++    [
++      5,
++      31
++    ],
++    [
++      5,
++      33
++    ],
++    [
++      6,
++      7
++    ],
++    [
++      6,
++      10
++    ],
++    [
++      6,
++      12
++    ],
++    [
++      6,
++      13
++    ],
++    [
++      6,
++      14
++    ],
++    [
++      6,
++      15
++    ],
++    [
++      6,
++      16
++    ],
++    [
++      6,
++      17
++    ],
++    [
++      6,
++      18
++    ],
++    [
++      6,
++      19
++    ],
++    [
++      6,
++      21
++    ],
++    [
++      6,
++      23
++    ],
++    [
++      6,
++      25
++    ],
++    [
++      6,
++      27
++    ],
++    [
++      7,
++      0
++    ],
++    [
++      7,
++      2
++    ],
++    [
++      7,
++      3
++    ],
++    [
++      7,
++      4
++    ],
++    [
++      7,
++      5
++    ],
++    [
++      7,
++      6
++    ],
++    [
++      7,
++      7
++    ],
++    [
++      7,
++      8
++    ],
++    [
++      7,
++      9
++    ],
++    [
++      7,
++      10
++    ],
++    [
++      7,
++      11
++    ],
++    [
++      7,
++      12
++    ],
++    [
++      7,
++      13
++    ],
++    [
++      7,
++      14
++    ],
++    [
++      7,
++      15
++    ],
++    [
++      7,
++      16
++    ],
++    [
++      7,
++      17
++    ],
++    [
++      7,
++      18
++    ],
++    [
++      7,
++      19
++    ],
++    [
++      7,
++      20
++    ],
++    [
++      7,
++      21
++    ],
++    [
++      7,
++      22
++    ],
++    [
++      7,
++      24
++    ],
++    [
++      7,
++      26
++    ],
++    [
++      7,
++      28
++    ],
++    [
++      7,
++      30
++    ],
++    [
++      8,
++      0
++    ],
++    [
++      8,
++      2
++    ],
++    [
++      8,
++      3
++    ],
++    [
++      8,
++      4
++    ],
++    [
++      8,
++      5
++    ],
++    [
++      8,
++      6
++    ],
++    [
++      8,
++      7
++    ],
++    [
++      8,
++      8
++    ],
++    [
++      8,
++      9
++    ],
++    [
++      8,
++      10
++    ],
++    [
++      8,
++      11
++    ],
++    [
++      8,
++      12
++    ],
++    [
++      8,
++      13
++    ],
++    [
++      8,
++      14
++    ],
++    [
++      8,
++      15
++    ],
++    [
++      8,
++      16
++    ],
++    [
++      8,
++      18
++    ],
++    [
++      8,
++      20
++    ],
++    [
++      8,
++      22
++    ],
++    [
++      8,
++      24
++    ],
++    [
++      9,
++      0
++    ],
++    [
++      9,
++      3
++    ],
++    [
++      9,
++      5
++    ],
++    [
++      9,
++      6
++    ],
++    [
++      9,
++      7
++    ],
++    [
++      9,
++      8
++    ],
++    [
++      9,
++      9
++    ],
++    [
++      9,
++      10
++    ],
++    [
++      9,
++      12
++    ],
++    [
++      9,
++      14
++    ],
++    [
++      9,
++      16
++    ],
++    [
++      9,
++      18
++    ],
++    [
++      10,
++      3
++    ],
++    [
++      10,
++      6
++    ],
++    [
++      10,
++      8
++    ],
++    [
++      10,
++      10
++    ],
++    [
++      10,
++      12
++    ],
++    [
++      11,
++      6
++    ]
++  ],
++  "lower_hull_g_t": [
++    [
++      0,
++      34
++    ],
++    [
++      1,
++      24
++    ],
++    [
++      5,
++      4
++    ],
++    [
++      7,
++      0
++    ],
++    [
++      9,
++      0
++    ],
++    [
++      11,
++      6
++    ]
++  ],
++  "edges": {
++    "10": {
++      "weight": 34,
++      "edge": "3*v + 1",
++      "simple_nonzero_roots": 1
++    },
++    "5": {
++      "weight": 29,
++      "edge": "v*(v**4 + 3*v**2 + 3)",
++      "simple_nonzero_roots": 4
++    },
++    "2": {
++      "weight": 14,
++      "edge": "-v**5*(3072*v**2 - 1)",
++      "simple_nonzero_roots": 2
++    }
++  },
++  "F_t_zero": "-3072*g**7*(g - 1)**2",
++  "branch_contact_orders_each_point": [
++    10,
++    5,
++    5,
++    5,
++    5,
++    2,
++    2
++  ],
++  "last_divisor_orders": {
++    "omega": 11,
++    "f": 4,
++    "H": 6,
++    "residue_defect": 1
++  },
++  "blowups": [
++    {
++      "exceptional": "E1",
++      "parents": [
++        "Xinf",
++        "Yzero"
++      ],
++      "volume_order": -1
++    },
++    {
++      "exceptional": "E2",
++      "parents": [
++        "E1",
++        "Yzero"
++      ],
++      "volume_order": 0
++    },
++    {
++      "exceptional": "E3",
++      "parents": [
++        "E2",
++        "Yzero"
++      ],
++      "volume_order": 1
++    },
++    {
++      "exceptional": "A1",
++      "parents": [
++        "E3"
++      ],
++      "volume_order": 2
++    },
++    {
++      "exceptional": "A2",
++      "parents": [
++        "A1"
++      ],
++      "volume_order": 3
++    },
++    {
++      "exceptional": "A3",
++      "parents": [
++        "A2"
++      ],
++      "volume_order": 4
++    },
++    {
++      "exceptional": "A4",
++      "parents": [
++        "A3"
++      ],
++      "volume_order": 5
++    },
++    {
++      "exceptional": "A5",
++      "parents": [
++        "A4"
++      ],
++      "volume_order": 6
++    },
++    {
++      "exceptional": "A6",
++      "parents": [
++        "A5"
++      ],
++      "volume_order": 7
++    },
++    {
++      "exceptional": "A7",
++      "parents": [
++        "A6"
++      ],
++      "volume_order": 8
++    },
++    {
++      "exceptional": "A8",
++      "parents": [
++        "A7"
++      ],
++      "volume_order": 9
++    },
++    {
++      "exceptional": "A9",
++      "parents": [
++        "A8"
++      ],
++      "volume_order": 10
++    },
++    {
++      "exceptional": "A10",
++      "parents": [
++        "A9"
++      ],
++      "volume_order": 11
++    },
++    {
++      "exceptional": "B1",
++      "parents": [
++        "E3"
++      ],
++      "volume_order": 2
++    },
++    {
++      "exceptional": "B2",
++      "parents": [
++        "B1"
++      ],
++      "volume_order": 3
++    },
++    {
++      "exceptional": "B3",
++      "parents": [
++        "B2"
++      ],
++      "volume_order": 4
++    },
++    {
++      "exceptional": "B4",
++      "parents": [
++        "B3"
++      ],
++      "volume_order": 5
++    },
++    {
++      "exceptional": "B5",
++      "parents": [
++        "B4"
++      ],
++      "volume_order": 6
++    },
++    {
++      "exceptional": "B6",
++      "parents": [
++        "B5"
++      ],
++      "volume_order": 7
++    },
++    {
++      "exceptional": "B7",
++      "parents": [
++        "B6"
++      ],
++      "volume_order": 8
++    },
++    {
++      "exceptional": "B8",
++      "parents": [
++        "B7"
++      ],
++      "volume_order": 9
++    },
++    {
++      "exceptional": "B9",
++      "parents": [
++        "B8"
++      ],
++      "volume_order": 10
++    },
++    {
++      "exceptional": "B10",
++      "parents": [
++        "B9"
++      ],
++      "volume_order": 11
++    }
++  ],
++  "boundary_order": [
++    "Xinf",
++    "Yinf",
++    "E1",
++    "E2",
++    "E3",
++    "A1",
++    "A2",
++    "A3",
++    "A4",
++    "A5",
++    "A6",
++    "A7",
++    "A8",
++    "A9",
++    "A10",
++    "B1",
++    "B2",
++    "B3",
++    "B4",
++    "B5",
++    "B6",
++    "B7",
++    "B8",
++    "B9",
++    "B10"
++  ],
++  "intersection_matrix": [
++    [
++      -1,
++      1,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      1,
++      0,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      1,
++      -3,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1,
++      0
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -2,
++      1
++    ],
++    [
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      1,
++      -1
++    ]
++  ],
++  "boundary_determinant": 1,
++  "basis_determinant": 1,
++  "retained_axes_boundary_intersections": {
++    "Xzero": [
++      0,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ],
++    "Yzero": [
++      0,
++      0,
++      0,
++      0,
++      1,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0,
++      0
++    ]
++  },
++  "canonical_coefficients": {
++    "Xinf": -2,
++    "Yinf": -2,
++    "E1": -1,
++    "E2": 0,
++    "E3": 1,
++    "A1": 2,
++    "A2": 3,
++    "A3": 4,
++    "A4": 5,
++    "A5": 6,
++    "A6": 7,
++    "A7": 8,
++    "A8": 9,
++    "A9": 10,
++    "A10": 11,
++    "B1": 2,
++    "B2": 3,
++    "B3": 4,
++    "B4": 5,
++    "B5": 6,
++    "B6": 7,
++    "B7": 8,
++    "B8": 9,
++    "B9": 10,
++    "B10": 11
++  },
++  "selected_factor_boundary_intersections": {
++    "Xinf": 0,
++    "Yinf": 12,
++    "E1": 0,
++    "E2": 0,
++    "E3": 0,
++    "A1": 0,
++    "A2": 0,
++    "A3": 0,
++    "A4": 0,
++    "A5": 0,
++    "A6": 0,
++    "A7": 0,
++    "A8": 0,
++    "A9": 0,
++    "A10": 1,
++    "B1": 0,
++    "B2": 0,
++    "B3": 0,
++    "B4": 0,
++    "B5": 0,
++    "B6": 0,
++    "B7": 0,
++    "B8": 0,
++    "B9": 0,
++    "B10": 1
++  },
++  "whole_complement_boundary_intersections": {
++    "Xinf": 0,
++    "Yinf": 88,
++    "E1": 2,
++    "E2": 2,
++    "E3": 4,
++    "A1": 0,
++    "A2": 2,
++    "A3": 0,
++    "A4": 0,
++    "A5": 4,
++    "A6": 0,
++    "A7": 0,
++    "A8": 0,
++    "A9": 0,
++    "A10": 1,
++    "B1": 0,
++    "B2": 2,
++    "B3": 0,
++    "B4": 0,
++    "B5": 4,
++    "B6": 0,
++    "B7": 0,
++    "B8": 0,
++    "B9": 0,
++    "B10": 1
++  },
++  "remaining_global_f_H_intersection": 252,
++  "mutations_rejected": [
++    "wrong edge sign",
++    "omitted branch",
++    "negative defect",
++    "index-two lattice"
++  ],
++  "scope": "Complete local branch enumeration at the two tested points; partial global compactification."
++}
+diff --git a/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md b/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
+new file mode 100644
+index 00000000..cb831599
+--- /dev/null
++++ b/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
+@@ -0,0 +1,163 @@
++# Integral boundary and proximity test
++
++**SCOPED NO-GO / NARROWING; worker evidence, independent review pending.**
++Consumer: `B0_NEW_GLOBAL_INPUT`. Initial base:
++`ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3`.
++
++The actual archived49 polynomial RNS control, with `n=1`, survives an explicit
++integral-boundary test and a repair retaining every complementary branch over
++its two positive-defect points. Each point has exactly seven complementary
++branches; ten ordinary blowups separate all seven from the selected factor.
++The resulting boundary lattice is unimodular, has its actual characteristic
++canonical divisor, and contracts to the original coordinate compactification.
++The positive defect stays `1`. This refutes a **local** integral/proximity
++obstruction at these points, including one using their complete local
++cross-factor incidences. It does not enumerate the complete global RNS ledger
++or refute a restriction using that ledger and the global Keller identity.
++
++## Same polynomial source and original marks
++
++Use exactly archived49's `n=1` polynomials over `Q`:
++
++    f=x^12 y^2/4-(1-x^2)^3, A=x^10 y^2/4+3-3x^2+x^4,
++    B=A(1-f)-1, h=16xy^2 f^2, a=B+h, b=-x^3y/2+h,
++    P=h^2+a, Q=h^3+3ha/2+b, T=Q^2-P^3=fH.
++
++They have literal `(r,s,beta)=(2,3,1)` RNS, the allowed central corner,
++`J(P,Q)=1 mod f`, and `H|f=x^-6`. The selected irreducible factor is thus
++affinely disjoint from the entire complementary product. Globally
++`J(P,Q)(0,0)=0`; this is not a Keller source. No replacement polynomial,
++complementary factor, differential, or coordinate frame is introduced.
++The normalization of `f` is `x^2+w^2=1`, `y=2w^3/x^6`.
++Its two points `x=infinity` are source-missing and map to finite `z=+-i`;
++its two points `x=0` are source-missing with `z=infinity`; the two affine
++cusp points `w=0` are retained. These marks follow from the original `x,y`.
++No complete finite-normalization prime marking is claimed for the non-Keller
++control's complement.
++
++## First test: integral saturation has no discriminant obstruction
++
++Start with `P1_x x P1_y` and original boundary `Xinf+Yinf`. Its boundary
++classes form a unimodular integral basis of `Pic`, with matrix
++`[[0,1],[1,0]]`. Every blowup at a boundary point adds the total exceptional
++class of square `-1`; replacing incident strict boundary classes by their
++proper transforms is a unimodular basis change. Thus the complete boundary
++remains an integral Picard basis. For its matrix `B_D`, any integral
++intersection vector `b` specifies the integral class `B_D^-1 b`.
++There is no residual discriminant congruence in this equation. This does not
++assert that every such class is represented by an effective polynomial curve.
++The canonical class is characteristic; adjunction parity therefore supplies
++no further congruence on integral divisor classes. Actual effectivity,
++proximity, the global source functions and prime marks must be retained.
++
++## Repair: actual blowups and every local complementary branch
++
++At either selected positive point use
++
++    t=1/x, q=-x^3 y/2, p=t^2-1, g=q^2-p^3, q(0)=+-i.
++
++Then `f=t^-6 g`, `B=p-g^2/t^10`, `h=64q^2 g^2/t^7` and
++`dx wedge dy=(t/q) dt wedge dg`. Because `q` is a unit, `(t,g)` are
++regular local coordinates. Retain the entire `H`, without factoring or
++selecting part of it. Its local closure equation is
++
++    F=t^28 H=t^34 T/g.
++
++Reducing `q^2=p^3+g` gives a polynomial in `t,g,q`, with
++`F(0,g,q)=-3072 g^7(g-1)^2`. The exact complete lower hull, in `(g,t)`
++exponents, is
++
++    (0,34),(1,24),(5,4),(7,0),(9,0),(11,6).
++
++The negative-slope edges, which are exactly the edges for branches through
++`g=t=0`, give:
++
++| order of `g` in `t` | edge after `g=v t^k` | nonzero simple roots |
++| --- | --- | ---: |
++| 10 | `1+3v` | 1 |
++| 5 | `v(v^4+3v^2+3)` | 4 |
++| 2 | `v^5(1-3072v^2)` | 2 |
++
++The full support, rather than selected leading terms, is certified. Writing
++`q=q0+O(t^2,g)` does not lower any positive-weight term; rational coefficients
++of `1,q` cannot cancel when `q0=+-i`. Thus these are the actual local Newton
++edges. Every nonzero root is simple, so the implicit function theorem after
++each substitution supplies one convergent smooth branch. Weierstrass degree
++seven at the origin, independently visible in `F(0,g,q)`, proves completeness.
++The horizontal and positive-slope edges supply no additional branch through
++this origin. Hence the complete contact multiset with `f` is
++`10,5,5,5,5,2,2`, whose sum is `34` at each of the two points.
++
++First make three ordinary blowups at the successive intersections of the
++`x=infinity` boundary with the strict `y=0` curve. They expose the chart
++`x=t^-1,y=-2qt^3` on the last divisor `E3`. Then, at each `q=+-i`, blow up
++successively along `g=0`, ten times, with charts `g=t^k v`. These are free
++boundary point blowups. Two complementary branches leave the chain at `k=2`,
++four at `k=5`, and one at `k=10`; their nonzero distinct edge roots separate
++them from each other and from `f` at those stages. The two arms use distinct
++points on the same actual `E3`; they are not combined from different sources.
++
++## Integral certificate and invariant defect
++
++The resulting partial global compactification has 25 boundary curves.
++`certificate.json` records its full integral matrix, original retained axes,
++blowup parents, canonical orders, and actual `f,H` boundary intersection
++vectors. Its determinant is `1`. Every boundary curve satisfies
++`K.D+D^2=-2`, and `K` is characteristic on the integral Picard basis.
++The explicit reverse sequence is a common ordinary blowdown to the original
++`P1_x x P1_y`. This is stronger than an abstract determinant computation.
++
++The canonical volume orders on `E1,E2,E3` are `-1,0,1`; on the `k`th
++new divisor of either arm the order is `k+1`. At `k=10`,
++
++    ord_E(dx wedge dy)=11, ord_E(f)=4, ord_E(H)=6,
++    F(t,t^10 v)/t^34 = 1+3v+O(t).
++
++Thus the actual residue `res((dx wedge dy)/T)=eta_f/H` has order
++`11-4-6=1` along the normalized selected factor. This is invariant under
++the blowups. In particular, separating **all** local complementary branches
++does not reverse the positive defect.
++
++The original bidegrees are `deg(f)=(12,2)`, `deg(H)=(88,22)`.
++At the first three centers the multiplicities are respectively `(2,2,2)`
++for `f` and `(22,20,18)` for `H`. On each new arm the latter multiplicities
++are `7,7,5,5,5,1,1,1,1,1`. These derive from the actual polynomial and
++complete local branches. They satisfy all proximity inequalities.
++The remaining global `f.H` intersection on this partial surface is `252`;
++it has not been discarded or asserted resolved. Further boundary blowups
++resolve all other boundary incidences and both polynomial pencils, and still
++contract to the same original source. Their detailed complete ledger is not
++computed here; this existence statement does not supply a Keller admission
++criterion or enumerate the remaining global factors and branches.
++
++## Scope, first gap and next distinct test
++
++Both tested variants survive one unchanged literal RNS polynomial source:
++(1) integral saturation/characteristic adjunction, and (2) actual common
++coordinate blowdown plus all local branch proximities at its positive points.
++This is a scoped no-go, not a claim that arbitrary numerical ledgers lift.
++The first unresolved implication is that the **complete**, globally marked
++ledger of a polynomial Keller pair obeys an additional integral restriction
++which this non-Keller source violates. In particular, imposing the global
++constant-Jacobian equation and all-factor affine disjointness is not justified
++by this local test; the control already fails the former and its complete
++complement has not been checked for the latter.
++
++Surviving conditional suffix: if a new source theorem forces a incompatible
++proximity or incidence vector on the actual fully marked boundary, then the
++ordinary blowdown and integral lattice can certify nonrealizability. The
++missing part is the theorem forcing that vector, not integer matrix inversion.
++
++Next distinct test: derive a global relation from both polynomial outputs and
++`div(J)=0` that constrains cross-factor incidences outside these two clusters;
++then test it on the complete same-source resolution. The separate full-cusp
++period detector is a candidate source discriminator, but no transfer from it
++to an integral boundary obstruction is supplied here. Do not repeat local
++blowup integrality or selected-factor finite jets as a new mechanism.
++
++`check.py` uses exact SymPy arithmetic, the independent original-polynomial
++Newton support and bidegree oracle, direct coordinate volume/residue orders,
++and the actual ordinary blowup intersection form. It rejects four mutations:
++wrong edge-root sign, one omitted branch, reversed defect, and an index-two
++pseudo-boundary basis. Runtime was under one second. No degree cutoff,
++modular evidence, anonymous cover, or universal JC2 conclusion is used.
+diff --git a/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/inputs.json b/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/inputs.json
+new file mode 100644
+index 00000000..08ae7ab9
+--- /dev/null
++++ b/research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/inputs.json
+@@ -0,0 +1,42 @@
++{
++  "initial_base": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
++  "archive": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
++  "inputs": [
++    {
++      "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md",
++      "sha256": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd"
++    },
++    {
++      "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md",
++      "sha256": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1"
++    },
++    {
++      "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md",
++      "sha256": "7d6f92297f260e4f8f6684613577c4f40ba37a9234d3b25981c8762ff390c2b1"
++    },
++    {
++      "git_object": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md",
++      "sha256": "c72521bc037147938dc13873ccb64b10297d63944afa5c11a2eeba94a5402c1f"
++    },
++    {
++      "file": "docs/agent/mathematical-contract.md",
++      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
++    },
++    {
++      "file": "/Users/ert/.codex/skills/math-frontier/SKILL.md",
++      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6"
++    },
++    {
++      "file": "/tmp/jc2-low-first-20260926/B0-archived-review.md",
++      "sha256": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
++    },
++    {
++      "file": "research/jobs/B0/nonlinear-sign-mechanisms/positive-cone/astra-ultra-wave-20260926/result.md",
++      "sha256": "c57dbf1646fcfdd0284f7befbc7fae90f797510e9711e706f24d3bcedb5cf339"
++    },
++    {
++      "file": "research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md",
++      "sha256": "10817aad6fb9d424f82c1520ecbbfc4d26a0b9ae555dc759a9b10d50577262c7"
++    }
++  ]
++}

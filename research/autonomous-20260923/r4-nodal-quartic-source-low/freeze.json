@@ -1,0 +1,23 @@
+{
+  "base_commit": "53cf1978c801f8b4d43b9276d4b0f0bab1cd9a12",
+  "patch_sha256": "8d7722589d859e1dde100626bea0f5f1e762a73c993f950cf73c315094b286a4",
+  "files": {
+    "proof.md": "99baed0310894a7390835a797fd1ffbc4c569237cc1ec945b15f15612df65f40",
+    "check.sage": "2e826a2f9ce714da92f98e2bfedbc1aba76e12bf67afaabd5ad4cb1f357563e8",
+    "geometry.py": "09765714d7d5569ef119b58d3c39d7add75bd3369bb1e6bc9b879a33a1a9f27a",
+    "direct.log": "2a0fd8ee1293afae04522bf60fc40d62a90945e4da46b657919f821ae9c697fd",
+    "oracle.log": "e3621be15718e7cce75fb90e5474a77e622602c2b006b0d4143ba5e5f7ad43e6",
+    "geometry.log": "9bef3f0c3ac2916ba9c542d8947c4325fa263540b895d87cf025de5895419c64"
+  },
+  "dependencies": {
+    "research/coord-20260922/bb5-shared-end-product/proof.md": "a6b1b52332eb03735ba931e817f328b58ef015fb6bc9e5f917e7fdd61461c9c9",
+    "research/coord-20260922/bb5-shared-end-product/review-luna/review.md": "e8d3364212e998ba41c31b3acbe126bf47cf69a6e877cc278d00f78041edf3f8",
+    "research/coord-20260922/bb6-shared-end-cubic-pairs/review-luna/review.md": "a2d4be50fcd4390a5b975b88561f8aaafa5f6571a7de647535084e5a8b62fca7",
+    "research/coord-20260922/bb6-r4-f2-smallest/proof.md": "763f8ea4d35cdf5ec0125004837fa896b3e725fbcdbb00d74d32aa4d3b89c086",
+    "research/coord-20260922/bl1-review-bb6-r4f2-r1r2/review.md": "8cd406d72830cd893e27e39a15a1831d2b84145135a01bc971c596a1e430d6bf",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md": "3a728e01923758c4388c21cb2f2780fea219f4d05feff0b605f5ac1157173c62",
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md": "682a4c755bc84979519606284b4b710658f530e06bfc1834f8651b4f91ab5fa5",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  },
+  "status": "AUTHOR-PROOF with exact-computation-scoped global presentation; independent topology reconstruction outstanding"
+}

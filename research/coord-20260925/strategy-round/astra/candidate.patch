@@ -1,0 +1,345 @@
+diff --git a/research/coord-20260925/strategy-round/astra-result.md b/research/coord-20260925/strategy-round/astra-result.md
+new file mode 100644
+index 00000000..a2596f2a
+--- /dev/null
++++ b/research/coord-20260925/strategy-round/astra-result.md
+@@ -0,0 +1,118 @@
++# STRATEGY/PROPOSAL — Astra Max, 2026-09-25
++
++**STRATEGY/PROPOSAL scope.** Independent strategy only; no proof, promotion, or source realization is claimed. The controller is the reader. All mechanisms below are proposals subject to B1–B5.
++
++**STRATEGY/PROPOSAL principal recommendation.** Admit only mechanism 2's scoped dynamics adapter; park mechanisms 1 and 3 for the reasons below.
++
++**STRATEGY/PROPOSAL provenance.** Research evidence is frozen at `b0a75568590c51ad77e8bad553e75a6602b5c758`; the live checkout initially reported `4e82a9bc8116a1722db5793d1a70c1e869f1b55e`. The supplied, untracked round inputs have SHA-256 digests `3ac79f4fb57193c2a05ade424373071b45fe2abe08e54285c24d052da25d4338` (`prompt.md`) and `490117d62562ff8ebd2796a5d26a48e56c0c8827fd8f065e8da308581226b552` (`admission-card.md`). Target, project instructions, mathematical contract, graph, queue, and the three status-script modules match the base. The required status command ran once; its dynamic runtime was unobserved. Other strategists' outputs and newer research packets were not read.
++
++## STRATEGY/PROPOSAL 1 — Whole-source derivations and a finite Gauss–Manin lattice (seed A)
++
++**STRATEGY/PROPOSAL · recommendation: do not admit.** This makes the source distinction precise, but its proposed conclusion is the old terminal producer. Calling the normalization or the relative quotient an `S`-module would conceal the missing theorem.
++
++**STRATEGY/PROPOSAL · exact statement.** For every polynomial Keller pair `(P,Q)` over `C`, in an admitted Kaliman direction in which every `P`-fiber is irreducible, set `T=C[P]`, `δ=(-P_y∂_x+P_x∂_y)/κ`, `∇=(Q_y∂_x−Q_x∂_y)/κ`, and `M=S/δS`. Let `𝓛` be the finite Deligne lattice inside the generic connection `M⊗_T C(P)`, with residue eigenvalues in `(-1,0]`, using the actual-module identification in `docs/keller-gauss-manin-poles.md`. The proposed producer is `∇𝓛⊂𝓛` at every finite base value, for every such pair. The restriction to an admitted direction is explicit; no arbitrary coordinate is silently assumed to have irreducible fibers.
++
++**STRATEGY/PROPOSAL · global input, B3.** Both derivations preserve the entire original `S`; they commute, satisfy `δQ=∇P=1` and `δP=∇Q=0`, and their two-derivation complex identifies with the algebraic de Rham complex of `A²`. The source equation is `dP∧dQ=κ dx∧dy` everywhere. The available consequence is regularity on `S` and the induced connection on `M`, not preservation of `𝓛` or `A`.
++
++| Control | STRATEGY/PROPOSAL · B1 separation and exact failing step |
++|---|---|
++| H1 | `xQ|_{x=0}=6` and `x²∇(y)|_{x=0}=1/4`; also `dP|_{x=0}=0`. Thus the claimed everywhere polynomial derivation frame does not exist on the original plane. Restricting to `x≠0` changes the source. |
++| H2 | The ledger gives local frames with transverse factors `1/(2t)` and `1/(3t²)`, but no endomorphisms of one specified `C[x,y]`, no polynomial representatives, and no whole-source de Rham complex. The mechanism is inapplicable to this ledger. This does not prove that its numerical assignments are unrealizable. |
++| H3 | In original coordinates the Kummer family has `P=(xy−1)/y^n`, hence `y^nP|_{y=0}=−1` and `y^(n+1)δ(x)|_{y=0}=−n` for `n≥1`; in the second control `δ(x)=−1/x`. Neither supplies the polynomial frame on all of the original plane. |
++| H4 | Sign, polar, and Euler numbers define no `S`, commuting polynomial operators, or relative module on which lattice stability can be tested. Inapplicability is the absent global polynomial source, not a contradiction in the numbers. |
++
++**STRATEGY/PROPOSAL · B1 limit.** These are the polynomiality-based inapplicability checks expressly allowed by the card. They supply no new conclusion about a hypothetical polynomial source. The direct symbolic checks are in `astra/exact-checks.py`; the Kummer replay covers `n=2,3,5`, while the displayed general residue comes directly from its defining expression.
++
++**STRATEGY/PROPOSAL · B2 and the source-module trap.** A proposed argument using both derivations on all polynomial representatives would use more than a valuation vector. However, the available argument stops at the already studied residue operator and contributes no new coupling. Assuming the usual multiplication makes `A` an `S`-module would already give `S⊂A`, since `1∈A`. Likewise, `δS` is known to be a vector subspace and a `T`-submodule; assuming it is an ideal would give `δS=S`, since `δQ=1`. Thus an induced `S`-module structure on a potentially nonzero `M` cannot be assumed. In particular, multiplying `[δQ]=[1]=0` by arbitrary `f∈S` is exactly the unsupported step. Finite generation of `A` over `R` says nothing about finite generation of `M` over `T`.
++
++**STRATEGY/PROPOSAL · B4.** The existing module analysis identifies the finite pole space with the full `T_a−I`, including its unipotent part. Lattice preservation removes that pole space and reaches Friedland's coordinate criterion. The reviewed no-slack compact-connection result already identifies the corresponding finiteness target with the terminal contradiction. This is neither a strictly weaker intermediate claim nor a new equivalence with a new attack. It fails B4; retaining only a residue or monodromy test also fails B2.
++
++**STRATEGY/PROPOSAL · nearest prior attempt and difference.** The nearest attempts are `docs/keller-gauss-manin-poles.md`, `docs/obstructions.md` §1, the no-slack packet, archived BP23 AT-02/AT-07, and external-bank “Mate” proposals 1–2. Both polynomial derivations, full plane de Rham acyclicity, and polynomial lattice representatives were already present. There is no mathematical difference yet. Replacing `Q` by `Q+h(P)` leaves the induced connection unchanged; finite normalization and normality cannot manufacture derivation stability.
++
++**STRATEGY/PROPOSAL · first falsifier and B5 checkpoint.** Before reopening, demand an explicit map from a new source identity to `∇𝓛⊂𝓛`. The first falsifier is that the asserted map is merely multiplication on `M`, or that its image lies only in `M` rather than `𝓛`. A two-day, one-worker checkpoint would audit that map on the frozen module and return a failed bridge or a complete conditional adapter at `research/coord-20260925/strategy-round/astra/pilot-A/adapter-audit.md`; no such pilot is authorized by this recommendation. An independent reviewer must reconstruct the relative de Rham connection and compare actual period transport, retaining nilpotent residues and all infinity cycles. Rechecking the candidate's own coefficient matrix is not the oracle.
++
++**STRATEGY/PROPOSAL · literature and missing adapter.** Friedland, published 2001 version, Theorem 1 and Corollary 2, pp.105–106, assumes a polynomial without affine critical points and finite generation over `C[P]`; irreducibility of every fiber is additionally needed for the coordinate conclusion. Those statements and their proofs were read in the local PDF. Dimca–Saito, `math/9906129v2` (14 December 1999), Theorems 0.3 and 0.5, pp.3–4, compare the Brieskorn module, Gauss–Manin system, and finite Deligne lattice; the empty affine critical locus gives the relevant identification, not finite generation. Statements and setup were inspected. The exact absent adapter remains preservation of that lattice by the actual polynomial companion. [Friedland](https://doi.org/10.4064/ap76-1-10), [Dimca–Saito v2](https://arxiv.org/pdf/math/9906129v2).
++
++## STRATEGY/PROPOSAL 2 — Maximum topological degree via polynomial dynamics (seed C)
++
++**STRATEGY/PROPOSAL · recommendation: admit one bounded literature-adapter pilot.** The candidate uses Favre–Jonsson's classification of whole polynomial maps in a specified dynamical regime. It does not try to turn an eigenvaluation, a degree recurrence, or a boundary discrepancy into a universal inverse theorem. No new theorem or novelty is claimed here.
++
++**STRATEGY/PROPOSAL · exact statement.** For every `F=(P,Q):A²_C→A²_C` with `P,Q∈S` and `J(F)=κ∈C*`, identify source and target affine coordinates as given and define `λ₁(F)=lim_n deg(F^n)^(1/n)`. The proposed scoped consumer is
++
++`[μ=λ₁(F)²] ⇒ [F is proper and μ=1]`.
++
++If this adapter is verified, a counterexample, if one exists, must lie in `1<μ<λ₁(F)²`. Here `μ=[L:K]` is Favre–Jonsson's topological degree `λ₂`, not `deg(F)`. Equality is an additional hypothesis, not an asserted consequence of the Keller equation.
++
++**STRATEGY/PROPOSAL · global input and attack, B3.** Polynomiality gives one endomorphism `F*:S→S` and every iterate on the same entire plane. The attack is a theorem-level source adapter to the maximum-degree classification, followed by the existing proper étale consumer. In the unbounded normalized-growth case the imported map has a polynomially conjugate skew-product form; the audit tests its full Jacobian. In the bounded normalized-growth case the imported result itself supplies properness when `λ₁>1`, and handles bounded degree when `λ₁=1`. Properness is not assumed before that import.
++
++| Control | STRATEGY/PROPOSAL · B1 separation and exact failing step |
++|---|---|
++| H1 | `F*(s)=Q` has principal part `6/x` on the original affine line. Thus `F*:C[r,s]→C[x,y]`, required before identifying the two polynomial planes and applying the classification, does not exist. Rational iteration cannot supply that polynomial hypothesis. |
++| H2 | There is no single polynomial substitution map, so there are no coherently defined polynomial iterates, conjugacy, or global properness question to which the classification applies. The ledger's putative degree six and its two valuation rows do not instantiate this input. |
++| H3 | The Kummer control has the affine pole `(xy−1)/y^n`, and the second control has `y/x`. Both fail closure of pullback in the original `S`. In `(t,s)` coordinates the Kummer outputs are polynomial, but their Jacobian is `s^(n−1)` and the coordinate replacement is not a polynomial plane conjugacy. For `n=1` that chart is an automorphism; it still does not extend the original rational source pair. |
++| H4 | A number called `μ=2` and a sign-compatible divisor list do not define a polynomial endomorphism or its iterated degrees. The whole-source input is absent; rejecting this ledger as an input does not prove its unrealizability. |
++
++**STRATEGY/PROPOSAL · B2.** The scalar inequality `μ≤λ₁²` and an integral recurrence supply no obstruction. The extra input here is a global classification yielding properness or a polynomial conjugacy to a specified map. Neither outcome is determined by the local valuation rows or a finite collection of iterates. This is the specifically two-dimensional ingredient: the polynomial-surface classification, proved using the valuative tree and surface intersection theory. Contractibility of affine space alone is not being offered as a dimension-two theorem.
++
++**STRATEGY/PROPOSAL · B4.** This only addresses the equality regime. The polynomial Keller automorphism `H_d=(y,y^d−x)`, `d≥2`, has `μ=1` and degree growth `d^n`, so even actual Keller maps need not satisfy equality. No classification of the strict-inequality regime is proposed. The two-day pilot must stop at this conditional consumer; it cannot relabel every R4 or W16 carrier as a maximum-degree map.
++
++**STRATEGY/PROPOSAL · nearest prior attempt and difference.** The frozen `VALUATIVE_DYNAMICS` node, its reserve entry in the previous replenishment, and its unexecuted capsules ask for marked boundary transport and warn against scalar degree growth. The graph's Favre–Jonsson entry records only an abstract check. The concrete new input for this strategy is the published §5 properness/skew-product dichotomy at `λ₂=λ₁²`; no missing prime has to be assumed periodic or preserved. The inventories inspected contain no completed adapter for that statement. This is a proposed repository narrowing, not a claim of a new literature result.
++
++**STRATEGY/PROPOSAL · first falsifier.** Reject the pilot if the cited properness clause requires an extra hypothesis not obtained from the equality regime, or if its coordinate changes are merely birational. Polynomial conjugacy must preserve the nonzero constant Jacobian by the chain rule. As a calibration, `(x^d,xy^d)` has maximum-degree growth but contracts `x=0` and has nonconstant Jacobian; equality alone must not cause its acceptance. The bounded checks reproduce its first four iterate degrees for `d=1,2,3`. The explicit inverse of `H_2` checks that exponential growth is compatible with invertibility.
++
++**STRATEGY/PROPOSAL · B5 checkpoint and review contract.** One worker, two days, output `research/coord-20260925/strategy-round/astra/pilot-C/adapter.md`: freeze the published theorem, verify `λ₂=μ`, audit both normalized-growth cases including `λ₁=1`, transport the full Jacobian through polynomial conjugacy, and state the exact residual regime. Return either the scoped adapter or the first unmet hypothesis. Independent review must read the primary propositions afresh, reconstruct the conjugacy calculation, and justify the proper-local-isomorphism covering step separately from the degree calculation. The positive automorphism and polynomial non-Keller controls are mandatory; finite iterate tests are only calibrations. No worker or reviewer was launched in this run.
++
++**STRATEGY/PROPOSAL · literature and remaining adapter.** Favre–Jonsson, *Dynamical compactifications of C²*, published Annals **173** (2011), 211–249: Theorem C, p.213; Propositions 5.1–5.3, p.228, all within §5's hypothesis `λ₂=λ₁²`. Proposition 5.1 treats unbounded `deg(F^n)/λ₁^n`; Proposition 5.2 treats bounded degree; Proposition 5.3 asserts properness for bounded normalized growth and `λ₁>1`. Their “affine coordinates” mean polynomial conjugacy, explicitly stated on p.213. Read depth: statements, coordinate convention, §5.2–5.3, and the properness argument at the start of the Proposition 5.3 proof on p.231. The source adapter still needs an independent audit; no additional external classification theorem is missing. [Published primary PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v173-n1-p06-p.pdf).
++
++**STRATEGY/PROPOSAL · short seed-C verdict.** The minimal failures of the controls are whole-plane regularity for H1/H3 and existence of one global polynomial source for H2/H4; the common necessary statement is that the same everywhere étale polynomial endomorphism acts on `S`. Adding properness universally would merely restate the target. Favre–Jonsson's eigenvaluation does exist on their invariant subtree, but that does not keep each actual missing prime at infinity: the full tree need not be preserved by a nonproper map. Use their global classification for the equality-sector pilot above; keep the unrestricted eigenvaluation route parked until it supplies a theorem about the actual escaping boundary. General degree recurrence is not that theorem.
++
++## STRATEGY/PROPOSAL 3 — Retained-meridian filling of the actual R4 cover (seed B)
++
++**STRATEGY/PROPOSAL · recommendation: defer; B5 is not met by the supplied carrier.** The relevant invariant is the fundamental group after filling the actual retained source curves. Computing another finite permutation image would not supply it.
++
++**STRATEGY/PROPOSAL · exact diagnostic.** For every polynomial Keller map let `Δ` be its complete nonproper curve, `T₀=A²\Δ`, and `V=F^−1(T₀)`. Choose one base point and sheet. Write `G=π₁(T₀)`, `ρ:G→S_μ`, and `H=ρ^−1(Stab(1))=π₁(V)`. For each irreducible curve of the actual `F^−1(Δ)` contained in the original plane, record its based meridian `m_C∈H`. Set
++
++`Π_fill = H / ⟨⟨ m_C : C is an actual retained source curve ⟩⟩_H`.
++
++The whole-plane filling condition is `Π_fill≅π₁(A²)=1`. This uses normal closure, not ordinary generation. Missing primes, including unramified missing primes, are never filled. A fixed sheet of an inertia permutation is not a retained-prime certificate.
++
++**STRATEGY/PROPOSAL · proposed sector exclusion, with quantifiers.** Let `𝒞_R4` consist of all connected finite normal covers `π:Y→A²_(u,v)` of degree eleven with a marked open `X⊂Y`. Require the branch support of `π` and the complete nonproper support of `π|X` to be `D∪D'`, where `D=(v²=u³)`, the normalization of `D'` is `A¹` with coordinate degrees `(4,6)`, and the only ramified primes have `(e,f)=(3,2)` over `D` and `(2,1)` over `D'`. Record every other prime, its retained/omitted marking, and any omitted points. Require `X` to be smooth, connected, and étale over the target, and its geometrically connected generic `u`-fiber to have a smooth compactification of genus zero with exactly three distinct `v`-poles. Do not assume `X≅A²`. The scoped goal is: for every polynomial Keller map, its finite normalizer and original open plane do not belong to `𝒞_R4`. The proposed sufficient input is the stronger assertion `Π_fill≠1` for every member of `𝒞_R4`. That cover-level assertion is the attack to falsify; it is not claimed equivalent to the source goal.
++
++**STRATEGY/PROPOSAL · B3 and dimension two.** The source input is polynomial extension across every retained affine curve together with `π₁(A²)=1`. The plane-specific obstruction would have to use the algebraic braid monodromy of the actual curve `D∪D'` and its links in a common three-dimensional boundary. Van Kampen by itself works in many dimensions and supplies no plane-specific contradiction. No Stein trace, framing, or filling is inferred from a boundary graph.
++
++| Control | STRATEGY/PROPOSAL · B1 separation and exact failing step |
++|---|---|
++| H1 | Its maximal regular source is `X₀={x≠0}≅C*×C`, because the pole residue of `Q` is 6. Filling every retained curve of this source returns `π₁(X₀)=Z`, not 1. Killing the remaining `x=0` meridian would fill a locus across which `F` does not extend. |
++| H2 | The two-prime assignment supplies neither an actual complement group nor based lift/filling maps on one polynomial plane. Its retained degree counts cannot define the normal subgroup in `H`. The diagnostic is inapplicable, without implying nonrealizability. |
++| H3 | The original Kummer source is `{y≠0}≅C×C*`; the `y/x` source is `{x≠0}≅C*×C`. Their full retained fillings have fundamental group `Z`. Adding the omitted affine pole curve is precisely the illegal whole-plane extension. These are separate controls, not pieces of a synthetic source. |
++| H4 | No surface or embedded curve complement exists in the supplied ledger, hence no retained meridians or whole-plane filling are defined. The missing input is a global polynomial source, not a numerical sign. |
++
++**STRATEGY/PROPOSAL · B1 limit.** The table evaluates the whole-plane filling diagnostic on each control's own domain; it does not pretend they are degree-eleven R4 realizations. It separates the supplied rational sources and makes the formal controls inapplicable. It does not establish the proposed universal `𝒞_R4` exclusion.
++
++**STRATEGY/PROPOSAL · B2.** The construction retains the full `H`, including the kernel of `ρ`, until the actual retained-meridian relations are imposed; it also uses peripheral words and the chosen filling maps. It is not the image `S_11`, an inertia partition, an abelianized Euler count, or an Orevkov quotient. Passing to a permutation image loses precisely the subgroup information the test needs. A presentation made only from the two cycle types would fail B2.
++
++**STRATEGY/PROPOSAL · B4.** The scoped source goal is weaker than the target: it excludes only the complete degree-eleven carrier, without claiming that carrier exhausts Keller counterexamples. The stronger sufficient assertion about every cover in `𝒞_R4` is not claimed weaker than JC2 or equivalent to the scoped goal. A source adapter would be needed if that stronger assertion fails; no such repair is supplied.
++
++**STRATEGY/PROPOSAL · nearest prior attempt and difference.** The nearest attempts are archived BP23 CT-02/CT-03/CT-07, the full-complement proposal in the 24 September synthesis, and the source-admission gate attached to E5. The changed object is an explicit stabilizer subgroup followed by retained filling, rather than generation by selected local groups or a transported permutation action. This avoids neither the old common-frame requirement nor the missing geometric input. The E5 review verifies `S_11` and both inertia types, but gives no complete based presentation, equation for `D'`, or retained peripheral system.
++
++**STRATEGY/PROPOSAL · first falsifier.** One actual curve/finite-cover member of `𝒞_R4` with `Π_fill=1` refutes the stronger cover-level attack, even if its open surface is not `A²`; it does not refute the scoped Keller-source goal. A free presentation with the desired cycle types would refute only a further group-theoretic relaxation. Failure to construct either control certifies neither statement.
++
++**STRATEGY/PROPOSAL · B5 checkpoint and independent oracle.** Conditional on receiving the actual curve and cover data, a two-day worker would freeze all affine and infinity branches, derive `H` by Reidemeister–Schreier, and compute the retained normal quotient at `research/coord-20260925/strategy-round/astra/pilot-B/filling-audit.md`. An independent oracle must recover the filling group from the actual tube/exterior van Kampen diagram with all inclusion maps; agreement between two presentations invented from the same passport is not independent. With the present packet, the first checkpoint instead returns the precise block: a source-derived full peripheral presentation, or a proved exhaustive family of such presentations, is absent. Another package to rediscover that absence is not warranted.
++
++**STRATEGY/PROPOSAL · literature and missing adapter.** Brown, *Groupoids and van Kampen's theorem*, published Proc. LMS **17** (1967), Theorem 3.4, pp.391–392: interiors of the two pieces cover the space, the object set meets every component of their intersection, and the specified path/retraction conditions hold. The statement and setup were read in the primary PDF. This supplies the pushout once the geometric maps exist. The actual-source adapter still missing is the complete same-cover peripheral/filling diagram; the theorem does not construct it. [Primary PDF](https://groupoids.org.uk/pdffiles/brownvk.pdf).
++
++## STRATEGY/PROPOSAL — Adversarial self-assessment
++
++| Mechanism | STRATEGY/PROPOSAL · likeliest hidden assumption | STRATEGY/PROPOSAL · first observation requiring abandonment |
++|---|---|---|
++| 1: polynomial derivations | Polynomial representatives of a finite lattice are treated as finite generators of the entire quotient, or multiplication by arbitrary `S` is assumed to descend. | The new operation only lands in `M`, uses `[1]=0` multiplicatively, or restates lattice preservation without a new source identity. Those defects already prevent admission here; they do not refute every future source-algebra argument. |
++| 2: maximum-degree dynamics | A general source/target change is mistaken for polynomial conjugacy, or the extra equality `μ=λ₁²` is silently dropped. | An exact primary-source hypothesis needed for properness or the skew-product alternative fails to transfer. An already completed adapter at the frozen base would instead retire this as duplicate work. The checked Hénon control immediately defeats any extension claiming that constant Jacobian forces `λ₁=1`. |
++| 3: retained filling | Index-one missing cycles are filled as retained, or a based peripheral diagram is inferred from conjugacy classes and an abstract graph. | One actual member of `𝒞_R4` with trivial filling group refutes the stronger cover-level attack, not the Keller-source goal. A missing peripheral inclusion already stops the computation, but is a block rather than a mathematical refutation. |
++
++**STRATEGY/PROPOSAL · admission audit.** Mechanism 2 meets B1 through the explicitly permitted polynomiality-based input separation, B2 through a whole-map classification, B3 through the global polynomial endomorphism and constant Jacobian, B4 through its genuine extra dynamical hypothesis, and B5 through the bounded adapter/review contract. For H2/H4 this is inapplicability to the supplied ledgers, not a claim that those numerical profiles cannot occur. Mechanism 1 fails B4 and offers no new B2 mechanism; mechanism 3 has a precise candidate invariant but fails B5 at the actual geometric input. No independent review of any new adapter has occurred.
++
++**STRATEGY/PROPOSAL · provenance and check scope.** The negative-space search covered every named inventory, both replenishment lists, and relevant entries in the two idea banks. Stale idea-bank links were resolved at the graph's designated archive `c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7`; no newer strategist response was used. E5's stale “no fresh review yet” footer was checked against its frozen independent PASS WITH SCOPE review. The old Gauss–Manin module note retains its author-level status; the archived no-slack node has its separate scoped independent pass. Twelve bounded symbolic calibrations passed, including direct rational Jacobians and affine residues, an explicit polynomial inverse, and proper/nonproper dynamical controls. They certify only those identities and finite iterate calculations, not the proposed source theorems. Primary PDFs, read-depth notes, and exact checks are retained under `astra/`.
++
++## STRATEGY/PROPOSAL — Verdict
++
++Recommend exactly one bounded pilot for mechanism 2: audit the published maximum-topological-degree classification on the actual polynomial Keller map and, if the adapter passes independent review, retain only the scoped conclusion `μ=λ₁² ⇒ μ=1`. It is uniform across local profiles within that regime and has a concrete external theorem to consume; it supplies no resolution of `1<μ<λ₁²`. Do not admit the finite-lattice proposal again without a new source identity, and do not dispatch the R4 filling proposal without a complete same-cover peripheral presentation or an exhaustive source-derived family of them. The unrestricted problem still lacks a global theorem controlling the actual escaping boundary in the strict-inequality regime; neither the eigenvaluation nor degree recurrence supplies it. This recommendation authorizes no promotion, agent launch, or state change.
+diff --git a/research/coord-20260925/strategy-round/astra/exact-checks.py b/research/coord-20260925/strategy-round/astra/exact-checks.py
+new file mode 100644
+index 00000000..3b50c6d8
+--- /dev/null
++++ b/research/coord-20260925/strategy-round/astra/exact-checks.py
+@@ -0,0 +1,93 @@
++"""STRATEGY/PROPOSAL: bounded calibration, not a source theorem.
++
++Coefficient field Q; variables x,y; rational functions reduced in Q(x,y).
++H1 and H3 are checked on their literal principal open domains.
++Run with: timeout 120 python3 <this file>
++The oracles are direct Jacobian differentiation, generic-divisor residues,
++and both compositions with an explicit polynomial inverse.
++"""
++import json
++import sympy as s
++
++x, y, u, v = s.symbols('x y u v')
++
++def jac(p, q):
++    return s.cancel(s.diff(p, x)*s.diff(q, y)-s.diff(p, y)*s.diff(q, x))
++
++def residue(f, variable, exponent):
++    return s.cancel(variable**exponent*f).subs(variable, 0)
++
++results = {}
++z = 1+x*x*y
++p = x*x*z**4+4*z
++q = x**3*z**6+6*x*z**3+6/x
++j = jac(p, q)
++assert j == 24
++assert residue(q, x, 1) == 6
++assert residue(-s.diff(q, x)/24, x, 2) == s.Rational(1, 4)
++assert [s.diff(p, a).subs(x, 0) for a in (x, y)] == [0, 0]
++results['H1'] = {'J':str(j), 'residue_xQ':'6', 'residue_x2_nabla_y':'1/4',
++                 'dP_on_x0':'0'}
++
++for n in (2, 3, 5):
++    p = (x*y-1)/y**n
++    q = p**3+y**n/s.Integer(n)
++    assert jac(p, q) == 1
++    assert residue(p, y, n) == -1
++    assert residue(q, y, 3*n) == -1
++    assert residue(-s.diff(p, y), y, n+1) == -n
++    results['H3_Kummer_n'+str(n)] = {'J':'1', 'residue_y_n_P':'-1',
++                                   'residue_y_3n_Q':'-1',
++                                   'residue_y_n1_delta_x':str(-n)}
++
++p, q = y/x, -x*x/s.Integer(2)
++assert jac(p, q) == 1
++assert -s.diff(p, y) == -1/x
++results['H3_quotient'] = {'J':'1', 'delta_x':'-1/x'}
++
++d = 2
++p, q = y, y**d-x
++assert jac(p, q) == 1
++g1, g2 = u**d-v, u
++assert s.expand(g1.subs({u:p,v:q}, simultaneous=True)-x) == 0
++assert s.expand(g2.subs({u:p,v:q}, simultaneous=True)-y) == 0
++assert s.expand(p.subs({x:g1,y:g2}, simultaneous=True)-u) == 0
++assert s.expand(q.subs({x:g1,y:g2}, simultaneous=True)-v) == 0
++a, b = x, y
++degrees = []
++for k in range(1, 5):
++    a, b = b, s.expand(b**d-a)
++    degrees.append(max(s.Poly(a,x,y).total_degree(), s.Poly(b,x,y).total_degree()))
++assert degrees == [2, 4, 8, 16]
++results['polynomial_Henon_positive_control'] = {'J':'1', 'inverse':'(u^2-v,u)',
++                                               'iterate_degrees':degrees,
++                                               'scope':'d=2; first four iterates only'}
++
++# Favre--Jonsson branch calibrations: exact polynomial compositions versus
++# the elementary closed-form degree sequence of these particular maps.
++for d in (1, 2, 3):
++    p, q = x**d, x*y**d
++    assert jac(p, q) == d*d*x**d*y**(d-1)
++    assert p.subs(x, 0) == q.subs(x, 0) == 0
++    a, b = x, y
++    degrees = []
++    for k in range(1, 5):
++        a, b = s.expand(a**d), s.expand(a*b**d)
++        degrees.append(max(s.Poly(a,x,y).total_degree(), s.Poly(b,x,y).total_degree()))
++    assert degrees == [d**k+k*d**(k-1) for k in range(1, 5)]
++    results['nonproper_maximum_degree_d'+str(d)] = {
++        'map':'(x^d,x*y^d)', 'J':str(jac(p,q)), 'iterate_degrees':degrees,
++        'scope':'four iterates; x=0 contracted; not a Keller map'}
++
++p, q = x, y+x**3
++assert jac(p, q) == 1
++results['bounded_degree_Keller_control'] = {'map':'(x,y+x^3)', 'J':'1'}
++p, q = x**2, y**2
++assert jac(p, q) == 4*x*y
++results['proper_maximum_degree_nonKeller_control'] = {'map':'(x^2,y^2)', 'J':'4*x*y'}
++
++# A mutation calibrates the distinction between polynomiality and the Keller equation.
++p, q = x, y+x*y
++assert jac(p, q) == 1+x
++results['polynomial_nonKeller_mutation'] = {'J':str(jac(p,q))}
++print(json.dumps(results, indent=2))
+diff --git a/research/coord-20260925/strategy-round/astra/exact-checks.json b/research/coord-20260925/strategy-round/astra/exact-checks.json
+new file mode 100644
+index 00000000..b1ee548f
+--- /dev/null
++++ b/research/coord-20260925/strategy-round/astra/exact-checks.json
+@@ -0,0 +1,85 @@
++{
++  "H1": {
++    "J": "24",
++    "residue_xQ": "6",
++    "residue_x2_nabla_y": "1/4",
++    "dP_on_x0": "0"
++  },
++  "H3_Kummer_n2": {
++    "J": "1",
++    "residue_y_n_P": "-1",
++    "residue_y_3n_Q": "-1",
++    "residue_y_n1_delta_x": "-2"
++  },
++  "H3_Kummer_n3": {
++    "J": "1",
++    "residue_y_n_P": "-1",
++    "residue_y_3n_Q": "-1",
++    "residue_y_n1_delta_x": "-3"
++  },
++  "H3_Kummer_n5": {
++    "J": "1",
++    "residue_y_n_P": "-1",
++    "residue_y_3n_Q": "-1",
++    "residue_y_n1_delta_x": "-5"
++  },
++  "H3_quotient": {
++    "J": "1",
++    "delta_x": "-1/x"
++  },
++  "polynomial_Henon_positive_control": {
++    "J": "1",
++    "inverse": "(u^2-v,u)",
++    "iterate_degrees": [
++      2,
++      4,
++      8,
++      16
++    ],
++    "scope": "d=2; first four iterates only"
++  },
++  "nonproper_maximum_degree_d1": {
++    "map": "(x^d,x*y^d)",
++    "J": "x",
++    "iterate_degrees": [
++      2,
++      3,
++      4,
++      5
++    ],
++    "scope": "four iterates; x=0 contracted; not a Keller map"
++  },
++  "nonproper_maximum_degree_d2": {
++    "map": "(x^d,x*y^d)",
++    "J": "4*x**2*y",
++    "iterate_degrees": [
++      3,
++      8,
++      20,
++      48
++    ],
++    "scope": "four iterates; x=0 contracted; not a Keller map"
++  },
++  "nonproper_maximum_degree_d3": {
++    "map": "(x^d,x*y^d)",
++    "J": "9*x**3*y**2",
++    "iterate_degrees": [
++      4,
++      15,
++      54,
++      189
++    ],
++    "scope": "four iterates; x=0 contracted; not a Keller map"
++  },
++  "bounded_degree_Keller_control": {
++    "map": "(x,y+x^3)",
++    "J": "1"
++  },
++  "proper_maximum_degree_nonKeller_control": {
++    "map": "(x^2,y^2)",
++    "J": "4*x*y"
++  },
++  "polynomial_nonKeller_mutation": {
++    "J": "x + 1"
++  }
++}
+diff --git a/research/coord-20260925/strategy-round/astra/provenance.md b/research/coord-20260925/strategy-round/astra/provenance.md
+new file mode 100644
+index 00000000..575de56a
+--- /dev/null
++++ b/research/coord-20260925/strategy-round/astra/provenance.md
+@@ -0,0 +1,25 @@
++# STRATEGY/PROPOSAL — Supporting provenance
++
++STRATEGY/PROPOSAL: this records input provenance and bounded calibration only. No theorem or admission is promoted.
++
++STRATEGY/PROPOSAL: research evidence was read with `git show` at `b0a75568590c51ad77e8bad553e75a6602b5c758`. Initial live HEAD was `4e82a9bc8116a1722db5793d1a70c1e869f1b55e`; newer packets were excluded. The required target/rules/contract and status-script dependencies were checked unchanged against `b0a75568590c51ad77e8bad553e75a6602b5c758`.
++
++STRATEGY/PROPOSAL: the prompt and admission card are untracked round inputs; their SHA-256 digests are in `freeze.json`. The status command ran exactly once and reported zero launches and no observed runtime. No other strategist output was read.
++
++STRATEGY/PROPOSAL: searched inventories were `docs/unorthodox-ideas.md`, `docs/obstructions.md`, `docs/lifts-cannot-escape-jc2-20260922.md`, `docs/hard-blockers-20260914.md`, `docs/strategy-review-20260921-bp24.md`, the 24 September unified synthesis, and replenishment mechanism lists at `b0a75568590c51ad77e8bad553e75a6602b5c758` and `7bc628e6`. Relevant AT, CT, CV and external-bank entries were recovered at `c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7`. This was a targeted negative-space search, not a new complete audit of all 168 proposals.
++
++STRATEGY/PROPOSAL: the exact H1-H4 source packets and E5 carrier/result/review were read at `b0a75568590c51ad77e8bad553e75a6602b5c758`. The E5 result's stale review footer does not supersede its independent PASS WITH SCOPE review. The archived `C_20260922_COMPACT_MONODROMY_NO_SLACK` node records its independent scoped pass; the Gauss-Manin note remains author-level.
++
++STRATEGY/PROPOSAL: the literature directory was searched before retrieval. Missing primary PDFs were saved only under the user-authorized `astra/sources/`, overriding the general skill preference for writing to `literature/`.
++
++STRATEGY/PROPOSAL: Published 2001; `literature/friedland-2001.pdf`; SHA-256 `955f950a700d1f621c174dc7f68064c975fe31133598861d60149a66558e031a`. Read depth: Theorem 1 and Corollary 2, pp.105-106, statements and proofs; neighboring setup. Primary source: https://doi.org/10.4064/ap76-1-10
++
++STRATEGY/PROPOSAL: arXiv math/9906129v2, 1999-12-14; `research/coord-20260925/strategy-round/astra/sources/dimca-saito-9906129v2.pdf`; SHA-256 `b1bfe6baa2a4d8fb7f4b8119acca9634deab868bbc7489ba29cfe727b1dc0c2f`. Read depth: Setup and Theorems 0.3 and 0.5, pp.3-4; no full-paper proof audit. Primary source: https://arxiv.org/pdf/math/9906129v2
++
++STRATEGY/PROPOSAL: Published Annals 173 (2011), 211-249; `research/coord-20260925/strategy-round/astra/sources/favre-jonsson-2011-published.pdf`; SHA-256 `e85b214ae52e6d04a42807f5e4234d945b17bcdd12e2939efbb7fa7c41ae2381`. Read depth: Theorems A-C; sections 1.3-1.4; Propositions 2.2-2.3; section 5.1-5.3; relevant section 5.4 proof passages including properness on p.231. Not a full-paper proof audit. Primary source: https://annals.math.princeton.edu/wp-content/uploads/annals-v173-n1-p06-p.pdf
++
++STRATEGY/PROPOSAL: Published Proc. LMS 17 (1967), 385-401; `research/coord-20260925/strategy-round/astra/sources/brown-1967.pdf`; SHA-256 `aa1f19af21c519a2a2fcbef029a27ee4ffc6b4e8a61f7f40afc260a42274c1c5`. Read depth: Theorem 3.4 and its setup, pp.391-392; no full proof audit. Primary source: https://groupoids.org.uk/pdffiles/brownvk.pdf
++
++STRATEGY/PROPOSAL: `timeout 120 python3 research/coord-20260925/strategy-round/astra/exact-checks.py` completed locally in under one second. It checks twelve named calibrations over Q, using x,y as independent variables and rational functions in Q(x,y). H1 is used on x!=0; H3 on y!=0 or x!=0. Kummer replay is n=2,3,5; degree replay is four iterates for the named d=1,2,3 maps and d=2 Henon control. There is no unbounded search, numerical fitting, or inference from a cutoff. The script has direct differentiation, affine-divisor residue and inverse-composition oracles, plus polynomial non-Keller mutations.
++
++STRATEGY/PROPOSAL: all edits are confined to the assigned result and this supporting directory. No commit, push, index, branch, worktree, queue, graph or PLAN change was made. No other model, agent, or host was invoked. Future worker/reviewer paths in the result are proposals and were not launched.

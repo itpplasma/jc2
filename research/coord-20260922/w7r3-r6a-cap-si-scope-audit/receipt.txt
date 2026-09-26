@@ -1,0 +1,7 @@
+C/280 p=t^4+t, q=t^6+3/2t^3: A0(0)=1, j=9, a_j=-1/24, beta=-3, cable C_(2,3)(T(2,3)), j==n2-beta: True, exps<j divisible by m': True
+generic p=t^4+t, q=t^6+t^5: A0(0)=1, j=1, a_j=-2/3, beta=5, cable C_(2,11)(T(2,3)), j==n2-beta: True, exps<j divisible by m': True
+p=t^4+2t^3+t, q=t^6+t: A0(0)=1, j=1, a_j=2, beta=5, cable C_(2,11)(T(2,3)), j==n2-beta: True, exps<j divisible by m': True
+ad hoc (4,10) p=t^4+4t, q=t^10+3t^7: A0(0)=1, j=3, a_j=14/5, beta=7, cable C_(2,17)(T(2,5)), j==n2-beta: True, exps<j divisible by m': True
+identity m*a - w_Q - n1 - (beta - n2) = 0
+identity a - (m r s - j) = 0
+identity (k - j) - (e b + B) = 0

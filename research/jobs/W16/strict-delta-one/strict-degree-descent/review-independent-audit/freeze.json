@@ -1,0 +1,89 @@
+{
+  "review": "Independent audit of strict-degree-descent candidate",
+  "candidate_result": "research/jobs/W16/strict-delta-one/strict-degree-descent/result.md",
+  "candidate_result_sha256": "af64bfcfb254d0830fa620ef813615089f77070b89467812704e188e9a9f3f2b",
+  "candidate_patch": "research/jobs/W16/strict-delta-one/strict-degree-descent/candidate.patch",
+  "candidate_patch_sha256": "da78440e32489b35e00f592a6b79836e151e368735ab12ccc931a45a4ab7f227",
+  "candidate_freeze": "research/jobs/W16/strict-delta-one/strict-degree-descent/freeze.json",
+  "base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+  "historical_review": {
+    "path": "research/autonomous-20260923/target-degree-nondividing-review-luna/review.md",
+    "git_object": "4101a003b05439a75cbe456d4a66ee21128dd6df",
+    "sha256": "e305446238f8e60cc54047e3675b2a885d836da891d40b741abe47a30a5688d9"
+  },
+  "candidate_freeze_inputs": "All 13 input hashes checked against named worktree files or recorded Git object; all match.",
+  "review_scope": "Selected q_chart=1,n=3,beta=s strict delta-one no-go only; no promotion or status change.",
+  "candidate_freeze_sha256": "5e30f191f0b62872e5301e5aca30e4ca4d41756d9b2dd2d7b17d904961635251",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "revision": "worktree",
+      "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "revision": "worktree",
+      "sha256": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "worktree",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/result.md",
+      "revision": "worktree",
+      "sha256": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/strict-residual/review-luna-low/review.md",
+      "revision": "worktree",
+      "sha256": "84fbe8e776543a0b09d466e500670616aee5f168674dfad0cd211a95cd431246"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/result.md",
+      "revision": "worktree",
+      "sha256": "0a3d5e988a40f5d8eeca7b6f467097855165b7cd6c42a97c37bb7d3fe924a560"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/review-independent-luna-low/review.md",
+      "revision": "worktree",
+      "sha256": "1bf43a61530a3e4d5befe2996284dafe6bd8f72cf73c0a84dd5c4a340a5084b6"
+    },
+    {
+      "path": "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md",
+      "revision": "worktree",
+      "sha256": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "revision": "worktree",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+      "revision": "worktree",
+      "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"
+    },
+    {
+      "path": "research/autonomous-20260922/a1-approximate-root-descent-low/result.md",
+      "revision": "worktree",
+      "sha256": "ebffe512d38ab38cbb965811d100d8533f671f24173a8c99e98af49ec3096bc4"
+    },
+    {
+      "path": "research/autonomous-20260923/target-degree-nondividing-review-luna/review.md",
+      "revision": "git object at 4101a003b05439a75cbe456d4a66ee21128dd6df",
+      "sha256": "e305446238f8e60cc54047e3675b2a885d836da891d40b741abe47a30a5688d9"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "revision": "worktree",
+      "sha256": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md",
+      "revision": "worktree",
+      "sha256": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7"
+    }
+  ]
+}

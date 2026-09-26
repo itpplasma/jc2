@@ -1,0 +1,27 @@
+[
+  {
+    "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+    "path": "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/03-marked-collar-repair.md",
+    "sha256": "90bee388ce6c7a95a3ffcd58817a8684f3647855c33e4059068765d9bc1b48aa"
+  },
+  {
+    "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+    "path": "research/connector-20260923/recursive-end-descent/source_lift.md",
+    "sha256": "9b8a9938e144d174bdcd61707d0d6408245819760ca0d3d118badb44d5ef66ae"
+  },
+  {
+    "revision": "working-tree",
+    "path": "docs/agent/mathematical-contract.md",
+    "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+  },
+  {
+    "revision": "working-tree",
+    "path": "research/coord-20260926/idea-bank/COVERING_GLOBAL.jsonl",
+    "sha256": "3b5073824fab952dbaa2b7d436c4c494e4ce4891a9306892390f52a9150d1bd4"
+  },
+  {
+    "revision": "working-tree",
+    "path": "research/jobs/COVERING_GLOBAL/central-gate/gate-reconstruction/astra-ultra-wave-20260926/result.md",
+    "sha256": "e22fe4e91780b1ab18a0a5e4f007953016d1f1205185c204115b54febcd190cb"
+  }
+]

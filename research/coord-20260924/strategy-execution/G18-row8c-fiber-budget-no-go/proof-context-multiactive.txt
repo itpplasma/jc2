@@ -1,0 +1,13 @@
+# Proof-context dependency tree
+Recorded statuses are scoped evidence, not proof closure.
+- `C_20260923_SATURATED_MULTI_ACTIVE_WEIGHTED_CORE` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source with nonempty, possibly reducible active branch support, the same-normalizer etale saturation gives a weighted Euler budget. Any matched generating family of local groups whose repeated component cost is paid by unselected defects contradicts transitivity.
+  - source: `research/connector-20260923/multi-active-saturation/proof.md`
+  - review: `research/connector-20260923/multi-active-saturation/review-luna/review.md`
+  - `C_20260923_SOURCE_PRESERVING_ACTIVE_CORE` [INDEPENDENT-PASS-WITH-SCOPE] — For an actual plane Keller source, fill every index-one missing prime in the same finite normalizer while marking the original plane. If the active branch support is irreducible and its actual common-tube local branch factors generate transitively, the resulting etale-open Euler cost contradicts the monodromy fixed-sheet budget.
+    - source: `research/connector-20260923/source-preserving-descent/01-etale-saturation.md`
+    - review: `research/connector-20260923/source-preserving-descent/review-luna/review.md`
+    - … 3 direct / 30 total dependency node(s) omitted at depth limit
+  - `C_20260921_ARBITRARY_SINGULARITY_CORE_BUDGET` [INDEPENDENT-PASS-WITH-SCOPE] — For a complete reduced union of A1-normalized components with arbitrary finite singularities, the exact global defect ledger bounds any selected based local cores. In particular, component-simple points have actual source preimages, and suitably generating cores whose weighted defect cost is at most mu-1 force a common fixed sheet.
+    - source: `research/frontier-global-20260920/C/287-intersecting-union-source-core-budget.md`
+    - review: `research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md`
+    - … 3 direct / 12 total dependency node(s) omitted at depth limit

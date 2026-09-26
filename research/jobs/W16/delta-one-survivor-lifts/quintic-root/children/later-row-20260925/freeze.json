@@ -1,0 +1,13 @@
+{
+  "base_commit": "833717f0135066a6b0e11a473b77b2f3be62327a",
+  "scope": "W16_INTEGRALITY; selected q_chart=1,n=3,beta=s carrier; quintic-root branch; even d>=6; coprime h,k>=2",
+  "claim": "Polynomiality of G1 plus the forced quintic Z imposes x^(5(p-w)/2)|A1 whenever w<p; this is new beyond R1 for (2,3) and (3,2), but does not close the full array.",
+  "inputs": {
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md": "e6895ed331f8c95e5515156f1248159d16a255f841ab4c13177bbc8603fa6fb6",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/review-independent-codex-20260925/review.md": "f33ff1a05c28670e3d6f545e44da3e2ebb2636f5bc420886f051a139b00733b7"
+  },
+  "artifact_sha256": {
+    "result.md": "155c9ed0ac69e44786b69183b4ee8285a5428d95b7bf8e12d91a13ba76aa1030"
+  },
+  "reproduction": "Apply the displayed identity for G1; for w<p subtract the already-polynomial second term, then use polynomiality and nonzero scalar of the first term. Classify L<h by (h-1)k<2h under coprime h,k>=2."
+}

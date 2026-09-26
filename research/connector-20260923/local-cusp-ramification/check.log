@@ -1,0 +1,82 @@
+{
+  "assertions": 1355,
+  "counts": {
+    "allowed_18_27_initial_form": 1,
+    "bad_18_23_initial_form_rejected": 1,
+    "chain_rule_control": 1,
+    "exact_model_jacobian": 32,
+    "extra_index_one_prime_prevents_overclaim": 1,
+    "independent_resultant_degree": 32,
+    "local_cost_identity": 108,
+    "mu27_budget_contradiction": 1,
+    "nonconstant_unit_control": 1,
+    "nonlinear_target_change_control": 1,
+    "primitive_image": 32,
+    "quotient_invariance": 8,
+    "quotient_jacobian": 8,
+    "quotient_length_and_surplus": 8,
+    "quotient_upstairs_length": 8,
+    "requested_germ_rejected": 1,
+    "residue_one_hypothesis_cannot_be_deleted": 1,
+    "residue_one_image_order": 32,
+    "residue_two_upstairs": 8,
+    "single_prime_mu6_target": 1,
+    "singular_component_weight_gap": 300,
+    "unit_not_assumed_constant": 1,
+    "weighted_image_system": 768
+  },
+  "independent_weighted_systems": 768,
+  "models": 32,
+  "quotient_examples": [
+    {
+      "downstairs": 4,
+      "m": 2,
+      "surplus": 1,
+      "upstairs": 8
+    },
+    {
+      "downstairs": 6,
+      "m": 3,
+      "surplus": 3,
+      "upstairs": 12
+    },
+    {
+      "downstairs": 8,
+      "m": 4,
+      "surplus": 5,
+      "upstairs": 16
+    },
+    {
+      "downstairs": 10,
+      "m": 5,
+      "surplus": 7,
+      "upstairs": 20
+    },
+    {
+      "downstairs": 12,
+      "m": 6,
+      "surplus": 9,
+      "upstairs": 24
+    },
+    {
+      "downstairs": 14,
+      "m": 7,
+      "surplus": 11,
+      "upstairs": 28
+    },
+    {
+      "downstairs": 16,
+      "m": 8,
+      "surplus": 13,
+      "upstairs": 32
+    },
+    {
+      "downstairs": 18,
+      "m": 9,
+      "surplus": 15,
+      "upstairs": 36
+    }
+  ],
+  "scope": "Exact algebra/model checks only; no independent proof or source review",
+  "status": "PASS"
+}

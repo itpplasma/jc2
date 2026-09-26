@@ -1,0 +1,53 @@
+{
+  "initial_source_read_base": "074c19167d450cd768108b2b6c9b96eec5ab729c",
+  "base_commit": "d23f3842787691667a51614eedc15eee6fb96887",
+  "observed_checkout_at_freeze": "079ed5495396e3ec30d78e192516fe03b22a642d",
+  "origin_main_at_freeze": "079ed5495396e3ec30d78e192516fe03b22a642d",
+  "tracked_dependencies_identical_at_base_checkout_origin": true,
+  "patch_sha256": "6fdf08d1470a312fd7cc2bcf004af310a9fb3ef7e3754aa959bb83afe5305822",
+  "files": {
+    "research/autonomous-20260923/campaign-r7-e0/proof.md": "0725841f7c3ef8c9476b45628ecbe4cdff00371a6d49e87cebb4c513bbf4d882",
+    "research/autonomous-20260923/campaign-r7-e0/square_system.sing": "73215d961d1fdef9ef74c0425edc9998cdd4f21c5c61782eab422fba5f05fae5",
+    "research/autonomous-20260923/campaign-r7-e0/square_system_std.sing": "13e298c30c2c9c198f1435d4c95d9cfd73b088af1e1cf089727837f2053b8a2d",
+    "research/autonomous-20260923/campaign-r7-e0/recurrence_control.sing": "4af682429620170271d67c621e834d7efe308d9eab6095a60896d9e37ddff89b",
+    "research/autonomous-20260923/campaign-r7-e0/runs.md": "e030ae570bec9fbcb1d8dc0425cdf44a9e08b67e53e6e59f5e2bf9fa69a73877"
+  },
+  "dependencies": {
+    "research/coord-20260922/bb4-r7-chain-3-9-3-henon/proof.md": "4a6e75bb7fb9f22b563420eebd392745aadb7934e4a0a2a78bf7fdcfe491ab42",
+    "research/coord-20260922/bb3-r7-e0-chain-3-9-3/proof.md": "91700aad6853872687bffc6f3abe4e3b5f34e42a66e19491f5b456029231c39a",
+    "research/coord-20260922/bb1-r7-u1star-uniform/proof.md": "c7db7395b63980a3d92277ecd71b29fec2fe8a2f0cd059730bbf2b7ce9f7c3db",
+    "research/coord-20260922/bb1-r7-u1star-uniform/review-opus/review.md": "205c3d5963f40ad1cb91327a3f33654076d7169c94c2e83c1a87387f0097bf7c",
+    "research/coord-20260922/w7r1-r7-e0-meridional-rank/proof.md": "93db79cd3d5e2e3107521de9b1678f6f7f3a688be479591c2f7aa859dd4b8ae1",
+    "research/coord-20260922/w7r1-r7-e0-meridional-rank/review-opus/review.md": "3cfbf244fdfa97ad12c694fb5f0ec9f968324ec8c131f4adb007a9bd95b9536f",
+    "research/coord-20260922/zero-excess-orevkov/proof.md": "d1f221db633370ac378bfd3126644d0878c1cf9e0abb7ad1910e432a274f9012",
+    "research/coord-20260922/zero-excess-orevkov/review-opus/review.md": "aba494daa94c065618ccba68faebb9f74b3dba62a20a34a6b4c60463f4d7d882",
+    "research/connector-20260923/source-preserving-descent/02-active-core.md": "e9b661f2b42578c4602f376d1c5657614638913f49afe27c0561b7544c3d4752",
+    "research/connector-20260923/source-preserving-descent/review-luna/review.md": "b78c292cdc550ba8e3b3eaa3179eeaf71e66d154b5f08df18fd171cc1fd3cc32",
+    "research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md": "4ba472c104dc33e811391921de2f7f16e951247c8fe3ea706388cd35d085dd40",
+    "research/autonomous-20260923/r7-fixed-core-setwise-low/review-luna/review.md": "0d3e3188421204b3a82ce628334ca55a6dbbb4430dc376af958b2f7f4e5c29ae",
+    "research/autonomous-20260923/r7-connector-producer-low/proof.md": "18d0900d7d81871e50e6c3b040cd490218a7fbac0b689022578edc5208650361",
+    "research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md": "45aea42b7b26e07ffac432573fe1626eb67a66226099bf3ca252ad362fefb479",
+    "research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/proof.md": "d1c0a733a1bd4923c14cfeb542512585a00c3eb3f88fb0535c4bdeab6ffd0fb6",
+    "research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/review-luna/review.md": "26007384f65751d4f1ff59e4884a7f1624e2df771103e57df48504351f5ea497",
+    "research/autonomous-20260923/r5-all-singular-hge3-low/proof.md": "20bfde9344f276cba11daaac02a3f43d2e0d6f7d03927534cceaba39ce0ac3ca",
+    "research/autonomous-20260923/r5-all-singular-hge3-low/review-luna/review.md": "1ee608b6f4fbbb89a2cc69f0d30c1ef46ffc6ac4d7160b329724c8d8f8148dbd",
+    "research/autonomous-20260923/r6-prime-actual-source-bridge-max/proof.md": "b40017d9b72a1a774d5e8352bd39030cb86598a014cf839041051e8de6b8f7fc",
+    "research/autonomous-20260923/r6-prime-actual-source-bridge-max/review-luna/review.md": "6f98a8ee83cd0e9db416eba845d1830f714c9ab5878071a8acc2c783e593d31f",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  },
+  "runs": {
+    "std": {
+      "command": "timeout 120 Singular -q research/autonomous-20260923/campaign-r7-e0/square_system.sing (the file contained std(I) at run time)",
+      "exit": 124
+    },
+    "slimgb": {
+      "command": "timeout 120 Singular -q research/autonomous-20260923/campaign-r7-e0/square_system.sing (the file contained slimgb(I) at run time)",
+      "exit": 124
+    },
+    "recurrence_control": {
+      "command": "timeout 20 Singular -q research/autonomous-20260923/campaign-r7-e0/recurrence_control.sing",
+      "exit": 0
+    }
+  },
+  "status": "OPEN: exact chain ideal result not obtained; source applications remain conditional/open"
+}

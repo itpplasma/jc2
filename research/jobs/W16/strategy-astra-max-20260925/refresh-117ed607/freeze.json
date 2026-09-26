@@ -1,0 +1,110 @@
+{
+  "schema": "advisory-strategy-visual-freeze-v1",
+  "created_utc": "2026-09-25T16:19:39.482951+00:00",
+  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
+  "head_at_freeze": "117ed60745402fe6964669866bd2287c9da192d9",
+  "scope": "Targeted W16 strategy and one supplemental q2 residual map; no mathematical promotion",
+  "input_manifest": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/input-records.json",
+    "sha256": "02aa2f3b0cd30a2e221cdca7854dccb3c5d4565b349f9e4e7d9609b2d5ab4c8b"
+  },
+  "worktree_input_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/worktree-inputs.patch",
+    "sha256": "41a6f4fae57a827d971b11967846a530981382b62d8f71dd39a76dfac46b2464",
+    "semantics": "Exact selected text input snapshots against pinned base; prior binary PNGs are verified against their existing package freeze and separately hashed, not recopied."
+  },
+  "candidate_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/candidate.patch",
+    "sha256": "c2501578cfaf3154e595b33a46f0aa434e1e6a5bd9fc1eefd7e34d30728d3deb",
+    "semantics": "Exact new memo, visual report/specification, plotting source/table/metadata; raster/vector outputs separately hashed and reproducible from this source."
+  },
+  "outputs": {
+    "strategy-memo.md": {
+      "sha256": "afecb6f3825a6b45ca7fdfb4d7b65effa5db036de699b082f80e8757661d58cb",
+      "bytes": 8991
+    },
+    "visual-report.md": {
+      "sha256": "19db9b815db09bccd3204e5b22c4275653ee82bdca4a67b16607a91f018f0afa",
+      "bytes": 6119
+    },
+    "visual-spec.md": {
+      "sha256": "ff27f030a0ce35e853134a3e79b4490e615c2bf1264eb3697d7d7fa3c29751b9",
+      "bytes": 2861
+    },
+    "render_q2_residual.py": {
+      "sha256": "98d8c6d11d36cd8b75dd3954ea9b9456623f92b7e077c575e687a647acd1d69e",
+      "bytes": 8182
+    },
+    "q2-residual-table.csv": {
+      "sha256": "47fea552a8e115f4da277674562f32daf3b2977f0b0d53c5f5bec7d74ff4be33",
+      "bytes": 112330
+    },
+    "render-metadata.json": {
+      "sha256": "2452836325f241bc562e0c1ff34528336be5dc7315f130c6babdc05325c3e9fd",
+      "bytes": 1412
+    },
+    "q2-residual-map.png": {
+      "sha256": "33b9de434acaf4ae2c935a221fdd1f6e9ce54403a4db5df0d70eb8b87d549157",
+      "bytes": 1089900
+    },
+    "q2-residual-map-gray.png": {
+      "sha256": "b405f4b43f03cd0410d27e1e88f4a66bdf8d13a42ad8e993a1f66c4689097526",
+      "bytes": 1075074
+    },
+    "q2-residual-map.svg": {
+      "sha256": "eed00f9c422d685b03ff74a1e9aa12c3773f78727783c720b469ac25de94fd7e",
+      "bytes": 202429
+    }
+  },
+  "review_scope": {
+    "one_bottom_zero": "Independent PASS WITH SCOPE; selected [3,1] delta=1 branch only",
+    "q2_fixed_and_family": "Independent PASS WITH SCOPE conditional on exact actually admitted q=2,e=1,beta=w^2 chart; no admission claim",
+    "q2_fixed_freeze_caveat": "Review reports scalar-control input absent from frozen base and a queue hash mismatch; algebra independently rederived and queue read from base. Caveat retained in memo.",
+    "simple_root": "Fresh independent PASS WITH SCOPE for nonresonant actual source-line alternative only",
+    "q2_b2_child": "One announced/authorized Luna child; author-level scoped ring/Poisson adapter, fresh review running and not included in this snapshot",
+    "higher_beta_tail": "Unreviewed next theorem/checkpoint; controller assigned a separate author after this strategy proposal",
+    "c2_continuation": "Author-level full recurrence; latest n=w+1 support-cut update read, no full-array exclusion"
+  },
+  "visual_inspection": {
+    "existing_pngs_opened": [
+      "figures/proof-matrix.png",
+      "figures/frontier-companion.png",
+      "figures/equation-support.png",
+      "figures/support-companion.png",
+      "inspection/support-targets-gray.png",
+      "figures/cas-runs.png",
+      "figures/cluster-snapshots.png"
+    ],
+    "new_color_and_grayscale_pngs_opened": true,
+    "new_png_pixels": [
+      6000,
+      4200
+    ],
+    "palette": "Okabe-Ito blue/orange plus neutral grays, redundant markers/hatching/styles",
+    "color_vision_simulation": false,
+    "mathematical_visual_clue": "Even diagonal has saturated leading-weight multiplicity; at R<=d/2 the leading monomial weight is nonpositive. No inference that residual profiles exist."
+  },
+  "verification": {
+    "patch_reconstruction": "Selected text inputs and all six text outputs reconstructed byte-for-byte in a temporary directory",
+    "existing_visual_hashes": "All seven viewed PNG hashes match the frozen visual-audit package",
+    "prose_checks": [
+      {
+        "path": "strategy-memo.md",
+        "result": "PASS"
+      },
+      {
+        "path": "visual-report.md",
+        "result": "PASS"
+      },
+      {
+        "path": "visual-spec.md",
+        "result": "PASS"
+      }
+    ],
+    "plot_hand_checkpoints": "Eight explicit predicate checks; artifact classification only, not a new theorem proof",
+    "authoritative_files_edited": false,
+    "new_children": 1,
+    "additional_children": false,
+    "committed_or_pushed": false
+  }
+}

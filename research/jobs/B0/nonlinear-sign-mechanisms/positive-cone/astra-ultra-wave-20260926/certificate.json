@@ -1,0 +1,303 @@
+{
+  "field": "Q with geometric branches over C",
+  "variable_order": [
+    "x",
+    "y",
+    "u",
+    "v",
+    "z"
+  ],
+  "polynomial_jacobian": "-2*x**3*y",
+  "rational_jacobian": "-1",
+  "cusp_polynomial": "x**6*y**2 - x**3*y**3 + 4*x**3*y - 3*x**2*y**2 - 3*x*y + 3",
+  "fan_rows": [
+    {
+      "name": "Dx",
+      "ray": [
+        1,
+        0
+      ],
+      "self_intersection": -1,
+      "boundary": false,
+      "volume": 0,
+      "p": 1,
+      "q": 3,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 0,
+      "polynomial_ramification": 3,
+      "rational_ramification": 4
+    },
+    {
+      "name": "Dy",
+      "ray": [
+        0,
+        1
+      ],
+      "self_intersection": -3,
+      "boundary": false,
+      "volume": 0,
+      "p": 1,
+      "q": 1,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 0,
+      "polynomial_ramification": 1,
+      "rational_ramification": 0
+    },
+    {
+      "name": "A",
+      "ray": [
+        -1,
+        3
+      ],
+      "self_intersection": -1,
+      "boundary": true,
+      "volume": 1,
+      "p": 2,
+      "q": 0,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 1,
+      "Keller_candidate": 1,
+      "polynomial_ramification": 1,
+      "rational_ramification": 1
+    },
+    {
+      "name": "B",
+      "ray": [
+        -1,
+        2
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": 0,
+      "p": 1,
+      "q": -1,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 2,
+      "polynomial_ramification": 1,
+      "rational_ramification": 2
+    },
+    {
+      "name": "C",
+      "ray": [
+        -1,
+        1
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": -1,
+      "p": 0,
+      "q": -2,
+      "P_fiber_degree": 1,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 3,
+      "polynomial_ramification": 1,
+      "rational_ramification": 3
+    },
+    {
+      "name": "D",
+      "ray": [
+        -1,
+        0
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": -2,
+      "p": -1,
+      "q": -3,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 6,
+      "polynomial_ramification": 3,
+      "rational_ramification": 4
+    },
+    {
+      "name": "I1",
+      "ray": [
+        -1,
+        -1
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": -3,
+      "p": -2,
+      "q": -4,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 9,
+      "polynomial_ramification": 5,
+      "rational_ramification": 5
+    },
+    {
+      "name": "I2",
+      "ray": [
+        -1,
+        -2
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": -4,
+      "p": -3,
+      "q": -5,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 12,
+      "polynomial_ramification": 7,
+      "rational_ramification": 6
+    },
+    {
+      "name": "I3",
+      "ray": [
+        -1,
+        -3
+      ],
+      "self_intersection": -1,
+      "boundary": true,
+      "volume": -5,
+      "p": -4,
+      "q": -6,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 15,
+      "polynomial_ramification": 9,
+      "rational_ramification": 7
+    },
+    {
+      "name": "E",
+      "ray": [
+        0,
+        -1
+      ],
+      "self_intersection": -9,
+      "boundary": true,
+      "volume": -2,
+      "p": -1,
+      "q": -1,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 2,
+      "polynomial_ramification": 1,
+      "rational_ramification": 0
+    },
+    {
+      "name": "J6",
+      "ray": [
+        1,
+        -6
+      ],
+      "self_intersection": -1,
+      "boundary": true,
+      "volume": -6,
+      "p": -5,
+      "q": -3,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 10,
+      "polynomial_ramification": 7,
+      "rational_ramification": 4
+    },
+    {
+      "name": "J5",
+      "ray": [
+        1,
+        -5
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": -5,
+      "p": -4,
+      "q": -2,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 7,
+      "polynomial_ramification": 5,
+      "rational_ramification": 3
+    },
+    {
+      "name": "J4",
+      "ray": [
+        1,
+        -4
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": -4,
+      "p": -3,
+      "q": -1,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 4,
+      "polynomial_ramification": 3,
+      "rational_ramification": 2
+    },
+    {
+      "name": "F",
+      "ray": [
+        1,
+        -3
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": -3,
+      "p": -2,
+      "q": 0,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 1,
+      "Keller_candidate": 1,
+      "polynomial_ramification": 1,
+      "rational_ramification": 1
+    },
+    {
+      "name": "G",
+      "ray": [
+        1,
+        -2
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": -2,
+      "p": -1,
+      "q": 1,
+      "P_fiber_degree": 0,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": 0,
+      "polynomial_ramification": 1,
+      "rational_ramification": 2
+    },
+    {
+      "name": "H",
+      "ray": [
+        1,
+        -1
+      ],
+      "self_intersection": -2,
+      "boundary": true,
+      "volume": -1,
+      "p": 0,
+      "q": 2,
+      "P_fiber_degree": 1,
+      "Q_fiber_degree": 0,
+      "Keller_candidate": -1,
+      "polynomial_ramification": 1,
+      "rational_ramification": 3
+    }
+  ],
+  "pencil_intersections": [
+    0,
+    0,
+    2
+  ],
+  "local_contact_values": [
+    -1,
+    -3
+  ],
+  "local_residue_orders": [
+    1,
+    1
+  ],
+  "polynomial_critical_divisor": "3 Dx + Dy",
+  "rational_affine_pole": "2 Dx",
+  "controls": "direct chart; principal divisors; wrong sign; omitted Jacobian"
+}

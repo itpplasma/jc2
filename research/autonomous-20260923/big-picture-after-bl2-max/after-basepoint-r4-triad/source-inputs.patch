@@ -1,0 +1,1671 @@
+diff --git a/research/autonomous-20260923/astra-row8c-global-bridge/check.py b/research/autonomous-20260923/astra-row8c-global-bridge/check.py
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/astra-row8c-global-bridge/check.py
+@@ -0,0 +1,74 @@
++#!/usr/bin/env python3
++"""Exact calibration of the original family; no finite search is a proof."""
++import json
++import sympy as s
++
++x, y, t, B, z, w, lam, c = s.symbols('x y t B z w lam c')
++d = s.Rational(1, 4)
++A = -16 * B * (B - 1) * (B - d)**2
++
++def zero(expr):
++    assert s.cancel(expr) == 0, s.factor(expr)
++
++def leading(expr, variable):
++    term = s.cancel(expr).as_leading_term(variable)
++    return s.simplify(term)
++
++cases = []
++for n in (1, 2, 3):
++    beta = x**3 * y**2
++    S = x * (1-beta) * (1-4*beta)**2
++    T = x**(3*n+3) * y**(2*n+1) * (beta-1)**(3*n+1)
++    P = S**2 + lam*T-y
++    Q = S**3+s.Rational(3,2)*lam*S*T+S-s.Rational(3,2)*x*y
++    # Direct differentiation in the original polynomial coordinates.
++    Px, Py, Qx, Qy = (s.diff(P,x), s.diff(P,y), s.diff(Q,x), s.diff(Q,y))
++    zero((Px*Qy-Py*Qx).subs(y,0)-1)
++    zero((Px*Qy-Py*Qx).subs(x,0)-(1-s.Rational(3,2)*y))
++    replacement = {x:B/t**2, y:t**3/B}
++    zero(S.subs(replacement, simultaneous=True)-A/t**2)
++    b = B**(n+2)*(B-1)**(3*n+1)
++    zero(T.subs(replacement, simultaneous=True)-b/t**3)
++    # Exact marked leading coefficients, independently substituted.
++    Schart = A/t**2
++    Tchart = b/t**3
++    zero(leading(Schart.subs(B,1+t*z),t)+9*z/t)
++    zero(leading(Schart.subs(B,1+t**2*w),t)+9*w)
++    assert leading(Tchart.subs(B,1+t*z),t).as_powers_dict()[t] == 3*n-2
++    assert leading(Tchart.subs(B,1+t**2*w),t).as_powers_dict()[t] == 6*n-1
++    # A rational antiderivative exists by exact polynomial division.
++    H = B**n*(B-1)**(3*n)
++    assert s.diff(H,B).subs(B,d) == 0
++    quotient, remainder = s.div(H-H.subs(B,d), (B-d)**2, B)
++    assert remainder == 0
++    primitive = -lam/s.Integer(64)*(s.integrate(quotient,B)-H.subs(B,d)/(B-d))
++    zero(s.diff(primitive,B)+lam*H/(64*(B-d)**2))
++    # Direct weighted Newton substitution t=q^4, B=d+q*z is separate
++    # from the valuation inequality proof.
++    q = s.symbols('q')
++    SS = Schart.subs({t:q**4,B:d+q*z}, simultaneous=True)
++    TT = Tchart.subs({t:q**4,B:d+q*z}, simultaneous=True)
++    b0 = b.subs(B,d)
++    pface = s.expand(s.limit(q**12*(SS**2+lam*TT-q**12/(d+q*z)),q,0))
++    qface = s.expand(s.limit(q**18*(SS**3+s.Rational(3,2)*lam*SS*TT+SS-s.Rational(3,2)*q**4),q,0))
++    zero(pface-(9*z**4+lam*b0))
++    zero(qface-(27*z**6+s.Rational(9,2)*lam*b0*z**2))
++    resultant = s.factor(s.resultant(pface,qface,z))
++    zero(resultant-s.Rational(3**12,16)*(lam*b0)**6)
++    cases.append({'N':n,'b_at_extra_root':str(b0),'resultant':str(resultant)})
++
++# Rational normalization oracle for GI1, independent of the ODE ansatz.
++Br = 1/(1-z**2)
++vr = z/(1-z**2)
++alpha = 4*s.I
++ur = alpha*(Br-d)*vr
++Fr = alpha*s.Rational(1,2)*(Br-1)*vr
++zero(s.diff(Fr,z)-ur/Br*s.diff(Br,z))
++
++# Positive calibration: lambda=0 first-free divisor over the extra root.
++Sfree = (A/t**2).subs(B,d+t*z)
++zero(s.limit(Sfree,t,0)-3*z**2)
++
++print(json.dumps({'status':'PASS','original_polynomial_cases':cases,
++                  'GI1_rational_normalization':'PASS',
++                  'lambda_zero_finite_target_divisor':'PASS'},sort_keys=True))
+diff --git a/research/autonomous-20260923/astra-row8c-global-bridge/freeze.json b/research/autonomous-20260923/astra-row8c-global-bridge/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/astra-row8c-global-bridge/freeze.json
+@@ -0,0 +1,20 @@
++{
++  "status": "AUTHOR-PROOF; independent review required",
++  "base_commit": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
++  "candidate_patch_sha256": "49812291249db02db8b26cf63ae62a2b8773b462b495d0dd4dc6f659a1c0d5a4",
++  "files": {
++    "research/autonomous-20260923/astra-row8c-global-bridge/proof.md": "79c9de568a2e9e6f3a2b1362eca29ff77ab7188bc5696af484f01ac28e550467",
++    "research/autonomous-20260923/astra-row8c-global-bridge/check.py": "edad2d2ce3feebc858e0a0cd4c5e4fbfd662d191ecd5bcd8b36c143a94057f6d"
++  },
++  "source_sha256": {
++    "research/autonomous-20260923/row8c-stub-producer-low/proof.md": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
++    "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
++    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
++    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
++    "research/autonomous-20260923/row8c-second-leading-integral-low/proof.md": "c5c710ff56dfb97cb99b176c489c1a963163431beec419e5c073f6e9f2d81c4c",
++    "research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/review.md": "b39207dacf39a9e27afb16c190a468bad83326322ba4cd8b74400fa01c62c293",
++    "research/autonomous-20260923/row8c-multichart-support-low/proof.md": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
++    "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d"
++  },
++  "check_exit_code": 0
++}
+diff --git a/research/autonomous-20260923/astra-row8c-global-bridge/positive/check.py b/research/autonomous-20260923/astra-row8c-global-bridge/positive/check.py
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/astra-row8c-global-bridge/positive/check.py
+@@ -0,0 +1,46 @@
++#!/usr/bin/env python3
++"""Independent local examples for the surface base-point lemma."""
++import json
++import sympy as s
++
++t,u,z,q,b,e=s.symbols('t u z q b e', nonzero=True)
++
++def jac(P,Q,a,b):
++    return s.factor(s.diff(P,a)*s.diff(Q,b)-s.diff(P,b)*s.diff(Q,a))
++
++# Positive example: unit form, genuine base point, finite index-two leaf.
++P=u/t
++Q=t*t/2
++assert jac(P,Q,t,u)==-1
++Pb=P.subs(u,t*z)
++Qb=Q.subs(u,t*z)
++assert s.simplify(Pb-z)==0
++assert s.simplify(Qb-t*t/2)==0
++assert jac(Pb,Qb,t,z)==-t
++
++# Negative example: a genuine base point with a pole in its two-form.
++S=u/t
++T=1/t
++Pn=S*S+T
++Qn=S**3+s.Rational(3,2)*S*T
++assert jac(Pn,Qn,t,u)==-s.Rational(3,2)/t**4
++# Only possible simultaneous leading cancellation has v(t):v(u)=2:1.
++pp=s.factor(s.limit(q**2*Pn.subs({t:q*q,u:q*z},simultaneous=True),q,0))
++qq=s.factor(s.limit(q**3*Qn.subs({t:q*q,u:q*z},simultaneous=True),q,0))
++assert pp==z*z+1
++assert s.expand(qq-(z**3+s.Rational(3,2)*z))==0
++assert s.resultant(pp,qq,z)==s.Rational(1,4)
++
++# Generic infinity pullback: r=1/zeta, s=v/zeta gives order -3;
++# pull back zeta=q^e and v=z for several positive e independently.
++orders={}
++for index in (1,2,3,7):
++    p=q**(-index)
++    h=z*q**(-index)
++    determinant=jac(p,h,q,z)
++    assert determinant == -index*q**(-2*index-1)
++    orders[index]=-2*index-1
++
++print(json.dumps({'status':'PASS','unit_form_example':'finite divisor, index 2',
++                  'pole_form_example_resultant':'1/4',
++                  'infinity_orders':orders},sort_keys=True))
+diff --git a/research/autonomous-20260923/astra-row8c-global-bridge/positive/freeze.json b/research/autonomous-20260923/astra-row8c-global-bridge/positive/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/astra-row8c-global-bridge/positive/freeze.json
+@@ -0,0 +1,23 @@
++{
++  "status": "AUTHOR-PROOF; independent review required",
++  "base_commit": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
++  "candidate_patch_sha256": "a9b11d22f03d67749255e64f7bdf2ebcbc1da0865076ee6263fff5bc41adc576",
++  "source_inputs_patch_sha256": "49812291249db02db8b26cf63ae62a2b8773b462b495d0dd4dc6f659a1c0d5a4",
++  "files": {
++    "research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md": "5475210e4623e5d75538d038c66aa852841208350eafed203b144bd0dd36ee1e",
++    "research/autonomous-20260923/astra-row8c-global-bridge/positive/check.py": "da4ee1c38f8bbc01b748e4d7349452981135af9b9f5ef304bec7cc3400234f81"
++  },
++  "source_sha256": {
++    "research/autonomous-20260923/astra-row8c-global-bridge/proof.md": "79c9de568a2e9e6f3a2b1362eca29ff77ab7188bc5696af484f01ac28e550467",
++    "research/autonomous-20260923/row8c-actual-chart-admission-low/single-leaf-proof.md": "e9e8adf57ab2b43ff94ffa1f39280e80fddf3479d85e55c77ccf5f701441ba03",
++    "research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md": "51d38ab1888651f3dd651981bb9f09efa28dc1178b3816093cb2893fda4f1ad8",
++    "research/frontier-global-20260920/C/201-actual-keller-source-interface.md": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
++    "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
++    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
++    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
++    "research/final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md": "a76167f16fd11a3b60d394d8a645a3fd8b38a26df9d6d57efff3f9bac59dbe22",
++    "research/coord-20260922/w11r2-row8c-source-bezout-size/proof.md": "9b25dbe88abdb9e48763f8e6b516644506c89083be33e0d65501afb594043065",
++    "research/coord-20260922/cr1-valuative-tree-jacobian/proof.md": "b607f6bfd0b14e88d01cd7b64579f0ff5b5cd28bd1ff9f1bba99f8172f7fffc4"
++  },
++  "check_exit_code": 0
++}
+diff --git a/research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md b/research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md
+@@ -0,0 +1,279 @@
++# A nonzero leading root produces an actual missing prime
++
++23 September 2026. AUTHOR-PROOF, pending fresh independent review.
++Owner: astra_row8c_global_bridge. This is a positive actual-source
++adapter. It does not prove row-8c chart admission or unrestricted JC2.
++
++The first leading-integral theorem supplies roots of the D0-leading
++polynomial but explicitly leaves their interpretation as missing primes
++open. The full Keller equation supplies that interpretation: a nonzero
++root is a genuine projective base point, and the two-form order forces
++an affine dicritical above it. The finite normalization then identifies
++an actual missing prime of the same original map.
++
++The new ingredient beyond the previously reviewed canonical-order
++calculation is the **whole exceptional fibre over a genuine base
++point**, together with descent if every component is contracted. One
++divisor's change-of-variables formula alone does not make this argument.
++
++## Exact original-source statement
++
++Let P,Q in C[x,y] satisfy J_xy(P,Q)=kappa in C*, and let Y be the
++normalization of A2_target in C(x,y), with its actual open immersion
++X=A2_source into Y. Fix m>=1 and the original rational chart
++
++    t=xy, B=x^(m+1)y^m,
++    x=B/t^m, y=t^(m+1)/B.
++
++The toric predecessor D0 has t-order one and B transcendental. It is
++a divisor of a smooth completion obtained by boundary blowups of the
++original plane. Suppose P has positive D0 pole r and expansion
++
++    P=t^-r a(B)+higher t powers,     r>0.
++
++Every coefficient is Laurent polynomial in B. In fact a is polynomial,
++as in the reviewed original-support calculation. Let d in C* be any
++root of a.
++
++**Theorem R.** There is a prime Z_d of Y minus X whose divisorial
++valuation has center `(t=0,B=d)` on this toric model. Its ramification
++index over its target image is at least two. Distinct roots d give
++distinct missing primes. Neither the multiplicity of d nor a bound on
++either output degree is needed.
++
++In the marked first-free carrier `E: B=c+ts, M: s=ell+tw`, every d!=c
++therefore gives a missing prime different from the marked M. This is
++an actual consequence of the same global Keller pair, without assuming
++a short stub, a pole-one coordinate, or a NQ/TD/T chart.
++
++**Corollary GI.** In the reviewed visible-face setting m>=2,
++`r=mD`, `ord_0(a)=D`, and a chosen nonzero root c whose multiplicity is
++not divisible by r, GI1 supplies a distinct nonzero root d of
++multiplicity divisible by r. Theorem R makes at least one such d an
++actual additional missing prime of ramification at least two. In
++particular, a complete same-source contract allowing only the marked
++M cannot carry this visible face.
++
++This last exclusion is conditional on a complete one-prime contract;
++it is not a claimed new closure of a reviewed one-prime sector. The
++general row-8c residual permits multiple missing primes, and the
++first-free local contract puts no upper bound on their global number.
++
++## A surface base-point lemma
++
++Let U be a smooth complex surface, p in U, and let
++
++    f:U --> P2,       omega_target=dr wedge ds
++
++be a dominant rational map. Assume f is a morphism on U minus {p},
++after shrinking U, and that the rational two-form
++`eta=f^*(omega_target)` extends to a nowhere-zero regular two-form
++near p. If p is a genuine base point of f, then a resolution by point
++blowups over p has an exceptional curve whose image is a curve meeting
++the affine target A2. At its generic affine image, its ramification
++index is at least two.
++
++Resolve f over p by a finite composition pi:V->U of ordinary point
++blowups, with morphism g:V->P2. Its exceptional fibre is a connected
++tree of projective lines. Every irreducible component C of that fibre
++has strictly positive coefficient
++
++    k_C=ord_C(pi^*eta)>=1.                               (1)
++
++Indeed a free blowup of a point where a form has one smooth divisor
++of order k creates order k+1. At a crossing of orders k1,k2 it creates
++order k1+k2+1. Starting from a unit form gives order one, and every
++subsequent order remains positive. The same statement follows directly
++by differentiating the two ordinary blowup charts. The support stays
++an SNC exceptional tree.
++
++Suppose C maps nonconstantly to the target line at infinity L. At its
++generic point choose target coordinates z,u with L={z=0}. The standard
++affine form has order -3 along L. Write g^*z=t_C^e h, where e>=1 and
++h is a unit. The residue map C->L is nonconstant and separable over C,
++so its tangential derivative is nonzero at the generic point. Thus
++
++    ord_C g^*(omega_target)=-3e+(e-1)=-2e-1<0.           (2)
++
++This contradicts (1). Consequently any exceptional curve mapped to a
++curve must have an image meeting the affine target.
++
++If no exceptional curve were mapped to a curve, every component would
++map to a point. Connectedness of pi^-1(p) makes that point the same q
++for every component. Choose an affine target chart W containing q.
++The closed set V minus g^-1(W) has closed image under the proper pi,
++and its image avoids p. After shrinking U, g(pi^-1(U)) lies in W.
++Since pi_*O_V=O_U for these smooth point blowups, the coordinate
++functions of g descend to U. They define a morphism extending f across
++p, contrary to the genuine-base-point assumption. This proves that
++some C has affine curve image.
++
++At the generic point of that affine image, omega_target is a unit form.
++The same local calculation gives
++
++    k_C=e-1,       e=k_C+1>=2.                           (3)
++
++Here e is the divisorial ramification index of this actual map. The
++argument has not constructed labels for an unrelated abstract cover.
++
++The identity pi_*O_V=O_U can also be checked without a descent theorem:
++a regular function on pi^-1(U) restricts to a rational function regular
++on U minus {p}, and normality of the smooth surface extends it across
++the codimension-two point p. Equality on the dense open set then gives
++the asserted descent.
++
++## Both leading outputs give a genuine base point
++
++Near `p=(0,d)` with d!=0, the source volume identity is
++
++    dx wedge dy=-dt wedge dB/B.                          (4)
++
++It is a unit two-form on this local smooth chart. The FULL Keller
++identity makes `dP wedge dQ=kappa dx wedge dy` a unit there as well,
++as a rational form. This is precisely what the non-Keller control in
++the sibling packet fails to supply.
++
++Let s=-v_D0(Q), so s may be positive, zero, or negative. Put
++`h=max(r,s)>0`. Then
++
++    [t^h P : t^h Q : t^h]                                (5)
++
++is a regular triple near p defining the projective rational map.
++Every denominator in B is a unit at p. If s<r, the second and third
++entries vanish at p, and the first equals a(d)=0. Thus all three
++entries vanish.
++
++If s>=r, then s>0. Write `Q=t^-s b(B)+higher t powers`.
++The coefficient of t^(-r-s-1) in the exact equation
++
++    P_t Q_B-P_B Q_t=-kappa/B
++
++is zero, giving
++
++    s a' b-r a b'=0.                                    (6)
++
++Therefore a^s/b^r is a nonzero constant rational function. In particular
++`s ord_d(a)=r ord_d(b)`, and b(d)=0. This proves that the maximal-pole
++output also has zero leading coefficient at d; again all entries of
++(5) vanish. A root of P alone was not used when Q is more polar.
++
++The triple (5) has no common codimension-one factor in O_(U,p). Its
++third entry is t^h, so any such factor would divide t. At least one
++output has exact pole h, and the corresponding entry is not divisible
++by t: its nonzero leading coefficient is a rational function of B,
++even though it vanishes at the one point d. The regular local ring is
++a UFD, so there is no other possible common factor.
++
++For completeness this proves that the base point is genuine. If the
++map extended near p, it could be represented locally by a regular
++triple with a unit entry. The triple (5) would be a common scalar
++multiple of it. The scalar would be regular by that unit entry; since
++all entries of (5) vanish at p, the scalar would be a nonunit. A prime
++factor of that scalar would divide all entries of (5), the contradiction
++just obtained. After shrinking U to omit the other finitely many
++indeterminacy points, the surface lemma applies.
++
++## The same finite normalization supplies the prime
++
++Apply the surface lemma at p and retain a resulting curve C. Resolve
++the global projective map on the original source completion as well,
++without changing X, obtaining a smooth projective S with morphism
++phi:S->P2_target. This can be chosen to dominate the preceding local
++resolution, so the same divisorial valuation C remains present.
++
++The reviewed actual-source interface identifies the Stein middle
++surface with the normalization of P2_target in C(x,y). Its restriction
++over A2_target is exactly Y. Since phi(C) is a curve meeting A2,
++the proper birational morphism S->Y over this affine open sends C
++to a prime Z. A finite map cannot send a point to the nonconstant
++curve phi(C). Normality of Y makes the birational morphism an
++isomorphism at the generic point of Z; the normalized valuation of Z
++is the original valuation v_C on C(x,y).
++
++This prime is missing. Every divisor above p has v_C(t)>0 and
++v_C(B)=0, whence
++
++    v_C(x)=-m v_C(t)<0.                                 (7)
++
++It cannot have its generic point in X, where x is regular. Thus
++Z is a prime component of Y minus X. Formula (3), with the source
++form (4), gives its actual ramification index e>=2.
++
++Valuations centered at distinct points `(0,d)` of the same toric
++model are distinct. A normal surface prime determines one normalized
++divisorial valuation of C(x,y). Consequently primes produced from
++distinct roots are distinct. If d!=c, this valuation also differs
++from the marked M, whose center on this model is `(0,c)`.
++
++## Consequences for the complete covering data
++
++If a has q distinct nonzero roots, the complete missing divisor has
++at least q distinct prime components. Their images in the target need
++not be distinct, and their residue degrees are not supplied by the
++argument. For those new primes lying over one fixed target curve C,
++the actual finite cover obeys the usual valuation-degree inequality
++
++    sum_(Z_d over C) e_d f_d <= mu.
++
++In particular `2 sum f_d<=mu` for this selected subcollection. This
++inequality must not be summed over different target curves. The
++theorem gives neither an upper bound on the total number of roots
++nor a uniform degree/support bound.
++
++The current FA/22 row-8c residual permits more than one missing prime.
++For example, the source-Bezout packet's historical (N)/(1,9), mu=27
++record explicitly had one prime of index 3 over C1 and another of
++index 18 over C2. That record is cited only to demonstrate the scope
++of the covering contract, not as a surviving realization or a current
++smallest cell. FA/22 retains broader mu>54 and higher-level patterns.
++The first-free E/M hypotheses themselves specify one marked prime,
++not the whole missing divisor.
++
++Thus Theorem R supplies the previously absent actual-source
++root-to-prime adapter. The next missing bridge is a **complete-source
++count, ramification, or placement constraint** incompatible with these
++additional primes. No such constraint is proved here. In particular,
++this packet does not produce NQ, a common TD/T chart, a pole-one
++coordinate, polynomial inversion, or a universal row-8c contradiction.
++
++## Controls and novelty scope
++
++The algebraic formula (2) and descent for a contracted curve are already
++reviewed in `row8c-actual-chart-admission-low/single-leaf-proof.md`.
++There they remove an assumed leaf of two-form order -1. Here a
++genuine base point supplies a whole connected exceptional fibre, every
++component has positive order, and nonextendability forces a new affine
++dicritical. The root-to-base-point and actual-normalizer steps are new
++applications and require a fresh review. The existing valuation
++restriction states properties of a known missing prime; it does not
++produce the prime from a leading root. No historical priority for the
++surface lemma is asserted.
++
++The sibling frozen control with lambda!=0 has exactly the same root
++and no finite-target valuation above it. It has nonconstant Jacobian,
++so its pullback target form is not a unit near that root. This identifies
++the hypothesis used in the repaired bridge. The c3 control has
++v_E(J)=-3 over its marked root, which also rules out a unit form in
++the preceding smooth chart. The formal nonstub construction gives no
++rational global pair near every D0 root. The C* x A1 control does not
++contradict this local surface lemma; no inference here turns that
++surface into the original plane or inverts its etale map. Unbounded
++E/M tails still prevent a support bound, but genuine full-J tails
++must retain a finite-target place at each genuine root.
++
++The decisive dimension-two step is that a nonconstant image of an
++exceptional **curve** lying in the target line at infinity must
++dominate that line. Formula (2) then applies. For a threefold, an
++exceptional divisor may map nonconstantly to a curve inside the target
++infinity divisor; its image has smaller dimension than that divisor,
++so (2) is unavailable and the whole exceptional fibre need not be
++contracted to a point. The actual three-variable control is therefore
++not incorrectly inverted or excluded.
++
++`check.py` calibrates the surface lemma on the explicit rational map
++`(t,u)->(u/t,t^2/2)`, whose unit pullback form creates an index-two
++finite divisor after one blowup. It also verifies an exact pole-form
++control with a genuine base point and no common finite Newton limit.
++These checks are independent examples, not a replacement for the
++all-degree surface and normalization proofs. Frozen provenance is
++recorded alongside the proof; the earlier negative packet is unchanged.
+diff --git a/research/autonomous-20260923/astra-row8c-global-bridge/proof.md b/research/autonomous-20260923/astra-row8c-global-bridge/proof.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/astra-row8c-global-bridge/proof.md
+@@ -0,0 +1,260 @@
++# An integral leading root need not supply a finite-target place
++
++23 September 2026. AUTHOR-PROOF, pending fresh independent review.
++Owner: astra_row8c_global_bridge. Reader: the row-8c controller and an
++independent reviewer of the proposed bridge to the complete marked cover.
++
++The reviewed first leading-integral theorem forces additional roots of
++integral multiplicity in a visible first-free face. A proposed producer
++would turn such a root into a missing prime and then use the complete
++cover to exclude it. This note isolates the first unsupported step:
++even on the original polynomial plane, such a root can have **no
++finite-target divisorial place above it after any further blowups**.
++
++The construction below passes both reviewed leading-integral tests for
++both outputs, retains the same nonadmissible E/M carrier and nodal
++restriction, and preserves arbitrarily many E/M Laurent coefficients.
++Its Jacobian is one on the whole source line y=0 but is not constant
++globally. Thus it refutes the inference from those weaker premises. The
++producer that uses the FULL Keller equation remains OPEN.
++
++## The original polynomial family
++
++Work throughout in the original ring C[x,y]. Put
++
++    B=x^3 y^2, t=xy, d=1/4,
++    S=x(1-B)(1-4B)^2,
++    T_N=x^(3N+3)y^(2N+1)(B-1)^(3N+1),  N>=1.
++
++For lambda in C define
++
++    P_(lambda,N)=S^2+lambda T_N-y,
++    Q_(lambda,N)=S^3+(3/2)lambda S T_N+S-(3/2)xy.       (1)
++
++These are actual polynomials, with no rational replacement of the source.
++Use the same first-free charts as the reviewed GI1/GI2 packets:
++
++    x=B/t^2, y=t^3/B,
++    E: B=1+ts,       M: s=tw.
++
++The toric predecessor D0 has t-order one and B transcendental. It is a
++boundary divisor of a completion of the original plane. Extracting E
++and then M uses two ordinary free blowups, with respective volume
++orders one and two. M is a (-1) leaf. The full source boundary is an SNC
++blowup tree of P2 and has the usual unimodular lattice and S3 boundary.
++These source properties do not depend on (1).
++
++The reviewed coordinate-pole lemma applies to v_E(x)=-2, v_E(y)=3:
++every polar polynomial coordinate has even pole order. In particular
++this same E has no global polynomial coordinate of pole one. No new
++classification of arbitrary row-8c valuations is claimed.
++
++**Theorem.** The family (1) has the following properties.
++
++1. For every N>=1 and every lambda, P and Q have exact E poles (2,3),
++   are regular at M, and have the same immersed nodal M restriction
++   `(81w^2,-729w^3-9w)`. For any prescribed Laurent cutoff at E and M,
++   increasing N makes (1) and its lambda=0 member agree through that
++   cutoff.
++2. Both outputs satisfy the first and second inverse-coefficient
++   primitive tests GI1 and GI2. Their common fractional leading root
++   is `u=(-16 B(B-1)(B-d)^2)^(1/2)`. The D0-leading P face is visible
++   on y=0, has pole r=4, and has multiplicities 2,2,4 at 0,1,d.
++   Thus d is precisely a nonzero integral-multiplicity root of the
++   kind forced by the reviewed visible-face theorem.
++3. At lambda=0 the first free exceptional divisor above
++   `p=(t=0,B=d)` maps nonconstantly to the affine target. At every
++   lambda!=0, there is **no** valuation v centered at p, with
++   v(t)>0 and v(B-d)>0, for which v(P)>=0 and v(Q)>=0. In particular
++   no divisorial place above p, on any further resolution, maps to
++   the affine target.
++4. The Jacobian of (1) satisfies
++   `J(P,Q)|_(y=0)=1` and `J(P,Q)|_(x=0)=1-3y/2`.
++   The family is dominant and is not Keller for any N or lambda.
++
++The result retires only the root-to-finite-place inference based on the
++listed source geometry, GI1/GI2, line Jacobian, and marked local data.
++It does not give a Keller counterexample or a row-8c finite covering.
++
++## Marked data on the same source
++
++In the D0 chart write
++
++    A(B)=-16 B(B-1)(B-d)^2,
++    b_N(B)=B^(N+2)(B-1)^(3N+1).
++
++Then the exact identities are
++
++    S=t^-2 A(B),       T_N=t^-3 b_N(B).                  (2)
++
++At E, the leading part of S is `-9s/t`. At M it is `-9w`.
++The valuations of the perturbations are
++
++    v_E(T_N)=3N-2,         v_M(T_N)=6N-1,
++    v_E(S T_N)=3N-3,       v_M(S T_N)=6N-1.             (3)
++
++All these orders are nonnegative, and the M orders are positive.
++Consequently (1) has the asserted poles and restriction. Increasing N
++makes all four orders arbitrarily large. This proves agreement through
++every chosen finite Laurent cutoff at the named E/M charts; it says
++nothing about jets at D0 or at p.
++
++Writing z=-9w turns the restriction into `(z^2,z^3+z)`.
++Its derivative `(2z,3z^2+1)` never vanishes. The only distinct-point
++identification is z=i and z=-i, and the tangent vectors at those two
++points are independent. Hence its image has the asserted ordinary node.
++
++On y=0, one has S=x and S_y=0. The polynomial T_N vanishes to y-order
++at least three, so its first derivatives vanish there. Directly,
++
++    P=x^2, Q=x^3+x, P_y=-1, Q_y=-3x/2,
++
++which gives the first Jacobian restriction. On x=0, S=0, S_x=1, and
++the perturbation and its first derivatives vanish. Thus P_x=0,
++P_y=-1, and Q_x=1-3y/2, proving the second restriction. These identities
++also prove dominance and failure of the global Keller hypothesis.
++
++## Both leading-integral tests
++
++The first two D0 layers are
++
++    P=t^-4 A^2 + lambda t^-3 b_N + later layers,
++    Q=t^-6 A^3 +(3/2)lambda t^-5 A b_N + later layers.
++
++Take a square root alpha of -16 and put
++
++    v^2=B(B-1),     u=alpha(B-d)v,     K=C(B,v).
++
++Then u^2=A, so u is simultaneously a fourth root of the leading
++coefficient of P and a sixth root of that of Q. Their GI1 differential
++is the same. The exact primitive is
++
++    u dB/B = d[ (alpha/2)(B-1)v ].                      (4)
++
++For both outputs, the reviewed inverse-series formula gives the same
++second coefficient
++
++    v_2=lambda b_N/(4A).
++
++Its differential is rational already over C(B):
++
++    v_2 dB/B
++      =-(lambda/64) B^N(B-1)^(3N)/(B-d)^2 dB.           (5)
++
++Put H_N=B^N(B-1)^(3N). The only finite possible pole of (5) is d,
++and its residue is a scalar multiple of H_N'(d). But
++
++    H_N'=N B^(N-1)(B-1)^(3N-1)(4B-1),
++
++so H_N'(d)=0. More explicitly,
++
++    H_N(B)=H_N(d)+(B-d)^2 L_N(B),   L_N in C[B].
++
++Consequently a rational primitive of (5) is
++
++    -(lambda/64) [ integral L_N(B)dB - H_N(d)/(B-d) ].   (6)
++
++The integral here is simply a polynomial antiderivative over C. This
++proves GI2 for every N and lambda, without a coefficient cutoff.
++
++The leading face of P is
++
++    a(B)=A(B)^2=256 B^2(B-1)^2(B-d)^4.
++
++Its B^2 coefficient is nonzero, so the corresponding monomial is x^2
++and the face is visible on y=0. With m=2 and r=4, the roots 0 and 1
++have nonintegral multiplicity ratio 1/2, while the distinct root d
++has integral ratio one. This is a literal instance of the extra root
++in the reviewed visible-face theorem, including its original support.
++
++## Every further blowup above the extra root
++
++At lambda=0, blow up p with B=d+tz. From (2),
++
++    S|_(t=0)=3z^2,    y|_(t=0)=t|_(t=0)=0.
++
++The exceptional divisor therefore has finite, nonconstant restriction
++
++    (P,Q)=(9z^4,27z^6+3z^2).                            (7)
++
++Now let lambda!=0 and let v be any valuation of C(t,B) centered at p,
++with a=v(t)>0 and b=v(B-d)>0. This includes every prime exceptional
++divisor above p on every sequence of point blowups. Since B and B-1
++are units at p,
++
++    v(S)=2b-2a,   v(T_N)=-3a,   v(y)=3a.                (8)
++
++If v(P)>=0, the two negative candidates S^2 and lambda T_N must
++have equal value: otherwise their unique smaller value is negative.
++Thus 4b-4a=-3a, so b=a/4 and v(S)=-3a/2. Moreover
++
++    v(S^2+lambda T_N)=v(P+y)>=0.
++
++Use the exact factorization of the first two Q terms:
++
++    S^3+(3/2)lambda S T_N
++       =S[(S^2+lambda T_N)+(lambda/2)T_N].              (9)
++
++The bracket in (9) has value -3a because its second summand has that
++value and its first has nonnegative value. Therefore (9) has value
++-9a/2. The remaining terms S and -(3/2)t have values -3a/2 and a.
++They cannot cancel (9), and v(Q)=-9a/2<0. This proves assertion 3.
++
++This argument ranges over all valuations centered at p. It neither
++assumes that the first blowup resolves the map nor truncates the set
++of subsequent infinitely near points. A divisor mapping generically
++into A2_target would make both target coordinates nonnegative, so it
++is excluded. A valuation whose center is elsewhere is outside the
++statement.
++
++## The remaining full-J producer
++
++The proposed bridge fails at the inference
++
++    integral-multiplicity root of the actual leading face
++      + GI1/GI2 + original support + the marked E/M data
++    ==> a finite-target missing-prime valuation above that root.
++
++The family provides no control satisfying J=kappa globally. The
++unrestricted producer must use that hypothesis to prevent the loss
++of the finite-target place. A precise continuation is the following
++local-to-global statement, still OPEN here:
++
++> For an actual original polynomial Keller pair on the first-free
++> carrier, determine whether an integral-multiplicity root forced by
++> GI1 must admit some valuation above it on which BOTH outputs are
++> regular. If not, identify its allowable simultaneous-pole Newton
++> configuration and the additional actual covering marking needed
++> to exclude that configuration.
++
++The test must retain all later output layers: they can change the
++first nonzero terms over the root without changing the marked E/M
++data. The current construction identifies an exact configuration to
++test, not a proof that every full-J configuration has that form.
++
++Dimension two enters through the original two-variable residue chart,
++the surface blowups and their one-dimensional residue fields. No
++inversion criterion is asserted in any dimension. The three-variable
++normalization control therefore remains untouched. The formal
++nonstub control, c3, the etale C* x A1 control and the earlier unbounded
++tails all remain compatible: none supplies the omitted global Keller
++hypothesis on this original-plane family.
++
++## Evidence and dependencies
++
++`check.py` verifies the original coordinate identities and line
++Jacobians for N=1,2,3, with symbolic lambda. It also uses the rational
++normalization B=1/(1-z^2) to check (4), and a separate Newton-leading
++resultant to test the impossibility of simultaneous cancellation at p.
++The all-N and all-valuation conclusions are proved above; finite checks
++are calibration. The packet is frozen by the exact base commit and
++patch digest in `freeze.json`; no authoritative files are edited.
++
++The reviewed coordinate-pole obstruction is in
++`row8c-stub-producer-low/proof.md` and its Luna review. The first-free
++chart also appears in the author-level `row8c-nonmonomial-poleone-low/`
++packet; its transformations are proved again here. GI1 is reviewed in
++`row8c-nonmonomial-poleone-max/`, GI2 in
++`row8c-second-leading-integral-low/`, and the exact support formulas
++in `row8c-multichart-support-low/`. Their existing reviews are preserved.
++The GI computations and the new family are proved directly here.
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/campaign-checkpoints.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/campaign-checkpoints.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/campaign-checkpoints.md
+@@ -0,0 +1,55 @@
++23 September 2026. Astra Max allocation proposal for the controller's
++authorized Luna Max campaign. These are assignments and escalation tests,
++not evidence promotions. Read together with [the global row8c test](strategy.md)
++and the [latest reviewed arrival corrections](../after-g44-admission/arrival-note.md).
++The [coverage refresh 22](../../../final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md)
++supplies the current residual list; its bn1 results retain their stated
++author, computation or review scopes.
++Late controller report: a Luna author excludes the three e=3 cells
++`j=5,11,17` using the actual S3 cap and companion degree/parity. Its packet
++is being frozen and fresh review is pending; no theorem from it is imported
++here. The reviewed residual count below remains twenty.
++
++Prioritize work that turns a reviewed source producer into a contradiction
++on its actual carrier. The common principle is to retain the same original
++plane: in covering problems this means the original S3, complete companion
++star and every retained torus; in row8c it means the full polynomial
++Jacobian and every relevant source boundary place. Numerical records,
++local formal mates and independently convenient coordinate frames each
++omit part of that information.
++
++The priority bands below compare proof opportunities, not probabilities.
++Finish a surviving derivation before reallocating its author. Sol can
++remove a concrete implementation or oracle obstacle; Astra can reconstruct
++a failed geometric adapter or devise a replacement implication. A new
++theorem still needs a fresh independent Luna review after freezing.
++
++| Priority / campaign | First unsupported bridge | Decisive deliverable and nearest control | Useful escalation |
++|---|---|---|---|
++| 1 / R6 `(4,14),G>=3` | The surviving signed-cap records have not been excluded using the whole actual covering and filling. The source bridge and G<=2 cases are finished. | Finish independent review of the reported e=3 proof. If it passes, move to e=4, especially `(j,e)=(13,4),(17,4),(21,4)`, preserving the B=0 and negative-B cases. Reconcile the chosen cell with all actual companion equations, then give a complete marked-cover contradiction or an explicit filling surviving them. The earlier six-record list used additional filters and is not the reviewed twenty-cell residual census. | Sol: independent finite cover or homology calculation on the exact signed data. Astra: a new whole-source inequality when the existing arithmetic genuinely survives; do not transplant the false 5/3 bound. |
++| 1 / R7 residual Delta | A remaining stratum needs actual local meridians generating enough of the global action. The two reviewed MT∩N1/MT∩N2 points are closed. | At one remaining artefact or exceptional stratum, certify the local subgroup and connectors, then apply LG/OB/Euler. A nontrivial subgroup index or a marked surviving action is the useful falsifier. Preserve inactive components at their purity scope. | Sol: a different projection and certified words. Astra: a source argument beyond local generation if the group map is demonstrably insufficient. Never extrapolate sampled Z² across a degeneration. |
++| 1 / Row8c tail bound | Local D0/E/M support does not bound the original polynomial degree. | Run the complete polar-boundary test for the fixed repaired A and all H(y). Return either the exact pole-ratio bound or a finite-y infinity place where A_y is regular. Both outcomes decide the proposed global mechanism without a degree scan. Mixed x-dependent tails remain outside scope. | Sol: exact normalization and an independent Puiseux oracle. Astra: repair the failed boundary implication using actual marked-source data, or stop that implication with the explicit place. |
++| 2 / R4 f2, high r | The two-polar argument stops after r3; the full source at r4 has different generic-fibre types. | At r4, treat the actual alternatives `2g+k=3`, or the complete f2 cap and its other source pieces. Require a whole-source contradiction. The reviewed local eleven-sheet action is not such a source; the reviewed f2 peripheral lattice alone is not a full filling. | Sol: all marked actions for the specified support. Astra: the first global genus/pole or complete-cap adapter that fails; retain singular partner contacts. |
++| 2 / R7 SA9 | The remaining `(6a,6a)/(6a,6b)` data need all-n link information and actual placement on missing curves. | Derive the 6a link formula, then combine it with the componentwise lattice and full Hurwitz/Euler constraints. SA8 and `(6b,6b)` are closed. Do not generalize the zero-discriminant smooth mu6 carrier into this case. | Sol: Fox/Smith calculation independent of a plumbing calculation. Astra: the placement or global-action implication if local groups survive. |
++| 2 / R6a id7 | The old generic anchor c=1 lies on another degeneration; its pass is only one orbit. | Give the complete exceptional set, a true generic anchor, and constancy of the actual embedded-curve complement on each admitted stratum. Then consume F1 on that curve. c=-12 is already closed. | Sol: independent resultant/projection computation. Astra: the stratified constancy proof if finite and infinite singularities change. A pointwise Z computation is not the deliverable. |
++| 2 / R6c class | Sound orbit representatives do not yet give certified complement groups with the required markings. | Freeze one exact embedding, polynomial curve, projection and peripheral words; prove the actual-source consumer, then the marked Galois transfer. A floating braid or unmarked finite quotient is insufficient. | Sol: independent braid/oracle route. Astra: only the failed geometric transfer, not another numerical sweep. |
++| 2 / Row8c nodal residual | An unramified normalization need not be complete over the target line. | Compute all omitted places using the actual polynomial source and E1/M data, and prove the missing-place restriction needed by the consumer. The reviewed C*×A1 example realizes the nodal curve/Euler data and must be defeated at a named original-source step. | Sol: exact function-field/place computation. Astra: the complete-source implication if curve data still allow the control. |
++| 2 / Row8c admitted d=24 | The proposed C42/C45/C48a–e list does not supply the upper-edge transfer used in G44. C42 and C48 have longer lower chains; C45 has a different E1 top form. | For C45, reconstruct the original auxiliary and the precise Corollary 7.4 interval. Test whether its sixth-power propagation actually reaches and constrains the squared linear factor in the proposed top form. A shorter interval or permitted nonmonomial top face stops this transfer; no d>=26 conclusion follows. | Sol: independent original-support and auxiliary calculation. Astra: the first failed source theorem or interval adapter, not a larger G44-shaped ansatz. |
++| 3 / R7 E0 | Numerical canonical/degree data have not produced the needed full marked action or source filling at `(3,9,3)`. | Supply that actual producer first, with every adjacent piece and same-morphism map. A further inequality conditional on the missing producer adds no coverage. | Astra after one concrete producer failure; Sol only for a well-defined graph/group calculation. |
++| Scope check / G44 original-support ansatz | The actual G44 cell is already reviewed closed; a new ansatz may omit permitted original coefficients or change the source. | Check the ansatz's exact equivalence to original support against the reviewed E1 return. A useful extension must produce an original edge at other admitted degrees or an actual row8c entrance. Stop if it only re-excludes a restricted G44 completion. | Sol for support-map verification; Astra for a genuinely new original-edge producer. Preserve the bracket-x face control and the closed G44 theorem simultaneously. |
++
++Require each campaign to return its exact implication, original carrier,
++the first failed bridge or complete proof, and one decisive oracle/control.
++An exact surviving model should retire only the weakened implication it
++realizes. An unproved idea is not refuted. Do not create a new authoritative
++conditional node merely because a calculation succeeded downstream of an
++unchanged missing source producer.
++
++The reviewed R6 source bridge, LG, R4 directional theorem and GI2 show the
++productive pattern: global original-source information removes a control
++that local numbers could not remove. That supports the covering priority.
++The row8c global polar test is worthwhile because its hypothesis is
++falsifiable on one fixed algebraic curve and its conclusion bounds an
++entire tail family. Universal row8c admission, mixed tails and later
++nonmonomial stages remain open until their own actual-source producers
++are supplied.
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/sources.json b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/sources.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/sources.json
+@@ -0,0 +1,362 @@
++{
++  "kind": "Astra Max strategy and unreviewed derivations; no theorem review or promotion",
++  "base_commit": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
++  "frozen_at_utc": "2026-09-23T19:48:03.671803+00:00",
++  "owned_files": [
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/strategy.md",
++      "sha256": "ada382644d6bf920c0972e439196db20e3e8a1cc634114388c58d075d4acf3ac"
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/campaign-checkpoints.md",
++      "sha256": "f814bf4fe61f89226c9f0e1172b852c8bb21efa0fd089f0ab11499db8a862e3d"
++    }
++  ],
++  "strategy_patch_sha256": "6e64f444952e55880b603cbb70f03e2efeea4147756e64f741dbdc7989785582",
++  "source_inputs_patch_sha256": "ce2a287ef76e2a2eebb6fb7e7253893b41258cce0588d1fc8bd9448d49b04bd5",
++  "source_files": [
++    {
++      "path": "AGENTS.md",
++      "sha256": "c37fd3619c9314c660c7b91d2bab9ed0dacf7aa9507f0f98293069f7c512ca27",
++      "in_base": true
++    },
++    {
++      "path": "PLAN.md",
++      "sha256": "34b90670a018d2cbdcd5d68ffd3d954ac8ab0e3c24bfad32487069e12064ffde",
++      "in_base": true
++    },
++    {
++      "path": "docs/agent/mathematical-contract.md",
++      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
++      "in_base": true
++    },
++    {
++      "path": "docs/control-normalization.md",
++      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
++      "in_base": true
++    },
++    {
++      "path": "docs/frontier-index.md",
++      "sha256": "33be1cffb9f10d265013208bb774eb8d2887bb7bd6e10de00baeaeae69e11021",
++      "in_base": true
++    },
++    {
++      "path": "docs/literature.md",
++      "sha256": "fafe2507ac49922727036383dbcf8d9bb0c0c6e0209a94cbce4cf2e3e90a68cd",
++      "in_base": true
++    },
++    {
++      "path": "docs/repo-atlas.md",
++      "sha256": "5dccc8e081a74f1f59fa9f48bca6e7fe1a18259ed99ffa4ed67043d595b95065",
++      "in_base": true
++    },
++    {
++      "path": "docs/results-registry.md",
++      "sha256": "dd57151bd4a09aa01049fcc285aa55b53d897847f281c3a928a0e817bf9f47f7",
++      "in_base": true
++    },
++    {
++      "path": "docs/strategy-review-20260922-coordinator.md",
++      "sha256": "99136f4bc98b453e2d5f5f04443d78088c7edd333b09bf8d5ba1705c37e4c653",
++      "in_base": true
++    },
++    {
++      "path": "docs/target.md",
++      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260922/closed-image-literature-low/audit.md",
++      "sha256": "3d3216df2c38f82a2453ba94094603c1e14679bb49c9f92aa1f468f46ad56454",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260922/finite-connection-consumer-low/proof.md",
++      "sha256": "0bb5e4879a0f4ba7a146345ad923df1e074dc009286213c2693397d8858a4820",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-g44-admission/arrival-note.md",
++      "sha256": "76b04af44eeb3207768cf7b5fde06b26b1bfe055a9cf7e77133d1abc40edee97",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-g44-admission/strategy.md",
++      "sha256": "1fdb8bfde0e0818d5c84e89a927cc96306960ea7f55e45c75caf9333d7a04c9b",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/claude-g44-e1-return-luna-review/review-original.md",
++      "sha256": "be364fcba72711cc68400cd8cf88d4dd7595e53cd567a6dae0dffec4a5f1cf69",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/common-chart-first-d22-low/freeze.json",
++      "sha256": "c06baf156aa4c571833eb161217cc1bddfefaeedcd1a99cf46eda31b3434d225",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/common-chart-first-d22-low/proof.md",
++      "sha256": "fcec9565af4e4de24c08b0fe952ae3ea9d8ce3d9b74bdd924349c6d57df40c37",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/common-chart-first-d22-low/review-luna/review.md",
++      "sha256": "90a14469a808525b1ef2d313c003095df25498c43f92c52a1d409c3f7cb8f19a",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/common-chart-lower-power-pole-low/freeze.json",
++      "sha256": "37952ef6d2477f55a3400a26e8e19f777ec5188bbf94f2e5ea3ff48dbb779966",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/common-chart-lower-power-pole-low/proof.md",
++      "sha256": "8f166014e25e21e3fa365d67729c0ab16dc097b080979c2b31bfdbc25930c850",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/common-chart-lower-power-pole-low/review-luna/review.md",
++      "sha256": "8e2fa7412b8802d2f3b9f4787c9fe206bb6bdb5cfdf9b7676dfb806493e44c17",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
++      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-f2-cap-adapter-low/review-luna/review.md",
++      "sha256": "f0c8bfcbcd83df2ef9445f493f4f065391a81b164c96d2bcfb3ce42102ee4625",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-f2-full-gluing-low/review-luna/review.md",
++      "sha256": "9fa67bacb0c02f8c9de1eb9fb2f7bac9cebc1a9302a7119f5c6cd9532aad7dc2",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-mu11-r3-global-source-low/freeze.json",
++      "sha256": "185233239d6c6505134cac64243a2c79070cb020eaa64966c2832d53c792e9bc",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-mu11-r3-global-source-low/proof.md",
++      "sha256": "d92ced37224ef221a7adb0d70468b75e9aaff2da1c3254fec7454647c0f20729",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r4-mu11-r3-global-source-low/review-luna/review.md",
++      "sha256": "781a11539ee67e05944b5cd1a7ce39ffc3f97db4cfb3b9dbb26f9234f968e3c6",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-414-glemma-source-low/freeze.json",
++      "sha256": "e67c252d006b23cf5d1019309be1aa14dcdbc004422cbe341f521c30bbba7a3b",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-414-glemma-source-low/proof.md",
++      "sha256": "bab8e62146d0124fc99c3b343ac63d4c0a47d6b0f13ac09702112d02fe677f59",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-414-glemma-source-low/review-luna/review.md",
++      "sha256": "f13990df87ba79d4d750be70035596a7dc3ac4a076efa89868ecfc2be3c52483",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-prime-actual-source-bridge-max/freeze.json",
++      "sha256": "7c84c1d9546094898da95088d3e39f696ce881202f7d1d926cfa7874a62a44a6",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-prime-actual-source-bridge-max/proof.md",
++      "sha256": "b40017d9b72a1a774d5e8352bd39030cb86598a014cf839041051e8de6b8f7fc",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r6-prime-actual-source-bridge-max/review-luna/review.md",
++      "sha256": "6f98a8ee83cd0e9db416eba845d1830f714c9ab5878071a8acc2c783e593d31f",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/freeze.json",
++      "sha256": "ea9f8ddc0f951751c21757f938c6809360fe13482a98d6a4e33f41f11a2caf8f",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/proof.md",
++      "sha256": "d1c0a733a1bd4923c14cfeb542512585a00c3eb3f88fb0535c4bdeab6ffd0fb6",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/r7-retained-cusp-tangency-fibres-low/review-luna/review.md",
++      "sha256": "26007384f65751d4f1ff59e4884a7f1624e2df771103e57df48504351f5ea497",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-admission-max/freeze.json",
++      "sha256": "57b3e2d2dd9132971dbd3ba2b1d1011fa394636535142968a041e1863d9b72aa",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-admission-max/proof.md",
++      "sha256": "c66f37f63c04976d25c0c60faba70d84ef578d2b1026f0108baefc785cda5513",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-admission-max/review-luna/review.md",
++      "sha256": "cdadcab0429fc01cfe71e20ce3486d459329271b78e9fca3336a14cb784392d2",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-multichart-support-low/freeze.json",
++      "sha256": "ed18f0e45993b9533fac8ed5ea46a8740f22b5e0b099d090216d29a8b8985c70",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-multichart-support-low/proof.md",
++      "sha256": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md",
++      "sha256": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-nonmonomial-poleone-max/freeze.json",
++      "sha256": "af22f66b8dbb5da042e6d17b0579a7c421de37a77f3aa5723809077839c93de3",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md",
++      "sha256": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md",
++      "sha256": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-second-leading-integral-low/freeze.json",
++      "sha256": "8e65b6b9402fa7e080baff49a51363825c967f225eefd7d19869327a3fcff7a6",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-second-leading-integral-low/proof.md",
++      "sha256": "c5c710ff56dfb97cb99b176c489c1a963163431beec419e5c073f6e9f2d81c4c",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-second-leading-integral-low/review-luna/review.md",
++      "sha256": "b39207dacf39a9e27afb16c190a468bad83326322ba4cd8b74400fa01c62c293",
++      "in_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-third-leading-integral-max/candidate.patch",
++      "sha256": "3bce48baac67f62c80f247c6f16cce44577f84f5eb958399e179aa775b846d5e",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-third-leading-integral-max/freeze.json",
++      "sha256": "6ad3b9aae9d8dedb150cc487f8127e53bc47e6f61df6aeb9772c13e16b99f47f",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py",
++      "sha256": "f3faad22c1e31c70921535c950310ed1067e14465972e3b8071db92c69a535a2",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py",
++      "sha256": "7274e25bb5ba1ffa89fd436d3687b1da9b4c69c90ac441f5af3acfc339cc0744",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt",
++      "sha256": "1f3eb17e755d703f0c777fa4cf4d83f6d8da73e8df275618ef73f02810c4c365",
++      "in_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-third-leading-integral-max/proof.md",
++      "sha256": "4adb9c74615957399abb06adb461ea5321fb68524860c6a7269a739152d4d8cb",
++      "in_base": false
++    },
++    {
++      "path": "research/connector-20260923/g44-e1-return-obstruction/proof.md",
++      "sha256": "f732756a5cfe251c1d205339bdcccb04baf6accfdd8da1c5650490c8f8589dbd",
++      "in_base": true
++    },
++    {
++      "path": "research/connector-20260923/nq-e1-chart-transport/proof.md",
++      "sha256": "1b1106cfb9232b81b38ba6d3825aaf5cb50332aa5548c04d6e1a6744d89ebc41",
++      "in_base": true
++    },
++    {
++      "path": "research/connector-20260923/nq-e1-chart-transport/review-luna/review.md",
++      "sha256": "71c8691051162bfa2d547796c97f26bfb17fa8141996c8235ff3e60f381e7179",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm3-bm3-r6a-c-minus12-census/review-opus/review.md",
++      "sha256": "c663082794a9cceff40b756c482c6c7a853f12dfd24448f9b692cfdf5e1e1ccf",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm3-bm3-r6a-genuine-e-strata-pi1/review-opus/review.md",
++      "sha256": "5664c21ab593ac5467d99ec9bc71822fa33c70232395306430e2a52a9d75cf3f",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm3-bm3-r6b-4-14-cusp-ceiling/review-opus/review.md",
++      "sha256": "84e91280b4768860d8b2320df326264b0fed93aa29dcc34ef0c924a2c5b14b16",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm3-bm3-r7-nodal-e-points-ob-euler/review-opus/review.md",
++      "sha256": "6ab4d5240caf057db827c40ad20e208397448710b363c2b4653950247c6ba33d",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bm3-bm3-r7v-sole-active-r3-mu8-4cycle/review-opus/review.md",
++      "sha256": "e127f0577a16543104cb4921c1d6f433babb714643435d7f68ddd3cd6d69eba0",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bn1-adm-a1-fibre-coordinate/proof.md",
++      "sha256": "665c56b0fe197781f79f9fcfcadfd184e59b2c80b3a7cb9fd5b923b9c687e12d",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bn1-adm-boundary-mmp-classification/proof.md",
++      "sha256": "b3a36435fe1a8c1301f8ed2f12d198bc6c5df907292bb4af9495d1d9546c6bdf",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bn1-adm-multiroot-second-layer/proof.md",
++      "sha256": "1b752eb4b73642d4adb161f07fe864833351c6b15747b41ae10196cebb44c800",
++      "in_base": true
++    },
++    {
++      "path": "research/coord-20260922/bn1-chart-d24-cell-list-pole-return/proof.md",
++      "sha256": "24a04bbab8c1a6784fadb5c2145d7edf481cb15b3b31237f70beacc66cd51f91",
++      "in_base": true
++    },
++    {
++      "path": "research/final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md",
++      "sha256": "a76167f16fd11a3b60d394d8a645a3fd8b38a26df9d6d57efff3f9bac59dbe22",
++      "in_base": true
++    }
++  ],
++  "external_primary_reads": [
++    {
++      "url": "https://www.math.univ-toulouse.fr/~orevkov/jci-e.pdf",
++      "read": "Sections 4.1-4.2, equation (24), Lemma 4.2; historical method only, no imported bound for the present carrier"
++    }
++  ],
++  "parent_report_pending": "R6 (4,14), I=1, e=3 at j=5,11,17 author exclusion by actual S3 cap. Not frozen at cutoff; fresh review pending. No theorem imported.",
++  "verification_scope": "File hashes, local link checks, prose check, isolated-index patch replay. No mathematical CAS or independent proof review performed by this strategy author."
++}
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/strategy.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/strategy.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/strategy.md
+@@ -0,0 +1,210 @@
++23 September 2026. Astra Max strategy and unreviewed calculations for the
++controller. No result below is independently reviewed or promoted unless
++an existing scoped review is explicitly linked. The exact base and source
++hashes are in `sources.json`.
++
++**Use exact CAS to test a global polar-curve support bound, after recording
++the repair freedom in GI4–GI7.** A larger finite residue search is unlikely
++to exclude this carrier: three previously unrestricted polynomial
++coefficients can cancel its three new residues. The proposed global test
++instead treats one entire unbounded family of original polynomial tails
++and has a precise geometric falsifier. Its success would bound that
++family, not establish unrestricted row8c admission.
++
++The [GI2 review](../../row8c-second-leading-integral-low/review-luna/review.md)
++now passes both the all-inverse-coefficient primitive necessity and the
++second-layer equation. The
++[original lower-edge filter](../../common-chart-lower-power-pole-low/review-luna/review.md)
++also passes; its original-edge producer remains open. The
++[frozen GI3 author packet](../../row8c-third-leading-integral-max/proof.md) gives
++
++`v3=j/(6B)-h^2/(24B^3)`,
++`GI3: 4j'(0)=[B^3]h^2`.
++
++The corrected `h=-(B+3)/2`, `j=1` passes. No separate GI3 scoped review
++is imported here. The [R6 small-G composition](../../r6-414-glemma-source-low/review-luna/review.md)
++has now passed fresh Luna and was pushed at `a6901027`: actual `(4,14),I=1`
++with `gcd(e,17-j)<=2`, including `(j,e)=(17,2)`, is closed. Its higher-G
++residual is separate from row8c.
++
++The following general GI4–GI7 residue-ideal diagnosis is an unreviewed
++derivation for independent reconstruction. The author's separate
++[exact oracle log](../../row8c-third-leading-integral-max/oracle-results.txt)
++now confirms the concrete triangular repair below. That is AUTHOR-PROOF
++and EXACT-COMPUTATION-SCOPED evidence, pending fresh review; I did not
++duplicate the CAS run.
++
++Use the SAME original ring `C[x,y]`, with
++
++`t=xy`, `B=x^3y^2`, `x=B/t^2`, `y=t^3/B`,
++`E: B=1+ts`, `M: s=tw`.
++
++For clarity use `z` for the cubic normalization parameter, `z^3=B-1`,
++and reserve `w` for the coordinate on M. The
++[reviewed original-support and E/M conditions](../../row8c-multichart-support-low/review-luna/review.md)
++give the six negative t-layers
++
++```text
++P=t^-6 a+t^-5 b+t^-4 c+t^-3 d+t^-2 e+t^-1 f+a0(B)+positive t layers,
++a=B^6(B-1)^4,        b=B^3(B-1)^3 h,
++c=B^2(B-1)^2 j,      d=B^2(B-1)^2 k,
++e=B(B-1) l,          f=B(B-1) m,
++h=-(B+3)/2,          j=1,
++k,l,m,a0 in C[B].
++```
++
++Lagrange inversion provides a finite specification, not an assumed support
++cutoff:
++
++`v_n=(1/n)[T^(n-1)](a+bT+cT^2+dT^3+eT^4+fT^5+a0T^6+...)^(n/6)`.
++
++Put `omega_n=v_n dB/B`. On `C(z)`, the deck transformation acts on this
++differential by the character `zeta^(2n)`. For `n=4,5,7`, this is
++nontrivial, so residues at the fixed places `z=0,infinity` vanish.
++The only other possible finite poles are the three points over B=0;
++their residues are scalar multiples of one another. Each n therefore
++gives one scalar equation R_n. GI6 is automatic, because `v6=f/6` and
++`omega6=(B-1)m dB/6` is polynomial.
++
++With a nonzero cubic-root factor divided out, the remaining equations have
++the triangular form
++
++```text
++R4 = k(0)/6 + an expression in the fixed h,j,
++R5 = l(0)/6 + an expression in h,j and k mod B^3,
++R7 = h(0)m'(0)/36
++     + an expression in h,j,k mod B^7,l mod B^5,m(0).
++```
++
++Thus the exact residue ideal is `(R4,R5,R7)` in the fourteen coefficients
++of `k mod B^7`, `l mod B^5`, `m mod B^2`. These separate jet bounds are
++forced by the maximal B=0 pole orders: the terms `b^3 d`, `b^2 e`, `bf`
++in v7 respectively require jets through orders 6, 4, 1. Their top
++coefficients are nonzero since h(0) is nonzero. The a0 contribution to
++omega7 is `a0(B) z^2 dB/6`, a polynomial differential in z; every positive
++t-layer enters later. No degree of a0 or of either output has been bounded.
++
++Since h(0)=-3/2, the coefficient of m'(0) is -1/24. First choose k(0),
++then l(0), then m'(0). In particular the choices
++
++`k=k0`, `l=l0(1-B)`, `m=m1 B`, `a0=0`
++
++can solve all three equations. They preserve `P|M=w^2` and the E leading
++quartic `s^2(s-1)^2`. The author's exact solution is
++`K=29/729`, `L=15883/839808`, `mu=-69853933/2754990144` for
++`k=K`, `l=L(1-B)`, `m=mu B`. Independent review should reconstruct
++the higher coefficients by recursive sixth-root reversion and direct
++rational z-line residues. A contradiction found only after setting k,l,m
++to zero would exclude that ansatz alone.
++
++**One next global test: the complete polar boundary for A+H(y).**
++
++Use the following literal original polynomial, with the exact constants
++above and `B=x^3y^2`:
++
++```text
++A = x^12 y^6 (B-1)^4 - x^4 y (B-1)^3(B+3)/2 + x^2(B-1)^2
++    + K x^3 y(B-1)^2 - L x(B-1)^2 + mu x^5 y^3(B-1) - y.
++```
++
++The final `-y` retains the old positive layer. Consider EVERY
++`H in y^2 C[y]`, without a degree bound, and `P_H=A(x,y)+H(y)` on the
++original plane. These tails leave the negative
++D0 layers and marked E/M leading data unchanged. Their degree is not
++controlled by the local charts. A Keller mate, of any degree, nevertheless
++requires P_H to have no affine critical point.
++
++The polar equation `P_H,x=A_x=0` is fixed throughout this infinite family.
++Take one irreducible component C on which y is nonconstant, normalize its
++entire affine curve, and let `Cbar` be the smooth projective completion. Put
++`g=A_y|C`, assumed nonzero. The proposed sufficient source-bound theorem is:
++
++> If g has a pole at every boundary place where y is finite, set
++> `M0=max(0,max_{p:ord_p(y)<0} (-ord_p(g))/(-ord_p(y)))`.
++> Then existence of any polynomial Keller mate for P_H forces
++> `deg H <= floor(M0)+1`.
++
++The proof obligation is short and global. If `n=deg H'>M0`, at each
++y-pole H'(y) dominates g strictly. At every other boundary place g has
++a pole by hypothesis. Therefore `g+H'(y)` has a pole at every boundary
++place and cannot have a zero there. Its nonzero principal divisor on the
++complete curve must have an affine zero. Its image satisfies
++`P_H,x=P_H,y=0`, contradicting any constant nonzero Jacobian. Affine
++singularities cause no loss: a zero on the normalization maps to an actual
++affine point. A polar component on which y is constant should be handled
++directly before this test; it is not silently discarded.
++
++This is a conditional complete-boundary bound, not an observed bound for
++A. Its dimension-two step is that these two partial derivatives exhaust
++the gradient; the same polar equation in three variables leaves another
++partial derivative uncontrolled. It uses every place of one global polar curve, beyond any fixed E/M
++jet. It also supplies an exact stopping rule for a later coefficient
++calculation: only after the boundary hypothesis passes may one restrict
++H to degree at most `floor(M0)+1`. That bound would cover all H and all
++mate degrees in the specified family.
++
++**First checkpoint and cheapest falsifier:** factor A_x and compute y and
++g orders at every infinity place of each candidate component. One place
++with y finite and g regular falsifies the required hypothesis on that
++component. Report its exact place and orders; do not infer a bound from
++only the D0/E/M places. If every component has such a place, stop this
++support-bound attempt. A zero of `g+H'` at that omitted place can absorb
++the divisor degree used by the argument.
++
++One hand check makes the first checkpoint concrete. On the marked M chart,
++`A=w^2+t(-2w^3+K w^2+mu w)+O(t^2)`. The polar equation there is
++`t^3 A_t+(B+2)A_w=0`, so its branch through w=0 has
++`w=-mu t/2+O(t^2)`. On this branch
++`A_y=B^2 A_t/(t^2(B+2))=-mu^2/(6t)+O(1)` has a pole. Thus this
++obvious marked end does not refute the hypothesis. This unreviewed local
++check leaves the complete place census to the assigned tail-bound worker.
++
++**Independent oracle:** compare a projective normalization and divisor
++calculation with Newton–Puiseux expansions of the literal A_x factor at
++each finite-y and infinite-y end, substituting directly into A_y. Preserve
++exact algebraic coefficients and multiplicities. The calibration
++`A=x+x^2 y` has polar curve `1+2xy=0`, with `g=x^2`; it forces every
++nonlinear H(y) to create a critical point, which can also be verified by
++the elementary one-variable critical equations. A resultant alone must
++not merge distinct places or omit a branch going to infinity above a
++finite y-value. This task does not ask the GI3 author to repeat its CAS.
++
++The closest hostile controls are the reviewed arbitrary positive-tail
++family and Briancon's critical-point-free single polynomial. The former
++proves that local support does not bound degree; this test adds a complete
++global polar divisor. The latter prevents turning a P-only critical-point
++argument into a universal Keller theorem without checking the stated
++boundary hypothesis. Mixed x-dependent positive tails alter A_x and are
++outside the proposed bound. Extending it to those tails or showing that
++an actual source reduces to this family is a further admission producer.
++
++Exact CAS and historical methods can therefore help in a concrete way:
++they can compute and verify this missing global boundary hypothesis.
++[Orevkov's Sections 4.1–4.2](https://www.math.univ-toulouse.fr/~orevkov/jci-e.pdf)
++likewise obtain support bounds from complete resolved-fibre data before
++coefficient elimination. His bounded-polygon Lemma 4.2 does not bound the
++present local carrier. Numerics can identify likely branches or critical
++points, but the negative certificate or bound requires exact replay.
++The [reviewed literature audit](../../../autonomous-20260922/closed-image-literature-low/audit.md)
++also explains why an entire-function primitive or formal completion cannot
++be substituted for polynomial mate termination.
++
++Covering remains the more established source-exclusion programme after
++the R6 and local-generation results. Row8c remains a serious parallel
++route with two separate open producers: arbitrary original chart admission
++and complete consumption of admitted charts. The reviewed common-chart
++`d>=24` and same-morphism NQ `h_N>=80` remain exact scoped bounds. The
++GI4–GI7 repair diagnosis lowers the priority of successive residue checks;
++it does not refute a full global Jacobian attack. The proposed global test
++can settle one unbounded tail direction with a clear success/failure
++certificate. It gives no basis yet to forecast unrestricted row8c closure.
++
++The [current coverage refresh](../../../final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md)
++adds no reviewed universal producer. Its bn1 multi-root calculation leaves
++growing coefficient freedom, consistent with the GI repair above. The
++proposed d=24 list has seven chart chains, all still OPEN; their missing
++original-frame edge transfers cannot be replaced by a G44-shaped ansatz.
++The A1-fibre/AMS route now has an explicit wrong-pole control, so a repaired
++entrance must use the global Jacobian away from that fibre. The
++[campaign matrix](campaign-checkpoints.md) assigns these remaining bridges
++without reopening the already excluded scopes.
+diff --git a/research/autonomous-20260923/campaign-r4-f2-highr/check.log b/research/autonomous-20260923/campaign-r4-f2-highr/check.log
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r4-f2-highr/check.log
+@@ -0,0 +1,4 @@
++Exact permutation/RH check log
++Initial checker draft: exit_code=1; its cycle-product assertion exposed a reversed composition convention in the checker implementation. This was a checker defect, not a proof change.
++Corrected checker run: exit_code=0
++PASS: cusp braid, marked orbits, transitivity, product cycles, branch indices, genus
+diff --git a/research/autonomous-20260923/campaign-r4-f2-highr/check.py b/research/autonomous-20260923/campaign-r4-f2-highr/check.py
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r4-f2-highr/check.py
+@@ -0,0 +1,86 @@
++"""Exact arithmetic check for the r=4 abstract branch-cycle control.
++
++This verifies only the stated cover-of-a-line control, not an R4 source.
++The manually displayed cycle decomposition in proof.md is the independent
++readable check on this short permutation calculation.
++"""
++
++N = 11
++
++
++def from_cycles(*cycles):
++    p = list(range(N))
++    for cycle in cycles:
++        c = [x - 1 for x in cycle]
++        for i, x in enumerate(c):
++            p[x] = c[(i + 1) % len(c)]
++    return p
++
++
++def compose(*permutations):
++    """Return left-to-right written product, acting rightmost first."""
++    out = list(range(N))
++    for p in permutations:
++        out = [out[x] for x in p]
++    return out
++
++
++def cycle_decomposition(p):
++    seen = set()
++    cycles = []
++    for x in range(N):
++        if x in seen:
++            continue
++        c = []
++        y = x
++        while y not in seen:
++            seen.add(y)
++            c.append(y + 1)
++            y = p[y]
++        cycles.append(c)
++    return cycles
++
++
++def branch_index(p):
++    return N - len(cycle_decomposition(p))
++
++
++def orbit_partition(generators):
++    unseen = set(range(N))
++    parts = []
++    while unseen:
++        seed = min(unseen)
++        orbit = {seed}
++        frontier = [seed]
++        while frontier:
++            x = frontier.pop()
++            for g in generators:
++                for y in (g[x], next(i for i, z in enumerate(g) if z == x)):
++                    if y not in orbit:
++                        orbit.add(y)
++                        frontier.append(y)
++        unseen.difference_update(orbit)
++        parts.append(sorted(x + 1 for x in orbit))
++    return parts
++
++
++a = from_cycles((1, 2, 3), (4, 5, 6))
++b = from_cycles((2, 7, 5), (3, 4, 8))
++identity = list(range(N))
++assert compose(a, b, a) == compose(b, a, b)
++assert sorted(map(len, cycle_decomposition(a))) == [1, 1, 1, 1, 1, 3, 3]
++assert sorted(map(len, cycle_decomposition(b))) == [1, 1, 1, 1, 1, 3, 3]
++assert orbit_partition((a, b)) == [list(range(1, 9)), [9], [10], [11]]
++
++taus = [from_cycles((1, 9)), from_cycles((1, 10)), from_cycles((1, 11)), from_cycles((1, 2))]
++all_generators = (a, b, *taus)
++assert orbit_partition(all_generators) == [list(range(1, 12))]
++product = compose(a, b, *taus)
++cycles = cycle_decomposition(product)
++assert cycles == [[1, 7, 6, 4, 8], [2, 11, 10, 9], [3, 5]]
++finite_index = branch_index(a) + branch_index(b) + sum(branch_index(t) for t in taus)
++infinity_index = branch_index(product)
++assert finite_index == 12
++assert infinity_index == 8
++assert -2 * N + finite_index + infinity_index == -2
++print("PASS: cusp braid, marked orbits, transitivity, product cycles, branch indices, genus")
+diff --git a/research/autonomous-20260923/campaign-r4-f2-highr/freeze.json b/research/autonomous-20260923/campaign-r4-f2-highr/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r4-f2-highr/freeze.json
+@@ -0,0 +1,96 @@
++{
++  "owner": "campaign_r4_f2_highr",
++  "status": "AUTHOR-PROOF",
++  "review_status": "NOT REVIEWED",
++  "base_commit": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
++  "origin_main_at_freeze": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
++  "proof": "research/autonomous-20260923/campaign-r4-f2-highr/proof.md",
++  "proof_sha256": "fc0182c40f934bf03e576ed0b545891a61e7c98616877762b52e2272a1178564",
++  "candidate_patch": "research/autonomous-20260923/campaign-r4-f2-highr/candidate.patch",
++  "candidate_patch_sha256": "e73884f1865e63bee5ec5531b75a64d3a76510d861063eea5d0f7025cbdfa9f0",
++  "candidate_patch_scope": "Adds proof.md, check.py and check.log. freeze.json is a receipt and is not included in the candidate patch.",
++  "claim": "An actual R4 mu=11, r=4 carrier is forced to a rational generic source fibre with exactly three poles, and hence to a reviewed original-plane polynomial residue triad. Proving the all-noncoordinate nonsingular-triad obstruction would exclude this carrier.",
++  "non_claim": "No r=4 exclusion or source realization is established; r>=5, mu>=12 and unrestricted JC2 are outside scope.",
++  "reviewed_inputs": [
++    {
++      "id": "C_20260923_R4_MU11_R3_GLOBAL_SOURCE_EXCLUSION",
++      "scope": "R4 actual mu=11 carrier, complete support D union D', primes (3,2),(2,1); proves r>=4.",
++      "proof": "research/autonomous-20260923/r4-mu11-r3-global-source-low/proof.md",
++      "proof_sha256": "d92ced37224ef221a7adb0d70468b75e9aaff2da1c3254fec7454647c0f20729",
++      "review": "research/autonomous-20260923/r4-mu11-r3-global-source-low/review-luna/review.md",
++      "review_sha256": "781a11539ee67e05944b5cd1a7ce39ffc3f97db4cfb3b9dbb26f9234f968e3c6"
++    },
++    {
++      "id": "C_20260923_R4_MU11_VERTICAL_ORBIT_BOUND",
++      "scope": "Same actual carrier; r<=2 impossible by complete vertical meridian generation and marked eight-sheet cusp summand.",
++      "proof": "research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md",
++      "proof_sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
++      "review": "research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md",
++      "review_sha256": "f95a907e081ba115467bb03535c0a7826073a7de1ce158659dbfff9eea14440a"
++    },
++    {
++      "id": "R4 actual mu=11 carrier R1/R2",
++      "scope": "Pins the complete support and both missing primes; actual D={x^2=y^3} after a target automorphism.",
++      "proof": "research/coord-20260922/bb6-r4-f2-smallest/proof.md",
++      "proof_sha256": "763f8ea4d35cdf5ec0125004837fa896b3e725fbcdbb00d74d32aa4d3b89c086",
++      "review": "research/coord-20260922/bl1-review-bb6-r4f2-r1r2/review.md",
++      "review_sha256": "8cd406d72830cd893e27e39a15a1831d2b84145135a01bc971c596a1e430d6bf"
++    },
++    {
++      "id": "C_20260922_EVERY_COORDINATE_RAMIFICATION_BOUND",
++      "scope": "Reviewed original-plane identity R_U=mu+2g_U+k_U-2 in every target-coordinate direction.",
++      "proof": "research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md",
++      "proof_sha256": "aaf2125c0c8267ffc55cb64e2244a8b95f6cb206803ef0bdef97e4118aba3dac",
++      "review": "research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md",
++      "review_sha256": "3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70"
++    },
++    {
++      "id": "C_20260922_TWO_POLAR_SOURCE_SECTIONS",
++      "scope": "The reviewed exhaustive polar-section construction consumed by the one-polar theorem and three-polar residue adapter.",
++      "proof": "research/autonomous-20260922/two-polar-source-sections/proof.md",
++      "proof_sha256": "fe535bb6f1f41070a07826738f65cda8a76a47e4cf0c508297fb73c24a30d837",
++      "review": "research/autonomous-20260922/two-polar-source-sections/review-astra/review.md",
++      "review_sha256": "01c2c65055768bc8b3a7de6364c6a03c190f0e2e957bcd2e4eedb08315d92350"
++    },
++    {
++      "id": "C_20260922_ELLIPTIC_ONE_POLAR_EXCLUSION",
++      "scope": "Excludes (g,k)=(1,1) for any actual plane Keller pair and any polynomial target coordinate.",
++      "proof": "research/autonomous-20260922/elliptic-one-polar/proof.md",
++      "proof_sha256": "9e4ce65f44d436baf7d8299f1e28efdaf9628e3b79144e90b2d89a713e2bbfe7",
++      "review": "research/autonomous-20260922/elliptic-one-polar/review-astra/review.md",
++      "review_sha256": "5bb92a78ce57ab969db1ab493f1b99b9ca5a9123fd95a7d40ea04fad805e7da9"
++    },
++    {
++      "id": "C_20260922_THREE_POLAR_RESIDUE_ADAPTER",
++      "scope": "An actual rational three-polar plane Keller source supplies the stated polynomial unit ideal, logarithmic-residue identity and birational generator; coordinate cases are excluded.",
++      "proof": "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md",
++      "proof_sha256": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
++      "review": "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md",
++      "review_sha256": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07"
++    },
++    {
++      "id": "C_20260923_R4_R3_LOCAL_ORBIT_CONTROL",
++      "scope": "Reviewed two cusp meridians and three partner transpositions; used as the base of the exact four-transposition branch-cycle control.",
++      "proof": "research/autonomous-20260923/r4-r3-local-orbit-low/proof.md",
++      "proof_sha256": "a1f616d2ca6ab8824af9fc0307fda2cdcbaff0876f39af77e0ffa7469d7218ba",
++      "review": "research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md",
++      "review_sha256": "e5051adc47b4128eb8b25d81e3419afceb240000aef4e796eea821f1159a0366"
++    },
++    {
++      "id": "C_20260922_THREE_POLAR_CANONICAL_CONTROLS",
++      "scope": "Closest hostile finite-family controls; they refute family-only Gorenstein/canonical-torsion routes, not an original-plane source adapter.",
++      "proof": "research/autonomous-20260922/rational-three-polar-model/obstruction.md",
++      "proof_sha256": "61e90303c1f443c33b490f050282ddc8e9e46401359824f7fd7a1ff0f2ac86c9",
++      "review": "research/autonomous-20260922/rational-three-polar-model/review-astra/review.md",
++      "review_sha256": "546b72eba79abcfab3067ea984ea485a03eb2d89a722d7bd4c37bb370d678eed"
++    }
++  ],
++  "exact_check": {
++    "script": "research/autonomous-20260923/campaign-r4-f2-highr/check.py",
++    "script_sha256": "a25914aaf687f9d80095a648d042e2bf6f6722d3c6eca4b26233d94123923975",
++    "log": "research/autonomous-20260923/campaign-r4-f2-highr/check.log",
++    "log_sha256": "3f1b51e04a0dba82f56a22418770e9d0dcdf84260d6c1c35339d05149e1a6334",
++    "final_exit_code": 0,
++    "oracle": "The manually displayed image chains and Riemann-Hurwitz equality in proof.md are independently inspectable; no source claim is inferred from this branch-cycle control."
++  }
++}
+diff --git a/research/autonomous-20260923/campaign-r4-f2-highr/proof.md b/research/autonomous-20260923/campaign-r4-f2-highr/proof.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r4-f2-highr/proof.md
+@@ -0,0 +1,91 @@
++# R4 mu=11, r=4: the first surviving source mechanism
++
++23 September 2026. AUTHOR-PROOF, a scoped reduction from reviewed results; no independent review and no exclusion are claimed.
++Owner: `campaign_r4_f2_highr`. Frozen base: `7a64bc9b6f2e787069f13407053c52b011b05fa5` (`main` = `origin/main` after fetch).
++
++## Exact proposal
++
++**Carrier.** An actual noninvertible plane Keller map of field degree \(\mu=11\), in the reviewed target frame \(D=\{x^2=y^3\}\cup D'\), with complete nonproper support exactly these two curves and exactly two missing primes: \(E\) over \(D\) of \((e,f)=(3,2)\), and \(E'\) over \(D'\) of \((e',f')=(2,1)\). The normalization of \(D'\) is \(\mathbb A^1\), and the vertical projection degree is \(r=\deg(y|D'^\nu)=4\). These are the corrected reviewed R1/R2 hypotheses; no anonymous-cover or surrogate source is substituted.
++
++**Claim proved here from reviewed inputs.** This actual carrier forces the generic source fibre of \(u=y\circ F\), with actual mate \(v=x\circ F\), to be a rational curve with exactly three \(v\)-poles. It therefore supplies the reviewed original-plane three-polar residue triad. A proof of the exact triad obstruction in Section 3 would exclude the r=4 carrier. The obstruction itself remains OPEN.
++
++**Information beyond the nearest controls.** The r=3 local orbit control and the r<=2 orbit bound see only meridian action. Here both actual missing primes and the full degree-eleven source are used to compute \(R_y=12\), then the reviewed elliptic one-polar exclusion removes the alternative to the rational three-polar source. The three-polar adapter transfers that residual case to polynomial data on the unchanged source plane. The reviewed three-polar finite-family controls do not supply that original-plane triad condition.
++
++**Consumer.** The first unresolved member of the actual R4 f=2 degree-eleven carrier, r=4. This does not address r>=5, mu>=12, or unrestricted JC2.
++
++**First meaningful checkpoint.** Prove the nonsingular all-noncoordinate triad implication below, or give an exact polynomial counterexample to that implication. An abstract branch-cycle factorization cannot pass this checkpoint.
++
++## Both missing primes and directional ramification
++
++Use source variables \((a,b)\), and set \(u=y\circ F\), \(v=x\circ F\); this target coordinate swap is a polynomial target automorphism. The actual source remains \(X=\mathbb A^2_{a,b}\), and the full finite normalizer and complete nonproper support are unchanged. The reviewed R1/R2 carrier has no other missing prime. The degree of \(y\) on the cusp normalization \(t\mapsto(t^3,t^2)\) is 2, while its degree on \(D'^\nu\) is 4. Consequently the every-coordinate directional formula counts both ramification primes:
++
++\[
++R_y=(3-1)\,2\,2+(2-1)\,1\,4=8+4=12.
++\]
++
++Here the factors after \(e-1\) are residue degree and degree of the image normalization over \(y\). The five fixed sheets of each generic meridian remain among the \(\mu=11\) sheets; they are not discarded. For a generic \(y=c\), the finite normalizer curve is connected of degree 11 over the \(x\)-line. It has eight distinct finite points removed to recover the original source fibre: \(f\deg(y|D^\nu)=2\cdot2=4\) over \(D\), and \(f'\deg(y|D'^\nu)=1\cdot4=4\) over \(D'\). The local indices \(e=3,2\) determine the branching, not the count of these omitted points.
++
++Let \(g\) be the genus of the smooth projective completion of this generic curve, and let \(k\) be the number of poles of its actual mate \(v\). Directional Riemann--Hurwitz gives
++
++\[
++R_y=\mu+2g+k-2,
++\qquad 12=11+2g+k-2,
++\qquad 2g+k=3.
++\]
++
++Since \(g\ge0\) and \(k\ge1\), the only possibilities are \((g,k)=(0,3)\) and \((1,1)\). The independently reviewed elliptic one-polar theorem applies to every polynomial target coordinate of an original plane Keller pair, including this \(u\); it excludes \((1,1)\). Thus \((g,k)=(0,3)\). In particular, the retained generic source fibre is \(\mathbb P^1\) minus the eight finite missing points and the three polar points. The current two-polar theorem is not being extended to this three-polar case.
++
++## Original-plane residue triad
++
++Apply the independently reviewed three-polar residue adapter to this same source, not to a model. With
++
++\[
++S=\mathbb C[a,b],\qquad \delta(h)=J_{a,b}(u,h),
++\]
++
++it produces polynomials \(A,B\in S\), and put \(C=B-A\). They satisfy
++
++\[
++A B C\ne0,\qquad (A,B)=S,
++\]
++\[
++B\delta(A)-A\delta(B)=AB(B-A),\qquad
++\mathbb C\!\left(u,\frac{B}{B-A}\right)=\mathbb C(a,b).
++\]
++The same actual source also has its polynomial mate with \(\delta(v)=J_{a,b}(u,v)\in\mathbb C^*\), and \(du\) is nowhere zero. The reviewed adapter proves that if any one of \(A,B,B-A\) is a polynomial coordinate, then \(u\) has a critical point. Hence every surviving r=4 source must have all three residue coefficients noncoordinates.
++
++The exact source-independent triad theorem that would close r=4 is:
++
++> For \(u,A,B\in\mathbb C[a,b]\), suppose \(ABC\ne0\), \((A,B)=\mathbb C[a,b]\), \(B\delta(A)-A\delta(B)=AB(B-A)\), and \(\mathbb C(u,B/(B-A))=\mathbb C(a,b)\), where \(\delta=J_{a,b}(u,\cdot)\). Then \(u\) has a critical point.
++
++The coordinate cases are already reviewed. The unproved part is the case where \(A,B,B-A\) are all noncoordinates. The theorem needs no actual mate in its hypotheses; proving it would therefore contradict the actual-source submersion and exclude the carrier. Its exact cheap falsifier is a characteristic-zero polynomial triple satisfying the displayed identity, unit-ideal and birational conditions, with \(\nabla u\) nowhere zero and all three coefficients noncoordinates. Such a triple would refute this stronger triad-only bridge, but without the actual mate and complete carrier it would not realize an R4 source or refute JC2.
++
++## Exact branch-cycle control: why the local count stops
++
++There is an exact degree-eleven cover-of-a-line control compatible with the vertical meridian types, the cusp braid, transitivity, and the three polar ends. Extend by fixed labels 9, 10, 11 the reviewed cusp pair
++
++\[
++a=(1\ 2\ 3)(4\ 5\ 6),\qquad
++b=(2\ 7\ 5)(3\ 4\ 8).
++\]
++Then \(a,b\) both have type \(3^2 1^5\), satisfy \(aba=bab\), and act transitively on \(\{1,\ldots,8\}\). Add four partner transpositions
++
++\[
++\tau_1=(1\ 9),\quad \tau_2=(1\ 10),\quad
++\tau_3=(1\ 11),\quad \tau_4=(1\ 2).
++\]
++The generated action is transitive on eleven letters, and with right-to-left composition
++
++\[
++a b\tau_1\tau_2\tau_3\tau_4
++=(1\ 7\ 6\ 4\ 8)(2\ 11\ 10\ 9)(3\ 5).
++\]
++Thus the inverse monodromy at infinity has three cycles. In labels, the product sends 1→7→6→4→8→1, 2→11→10→9→2, and 3↔5. The compact exact check in `check.py` independently reconstructs the permutations; its output is retained in `check.log`. Finite ramification is \(2\cdot4+4\cdot1=12\); infinity contributes \(11-3=8\). Riemann--Hurwitz gives \(2g-2=-22+12+8=-2\), so the connected cover has genus zero and three points over infinity. By the Riemann existence theorem, these data are realizable as a branched cover of a line.
++
++This is only a vertical-line branch-cycle control. It is not a representation of the complete complement \(\mathbb A^2\setminus(D\cup D')\), does not provide the required global covering cocycle, and is not the finite normalization of an original-plane Keller map. It falsifies an exclusion based only on the local orbit count, the cusp braid and vertical Riemann--Hurwitz; it does not falsify the source triad theorem. Any global group attack must add a verified complementary-complement relation, while the cheaper source-algebra attack is the all-noncoordinate triad test above.
++
++## Closest controls and limits
++
++The fresh reviewed r=3 local-orbit control has the same cusp pair and three partner transpositions but no fourth one and no full complement representation. The reviewed three-polar controls construct (i) a non-Gorenstein triple-fibre finite model and (ii) a smooth three-polar model with non-torsion canonical class; neither retained etale open is an original plane. They prevent family-only Gorenstein or canonical-torsion shortcuts. The reviewed source adapter supplies the new information here: a polynomial unit ideal and logarithmic-residue identity on the actual \(\mathbb A^2\).
++
++No class or status is promoted. The carrier \(r=4\) is not excluded or realized. The branches \(r\ge5\) and \(\mu\ge12\) are outside this packet.

@@ -1,0 +1,13 @@
+{
+  "package": "W16 q>1 chart coverage candidate freeze",
+  "base_commit": "13e9475e0559624a7f0b8c7684cb8c14caa5e6a9",
+  "workspace_head_at_candidate_freeze": "a3342a3e4f415bdecdd76a2ff0a1a4e62521eaea",
+  "candidate_path": "research/lane-depth/W16/chart-coverage/q-greater-one/result.md",
+  "candidate_sha256": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+  "candidate_git_blob": "f582a369f73757dfd0788ed4887779306f0ed413",
+  "candidate_untracked_patch_sha256": "4f49b19eb496adbdec5e2becc36c45b5d1704e8fe8af13fe8fbe53879607e02e",
+  "input_freeze_path": "research/lane-depth/W16/chart-coverage/q-greater-one/freeze.json",
+  "input_freeze_sha256": "3f3cc066e47b5df0bef1bfc66e9f542685281defc431505ad9209677bf3cd53a",
+  "review_state": "AUTHOR-DERIVATION / CONDITIONAL; independent review pending",
+  "promotion": "none"
+}

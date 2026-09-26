@@ -1,0 +1,6 @@
+PASS: cubic primitive, both node values, and coefficient mutation
+PASS: actual J=1 and J=2 controls; full-pullback monomial endpoints
+PASS: hyperbola restrictions, full cofactor identity, both failed endpoints, residues -1,+1
+PASS: N=1 to N=2 lift; a mutated correction fails the J oracle
+PASS: existing (-2,3) model has x dy=3 dt and survives the new condition
+Scope: exact control identities only; universal statements use the written proofs.

@@ -1,0 +1,11 @@
+{
+  "base_commit": "4da77022870789282966614411f775bd970e53a6",
+  "head_at_freeze": "4da77022870789282966614411f775bd970e53a6",
+  "status": "STRATEGY-ONLY; proposals are not proofs or reviews",
+  "strategy_sha256": "343f3c06f0631f9074fabd41ffdede0db0e5227e080db00bad77af1d32193341",
+  "source_pins_sha256": "d0dc148821c95fcc8b7fd1cb681e38adf9053b6a41b4d6e0545e7ce33d0c0c82",
+  "candidate_patch_sha256": "10ec6f6d34cac01cf95fab0a8d50efdea7839f384467e851ccae1fbf3588396f",
+  "source_inputs_patch_sha256": "64f05ca342cd1b46640c6a0cc0431fff31de6e63298b0628b91759eed9b9017b",
+  "source_count": 66,
+  "verification": "Source provenance and local-link checks only. No new mathematical computation or independent review claimed."
+}

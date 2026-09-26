@@ -1,0 +1,26 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "result.md",
+  "candidate_sha256": "87b47ac90aa973cd3ebc86cfb8d8e8df1eee8f5ea21e62e091484d6b3b73984b",
+  "patch": "candidate.patch",
+  "patch_sha256": "c3337f538a5a7a39d417494f3520d95fe5d2ef0b9dc137acb2fdbd769a500f31",
+  "scope": "Excludes only nonlinear U_n o L_m and L_m o U_n for m,n>=2, a,b!=0 at D0; no affine endpoints or longer words.",
+  "inputs": {
+    "docs/frontier-index.md": "e4fce935d314717cf9c60becd08b7fb67db00fb6663d954a6e333649ae74ffba",
+    "PLAN.md": "51e83c9d5d0de3858b4244ae1526b96eb6c46569b680d8aac6395a3ab971f98d",
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/result.md": "12f33f6e156b31c4f3719837c789bc421a12a778bd077742fad47f69c143ee34",
+    "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/review-luna-low/review.md": "cedc9d9c0ed7c7a0e727088293b6b7178728c7699ce5eae1eaba4d21e4b96662",
+    "research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/freeze.json": "77d2ced49d844380c83487b8a1efb0c43efb60ad3654a302a530eec0daaf1be3",
+    "research/connector-20260924/marked-shear-normal-form/proof.md": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+    "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+    "research/coord-20260924/row8c-shear-width-control/proof.md": "ce02e79f8cbcd2ad43083d25ac640d625bf162036217aa4e8dea75780b926812",
+    "research/coord-20260924/row8c-shear-width-control/review-luna-low.md": "962d2756c26f18b706e40e2f870f1e095175d50fc98dc47d9505c7295d4f87bb",
+    "research/coord-20260924/row8c-width-orbit/orbit-result.md": "b0ac132e74db1fd46194defccc5a0b6f56672e8a40b578069af726c76e8d04b5",
+    "research/coord-20260924/row8c-width-orbit/review-luna-low/review.md": "e3566faa199dbb0ad565594a85b71bbf524548ecad7aff58792fd021c2757951",
+    "research/coord-20260924/strategy-execution/T06/result.md": "703ace79353c78a66095138cd4cef1000f53a08b4085be1f776af8e3b732ef01",
+    "research/coord-20260924/strategy-execution/T06/oracle.py": "93417529f5fbecda479e6092d6417ae63bcad39ff84c10230035ff8721b7992c",
+    "research/coord-20260924/strategy-round/source-index.md": "f567c73d23eb6fd210a13e667062ed765c35af27d138f48ccef8726af1c7b3eb"
+  },
+  "review_requested": "Fresh independent Luna review; reconstruct both exact factorizations and verify the D0 marking criterion."
+}

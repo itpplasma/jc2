@@ -1,0 +1,28 @@
+{
+  "base_commit": "7a64bc9b6f2e787069f13407053c52b011b05fa5",
+  "observed_head": "e47afe2a43f687b0220102fce94c47f7a5d4cc12",
+  "owned_sha256": {
+    "proof.md": "4990fa569b3a6d41188e099f337a1953e2c15f5d2c16335568b2fd9972d017eb",
+    "check.py": "92a7aff018984954ffe6daeb412323e1c96ee521344771dc107df3601b0132e8",
+    "check.log": "e6b50a604adcd65eac1d4ecb317c3a36499c716aaffc00c5b2fdc1d618dc08d2",
+    "results.json": "d91437f34cc613ea0cfeee3239bf2035296e6188b637d280ce4113b7c451932b"
+  },
+  "candidate_patch_sha256": "9fa8231f7262afff4bdea313abedc0fc7b3ec36d7935a5a3f71b4131d447b941",
+  "input_sha256": {
+    "research/autonomous-20260923/r4-mu11-r3-global-source-low/proof.md": "d92ced37224ef221a7adb0d70468b75e9aaff2da1c3254fec7454647c0f20729",
+    "research/autonomous-20260923/r4-mu11-r3-global-source-low/review-luna/review.md": "781a11539ee67e05944b5cd1a7ce39ffc3f97db4cfb3b9dbb26f9234f968e3c6",
+    "research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md": "aaf2125c0c8267ffc55cb64e2244a8b95f6cb206803ef0bdef97e4118aba3dac",
+    "research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md": "3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70",
+    "research/autonomous-20260922/elliptic-one-polar/proof.md": "9e4ce65f44d436baf7d8299f1e28efdaf9628e3b79144e90b2d89a713e2bbfe7",
+    "research/autonomous-20260922/elliptic-one-polar/review-astra/review.md": "5bb92a78ce57ab969db1ab493f1b99b9ca5a9123fd95a7d40ea04fad805e7da9",
+    "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+    "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07",
+    "research/autonomous-20260922/darboux-triad/contraction-countercontrol-max.md": "5eded084e5c5d53d658d935ac17d8927eff06f43499d6577afe41cf7f9da5dfe",
+    "research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md": "876fc7f5124dc75b4c5972e987d4fe33712097691fd0630849536939d486bc19",
+    "research/autonomous-20260922/three-contracted-fibres/max-proof.md": "9f949cfe3428345144fe932e3c027c9767d559f116747542e916c861233da150",
+    "research/autonomous-20260922/three-contracted-fibres/review-astra/review.md": "e040498df367404645ba37d1e2c8a2131af830dca290f0a29866534a2d6df440",
+    "docs/cubic-ramification-and-residue-cover-bound.md": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+    "docs/audits/cubic-ramification-luna-20260923.md": "fab03e23aafc0840d3d5a5d1900107b432b8980cc2264dc28f03751ed4b82818"
+  },
+  "review_status": "AUTHOR-PROOF; independent Luna review required"
+}

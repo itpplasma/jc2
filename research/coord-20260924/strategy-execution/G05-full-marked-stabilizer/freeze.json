@@ -1,0 +1,34 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "result.md",
+  "candidate_sha256": "12f33f6e156b31c4f3719837c789bc421a12a778bd077742fad47f69c143ee34",
+  "patch": "candidate.patch",
+  "patch_sha256": "444676b2a92eeced263e55fc762f76d17a88a8be99ce99d84bda1a140fe9442a",
+  "patch_files": [
+    "result.md",
+    "oracle.py",
+    "oracle.out",
+    "oracle.err"
+  ],
+  "oracle": {
+    "command": "timeout 120 python3 research/coord-20260924/strategy-execution/G05-full-marked-stabilizer/oracle.py",
+    "script_sha256": "8f9a9e33c436431d3ed2737bace5b2c93fc42009ba7a0e7cc13c96b24a816d43",
+    "output": "oracle.out",
+    "output_sha256": "b6c28307f807a3020fae605e78aaef9f67de76af2b2f200816b793c8d5fef503",
+    "stderr": "oracle.err",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit_code": 0
+  },
+  "source_sha256": {
+    "marked_shear_proof": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+    "marked_shear_review": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+    "S17_proof": "ce02e79f8cbcd2ad43083d25ac640d625bf162036217aa4e8dea75780b926812",
+    "S17_review": "962d2756c26f18b706e40e2f870f1e095175d50fc98dc47d9505c7295d4f87bb",
+    "S18_result": "b0ac132e74db1fd46194defccc5a0b6f56672e8a40b578069af726c76e8d04b5",
+    "S18_review": "e3566faa199dbb0ad565594a85b71bbf524548ecad7aff58792fd021c2757951",
+    "T06_result": "703ace79353c78a66095138cd4cef1000f53a08b4085be1f776af8e3b732ef01",
+    "T06_oracle": "93417529f5fbecda479e6092d6417ae63bcad39ff84c10230035ff8721b7992c"
+  },
+  "surviving_class": "reviewed upper shears (x+h(y), y); h in y^N0 C[y] for sufficiently large N0 when preserving specified finite jets, with affine (x+b*y,y) at residue-only scope",
+  "scope": "excludes only the U L U family stated in result.md; no all-word theorem"
+}

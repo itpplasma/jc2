@@ -1,0 +1,57 @@
+{
+  "task": "W16_INTEGRALITY/strict-source-obstructions/multiple-vertical-fibres",
+  "mode": "DISCOVER",
+  "status": "SCOPED-ALL-COEFFICIENT-DIVISIBILITY-THEOREM",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "assignment_base_commit": "c28e70631f0bd829a25459084fdcfc0bed6885ff",
+  "worktree_patch": {
+    "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/candidate.patch",
+    "sha256": "ed83fc64f1b06e0c825a0e591d7ed8acdb77c067139495a1647b3a5a9755bf2c",
+    "scope": "addition of result.md only"
+  },
+  "result": {
+    "path": "research/jobs/W16/strict-source-obstructions/continuation-20260925/multiple-vertical-fibres/result.md",
+    "sha256": "63c5797317d6b07311f5a197f6a8e4b7703305ce8b72bdaf5eefa17d43738b96"
+  },
+  "inputs": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250"
+    },
+    {
+      "path": "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md",
+      "sha256": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2"
+    },
+    {
+      "path": "research/jobs/W16/equality-strictness/strict-wronskian-divisor/review-independent-luna/review.md",
+      "sha256": "7243d2dbcaee0d543bb568a702ad844f1502ec6ddbdc56a1d2b73b12cf10c23d"
+    },
+    {
+      "path": "research/jobs/W16/equality-strictness/vertical-content/result.md",
+      "sha256": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47"
+    },
+    {
+      "path": "research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md",
+      "sha256": "31fb4d7ff374a9552fb4bc3308d8612bed0fc19842e8a790664efe5b3d25efec"
+    }
+  ],
+  "claim": "For the selected q_chart=1,n=3,beta=s strict coefficient carrier, the squarefree content fibres force Pi_P^2*Pi_Q to divide every P_t-coefficient of t-degree at least two, Pi_P*Pi_Q^2 to divide every corresponding Q coefficient, and impose exact residue identities on the constant and linear rows. The full power difference has the stated orientation-sensitive high-row divisibilities. All root locations and the empty-content case are retained.",
+  "closest_control": "W16_STRICT_WRONSKIAN_VERTICAL_CONTENT: reviewed proof/review excludes both-zero and both-nonzero content fibres but leaves one-output-zero fibres and requires a same-pair all-row bridge.",
+  "first_gap": "Use the new product divisibilities and residue identities together with every power, Jacobian, and literal membership row to exclude or construct the full nonzero-kappa coefficient array.",
+  "nonclaims": [
+    "No exclusion or construction of a strict coefficient pair.",
+    "No inference that Xi zeros are critical points.",
+    "No chart admission or q_chart>1 transfer.",
+    "No literal-ring integrality or unrestricted JC2 conclusion."
+  ],
+  "review": "Not independently reviewed yet; no promotion claimed.",
+  "tests": "None run; the result is an exact algebraic derivation, not a computation."
+}

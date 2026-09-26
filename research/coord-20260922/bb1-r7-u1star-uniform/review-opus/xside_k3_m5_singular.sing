@@ -1,0 +1,14 @@
+// Reviewer exact check over QQ (Singular std), x-side system for (k,m)=(3,5), no saturation.
+ring r = 0, (a1,a2,b0,b1,b2,b3,b4,q0,q1,q2,q3,q4,q5,q6,x), dp;
+poly A = x^3 + a2*x^2 + a1*x;
+poly v = -A;
+poly B = v^5 + b4*v^4 + b3*v^3 + b2*v^2 + b1*v + b0;
+poly Q = x^7 + q6*x^6 + q5*x^5 + q4*x^4 + q3*x^3 + q2*x^2 + q1*x + q0;
+poly F = x - B - x*Q^2;
+matrix C = coeffs(F, x);
+ideal I = C[1..nrows(C),1];
+ring s = 0, (a1,a2,b0,b1,b2,b3,b4,q0,q1,q2,q3,q4,q5,q6), dp;
+ideal I = imap(r, I);
+ideal G = std(I);
+print(size(I)); print(G);
+quit;

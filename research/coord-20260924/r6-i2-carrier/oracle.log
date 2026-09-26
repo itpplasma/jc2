@@ -1,0 +1,5 @@
+second projection group= Finitely presented group < x0 |  >
+abelian= (0,)
+smooth parabola Finitely presented group < x0 |  > abelian= (0,)
+cusp Finitely presented group < x0, x1 | x1*x0*x1*x0^-1*x1^-1*x0^-1 > abelian= (0,)
+node Finitely presented group < x0, x1 | x1*x0*x1^-1*x0^-1 > abelian= (0, 0)

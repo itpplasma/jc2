@@ -1,0 +1,111 @@
+{
+  "job": "POISSON/native-candidate-admission/three-way-mixing",
+  "dispatch_base_commit": "69dce916f1e872fe61059446686550cb1ce9d60f",
+  "reconciled_base_commit": "bd57f091445044073552eb5d3c9b05cf640d07ba",
+  "head_advance_note": "The job was re-read at 16b356ab458549d2451505ab971e4018ef8bdae5 and remains open/runnable. Later commits through bd57f091445044073552eb5d3c9b05cf640d07ba touched proof-graph, row8c-geometry queue, and ROW8C_GEOMETRY evidence only; no POISSON, surface-crosswalk, or source-automorphism path changed.",
+  "dispatch_tracked_worktree_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "dispatch_staged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tracked_worktree_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "staged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "preexisting_untracked_inputs": [
+    {
+      "path": "research/coord-20260924/queue/poisson/affine-positive-profile.md",
+      "sha256": "f0ecd696dd57e563f9dd6623969a6fac9945f2490e966898bce6bff5ba7b77f4"
+    },
+    {
+      "path": "research/coord-20260924/queue/poisson/review-luna-max/review.md",
+      "sha256": "21e0351887c01f7a85d9821d1b53055e994b7bfc201c3d7f23f713ac538a31ac"
+    },
+    {
+      "path": "research/coord-20260924/queue/poisson/review-luna-max/freeze.json",
+      "sha256": "7ba09746608066d25e57a30281de5a3eeddd029ded6d80f94c90a8b74bee7298"
+    },
+    {
+      "path": "research/coord-20260924/queue/poisson/check_affine_profile.py",
+      "sha256": "f28c86574823777d04febd7f10e8d8b52c4c12a97df5506605a5b8ea8eddb194"
+    }
+  ],
+  "immutable_inputs": [
+    {
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/D0/01-two-layer-critical-algebra.md",
+      "sha256": "d41beb8a191f20aded136b50f5756bfc48ee2e1e728e5371c7fc36a1976dc5af"
+    },
+    {
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/D0/02-two-layer-critical-algebra-luna-review.md",
+      "sha256": "e69db1972ffb4cc38f7291adbf98febf720ba3adad31aefe77a61840ef3ca2fb"
+    },
+    {
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/D0/02-balanced-three-layer-no-mate.md",
+      "sha256": "29ab76daa6b62708f3006fa6fe73a930591d41f5f8d37b99bd07022d55f7539b"
+    },
+    {
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/D0/02-balanced-three-layer-no-mate-luna-review.md",
+      "sha256": "1004b6981a0d030e72679089dbabb961b6465bb4aea6f5acf930144ca948bf56"
+    },
+    {
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/D0/03-rational-time-and-asymmetric-repair.md",
+      "sha256": "d08ef9464d73ce8522ff7cea0bc2e9c111f2a7bc21056f75824d35b0827e26ca"
+    },
+    {
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/D0/07-parameter-onset-and-all-degree-monic-obstruction.md",
+      "sha256": "0153d66e9ee4f7d43ef3fecb03122712764d020732ed87aa8a272a17235aae89"
+    },
+    {
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/D0/07-parameter-onset-and-all-degree-monic-obstruction-luna-review.md",
+      "sha256": "8aba819a4a8fa3d27fcde71069f6bd39818f8b3849ac2570777aebb99e8f5893"
+    },
+    {
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/frontier-parallel-20260920/D0/04-maximal-native-ring-and-pseudoplane-lift.md",
+      "sha256": "da14d9c7dd9c79e67a54eb7f2514bdd0d6d8524804106244645221822c8a9f61"
+    },
+    {
+      "ref": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/general-pq-carry-20260911/r14/c0-terminal-contract/review-late-constructors.md",
+      "sha256": "35a7f5bef0df8a9331be682414a506d59e535a3b58ef27480d5a6b4c27e5df83"
+    },
+    {
+      "ref": "16b356ab458549d2451505ab971e4018ef8bdae5",
+      "path": "research/a1-20260922/surface-scope-crosswalk/README.md",
+      "sha256": "61ac761f2e27a520838b038aaee1f5cbc03a333f5905ea17e520e8ccb74d798e"
+    },
+    {
+      "ref": "16b356ab458549d2451505ab971e4018ef8bdae5",
+      "path": "research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md",
+      "sha256": "70e31b39ff2777e0eff3986e67c4b04b942d90bbfe204dfd0c857092a9a71db4"
+    }
+  ],
+  "output": {
+    "path": "research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/result.md",
+    "sha256": "d64513e2d1924ac4d82db9a113d723f48f37c43f656abc6b6485c2b77fb2ae7e",
+    "standalone_untracked_patch_sha256": "37c0b8f4a30ddb5fe5b5ba21581fccdf8d7169143986e7a24420bf54e89617e7",
+    "patch_digest_method": "SHA256 of `git diff --no-index -- /dev/null <result.md>` output",
+    "post_review_finalization": "After review, only the status/header line changed from pending to PASS WITH SCOPE; the mathematical body is byte-identical to the reviewed output. See review.reviewed_output_sha256."
+  },
+  "prior_review": {
+    "path": "research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/review-luna-independent/review.md",
+    "sha256": "b68e4631d3ef47ec0677d849e08f6284e5de137638c4a4c0eb0777ed8fc2c965",
+    "reviewer": "fresh independent Luna subagent three_way_mixing_audit (gpt-6-luna)",
+    "reviewed_output_sha256": "92aee4962d4f1885671c0bb254659eada03ee2e0a254b9737411c28efad6ba08",
+    "verdict": "PASS for the earlier sublocus statement; the corner extension is outside its reviewed scope"
+  },
+  "review": {
+    "prompt_path": "research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/review-luna-corner/prompt.md",
+    "prompt_sha256": "287532e4b0fc65a1be86006b78a39f97f71399f446052d0a8c36e507735839c4",
+    "path": "research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/review-luna-corner/review.md",
+    "sha256": "d2384ab2778e3fb72f544b23dc9a911a5bd86514b06add6faab240bb9dde4625",
+    "reviewed_output_sha256": "dae9ae653522a6d6cdc7561f36f1cce12cc6ab673d032de60ee431edda9ba533",
+    "reviewer": "fresh independent Luna subagent three_way_mixing_corner_audit (gpt-6-luna)",
+    "verdict": "PASS WITH SCOPE",
+    "applies_to_current_output": "Yes; only post-review change is the status/header line documented under output.post_review_finalization"
+  },
+  "review_status": "AUTHOR-PROOF; expanded coefficient locus independently reviewed PASS WITH SCOPE",
+  "scope_note": "No broad mate/support solver was launched. A focused exact resultant at lambda=a=c=1, b=d=0 was used as a discovery check after the decoder and all-row equations were explicit; the displayed all-parameter elimination is the final certificate. No finite support truncation, file outside this owned job directory, commit, or push was made."
+}

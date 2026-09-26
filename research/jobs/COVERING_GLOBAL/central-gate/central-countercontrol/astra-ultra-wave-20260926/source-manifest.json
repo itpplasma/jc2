@@ -1,0 +1,55 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "job_command": "python3 scripts/proof_context.py job COVERING_GLOBAL/central-gate/central-countercontrol",
+  "sources": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "source": "working-tree",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "read_scope": "Read in full; carrier and exact-computation rules."
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "source": "working-tree",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "read_scope": "Lead-synthesis section read."
+    },
+    {
+      "path": "research/coord-20260926/idea-bank/COVERING_GLOBAL.jsonl",
+      "source": "working-tree",
+      "sha256": "3b5073824fab952dbaa2b7d436c4c494e4ce4891a9306892390f52a9150d1bd4",
+      "read_scope": "Parsed only I071-I080; explicitly UNREVIEWED."
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/one-orbit/astra-ultra-wave-20260926/result.md",
+      "source": "working-tree",
+      "sha256": "09be1b68db9e6c850823d6801ece5c28155671ae14ce542c31aa2ecdab9e33fc",
+      "read_scope": "Read in full; preserve actual-source criterion and nonduplication."
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/literal-admission/astra-ultra-wave-20260926/result.md",
+      "source": "working-tree",
+      "sha256": "af27e499d8a415dad74b20ca870629b6d2998ff07360415790a08764d50e43ea",
+      "read_scope": "Read in full; preserve existing base-change normalization result."
+    },
+    {
+      "path": "research/coord-20260922/w9r3-jsj-missing-slope-chart/proof.md",
+      "source": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "291428e624a1052c756b49be728e400ac340fb1ec4206397229aa87036129522",
+      "read_scope": "Read in full; uses sections 1-2 for scope and eta chart."
+    },
+    {
+      "path": "research/coord-20260922/w9r2-jsj-source-torus-compression/proof.md",
+      "source": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "555cbc35d986b99af6012cdfcf3ae7808507c4be2f5384e169b561ecf2383c92",
+      "read_scope": "Read in full; uses section 2 for o as orbit length."
+    },
+    {
+      "path": "/Users/ert/.codex/skills/math-frontier/SKILL.md",
+      "source": "local-skill",
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6",
+      "read_scope": "Read in full; falsify and repair workflow."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "base": "4edf680f0c966e006a8fd3df58eb631b01931c05",
+  "status": "STRATEGY-ONLY; proposals are not evidence",
+  "strategy_sha256": "cf31dd4538cc080312c4511299bb999f79d6510f08ab2d1a73c7c6eb5dfc2dba",
+  "source_pins_sha256": "12c1ee0b1b15d59d7f1f017595ae8792122df32afad5a73adf750b5dcb613a15",
+  "candidate_patch_sha256": "4f47eee3ad5a61529461e2235e066896be763cb0650d2a27a5b509bcaf6f9c4c",
+  "source_count": 38
+}

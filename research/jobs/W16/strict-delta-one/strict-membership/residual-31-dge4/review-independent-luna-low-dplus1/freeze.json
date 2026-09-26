@@ -1,0 +1,19 @@
+{
+  "task": "independent review of [3,1] D+1 continuation",
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "frozen_inputs": [
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.md", "sha256": "0bafd3583e325d8d56b1014f3b30acd203a612030ead7a4c45d92cf9925024e0"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/continuation.md", "sha256": "c3c14240ba95ccf889f3dc4b09908c77015bc50a92287b223717204475ed0b23"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/result.md", "sha256": "73f87cdfd3e692b9b1290c5df83f9ba68ecdb961d9f0f5dbf3429ca70146fac8"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/check_dplus1_identity.py", "sha256": "8f075e120a4cdda959ca759a90e20f5a5919a880bef3c4ab2fff5e662a84fcbf"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/check_dplus1_identity.output", "sha256": "c74ebc032da8b40b39dec09c7477e67088857c1f0ad330c3a3c2f4d2bb2d5189"},
+    {"path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.patch", "sha256": "4b3449d1cf9c8b00651e3f2fd3ce06a6561c4099931281262650c67f9347da02"}
+  ],
+  "patch_digest": "sha256:4b3449d1cf9c8b00651e3f2fd3ce06a6561c4099931281262650c67f9347da02",
+  "review_scope": "Algebraic audit of R1/G1 relation, N support and coefficients, divisibility, D+1 convolution support, and common-root interval under the candidate's frozen assumptions.",
+  "limitations": [
+    "Arithmetic script is a single exact specialization and does not certify a full supported pair.",
+    "Selected-carrier/source-profile assumptions and remaining same-array R/J/H equations were not independently established."
+  ]
+}

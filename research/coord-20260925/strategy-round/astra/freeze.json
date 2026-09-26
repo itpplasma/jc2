@@ -1,0 +1,67 @@
+{
+  "status": "STRATEGY/PROPOSAL only; no independent review or promotion",
+  "base_commit": "b0a75568590c51ad77e8bad553e75a6602b5c758",
+  "historical_archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "patch_path": "research/coord-20260925/strategy-round/astra/candidate.patch",
+  "patch_sha256": "a25d99fc52d5823d6bdffbbcc4ab1cabeae6c92219b6d677ea246e7b8bb9dc84",
+  "patch_recipe": "Concatenate git diff --no-index --binary -- /dev/null PATH for artifact paths in the listed order; exit code 1 denotes differences.",
+  "artifacts": [
+    {
+      "path": "research/coord-20260925/strategy-round/astra-result.md",
+      "sha256": "da3fda8da88fe72e702e7002dd8cf0c63d20b695ba0fda0c8949c0af2b970540"
+    },
+    {
+      "path": "research/coord-20260925/strategy-round/astra/exact-checks.py",
+      "sha256": "f9d8d1097058272897c2c22e7799a8be0400a65fd8b4c9298490ffa5e1d5747a"
+    },
+    {
+      "path": "research/coord-20260925/strategy-round/astra/exact-checks.json",
+      "sha256": "5a55b79b6ed2bba7c1ac8442d383d0b115ba302dab9db461bbdf97b8bb6107a4"
+    },
+    {
+      "path": "research/coord-20260925/strategy-round/astra/provenance.md",
+      "sha256": "4a914650cccf60ba76548d5ee6f1835119be3824dfff60ee27facc1ecad423b8"
+    }
+  ],
+  "round_inputs": [
+    {
+      "path": "research/coord-20260925/strategy-round/prompt.md",
+      "sha256": "3ac79f4fb57193c2a05ade424373071b45fe2abe08e54285c24d052da25d4338"
+    },
+    {
+      "path": "research/coord-20260925/strategy-round/admission-card.md",
+      "sha256": "490117d62562ff8ebd2796a5d26a48e56c0c8827fd8f065e8da308581226b552"
+    }
+  ],
+  "primary_sources": [
+    {
+      "path": "literature/friedland-2001.pdf",
+      "version": "Published 2001",
+      "url": "https://doi.org/10.4064/ap76-1-10",
+      "read": "Theorem 1 and Corollary 2, pp.105-106, statements and proofs; neighboring setup.",
+      "sha256": "955f950a700d1f621c174dc7f68064c975fe31133598861d60149a66558e031a"
+    },
+    {
+      "path": "research/coord-20260925/strategy-round/astra/sources/dimca-saito-9906129v2.pdf",
+      "version": "arXiv math/9906129v2, 1999-12-14",
+      "url": "https://arxiv.org/pdf/math/9906129v2",
+      "read": "Setup and Theorems 0.3 and 0.5, pp.3-4; no full-paper proof audit.",
+      "sha256": "b1bfe6baa2a4d8fb7f4b8119acca9634deab868bbc7489ba29cfe727b1dc0c2f"
+    },
+    {
+      "path": "research/coord-20260925/strategy-round/astra/sources/favre-jonsson-2011-published.pdf",
+      "version": "Published Annals 173 (2011), 211-249",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v173-n1-p06-p.pdf",
+      "read": "Theorems A-C; sections 1.3-1.4; Propositions 2.2-2.3; section 5.1-5.3; relevant section 5.4 proof passages including properness on p.231. Not a full-paper proof audit.",
+      "sha256": "e85b214ae52e6d04a42807f5e4234d945b17bcdd12e2939efbb7fa7c41ae2381"
+    },
+    {
+      "path": "research/coord-20260925/strategy-round/astra/sources/brown-1967.pdf",
+      "version": "Published Proc. LMS 17 (1967), 385-401",
+      "url": "https://groupoids.org.uk/pdffiles/brownvk.pdf",
+      "read": "Theorem 3.4 and its setup, pp.391-392; no full proof audit.",
+      "sha256": "aa1f19af21c519a2a2fcbef029a27ee4ffc6b4e8a61f7f40afc260a42274c1c5"
+    }
+  ],
+  "verification": "12 bounded exact calibrations passed; strategy output structure audited; neither is independent mathematical review."
+}

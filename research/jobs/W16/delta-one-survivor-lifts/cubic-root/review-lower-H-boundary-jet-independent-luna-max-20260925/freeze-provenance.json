@@ -1,0 +1,107 @@
+{
+  "task": "Fresh independent review of the cubic-root lower-H boundary-jet packet",
+  "date": "2026-09-25",
+  "runtime": {
+    "environment": "Codex multi-agent subtask",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max"
+  },
+  "review_base_commit": "b0a75568590c51ad77e8bad553e75a6602b5c758",
+  "candidate_base_commit": "b0a75568590c51ad77e8bad553e75a6602b5c758",
+  "candidate_base_commit_exists": true,
+  "candidate_freeze_sha256": "983643804816b102bee54092623bf7e26d0d11c4e0370ba469cf2579a8a89db5",
+  "candidate_inputs_verified_count": 13,
+  "candidate_inputs_verified": true,
+  "candidate_artifacts": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/result.md",
+      "sha256": "6d9b1467b46ea6f0b0c2c1ef78cc7cf3244cc5074a3e0ba8f926c5459cc0ba8a"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/verify_boundary.py",
+      "sha256": "e7a39fb0f1daab8d5201548f5991a417dea5560b9d10d1df3c52422c3b0b58fc"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/freeze.json",
+      "sha256": "983643804816b102bee54092623bf7e26d0d11c4e0370ba469cf2579a8a89db5"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/worktree.patch",
+      "sha256": "10fa9afc25ea6114251466f3036b5ebd9ba675130cd20ecded09152ff99aaa26"
+    }
+  ],
+  "candidate_patch_replay": {
+    "method": "git apply --unsafe-paths in isolated temporary Git repository",
+    "files_reconstructed_byte_for_byte": [
+      "continuation-lower-H-boundary-jet-20260925/result.md",
+      "continuation-lower-H-boundary-jet-20260925/verify_boundary.py"
+    ]
+  },
+  "context_files_read": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/result.md",
+      "sha256": "505f7a2876e0d516a7c7aedcbf8693bcdc4315ea012b7414794ff51014d22ece"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-20260925-z3.md",
+      "sha256": "a63a99655b348ccededff2174604ea025375cf24b7abe935b0aabcf156df8e8a"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/result.md",
+      "sha256": "11c63211d2a7a3702c9bce58dcf420ee0bbbc94fb3629fe8efa0455b20d5ee1e"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/freeze.json",
+      "sha256": "ff12a020ee1549e1e4279a3fd2d0ce07af83ea6f70c0af3d5eefb72a1380a77c"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/verify_rd.py",
+      "sha256": "ff36ba22f2410d809eaa04ea324cfc6223020bceef7eac3cd94cc186f613131f"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/worktree.patch",
+      "sha256": "3312eb05dec4beb64b1bf2fa163376b4cce5068646745e0376e3b5a548426baf"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md",
+      "sha256": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/review-independent-luna-low/review.md",
+      "sha256": "62fc765c03a0abb258d4b5c5cfd5874f39b48f888cbfa6db2e24c18728422096"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py",
+      "sha256": "cb66bee558c2ccd0f5fb67f737ce3b249aad8878b846b444c5b80095ad9078eb"
+    }
+  ],
+  "prior_R28_R31": {
+    "verifier": "python3 research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-RD-20260925/verify_rd.py",
+    "exit_code": 0,
+    "result_freeze_verifier_patch_hashes_match": true,
+    "independent_review_file_present": false,
+    "note": "The current cubic-root directory has a review for the z3/J3 continuation, not a separate review artifact for this R28-R31 continuation."
+  },
+  "hostile_control": {
+    "profile": "d=2,h=2,k=3,r=s^3(s-1)",
+    "jacobian": "zero",
+    "verifier": "python3 research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/verify_profile_control.py",
+    "exit_code": 0,
+    "scope": "full power/membership zero-J control plus a first-row nonzero-kappa compatibility assignment; not a nonzero-kappa full pair"
+  },
+  "verification": {
+    "command": "timeout 120s python3 research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-lower-H-boundary-jet-20260925/verify_boundary.py",
+    "exit_code": 0,
+    "summary": "PASS for chart transport, endpoints, u-slice K/J identities, exact-power factorization, and mutated J_u0 control; LIMIT: no later boundary jets or full R/J/H system"
+  },
+  "verdict": "PASS_WITH_SCOPE",
+  "scope": "Selected q_chart=1,n=3,beta=s carrier; fixed d=6,h=2,k=3; exact chart transport and u^0/u^1 boundary constraints only."
+}

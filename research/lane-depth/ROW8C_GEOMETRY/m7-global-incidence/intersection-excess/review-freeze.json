@@ -1,0 +1,44 @@
+{
+  "base_commit": "174a539913dec584bfda74d25249a4ac957855c8",
+  "candidate_path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/intersection-excess/result-20260924.md",
+  "candidate_sha256": "b0322f178c10a946094c0c39175b10a9768e196839c59115f2609d0fe4d0fa4e",
+  "candidate_patch_sha256": "a6bc4b6ac16633cfaabbe93467a040d8c30e64e2180b873cdaa0b964c1928b6f",
+  "source_checks": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/result.md",
+      "expected_sha256": "5e084978554cf5c8f5224bf266df8248b68eaadec4ec52965aa7be8f66dfdf82",
+      "actual_sha256": "5e084978554cf5c8f5224bf266df8248b68eaadec4ec52965aa7be8f66dfdf82",
+      "ok": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/review-luna-low/review.md",
+      "expected_sha256": "19124ddbd12720b89496d845d73bd1ae06d6acd6029935f309623c7a8f0e09d5",
+      "actual_sha256": "19124ddbd12720b89496d845d73bd1ae06d6acd6029935f309623c7a8f0e09d5",
+      "ok": true
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md",
+      "expected_sha256": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+      "actual_sha256": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+      "ok": true
+    },
+    {
+      "path": "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md",
+      "expected_sha256": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+      "actual_sha256": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+      "ok": true
+    },
+    {
+      "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md",
+      "expected_sha256": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+      "actual_sha256": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+      "ok": true
+    },
+    {
+      "path": "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md",
+      "expected_sha256": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+      "actual_sha256": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+      "ok": true
+    }
+  ]
+}

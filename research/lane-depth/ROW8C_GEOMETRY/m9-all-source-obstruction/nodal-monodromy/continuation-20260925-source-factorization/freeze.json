@@ -1,0 +1,129 @@
+{
+  "packet": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925-source-factorization",
+  "date": "2026-09-25",
+  "assignment_base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "candidate_base_commit": "d8e6952f4591741faedeaf6854de2a6246be9545",
+  "claim_scope": "Actual-source factorization through the complete marked target complement W, all seven m=9 root inertia cycles, and the missing based-access/kernel bridge.",
+  "disposition": "NARROWED; local source cycles established, global source adapter OPEN",
+  "result": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925-source-factorization/result.md",
+    "sha256": "2c5d734bcf6f83a50f31a5e591c0e8f07b6049131d3b1dadbffa6820614c42e8"
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925-source-factorization/candidate.patch",
+    "sha256": "60d04bea4720743239374495e7cabc5258ecee7f37d45092aceba7351303c3cb",
+    "scope": "Add-only result.md packet; freeze excluded."
+  },
+  "mathematical_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531"
+    },
+    {
+      "path": "docs/agent/repo-safety.md",
+      "sha256": "e902832fd67aa4f8fde702481733b41c7c5fa44db00e51642a01f593a2908b2b"
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "sha256": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "sha256": "854c705ec447cbb5e4c8094bb80ba5c9ceccb631612e5f8a0edcadd032815690"
+    },
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "a1b7597849abf7ce1b40ca74d3ca921bb4d7a1d410547f0c1796fadf2bbd1e83"
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6e8c428c903e5193d7cd8761a2351d974d1b3e63852bae25ac1b9801e27a5842"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md",
+      "sha256": "cad81a9bcaf37763576e807245740cde7e53b3b7395dc1918a76a76a01200ffe"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/freeze.json",
+      "sha256": "e98eddbf4c2b462665803b36eb1b68f270b8b4909e9e623b2d89e3a15ffb75c6"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-independent-luna-low/review.md",
+      "sha256": "ef789e7406c9dc60cf28292b2ea151f47f7f303c40f3e34a2470d0cca271face"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md",
+      "sha256": "82219811e372ed3aa1ec27d3869f52f02fa24ff63f8f7e95c3a70196bc66fab2"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-luna-independent/review.md",
+      "sha256": "08d35c3a5e06627e048e612f2d4bffab40c16a505ae632c01a1a94db0d5832b8"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md",
+      "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/freeze.json",
+      "sha256": "442627b43f59d5320f263ed81ad5d6472a9271453431a6927dca1934f33618b6"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md",
+      "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md",
+      "sha256": "899fc321d7779126727c3c77a285642bcb4352ac3f94abe209b327d7d87a0cfe"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/freeze.json",
+      "sha256": "8f8123e3ae9078f59f6fdba8c22da534b4e5fec296d8c7215eefcc03e7ee9be1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review.md",
+      "sha256": "998896bf77bd43fbbfd2287ed19a65945413e2ef1f6bcb688b8081743d971d56"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json",
+      "sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md",
+      "sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json",
+      "sha256": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md",
+      "sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-based-vankampen-lemma/result.md",
+      "sha256": "29b4df40b7ffa589ca22edd96be5fc8f6c387b0a0f9993bd85eef3d8e0987d1b"
+    }
+  ],
+  "independent_review": "No new self-review performed; inherited independent reviews are pinned above.",
+  "nonclaims": [
+    "No proof that rho_U kills ker(j_*).",
+    "No seven global based conjugators or common labelled sheet action.",
+    "No actual-source countermodel, m=9 exclusion, Keller counterexample, or JC2 result."
+  ]
+}

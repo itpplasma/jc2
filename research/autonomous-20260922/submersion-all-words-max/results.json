@@ -1,0 +1,74 @@
+[
+  {
+    "name": "basic_positive",
+    "plane_submersion": true,
+    "chart_submersions": [
+      true,
+      true
+    ],
+    "retained_degree": 1
+  },
+  {
+    "name": "resonant_positive",
+    "plane_submersion": true,
+    "chart_submersions": [
+      true,
+      true
+    ],
+    "retained_degree": 1
+  },
+  {
+    "name": "translated_resonant_positive",
+    "plane_submersion": true,
+    "chart_submersions": [
+      true,
+      true
+    ],
+    "retained_degree": 1
+  },
+  {
+    "name": "nonlinear_completion",
+    "plane_submersion": true,
+    "chart_submersions": [
+      false,
+      false
+    ],
+    "retained_degree": 4
+  },
+  {
+    "name": "translated_completion",
+    "plane_submersion": true,
+    "chart_submersions": [
+      false,
+      false
+    ],
+    "retained_degree": 2
+  },
+  {
+    "name": "mixed_affine_frame",
+    "plane_submersion": true,
+    "chart_submersions": [
+      false,
+      false
+    ],
+    "retained_degree": 4
+  },
+  {
+    "name": "nonconstant_resonant_p",
+    "plane_submersion": true,
+    "chart_submersions": [
+      false,
+      false
+    ],
+    "retained_degree": 1
+  },
+  {
+    "name": "constant_branch_mutation",
+    "plane_submersion": true,
+    "chart_submersions": [
+      false,
+      false
+    ],
+    "retained_degree": 1
+  }
+]

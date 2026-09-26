@@ -1,0 +1,17 @@
+{
+  "kind": "controller notation correction",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "original_freeze": "freeze.json",
+  "original_candidate_sha256": "9cadb9963be858e03e861c2f5d72cdb9026dde8c2f07568ad71d0e7f3d34f16b",
+  "original_candidate_patch_sha256": "722e6bf33ec0d7e6e7c891eb238ad3d8a87fe0b996a11eb4115c1d280b952156",
+  "original_review": "review-independent-luna-low-20260925/review.md",
+  "original_review_sha256": "79b73aab6495451242a029065d8f40820d911ac91d808cac13166f77817f6896",
+  "notation_addendum": "review-independent-luna-low-20260925/notation-addendum.md",
+  "notation_addendum_sha256": "602e71f82934ae20542ccad43d3a9a73efb26fd596692c7b9ad533b2f00e054e",
+  "corrected_candidate_sha256": "2002948d2bcd998300f81b52b6cd98bcfa5f0bdc2d7746be66b753f42fef6f9f",
+  "corrected_candidate_patch_method": "git diff --binary --no-index /dev/null result.md | sha256sum",
+  "corrected_candidate_patch_sha256": "426e1d60c690ce125964cae2bac73746205ba21b6020b3e27fef1ecbf6287efd",
+  "change": "Replaced the ambiguous use of theta as a chart map in the pulled-back Jacobian identity with the explicit inverse chart map iota(u,c)=(u^-1,u^3(c-beta(u^-1))). No hypotheses, equations, or proof steps changed.",
+  "review_status": "original independent review applies to the mathematical proof; independent addendum confirms notation-only correction",
+  "promotion": "none"
+}

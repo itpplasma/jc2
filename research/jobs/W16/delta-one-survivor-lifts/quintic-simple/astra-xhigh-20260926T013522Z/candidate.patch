@@ -1,0 +1,705 @@
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r6-obstruction-20260926/result.md b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r6-obstruction-20260926/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r6-obstruction-20260926/result.md
+@@ -0,0 +1,123 @@
++# R6 obstruction on the same-array quintic-simple survivor
++
++26 September 2026. **Exact row criterion and surviving-subfamily obstruction.**
++On the fixed (d,h,k,a,b)=(4,3,2,2,5) family satisfying R0--R5 and
++R18--R20, the R6 recurrence uniquely determines A6. Even allowing arbitrary
++permitted B4, B5, B6 and all higher coefficients, its polynomiality
++obstruction is independent of those choices: R6 has a polynomial A6 exactly
++when rho divides L. A nonempty sublocus of the reviewed R0--R5/R18--R20
++family has L(2) nonzero, so no member of that sublocus extends to R6.
++
++## Fixed data and the prior same-array family
++
++Keep d=4, h=3, k=2, a=2, b=5, x=s-2, y=s-5, and rho=x^5*y.
++The marked coordinate and roots do not move. Keep
++
++    A0=rho^6, B0=rho^4, G0=rho^3,
++    J=rho*S, S monic quartic, H=rho*J,
++    A1=12*rho^4*J, B1=8*rho^2*J,
++    A2=36*rho^2*J^2+rho^3*L, B2=8*J^2+(2/3)*rho*L,
++    Z=eta*(2*x+3)/(27*x^4), G1=6*rho*J+rho^3*Z,
++    kappa=-2*eta, eta in C*,
++    G2=L/2+(5*eta/27)*x*y*(2*x+3)*J+gamma*rho^2.
++
++The exact top caps are deg(L)=14, L_14=30, and
++L_13=60*H_15+1350. The prior rowwise family uses
++
++    B3=-(4/3)*S*(12*rho*S^2-L),
++    A3=(3/2)*rho^2*B3+16*J^3+4*rho*J*L,
++    A4=(3/2)*rho^2*B4+6*J*B3
++       +4*J^2*(6*J^2-rho*L)/rho^2+L^2/6,
++    A5=(3/2)*rho^2*B5+6*J*B4.
++
++Here deg(B4)<=16 and deg(B5)<=14. For the displayed R0--R5/R18--R20
++survivor, B6=B7=0, B8=1, and
++
++    A6=(3*B2-G0)/2, A7=(3*B3-G1)/2,
++    A8=(3*B4-G2)/2, A9=sqrt(3)*B5, A10=A11=0, A12=1.
++
++These are the same-array assignments reviewed in the preceding packet.
++For the R6 calculation, B6 is released as an arbitrary polynomial of degree
++at most 12, and A6 is solved from R6 instead of held at its R18 value.
++Coefficients with index greater than 6 do not enter the R6 convolution and
++cannot change its polynomiality.
++
++## Exact R6 recurrence
++
++Direct coefficient extraction gives
++
++    R6=3*B0^2*B6+6*B0*B1*B5+6*B0*B2*B4+3*B0*B3^2
++       +3*B1^2*B4+6*B1*B2*B3+B2^3
++       -2*A0*A6-2*A1*A5-2*A2*A4-A3^2.
++
++On J=rho*S, solving R6=0 over C(s) gives the unique value
++
++    A6= -L^3/(54*rho^3)+(64/3)*L^2*S^2-20*L^2*S^2/rho^2
++        -24*L*S^4/rho-3072*rho^2*S^6+3200*S^6
++        +B4*(L/(2*rho)-102*S^2+96*rho^4*S^2)
++        +B5*(24*rho^3*S-18*rho*S)+(3/2)*rho^2*B6.
++
++This is the complete R6 row recurrence on the stated R0--R5 family;
++no higher coefficient can enter it. At a marked root alpha, put
++m=ord_alpha(rho) and l=ord_alpha(L). If l<m, the first term has order
++3(l-m), strictly below the orders 2(l-m) and l-m of the other possible
++poles. Its leading coefficient is nonzero, so no polynomial B4, B5, or B6
++can cancel it. If rho divides L, every denominator in the formula cancels.
++Therefore polynomial solvability of the R6 row is exactly rho|L.
++
++The individual coefficient budget also requires deg(A6)<=24. This adds
++the following exact condition when L=rho*T, where deg(T)=8. Set
++
++    C=B5+4*rho*S*B4,
++    W=(8/3)*S*(T^2-144*S^4)+3*rho*C.
++
++After regrouping, all terms of A6 outside 8*rho^2*S*W have degree at most
++24. Hence the full degree condition is deg(W)<=8. It is attainable for
++every top-cap T: divide S*(T^2-144*S^4)=rho*Q+R with deg(R)<6, set
++B4=0 and B5=-(8/9)*Q. Then W=(8/3)*R has degree below 6, and B6 remains
++free within its degree budget. Thus the R6 power row alone, with its
++literal A6 degree cap and all permitted B6 choices, is solvable exactly
++when rho|L. Matching this R6-forced A6 to the existing R18 assignment on
++that positive branch is not claimed here.
++
++## Obstruction on an actual prior survivor
++
++Take
++
++    S=s^4+1, J=rho*S, H=rho^2*S,
++    L=30*s^14-450*s^13+1,
++    eta=1, kappa=-2, gamma=0.
++
++Here H_15=-30, so both stated L top caps hold; L(2)=-3194879. Set
++B4=B5=B6=B7=0 and use the prior A3--A5 and A6--A12 assignments above.
++Exact direct convolution verifies R0--R5 and R18=G0, R19=G1, R20=G2 on
++this same array, together with the corrected J1/J2 data and all stated
++coefficient degree budgets.
++
++Since ord_2(rho)=5 and L(2) is nonzero, the first term of the forced R6
++value has a pole of order 15 at s=2; every other possible pole has order
++at most 10, regardless of polynomial B4, B5, B6. Thus no choice of A6 or
++the higher array coefficients completes R6 at this actual R0--R5/R18--R20
++survivor. This obstruction already has gamma=0 and eta nonzero.
++
++The unreviewed endpoint hint supplied with the task substitutes on this
++family to give its proposed right side as G2-gamma*rho^2. If that later
++endpoint identity is valid, it selects gamma=0; the displayed obstruction
++already lies on that subfamily. Eta and gamma do not occur in the R6
++recurrence itself.
++
++## Remaining scope
++
++On the branch rho|L, the R6 power row has a polynomial, degree-bounded
++solution, but compatibility of its forced A6 with R18--R20 remains open.
++R7 and later power rows, lower literal membership rows, and both
++ordinary-t endpoints remain unchecked on that branch. This packet proves
++an exact obstruction on a nonempty part of the prior survivor family; it
++does not claim a full-array exclusion or survivor, profile-wide result,
++source admission, W16 closure, or JC2 conclusion.
++
++Run:
++
++    python3 research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r6-obstruction-20260926/verify_r6.py
++
++Fresh independent review is required before integration or promotion.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r6-obstruction-20260926/verify_r6.py b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r6-obstruction-20260926/verify_r6.py
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r6-obstruction-20260926/verify_r6.py
+@@ -0,0 +1,163 @@
++#!/usr/bin/env python3
++"""Exact R6 recurrence and same-array obstruction checks."""
++
++from hashlib import sha256
++import json
++from pathlib import Path
++
++import sympy as sp
++
++
++HERE = Path(__file__).resolve().parent
++ROOT = HERE.parents[5]
++s, z = sp.symbols("s z")
++x, y = s - 2, s - 5
++rho = x**5 * y
++
++
++def check_formal_row():
++    r, S, L, b4, b5, b6, a6 = sp.symbols("r S L b4 b5 b6 a6")
++    b0, b1 = r**4, 8 * r**5 * S
++    b2 = 8 * r**2 * S**2 + sp.Rational(2, 3) * r * L
++    b3 = -sp.Rational(4, 3) * S * (12 * r * S**2 - L)
++    a0, a1 = r**6, 12 * r**5 * S
++    a2 = 36 * r**4 * S**2 + r**3 * L
++    a3 = sp.Rational(3, 2) * r**2 * b3 + 16 * r**3 * S**3 + 4 * r**2 * S * L
++    a4 = (sp.Rational(3, 2) * r**2 * b4 + 6 * r * S * b3
++          + 4 * S**2 * (6 * r**2 * S**2 - r * L) + L**2 / 6)
++    a5 = sp.Rational(3, 2) * r**2 * b5 + 6 * r * S * b4
++    row = (3 * b0**2 * b6 + 6 * b0 * b1 * b5 + 6 * b0 * b2 * b4
++           + 3 * b0 * b3**2 + 3 * b1**2 * b4 + 6 * b1 * b2 * b3 + b2**3
++           - 2 * a0 * a6 - 2 * a1 * a5 - 2 * a2 * a4 - a3**2)
++    solved = sp.cancel(sp.solve(sp.together(row), a6)[0])
++    formula = (-L**3 / (54 * r**3) + sp.Rational(64, 3) * L**2 * S**2
++               - 20 * L**2 * S**2 / r**2 - 24 * L * S**4 / r
++               - 3072 * r**2 * S**6 + 3200 * S**6
++               + b4 * (L / (2 * r) - 102 * S**2 + 96 * r**4 * S**2)
++               + b5 * (24 * r**3 * S - 18 * r * S)
++               + sp.Rational(3, 2) * r**2 * b6)
++    assert sp.cancel(solved - formula) == 0
++    assert sp.expand((54 * r**3 * formula).subs(r, 0) + L**3) == 0
++
++    T, C = sp.symbols("T C")
++    W = sp.Rational(8, 3) * S * (T**2 - 144 * S**4) + 3 * r * C
++    grouped = (-T**3 / 54 - 20 * T**2 * S**2 - 24 * T * S**4
++               + 3200 * S**6 + b4 * (T / 2 - 102 * S**2)
++               - 18 * r * S * b5 + sp.Rational(3, 2) * r**2 * b6
++               + 8 * r**2 * S * W)
++    assert sp.cancel(formula.subs(L, r * T)
++                     - grouped.subs(C, b5 + 4 * r * S * b4)) == 0
++
++
++def coeff(poly, n):
++    return sp.Poly(sp.expand(poly), s).nth(n)
++
++
++def order_at(poly, alpha):
++    shifted = sp.Poly(sp.expand(poly.subs(s, s + alpha)), s)
++    for i in range(shifted.degree() + 1):
++        if shifted.nth(i) != 0:
++            return i
++    return float("inf")
++
++
++def check_degree_bounded_positive_row():
++    S = s**4 + 1
++    T = 30 * s**8 + 1
++    L = sp.expand(rho * T)
++    H = sp.expand(rho**2 * S)
++    assert coeff(L, 14) == 30
++    assert coeff(L, 13) == 60 * coeff(H, 15) + 1350
++    P = sp.expand(S * (T**2 - 144 * S**4))
++    Q = sp.div(sp.Poly(P, s), sp.Poly(rho, s))[0].as_expr()
++    B4, B5, B6 = sp.Integer(0), sp.expand(-sp.Rational(8, 9) * Q), sp.Integer(0)
++    b0, b1 = rho**4, 8 * rho**5 * S
++    b2 = 8 * rho**2 * S**2 + sp.Rational(2, 3) * rho * L
++    b3 = -sp.Rational(4, 3) * S * (12 * rho * S**2 - L)
++    a0, a1 = rho**6, 12 * rho**5 * S
++    a2 = 36 * rho**4 * S**2 + rho**3 * L
++    a3 = sp.Rational(3, 2) * rho**2 * b3 + 16 * rho**3 * S**3 + 4 * rho**2 * S * L
++    a4 = (6 * rho * S * b3 + 4 * S**2 * (6 * rho**2 * S**2 - rho * L)
++          + L**2 / 6)
++    a5 = sp.Rational(3, 2) * rho**2 * B5
++    b2n = sp.expand(b2)
++    row_without_a6 = (3 * b0**2 * B6 + 6 * b0 * b1 * B5
++                      + 6 * b0 * b2n * B4 + 3 * b0 * b3**2
++                      + 3 * b1**2 * B4 + 6 * b1 * b2n * b3 + b2n**3
++                      - 2 * a1 * a5 - 2 * a2 * a4 - a3**2)
++    A6 = sp.cancel(row_without_a6 / (2 * a0))
++    assert sp.denom(A6) == 1
++    assert sp.Poly(A6, s).degree() <= 24
++
++
++def check_survivor_obstruction():
++    S = s**4 + 1
++    J = sp.expand(rho * S)
++    H = sp.expand(rho * J)
++    H15 = coeff(H, 15)
++    L = 30 * s**14 + (60 * H15 + 1350) * s**13 + 1
++    eta, gamma, kappa = sp.Integer(1), sp.Integer(0), sp.Integer(-2)
++    Z = eta * (2 * x + 3) / (27 * x**4)
++    A0, B0, G0 = rho**6, rho**4, rho**3
++    A1, B1 = 12 * rho**4 * J, 8 * rho**2 * J
++    A2 = 36 * rho**2 * J**2 + rho**3 * L
++    B2 = 8 * J**2 + sp.Rational(2, 3) * rho * L
++    G1 = sp.cancel(6 * rho * J + rho**3 * Z)
++    G2 = sp.expand(L / 2 + sp.Rational(5, 27) * x * y * (2 * x + 3) * J)
++    B3 = sp.expand(-sp.Rational(4, 3) * S * (12 * rho * S**2 - L))
++    A3 = sp.expand(sp.Rational(3, 2) * rho**2 * B3 + 16 * J**3 + 4 * rho * J * L)
++    A4 = sp.cancel(6 * J * B3 + 4 * J**2 * (6 * J**2 - rho * L) / rho**2 + L**2 / 6)
++    A5 = sp.Integer(0)
++    B4 = B5 = B6 = B7 = sp.Integer(0)
++    B8 = sp.Integer(1)
++    A6 = sp.expand((3 * B2 - G0) / 2)
++    A7 = sp.expand((3 * B3 - G1) / 2)
++    A8 = sp.expand(-G2 / 2)
++    A9 = A10 = A11 = sp.Integer(0)
++    A12 = sp.Integer(1)
++    Avec = [A0,A1,A2,A3,A4,A5,A6,A7,A8,A9,A10,A11,A12]
++    Bvec = [B0,B1,B2,B3,B4,B5,B6,B7,B8]
++    Ap = sum(c * z**i for i,c in enumerate(Avec))
++    Bp = sum(c * z**i for i,c in enumerate(Bvec))
++    R = sp.Poly(sp.expand(Bp**3 - Ap**2), z)
++    assert all(sp.cancel(R.nth(i)) == 0 for i in range(6))
++    assert sp.cancel(R.nth(18) - G0) == 0
++    assert sp.cancel(R.nth(19) - G1) == 0
++    assert sp.cancel(R.nth(20) - G2) == 0
++    assert sp.cancel(R.nth(6)) != 0
++
++    J2 = (4 * sp.diff(A0,s) * G2 - 12 * A0 * sp.diff(G2,s)
++          + 5 * sp.diff(A1,s) * G1 - 11 * A1 * sp.diff(G1,s)
++          + 6 * sp.diff(A2,s) * G0 - 10 * A2 * sp.diff(G0,s)
++          - 6 * kappa * B0 * B1)
++    assert sp.cancel(J2) == 0
++    assert -6 * eta * rho**8 == 3 * kappa * B0**2
++    assert coeff(L,14) == 30 and coeff(L,13) == 60 * H15 + 1350
++    assert L.subs(s,2) == -3194879
++
++    # The numerator has nonzero value -L(2)^3 for every polynomial B4,B5,B6.
++    general_num_at_x = (-L**3 + 27 * B4 * L * rho**2
++                        + 5184 * B4 * S**2 * rho**7
++                        - 5508 * B4 * S**2 * rho**3
++                        + 1296 * B5 * S * rho**6 - 972 * B5 * S * rho**4
++                        + 81 * B6 * rho**5 + 1152 * L**2 * S**2 * rho**3
++                        - 1080 * L**2 * S**2 * rho - 1296 * L * S**4 * rho**2
++                        - 165888 * S**6 * rho**5 + 172800 * S**6 * rho**3)
++    assert sp.expand(general_num_at_x.subs(s,2) + L.subs(s,2)**3) == 0
++    assert order_at(rho,2) == 5
++
++
++check_formal_row()
++check_degree_bounded_positive_row()
++check_survivor_obstruction()
++
++freeze = json.loads((HERE / "freeze.json").read_text())
++for rel, expected in freeze["inputs_sha256"].items():
++    assert sha256((ROOT / rel).read_bytes()).hexdigest() == expected, rel
++for rel, expected in freeze["artifacts"].items():
++    assert sha256((ROOT / rel).read_bytes()).hexdigest() == expected, rel
++
++print("PASS: direct same-array R6 convolution gives the exact forced A6")
++print("PASS: R6 polynomiality iff rho divides L; degree-capped choices exist there")
++print("PASS: a top-cap R0-R5/R18-R20 survivor has an unavoidable R6 pole")
++print("LIMIT: positive-branch R18 compatibility and R7 onward remain unresolved")
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/result.md b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/result.md
+@@ -0,0 +1,208 @@
++# Quintic-simple: equilibrium spectrum excludes the complete profile
++
++26 September 2026. **AUTHOR-LEVEL; independent Astra review required.**
++Consumer: W16_INTEGRALITY. Frozen base:
++`8d79d4c75b1371c08145689836c485408e20c8ab`.
++
++## Result and exact scope
++
++**Candidate uniform exclusion.** There is no unchanged polynomial pair in
++the selected `q_chart=1,n=3,beta=s` carrier satisfying the complete
++delta-one `[5,1]` profile, for any distinct complex roots `a,b`, even `d>=4`,
++coprime integers `h,k>=2`, and nonzero constant Jacobian.
++This uses a finite, exact polynomial-ideal calculation whose specification
++and eliminants are in `verify.py`. It is not an extrapolation from checked
++degrees. No independent review or controller promotion has occurred.
++
++Retain exactly
++
++    I=C[s,t] intersect C[u,c], u=1/s, c=s^3*t+s,
++    P,Q in I, J(P,Q)=kappa != 0,
++    p=dh, q=dk, L=hk-h-k, w=dL+2, D=p+q-2,
++    rho=(s-a)^5(s-b),
++    A0=rho^(p/2), B0=rho^(q/2), G0=gamma*rho^(w/2), gamma!=0,
++    B^h-A^k=z^D*G, P=t^p A(s,1/t), Q=t^q B(s,1/t).
++
++The output scalars have been normalized by invertible scalar multiplication;
++`kappa` and `gamma` denote their resulting nonzero values. Every coefficient
++of the finite power identity, the full Jacobian, both ordinary-t endpoints,
++and every literal membership row remain hypotheses. No source coordinate is
++translated to assert membership in a different ring.
++
++## 1. Compress the complete array into its lifted Euler field
++
++The reviewed finite-support Wronskian argument, applied to this same pair,
++gives exact identities
++
++    h*A*B_z-k*B*A_z = z^(D-1)*(C(s)+E(s)*z),
++    C=nu*rho, nu=D*gamma != 0,
++    E=gamma*rho*((D+1)*Z+(D/p)*A1/A0),
++    Z=eta*(2*(s-a)+(b-a))/(3*(b-a)^2*(s-a)^4).
++
++These follow by differentiating `B^h/A^k=1+z^D G/A^k`; finite degrees
++leave exactly the two displayed coefficients. Here `rho*Z` is polynomial
++of degree three. The first literal membership cap gives
++`A1/A0=p*s^(-2)+O(s^(-3))`. Since E is polynomial, therefore
++
++    E=nu*e, where e is a monic quartic in the unchanged s coordinate.
++
++Define the polynomial vector field from the actual pair:
++
++    X=(h*P*Q_t-k*Q*P_t)*partial_s
++      -(h*P*Q_s-k*Q*P_s)*partial_t.
++
++It satisfies `X(P)=h*kappa*P`, `X(Q)=k*kappa*Q` and
++`div(X)=(h+k)*kappa`. Its first component is `-C*t-E`. Consequently its
++second component has the exact form
++
++    X_t=C'/2*t^2+(E'+(h+k)*kappa)*t-F(s), F in C[s].          (1)
++
++The integration coefficient F is the genuine endpoint Wronskian
++`h*P(s,0)*Q_s(s,0)-k*Q(s,0)*P_s(s,0)`. It is never set to zero or
++independently selected as a source output. This field compression was
++already reviewed for `[3,1]`; the new ingredient below is its equilibrium
++spectrum, not the compression alone.
++
++## 2. Common roots are excluded by the existing source-line consumer
++
++If `C(alpha)=E(alpha)=0`, then on the actual affine source line `s=alpha`,
++`h*P*Q_t-k*Q*P_t=0`. If both restrictions are nonzero, unique factorization
++gives `P=A*R(t)^h`, `Q=B*R(t)^k`. A root of nonconstant R, or constant R,
++makes both t derivatives zero, contradicting the exact Jacobian. Both
++restrictions cannot vanish either. Thus exactly one is zero, and the other
++is affine of nonzero slope by the constant Jacobian on that line.
++
++The reviewed Gwozdziewicz source-line consumer then makes `(P,Q)` an
++automorphism. This contradicts `C[P,Q] subset I subset C[u,c]`, because
++`s=1/u` is not in `C[u,c]`. All its hypotheses concern this actual source
++line and the unchanged polynomial pair. Hence
++
++    gcd(C,E)=1; in particular e(a)*e(b)!=0.                 (2)
++
++## 3. A global equilibrium polynomial has degree at most three
++
++Put `theta=(h+k)*kappa/nu`, `j=hk*kappa^2/nu^2`, and `v=F/nu`.
++Eliminating t from `X_s=X_t=0`, away from C=0, gives
++
++    N=rho'/2*e^2-rho*e*e'-theta*rho*e-rho^2*v,
++    f=N/(s-a)^4.                                         (3)
++
++At a, N has exact order four by (2); at b, N is nonzero. Thus f is a
++nonzero polynomial, and `f(a)*f(b)!=0`. Its roots correspond bijectively
++to all finite equilibria, with `t=-e/rho`.
++
++At any equilibrium, differentiating the two eigenfunction identities and
++using the invertible Jacobian matrix of `(P,Q)` makes `DX` conjugate to
++`diag(h*kappa,k*kappa)`. Direct differentiation of (1) also gives
++
++    det(DX)=nu^2*f'(s)/((s-a)*(s-b)) at every root of f.
++
++Therefore every root of f is simple, and
++
++    f divides f'-j*(s-a)*(s-b).                           (4)
++
++Since `j!=0`, polynomial division proves `deg(f)<=3`: for a larger degree,
++the dividend has smaller degree than f and cannot vanish identically.
++For degree three, necessarily `f'=j*(s-a)*(s-b)`.
++This is an all-array, degree-independent obstruction, not an additional
++finite prefix. More generally, for `C=nu*rho` with r distinct roots and
++`gcd(C,E)=1`, division of N by `rho/rad(rho)` gives degree at most `r+1`.
++
++## 4. Exact elimination of every remaining degree
++
++Only the auxiliary polynomial identity is now normalized: write
++`s=a+ell*x`, `ell=(b-a)/3`, and rescale `e=ell^4*e_bar`,
++`v=ell*v_bar`, `theta=ell^3*theta_bar`, `j=ell^6*j_bar`.
++This is an invertible substitution in (3)-(4), not a claim that the
++transformed source pair belongs to the original marked chart. Drop bars.
++Now `rho=x^5(x-3)` and write
++
++    e=x^4+A*x^3+B*x^2+C1*x+C0,
++    R=j/theta^2=hk/(h+k)^2, so 0<R<1/4.
++
++The bound `deg(f)<=3` first forces v to be affine. Coefficients of degrees
++9 and 8 give `v=-x-A-3/2`; the degree-seven coefficient is identically zero.
++The degree-six and degree-five coefficients then give, exactly,
++
++    C1=-3*A^2/2-A*B-9*A-3*B-27/2+theta,
++    C0=3*A^3/2+A^2*B+9*A^2+3*A*B+27*A/2
++        -(A+3)*theta/2-B^2/2.                            (5)
++
++Substitute (5) in (3) and write `f=sum(i=0..4) f_i*x^i`.
++All remaining conditions are polynomial equations in `A,B,theta,R`:
++
++| Degree | Equations, in addition to f4=0 | Nonzero saturation |
++|---|---|---|
++| 3 | f3=j/3, f2=-3j/2, f1=0 | theta |
++| 2 | f3=0, 2f2^2+3j f2+j f1=0, f1 f2+j f0=0 | theta*f2 |
++| 1 | f3=f2=0, f1^3=j f0(f0+3f1) | theta*f1 |
++| 0 | f3=f2=f1=0 | theta*f0 |
++
++Here `j=R*theta^2`. Saturation is encoded by adjoining `zeta*q-1` for
++the indicated q, so no zero forcing or lower-degree exception is discarded.
++Dropping the additional conditions `e(0)*e(3)!=0` only enlarges these
++necessary loci and is safe for exclusion.
++
++Exact characteristic-zero ideal elimination gives the following necessary
++equations on R. The executable constructs the ideals from (3), not from
++copied row formulas, and verifies membership of the displayed eliminants.
++
++* Degree 0: `1=0`.
++* Degree 1: `(144R+343)*(57600000000R^4+232184320000R^3+
++  218247837456R^2+5083659144R+387420489)=0`.
++* Degree 3: `(13689R^3+1201605R^2-1313525R+360375)*
++  (22815R^3+1007386R^2+356724R+40824)=0`.
++* Degree 2: the degree-ten eliminant recorded explicitly in `verify.py`
++  has strictly positive integer coefficients at every degree 0 through 10.
++
++The degree-one and degree-two eliminants are positive for R>0. The second
++cubic factor is positive. On `0<R<=1/4`, the first cubic factor is at least
++`360375-1313525/4=127975/4>0`. Thus every possible degree is excluded.
++This proves the candidate stated in the first section, subject to independent
++audit of the source reduction and exact computation.
++Only R is required to be positive, because it equals `hk/(h+k)^2`.
++All auxiliary coefficients, roots, and theta are still complex.
++
++## Existing evidence, repair, controls, and next action
++
++The fixed R4/R5 prefix mechanisms are dominated by this proposed full-profile
++obstruction once reviewed. The newest unreviewed R6 packet also has a specific
++error: its formal oracle uses `B1=8*rho^5*S` instead of `8*rho^3*S` when
++`J=rho*S`. Direct convolution repairs its forced A6 to
++
++    -L^3/(54*rho^3)+4*L^2*S^2/(3*rho^2)-24*L*S^4/rho+128*S^6
++    +B4*(L/(2*rho)-6*S^2)+6*rho*S*B5+(3/2)*rho^2*B6.
++
++Its `rho|L` polynomiality criterion survives; when `L=rho*T`, the degree cap
++is automatic for the stated budgets. Its displayed extra high-degree
++condition is unsupported. No old file has been changed.
++
++The verifier checks the vector-field determinant against the independent
++linear Keller control `P=s+t,Q=s-t`, and rejects a mutation retaining the
++divergence but changing the determinant. It also checks the repaired R6
++by direct convolution. Zero-J controls fail the nonzero spectrum hypothesis;
++finite-prefix controls fail the full Wronskian identity used in section 1.
++For the old `S=s^4+1` family, the degree-six and degree-five coefficients
++already have coprime forcing polynomials, excluding every nonzero eta and
++every later choice of L and endpoint coefficients.
++
++**First gap:** independent audit of this AUTHOR-LEVEL computation-backed
++exclusion. No unproved mathematical bridge is intentionally retained within
++the stated `[5,1]` scope. Actual chart admission, other profiles and charts,
++literal reciprocal integrality, and W16 itself remain open.
++
++**Surviving conditional suffix:** all reviewed source admission and integrality
++consumers remain unchanged; this candidate would remove only the `[5,1]`
++delta-one selected-chart branch. Existing correct prefix formulas remain
++necessary subsystem identities, without extending to a full array.
++
++**Strongest next discriminator:** independently rebuild (3)-(5), verify the
++four saturated ideal eliminants and their positivity, and audit the exact
++source-line application establishing (2). After review, transfer the
++radical-division equilibrium bound to the degree-six `[3,3]`, `[4,1,1]`,
++and square profiles, deriving each one's own polynomial identity. A shared
++formula alone does not exclude them.
++
++Run `python3 verify.py` from this directory. `freeze.json` pins the exact
++inputs and result files and the base-plus-patch digest. All scratch algebra
++and large temporary lift computations stay outside the repository.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/verify.py b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/verify.py
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/verify.py
+@@ -0,0 +1,191 @@
++#!/usr/bin/env python3
++"""Exact necessary-locus elimination; no finite-degree inference.
++
++Default: regenerate four saturated ideals and verify eliminant membership
++with Singular over Q. Each external computation has a 115 second limit.
++Optional --certificate-dir: independently multiply previously generated
++Singular lift certificates using Python integer polynomial arithmetic.
++Large temporary scripts/certificates belong in /tmp, never in this directory.
++"""
++import argparse
++from fractions import Fraction
++from math import lcm
++from pathlib import Path
++import re
++import subprocess
++import tempfile
++
++import sympy as sp
++
++x, a, b, c, d, theta, rr, zz = sp.symbols("x a b c d theta rr zz")
++VARS = (a, b, theta, zz, rr)
++NAMES = tuple(map(str, VARS))
++
++
++def polynomial(expr):
++    return sp.Poly(sp.together(expr).as_numer_denom()[0], *VARS)
++
++
++def specification():
++    rho = x**5*(x-3)
++    e = x**4+a*x**3+b*x**2+c*x+d
++    v = -x-a-sp.Rational(3, 2)
++    f = sp.Poly(sp.cancel((sp.diff(rho,x)*e**2/2-rho*e*sp.diff(e,x)
++                          -theta*rho*e-rho**2*v)/x**4), x)
++    assert all(f.nth(i) == 0 for i in (9, 8, 7))
++    csol = sp.solve(f.nth(6), c)[0]
++    dsol = sp.solve(f.nth(5).subs(c, csol), d)[0]
++    assert sp.expand(csol-(-3*a*a/2-a*b-9*a-3*b-sp.Rational(27,2)+theta)) == 0
++    assert sp.expand(dsol-(3*a**3/2+a*a*b+9*a*a+3*a*b+27*a/2
++                            -(a+3)*theta/2-b*b/2)) == 0
++    f = sp.Poly(sp.expand(f.as_expr().subs({c:csol,d:dsol})), x)
++    assert f.degree() <= 4
++    f0,f1,f2,f3,f4 = [f.nth(i) for i in range(5)]
++    j = rr*theta**2
++    branches = {
++        "cubic": ([f4,f3-j/3,f2+3*j/2,f1], theta),
++        "quadratic": ([f4,f3,2*f2**2+3*j*f2+j*f1,f1*f2+j*f0],theta*f2),
++        "linear": ([f4,f3,f2,f1**3-j*f0*(f0+3*f1)],theta*f1),
++        "constant": ([f4,f3,f2,f1],theta*f0),
++    }
++    ideals = {}
++    for name,(eq,sat) in branches.items():
++        # Numerator saturation changes q only by a nonzero rational scalar.
++        ideals[name] = [polynomial(t) for t in eq]+[polynomial(zz*polynomial(sat).as_expr()-1)]
++    quadratic_coeffs = [
++        692016951138524282880, 9115650629997463351296,
++        48039400423788355814400, 129015530378919993800448,
++        185872914845054591583168, 139076570064254995261584,
++        49611596213358857022764, 7778525678830125727421,
++        405410316534687029514, 24449928122029500, 25540540769129400,
++    ]
++    elim = {
++        "cubic": (13689*rr**3+1201605*rr**2-1313525*rr+360375)
++                 *(22815*rr**3+1007386*rr**2+356724*rr+40824),
++        "quadratic": sum(q*rr**(10-i) for i,q in enumerate(quadratic_coeffs)),
++        "linear": (144*rr+343)*(57600000000*rr**4+232184320000*rr**3
++                         +218247837456*rr**2+5083659144*rr+387420489),
++        "constant": sp.Integer(1),
++    }
++    assert all(q > 0 for q in quadratic_coeffs)
++    assert all(q > 0 for q in sp.Poly(elim["linear"],rr).all_coeffs())
++    assert sp.Integer(360375)-sp.Rational(1313525,4) == sp.Rational(127975,4) > 0
++    return ideals, elim
++
++
++def singular_membership(name, generators, target, directory):
++    fmt = lambda p: str(sp.expand(p)).replace("**", "^")
++    source = "ring r=0,(a,b,theta,zz,rr),dp;\nideal I="
++    source += ",".join(fmt(p.as_expr()) for p in generators)+";\n"
++    source += "option(redSB);\nideal G=std(I);\npoly target="+fmt(target)+";\n"
++    source += 'print("REMAINDER");\nprint(reduce(target,G));\nquit;\n'
++    script = directory/(name+".sing")
++    script.write_text(source)
++    cp = subprocess.run(["Singular","-q",str(script)],capture_output=True,
++                        text=True,timeout=115,check=True)
++    (directory/(name+".log")).write_text(cp.stdout+cp.stderr)
++    assert cp.stdout.strip() == "REMAINDER\n0", (name,cp.stdout[:1000],cp.stderr[:1000])
++    print("PASS:",name,"eliminant belongs to exact saturated ideal",flush=True)
++
++
++def parse_sparse(text):
++    """Parse Singular's flat polynomial serialization independently of SymPy."""
++    result = {}
++    for term in re.findall(r"[+-]?[^+-]+",text.replace("\n","").replace(" ","")):
++        sign = -1 if term.startswith("-") else 1
++        factors = term.lstrip("+-").split("*")
++        coeff = Fraction(sign)
++        monomial = [0]*len(NAMES)
++        for fac in factors:
++            base, _, exp = fac.partition("^")
++            if base in NAMES:
++                monomial[NAMES.index(base)] += int(exp) if exp else 1
++            else:
++                coeff *= Fraction(fac)
++        key = tuple(monomial)
++        result[key] = result.get(key,Fraction(0))+coeff
++    return {m:c for m,c in result.items() if c}
++
++
++def check_certificate(name,generators,target,directory):
++    entries = (directory/(name+"-ratio-certificate.txt")).read_text().strip().split(",")
++    assert len(entries) == len(generators)
++    columns = [parse_sparse(t) for t in entries]
++    common = lcm(*(c.denominator for p in columns for c in p.values()))
++    result = {}
++    for column,g in zip(columns,generators):
++        for mon,coef in column.items():
++            coef_int = coef.numerator*(common//coef.denominator)
++            for gm,gc in g.terms():
++                key = tuple(u+v for u,v in zip(mon,gm))
++                result[key] = result.get(key,0)+coef_int*int(gc)
++    for mon,coef in sp.Poly(target,*VARS).terms():
++        result[mon] = result.get(mon,0)-common*int(coef)
++    assert not any(result.values()), name
++    print("PASS:",name,"explicit lift identity checked with integer arithmetic",flush=True)
++
++
++def behavioral_controls():
++    # The positive oracle is an actual independent Keller pair.
++    s,t=sp.symbols("s t")
++    P,Q=s+t,s-t
++    kap=sp.det(sp.Matrix([[sp.diff(P,s),sp.diff(P,t)],[sp.diff(Q,s),sp.diff(Q,t)]]))
++    U=3*P*sp.diff(Q,t)-2*Q*sp.diff(P,t)
++    V=-(3*P*sp.diff(Q,s)-2*Q*sp.diff(P,s))
++    DX=sp.Matrix([U,V]).jacobian([s,t])
++    assert kap == -2 and DX.det() == 6*kap**2 == 24
++    assert sp.expand(U*sp.diff(P,s)+V*sp.diff(P,t)-3*kap*P) == 0
++    assert sp.expand(U*sp.diff(Q,s)+V*sp.diff(Q,t)-2*kap*Q) == 0
++    C,E,F=sp.Integer(1),5*s,s
++    N=sp.diff(C,s)*E**2/2-C*E*sp.diff(E,s)-5*kap*C*E-C*C*F
++    assert N == 24*s and sp.diff(N,s)/C == DX.det()
++    mutated=sp.Matrix([U,-2*s-5*t]).jacobian([s,t])
++    assert mutated.trace() == DX.trace() and mutated.det() == 23 != 24
++    # Direct coefficient extraction checks the R6 repair on formal parameters.
++    r,S,L,b4,b5,b6=sp.symbols("r S L b4 b5 b6")
++    B=[r**4,8*r**3*S,8*r*r*S*S+sp.Rational(2,3)*r*L,
++       -sp.Rational(4,3)*S*(12*r*S*S-L),b4,b5,b6]
++    A=[r**6,12*r**5*S,36*r**4*S*S+r**3*L]
++    A += [sp.Rational(3,2)*r*r*B[3]+16*r**3*S**3+4*r*r*S*L]
++    A += [sp.Rational(3,2)*r*r*b4+6*r*S*B[3]
++          +4*S*S*(6*r*r*S*S-r*L)+L*L/6]
++    A += [sp.Rational(3,2)*r*r*b5+6*r*S*b4]
++    B3row=sum(B[i]*B[j]*B[6-i-j] for i in range(7) for j in range(7-i))
++    A2row=sum(A[i]*A[6-i] for i in range(1,6))
++    solved=sp.cancel((B3row-A2row)/(2*A[0]))
++    repaired=(-L**3/(54*r**3)+4*L*L*S*S/(3*r*r)-24*L*S**4/r+128*S**6
++              +b4*(L/(2*r)-6*S*S)+6*r*S*b5+sp.Rational(3,2)*r*r*b6)
++    assert sp.cancel(solved-repaired) == 0
++    # Same historical quartic, all eta: two necessary coefficients are coprime.
++    eta=sp.symbols("eta")
++    e=(x+2)**4+1+sp.Rational(19,486)*eta*x*(x-3)*(2*x+3)
++    rho=x**5*(x-3)
++    v=-x-sp.expand(e).coeff(x,3)-sp.Rational(3,2)
++    f=sp.Poly(sp.cancel((sp.diff(rho,x)*e**2/2-rho*e*sp.diff(e,x)
++                    +sp.Rational(5,9)*eta*rho*e-rho*rho*v)/x**4),x)
++    assert sp.expand(f.nth(6)-(182*eta+25785)/54) == 0
++    assert sp.expand(f.nth(5)-(19*eta**2-30420*eta+9815256)/8748) == 0
++    assert sp.degree(sp.gcd(f.nth(6),f.nth(5)),eta) == 0
++    print("PASS: positive Keller control, determinant mutation, corrected R6, prefix falsifier",flush=True)
++
++
++if __name__ == "__main__":
++    parser=argparse.ArgumentParser()
++    parser.add_argument("--certificate-dir",type=Path)
++    parser.add_argument("--branch",choices=("cubic","quadratic","linear","constant"))
++    args=parser.parse_args()
++    behavioral_controls()
++    ideals,eliminants=specification()
++    names=[args.branch] if args.branch else list(ideals)
++    if args.certificate_dir:
++        for name in names:
++            check_certificate(name,ideals[name],eliminants[name],args.certificate_dir)
++    else:
++        directory=Path(tempfile.mkdtemp(prefix="jc2-quintic-spectrum-"))
++        print("Scratch:",directory,flush=True)
++        for name in names:
++            singular_membership(name,ideals[name],eliminants[name],directory)
++    if args.branch:
++        print("PASS: selected exact oracle; full conclusion requires all four branches")
++    else:
++        print("PASS: eliminants exclude 0 < hk/(h+k)^2 <= 1/4; AUTHOR-LEVEL source reduction")

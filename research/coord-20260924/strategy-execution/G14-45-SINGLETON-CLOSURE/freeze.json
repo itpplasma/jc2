@@ -1,0 +1,51 @@
+{
+  "package": "G14 singleton closure: exact distinct-fold component-level control",
+  "status": "AUTHOR EVIDENCE; non-Keller curve control only",
+  "requested_base_commit": "a3adc1d6e4ff0e5a2d5bbbeded169a9adf2bbe37",
+  "checkout_head_at_freeze": "67437d63ddfd2cb5b5b9182b9365fee6d95db0a8",
+  "commits_after_requested_base_affecting_project_context": [
+    "67437d63 Define Luna queue lifecycle and frontier replenishment protocol"
+  ],
+  "candidate_patch": "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/candidate.patch",
+  "candidate_patch_sha256": "0e0a709aa983346855394b8b681d75cba57f3d2c1fe3d830aa0269334c348a04",
+  "candidate_patch_files": [
+    "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/result.md",
+    "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.py",
+    "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.log"
+  ],
+  "source_and_artifact_sha256": {
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "research/coord-20260924/strategy-execution/G14-45-source-admission/result.md": "ccfb64c2a0049bd14de012fa2c2258e3286c843850e608f6141872dc0bd5dfe5",
+    "research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md": "3c694b35bb54caf0a2b764264caac273d2d106584c354b69ffe910f866fecd86",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md": "e9baa03879edc3a745c6584d11d40de7ecd32b98531404917eb7934b11d7f58c",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md": "fe535170a5419c51b6eddb3d27237c74d68e7c16be491aace4d093a8d0961d16",
+    "research/coord-20260924/mixed-common-r/proof.md": "37012be8aac1e9a784cc537e80b6a4306224def139c3f4884866d355876e1b56",
+    "research/coord-20260924/mixed-common-r/review-luna-low.md": "7f3f41ea43d2576176457d0961179e484af7a72ff1b6b0058dd3d01f905d99fc",
+    "research/coord-20260924/strategy-execution/T05/result.md": "727da6835ed4a1a58d45563e42cf4c0be92c05b70c0fac07a8b6a9a67a8dc715",
+    "research/coord-20260924/strategy-execution/T05/review-luna-low/review.md": "c0b417bc8c4156686b9741888ae2e380045a433765dcf152c39d763aa6154975",
+    "research/coord-20260924/strategy-round2/chau-frame-gate.md": "5693b4758d6458d171de6fd32419ed643415fd2606a568154a05debcc43fb1d7",
+    "research/coord-20260924/strategy-round2/review-luna-max/review.md": "217dfb4a3002c73534bc97e324384ca97c9ad69a425bb4eaf74acf27386a225f",
+    "literature/chau-2004.pdf": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+    "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/result.md": "347c71ca6ea6cd2d67015950fb89284abddc89de167c5e1a6a2711a956187cab",
+    "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.py": "a63c3ee15e5368edfda75bd8888c6efc58113739a31e147ec374043d255ebd3c",
+    "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.log": "14fa4cc7e675beb2ded2ec83d613a8c6df15dd2f49b950421ff2b6e32689caf3",
+    "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/candidate.patch": "0e0a709aa983346855394b8b681d75cba57f3d2c1fe3d830aa0269334c348a04"
+  },
+  "input_revision_state": {
+    "docs/agent/mathematical-contract.md": "tracked at requested base",
+    "research/coord-20260924/strategy-execution/G14-45-source-admission/result.md": "tracked at requested base",
+    "research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md": "tracked at requested base",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md": "tracked at requested base",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md": "tracked at requested base",
+    "research/coord-20260924/mixed-common-r/proof.md": "untracked at requested base; exact worktree bytes frozen by hash",
+    "research/coord-20260924/mixed-common-r/review-luna-low.md": "untracked at requested base; exact worktree bytes frozen by hash",
+    "research/coord-20260924/strategy-execution/T05/result.md": "untracked at requested base; exact worktree bytes frozen by hash",
+    "research/coord-20260924/strategy-execution/T05/review-luna-low/review.md": "untracked at requested base; exact worktree bytes frozen by hash",
+    "research/coord-20260924/strategy-round2/chau-frame-gate.md": "tracked at requested base",
+    "research/coord-20260924/strategy-round2/review-luna-max/review.md": "tracked at requested base",
+    "literature/chau-2004.pdf": "untracked at requested base; exact worktree bytes frozen by hash"
+  },
+  "computation": "timeout 120 python3 research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.py",
+  "computation_log_sha256": "14fa4cc7e675beb2ded2ec83d613a8c6df15dd2f49b950421ff2b6e32689caf3",
+  "tracked_diff_from_checkout_head_clean": true
+}

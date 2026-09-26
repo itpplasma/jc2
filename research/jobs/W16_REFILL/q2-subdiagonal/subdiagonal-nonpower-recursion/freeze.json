@@ -1,0 +1,38 @@
+{
+  "base_commit": "f6d2a1a5e06aa30465aa9f8e92e60f89f881f294",
+  "scope": "Conditional q=2,e=1,beta=w^2, 0<R<d subdiagonal continuation: exact next same-source Jacobian row, root-stratified affine correction set, and intersection with full q=2 weight constraints. No chart admission, nonzero-U existence/obstruction, W16, or JC2 conclusion.",
+  "result": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/result.md",
+  "result_sha256": "2c9ca794276936d86610f1cef7ffd667ad1ddccc0a6d3ab02956b00185b6cc6b",
+  "inputs": {
+    "AGENTS.md": {
+      "description": "Current project instructions and worker constraints",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440"
+    },
+    "docs/lane-queue.yaml": {
+      "description": "Dispatched capsule and package scope",
+      "sha256": "ff06d08409c59bc03341a41170be7bccca16754027f00fa95bbcea04ba39e78f"
+    },
+    "docs/proof-graph.yaml": {
+      "description": "Current consumer and evidence boundaries returned by proof_context job",
+      "sha256": "36c8b8df21436eb2eeee6538f2458c8df252fd32c7fd67dbdb139f74893f66fa"
+    },
+    "research/jobs/W16/q2-weight-residual-control-20260925/result.md": {
+      "description": "Exact first-subleading relation Z=0 for 0<R<d and A/B degree and membership constraints",
+      "sha256": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56"
+    },
+    "research/jobs/W16/q2-exact-all-rows-20260925/result.md": {
+      "description": "Exact q=2 all-row membership criterion used for the correction intersection",
+      "sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2"
+    },
+    "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low/review.md": {
+      "description": "Independent audit identifying the parity ceiling correction; audit was on the preceding frozen result digest",
+      "sha256": "47e56fbe48c5ff08c583a10eab360f2b91ba2b711418ed89ed7667714ebb5258"
+    },
+    "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low/provenance.json": {
+      "description": "Provenance for the independent audit input",
+      "sha256": "68d89dd113c7c32876022aec8d42ae3e28db837525b6547d50b14cd1f3706c3c"
+    }
+  },
+  "method": "Exact coefficient expansion and symbolic normalization; no CAS.",
+  "status": "AUTHOR-DERIVATION / CONDITIONAL; parity ceiling corrected after independent review; corrected revision awaits review."
+}

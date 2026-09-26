@@ -1,0 +1,60 @@
+{
+  "base_commit": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "sources": [
+    {
+      "path": "research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/03-marked-collar-repair.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "90bee388ce6c7a95a3ffcd58817a8684f3647855c33e4059068765d9bc1b48aa"
+    },
+    {
+      "path": "research/coord-20260922/w9r2-jsj-source-torus-compression/proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "555cbc35d986b99af6012cdfcf3ae7808507c4be2f5384e169b561ecf2383c92"
+    },
+    {
+      "path": "research/coord-20260922/w9r3-jsj-missing-slope-chart/proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "291428e624a1052c756b49be728e400ac340fb1ec4206397229aa87036129522"
+    },
+    {
+      "path": "research/connector-20260923/recursive-end-descent/proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "595965e92ccd2cd6c8e87a8e87903a5a53e08201fd592dff36f901150015a446"
+    },
+    {
+      "path": "research/connector-20260923/recursive-end-descent/source_lift.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "9b8a9938e144d174bdcd61707d0d6408245819760ca0d3d118badb44d5ef66ae"
+    },
+    {
+      "path": "research/coord-20260922/w9r1-r6a-recursive-descent-review/proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "1d419534e8f89bcf48f8a5bb0496363a501291995146322fefbb92bbaeaa8ece"
+    },
+    {
+      "path": "research/coord-20260922/bb1-r6-depth-descent-bypass/proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "63db27fda612175e1cfea15a3e2310e465dd8b00f2fe456bdf76dae9e483bbcd"
+    },
+    {
+      "path": "research/coord-20260922/w9r2-r7-sole-active-stein-trace/proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "164c1a898584c9b3c1017a6b04f30fa6130ba7e05f9d528f4b396d8c12befe8b"
+    },
+    {
+      "path": "research/coord-20260922/w8r3-r6a-cable-end-residue-one/proof.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "d8f7379bb3be7f3346e2a7e460db77d2b877a8f4f52765c383c630bf8d13142f"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
+      "revision": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+      "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md",
+      "revision": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+      "sha256": "29c53adfeafee6ed253e8f3d10f163dc61ebc8eed0847f0cf351b8faae03633c"
+    }
+  ]
+}

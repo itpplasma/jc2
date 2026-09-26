@@ -1,0 +1,79 @@
+{
+  "package": "ROW8C_CONNECTOR actual tube class producer no-go",
+  "status": "AUTHOR-PROOF; fresh Luna review pending",
+  "base_commit": "1438fad0608a57f81dfb561c9d7a735971924fc7",
+  "claim_scope": "Conditional on an actual Keller source in the literal split first-free G18 carrier and the reviewed source-certified producer hypotheses. Proves endpoint plus full-sheet source lift do not determine the full-complement relative path class. Does not assert tube admissibility or an actual Keller example.",
+  "outputs": {
+    "result": {
+      "path": "research/coord-20260924/queue/row8c/actual-tube-class-producer/result.md",
+      "sha256": "aecfa45ae1987ff4151ad8b67b19e88a65c1bbf6ce8e317300b370cf6f77112c"
+    },
+    "candidate_patch": {
+      "path": "research/coord-20260924/queue/row8c/actual-tube-class-producer/candidate.patch",
+      "sha256": "ec3d921da05f1204c6b719bb27e08618c9e5aff952e6f9e84a8e87b592a4ea0f",
+      "recipe": "git diff --no-index -- /dev/null research/coord-20260924/queue/row8c/actual-tube-class-producer/result.md"
+    }
+  },
+  "input_hashes": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md",
+      "sha256": "884c550906c41d8bf4e43714bb81ef985469257588cf395498756dbe548e500f"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/review-luna/review.md",
+      "sha256": "c075928f68240e2dd0b4f5a2437881b3fcea4f4db48885c0724e3c3075889fca"
+    },
+    {
+      "path": "research/coord-20260924/queue/connector/source-certified-producer/result.md",
+      "sha256": "860e952d9b868a2ac6fdbcffe6ea1c8ee7d944e1b5ef4092546269219070aa1f"
+    },
+    {
+      "path": "research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review.md",
+      "sha256": "8c28c36086b81e9e8f7f1d8be09687f78c2b67c4d0e3f67e0a070c10089c07a2"
+    },
+    {
+      "path": "research/coord-20260924/queue/connector/tube-class/result.md",
+      "sha256": "83ed0cd312053bf7058969eb31b1af69a64496035ddbd2b320fd2a5ad78a2c14"
+    },
+    {
+      "path": "research/coord-20260924/queue/connector/tube-class/review-luna-low/review.md",
+      "sha256": "3f4240da010b868b353e4a2da266dbea741f80efdfdd37b5424132c92dbc42a6"
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/result.md",
+      "sha256": "9ae9d651f3dc14095f90848ef4592e7574d7cab3720a830b76b69a1edceab9c4"
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review.md",
+      "sha256": "676c2b0f7249c4dcac6f8d981440716d403e3c5f6b29af8edc2827754b23c7e5"
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/result.md",
+      "sha256": "8ef64d8bee9b2b9ec186486f3842e65e6c9eaf05d9c3422b9c8b9649e409f23f"
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/review-luna-low/review.md",
+      "sha256": "72b36df62dd86493e7a80029b7a2aaf26cd572916c9ded57367a45bd5ec546f0"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/braid-audit.md",
+      "sha256": "2e45f7483726d33532dd56c8e1e44a29ab19efed4766bf43ceaf13e4ef6913f5",
+      "role": "Context only; this worker audit is not used as a reviewed proof input."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/result.md",
+      "sha256": "f022bbda26ca9dd490e411b996eb7bfbbd7802bc6407543bce90f806d9e2d2b4"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md",
+      "sha256": "95e4ad2f0282251b270b105941c5e261de04ca7463f352db7c306f4842896da7"
+    }
+  ],
+  "first_invalid_bridge": "Endpoint matching or the complete finite-source lift does not imply sigma_j=1 in pi_1(U,b); the explicit source-compatible gamma_j^(k*N_j) lies in ker(rho) and has nonzero component winding.",
+  "nonclaims": [
+    "No actual Keller map or independently prescribed geometric tube is exhibited.",
+    "The modified connector paths are not asserted to be admissible in an unspecified restricted tube isotopy class.",
+    "No orbit join, all-A_* support/index charge, row-8c exclusion, Q54 identification, or JC2 conclusion follows."
+  ],
+  "freeze_note": "Hashes pin current worktree bytes for inputs regardless of tracked status. The candidate patch covers result.md; freeze.json is excluded from the patch digest to avoid circularity. No commit or push was made."
+}

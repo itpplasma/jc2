@@ -1,0 +1,10 @@
+from pathlib import Path
+out = Path('research/coord-20260924/strategy-execution/T04')
+G = load(str(out/'group.sobj'))
+bm = load(str(out/'braids.sobj'))
+iso = G.simplification_isomorphism()
+H = iso.codomain()
+print('original-to-simplified generator words:', [iso(g).Tietze() for g in G.gens()])
+orbits = PermutationGroup([b.permutation() for b in bm]).orbits()
+print('component strand orbits:', orbits)
+print('simplified relators:', [list(r.Tietze()) for r in H.relations()])

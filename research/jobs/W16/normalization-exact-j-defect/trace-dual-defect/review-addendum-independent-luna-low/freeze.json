@@ -1,0 +1,19 @@
+{
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "review": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/review.md",
+    "sha256": "d18aad952101367df731147dbd0a93245d5ee228ac2a4b908bcea35b7a6520f5"
+  },
+  "inputs": {
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md": "53e87f1cfa53865126741c093532df65f55cfdee8ec34f02a0b48e9a10affe6e",
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.patch": "d88b7b72ef9aed45fbb67e77c08139bcf88fdb9af6262316e947a90d80ddbe8f",
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md": "7b1b4d6d7bdd34eea9846674c64c5b3effa6d26fa30ae3453a19f7230a5822d6",
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/candidate.patch": "5a4293265d434d7a3431a10cd2f1f394d79f59c5ea9f244d9df959a9521da082",
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/freeze-trace-localization-20260925.json": "verified against supplied frozen base and input hashes",
+    "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80"
+  },
+  "missing_requested_input": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-independent-luna/review.md (not present in checkout)",
+  "verdict": "PASS",
+  "scope": "independent audit of the trace-localization addendum and its application to J_delta subset C, (J_delta)**=C, and C subset S",
+  "status": "review only; no candidate or authoritative state changes"
+}

@@ -1,0 +1,48 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality",
+  "continuation": "all-layer-lift-test-20260925",
+  "base_commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+  "candidate": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/result.md",
+  "candidate_sha256": "bf2755472e13235d3fc0faec014eee797a7c9657c38305ce6addd8fa9d71417e",
+  "independent_coefficient_check": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/review-independent-coefficient-check.md",
+  "independent_coefficient_check_sha256": "692c54c2424431f6a3059c492730b4225ce1656fc1d0296b469e7e575a8772d5",
+  "candidate_patch": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/candidate.patch",
+  "worktree_patch_sha256": "17d2479bf1ddf182849d1ad626c25a483873898ffc8d43a346500e2a019acf4e",
+  "inputs": [
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md",
+      "sha256": "ae42573acc610f467e7117c3a65eb21babbd74c779fd8b96ae7d18073c43bc42"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/corrected-result.md",
+      "sha256": "1075bfb0487b3a900f1a758ea3e923b76109b82d58540ad7d82fd069c61b778c"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md",
+      "sha256": "aaacf5c55ec2de9814b872154b98f1a6a2e355973882e093911b018597b15ca0"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-independent-luna/review.md",
+      "sha256": "f7b1cb765a29d40bd7a34591b6c72e2ac238cd6d8ee00dc392da94dca78cd374"
+    },
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "68df4c231c0ca542d78ba4baaae35fe718652835b8e8144f4404413df2595ab8"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "31fa4a9379e75efb36349582f5e355134d2d2a41695687f2feb8521efa201d23"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    }
+  ],
+  "classification": "scoped-no-go-with-proved-identity",
+  "scope_note": "Actual m=9 two-chart source family only. No m=7 transfer; d=0 complement is supporting scope only.",
+  "status_note": "Scoped input files were clean at freeze. No authoritative state was modified. Corrected finite-jet source is author-proof and used at its stated scope."
+}

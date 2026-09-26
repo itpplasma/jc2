@@ -1,0 +1,36 @@
+{
+  "base_commit": "6a6b9e60597db4ed483fd3bdad896c348d8eb0f6",
+  "candidate": "research/coord-20260924/strategy-execution/G10c-leweber-residual/result-v3.md",
+  "candidate_sha256": "46145301b85c65719afdcb7230a0f3205eb963f5c28534fb0d52d4385f33be10",
+  "inputs": {
+    "G10b_result": {
+      "path": "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md",
+      "sha256": "22be379e76a0c4d072625cd0c62411e20a535507aceb36812cb585a09db97e07"
+    },
+    "G10b_review": {
+      "path": "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md",
+      "sha256": "a437201328efd12a67962f198e42b39e9ca39d88cc1adf671d248e1640102274"
+    },
+    "G10c_v2_result": {
+      "path": "research/coord-20260924/strategy-execution/G10c-leweber-residual/result-v2.md",
+      "sha256": "29b95a0aacc5a3787777d32cfba6a9df44cf455f5cef7c1097c673debfa57a8c"
+    },
+    "G10c_v2_review": {
+      "path": "research/coord-20260924/strategy-execution/G10c-leweber-residual/review-luna-v2/review.md",
+      "sha256": "8c88f072c82db469918534a43443722db557a09b2f97fc2d98ac2fcde2b2ab74"
+    },
+    "G10d_result": {
+      "path": "research/coord-20260924/strategy-execution/G10d-actual-source-boundary/result.md",
+      "sha256": "18c8bf71e9616f13759042904d1c5af3a2f3a4654f2499aeef8cb3a2d19e3600"
+    },
+    "G10d_review": {
+      "path": "research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md",
+      "sha256": "f435a7c91dce137213415a20d26184ec45e2c6ccb74294c37ad066482ef721a1"
+    },
+    "Le_Weber_primary": {
+      "path": "literature/le-weber-1994.pdf",
+      "sha256": "a12ff5c987b2a9a6993959a610ef64b9f7cb30345773d815e8bd9854f9b93d82"
+    }
+  },
+  "scope": "Replace only the unsupported degree-one inference; preserve the scalar ledger only as the explicitly chosen d_E=d_E_prime=1 formal assignment."
+}

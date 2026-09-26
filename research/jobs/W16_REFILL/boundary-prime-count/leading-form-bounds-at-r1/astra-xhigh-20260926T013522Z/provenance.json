@@ -1,0 +1,144 @@
+{
+  "status": "AUTHOR-LEVEL; independent review pending",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "input_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "matches_base": true
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "matches_base": true
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "matches_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_base": true
+    },
+    {
+      "path": "research/lane-depth/W16/chart-coverage/q-greater-one/result.md",
+      "sha256": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md",
+      "sha256": "28cc4a72e61e31ed9b906e4006f3420497f9773d9f3e2015db88239d19fb9913",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md",
+      "sha256": "1ab32ac4b1e6f34a9ae2447afe12514f4963dae8847c4e7bb58b321867e38192",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md",
+      "sha256": "0d3fcf1da2d8466f23eed0aabcf990acea3063451be2d26d5b0190418a2cc3d4",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md",
+      "sha256": "15d45e4f31eb15199ab4baa5611fbfa4bbd325a320d1e05ee31b31aa5d68d361",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md",
+      "sha256": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md",
+      "sha256": "f4ab8ed997b7f5b706b93d62a14d171e133cff8aa9a21f3d1b4926b77e53c634",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md",
+      "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "9e69e8fd7951c1f501f497ef539cc6caa9715f0f8eb07bcd7a7f14682be0e6b1",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/result.md",
+      "sha256": "0fcd420ea86edf114c7c28bf7d2c528b4017bef2494f738bd7b4ada9d8036eac",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/review-independent-codex-20260925/review.md",
+      "sha256": "9206bdbc43a40ffbd3c73dfb743d431347a91a2b45b14b8796118089d5ae190c",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/result.md",
+      "sha256": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md",
+      "sha256": "fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-general-beta-jacobian-20260925/result.md",
+      "sha256": "d27f3a85eb606df234b47e026b444805c9e58662ffd4e9eefedba9a87252a599",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-general-beta-jacobian-20260925/review-independent-luna-low/review.md",
+      "sha256": "8cf9fc6c7fd129c5b8d43068959ac27668994019a910d557274b4e148f330a91",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/q2-weight-residual-control-20260925/result.md",
+      "sha256": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56",
+      "matches_base": true
+    }
+  ],
+  "capsule_snapshot": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/worker-6-scratch/capsule.yaml",
+    "sha256": "eac030f74b20620cec6a0a476b9beb619cc1730f2a328edea956c83c9ac75229"
+  },
+  "output_files": {
+    "result.md": "fccea71a7898064cd9dd37d90b4e857296a8d47e6783653b6082abe60d27f584",
+    "oracle.py": "4435730dc322de9fa0fa58c1a7596b848f2bf3cacdba3f5b043ab9ce90c1adb8",
+    "oracle-output.json": "13b237452cd1ced31aa21c29dcd23804a40d6f33fad9730fd44ac94af3aa2f26"
+  },
+  "result_patch": {
+    "sha256": "36b0765e804cc7f321d76082b8cd0077b98e17d52edf1f6cccffe62d339b0a58",
+    "command": [
+      "git",
+      "diff",
+      "--no-index",
+      "--no-ext-diff",
+      "--",
+      "/dev/null",
+      "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/astra-xhigh-20260926T013522Z/result.md"
+    ],
+    "cwd": "/home/ert/proj/jc2",
+    "scratch_copy": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/worker-6-scratch/result.patch"
+  },
+  "verification": {
+    "command": "timeout 120s python3 oracle.py",
+    "coefficient_field": "QQ",
+    "box": {
+      "x_degree": 6,
+      "y_degree": 6
+    },
+    "profiles": 9,
+    "result": "PASS; finite evidence only",
+    "source_localization": "none",
+    "saturation": "none",
+    "sympy_version": "1.14.0"
+  },
+  "review_trigger": "Fresh independent Astra xhigh review requested through lead; worker may not spawn."
+}

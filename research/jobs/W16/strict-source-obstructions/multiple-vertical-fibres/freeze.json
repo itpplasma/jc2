@@ -1,0 +1,17 @@
+{
+  "base_commit": "d9de6753627dde177fcb79b293289e8f2ed78125",
+  "status": "first-pass-unreviewed",
+  "inputs": {
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md": "31fb4d7ff374a9552fb4bc3308d8612bed0fc19842e8a790664efe5b3d25efec",
+    "research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/result.md": "c9047ae20403bf754dac2b235a28157256b4be25943365094e59e2bea6534293",
+    "research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/review-independent-luna-low/review.md": "6492fa88d4c485da86cfce4a696bbd49f67c73a6ab77f44a3d79bd7f9ebbfebd",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672"
+  },
+  "artifacts": {
+    "research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/result.md": "634b25b6ab6b5fd82f28b44b59048c2b116d4a27f228c0da8b3ac44fa7affe4a",
+    "research/jobs/W16/strict-source-obstructions/multiple-vertical-fibres/candidate.patch": "44e179238835e65573529246cb02a34a467b11327e8a5edb695db39b48e21113"
+  },
+  "scope": "Only this job subtree written. Patch is an exact uncommitted addition against the named base."
+}

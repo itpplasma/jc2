@@ -1,0 +1,31 @@
+Independent oracle receipt — mu6 nodal descent
+Date: 2026-09-22
+
+Input:
+  base commit: 5fb673206e91347fda3b56266829a8f804c22e86
+  proof SHA256: 4bfa96bbf2282b3a677af3e25b25e7706098e7ca28cca6290aad8610a6b249d1
+  proof addition patch SHA256: a89ac37c254264be6f41c84d942353321cecb3c889cf672a5647d55e452787b2
+  extension SHA256: d5388fd8055f450b7b362b5f0d23cb09f6a54fa09e582eb78d6a2129020ebd65
+  extension addition patch SHA256: d5c136b38ec6b61782756ee3f1e4bd7673362b475b3ebe159497b1146704a26c
+
+Oracle:
+  file: review-luna/independent_oracle.py
+  SHA256: 384356515c15fb567b30769adf4e0f50983e50ad9e55a6f8996479e4df596ca7
+  interpreter: /Users/ert/code/infra/.venv/bin/python
+  SymPy: installed in that environment
+
+Commands:
+  PYTHONDONTWRITEBYTECODE=1 /Users/ert/code/infra/.venv/bin/python -m py_compile review-luna/independent_oracle.py
+  PYTHONDONTWRITEBYTECODE=1 /Users/ert/code/infra/.venv/bin/python review-luna/independent_oracle.py
+
+Output:
+  FAILS 0 []
+
+Independent checks:
+  * exact immersion, residual double-point resultants, squarefreeness, and
+    tangent determinants for one-node (2,3), two-node (2,5), and hostile
+    four-node (6,9) parametrizations;
+  * exact high-degree (6,12) target-shear control and descent to (2,3);
+  * conductor/Corollary-6.5 arithmetic for one-, two-, and four-node controls;
+  * two-node D=2 terminal-pair enumeration, including the dropped-strictness
+    (6,9) equality mutation and the strict gcd>1 failure.

@@ -1,0 +1,11 @@
+BR := [ [2,2,2,2,2,2], [-2,-1,-2,-1,2,2,2,2,1,2,1,2], [2,1,1,-2], [-2,-2,1,1,2,2] ];
+Fr := FreeGroup("g","f","e");; XX := GeneratorsOfGroup(Fr);;
+Act := function(v, s) local i, w; i := AbsInt(s); w := ShallowCopy(v);
+  if s > 0 then w[i] := v[i]*v[i+1]*v[i]^-1; w[i+1] := v[i];
+  else w[i] := v[i+1]; w[i+1] := v[i+1]^-1*v[i]*v[i+1]; fi; return w; end;
+wd := function(w) local v, s; v := ShallowCopy(XX); for s in w do v := Act(v, s); od; return v; end;
+Print("mutual pair (C,D) = ", wd([-2,-2]){[2,1]}, "\n");
+Print("Dnode (d, e-conj) = ", wd([-2,-1,-2,-1]){[3,2]}, "\n");
+Print("tangent (d', e') = ", wd([2]){[1,2]}, "\n");
+for b in BR do v := ShallowCopy(XX); for s in b do v := Act(v,s); od; Print("rel ", b, " : ", List([1..3], i->v[i]*XX[i]^-1), "\n"); od;
+QUIT;

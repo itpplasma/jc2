@@ -1,0 +1,32 @@
+{
+  "package": "G14 source-Jacobian adapter",
+  "base_commit": "6a6b9e60597db4ed483fd3bdad896c348d8eb0f6",
+  "candidate": {
+    "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/result.md",
+    "sha256": "f3c9e423b6a42b417c7b1f7b74b953b5bc6fec7b258bc4c8e80a88c34203fcbf",
+    "status": "AUTHOR-PROOF / NARROWED"
+  },
+  "supporting_author_packet": {
+    "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/attempt-divisor/result.md",
+    "sha256": "1e012c1ff649e78ed397bb5fe679894e611f2ae6150b2e691d4252b70c2f464b",
+    "status": "AUTHOR-PACKET; fresh review pending with controller"
+  },
+  "patch": {
+    "path": "research/coord-20260924/strategy-execution/G14-source-jacobian-adapter/candidate.patch",
+    "sha256": "42067d263f7180bb1a3a10c97f6dde975de8a71ad57b2392a13b502c2243ef3a"
+  },
+  "worktree_note": "The primary candidate patch contains only result.md in this directory. The independently authored divisorial-order note is separately hash-frozen as a supporting author packet; authority files and unrelated work are excluded. No commit or promotion was made.",
+  "inputs": {
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md": "33848a5b9f64f568f4532ecd196635ea28c0a25cbaef4bead0d4d7344f0f931a",
+    "research/coord-20260924/strategy-execution/G14-45-source-admission/result.md": "ccfb64c2a0049bd14de012fa2c2258e3286c843850e608f6141872dc0bd5dfe5",
+    "research/coord-20260924/strategy-execution/G14-45-source-admission/review-luna/review.md": "3c694b35bb54caf0a2b764264caac273d2d106584c354b69ffe910f866fecd86",
+    "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/result.md": "347c71ca6ea6cd2d67015950fb89284abddc89de167c5e1a6a2711a956187cab",
+    "research/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/review-luna/review.md": "dc74b2168be991dc74983e530cebd3275685d46cbb5f6c7e386a1dde5251d8a0",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/result.md": "e9baa03879edc3a745c6584d11d40de7ecd32b98531404917eb7934b11d7f58c",
+    "research/coord-20260924/strategy-execution/G14-quartic-profile-admission/review-luna-max/review.md": "fe535170a5419c51b6eddb3d27237c74d68e7c16be491aace4d093a8d0961d16",
+    "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/result.md": "60ceb402121b402c27711a2c2a728ee8eaf3b5a02b273a542a6b9981198a965b",
+    "research/coord-20260924/strategy-execution/G18-quartic-fold-value-erasure/review-luna/review.md": "3be90673feb26eb0beb518ac927c07216f4faf0bfbac907f0e222d80c1dca17a"
+  }
+}

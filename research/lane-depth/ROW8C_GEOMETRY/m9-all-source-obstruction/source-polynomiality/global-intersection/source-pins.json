@@ -1,0 +1,11 @@
+{
+  "base_commit": "286aa91d74e69f8725c4f5f8ad7f40e85d690210",
+  "inputs": {
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md": "39daebf147889f1d8d3ac5893af6e1662fcce168928540c3ed4e7b5d108febac",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md": "cfc00fc048df4374e7e249a90feb11d8efe4c3073296cecb7d26eebb1055006d",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458",
+    "research/coord-20260924/normalizer-residue-budget/result.md": "c60f3eec09edbdf906c9e1948a9960e11456ba3587b09ae2c57ad632c7b27213"
+  }
+}

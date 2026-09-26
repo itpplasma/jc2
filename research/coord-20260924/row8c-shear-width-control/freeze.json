@@ -1,0 +1,15 @@
+{
+  "base": "22ab5f66124dcb48d133a94acf256a33e9284522",
+  "patch_sha256": "2b1215ab5b66f6495878c771623ece45e2e9937b9c7a25fe151d870a486b1737",
+  "files": {
+    "research/coord-20260924/row8c-shear-width-control/proof.md": "ce02e79f8cbcd2ad43083d25ac640d625bf162036217aa4e8dea75780b926812",
+    "research/coord-20260924/row8c-shear-width-control/check.py": "1e99b39cf56f8faaf28da999fc2f6c0085f98494a5c810f57ec93f16088d316c",
+    "research/coord-20260924/row8c-shear-width-control/check-results.json": "c0041ea994e544962241f6c934051f1f0f828678d5b55183097279f597b790c4",
+    "research/autonomous-20260923/row8c-index-placement-max/application.md": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+    "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
+    "research/autonomous-20260923/row8c-multichart-support-low/proof.md": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
+    "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d",
+    "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "research/coord-20260924/row8c-global-polar/proof.md": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2"
+  }
+}

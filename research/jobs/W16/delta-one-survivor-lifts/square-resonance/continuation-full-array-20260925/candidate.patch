@@ -1,0 +1,734 @@
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/constant-profile/result.md b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/constant-profile/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/constant-profile/result.md
+@@ -0,0 +1,145 @@
++# Constant ODE profile: first-array and endpoint reduction
++
++25 September 2026. Scoped analysis of only the square-branch profile
++`S_ode=c` with `d>=3`, `h,k>=2`, `gcd(h,k)=1`. This gives the exact
++first-array specialization and identifies the remaining same-array problem.
++It establishes neither an all-row exclusion nor a nonzero-J construction.
++
++## Setup and normalization
++
++Use the selected carrier and exact finite arrays from
++`research/jobs/W16/strict-delta-one/strict-membership/result.md`:
++
++```text
++p=dh, q=dk, L=hk-h-k, w=dL+2, D=d(h+k)-2=p+q-2,
++P=t^p A(s,z), Q=t^q B(s,z), W=Q^h-lambda*P^k=t^w G(s,z), z=t^(-1),
++R: B^h-lambda*A^k=z^D G,
++E_m: sum_(i+j=m)((w-j)A_i'G_j-(p-i)A_iG_j')
++       = h*kappa*[z^(m-1)]B^(h-1).
++```
++
++In the constant square profile, `r` is constant up to the absorbed scalar,
++so normalize `r=1`, `A_0=alpha`, `B_0=beta`, and `G_0=gamma`, all nonzero,
++with `lambda=beta^h/alpha^k`. Retain `kappa!=0`. The ODE solution is
++
++```text
++Z=G_1/G_0-(w/p)*A_1/A_0 = nu*s/(2*c)+C,   nu!=0, c!=0.
++```
++
++The `m=1` Jacobian row fixes the nonzero forcing parameter against the
++prescribed nonzero Jacobian:
++
++```text
++-p*alpha*gamma*Z'=h*kappa*beta^(h-1),
++nu=-2*c*h*kappa*beta^(h-1)/(p*alpha*gamma)
++  =-2*c*kappa*beta^(h-1)/(d*alpha*gamma).
++```
++
++Set `H=A_1/alpha`. The `z^1` row of `R` and the definition of `Z` give
++
++```text
++A_1=alpha*H,
++B_1=(k/h)*beta*H,
++G_1=gamma*(Z+(w/p)*H).
++```
++
++Here `H` is rational a priori, but all three coefficients must be
++polynomials. Since `A_0,B_0` are nonzero constants, polynomiality of `A_1`
++forces `H` polynomial; this also makes `B_1,G_1` polynomial for every
++`C`. The displayed `nu` relation makes the first Jacobian row hold for every
++such `H`; it too imposes no restriction on `C`.
++
++## First membership rows
++
++For the exact `j=p-1`, `q-1`, and `w-1` rows of `P,Q,W` membership, define
++`U_P=s^2*A_1-p*A_0`, `U_Q=s^2*B_1-q*B_0`, and
++`U_W=s^2*G_1-w*G_0`. Their necessary degree bounds are
++
++```text
++deg(U_P)<=3*p-1, deg(U_Q)<=3*q-1, deg(U_W)<=3*w-1.
++```
++
++The shared compatibility is
++
++```text
++A_0*U_W-(w/p)*G_0*U_P=s^2*A_0*G_0*Z.                 (M1)
++```
++
++Substitution of the displayed `A_1,B_1,G_1` makes (M1) an identity for
++every polynomial `H` and every `C`; the `Q` bound is the same degree control
++on `H` as the `P` bound. In particular, choosing `H=0` makes `U_P,U_Q`
++constant and `U_W=gamma*(s^2*Z-w)`, of degree at most three. Because
++`p,q>=6` and `w>=5`, all three bounds hold for every `C`. This is only a
++first-row compatible assignment, not a full array.
++
++These are only the highest two ordinary-`t` coefficient membership rows.
++The remaining literal conditions still are, simultaneously,
++
++```text
++H^P_j(u)=sum_(ell=j)^p (-1)^(ell-j)*binom(ell,j)
++                 u^(2*ell+j)*a_ell(1/u) in C[u], 0<=j<=p,
++H^Q_j(u)=sum_(ell=j)^q (-1)^(ell-j)*binom(ell,j)
++                 u^(2*ell+j)*b_ell(1/u) in C[u], 0<=j<=q.
++```
++
++They constrain lower coefficients of the same `P,Q`; membership of `W`
++follows from the ring property. Nothing in the constant-profile substitution
++makes those remaining rows automatic.
++
++## First unconsumed rows
++
++Since `D=d(h+k)-2>=10`, the next common-power row is still a vanishing row:
++
++```text
++h*beta^(h-1)*B_2 + binom(h,2)*beta^(h-2)*B_1^2
++ -lambda*(k*alpha^(k-1)*A_2+binom(k,2)*alpha^(k-2)*A_1^2)=0. (R2)
++```
++
++The next Jacobian row, after the constant-profile substitution, is
++
++```text
++-p*alpha*G_2'
++ +alpha*gamma*((w-1)*H'*(Z+(w/p)*H)
++              -(p-1)*H*(Z'+(w/p)*H'))
++ +(w-2)*gamma*A_2'
++ =(h-1)*k*kappa*beta^(h-1)*H.                         (J2)
++```
++
++These use the same `A_2,B_2,G_2` as `R2`; they do not determine a pair in
++isolation. The first additional literal rows are `j=p-2` and `j=q-2`, for
++example
++
++```text
++u^(3*p-6)*A_2(1/u) -(p-1)*u^(3*p-4)*A_1(1/u)
++                    +binom(p,2)*u^(3*p-2)*A_0(1/u) in C[u],
++```
++
++and the identical expression with `p,A_i` replaced by `q,B_i`.
++
++## Actual endpoint equations and boundary
++
++The upper Jacobian endpoint is at `N=p+w-1=q*(h-1)+1` and must satisfy
++
++```text
++A_p'*G_(w-1)-A_(p-1)*G_w'=h*kappa*B_q^(h-1),
++B_q^h-lambda*A_p^k=G_w.
++```
++
++These are the high-order coefficients of the same arrays; they are not
++implied by the ODE or `J2`. In ordinary `t` coefficients, write
++`P=sum a_l(s)t^l`, `Q=sum b_l(s)t^l`. The bottom Jacobian endpoint is
++`kappa=a_0'*b_1-a_1*b_0'`, and the bottom common-power coefficient is
++`W(s,0)=b_0^h-a_0^k`. The full `H` rows constrain these endpoint
++coefficients as well. Since the prescribed top coefficients here are
++constants rather than degree-`2p`, degree-`2q`, or degree-`2w` polynomials,
++the sharpened endpoint degree bounds from the nonconstant-root endpoint
++packet do not apply; retain the exact `H` rows instead.
++
++The constant profile therefore supplies no uniform exclusion from the ODE,
++first `R/J` rows, and first membership rows: every `C` passes those checks
++with `H=0`. This does not establish a finite-array control, since `R2`,
++`J2`, the remaining membership rows, and both actual endpoints are still
++coupled through one `P,Q`. Determining whether any `C` extends to all rows
++is precisely the residual terminal coefficient problem for this profile.
++The zero-J family is not used as nonzero-`kappa` evidence. No source
++admission, target integrality, or JC2 conclusion follows.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/quartic-profile/result.md b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/quartic-profile/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/quartic-profile/result.md
+@@ -0,0 +1,138 @@
++# Quartic square-profile child analysis
++
++25 September 2026. **NARROWED; no full-array verdict.** This isolates
++`S_ode=c(s-a)^4`, with `d>=3`, `h,k>=2`, `gcd(h,k)=1`. It uses the same
++finite arrays and literal membership rows from the parent square-resonance
++capsule. It establishes a concrete first-row compatible family when `a=0`,
++but does not extend it to the full nonzero-J system or exclude any `C`.
++
++## Exact specialization
++
++Write `x=s-a`. With scalar normalizations absorbed as in the frozen input,
++
++```text
++eta=b*x^2, r=eta^d ~ x^(2d), p=dh, q=dk,
++L=hk-h-k, w=dL+2, D=d(h+k)-2,
++A_0=alpha*x^(2p), B_0=beta*x^(2q), G_0=gamma*x^(2w),
++lambda=beta^h/alpha^k, gamma!=0.
++```
++
++The doubled exponents follow from the reviewed normalization
++`A_0=alpha*eta^p`, `B_0=beta*eta^q`, `G_0=gamma*eta^w`; here `eta~x^2`.
++
++The quartic ODE solution is
++
++```text
++Z_C=-nu/(2c*x^3)+C/x^2,     nu!=0.
++```
++
++For `H=A_1/A_0`, the exact first power and Jacobian rows impose
++
++```text
++A_1=alpha*x^(2p)*H,
++B_1=(k/h)*beta*x^(2q)*H,
++G_1=gamma*x^(2w)*(Z_C+(w/p)*H).
++```
++
++`H` is rational while all three displayed array coefficients must be
++polynomials. The first membership rows impose `U_P=s^2*A_1-p*A_0`,
++`U_Q=s^2*B_1-q*B_0`, `U_W=s^2*G_1-w*G_0` polynomial with degrees at most
++`3p-1,3q-1,3w-1`, respectively, and the shared identity
++
++```text
++A_0*U_W-(w/p)*G_0*U_P=s^2*A_0*G_0*Z_C.             (M1)
++```
++
++This equation does not by itself select `C`.
++
++## First membership rows pass for every C when a=0
++
++Set `a=0`, so `x=s`, and choose `H=p/s^2`. Then the same-pair first
++coefficients are
++
++```text
++A_1=p*alpha*s^(2p-2),       B_1=q*beta*s^(2q-2),
++G_1=gamma*(-nu/(2c)*s^(2w-3)+(C+w)*s^(2w-2)).
++```
++
++They are polynomials since `p=dh>=6` and `w>=d+2>=5`. Directly,
++
++```text
++U_P=0, U_Q=0,
++U_W=gamma*(-nu/(2c)*s^(2w-1)+C*s^(2w)),
++A_0*U_W-(w/p)*G_0*U_P=s^2*A_0*G_0*Z_C.
++```
++
++The last identity follows termwise: both sides are
++`gamma*alpha*(-nu/(2c)*s^(2p+2w-1)+C*s^(2p+2w))`.
++The degree bounds hold for every `C`; in particular `deg(U_W)<=2w<=3w-1`
++because `w>=1`. This is only a witness that ODE plus
++the `j=p-1,q-1` membership rows and (M1) do not exclude the quartic profile
++or force its resonance constant. It is **not** a full array: it has not been
++extended through `R2`, `J2`, the remaining `H` rows, or the actual endpoints.
++
++## Unconsumed rows retained literally
++
++Since `D=d(h+k)-2>=10`, the next power equation is the vanishing `z^2` row
++
++```text
++h*B_0^(h-1)*B_2 + binom(h,2)*B_0^(h-2)*B_1^2
++-lambda*(k*A_0^(k-1)*A_2 + binom(k,2)*A_0^(k-2)*A_1^2)=0.   (R2)
++```
++
++The same `A_2,B_2,G_2` must obey
++
++```text
++w*A_0'*G_2-p*A_0*G_2'
+++(w-1)*A_1'*G_1-(p-1)*A_1*G_1'
+++(w-2)*A_2'*G_0-(p-2)*A_2*G_0'
++=h*(h-1)*kappa*B_0^(h-2)*B_1.                       (J2)
++```
++
++The literal next membership rows are the `j=p-2` and `j=q-2` polynomials;
++for P the former is
++
++```text
++u^(3p-6)*A_2(1/u) -(p-1)*u^(3p-4)*A_1(1/u)
+++binom(p,2)*u^(3p-2)*A_0(1/u) in C[u],
++```
++
++and Q has the corresponding `q,B_i` expression. All later `H^P_j,H^Q_j`
++rows remain active.
++
++The actual top power and Jacobian equations are also not determined by this
++first-row construction. With `N=p+w-1=q(h-1)+1`, they are
++
++```text
++B_q^h-lambda*A_p^k=G_w,                              (R_top)
++A_p'*G_(w-1)-A_(p-1)*G_w'=h*kappa*B_q^(h-1).       (J_top)
++```
++
++No endpoint variables are set to satisfy these equations here. In
++particular, the construction above must not be read as nonzero-`kappa`
++evidence.
++
++## Source-degree filter and conclusion
++
++For this source profile, `deg_s(r)=2d`, so the reviewed Moskowicz adapter has
++`g=gcd(d,2d)=d`. It leaves exactly the requested `d>=3` range uncovered;
++there is no extra source-degree exclusion available here. The adapter remains
++conditional on an actual same-source q=1 pair with the stated leading forms.
++
++**Precise residual:** the first ODE and membership layer permits every `C`
++in the aligned chart-root case `a=0`; the first remaining coupled test is
++`R2,J2` on the same coefficients, with the `p-2,q-2` and later membership
++rows. A conclusion then requires the literal top equations above as well.
++I obtained neither a uniform exclusion nor a compatible full finite
++nonzero-`kappa` array. The zero-J family is not used as such evidence.
++
++## Inputs and boundary
++
++Inputs are frozen by
++`research/jobs/W16/delta-one-survivor-lifts/square-resonance/freeze.json`
++at base `b64656298e6c03aa1b47fb0bba86a9c7caa3f68d`; the exact full-system
++definitions are in the cited `strict-membership/result.md`, and the
++conditional source filter audit is in
++`research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md`.
++This child changes no shared proof state and claims no chart admission,
++literal-ring integrality, W16, or JC2 conclusion.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/sextic-profile/result.md b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/sextic-profile/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/sextic-profile/result.md
+@@ -0,0 +1,129 @@
++# Sextic square profile: same-array specialization and unresolved bridge
++
++25 September 2026. **No uniform exclusion or full nonzero-J control obtained.**
++This evidence isolates only `S_ode=c*(s-a)^6`, for `d>=3`, coprime
++`h,k>=2`, and the one unchanged selected-carrier pair. It records the exact
++specialization of the existing full finite system and identifies why the
++ODE pole and first membership rows do not decide `C`.
++
++## Inputs and source-degree cutoff
++
++Use the reviewed selected carrier `I=C[t,st,s^2*t,c]`,
++`c=s^3*t+s`, and one `P,Q in I` with `J(P,Q)=kappa!=0`. The full exact
++system and literal membership rows are those in
++`../../result.md` and `../../../../strict-delta-one/strict-membership/result.md`:
++
++```text
++p=d*h, q=d*k, gcd(h,k)=1, h,k>=2,
++L=h*k-h-k, w=d*L+2, D=d*(h+k)-2,
++A=sum_(i=0)^p A_i(s)z^i, B=sum_(i=0)^q B_i(s)z^i,
++G=sum_(j=0)^w G_j(s)z^j, z=t^(-1),
++B^h-lambda*A^k=z^D*G,
++E_m=sum_(i+j=m)((w-j)A_i'G_j-(p-i)A_iG_j')
++    =h*kappa*[z^(m-1)]B^(h-1), for every m>=0.
++```
++
++All `A_i,B_i,G_j` are polynomial; `G` is derived from this same pair.
++Every literal row `H^P_j,H^Q_j` from the input remains imposed, for
++`0<=j<=p,q`; `W` membership follows from `I` being a ring. The source-degree
++adapter computes `deg_s(r)=3d`, `g=gcd(d,3d)=d` for `eta=b*(s-a)^3`,
++`r=eta^d`. The cited Moskowicz adapter covers `g=1,2`, so this profile is
++filtered only at `d=1,2`; retain all `d>=3`. This is a conditional source
++adapter, not chart admission or an additional restriction on these cases.
++
++## Sextic specialization
++
++Put `x=s-a`. Absorb the nonzero scalar in `eta=b*x^3` into the constants.
++The square leading data and the complete rational ODE solution become
++
++```text
++A_0=alpha*x^(3p), B_0=beta*x^(3q), G_0=gamma*x^(3w),
++      alpha,beta,gamma != 0, lambda=beta^h/alpha^k,
++Z_C=-nu/(4*c*x^5)+C/x^3,       nu!=0, C in C,
++A_1=A_0*H, B_1=(k/h)*B_0*H,
++G_1=G_0*(Z_C+(w/p)*H).
++```
++
++The last three equalities are exactly the `z^1` power and first Jacobian
++normal form with `H=A_1/A_0`; they are not a solution to higher rows. The
++first power row vanishes since `D>=10`. The next power row is the exact
++`R2` from the parent square packet:
++
++```text
++h*B_0^(h-1)*B_2 + binom(h,2)*B_0^(h-2)*B_1^2
++-lambda*(k*A_0^(k-1)*A_2 + binom(k,2)*A_0^(k-2)*A_1^2)=0.
++```
++
++The next Jacobian row couples those same coefficients:
++
++```text
++w*A_0'*G_2-p*A_0*G_2'
++ +(w-1)*A_1'*G_1-(p-1)*A_1*G_1'
++ +(w-2)*A_2'*G_0-(p-2)*A_2*G_0'
++ =h*(h-1)*kappa*B_0^(h-2)*B_1.
++```
++
++These are necessary equations but leave `A_2,B_2,G_2` and all higher rows
++uneliminated. In particular one may not choose these arrays independently:
++all later coefficients of `B^h-lambda*A^k=z^D G`, every `E_m`, and all
++membership rows act on the same `A,B,G`.
++
++## First membership and endpoint rows
++
++For the first membership rows, set
++
++```text
++U_P=s^2*A_1-p*A_0, U_Q=s^2*B_1-q*B_0,
++U_W=s^2*G_1-w*G_0.
++```
++
++The exact consequences include `deg(U_P)<=3p-1`,
++`deg(U_Q)<=3q-1`, `deg(U_W)<=3w-1`, and
++
++```text
++A_0*U_W-(w/p)*G_0*U_P=s^2*A_0*G_0*Z_C.                 (M1)
++```
++
++The identity follows by substitution of the three first-row formulas; it
++imposes no further equation on `C` by itself. At infinity the degree bounds
++require `H=p/s^2+O(s^-3)` (with the corresponding coefficient relation for
++`B_1`), which is compatible with
++`G_1/G_0=Z_C+(w/p)H=w/s^2+O(s^-3)`. In the marked local coordinate `x`,
++`G_0 Z_C` has pole order at most five and `3w>=15` because `w>=d+2>=5`;
++thus even `H=0` makes `G_1` polynomial. This local polynomiality observation
++does not satisfy the degree bounds by itself, and does not establish a full
++array. It shows that the forced pole alone cannot exclude the sextic case.
++
++The actual end-of-array identities must also be retained. With
++`N=p+w-1=q*(h-1)+1`, the top Jacobian row and bottom power row are
++
++```text
++A_p'*G_(w-1)-A_(p-1)*G_w'=h*kappa*B_q^(h-1),
++G_w=B_q^h-lambda*A_p^k.
++```
++
++No separate degree bound on `A_p=a_0(s)` or `B_q=b_0(s)` is asserted from
++the membership rows: the row `H_0` can have cancellations across the
++coefficients. For instance `c^p=(s^3*t+s)^p` belongs to `I` and has
++`t`-degree `p` but `a_0=s^p`, contradicting the proposed bound
++`deg(A_p)<=p-1`. The endpoint coefficients are not specified by
++`A_0,B_0,G_0,Z_C`; hence the displayed endpoint equations neither give a
++contradiction nor a compatible nonzero-`kappa` construction without the
++intervening rows and the full membership system.
++
++## Disposition
++
++The exact sextic substitution yields no uniform exclusion from the ODE,
++`R2`, `J2`, first membership compatibility, or the endpoint formulas alone.
++No all-row compatibility is proved, and no value of `C` is claimed to
++extend to a full solution with `kappa!=0`. The precise remaining task is to
++eliminate or solve `R2` and `J2` together with every later power/Jacobian
++coefficient, all literal `H^P_j,H^Q_j`, and the actual endpoint rows on the
++same finite arrays. The known zero-J realization of arbitrary homogeneous
++constants is not nonzero-J evidence.
++
++Scope is conditional on the selected `q_chart=1,n=3,beta=s` carrier and the
++source-polynomial hypotheses. No transfer to another chart, source
++admission, W16 closure, or JC2 claim is made. Only this child evidence path
++was written; no parent graph, queue, plan, index, or promotion state was
++changed.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md
+@@ -0,0 +1,170 @@
++# Square resonance: exact full-array handoff
++
++25 September 2026. **PRECISE NO-GO; full nonzero-J verdict remains open.** The three ODE survivors admit exact nonzero-forcing assignments through the first power/Jacobian rows and the highest membership rows, with every resonance value (C) allowed in the aligned examples below. Those assignments are not full coefficient arrays. The remaining rows and actual endpoints are exactly the selected-carrier terminal Keller problem; no (C) is claimed to survive or fail all rows.
++
++## Claim and scope
++
++Keep the reviewed (q_{chart}=1,n=3,\beta(s)=s) carrier
++
++```text
++I=C[t,st,s^2*t,c] = C[s,t] intersect C[u,c],
++u=1/s, c=s^3*t+s,
++P,Q in I, J_(s,t)(P,Q)=kappa in C*,
++in_t(P)=alpha*(r*t^d)^h, in_t(Q)=beta*(r*t^d)^k,
++p=d*h, q=d*k, gcd(h,k)=1, h,k>=2,
++L=h*k-h-k, w=d*L+2, D=d*(h+k)-2,
++r=eta^d, deg(eta)=e in {0,2,3}, d>=3.
++```
++
++The source-degree filter is conditional on this same-source q=1 profile. Since
++`deg_s(r)=e*d` (including degree zero when `e=0`), its index is
++`g=gcd(d,e*d)=d`; the reviewed Moskowicz adapter covers `g=1,2`, leaving
++exactly `d>=3` here. It supplies no further cutoff in these ranges.
++
++Use the complete finite arrays from the reviewed exact-system result:
++
++```text
++P=t^p*A(s,z), Q=t^q*B(s,z), W=Q^h-lambda*P^k=t^w*G(s,z), z=t^(-1),
++A=sum_(i=0)^p A_i*z^i, B=sum_(i=0)^q B_i*z^i, G=sum_(j=0)^w G_j*z^j,
++B^h-lambda*A^k=z^D*G,                                      (R)
++E_m=sum_(i+j=m)((w-j)*A_i'*G_j-(p-i)*A_i*G_j')
++   =h*kappa*[z^(m-1)]B^(h-1), for every m>=0.                (J_m)
++```
++
++All literal membership rows remain imposed on this same pair:
++
++```text
++H^P_j(u)=sum_(ell=j)^p (-1)^(ell-j)*binom(ell,j)
++                 *u^(2*ell+j)*a_ell(1/u) in C[u], 0<=j<=p,
++H^Q_j(u)=sum_(ell=j)^q (-1)^(ell-j)*binom(ell,j)
++                 *u^(2*ell+j)*b_ell(1/u) in C[u], 0<=j<=q.
++```
++
++Here `P=sum a_ell(s)t^ell`, `Q=sum b_ell(s)t^ell`; `W` membership follows
++from the ring property. No finite prefix substitutes for these rows.
++
++## Exact first-row substitution
++
++Normalize `eta=x^e` when `e=2,3`, with `x=s-a`; absorb its nonzero scalar
++into `alpha,beta,gamma`. For `e=0`, take `eta=1`. Then
++
++```text
++A_0=alpha*x^(e*p), B_0=beta*x^(e*q), G_0=gamma*x^(e*w),
++S_ode=c_ode*x^(2e),
++Z_C = nu*s/(2*c_ode)+C                         (e=0),
++Z_C = -nu/(2*c_ode*x^3)+C/x^2                 (e=2),
++Z_C = -nu/(4*c_ode*x^5)+C/x^3                 (e=3),
++A_1=A_0*H, B_1=(k/h)*B_0*H,
++G_1=G_0*(Z_C+(w/p)*H).
++```
++
++The (z^1) power row and first Jacobian row give these relations, with
++`nu=-2*c_ode*kappa*beta^(h-1)/(d*alpha*gamma) != 0` in this normalization.
++For the first two membership rows put
++`U_P=s^2*A_1-p*A_0`, `U_Q=s^2*B_1-q*B_0`, and
++`U_W=s^2*G_1-w*G_0`. Their shared compatibility is the identity
++
++```text
++A_0*U_W-(w/p)*G_0*U_P = s^2*A_0*G_0*Z_C.          (M1)
++```
++
++Exact assignments show why this layer cannot select (C):
++
++- For `e=0`, set `H=0`. Then `A_1=B_1=0`, `G_1=G_0*Z_C`, and `U_P,U_Q`
++  are constants while `deg(U_W)<=3`. The required bounds are
++  `deg(U_P)<=3p-1`, `deg(U_Q)<=3q-1`, `deg(U_W)<=3w-1`; all hold since
++  `p,q>=6`, `w>=5`.
++- For `e=2` and `e=3` in the aligned case `a=0`, set `H=p/s^2`. Then
++  `U_P=U_Q=0` and `U_W=G_0*s^2*Z_C`. For `e=2`, its terms have degrees
++  `2w-1,2w`; for `e=3`, they have degrees `3w-3,3w-1`. All are polynomial
++  and satisfy the same membership degree bound for every (C).
++
++In all three cases the displayed assignments satisfy the exact (z^1)
++power/Jacobian relations and the `j=p-1,q-1,w-1` membership degree
++conditions after substituting the stated nonzero `nu`. They are first-layer
++assignments only: no complete R identity has yet tied the displayed G
++coefficients back to `Q^h-lambda*P^k`, so they are not full membership
++controls for a pair.
++For arbitrary root location `a`, this packet makes no claim that those
++membership rows are compatible; the aligned examples suffice to show that
++the ODE and this membership layer do not uniformly exclude a square profile
++or a value of (C).
++
++## Full rows and endpoint conditions still active
++
++Because `D>=10`, the next power equation is still below the right side of
++(R), and the same `A_2,B_2,G_2` must satisfy both
++
++```text
++R2: h*B_0^(h-1)*B_2 + binom(h,2)*B_0^(h-2)*B_1^2
++    -lambda*(k*A_0^(k-1)*A_2+binom(k,2)*A_0^(k-2)*A_1^2)=0,
++J2: w*A_0'*G_2-p*A_0*G_2'
++    +(w-1)*A_1'*G_1-(p-1)*A_1*G_1'
++    +(w-2)*A_2'*G_0-(p-2)*A_2*G_0'
++    =h*(h-1)*kappa*B_0^(h-2)*B_1.
++```
++
++The next literal membership rows are `j=p-2` and `j=q-2`; all later
++`H^P_j,H^Q_j` rows remain in force. At the high array endpoint,
++`N=p+w-1=q*(h-1)+1`, so the actual equations include
++
++```text
++B_q^h-lambda*A_p^k=G_w,
++A_p'*G_(w-1)-A_(p-1)*G_w'=h*kappa*B_q^(h-1).
++```
++
++At the low ordinary-t endpoint they include
++`kappa=a_0'*b_1-a_1*b_0'` and `g_0=b_0^h-lambda*a_0^k`. These endpoint
++coefficients are not determined by `A_0,B_0,G_0,Z_C`. The high endpoint
++does not directly contain `A_1,B_1,G_1`; the intervening equations can still
++couple it to them. The low endpoint is in ordinary-t coefficients near
++`t=0`, while `A_1,B_1,G_1` are one below the top t-degree; it has no direct
++occurrence of those first corrections. No child found an all-row elimination or a compatible
++nonzero-kappa array. The arbitrary zero-J family is not used as evidence.
++
++## Precise no-go and first gap
++
++For each fixed `d,h,k,e,a,C`, survival means that one finite set of
++coefficients satisfies (R), every (J_m), every literal membership row, and
++both endpoint conditions with `kappa!=0`. Reconstructing the ordinary
++polynomials from such arrays gives `P,Q in I` and `J(P,Q)=kappa`. The
++selected intersection is proper: `s=1/u` is not in `C[u,c]`, hence
++`s` is not in `I`. If `P,Q` generated `C[s,t]`, then `s` would lie in
++`C[P,Q] subset I`, a contradiction. Thus any all-row nonzero-kappa
++control here is a non-automorphic Keller map, while excluding all such
++arrays proves this terminal JC subcase. Solving for which (C) survives all
++rows therefore is the terminal same-pair Keller problem in these profiles;
++the ODE carrier has not reduced it to a scalar test.
++
++**First gap:** eliminate or solve `R2`, `J2`, all later common-power and
++Jacobian rows, all literal membership rows, and the low/high endpoints on the
++same arrays. Current evidence leaves every (C) open at that full-system
++level. It does not assert that every (C) extends.
++
++**Mode / result:** FALSIFY / precise terminal-problem handoff.
++**Falsifier:** an exact same-pair all-row exclusion or a nonzero-kappa
++full-array solution for any retained profile.
++**Non-claims:** no full-array survivor/exclusion; no chart admission, q>1
++transfer, literal `C[P,Q]` integrality, W16 closure, or JC2 conclusion.
++
++## Evidence and reproduction
++
++The per-profile derivations are in `children/constant-profile/result.md`,
++`children/quartic-profile/result.md`, and `children/sextic-profile/result.md`.
++The constant case permits every (C) at the first layer with `H=0`; the
++quartic and sextic aligned cases permit every (C) there with `H=p/s^2`.
++Each child retains `R2`, `J2`, full membership, and endpoints. The sextic
++packet was corrected to avoid an unsupported separate degree bound on
++`A_p=a_0` or `B_q=b_0`; those coefficients may cancel across `H_0`.
++
++Run `python3 reproduce.py` from this directory. It uses exact SymPy
++arithmetic to verify the ODE substitutions, the aligned first-layer
++assignments for the minimal source-relevant sample `(d,h,k)=(3,2,3)`, M1,
++and the high/low endpoint coefficient identities. The text gives the
++quantified exponent inequalities; the script is a reproducibility check of
++the displayed algebra, not an all-degree solver or a test for full-array
++existence.
++
++The exact base is `833717f0135066a6b0e11a473b77b2f3be62327a`. Input content
++hashes, child result hashes, reproduction hash, and scoped candidate patch
++digest are recorded in `freeze.json`.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/reproduce.py b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/reproduce.py
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/reproduce.py
+@@ -0,0 +1,127 @@
++#!/usr/bin/env python3
++"""Exact checks for the square-resonance first-layer handoff.
++
++This verifies displayed ODE and row algebra at the minimal retained sample
++(d,h,k)=(3,2,3). It does not solve or search the full coefficient system.
++"""
++
++from math import gcd
++
++import sympy as sp
++
++
++s, t, z = sp.symbols("s t z")
++nu, C, c0, alpha, beta, gamma, kappa = sp.symbols(
++    "nu C c0 alpha beta gamma kappa", nonzero=True
++)
++
++# The three rational ODE solutions, with the homogeneous constant retained.
++ode_cases = [
++    (0, c0, nu * s / (2 * c0) + C),
++    (2, c0 * s**4, -nu / (2 * c0 * s**3) + C / s**2),
++    (3, c0 * s**6, -nu / (4 * c0 * s**5) + C / s**3),
++]
++for _e, S, Z in ode_cases:
++    assert sp.cancel(2 * S * sp.diff(Z, s) + sp.diff(S, s) * Z - nu) == 0
++
++# The minimal coprime key-form degrees left by the source filter.
++d, h, k = 3, 2, 3
++p, q = d * h, d * k
++L = h * k - h - k
++w, D = d * L + 2, d * (h + k) - 2
++assert (p, q, w, D) == (6, 9, 5, 13)
++assert D >= 10 and w >= 5
++lam = beta**h / alpha**k
++nu_for_kappa = -2 * c0 * kappa * beta ** (h - 1) / (d * alpha * gamma)
++
++for e in (0, 2, 3):
++    if e == 0:
++        A0, B0, G0 = alpha, beta, gamma
++        Z = nu * s / (2 * c0) + C
++        H = 0
++    elif e == 2:
++        A0, B0, G0 = alpha * s ** (2 * p), beta * s ** (2 * q), gamma * s ** (2 * w)
++        Z = -nu / (2 * c0 * s**3) + C / s**2
++        H = p / s**2
++    else:
++        A0, B0, G0 = alpha * s ** (3 * p), beta * s **(3 * q), gamma * s ** (3 * w)
++        Z = -nu / (4 * c0 * s**5) + C / s**3
++        H = p / s**2
++
++    A1 = sp.cancel(A0 * H)
++    B1 = sp.cancel(sp.Rational(k, h) * B0 * H)
++    G1 = sp.cancel(G0 * (Z + sp.Rational(w, p) * H))
++    UP = sp.expand(s**2 * A1 - p * A0)
++    UQ = sp.expand(s**2 * B1 - q * B0)
++    UW = sp.cancel(s**2 * G1 - w * G0)
++
++    # Exact z^1 coefficient of R.
++    R1 = h * B0 ** (h - 1) * B1 - lam * k * A0 ** (k - 1) * A1
++    assert sp.cancel(R1) == 0
++
++    # Exact z^1 coefficient of J, after the forced nonzero nu/kappa relation.
++    E1 = (
++        (w - 1) * sp.diff(A0, s) * G1
++        - p * A0 * sp.diff(G1, s)
++        + w * sp.diff(A1, s) * G0
++        - (p - 1) * A1 * sp.diff(G0, s)
++    )
++    assert sp.cancel(E1.subs(nu, nu_for_kappa) - h * kappa * B0 ** (h - 1)) == 0
++
++    # First membership compatibility and the three degree bounds.
++    M1 = A0 * UW - sp.Rational(w, p) * G0 * UP - s**2 * A0 * G0 * Z
++    assert sp.cancel(M1) == 0
++    for f in (A1, B1, G1, UW):
++        assert sp.Poly(sp.cancel(f), s, domain="EX") is not None
++    deg_up = sp.Poly(UP, s, domain="EX").degree()
++    deg_uq = sp.Poly(UQ, s, domain="EX").degree()
++    deg_uw = sp.Poly(UW, s, domain="EX").degree()
++    assert deg_up <= 3 * p - 1
++    assert deg_uq <= 3 * q - 1
++    assert deg_uw <= 3 * w - 1
++
++# The actual high endpoint indices and the support of E_N.
++N = p + w - 1
++assert N == q * (h - 1) + 1
++assert N - 1 == q * (h - 1)
++active = [(i, j) for i in range(p + 1) for j in range(w + 1) if i + j == N]
++assert active == [(p - 1, w), (p, w - 1)]
++assert D + w == d * h * k
++
++Acoef = [sp.Function(f"A{i}")(s) for i in range(p + 1)]
++Bcoef = [sp.Function(f"B{i}")(s) for i in range(q + 1)]
++Gcoef = [sp.Function(f"G{i}")(s) for i in range(w + 1)]
++E_top = sum(
++    (w - j) * sp.diff(Acoef[i], s) * Gcoef[j]
++    - (p - i) * Acoef[i] * sp.diff(Gcoef[j], s)
++    for i, j in active
++)
++assert sp.simplify(
++    E_top
++    - (sp.diff(Acoef[p], s) * Gcoef[w - 1] - Acoef[p - 1] * sp.diff(Gcoef[w], s))
++) == 0
++assert sp.simplify(
++    h * kappa * Bcoef[q] ** (h - 1)
++    - h * kappa * sp.expand(sum(Bcoef[i] * z**i for i in range(q + 1)) ** (h - 1)).coeff(z, N - 1)
++) == 0
++
++Apoly = sum(Acoef[i] * z**i for i in range(p + 1))
++Bpoly = sum(Bcoef[i] * z**i for i in range(q + 1))
++R_top = sp.expand(Bpoly**h - lam * Apoly**k).coeff(z, d * h * k)
++assert sp.simplify(R_top - (Bcoef[q] ** h - lam * Acoef[p] ** k)) == 0
++
++# The low ordinary-t Jacobian endpoint is exact evaluation at t=0.
++a0, a1, a2, b0, b1, b2 = (sp.Function(name)(s) for name in ("a0", "a1", "a2", "b0", "b1", "b2"))
++P = a0 + a1 * t + a2 * t**2
++Q = b0 + b1 * t + b2 * t**2
++J = sp.diff(P, s) * sp.diff(Q, t) - sp.diff(P, t) * sp.diff(Q, s)
++assert sp.simplify(J.subs(t, 0) - (sp.diff(a0, s) * b1 - a1 * sp.diff(b0, s))) == 0
++assert sp.expand((Q**h - lam * P**k).subs(t, 0) - (b0**h - lam * a0**k)) == 0
++
++# The reviewed source filter leaves g=d for e=0,2,3.
++for d0 in range(3, 8):
++    for e0 in (0, 2, 3):
++        assert gcd(d0, e0 * d0) == d0
++
++print("PASS: exact ODE, R1/J1/M1, first membership bounds, endpoint indices, and source cutoff sample")
++print("LIMIT: no R2/J2, later H rows, full endpoint solving, or full-array verdict is encoded")

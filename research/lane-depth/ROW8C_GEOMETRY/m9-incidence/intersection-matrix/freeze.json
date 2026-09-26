@@ -1,0 +1,9 @@
+{
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "candidate_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/intersection-matrix/result.md",
+  "candidate_sha256": "9276e60177e6461afe7106aa42f8946a40b6fb0bda8468234507a5fcd8b33400",
+  "pin_manifest_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-pins.json",
+  "pin_manifest_sha256": "d9b320c092269a48b626eaeb1844cea2fa2312dedecb04a0370feec26085812f",
+  "pinned_input_count": 14,
+  "status": "conditional intersection-form constraint; no exclusion; independent review pending"
+}

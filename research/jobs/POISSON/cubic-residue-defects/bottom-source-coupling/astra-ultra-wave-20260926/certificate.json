@@ -1,0 +1,52 @@
+{
+  "target": "Native lift for both endpoint formal mates, bracket modulo q^4",
+  "field": "QQ",
+  "variables": [
+    "q",
+    "r",
+    "w"
+  ],
+  "relation": "-q**2*r + w**2 - w",
+  "F": "q**3*(w - 2)**3 + q**2*(w - 2)**2*(w + 1) + q*(w - 2)*(w**2 + w + 1) + r*w**2 + w**3 + 2*w",
+  "native_G": "85*q**4*r**4*w/16 - 77*q**4*r**4/16 - 131*q**4*r**3*w/6 + 413*q**4*r**3/24 + 7*q**4*r**2*w/2 - 3*q**4*r**2/2 + 88*q**4*r*w - 88*q**4*r - 3*q**4*w/2 + q**3*r**4*w/4 - q**3*r**4/4 - 16*q**3*r**3*w/3 + 29*q**3*r**3/6 + 19*q**3*r**2*w/2 - 15*q**3*r**2/2 + 20*q**3*r*w - 17*q**3*r + 5*q**3*w/3 - q**2*r**3*w/2 + q**2*r**3/2 + 33*q**2*r**2*w/8 - 29*q**2*r**2/8 - 2*q**2*r*w + 2*q**2*r + q*r**2*w/2 - q*r**2/2 - 2*q*r*w + 2*q*r - q*w - r*w/2 + r/2",
+  "branch_leads_a0_b0_b1": [
+    [
+      "2",
+      "0",
+      "0"
+    ],
+    [
+      "-3",
+      "-1",
+      "0"
+    ]
+  ],
+  "branch_mates_through_q4": [
+    "-69*q**4*r**4/16 + 151*q**4*r**3/12 + q**4*r**2/2 - 88*q**4*r - q**3*r**4/4 + 13*q**3*r**3/3 - 11*q**3*r**2/2 - 16*q**3*r + q**2*r**3/2 - 25*q**2*r**2/8 + 2*q**2*r - q*r**2/2 + 2*q*r + r/2",
+    "-3*q**4/2 + 2*q**3*r + 5*q**3/3 - q"
+  ],
+  "CRT_checks": [
+    true,
+    true
+  ],
+  "positive_bracket_control": true,
+  "zero_mate_rejected": true,
+  "add_r_mutation_rejected": true,
+  "opposite_bracket_sign_rejected": true,
+  "missing_extra_order_residual": "q**3*w*(4*r**4 - 37*r**3 + 16*r**2 - 12)/2",
+  "literal_Laurent_divisibility": {
+    "-5": true,
+    "-4": true,
+    "-3": true,
+    "-2": true,
+    "-1": true,
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true
+  },
+  "native_G_sha256": "9bd63a11e58b060870dd84b58c39e676e7a3648fddb888a138a8e2146842cfa7",
+  "sympy_version": "1.14.0",
+  "nonclaim": "Finite controls do not prove the universal recurrence or a finite exact mate."
+}

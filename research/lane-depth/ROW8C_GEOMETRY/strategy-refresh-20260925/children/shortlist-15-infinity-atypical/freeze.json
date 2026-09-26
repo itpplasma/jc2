@@ -1,0 +1,48 @@
+{
+  "base_commit": "52d985dbccd3bfedf415b08da0ffc47306dfb8f0",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/result.md",
+    "sha256": "1d3382c086432f9b6b5d3efbfa86332c732b940bb4bedc9ef3713da8c0724318",
+    "status_at_authoring": "untracked addition; result digest identifies the candidate"
+  },
+  "review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/review-luna-low/review.md",
+    "sha256": "163083ca27d244ca623778c112c8e15eef753dbdd45e2b32c9987634f49c3bb3"
+  },
+  "tracked_worktree_patch_at_authoring": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "note": "empty tracked diff; untracked candidate is pinned separately above"
+  },
+  "source_manifest": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/sources.json",
+    "sha256": "e50eaf7b1023fbc6983a50b044195b33c4b26a64481a4e9092293954115801a7"
+  },
+  "verified_sources": [
+    {
+      "key": "d0_infinity",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/result.md",
+      "sha256": "24cb85b45d7eb2ea074acfa19f6558baf2bf57e5c8a3e03c1fbd9c0ec24ef69d"
+    },
+    {
+      "key": "d0_infinity_review",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/review-independent-luna/review.md",
+      "sha256": "fd18045b4603bca51b2d5fb7cafb25ac15a6e354cf196be847f95530b638b648"
+    },
+    {
+      "key": "critical_level_fibration",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/critical-level-fibration/result.md",
+      "sha256": "d468814a6534df398060ef4600ff5154a13ee56e7c6c7e7e880ce17e62c7aa1b"
+    },
+    {
+      "key": "theorem_shortlist",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/theorem-shortlist.md",
+      "sha256": "2150ef5a216000b0d82027ccc07379163473be08a4ed47a475f5cc10ef79495a"
+    },
+    {
+      "key": "evidence_index",
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/evidence-index.md",
+      "sha256": "80ea263689f416407710d96c7b478ee1fbb1718d0ed9d73aa03251d4952b7d9a"
+    }
+  ],
+  "verification": "sha256sum <listed paths>"
+}

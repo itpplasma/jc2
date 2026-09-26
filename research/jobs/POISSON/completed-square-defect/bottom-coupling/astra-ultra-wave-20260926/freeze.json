@@ -1,0 +1,18 @@
+{
+  "base_observed": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "proposal_base": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "boundary_bottom_review_base": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "inputs": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "research/coord-20260926/replenishment/review-luna-boundary-bottom/review.md": "76ca9b075ccc2b0aab5b821751a339756b51ccf5aca3404445ab9ce4f60357fa",
+    "research/coord-20260926/replenishment/review-luna-boundary-bottom/bottom-mirror.md": "4199a385a800204cc43813fccb4dcbedd9eb6d6d781bee19c6ceef1508d58f2e",
+    "research/coord-20260926/replenishment/review-luna-boundary-bottom/freeze.json": "034e2f3fca2109204e8615f32dcc44755ef253c34109eeec64d1f0ac47eed157"
+  },
+  "files": {
+    "result.md": "083b9491e036ae3d9124f89f95a14363b16cc51db48fe17148e37497436a427f",
+    "certificate.py": "e9936a4433eafde0fb5c8d54a8c6bb7e8c18cd3a590774fd64136c4b11103e75",
+    "certificate-output.json": "12490e1d4c9e57eec70f08b236a334db9e0a11cb2e37176e27131545a32510ca"
+  },
+  "scope": "worker evidence; new arbitrary-depth generalization and combined narrowing require fresh review; no promotion"
+}

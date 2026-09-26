@@ -1,0 +1,16 @@
+{
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "candidate": "research/jobs/UFC/pointwise-gamma/component-selection/result.md",
+  "candidate_sha256": "3350684ec0ca11bd077faa4238566f348180a73313bfb1e23f0d875715f50de1",
+  "base_to_result_patch": "research/jobs/UFC/pointwise-gamma/component-selection/candidate.patch",
+  "base_to_result_patch_sha256": "67461e04919aca773a530c3c6002835950429f8e72f53577876e1e58e7f34d8e",
+  "patch_scope": "single added result.md; git diff --no-index /dev/null result.md",
+  "inputs_at_base": {
+    "docs/proof-graph.yaml": "31fa4a9379e75efb36349582f5e355134d2d2a41695687f2feb8521efa201d23",
+    "docs/queue/ufc.yaml": "e01706e4431f3bf10ea78ce3142b39866deabfbc3d999553142094dc74913a71",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "research/coord-20260924/queue/ufc/source-contact-ramification/result.md": "23f4af889cd6c5c2278fcbb9054b719bff9d747755f4b0e38341e80f4924b35d",
+    "research/coord-20260924/queue/ufc/source-contact-ramification/review-luna-low/review.md": "c1466b6ae75f875c0178cb0bafdf55fd6def5624e93673afcd8574d19521d74e"
+  },
+  "disposition": "PRECISE BLOCK; polynomial example is only a smooth non-Keller control"
+}

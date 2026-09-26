@@ -1,0 +1,13 @@
+ring R=0,(x,y,z,w),dp;
+ideal J=x*z-y2, x*w-y*(z+1), y*w-z*(z+1);
+ideal G=std(J);
+print("Groebner basis:"); G;
+print("leading monomials:");
+for (int i=1; i<=size(G); i++) { leadexp(G[i]); }
+print("syzygies of displayed generators:"); syz(J);
+print("syzygies of Groebner basis:"); syz(G);
+print("dimension total quotient:"); dim(std(J));
+ring F=0,(y,z,w),dp;
+ideal fiber=y2,y*(z+1),z*(z+1);
+print("x=0 fiber Groebner basis:"); std(fiber);
+quit;

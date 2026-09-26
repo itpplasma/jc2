@@ -1,0 +1,24 @@
+{
+  "reviewer": "independent-luna-low",
+  "review_date": "2026-09-25",
+  "reviewed_packet": "research/jobs/W16/strict-source-obstructions/vertical-taylor-chain",
+  "packet_base_commit": "b64656298e6c03aa1b47fb0bba86a9c7caa3f68d",
+  "packet_worktree_patch_digest": "sha256:e22dbff636be8be556603154ad785495d3438941af18804432b9f56cd6bdc9ef",
+  "review_sha256": "6492fa88d4c485da86cfce4a696bbd49f67c73a6ab77f44a3d79bd7f9ebbfebd",
+  "verified_packet_result_sha256": "c9047ae20403bf754dac2b235a28157256b4be25943365094e59e2bea6534293",
+  "verified_packet_freeze_sha256": "63161b00a20c37b91fdd2d6ad15a00cd6803c2293e30462674c70fd34fb96b52",
+  "verified_inputs": {
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+  },
+  "independent_checks": [
+    "reconstructed each coefficient of the all-order Jacobian recurrence and checked the first three coefficients",
+    "checked the swapped orientation and its signed Jacobian constant",
+    "derived the first leading-form compatibility coefficient and its degree comparison",
+    "reconstructed the membership degree descent and the fixed-degree termination induction",
+    "expanded the translated chart membership rows to recover H_U and H_V",
+    "checked that the packet leaves the same-source polynomial existence bridge unresolved"
+  ],
+  "promotion": "none",
+  "first_invalid_bridge": null
+}

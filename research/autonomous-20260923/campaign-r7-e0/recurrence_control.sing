@@ -1,0 +1,43 @@
+// Independent implementation check for the triangular square-root recursion.
+ring R=0,(s),dp;
+poly H0=s^13+2*s^11+3*s^7+5*s+7;
+poly D0=H0^2;
+poly Dbad=D0+1;
+
+proc square_remainder(poly D)
+{
+  matrix C=coeffs(D,s);
+  list h;
+  h[14]=1;
+  int d,k,i,j;
+  poly known;
+  for (d=25; d>=13; d=d-1)
+  {
+    k=d-13;
+    known=0;
+    for (i=0; i<=13; i=i+1)
+    {
+      j=d-i;
+      if (j>=0 && j<=13 && i<=j && i!=k && j!=k)
+      {
+        if (i==j) { known=known+h[i+1]*h[j+1]; }
+        else { known=known+2*h[i+1]*h[j+1]; }
+      }
+    }
+    h[k+1]=(C[d+1,1]-known)/2;
+  }
+  poly H=0;
+  for (i=0; i<=13; i=i+1) { H=H+h[i+1]*s^i; }
+  return(D-H^2);
+}
+
+poly Rp=square_remainder(D0);
+poly Rm=square_remainder(Dbad);
+poly Gp=gcd(D0,diff(D0,s));
+poly Gm=gcd(Dbad,diff(Dbad,s));
+print("positive exact square remainder:"); print(Rp);
+print("mutated nonsquare remainder:"); print(Rm);
+print("independent gcd degrees:"); print(deg(Gp)); print(deg(Gm));
+if (Rp==0 && Rm==1 && Gp==H0 && Gm==1) { print("PASS"); }
+else { print("FAIL"); }
+quit;

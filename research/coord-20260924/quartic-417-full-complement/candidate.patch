@@ -1,0 +1,306 @@
+diff --git a/research/coord-20260924/quartic-417-full-complement/proof.md b/research/coord-20260924/quartic-417-full-complement/proof.md
+new file mode 100644
+index 00000000..ad64964f
+--- /dev/null
++++ b/research/coord-20260924/quartic-417-full-complement/proof.md
+@@ -0,0 +1,200 @@
++# Quartic (4,17) common-frame anchor in the full complement
++
++2026-09-24. AUTHOR-PROOF; independent review required.
++Base: a0e9639ee5278ca8d550477c7e6b098dbde3d757.
++Mode: REPAIR. This packet writes no authoritative repository status.
++
++## Exact claim
++
++Put
++
++    p=t^4-2t^2,
++    q=4t^17/17-4t^15/15+4t^7/7-4t^5/5,
++    C={(p(t),q(t)):t in C}.
++
++C has precisely A2 cusps at t=-1,1, an A4 cusp at t=0, and twenty
++ordinary nodes. For G=pi1(C² minus C), there are four positive generic
++fibre meridians g1,g2,g3,g4, in ONE based frame, and actual based cusp
++subgroups
++
++    K_- = <g1,g2>, K_0 = <g2,g3>, K_+ = <g3,g4>.
++
++These four meridians generate the FULL affine complement group. Consequently,
++for every transitive finite G-action on mu>1 letters, let w be the support
++size of a positive meridian and delta_i=|supp(K_i)|-w. Then
++
++    delta_- + delta_0 + delta_+ >= mu-w.                 (FF)
++
++No node-rule assumption or finite-index bound enters this implication.
++The conclusion transports to the exact distinct-critical-value member
++
++    epsilon=1/100,
++    p_e=t^4+(4e/3)t^3-2(1+e)t²,
++    q_e=integral p_e'(t)(t³+t^13) dt, q_e(0)=0.
++
++More generally it transports along any marked equisingular path from the
++anchor preserving the infinity line. An optional unbounded-family candidate
++is separate in `extension.md`; it is not needed for the anchor theorem.
++
++## Exact singularity audit
++
++We have q'=p'H, H=t³+t^13. The three zeros of p' are 0,±1.
++At zero, p=-2t²+t^4 and q=-4t^5/5+O(t^7), so the cusp is A4.
++At ±1, H'=3t²+13t^12=16. In a Morse coordinate for p, the first odd
++coefficient of q after removal of its even part is nonzero of order three:
++q'=p'H implies that coefficient is a nonzero multiple of H'(±1).
++Thus both germs are A2. Coprime degrees 4 and 17 imply birationality
++(the function-field degree divides both degrees); p makes the map proper.
++
++Here is a complete finite collision check, performed over QQ by `check.py`.
++Write q(t)=t A(v), v=t², and F(v)=v A(v)². Equal p-values at distinct
++parameters mean either z=-t or z²=2-t²; these exhaust the factorization
++
++    p(t)-p(z)=(t-z)(t+z)(t²+z²-2).
++
++For z=-t, the nonzero collisions are roots of
++
++    L(v)=A(v)/v²=4v^6/17-4v^5/15+4v/7-4/5.
++
++L is squarefree, avoids v=0,1,2, and gcd(L,1+v^5)=1. Hence these six
++v-values each give one ordinary node, with distinct slopes H(t),H(-t).
++For the second factor, define
++
++    B(v)=[F(v)-F(2-v)]/(v-1)^3.
++
++B is a squarefree degree-fourteen polynomial, avoids 0,1,2, and is
++coprime to F. Its roots pair under v <-> 2-v. Each pair gives precisely
++two distinct nodes, exchanged by q <-> -q. The simple zero of
++F(v)-F(2-v), with F(v)!=0, says that the two y-branches cross transversely;
++the x-coordinate v(v-2) is unramified away from v=1. Thus there are fourteen
++more nodes. gcd(L(v),L(2-v))=1 excludes triple collisions joining the two
++lists. Within either list a fibre has at most these four normalization
++points; a triple necessarily includes an opposite pair, already excluded.
++Finally A(1),A(2) are nonzero, so the cusps are isolated from other branches.
++All gcd assertions are exact in QQ[v], without numerical root classification.
++
++`check_distinct.py` is a second, different oracle at e=1/100. It eliminates
++t from p_e(t)=x and q_e(t)=y and computes the discriminant in y of the
++monic quartic equation. It has degree 51 in x, factors at the three critical
++x-values with exponents 5,3,3, and its residual is a constant times the
++square of a squarefree polynomial of degree twenty, coprime to those three
++factors. Away from critical x, all four branches are regular graphs, so an
++exponent-two discriminant zero is precisely one transverse node. A triple
++would have discriminant order at least six. This certifies the distinct
++member directly rather than inferring nodality from small numerical e.
++
++## One real corridor; actual node relations remove its detours
++
++For every real x in (-1,0), the four real roots are
++
++    t1=-b < t2=-a < t3=a < t4=b,
++    a=sqrt(1-sqrt(1+x)), b=sqrt(1+sqrt(1+x)).
++
++All four vertical values q(tj) are real. At x=-1 the pairs (t1,t2)
++and (t3,t4) collapse to -1 and 1. Their q-values are distinct because
++q(-1)=-q(1)!=0. At x=0 the pair (t2,t3) collapses to zero, while the
++other two values are distinct from it. Fix one nonsingular reference fibre
++in the corridor and its usual real geometric meridian basis, labeling
++meridians by tj rather than by the instantaneous order of q(tj).
++
++This corridor contains finitely many collisions. Every collision is an
++ordinary node by the audit. At a collision precisely two vertical points
++coincide, and every other vertical point is separated from them. The pair
++is therefore adjacent in the vertical real order close to the collision.
++Choose a small pair disk and a stem from the common fibre basepoint outside
++that disk. Detour the x-value by a consistently chosen semicircle. The
++local open braid is a half twist supported in that pair disk. Its Hurwitz
++formula, after tracking normalization labels, leaves one meridian unchanged
++and conjugates the other by its partner (with inverse for the opposite
++convention). The ACTUAL full-complement node relation is [g_i,g_j]=1,
++so the tracked meridians are the same group elements after the detour.
++The other two stems can be kept outside the disk and are fixed.
++
++If two nodes have the same x-value, their vertical pair disks are disjoint:
++a shared puncture would give a triple point. Their supported half twists
++commute and the identical argument applies simultaneously. At x=-1 the
++two cusp disks likewise are disjoint, despite equal critical x-values.
++Each cusp group can be based through the same reference corridor, ending
++in its own disk. We do not replace their product monodromy by one cusp.
++
++Induction through ALL corridor collisions gives one unchanged labelled
++frame g1,...,g4 at both ends, modulo the actual node relations. The local
++cusp disks at the endpoints contain exactly their indicated pair, so their
++based local groups are exactly the images of the pair subgroups displayed
++above. This is the degree-four version of the explicit supported-detour
++argument in reviewed C/244--245; the additional spectator puncture is fixed
++because the half twist has pair-disk support. No normalization tree alone
++is used to infer a group frame.
++
++Bounded x bounds all roots of p(t)=x and hence q(t). Thus the projection
++has no finite-base escape. Affine Zariski--van Kampen makes the generic
++four-punctured fibre group surject onto the full complement group G.
++Additional off-corridor node relations remain relations of G; they cannot
++invalidate the equalities or generation just established in G. We neither
++replace G by a neighbourhood group nor assert a presentation omitting
++those relations. Computing every off-corridor relator is unnecessary for
++this surjectivity and support argument.
++
++## All-index support inequality
++
++All positive meridians of the irreducible curve are conjugate, so each gj
++has support size w. Let A_i be the support of K_i. Then A_- intersects
++A_0 in at least supp(g2), and A_+ intersects A_- union A_0 in at least
++supp(g3). The union of the three A_i is the support of G, hence the whole
++letter set by transitivity and mu>1. Inclusion-exclusion gives
++
++    mu <= |A_-|+|A_0|+|A_+|-2w = w+sum_i delta_i.
++
++This proves FF for every finite transitive action at once. No proposed
++positive-defect action of the full marked group can survive this argument.
++Local-neighbourhood N1/F_s models lack exactly this fibre surjection plus
++corridor acquisition and are not counterexamples.
++
++## Marked transport to the exact nonsymmetric member
++
++Consider the displayed polynomial family (p_e,q_e), e in C. Outside finitely
++many e, it has precisely the same A4+2A2 cusp types and twenty ordinary
++nodes, isolated from the cusps. This good locus is Zariski open: bad
++collisions, extra preimages and tangent coincidences are algebraic incidence
++conditions; infinity escape is excluded by coprime fixed degrees (4,17).
++The coefficients are bounded locally and leading coefficients are fixed;
++as |x| grows, the four leading q-values are proportional to the distinct
++fourth roots raised to the seventeenth power. The cusp types have fixed
++nonzero characteristic coefficients on the good locus. The exact audits
++show that both e=0 and e=1/100 belong to it. A complex line minus finitely
++many points is path connected; no claim that the real interval is good
++is needed.
++
++Along a path in this locus label the nodes and cusps continuously. At
++infinity the parametrized projective branch has orders (13,17), one fixed
++Puiseux pair, and fixed intersection multiplicity 17 with the infinity
++line. The standard simultaneous point resolution therefore has constant
++configuration along the path, both at the finite A4/A2/nodes and for the
++curve together with the infinity line. Local centres move as sections.
++A horizontal field tangent to the resolved divisor strata trivializes
++this proper family over small parameter intervals; patch along the compact
++path and descend the exceptional fibres. This gives a marked ambient
++homeomorphism of (C²,C), preserving positive meridians, the three cusp
++subgroup inclusions and the infinity marking. This repeats the construction
++of reviewed C/258--260 with fixed pair (13,17). In particular both repeated
++meridians in the spanning path are transported by ONE homeomorphism.
++
++## Source scope, controls, and first remaining gap
++
++If this curve is the complete irreducible ACTIVE support of an actual
++plane Keller source within the reviewed saturated-source contract, that
++contract gives mu-w-sum(delta_i)=1+u>0. FF contradicts it. Inactive
++decorations are allowed only as in that existing contract. No Keller map
++is manufactured by the deformation; the same source action and markings
++are transported on the complement. Unrestricted quartic admission, mixed
++active supports, row 8c and JC2 remain open.
++
++Closest controls: N1/F_s in bp1-ff-review-theorem-e-residue; dirty basis in
++w4r3-gen-p-shelling. The former omits full-complement relations. The latter
++mixes connector bases; here a single real corridor, supported local detours,
++and then one ambient isotopy supply every occurrence of every meridian.
++
++Decisive review obligations: pair-supported transport with four punctures;
++separate cusp groups at the coincident outer critical x-value; and marked
++transport across the connected good parameter locus. The exact anchor and
++its all-action inequality are the primary review target.
+diff --git a/research/coord-20260924/quartic-417-full-complement/check.py b/research/coord-20260924/quartic-417-full-complement/check.py
+new file mode 100644
+index 00000000..d2da84f0
+--- /dev/null
++++ b/research/coord-20260924/quartic-417-full-complement/check.py
+@@ -0,0 +1,31 @@
++"""Exact normalization-pair oracle for the quartic anchor, over QQ."""
++import sympy as S
++import json
++from pathlib import Path
++v,t=S.symbols('v t')
++p=t**4-2*t**2
++q=4*(t**7/S.Integer(7)-t**5/S.Integer(5)+t**17/S.Integer(17)-t**15/S.Integer(15))
++assert S.expand(S.diff(q,t)-S.diff(p,t)*(t**3+t**13))==0
++A=4*(v**3/S.Integer(7)-v**2/S.Integer(5)+v**8/S.Integer(17)-v**7/S.Integer(15))
++L=S.Poly(A/v**2,v)
++F=S.expand(v*A**2)
++D=S.Poly(F-F.subs(v,2-v),v)
++B,rem=S.div(D,S.Poly((v-1)**3,v)); assert rem.is_zero
++assert B.degree()==14 and L.degree()==6
++one=lambda a,b: S.gcd(S.Poly(a,v),S.Poly(b,v)).degree()==0
++assert one(L,L.diff())
++assert one(L,1+v**5)
++assert one(B,B.diff())
++assert one(L,L.as_expr().subs(v,2-v))
++assert one(B,F)
++assert all(L.eval(i)!=0 and B.eval(i)!=0 for i in [0,1,2])
++assert A.subs(v,1)!=0 and A.subs(v,2)!=0
++# Independent count: genus delta at infinity for coprime (4,17)
++# is (4-1)(17-1)/2=24. Finite cusps have total delta 4.
++assert L.degree()+B.degree()==24-4
++# Real roots isolate the full real corridor node events; x=v(v-2).
++Lints=S.polys.polytools.intervals(L,eps=S.Rational(1,10**8))
++Bints=S.polys.polytools.intervals(B,eps=S.Rational(1,10**8))
++out={'p':str(p),'q':str(q),'opposite_pair_polynomial':str(L.as_expr()),'complementary_square_polynomial':str(B.as_expr()),'opposite_pair_nodes':6,'complementary_square_nodes':14,'total_nodes':20,'cusps':['A2 at -1','A4 at 0','A2 at 1'],'exact_gcd_checks':'all passed','L_real_intervals':str(Lints),'B_real_intervals':str(Bints)}
++Path(__file__).with_name('check.json').write_text(json.dumps(out,indent=2)+'\n')
++print(json.dumps({k:v for k,v in out.items() if 'polynomial' not in k and 'interval' not in k and k not in ['p','q']},indent=2))
+diff --git a/research/coord-20260924/quartic-417-full-complement/check.json b/research/coord-20260924/quartic-417-full-complement/check.json
+new file mode 100644
+index 00000000..79ed176a
+--- /dev/null
++++ b/research/coord-20260924/quartic-417-full-complement/check.json
+@@ -0,0 +1,17 @@
++{
++  "p": "t**4 - 2*t**2",
++  "q": "4*t**17/17 - 4*t**15/15 + 4*t**7/7 - 4*t**5/5",
++  "opposite_pair_polynomial": "4*v**6/17 - 4*v**5/15 + 4*v/7 - 4/5",
++  "complementary_square_polynomial": "32*v**14/289 - 448*v**13/289 + 1382528*v**12/65025 - 3782912*v**11/21675 + 21392896*v**10/21675 - 52820992*v**9/13005 + 380789632*v**8/30345 - 4487240704*v**7/151725 + 24336487424*v**6/455175 - 11204132864*v**5/151725 + 3261897824*v**4/42483 - 2478805376*v**3/42483 + 434222592*v**2/14161 - 423862528*v/42483 + 192393728/127449",
++  "opposite_pair_nodes": 6,
++  "complementary_square_nodes": 14,
++  "total_nodes": 20,
++  "cusps": [
++    "A2 at -1",
++    "A4 at 0",
++    "A2 at 1"
++  ],
++  "exact_gcd_checks": "all passed",
++  "L_real_intervals": "[((-4141/3394, -45296/37125), 1), ((16014/12799, 11551/9232), 1)]",
++  "B_real_intervals": "[((7572/10819, 8155/11652), 1), ((15149/11652, 14066/10819), 1)]"
++}
+diff --git a/research/coord-20260924/quartic-417-full-complement/check_distinct.py b/research/coord-20260924/quartic-417-full-complement/check_distinct.py
+new file mode 100644
+index 00000000..fd6ea555
+--- /dev/null
++++ b/research/coord-20260924/quartic-417-full-complement/check_distinct.py
+@@ -0,0 +1,17 @@
++import sympy as S
++from pathlib import Path
++import json,time
++x,y,t=S.symbols('x y t'); e=S.Rational(1,100)
++p=t**4+4*e*t**3/3-2*(1+e)*t**2
++q=S.integrate(S.diff(p,t)*(t**3+t**13),t)
++r=S.rem(q,p-x,t)
++f=S.resultant(p-x,r-y,t)
++d=S.Poly(S.discriminant(f,y),x)
++print('discriminant degree',d.degree(),flush=True)
++cusp=S.prod((x-p.subs(t,c))**m for c,m in [(0,5),(1,3),(-1-e,3)])
++rem=S.div(d,S.Poly(cusp,x)); assert rem[1].is_zero
++coeff,factors=S.sqf_list(rem[0]);print('remaining factors',[(g.degree(),m) for g,m in factors],flush=True)
++assert len(factors)==1 and factors[0][1]==2 and factors[0][0].degree()==20
++N=factors[0][0];assert S.gcd(N,S.Poly(cusp,x)).degree()==0
++out={'epsilon':str(e),'p':str(p),'q':str(q),'implicit_equation':str(f),'node_x_polynomial':str(N.as_expr()),'discriminant_degree':d.degree(),'node_degree':N.degree(),'node_squarefree':True,'cusp_disjoint':True}
++Path('research/coord-20260924/quartic-417-full-complement/distinct-anchor.json').write_text(json.dumps(out,indent=2)+'\n')
+diff --git a/research/coord-20260924/quartic-417-full-complement/distinct-anchor.json b/research/coord-20260924/quartic-417-full-complement/distinct-anchor.json
+new file mode 100644
+index 00000000..92ea36d2
+--- /dev/null
++++ b/research/coord-20260924/quartic-417-full-complement/distinct-anchor.json
+@@ -0,0 +1,11 @@
++{
++  "epsilon": "1/100",
++  "p": "t**4 + t**3/75 - 101*t**2/50",
++  "q": "4*t**17/17 + t**16/400 - 101*t**15/375 + 4*t**7/7 + t**6/150 - 101*t**5/125",
++  "implicit_equation": "-256*x**17/83521 - 6953426166791*x**16/1131955200000000 - 135065035720693*x**15/43891875000000000 + 4901863*x**14/30951900 + 3422060577422613521*x**13/3342805200000000000 - 2036876491*x**12*y/124848000000 + 36686106837594784052427221*x**12/16452869343750000000000000 - 91875587164171681*x**11*y/658378125000000000 - 21645117260848324981748147*x**11/731238637500000000000000000 - 3799101234906415933484111*x**10*y/10369455468750000000000000 - 28129114232394423399999457819*x**10/1296181933593750000000000000 - 383741360780807586412271*x**9*y/1382594062500000000000000 - 55030297651327871785003020314083*x**9/571616232714843750000000000000 - 20162389*x**8*y**2/12240000 + 40700490016666848421028637313*x**8*y/35552418750000000000000000000 - 39860411282426593686069233241302881*x**8/190538744238281250000000000000000 - 3010823106771259*x**7*y**2/48410156250000 + 18963242186196187002195393226697*x**7*y/3062229818115234375000000000000 - 48696913299232936372366493083063284281*x**7/200065681450195312500000000000000000 - 120900774384841398010877969*x**6*y**2/171553491210937500000000 + 53562142898124611184162521237419*x**6*y/3645511688232421875000000000000 - 67001352365747199989909513261041592713093*x**6/463009148499023437500000000000000000000 - 52308689529128782819215831793219*x**5*y**2/14191005706787109375000000000 + 5591932770507481562422813345592921977*x**5*y/306222981811523437500000000000000000 - 15865711830190526367871261882685501992919*x**5/459334472717285156250000000000000000000 + 13*x**4*y**3/300 - 8990663070266663005681001011093393*x**4*y**2/857767456054687500000000000000 + 2705857828755890274353960169535744601*x**4*y/236229157397460937500000000000000000 + 6714517901*x**3*y**3/4746093750 - 8323580976300787185061138763422959371*x**3*y**2/482494194030761718750000000000000 + 15865711830190526367871261882685501992919*x**3*y/5512013672607421875000000000000000000000 + 17341305865747955533*x**2*y**3/2402709960937500000 - 85571218087590389447666548832849900088547*x**2*y**2/5210937295532226562500000000000000000 + 1803857527680840550755650539*x*y**3/152046489715576171875000000 - 42858410089686958412206485541834383601103*x*y**2/5108762054443359375000000000000000000 + y**4 + 112149520093566884095236550585181382443*y**3/18319701429605484008789062500000000000 - 16346458764357129507344128988992755388806438619*y**2/9186689454345703125000000000000000000000000",
++  "node_x_polynomial": "x**20 + 896917248587*x**19/4050000000 + 1067085403473057388199773*x**18/65610000000000000000 + 1014414568318008053294968471798411*x**17/2152828125000000000000000000 + 210362607966229681415392191587263348422492797*x**16/29426469433593750000000000000000000000 + 113092895188876057292122409682409798071613513916881943*x**15/1738000850921630859375000000000000000000000000 + 237818846070027113958443007301414868597906896090361027852414303*x**14/628473521985054016113281250000000000000000000000000000 + 10257552909116476462722916748118719466083959900101393161880956637598547*x**13/7456985636834381148219108581542968750000000000000000000000000 + 794824115441258977917296242522527100766535768225030300627628655177826642668691407*x**12/369959699907445734716020524501800537109375000000000000000000000000000000 - 1899383106955627745834363369321339277461794632820117955644794529870325471286087868069*x**11/221975819944467440829612314701080322265625000000000000000000000000000000000 - 9093188453613933363435507441573077848827205120986125316818778383803892577591443450213573*x**10/115098573304538673022761940956115722656250000000000000000000000000000000000000 - 10374997779148189603837203697834316609897531701702494692192794510729341338681041040371124791*x**9/31076614792225441716145724058151245117187500000000000000000000000000000000000000 - 894807237716386076177143951572265151512950741508227816494662444328210393052924963042587708616803*x**8/932298443766763251484371721744537353515625000000000000000000000000000000000000000000 - 146927557518304211502476450506929360615841080986762767285721083027779651761353195364638621217395153*x**7/72512101181859364004340022802352905273437500000000000000000000000000000000000000000000 - 597502249001408683276540845188191408555883420023149225969187721833282142146522575845203738065600395497*x**6/186459688753352650296874344348907470703125000000000000000000000000000000000000000000000000 - 3898048246734110640043577930667849095723582371466652122634943382343674135650649057581120491912338944699321*x**5/1027859034252856484761519823223352432250976562500000000000000000000000000000000000000000000000 - 1594305000882556991929534509043293246292729842581138519623521043313511700807712773035125336303651644018067*x**4/481808922306026477231962417135946452617645263671875000000000000000000000000000000000000000000 - 954868823877694243992836185627957963070872137532037591079262097270398302649770104544470733958797646880593087*x**3/462536565413785418142683920450508594512939453125000000000000000000000000000000000000000000000000 - 195668255504939777735881113685077988337988995803277042474741773052263703146333931788288883339135900431849433*x**2/224750517693773283839982468634843826293945312500000000000000000000000000000000000000000000000000 - 66062882408338089293920593687977343990820324991438317300662403449324111465035871963908430443070953809364430468247*x/297344934908862054520296806003898382186889648437500000000000000000000000000000000000000000000000000000 - 1527551814598097462144244438775277371095827732475193063697037362675191027081002330698998243751889285052578955717/58997010894615487007995398016646504402160644531250000000000000000000000000000000000000000000000000000",
++  "discriminant_degree": 51,
++  "node_degree": 20,
++  "node_squarefree": true,
++  "cusp_disjoint": true
++}

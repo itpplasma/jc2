@@ -1,0 +1,25 @@
+LIB "primdec.lib";
+// Independent oracle (Singular, different engine from sympy.solve):
+// P=u^2+f*p1, Q=u^3+eta*u+f*q1, deg p1,q1<=N; J=P_f Q_u - P_u Q_f.
+// Coefficient ideal of nonconstant part of J, over Q(eta).
+option(redSB);
+int N=3;
+int nv=(N+1)*(N+2) div 2;
+ring R=(0,eta),(a(1..nv),b(1..nv),t,f,u),dp;
+poly p1=0; poly q1=0; int k=1; int i; int j;
+for(i=0;i<=N;i++){for(j=0;j<=N-i;j++){p1=p1+a(k)*f^i*u^j; q1=q1+b(k)*f^i*u^j; k++;}}
+poly P=u^2+f*p1; poly Q=u^3+eta*u+f*q1;
+poly J=diff(P,f)*diff(Q,u)-diff(P,u)*diff(Q,f);
+matrix C=coef(J,f*u);
+ideal I; int m=0;
+for(i=1;i<=ncols(C);i++){ if(C[1,i]!=1){ m++; I[m]=C[2,i]; } }
+poly J0=subst(subst(J,f,0),u,0);
+"constant term J(0,0) ="; J0;
+ideal Ik=I, t*J0-1;
+ideal G=std(Ik);
+"Keller (J0!=0) ideal std:"; G;
+ideal I0=I, J0;
+list L;
+"number of minimal associated primes of J==0 locus:"; size(L);
+
+quit;

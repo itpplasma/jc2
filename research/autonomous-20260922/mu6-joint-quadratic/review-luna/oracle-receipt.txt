@@ -1,0 +1,24 @@
+# Independent oracle receipt — joint quadratic candidate
+
+Frozen candidate base: `8f64b9b5b39a5c8edc00d0f447338cb81281fada`
+Frozen candidate SHA-256: `a5a660541fbb4f13fbc3ae3cb150dd15429bedff8af919e7b2760b28abd1c0f1`
+Oracle SHA-256: `2a2c39b593399b6f82b79476f24ec533ceb3a72046da7062a3713ca764529fe1`
+Runtime: `/Users/ert/code/infra/.venv/bin/python` Python 3.14.6; SymPy 1.14.0
+
+Command:
+
+    /Users/ert/code/infra/.venv/bin/python -B independent_oracle.py
+
+Result: 33 check PASS lines plus the terminal PASS line, 0 failures.
+
+Scope: exact old `(6,9)+(2,3)` free-quadratic control in the candidate's
+`V=y^2-4x^3+4x` frame (parametrization, four simple nonzero node roots,
+nodal cubic, monic quadratic relation, fixed-line restrictions, distinct
+transverse origin fibre, and several translated fibres); a different-centre
+one-place toy pair; and the negative mutation
+`(x,(x-1)y^2-1)` (length-two special intersection, escaping `C*` chart,
+positive-dimensional fibre, and two projective infinity support points).
+
+The oracle is behavioral/control evidence only. It does not certify the
+universal pencil argument, the source adapters in the RED-μ6 packet, or the
+Theorem-E compactification.

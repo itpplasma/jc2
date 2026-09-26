@@ -1,0 +1,46 @@
+{
+  "freeze_replayed": true,
+  "sympy": "1.14.0",
+  "cases": [
+    {
+      "g": 1,
+      "discriminant": "-27*t**4",
+      "u_q_residues": [
+        "-I/3",
+        "I/3"
+      ]
+    },
+    {
+      "g": 2,
+      "discriminant": "3125*t**6",
+      "u_q_residues": [
+        "-I/5",
+        "I/5"
+      ]
+    },
+    {
+      "g": 3,
+      "discriminant": "-823543*t**8",
+      "u_q_residues": [
+        "-I/7",
+        "I/7"
+      ]
+    },
+    {
+      "g": 4,
+      "discriminant": "387420489*t**10",
+      "u_q_residues": [
+        "-I/9",
+        "I/9"
+      ]
+    },
+    {
+      "g": 5,
+      "discriminant": "-285311670611*t**12",
+      "u_q_residues": [
+        "-I/11",
+        "I/11"
+      ]
+    }
+  ]
+}

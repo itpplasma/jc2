@@ -1,0 +1,20 @@
+{
+  "job": "UFC/relative-picard/linebundle-triviality",
+  "base": "89c38626386f21f571971dd9279c9006487d414e",
+  "source_ref": "working-tree; base is checkout HEAD at task start",
+  "result": "research/jobs/UFC/relative-picard/linebundle-triviality/result.md",
+  "result_sha256": "48d271b0faa331882817ec2bb559a6b01d95c2d09b4f017173d31f9610f0f4c2",
+  "candidate_patch": "research/jobs/UFC/relative-picard/linebundle-triviality/candidate.patch",
+  "candidate_patch_sha256": "9adfdd0086297c94a10cfa7d412017104153cbbdbec9c1e6baacffd8ecd1d6cf",
+  "input_hashes_worktree": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "165335561f62f03896dc7cb58f3674a92dfccdb574215c57eba5213c58937304",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/UFC/relative-picard/normal-function/result.md": "1321639234485699ac498aab0e78820e120643b2512eb6b65e6f3745499929cd",
+    "research/coord-20260924/queue/ufc/strong-dicritical-budget/result.md": "2f07863c728d3a4bd0cb81750441caf45ad348435fa7d96456d4fce69766e4b0",
+    "research/coord-20260924/UFC-cross-component-gluing/result.md": "8be9ed7c8ff011fa5de210cb64da6cd89152f04ee9d5721a1c72b1a71dce3eb1",
+    "research/coord-20260924/UFC-cross-component-gluing/review-luna-low/review.md": "bb8f975830660c2c492719b981f803addde3ae547418bd4a0aef48517e76cb14"
+  },
+  "review_status": "No new independent review claimed; packet reuses the independently reviewed evidence named above."
+}

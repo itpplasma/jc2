@@ -1,0 +1,19 @@
+{
+  "job": "UFC/nonlinear-branch-coupling/finite-source-units",
+  "base": "833717f0135066a6b0e11a473b77b2f3be62327a",
+  "source_ref": "working-tree inputs pinned by SHA256 below; checkout HEAD was the stated base",
+  "claim_scope": "For each finite P-fibre of an actual polynomial Keller pair, the affine fibre divisor is smooth, reduced, and a disjoint union of irreducible components; Q is unramified on every component and each finite Q-level divisor is reduced or empty. This does not assign compactification branch labels to affine components or bound k_D0.",
+  "result": "research/jobs/UFC/nonlinear-branch-coupling/finite-source-units/result.md",
+  "result_sha256": "deb5df12ee4b2a104305abe28fe3ce22084fa61a20d3f7fad32777d3ec083565",
+  "candidate_patch": "research/jobs/UFC/nonlinear-branch-coupling/finite-source-units/candidate.patch",
+  "candidate_patch_sha256": "881eb36342d692d41ada1fdc73769b550a2c66bef094c6387d2a03a08b325885",
+  "inputs_worktree": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "f334f08ed5dcb1d045a82fc805fe4047f7537fb2ac4890bf2497588ce7564734",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/queue/ufc.yaml": "ea594b5ac1be0fa6dca38801c1b71f599a141485216624af756c541971aa85de",
+    "research/coord-20260924/queue/ufc/source-contact-ramification/result.md": "23f4af889cd6c5c2278fcbb9054b719bff9d747755f4b0e38341e80f4924b35d",
+    "research/coord-20260924/queue/ufc/vertical-specialization/result.md": "8ee76d94cd2cf7afbad7011c44bd522c7b65f7a552226f7d1c77823a709d5a19"
+  },
+  "review_status": "No fresh independent review claimed; no authoritative status or plan was changed."
+}

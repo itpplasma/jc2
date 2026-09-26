@@ -1,0 +1,61 @@
+{
+  "task": "independent audit of W16 source-open denominator ideal",
+  "review_path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md",
+  "candidate_path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925",
+  "base_commit": "7e1db32b30944d129a72fed76bbfc66fb66c661d",
+  "base_commit_exists": true,
+  "head_equals_base": false,
+  "main_equals_base": false,
+  "candidate_hashes": {
+    "result_sha256": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+    "result_bytes": 10583,
+    "freeze_sha256": "825a252fb8dbc9b628d259bc8ea1b116b9c364e198dbe0a3ba2b877992f4abfe",
+    "result_patch_method": "git diff --binary --no-index /dev/null <candidate result.md>",
+    "result_patch_sha256": "2228d4599bae1a33572190e8d8837db424112a12e202837eb1eb0fee66ce7ac1",
+    "result_patch_bytes_actual": 11135,
+    "candidate_freeze_records_result_patch_bytes": false,
+    "candidate_freeze_expected_result_sha256": "70418ff4ccb9a8ba268c69126d488d4eafdfe79bd43ea061dfa0f721b8238a24",
+    "candidate_freeze_expected_patch_sha256": "c495c3b449893f2fd9f05f19b6d1e40458302fef4a629fcb1c6177e14730c410",
+    "candidate_freeze_matches_live_result": false
+  },
+  "verified_candidate_frozen_base_input_hashes_sha256": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "91cd78f91ff8e427792de95fa598dcfb694d570c21d6e497188b27ec6f174ee7",
+    "docs/queue/w16.yaml": "ea1a9eac8b043f879bbb327b35d7e73645e372d9ea47ddf0be552758845cc250",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+    "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+    "research/jobs/W16/inverse-consumer/finite-normalizer-map/result.md": "f8c6a99e7223754efa00296eb1fcf98b3ebc10c1fe538cdd6df2f5b3a0e3e955",
+    "research/jobs/W16/inverse-consumer/finite-normalizer-map/freeze.json": "da0832ef39238dbaaf51e691f800ba3d19cc520613226f9058405e5ad76d7863",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/result.md": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+    "research/jobs/W16/chart-coverage/singular-points/result.md": "5f440de433ab8b62252c697b61effa3158e87a3af009a192c99bd4178c0c1830",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+    "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/result.md": "e06de44b03d045a8fedfd1165691ae53b2b1f2503ba802dc8cc9443255233b12",
+    "research/jobs/W16/strategy-astra-max-20260925/children/derivation-finiteness/review-independent-luna-low/review.md": "efbb551e0ec17e6893bebb5e83238cc48dfeb348c0df36f5de4ed93068d8555a"
+  },
+  "immutable_archive": {
+    "path": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:docs/route-ledger.md",
+    "sha256": "afdce1a2ff7ea27f32cc50f9bf9cc560e5e1a40e8151647408693fc9cd28faa3",
+    "verified": true
+  },
+  "initial_aggregate_worktree_snapshot": {
+    "replayed": false,
+    "note": "The shared worktree changed since the candidate freeze. Individual listed inputs and the candidate patch were reverified; the task-start aggregate status/patch digest was not reused."
+  },
+  "review": {
+    "verdict": "MATHEMATICAL PASS; the only substantive issue (consumer scope wording) is corrected in the live result",
+    "sha256": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+    "result_only_worktree_patch_method": "git diff --binary --no-index /dev/null <review.md>",
+    "result_only_worktree_patch_sha256": "d024f9ea994675f0e75199a0cc0b85bedccabc48bed7df553b97399511c785e7",
+    "result_only_worktree_patch_bytes": 7740,
+    "fresh_independent_review": true,
+    "promotion": "none",
+    "candidate_freeze_refresh_needed": true
+  },
+  "head_at_review": "0265b273f8eb239c1f08e6df1e0d32f402ffe4f2",
+  "main_at_review": "0265b273f8eb239c1f08e6df1e0d32f402ffe4f2",
+  "base_is_ancestor_of_head": true,
+  "base_is_ancestor_of_main": true
+}

@@ -1,0 +1,34 @@
+{
+  "task": "W16/strict-delayed/common-root-network",
+  "reviewer": "independent-proof-audit-gpt-6",
+  "base_commit": "7c5a216578e7f41fe57226079e6d3c55d95c809a",
+  "review_head_at_audit": "638e6689db33b17fec5a14e9947e5e32feec6b5d",
+  "candidate_path": "research/jobs/W16/strict-delayed/common-root-network/result.md",
+  "candidate_sha256": "ef71071760133d0ecb0517e8a8a8a91ffd6420959cdf7d718438dae540194a4a",
+  "candidate_freeze_path": "research/jobs/W16/strict-delayed/common-root-network/freeze.json",
+  "candidate_freeze_sha256": "b0dd223e315fced7b4d1945e49723d611cb21d742bdeccaa67c300f9c29d5047",
+  "candidate_patch_path": "research/jobs/W16/strict-delayed/common-root-network/candidate.patch",
+  "candidate_patch_sha256": "f48bbf3789abccf1fed621f6a3c479b3f1a9f3a74eb417a32d3f3c5426df893e",
+  "review_path": "research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md",
+  "review_sha256": "ca0607aaa0424adce8d90959b1fda023c680c681928112454d7c20c4fbb1fdd4",
+  "verdict": "PASS WITH SCOPE",
+  "first_invalid_implication": null,
+  "scope": "Independent audit of the all-order recurrence and global exactness criterion in the selected q_chart=1,n=3,beta=s strict carrier, including the forced Kummer equation, deg(R)<=3d profile classification, and polynomial controls. Exactness-passing profiles remain open under the same-pair power/Jacobian and all-membership system. No chart admission, q>1 transfer, literal C[P,Q]-integrality, W16, or JC2 conclusion.",
+  "hash_audit": {
+    "base_exists_and_is_ancestor": true,
+    "result_and_patch_match_frozen_hashes": true,
+    "input_files_matching": 15,
+    "input_files_total": 17,
+    "changed_shared_inputs": {
+      "docs/queue/w16.yaml": {
+        "frozen_sha256": "a17fdd6e0831925a218f25a974edc7506577a2c26c514f32b9fe33ccf728b63d",
+        "current_sha256": "c4d0760d75bd30b8f585fd89dff4a29070f7da6311388dceeed507813184a17a"
+      },
+      "docs/proof-graph.yaml": {
+        "frozen_sha256": "52f1c4a87b5632d6ad780af5321f7f888223c10362d14cb9870e442aca24c2f8",
+        "current_sha256": "3b6049d6e0dcfc6a9ec051454c5da68f57aa8a2fb02d394c20d85c56867673cf"
+      }
+    },
+    "base_blob_ids_match": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "base_commit": "5082c318e229cda86c9c31732bf068b688347b08",
+  "result": "research/jobs/W16_REFILL/q2-even-diagonal/retained-line-3jets/result.md",
+  "result_sha256": "eec6dad163f18e1975b3e3d9aa559043f457d7a6e3f454dd6d2557a3082d16a0",
+  "candidate_patch": "research/jobs/W16_REFILL/q2-even-diagonal/retained-line-3jets/candidate.patch",
+  "candidate_patch_sha256": "0b757a4f95b3b0157f42451301ca877254e6fbc52596a7616fd189c1925c9e1c",
+  "inputs": {
+    "research/jobs/W16/q2-weight-residual-control-20260925/result.md": "b278f52b2ea1adbe2cdb3135b10c54f7e3400fa559a4892d11abbd8af3666e56",
+    "research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md": "5c51071014f95c6928248cf784c7114fde52f43d494744799433ec22c3d4d0f1",
+    "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490",
+    "research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/result.md": "c855c5607c68f113e6c13ef81324aef9bdd9d7fd66e8d95e55450c4a6b1eaa95",
+    "research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/review-independent-luna-current/review.md": "03e36fc02a93755936819552185de36149235f399069c7d39da51fb0c8db58a9",
+    "research/jobs/W16_REFILL/q2-even-diagonal/two-boundary-jet-coupling/review-independent-luna-current/erratum-2026-09-25.md": "49b357451b9ea665759c762f9bb74f0d5010349c8440ffa89f2314bb90c3554d"
+  },
+  "replay": "From the frozen base, run: git apply --check candidate.patch && git apply candidate.patch. The patch adds result.md only."
+}

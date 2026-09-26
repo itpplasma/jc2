@@ -1,0 +1,45 @@
+{
+  "task": "W16/all-row-algebra/intersection-syzygies",
+  "base_commit": "e9e7c47435aab547c6377a7af2ab6795c1bb414e",
+  "observed_head_at_start": "13e9475e0559624a7f0b8c7684cb8c14caa5e6a9",
+  "relevant_tree_diff_from_base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope_note": "All listed source and review files have the same bytes at the base and observed worktree. The relevant tracked tree diff is empty. No sibling resultant-eliminant artifact was read or used.",
+  "inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256_at_base_and_worktree": "bd5c6a3480e7b6be538e741b0e1b0e4177cdbe13c2fbd0c7702922809feabd01"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256_at_base_and_worktree": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/agent/review-and-evidence.md",
+      "sha256_at_base_and_worktree": "bfaf637f5e140ecb1c714afb7b3a7675a9c4a09ee627dd844616cd5d965461d3"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md",
+      "sha256_at_base_and_worktree": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md",
+      "sha256_at_base_and_worktree": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md",
+      "sha256_at_base_and_worktree": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "sha256_at_base_and_worktree": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md",
+      "sha256_at_base_and_worktree": "591477998e0838d248bfb89851633ce24e0c7d2de8c341e775cecb6be4040605"
+    }
+  ],
+  "result": "result.md",
+  "result_sha256": "4a5df339a14df27cf4f4e15768c85ccad3f6e84806303a0b1da5330654c1dd85",
+  "result_status": "AUTHOR-PROOF",
+  "independent_review": "Not performed; no self-review claimed."
+}

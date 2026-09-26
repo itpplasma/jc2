@@ -1,0 +1,19 @@
+{
+  "base_commit": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "head_at_freeze": "ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3",
+  "inputs_sha256": {
+    "research/coord-20260926/replenishment/normalized-curves-proposal.md": "4b039cc4ae0f7f52e331ba9b447234ddb59ffa3fc3f20861ce8382ded0c6ed89",
+    "research/coord-20260926/replenishment/freeze.json": "ec5a049d583b814e777fa132dba7ff622c6d83656d9f110316ec9538b49df748",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+  },
+  "input_worktree_patch_sha256": "a3f5b82bc4e1a6739dab9375ec6c30da10a54fd4176480c76c557a38f1d28aa3",
+  "outputs_sha256": {
+    "result.md": "e9812c7720404c041074c328df59210964979192fe35a062aa89cafe3aff6d86",
+    "controls.py": "2bd0b57bd574863c38ed4d9dc9ef42b676f0e30748be6d2751960020d8049649",
+    "controls-output.json": "a60d995a941d20cfd48b9d36ce968e11c64eccbee4bccb5bd7176ab467d317b0"
+  },
+  "normalization_lemma_A": "assumed, separately audited",
+  "status": "author proof; fresh independent Luna review required",
+  "controls": "Exact representative arithmetic; universal result is derived in result.md.",
+  "scope": "No source transfer from formal or non-Keller controls; no promotion."
+}

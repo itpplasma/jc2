@@ -1,0 +1,37 @@
+{
+  "base_commit": "67437d63ddfd2cb5b5b9182b9365fee6d95db0a8",
+  "tracked_context": {
+    "AGENTS.md": "a3b8f39b3c6a0ef30bdaaf6c1912e949c0c419b2d792b950ebfd805d4dc6f535",
+    "docs/frontier-index.md": "915ccd4b03b1ad1505c094d3f075765141fffa3b452bc51ba0ea2cca87cdd81c",
+    "PLAN.md": "110b5b1d3f7e632e0a478f5b11b08fefb4eba5fbe2f53973353524873020b81b",
+    "docs/proof-graph.yaml": "2b2326997e4ff68111dd663a92e829736be24c10fdb21c9c6504bd20a8fbdac2",
+    "docs/route-ledger.md": "05b911c26f93709ae5b8b9dbd48d5e787215ce2ee4c9a1c09f798bd554a61efa"
+  },
+  "frozen_uncommitted_inputs": {
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/result.md": "f022bbda26ca9dd490e411b996eb7bfbbd7802bc6407543bce90f806d9e2d2b4",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md": "95e4ad2f0282251b270b105941c5e261de04ca7463f352db7c306f4842896da7",
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/freeze.json": "ad72fbda8375aabc2b7860319ce3367295dc1e4d1c5fa8a0199fdbac06e99672",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md": "884c550906c41d8bf4e43714bb81ef985469257588cf395498756dbe548e500f",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/review-luna/review.md": "c075928f68240e2dd0b4f5a2437881b3fcea4f4db48885c0724e3c3075889fca",
+    "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/freeze.json": "ff648d40314575fd33004287c48b7c2ab91920041ab69868d6b0a9c3dd33aeda",
+    "research/coord-20260924/row8c-actual-adapter/proof.md": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+    "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa",
+    "research/coord-20260924/row8c-actual-adapter/freeze.json": "aacc6e1e7f395e5677ef03157c457569d9f4e42ded73bc38a4f827516bbe5ec4",
+    "research/connector-20260923/multi-active-saturation/proof.md": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313",
+    "research/connector-20260923/multi-active-saturation/review-luna/review.md": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49",
+    "research/frontier-global-20260920/C/287-intersecting-union-source-core-budget.md": "ec5748361dc1cc66558ca64043289bf564d46aa13a6c20b2f1565b91b468652f",
+    "research/frontier-global-20260920/C/288-luna-review-intersecting-union-source-core-budget.md": "f4c1140baaa8bc2fdb2399a28952ac213934b7706a53c75d4dc14321559105a7",
+    "research/coord-20260922/bp1-row8c-nodal-transport-repair/proof.md": "f540e1c9d860b3f881e3bf353ed67fc0e4a489c848a39c876de6db264e807596",
+    "research/coord-20260922/bp1-row8c-nodal-transport-repair/review-luna-max/review.md": "5804e04ee2ce7f57d988dcec2858700aaaa60f867a278bb92d0f1f0185428d09",
+    "research/coord-20260922/bp1-row8c-correction-word/result.md": "3ed472f8689f9fa7626e36aee95dd7c432c9044d87e56772d5ffc8e62ba22f78",
+    "research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md": "ea520f698e33ed9518f2a666857f5aca2613ba851fba207ba679f9c681b906cd",
+    "research/coord-20260922/bp1-row8c-full-link-fibre-control/proof.md": "d5a9a0cdf1a32e02333fb95c85d9192bab5c1f2e6ba1b4a67e127ea87e032477",
+    "research/coord-20260922/bp1-row8c-full-link-fibre-control/review-luna-low/review.md": "2f539e1200831090834ccbb790c69d092bda0145af433ee8faa47784a49e87d2",
+    "research/coord-20260922/bp1-row8c-fibre-adapter/proof.md": "529a3db2b1b302c046426e1cb377a4f84ae9e60f433c924f1e581ad385f005e6"
+  },
+  "notes": [
+    "The three G18/adapter packets are untracked at the frozen worktree; hashes pin their exact bytes.",
+    "C/287--288, the saturated multi-active core, and its review are also checked against their recorded freezes in the cited packets.",
+    "No synthetic action or arbitrary completion is treated as a realization of the actual split Keller carrier."
+  ]
+}

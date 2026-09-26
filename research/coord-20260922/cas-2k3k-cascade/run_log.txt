@@ -1,0 +1,23 @@
+k=1 p=2000003: status=infeasible: p_exp=3 fixed requires k>=3 fail_L=None residual=None
+k=1 p=1000003: status=infeasible: p_exp=3 fixed requires k>=3 fail_L=None residual=None
+k=1 p=7919: status=infeasible: p_exp=3 fixed requires k>=3 fail_L=None residual=None
+k=2 p=2000003: status=infeasible: p_exp=3 fixed requires k>=3 fail_L=None residual=None
+k=2 p=1000003: status=infeasible: p_exp=3 fixed requires k>=3 fail_L=None residual=None
+k=2 p=7919: status=infeasible: p_exp=3 fixed requires k>=3 fail_L=None residual=None
+k=3 p=2000003: status=inconsistent fail_L=1 residual=[0, 2000002]
+k=3 p=1000003: status=inconsistent fail_L=1 residual=[0, 1000002]
+k=3 p=7919: status=inconsistent fail_L=1 residual=[0, 7918]
+k=4 p=2000003: status=inconsistent fail_L=1 residual=None
+k=4 p=1000003: status=inconsistent fail_L=1 residual=None
+k=4 p=7919: status=inconsistent fail_L=1 residual=None
+k=5 p=2000003: status=inconsistent fail_L=1 residual=None
+k=5 p=1000003: status=inconsistent fail_L=1 residual=None
+k=5 p=7919: status=inconsistent fail_L=1 residual=None
+k=6 inconsistent 1 None
+seed=0: inconsistent fail_L=1 residual=[0, 2000002]
+seed=1: inconsistent fail_L=1 residual=[0, 2000002]
+seed=2: inconsistent fail_L=1 residual=[0, 2000002]
+seed=3: inconsistent fail_L=1 residual=[0, 2000002]
+seed=4: inconsistent fail_L=1 residual=[0, 2000002]
+seed=5: inconsistent fail_L=1 residual=[0, 2000002]
+--- zero-matrix structural check at final layer (k=4,5) ---

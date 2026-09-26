@@ -1,0 +1,364 @@
+{
+  "kind": "Astra Max strategy only; proposed source transfers and boundary contradictions are OPEN",
+  "base_commit": "aa7075096adf5dc8c985a58297827f37131e2a8e",
+  "frozen_at_utc": "2026-09-23T20:17:39.103774+00:00",
+  "strategy_sha256": "52c2d5fecc93179d3621d49e68b29343400700f0f0ca30b5f801ae18bd136adb",
+  "strategy_patch_sha256": "0eff3106962c8fb684c7644c798871ea0371e1780de8e337c46c3044f893390b",
+  "source_inputs_patch_sha256": "6d2e27932471e9e20721dc9d46c88f3bb3cf30ec2d3960728aebde49fb3080ae",
+  "source_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "c37fd3619c9314c660c7b91d2bab9ed0dacf7aa9507f0f98293069f7c512ca27",
+      "in_base": true
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "59a962a56151696de93394afa087874c6dd868d0ae968f457dde7019242104a5",
+      "in_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+      "in_base": true
+    },
+    {
+      "path": "docs/control-normalization.md",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "in_base": true
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "sha256": "6676d87bf336f3e41a89842d9ce6ccc7932251e5509bde1543e45bb22bc0527a",
+      "in_base": true
+    },
+    {
+      "path": "docs/repo-atlas.md",
+      "sha256": "5dccc8e081a74f1f59fa9f48bca6e7fe1a18259ed99ffa4ed67043d595b95065",
+      "in_base": true
+    },
+    {
+      "path": "docs/results-registry.md",
+      "sha256": "a7b28b05d7089c2d15fe4d6b49afa27bdcb23430f4043ed0fc78e09b74f70754",
+      "in_base": true
+    },
+    {
+      "path": "docs/strategy-review-20260922-coordinator.md",
+      "sha256": "99136f4bc98b453e2d5f5f04443d78088c7edd333b09bf8d5ba1705c37e4c653",
+      "in_base": true
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/darboux-triad/contraction-countercontrol-max.md",
+      "sha256": "5eded084e5c5d53d658d935ac17d8927eff06f43499d6577afe41cf7f9da5dfe",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md",
+      "sha256": "876fc7f5124dc75b4c5972e987d4fe33712097691fd0630849536939d486bc19",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/elliptic-one-polar/proof.md",
+      "sha256": "9e4ce65f44d436baf7d8299f1e28efdaf9628e3b79144e90b2d89a713e2bbfe7",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/elliptic-one-polar/review-astra/review.md",
+      "sha256": "5bb92a78ce57ab969db1ab493f1b99b9ca5a9123fd95a7d40ea04fad805e7da9",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/rational-three-polar-model/obstruction.md",
+      "sha256": "61e90303c1f443c33b490f050282ddc8e9e46401359824f7fd7a1ff0f2ac86c9",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/rational-three-polar-model/review-astra/review.md",
+      "sha256": "546b72eba79abcfab3067ea984ea485a03eb2d89a722d7bd4c37bb370d678eed",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/three-contracted-fibres/low-handoff.md",
+      "sha256": "e99fe60ad5d0911666502c04f16b1fb298786b9ba3b59ced14f319ca5bec065b",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/three-contracted-fibres/max-proof.md",
+      "sha256": "9f949cfe3428345144fe932e3c027c9767d559f116747542e916c861233da150",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/three-contracted-fibres/review-astra/review.md",
+      "sha256": "e040498df367404645ba37d1e2c8a2131af830dca290f0a29866534a2d6df440",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/triad-global-missing-divisor-low/handoff.md",
+      "sha256": "e5edfe839d9589b11177fd3bb98ffa4588f8fedb8a974f0ef251efd05d29fc74",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/two-polar-source-sections/proof.md",
+      "sha256": "fe535bb6f1f41070a07826738f65cda8a76a47e4cf0c508297fb73c24a30d837",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md",
+      "sha256": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/two-polar-source-sections/review-astra/review.md",
+      "sha256": "01c2c65055768bc8b3a7de6364c6a03c190f0e2e957bcd2e4eedb08315d92350",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md",
+      "sha256": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/universal-two-map-geometry-max/01-directional-ramification-bound.md",
+      "sha256": "aaf2125c0c8267ffc55cb64e2244a8b95f6cb206803ef0bdef97e4118aba3dac",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/universal-two-map-geometry-max/review-astra/review.md",
+      "sha256": "3125995e4b2cc4965981daf18f093f9d926a767ab7751b61c6023d7c39953d70",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/astra-row8c-global-bridge/check.py",
+      "sha256": "edad2d2ce3feebc858e0a0cd4c5e4fbfd662d191ecd5bcd8b36c143a94057f6d",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/astra-row8c-global-bridge/freeze.json",
+      "sha256": "f1dc69ca188370f4d3e40ffce48382078f54a2aecd512a260f412fda2c82fb2f",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/astra-row8c-global-bridge/positive/check.py",
+      "sha256": "da4ee1c38f8bbc01b748e4d7349452981135af9b9f5ef304bec7cc3400234f81",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/astra-row8c-global-bridge/positive/freeze.json",
+      "sha256": "080876046f4f7af0752620e3fa45c66b17a2aaf75dfcb1b1624656e54c09b3e7",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md",
+      "sha256": "5475210e4623e5d75538d038c66aa852841208350eafed203b144bd0dd36ee1e",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/astra-row8c-global-bridge/proof.md",
+      "sha256": "79c9de568a2e9e6f3a2b1362eca29ff77ab7188bc5696af484f01ac28e550467",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/campaign-checkpoints.md",
+      "sha256": "f814bf4fe61f89226c9f0e1172b852c8bb21efa0fd089f0ab11499db8a862e3d",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/sources.json",
+      "sha256": "1e59029cf269cd25bc45ae7f51cd31cf24781cfdb2d6f8053e58ed5bced926e9",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/big-picture-after-bl2-max/after-gi3-global-test/strategy.md",
+      "sha256": "ada382644d6bf920c0972e439196db20e3e8a1cc634114388c58d075d4acf3ac",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r4-f2-highr/check.log",
+      "sha256": "3f1b51e04a0dba82f56a22418770e9d0dcdf84260d6c1c35339d05149e1a6334",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r4-f2-highr/check.py",
+      "sha256": "a25914aaf687f9d80095a648d042e2bf6f6722d3c6eca4b26233d94123923975",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r4-f2-highr/freeze.json",
+      "sha256": "c4e15953a684341bc1ce7c5208268d4d9045086c8813c6345e26c475915a4afd",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r4-f2-highr/proof.md",
+      "sha256": "fc0182c40f934bf03e576ed0b545891a61e7c98616877762b52e2272a1178564",
+      "in_base": false
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r6-414-g3/freeze.json",
+      "sha256": "52ba3bc50238fb903b9be1d605d1d697679c5234ccde3e5ed8c7d4b735a55d9b",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r6-414-g3/proof.md",
+      "sha256": "5d8405105114604b07c0651f683f5be0a87e57af1c786af5d245e3678b8d9e94",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r6-414-g3/review-luna/review.md",
+      "sha256": "e60de2cd0b2145d883ea85558ac6914fa934984b16851ad55f2f24f554bf4615",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/claude-g44-e1-return-luna-review/review-original.md",
+      "sha256": "be364fcba72711cc68400cd8cf88d4dd7595e53cd567a6dae0dffec4a5f1cf69",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-mu11-r3-global-source-low/proof.md",
+      "sha256": "d92ced37224ef221a7adb0d70468b75e9aaff2da1c3254fec7454647c0f20729",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-mu11-r3-global-source-low/review-luna/review.md",
+      "sha256": "781a11539ee67e05944b5cd1a7ce39ffc3f97db4cfb3b9dbb26f9234f968e3c6",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/proof.md",
+      "sha256": "a1f616d2ca6ab8824af9fc0307fda2cdcbaff0876f39af77e0ffa7469d7218ba",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md",
+      "sha256": "e5051adc47b4128eb8b25d81e3419afceb240000aef4e796eea821f1159a0366",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md",
+      "sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md",
+      "sha256": "f95a907e081ba115467bb03535c0a7826073a7de1ce158659dbfff9eea14440a",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna/review.md",
+      "sha256": "51d38ab1888651f3dd651981bb9f09efa28dc1178b3816093cb2893fda4f1ad8",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-actual-chart-admission-low/single-leaf-proof.md",
+      "sha256": "e9e8adf57ab2b43ff94ffa1f39280e80fddf3479d85e55c77ccf5f701441ba03",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-admission-max/proof.md",
+      "sha256": "c66f37f63c04976d25c0c60faba70d84ef578d2b1026f0108baefc785cda5513",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-admission-max/review-luna/review.md",
+      "sha256": "cdadcab0429fc01cfe71e20ce3486d459329271b78e9fca3336a14cb784392d2",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md",
+      "sha256": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md",
+      "sha256": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-third-leading-integral-max/freeze.json",
+      "sha256": "6ad3b9aae9d8dedb150cc487f8127e53bc47e6f61df6aeb9772c13e16b99f47f",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-third-leading-integral-max/proof.md",
+      "sha256": "4adb9c74615957399abb06adb461ea5321fb68524860c6a7269a739152d4d8cb",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-two-level-transport-low/freeze.json",
+      "sha256": "4f9ae95763ae31fc7d64c09408772304dfe9ad5697e75bf90912c8f678e93f2b",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-two-level-transport-low/proof.md",
+      "sha256": "9a7c4f5bf5ca8ba282d405a11614533f5fcbf55b9e45af1fbb2a8fa9516867b0",
+      "in_base": true
+    },
+    {
+      "path": "research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md",
+      "sha256": "f0184002170bb0edc9319cf6dc1fd74304d9dda4dee326b10aeb02b2a4a690fc",
+      "in_base": true
+    },
+    {
+      "path": "research/connector-20260923/g44-e1-return-obstruction/proof.md",
+      "sha256": "f732756a5cfe251c1d205339bdcccb04baf6accfdd8da1c5650490c8f8589dbd",
+      "in_base": true
+    },
+    {
+      "path": "research/connector-20260923/nq-e1-chart-transport/proof.md",
+      "sha256": "1b1106cfb9232b81b38ba6d3825aaf5cb50332aa5548c04d6e1a6744d89ebc41",
+      "in_base": true
+    },
+    {
+      "path": "research/connector-20260923/nq-e1-chart-transport/review-luna/review.md",
+      "sha256": "71c8691051162bfa2d547796c97f26bfb17fa8141996c8235ff3e60f381e7179",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bb6-r4-f2-smallest/proof.md",
+      "sha256": "763f8ea4d35cdf5ec0125004837fa896b3e725fbcdbb00d74d32aa4d3b89c086",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/bl1-review-bb6-r4f2-r1r2/review.md",
+      "sha256": "8cd406d72830cd893e27e39a15a1831d2b84145135a01bc971c596a1e430d6bf",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/cr1-valuative-tree-jacobian/proof.md",
+      "sha256": "b607f6bfd0b14e88d01cd7b64579f0ff5b5cd28bd1ff9f1bba99f8172f7fffc4",
+      "in_base": true
+    },
+    {
+      "path": "research/coord-20260922/w11r2-row8c-source-bezout-size/proof.md",
+      "sha256": "9b25dbe88abdb9e48763f8e6b516644506c89083be33e0d65501afb594043065",
+      "in_base": true
+    },
+    {
+      "path": "research/final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md",
+      "sha256": "a76167f16fd11a3b60d394d8a645a3fd8b38a26df9d6d57efff3f9bac59dbe22",
+      "in_base": true
+    },
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+      "in_base": true
+    },
+    {
+      "path": "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md",
+      "sha256": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+      "in_base": true
+    }
+  ],
+  "evidence_status": {
+    "positive_boundary_root_to_prime": "AUTHOR-PROOF; fresh Luna pending",
+    "r4_r4_triad_reduction": "AUTHOR-PROOF; fresh review pending",
+    "r6_414_e3": "INDEPENDENT-PASS-WITH-SCOPE; seventeen residual cells",
+    "root_o9_placement_and_ordinary_window": "OPEN proposal",
+    "r4_five_horizontal_dictionary": "OPEN source-adapter proposal"
+  },
+  "parent_report_pending": "d24 C48c/d original-edge composition would give the denominator-filter contradiction 12|3; author-level pending fresh review, not imported as an exclusion.",
+  "verification_scope": "Links, prose, frozen author proof hashes, strategy/source hashes and isolated-index replay; no independent mathematical review or CAS run by this strategy author."
+}

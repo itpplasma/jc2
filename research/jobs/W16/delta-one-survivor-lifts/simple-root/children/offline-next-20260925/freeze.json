@@ -1,0 +1,21 @@
+{
+  "task": "Resonant simple-root off-line higher top-support rows",
+  "base_commit": "4be11e71dc62b745ac4cbd9ecc73cadc80a9d408",
+  "source_ref": "working-tree; exact paths and hashes frozen below",
+  "scope": "Selected q_chart=1,n=3,beta=s simple-root profile; resonant off-line branch only; even d>=6, coprime h,k>=2; same R/J/H arrays; no zero-J evidence",
+  "inputs": {
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md": "9d936589de1e9d8670f733ef067b683f20c34c513128d085192c036700d9bb47",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md": "f473360e0622d8d38c63bd408531f1a704645973911d055fcf77ae50f1c9e189",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/verify_prefix.py": "fc6b3f687a50a491ba0276817d535c3f4838304ecd05e0a3f9abb16f120e784f"
+  },
+  "outputs": {
+    "result.md": "3533e7e5b0d71d5094cf138672e5761ec2c42595a1a7f94cc2a88ef5fc9b92ee",
+    "verify_support_rows.py": "10f98bf9a8360ac1742e6552e6a0bf0eac94ad87b91a7e234822ce5f62ecc6d7",
+    "candidate.patch": "925a6293c1a2323e5fc294d3dc9beb4c920049625c9cdd27bd20606c7c25fd09"
+  },
+  "reproduction": "python3 research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/verify_support_rows.py",
+  "verification": "PASS; exact Taylor coefficients checked for 168 coprime profiles",
+  "disposition": "All-degree support narrowing only; no contradiction or compatible full array; no graph/queue/PLAN/index edits"
+}

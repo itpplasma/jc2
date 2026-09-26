@@ -1,0 +1,9 @@
+{
+  "assertions": 146,
+  "checker_sha256": "3d56cd18f7760ac3b137da7a829a7b54bb73f145933ec5db9de99b925415cfa9",
+  "independent_review": false,
+  "scope": "exact source derivatives and independent finite rank controls",
+  "status": "PASS",
+  "sympy": "1.14.0",
+  "universal_source_bound_proved": false
+}

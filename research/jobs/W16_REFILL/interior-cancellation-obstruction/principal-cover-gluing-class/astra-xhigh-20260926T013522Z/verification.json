@@ -1,0 +1,36 @@
+{
+  "field": "QQ",
+  "finite_quotient_control": {
+    "g": 2,
+    "e": 3,
+    "jacobian": "-48*u**2",
+    "invariant_brackets": [
+      "8*a + 8*b*d",
+      "36*a*d + 12*b*d**2",
+      "4*d**2",
+      "-12*a + 12*b*d + 6*d**3",
+      "-8*d",
+      "-24*b - 12*d**2"
+    ],
+    "image_ideal_groebner": [
+      "a",
+      "b",
+      "d"
+    ],
+    "defect_length": 1,
+    "interior_hilbert_basis": [
+      [
+        1,
+        1
+      ]
+    ],
+    "bound_is_sharp": true,
+    "isolated_zero_proof": "F=c(c^3+4u); restrictions of G are 6u^2 and -c^6/8"
+  },
+  "smooth_ramified_control": {
+    "jacobian": "3*u**2",
+    "defect_length": 0
+  },
+  "divisorial_hull_mutation_rejected": true,
+  "scope": "Exact controls only; universal bound is proved in result.md; no actual Keller realization."
+}

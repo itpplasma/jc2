@@ -1,0 +1,272 @@
+[
+  {
+    "path": "AGENTS.md",
+    "sha256": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/AGENTS.md",
+    "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "docs/frontier-index.md",
+    "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "PLAN.md",
+    "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "docs/target.md",
+    "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "docs/agent/rules.md",
+    "sha256": "5f8bf66405cfc2ad8f7057b5d5b70ad92a53dd10dca98deffeea0433047c5d21",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "docs/agent/mathematical-contract.md",
+    "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "docs/proof-graph.yaml",
+    "sha256": "a7421dd08c930350a297f11d10c93887534a2736227a6d818b029f31b11df588",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "docs/lane-queue.yaml",
+    "sha256": "9d4adae9bb781d796f7a2426c782e4267b48adb2180e04f81e6d85fecfce7998",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "docs/queue/w16.yaml",
+    "sha256": "b68bee1563cd244d966a13a3fda6a90286cf4ace2eaa2c82fab4478ac66dfedf",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "scripts/proof_context.py",
+    "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "scripts/check_evidence_consistency.py",
+    "sha256": "c359e2dd76fdd68ed15afd33d44dbb8015e2e80e4473e8686fcccf6a5af04b66",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "verification.json",
+    "sha256": "fa60fc7fdb58a261716b7e0cd0ef912173b9e77389976079732f2354e7ae5845",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/result.md",
+    "sha256": "4b1d2150e8c25db92a7ba0aae66902ead2136a1439361820871818addcb2fbf3",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/freeze.json",
+    "sha256": "01e8d36cea847bb5e77cbd95afb8e61e25aae119f3e1fa6813a4ed72c2ef8e61",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/candidate.patch",
+    "sha256": "151799277750f15867106b3fcc9c39e25e21f8c71cfaff33e9f02fe71bf7c254",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/review-independent-luna-low-20260925/review.md",
+    "sha256": "4e3d49355f43208f17811228674afcba20854929b5084cd9a0cb1e118489e7e2",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/result.md",
+    "sha256": "d3fbc4883523595a76377b049f7eb61b933b657ff6587387f51644d21e1c2bf7",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/freeze.json",
+    "sha256": "cab1048114bc594aea4ba470ba5e94b3ea519a3f6c00d0adee1a909c2079b11f",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/candidate.patch",
+    "sha256": "1e141d024d47ff85125fc81d03dba3906efac065267d251dcf5c376aec2ca35b",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/volume-boundary-residues/review-independent-luna-low-20260925/review.md",
+    "sha256": "d58fae57f28723efd9da0a689d5d228205fd3fe52c62646a4c89eeb4a5889e72",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/result.md",
+    "sha256": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/freeze.json",
+    "sha256": "9ee2c0d4182e4c2d6d5d8a9d317a9ea5547a974d613baf4a62b5e70b5ef5d07d",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/candidate.patch",
+    "sha256": "76e3187d673e3980f9493e7f8986bceb73df4a4a4159214783354542d99eb138",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/review-independent-luna-low-20260925/review.md",
+    "sha256": "25270d888f313ea9d1db53d49f239183a34335ad25e0bec8eca2b48f469ec354",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md",
+    "sha256": "8c3c0aeec1950ccc8657d1e1a79a4faab0e3349fa19d4f57ece6f7420aaf38f8",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/freeze.json",
+    "sha256": "fa045ca16881bd72c0115c6d43dd7e0abad5f50cb6a62dec8c0d99ea49a54d79",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/candidate.patch",
+    "sha256": "32ab0f24b05d1a1c7348ab3aac12b92d51624d1f12bf1c533ffee67a132085d5",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/review-independent-luna-low-20260925/review.md",
+    "sha256": "5bc7b92d2c71a5dd3bf75692bb2204fd387baefcfa3dd5e7c230014bada75751",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/result.md",
+    "sha256": "a2d4dfaea56e392d5e8f1f3c4c09ee92b15151e4283700c7ae94a448f952b98c",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/freeze.json",
+    "sha256": "3fedc3643dc46e65ec8e33ecc2f310a0584bc86d5ed0af142540d5f6a3265365",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/candidate.patch",
+    "sha256": "af44000b7ef2cb0f6395c2d3f4c9b5112215f961c4a888e5edb7cf4d9d3df815",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-full-array-continuation-20260925/review-independent-luna-low-20260925/review.md",
+    "sha256": "eb451dc2efadf46d7baa24ff7fbe47f8081654a138ab376d4bc5bb5dd354435c",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/chart-coverage/general-n/result.md",
+    "sha256": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/chart-coverage/singular-points/result.md",
+    "sha256": "5f440de433ab8b62252c697b61effa3158e87a3af009a192c99bd4178c0c1830",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md",
+    "sha256": "28cc4a72e61e31ed9b906e4006f3420497f9773d9f3e2015db88239d19fb9913",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/quadratic-source-scope/result.md",
+    "sha256": "be664bcaac251124027e97a81969860dc8641b898544e24773c3355bd0225069",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md",
+    "sha256": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/result.md",
+    "sha256": "d001003d4ca3258869f59341ad5f6ef9207269e9a0493f7ce1a087f3c6da63fc",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/review-independent-luna-low/review.md",
+    "sha256": "bd488fd3531a75645fde630520ce415909b043744330fed2dc00d5e474c82e67",
+    "location": "base",
+    "read_role": "pinned repository input"
+  },
+  {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/continuation-batch-refresh-20260925/strategy-memo.md",
+    "sha256": "da6e170214bcb2b632521ab9159a2ac6885b2f4f923643f2f2d7e66a0a631acb",
+    "location": "worktree",
+    "read_role": "unpromoted contextual input; not a promoted theorem premise"
+  },
+  {
+    "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md",
+    "sha256": "0d3fcf1da2d8466f23eed0aabcf990acea3063451be2d26d5b0190418a2cc3d4",
+    "location": "worktree",
+    "read_role": "unpromoted contextual input; not a promoted theorem premise"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md",
+    "sha256": "7b1b4d6d7bdd34eea9846674c64c5b3effa6d26fa30ae3453a19f7230a5822d6",
+    "location": "worktree",
+    "read_role": "unpromoted contextual input; not a promoted theorem premise"
+  },
+  {
+    "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md",
+    "sha256": "53e87f1cfa53865126741c093532df65f55cfdee8ec34f02a0b48e9a10affe6e",
+    "location": "worktree",
+    "read_role": "unpromoted contextual input; not a promoted theorem premise"
+  },
+  {
+    "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md",
+    "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+    "location": "worktree",
+    "read_role": "unreviewed profile-level narrowing only; no source realization or exclusion"
+  }
+]

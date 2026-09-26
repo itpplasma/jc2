@@ -1,0 +1,94 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review required",
+  "inputs": [
+    {
+      "path": "docs/cubic-ramification-and-residue-cover-bound.md",
+      "sha256": "d7616765a3d04898937e57951cf221e0422f19831f5d84874dc8a4344a7c6eba",
+      "matches_base_commit": true
+    },
+    {
+      "path": "docs/paper-producer-obstructions.md",
+      "sha256": "81ab314f84574706042707eed285851523e442c07a95ceccdaadf6213af9d84c",
+      "matches_base_commit": true
+    },
+    {
+      "path": "docs/conductor-companion-intersection.md",
+      "sha256": "99618fc8a0daab16adae2651359b333cb4f8a6f5fe7d8d62790ff6c3e612ee1f",
+      "matches_base_commit": true
+    },
+    {
+      "path": "docs/normalization-boundary-budget.md",
+      "sha256": "c6d4358394230a4d23f9919827508f2a47bb49ba2f956743865994fd8a965b74",
+      "matches_base_commit": true
+    },
+    {
+      "path": "docs/uniform-small-support-monodromy.md",
+      "sha256": "bb1eaa33ef1c531d2bebec7a311767207c40fd8574bc3db82d967ccd96c3e5b0",
+      "matches_base_commit": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_base_commit": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
+      "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee",
+      "matches_base_commit": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md",
+      "sha256": "29c53adfeafee6ed253e8f3d10f163dc61ebc8eed0847f0cf351b8faae03633c",
+      "matches_base_commit": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/c3-author-review-20260925/review.md",
+      "sha256": "5c79a538e9cb31a4e9ef194b6d4091aa9e07645cffa111102418df056bfb3482",
+      "matches_base_commit": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md",
+      "sha256": "4120f65adb535d60b19f85f4c1fee766cdaa880154b1a0eda7a92f89552da9a5",
+      "matches_base_commit": true
+    },
+    {
+      "path": "research/coord-20260924/r4-carrier-closure/review-luna-low.md",
+      "sha256": "cf1a84886486b7535c78f19a60a6ef8c27050c98ecab407b3bd92e261d583972",
+      "matches_base_commit": true
+    },
+    {
+      "path": "research/coord-20260924/strategy-round2/S03-r4-scalable-residual/audit.md",
+      "sha256": "a4c2d44e021e2c3747912949a826bd90379cf983c7e18379e8237a78bda6cf71",
+      "matches_base_commit": true
+    },
+    {
+      "path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md",
+      "sha256": "cb28d677a67e43b0474cb0c002d7dc1d53b9e222f66fbb1c8b7432e25fbe6a89",
+      "matches_base_commit": false
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "351793238c0eb08d000c6a483533a54ad40361a58e1c0d2ebae096cd8d22a020"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/astra-xhigh-20260926T013522Z/verification.json",
+      "sha256": "5876503d966da0df8199662308ff306357ed6cfaecd67e2c082507105eceabb3"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/astra-xhigh-20260926T013522Z/verify.py",
+      "sha256": "1dfa501931bba1efd495b865432fb254e9863e58bdf30f9667da73ef59812b40"
+    }
+  ],
+  "worktree_patch_sha256": "61804185ebb4b2c5b57eae2b57a876ecb2852e1a303ccd37d70bd46d16ce8696",
+  "patch_reproduction": "Concatenate git diff --no-index -- /dev/null PATH for outputs in the listed order; exit 1 is expected. Freeze manifest excluded.",
+  "oracle": "timeout 120 python3 verify.py; exact QQ cases N=3,4,7, positive triangular and mutated post-map controls",
+  "nonclaims": [
+    "No Keller realization",
+    "No R4/R6/R7 exclusion or promotion",
+    "No proof of a bound for actual Keller sources"
+  ]
+}

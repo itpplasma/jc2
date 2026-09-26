@@ -1,0 +1,38 @@
+{
+  "base_commit": "b454c04101e9c9720838376d6b28ececc89c9d8f",
+  "patch_sha256": "315711a1055f41b4fbcfb9f55704a6d4c7195300d2bff9811b8c1fd2f006dd67",
+  "files": {
+    "research/autonomous-20260923/gghv-corrected-scoped-results-low/proof.md": "903ee6cb33b2b566fa94352e997796984f8c07097c19b5650e576168d55d555f"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md": "6664e8e7cbc25465824964b3de342171da351c2d883cd9f740ec513de6086c34",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/review-luna/review.md": "715826bdd554ec9d5fac3016c8a87bc340238f39187447a4bc06114931d2a228",
+    "research/autonomous-20260923/gghv-u-degree-transport-low/proof.md": "37c60dd88838afdeaa3a282c595ad5d15fceea4f96b4748adcd52517360db5b6",
+    "research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md": "f8dd96106fe51f23ec2192a53bfa45f9bbb98db60ff0053c228f1e605b6ff8e3",
+    "research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md": "db25a62559c785bb03986fb1d1e949a084cc66a14b31798df55f4f7fef9e9a5d",
+    "research/final-assembly-20260921/adjudication-20260923/review-r-nm/review.md": "28568a370961ab5197770422d85e78c0fd722e875eb1995b58bd53c2a8eb2856",
+    "research/coord-20260922/bb7-c3-faber-prime-degree/proof.md": "4c860ea1de5d19a4d9f1e8fe14a43714ee6f58559eb6bb6af499abadcfa00365",
+    "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
+    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/review-luna/review.md": "bf0608eadc446fddb8c7e8349cad8bc2f63b123151e1821db5cdd2db96389df7"
+  },
+  "status": "Author scope correction; retained claims already independently passed at stated scope",
+  "decisive_map_changed": false,
+  "withdrawn": [
+    "G=36 or G>=42 compound arbitrary-pair filter",
+    "numerical d>=18 floor",
+    "d22 is first survivor"
+  ],
+  "retained": [
+    "normalization inequality",
+    "G16 ratio(2,s) exclusion",
+    "u-degree transport",
+    "raw d20 exclusion",
+    "raw d22 G44/(11,33) filter"
+  ],
+  "tests": "No rerun: no changed proof map or code; prior exact probes are corroborative.",
+  "update": "Exact admitted d18,G36 cell separately excluded by fresh reviewed G3+G1 result; no new adapter claimed here."
+}

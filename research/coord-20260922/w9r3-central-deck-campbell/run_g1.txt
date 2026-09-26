@@ -1,0 +1,13 @@
+Jac G1 = 1
+min poly of x over C(s,t), factored over Q(x,y)[X]: 8*x**2*(X - x)*(X + x)*(2*X**2*x**2 + 2*x**4 + y**2)
+linear factors in X: [X - x, X + x]
+roots of f in K(x,y): [x, -x]
+root x -> phi = [x, y]
+  G1 o phi - G1 = [0, 0]  Jac phi = 1
+root -x -> phi = [-x, -y]
+  G1 o phi - G1 = [0, 0]  Jac phi = 1
+point (-3/4, -13/12) G1 = [1974025/1679616, 468/1405] G1(phi) = [1974025/1679616, 468/1405] equal: True Jac phi = 1
+point (25/4, 3/16) G1 = [2441434375081/1600000000, 300/1562509] G1(phi) = [2441434375081/1600000000, 300/1562509] equal: True Jac phi = 1
+D o phi = +-D: True
+fixed points of phi on A^2: {x: 0, y: 0}  D(0,0) = 0
+ALL PASS

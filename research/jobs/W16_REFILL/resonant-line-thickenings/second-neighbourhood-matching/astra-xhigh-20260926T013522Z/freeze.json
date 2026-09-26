@@ -1,0 +1,43 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review required",
+  "consumer": "W16_INTEGRALITY",
+  "capsule": "W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching",
+  "capsule_snapshot": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-1/worker-7-scratch/capsule.yaml",
+    "sha256": "fdcb236891d730f674dd460527b2c711019d5252be690c95028bda0b44ed0d8d"
+  },
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/review-independent-luna/review.md": "7243d2dbcaee0d543bb568a702ad844f1502ec6ddbdc56a1d2b73b12cf10c23d",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47",
+    "research/jobs/W16/equality-strictness/vertical-content/review-independent-luna/review.md": "31fb4d7ff374a9552fb4bc3308d8612bed0fc19842e8a790664efe5b3d25efec",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/review-independent-root-20260925/review.md": "9d936589de1e9d8670f733ef067b683f20c34c513128d085192c036700d9bb47",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/result.md": "73135a13b38a50f5bae600988a2b10b49471af5f4dba7ca65f53fcb2818a2108",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/review-independent-luna-low/review.md": "b5918cad086883da3409b53df5651e3bc59f103ebcf42f4e061c4dd9ad5413d3",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/review-independent-luna-low/review.md": "f473360e0622d8d38c63bd408531f1a704645973911d055fcf77ae50f1c9e189",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/offline-next-20260925/result.md": "3533e7e5b0d71d5094cf138672e5761ec2c42595a1a7f94cc2a88ef5fc9b92ee",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/result.md": "97894891adcf2c50e76c9de082b4950e731bbf2cdd468c5c33acb7ec4f249474",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/r3-e4-support-coupling-correction-20260925/review-independent-luna-max-20260925/review.md": "637932c78694f3004bcbdab8080189dcf5b460863d47ad6f14e1a10172e98cbc"
+  },
+  "outputs": {
+    "result.md": "01b84f1cc2058183d18c6292ba2a3e9447c97b49896b5549364a80fbacfa7e14",
+    "verify_obstruction.py": "ea31e9b4ea217ce93d7c174cb73a9e69a97fec36e11b8325a2c88c3bd180f494",
+    "verification.json": "752f4c7023060718e3324e942d5b5d776d0cb2613155c6778b037c14283e281b"
+  },
+  "worktree_patch_sha256": "86f8b0b299475a4a91aee7fec157f456fa300498cd6ea34804ed34e1ebf6e931",
+  "patch_scope": "Only the three new result/oracle/output files in this exclusive directory; freeze.json excluded to avoid self-reference.",
+  "verification": {
+    "command": "timeout 120s python3 research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/verify_obstruction.py",
+    "exit_code": 0,
+    "output": "verification.json"
+  },
+  "promotion": "None; no shared graph, queue, rules, scripts, tests, commits, or pushes."
+}

@@ -1,0 +1,135 @@
+{
+  "task": "row8c_multichart_gluing",
+  "date": "2026-09-24",
+  "evidence_status": "AUTHOR-PROOF; fresh independent review required",
+  "assigned_base": "a3adc1d6e4ff0e5a2d5bbbeded169a9adf2bbe37",
+  "checkout_at_freeze": {
+    "head": "6a6b9e60597db4ed483fd3bdad896c348d8eb0f6",
+    "branch": "main"
+  },
+  "controller_advance": {
+    "base_to_head_changed_paths": [
+      "M\tAGENTS.md",
+      "M\tPLAN.md",
+      "A\tdocs/agent/queue-replenishment.md",
+      "M\tdocs/frontier-index.md",
+      "M\tdocs/idea-triage.md",
+      "M\tdocs/proof-graph.yaml",
+      "M\tdocs/results-registry.md",
+      "M\tdocs/route-ledger.md",
+      "A\tresearch/coord-20260924/row8c-connector-frame/candidate.patch",
+      "A\tresearch/coord-20260924/row8c-connector-frame/freeze.json",
+      "A\tresearch/coord-20260924/row8c-connector-frame/result.md",
+      "A\tresearch/coord-20260924/row8c-connector-frame/review-luna/review.md",
+      "A\tresearch/coord-20260924/row8c-connector-frame/source-manifest.json",
+      "A\tresearch/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/candidate.patch",
+      "A\tresearch/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/freeze.json",
+      "A\tresearch/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.log",
+      "A\tresearch/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/profile-check.py",
+      "A\tresearch/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/result.md",
+      "A\tresearch/coord-20260924/strategy-execution/G14-45-SINGLETON-CLOSURE/review-luna/review.md"
+    ],
+    "selected_tracked_input_diff_exit": 0,
+    "note": "Selected tracked proof/review inputs have no base-to-head diff. Any untracked research inputs are pinned by their current SHA-256 below. The controller's docs and G14 changes are not this author's edits."
+  },
+  "proof_context_nodes": {
+    "C_20260923_ROW8C_SPLIT_FIRST_FREE_PRIMES": "INDEPENDENT-PASS-WITH-SCOPE",
+    "C_20260924_ROW8C_POSITIVE_XY_PRIME_CAPACITY": "INDEPENDENT-PASS-WITH-SCOPE",
+    "C_20260924_ROW8C_FINITE_LEVEL_SIGNED_XY_LEDGER": "INDEPENDENT-PASS-WITH-SCOPE",
+    "C_20260924_ROW8C_ORIGINAL_POLAR_FLOOR": "INDEPENDENT-PASS-WITH-SCOPE",
+    "C_20260924_ROW8C_TRANSITIVE_SUBSET_AFFORDABILITY_NO_GO": "INDEPENDENT-PASS-WITH-SCOPE",
+    "C_20260924_UFC_TARGET_POLAR_DICTIONARY": "INDEPENDENT-PASS-WITH-SCOPE",
+    "C_20260924_ROW8C_THIRD_COMPONENT_JOINT_CONTACT": "INDEPENDENT-PASS-WITH-SCOPE",
+    "C_20260924_ROW8C_INTERSECTION_BUDGET_ROUTE_AUDIT": "INDEPENDENT-PASS-WITH-SCOPE"
+  },
+  "author_patch": {
+    "candidate": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+    "candidate_sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+    "patch": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/candidate.patch",
+    "patch_sha256": "0ebea6883104246d71b71eaadf98417c363716c26a504a16f871928473ef8e96",
+    "no_checker": "The proof is primary; no separate symbolic identity was selected for an auxiliary checker."
+  },
+  "input_hashes": {
+    "split_first_free_primes": {
+      "research/autonomous-20260923/row8c-index-placement-max/proof.md": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88",
+      "research/autonomous-20260923/row8c-index-placement-max/application.md": "97b0d5a1cd44ed1f49b8e9a5e5b3269c9516c217fa0a4458851af82f388e67fe",
+      "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d"
+    },
+    "positive_xy_prime_capacity": {
+      "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+      "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134"
+    },
+    "finite_level_signed_xy_ledger": {
+      "research/coord-20260924/row8c-capacity-next/proof.md": "62ffe41cffdea378a9178f73b00fe49a462a969f1aaf0c7c0daa536d30c302b8",
+      "research/coord-20260924/row8c-capacity-next/review-luna-low.md": "47175ea2771b08bbab4aa5058aed422db67c692f238f39db1a7a76c47491652b"
+    },
+    "original_polar_floor": {
+      "research/coord-20260924/row8c-global-polar/proof.md": "2ee548021d714f326f828a88a391e680373a3b9dcdb0478cc8604ed984ca02d2",
+      "research/coord-20260924/row8c-global-polar/review-luna-low.md": "e8bd0c5e6a0d58ab2074c84e595974d08c5e62bc261722a79218ee4360856223"
+    },
+    "transitive_subset_affordability_control": {
+      "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/result.md": "f022bbda26ca9dd490e411b996eb7bfbbd7802bc6407543bce90f806d9e2d2b4",
+      "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md": "95e4ad2f0282251b270b105941c5e261de04ca7463f352db7c306f4842896da7"
+    },
+    "ufc_target_polar_dictionary": {
+      "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md": "06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256",
+      "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md": "33848a5b9f64f568f4532ecd196635ea28c0a25cbaef4bead0d4d7344f0f931a"
+    },
+    "third_component_joint_contact_consumer": {
+      "research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md": "73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364",
+      "research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md": "0cd88995106692784482d23efaad7dba5d1efd8684bbda6bc20a1b64b9fe6af7"
+    },
+    "intersection_budget_audit": {
+      "research/coord-20260924/strategy-execution/row8c-intersection-budget/result.md": "32a57d8e69e2dbb60f8a9f7f18ed26911e65fee8f2c7a1cc0a51bfe18e7205d0",
+      "research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md": "a8893a7c58969df4852a6c88ad44853c1ad416a5ebdb5fbced13da2e952ef116"
+    },
+    "G17_candidate_consumer": {
+      "research/coord-20260924/strategy-execution/G17-joint-source-link/result.md": "952e8e08d1a98f90d9ec0c7f0ef984d7d0aeae786e24f44eda5d8bf6ff0342ac",
+      "research/coord-20260924/strategy-execution/G17-joint-source-link/review-luna-low/review.md": "119f0c8c944ae288b617908ef5cd9e8b254c6ac4594cd650b18d3ee81c75aecb"
+    },
+    "distinct_image_adapter": {
+      "research/coord-20260924/row8c-actual-adapter/proof.md": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e",
+      "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa"
+    },
+    "multichart_support_control": {
+      "research/autonomous-20260923/row8c-multichart-support-low/proof.md": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
+      "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d"
+    },
+    "same_normalizer_local_control": {
+      "research/coord-20260922/bp1-row8c-joint-prime/m-node-isolation.md": "5062c86c86b98d7fa38d069cd64897e330d8554584b1bebccfa8507d8b4d83f0"
+    },
+    "rational_negative_xy_full_J_control": {
+      "research/coord-20260924/row8c-negative-sector/proof.md": "c85c5074c2d2ef2861abe117acb87727c0b64261557045269907e27085b3d95f",
+      "research/coord-20260924/row8c-negative-sector/review-luna-low.md": "462162ecb87d2dbcda4202248d771594978399d94f2a5de06e8e8f1d386bc989"
+    }
+  },
+  "selected_input_tracked_at_assigned_base": {
+    "research/autonomous-20260923/row8c-index-placement-max/proof.md": true,
+    "research/autonomous-20260923/row8c-index-placement-max/application.md": true,
+    "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md": true,
+    "research/coord-20260924/row8c-global-active-support/proof.md": true,
+    "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": true,
+    "research/coord-20260924/row8c-capacity-next/proof.md": true,
+    "research/coord-20260924/row8c-capacity-next/review-luna-low.md": true,
+    "research/coord-20260924/row8c-global-polar/proof.md": true,
+    "research/coord-20260924/row8c-global-polar/review-luna-low.md": true,
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/result.md": true,
+    "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/review-luna/review.md": true,
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md": true,
+    "research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/review-luna/review.md": true,
+    "research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md": true,
+    "research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md": true,
+    "research/coord-20260924/strategy-execution/row8c-intersection-budget/result.md": true,
+    "research/coord-20260924/strategy-execution/row8c-intersection-budget/review-luna/review.md": true,
+    "research/coord-20260924/strategy-execution/G17-joint-source-link/result.md": false,
+    "research/coord-20260924/strategy-execution/G17-joint-source-link/review-luna-low/review.md": false,
+    "research/coord-20260924/row8c-actual-adapter/proof.md": true,
+    "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md": true,
+    "research/autonomous-20260923/row8c-multichart-support-low/proof.md": true,
+    "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md": true,
+    "research/coord-20260922/bp1-row8c-joint-prime/m-node-isolation.md": true,
+    "research/coord-20260924/row8c-negative-sector/proof.md": true,
+    "research/coord-20260924/row8c-negative-sector/review-luna-low.md": true
+  },
+  "authority_edits_by_author": []
+}

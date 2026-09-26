@@ -1,0 +1,93 @@
+{
+  "task": "W16/delta-one-survivor-lifts/square-resonance",
+  "date": "2026-09-25",
+  "status": "CORRECTED J2 FORMULA; ALIGNED DEGREE-THREE FINITE LAYER VERIFIED; FULL ARRAY OPEN",
+  "base_commit": "6e35546e9a7f8ddf790db44a454f2db52398d515",
+  "scope": "Selected q_chart=1,n=3,beta=s carrier; marked root s=0; d=3,h=2,k=3; aligned e=2,3; kappa in C*, arbitrary C. No universalization to all d>=3.",
+  "frozen_inputs": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/freeze.json",
+      "sha256": "2a617029d9113ad093f8f7757dc7467adf4d52d3ad4c9d836f18e06bf2e615a3"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/result.md",
+      "sha256": "5ab559b475f32e88b3527ca7358498d050ee0eee04a4a856de6e505b0f70fc60"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/constant-profile/result.md",
+      "sha256": "e3e98a36df911e4b859820768dd8ebded73616f4c3d488643e340112de446d3a"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/quartic-profile/result.md",
+      "sha256": "a5c4a450f1d0ea34a0ac3346f84f2c3aaed64e74a1ae2f780f78ad0e225d267a"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/sextic-profile/result.md",
+      "sha256": "5b6f7ea1ae98d4e051c94f0a013a8c148c90cedb089a7eaccee4706e25feb330"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/review-independent-luna-low/review.md",
+      "sha256": "8f3d8001a02927d5b232112c61e0ba85681d93dba9161bfd3c757e573f48853a"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/freeze.json",
+      "sha256": "bc1df5e7d5437bbd061e1b222e150e857f8791b4ffc9bf2e633fca0916820c26"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md",
+      "sha256": "a89a27918ef6b9e576b020a7e1eba6ab4353903bb1853aadde8a426132b3e2cd"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/review-independent-luna-low/review.md",
+      "sha256": "8978f687c608eb2d4b36132c9785afaf3c37abc9155eda2e9b8c17ec9213a8ce"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/review-independent-luna-low/provenance.json",
+      "sha256": "7a75bd6d4caf7f9aca8e7206fbd7bf6c046361ce8147f362ac6620ed2a0ec02a"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "sha256": "703bdd7a4dd523a5a9a456a72633294cf4b109911df70c194ada85db7deaa03d"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "d5793868d040fd3030d4bdbbbe9bd83185c6c10743506c84b4076cd9de3f84ec"
+    }
+  ],
+  "verification": {
+    "command": "python3 reproduce.py",
+    "working_directory": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925",
+    "sympy_version": "1.14.0",
+    "output": [
+      "PASS e=2: exact R_0..R_2, J_0..J_2, top three P/Q membership rows; old J2 weights fail",
+      "PASS e=3: exact R_0..R_2, J_0..J_2, top three P/Q membership rows; old J2 weights fail",
+      "LIMIT: no higher rows, low/high endpoints, or complete arrays are checked"
+    ]
+  },
+  "candidate": {
+    "result_path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md",
+    "result_sha256": "352799ad3140c3868e95c5698e3579bdd44722070ae95365dfe19cb871eb2f6a",
+    "script_path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/reproduce.py",
+    "script_sha256": "67cbafa1b4aa15fe28fc496d3fc26a7091b442c6431d2bc2a93fc8824bdfbf21",
+    "patch_path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/candidate.patch",
+    "scoped_patch_sha256": "50b7ff5eb62b40936c47043af7295a3d3a1d9b91bca122faed00f464d297f15d"
+  },
+  "affected_claims": [
+    "The J2 displayed in square-resonance parent result and all three profile children has swapped (w-j) weights.",
+    "Both linked independent-review reports claim the J2 row is correct; this part of their review is invalid pending fresh independent Luna review.",
+    "Queue and graph summaries assert first-layer status / request full R/J/H; they do not encode J2 weights and remain scoped, but their old continuation-review pointer is stale specifically for J2."
+  ],
+  "retained_valid_suffix": [
+    "Full J identity and general J_m formula.",
+    "J1 / first-layer ODE equations and first membership rows.",
+    "R2 power row and p-2/q-2 membership formulas.",
+    "High/low endpoint indexing; these endpoints remain unsolved."
+  ],
+  "nonclaims": [
+    "No all-array solution or exclusion.",
+    "No arbitrary d>=3 result: explicit finite-layer extension is only d=3,h=2,k=3.",
+    "No all-H membership, R rows z^3 through z^12, later J rows, or endpoint solve.",
+    "No source admission, q_chart>1 transfer, W16 closure, or JC2 conclusion.",
+    "No shared queue/graph/PLAN edit, promotion, stage, commit, or push."
+  ]
+}

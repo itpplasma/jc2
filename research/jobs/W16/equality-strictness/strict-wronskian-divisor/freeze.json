@@ -1,0 +1,88 @@
+{
+  "package": "W16 strict key-form Wronskian divisor",
+  "task": "W16/equality-strictness/strict-wronskian-divisor",
+  "status": "AUTHOR-NARROWING",
+  "review_status": "PASS-WITH-SCOPE-CORE; FINAL SPECIALIZATION EXPANSION CHECKED BY AUTHOR",
+  "task_start_base_commit": "5a1877d61a98c03c7fc9576e70feede489051bda",
+  "head_at_result_patch_creation": "5cea22d7450d0efdb1246f35a277f7a2e60f47b2",
+  "base_note": "The shared worktree had unrelated edits. HEAD advanced during this task; this packet is pinned to task-start HEAD and to the exact content hashes below. Only the three requested output files in this capsule were created or edited by this worker.",
+  "output": {
+    "result_path": "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md",
+    "result_sha256": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+    "candidate_patch_path": "research/jobs/W16/equality-strictness/strict-wronskian-divisor/candidate.patch",
+    "candidate_patch_sha256": "eff65fd062d224ba001246c4593e557527a18a7ef9385e82082e063f1dd9fdd4",
+    "patch_scope": "Additive diff for result.md only."
+  },
+  "inputs": [
+    {
+      "path": "research/controller-20260925/w16-equality-strictness/candidate.md",
+      "sha256": "bc684b0404a95068a39320fdd4724ab635b2dbd1173ad7e97c2109c583c54382"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/result.md",
+      "sha256": "8c0bd9b2ac71daa677ce292d4cc4dab3d34b55d2ff7085b4d0bda58a7f442626"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/review-luna-max/result.md",
+      "sha256": "591477998e0838d248bfb89851633ce24e0c7d2de8c341e775cecb6be4040605"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/exact-jacobian-keyform/freeze.json",
+      "sha256": "c1e01e8af77ed7c68c0d53824ac96c96f4e5d2c70a71817e563aa1e6de9f7e87"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/result.md",
+      "sha256": "62b0da392f4bcbbdea0b0a74bc5f8413db60b1019824e7f3a9edf3b998a6fc05"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/review-luna/review.md",
+      "sha256": "4df5b6a8651b3d32ec957a2ab3fff6c1570b412ea3a1f4dffc944465cdaa9479"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/terminal-keyform/freeze.json",
+      "sha256": "51bf22899ed32fe105dc05eda682750f24aeefb2927204dc6517f9cbd413fdb3"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/result.md",
+      "sha256": "57e1c3edaf6a8babf6fe0077ba98321183378696f24c378b51a0daa24b272aa7"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/review-luna-max/review.md",
+      "sha256": "53c46fd0de8666bdb078f7f520d85dfca3c2a8678cd74ef0d5cdc8ccccc830fa"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/candidate.patch",
+      "sha256": "30c92e73fc4f0af82ecd99e1c77c819eee87c68f8cd1589dbb8125b955fb6e98"
+    },
+    {
+      "path": "research/coord-20260924/queue/w16/first-loss-membership-coupling/freeze.json",
+      "sha256": "fd6513d4dfc7eab810c53b2de5b05f8e2e287343f1fdbddb2a926cb018b78dd7"
+    }
+  ],
+  "exact_result": "For the strict degree branch, Omega=k*A_z*B-h*A*B_z factors exactly as z^(D-1)*Xi with D=dhk-w, deg_z(Xi)<=N-D, and explicit nonzero Xi(s,0). The full source Jacobian makes every finite z!=0 zero of Xi regular; it does not turn that zero into a critical point.",
+  "scope_premise": "The assigned capsule supplies the reviewed all-r equality exclusion and integer floor w>=d*L+2; this result is conditional on that premise.",
+  "first_gap": "Eliminate the coupled exact common-power tail, every coefficient of J(P,Q), J(P,W), J(Q,W), and every I-membership row, or derive an additional implication that contradicts one of them at a finite zero of Xi. No such bridge is established here.",
+  "independent_review": {
+    "reviewer": "gpt-6-luna",
+    "verdict": "PASS WITH SCOPE",
+    "scope": "Conditional on the capsule-supplied all-r equality exclusion and floor w>=d*L+2.",
+    "summary": "Factorization, sign and endpoint coefficients, degree bound, common-power factorization including constant r, complete convolution/Jacobian/I rows, and the regularity interpretation of finite Xi zeros were independently checked. No invalid bridge was found.",
+    "reviewed_revision_hashes": {
+      "result_sha256": "9d6a029319f767e83dc10acd73ce755e4123dfa2c688fc7cb540d199c00c6181",
+      "candidate_patch_sha256": "b5779704f61fa5331af43197379efd6c795123016465a5ca8df7c0faa3c896fe"
+    },
+    "final_revision_hashes": {
+      "result_sha256": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+      "candidate_patch_sha256": "eff65fd062d224ba001246c4593e557527a18a7ef9385e82082e063f1dd9fdd4"
+    },
+    "post_review_delta": "Added explicit s=s0 specializations of exact rows (1), (3), (9), and (10), and the immediate both-zero / one-zero reductions. The identities are direct substitutions of already reviewed rows; this display was checked by the author after the Luna review.",
+    "promotion": "No status promoted."
+  },
+  "nonclaims": [
+    "No exact source pair is constructed or excluded.",
+    "No actual normalizer-chart admission or transfer to q_chart>1 is established.",
+    "No literal target integrality or unrestricted JC2 conclusion is asserted.",
+    "No graph, PLAN, queue, or promotion state is changed."
+  ],
+  "computation": "Symbolic coefficient derivation only; no finite search, finite-jet inference, or test was used."
+}

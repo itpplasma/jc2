@@ -1,0 +1,30 @@
+// Full parameter ring over QQ. Constants 7 and 10 encode weights 2 and 5.
+// zeta inverts precisely rho*Vhat(1)*Vhat(-1), not an unproved condition.
+ring r=0,(e,d,c2,b,rho,zeta),dp;
+poly f6=-b*c2-3*b*rho-d*rho-7*rho;
+poly f5=-3*b^2-2*b*d-7*b-c2^2-6*c2*rho-2*e*rho-6*rho^2;
+poly f4=-5*b*c2-3*b*e-6*b*rho-3*c2*d-7*c2-5*d*rho+7*rho;
+poly f3=-4*b*d+7*b-2*c2^2-4*c2*e-2*d^2-7*d-4*e*rho+4*rho^2;
+poly f2=-3*b*e+4*b*rho-3*c2*d+7*c2-5*d*e-7*e;
+poly f1=-2*c2*e-d^2+7*d-3*e^2-rho^2;
+poly f0=-b*rho-d*e+7*e;
+poly loc=zeta*rho*(rho+b+c2+d+e)*(rho-b+c2-d+e)-1;
+ideal i3=f6,f5,f4,3*f3+10,f2,f1-10;
+ideal i2=f6,f5,f4,f3,10*f1-2*f2^2,10*f0-f2*(f1-10),loc;
+ideal i1=f6,f5,f4,f3,f2,f1^3-10*f1^2+10*f0^2,loc;
+ideal i0=f6,f5,f4,f3,f2,f1,loc;
+proc check(ideal I)
+{
+  ideal G=std(I);
+  if(reduce(1,G)!=0){ print("FAIL: not a unit ideal"); exit; }
+  ideal one=1;
+  matrix certificate=lift(I,one);
+  matrix residue=matrix(I)*certificate-matrix(one);
+  if(size(ideal(residue))!=0){ print("FAIL: multiplier identity"); exit; }
+  print("PASS: original generators times exact multiplier vector equal 1");
+}
+check(i3);
+check(i2);
+check(i1);
+check(i0);
+quit;

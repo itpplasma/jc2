@@ -1,0 +1,49 @@
+{
+  "task": "independent audit of Moskowicz W16 source-degree filter and candidate queue application",
+  "verdict": "PASS_WITH_SCOPE",
+  "base_commit_audited": "c1feaf2b07555dfc8c2b5c1da993b1c67edcf508",
+  "worktree_head_at_review": "e6b175fc4991ac5162f318828eb69411ac3b4646",
+  "primary_pdf": {
+    "path": "literature/moskowicz-2018-variation-on-magnus-v2.pdf",
+    "sha256": "4790578517ab09c7b36ce408271489c21fd8b1a6b2a64ee0dd5cb643236227e9"
+  },
+  "candidate_packet": {
+    "result.md": "be664bcaac251124027e97a81969860dc8641b898544e24773c3355bd0225069",
+    "queue-coverage.md": "b61dfb66e9822c16f31dcb5bf5fc9b8c0f0362548a5f53662f573c0d22ad695d"
+  },
+  "frozen_queue": {
+    "path": "docs/queue/w16.yaml",
+    "base_snapshot_sha256": "fe8d2695eb24388ad00e25a5ba7506966f428a7b041fe8ef455180f95f8a9610",
+    "current_worktree_sha256_not_used": "e0c7e1e58b5c531bbd2c6356aef2f010c5bce98cf9e958d00683c27b4115ef25"
+  },
+  "inputs_read_from_base": {
+    "AGENTS.md": "96c43063ec675c40b8c2f646ded183f8e89a4521fb3614b224ef61138fbf1672",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/chart-coverage/general-n/result.md": "d5f391e01d363e2a95a539fdc541c50c788aaa486c1f73be1f049e74710cc35e",
+    "research/jobs/W16/chart-coverage/general-n/review-independent-luna/review.md": "d18e8502faae4fb9769abdce683eb82c18a923b4b58bb87e08cc5e0ca260ceb1",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/result.md": "2002948d2bcd998300f81b52b6cd98bcfa5f0bdc2d7746be66b753f42fef6f9f",
+    "research/jobs/W16/uniform-chart-exact-j/low-beta-20260925/review-independent-luna-low-20260925/review.md": "79b73aab6495451242a029065d8f40820d911ac91d808cac13166f77817f6896",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-one-certificate/result.md": "e54d70021b11e748cf8d13aa0a6dc36b7c04b742b19308856a9b975df34be0fd",
+    "research/jobs/W16/strict-delta-one/exact-profile-delta1-20260925/result.md": "0665e01eaf23926caf274469feb15cf98dd805d72e7d6fda47f9886d8c4df748",
+    "research/jobs/W16/strict-delta-one/power-subcases/result.md": "d0221ae7dd9ad6c3cd126835dd4e8b47f1f60722fced31d970692f836ad5b758",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/result.md": "710de2f6dd34ba6de2166299d29ff13214fe8a19fa6ee03645ae05609f684359",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/modular-certificate-20260925/result.md": "c614aa3fb3c91c04196d383d6d0bac23bb23f670c8dd29c5e11f555643056066",
+    "research/jobs/W16/strict-delayed/nonpower-rigidity/nilpotence-membership-20260925/result.md": "1c262387af268d7fff39943e2a4721427dd03c16646827cae32717117b39d0c1",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md": "afc135d253daa7055f8e25253e005d6ce95e3224b70133537100bd99113a0375",
+    "research/jobs/W16/strict-delayed/strict-tail-control/result.md": "33f82685b03d9f3707cc9dc679ba0e946c23b1673f803ab5589ffbaf1636e675",
+    "research/jobs/W16/strict-delayed/delay-bound/result.md": "2df76ca910baf2919a53ce34ad75fa02ba56067e8f2c401c878b80e391666094",
+    "research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/result.md": "49620ba25973fc70445c1942053c678e69785a1b7f453bc91c4bbd23b770dc58",
+    "research/jobs/W16/visual-audit-20260925/clue-free-coordinate/result.md": "930a252e097b7f33e37fc9cd3e1165d47973606dc38a3dba0360cf7c31d0b3f4"
+  },
+  "current_hashed_untracked_refs_read": {
+    "research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/result.md": "3a3ee97e806f0593b97e8b410655c1934e0b12ef0d57e2acbbec2fbeefc7c5bb",
+    "research/jobs/W16/uniform-chart-exact-j/low-beta-nonconstant-r-20260925/literature-adapter-moskowicz-theorem-2-7.md": "98d5b0ec8c8d2cdad74b18abecc10afe8bd747c1050226f7fc8bebce8369baf0",
+    "research/jobs/W16/visual-audit-20260925/kappa-radical-test/result.md": "0d2f3270167aa3474ce1958a1d6eec91d338680c51ee87c3ef17c1c24dfe67bd"
+  },
+  "review_output": "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md",
+  "canonical_state_changed": false,
+  "review_output_sha256": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+}

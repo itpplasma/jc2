@@ -1,0 +1,4 @@
+PASS transitive tuple; tacnode orbit partition 2+2+2+2+1
+PASS internal conjugacy; conjugacy orbit size 378
+PASS transported sanity cases 259
+PASS wrong-contact mutation rejected; local-only transitivity rejected

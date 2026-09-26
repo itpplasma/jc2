@@ -1,0 +1,979 @@
+--- /dev/null
++++ b/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof/astra-ultra-wave-20260926/result.md
+@@ -0,0 +1,218 @@
++# Normalization rigidity: complete proof and branch audit
++
++Status: unreviewed worker proof candidate, for fresh independent Luna review.
++Job: `VALUATIVE_DYNAMICS/normalized-curve-collision/normalization-basechange-proof`.
++No mathematical status is promoted by this artifact.
++
++## Exact claim
++
++Let F:A²_C→A²_C be polynomial and étale, let C be an irreducible reduced
++closed curve with normalization Cν≅A¹_C, and let D be the reduced Zariski
++closure of F(C). The induced map h:Cν→Dν is finite étale and is an
++isomorphism. In particular Dν≅A¹_C.
++
++**A normalization isomorphism does not imply that C→D is injective.**
++Distinct normalization parameters can remain distinct on Dν while mapping
++to the same singular point of D. The assertion compares normalizations,
++not the equivalence relations defining their singular quotients.
++
++The claim remains true if F is only assumed étale at every point of C.
++The entire source curve, including every finite normalization parameter,
++is still required. The proof of this precise refinement is given below.
++
++## Complete proof
++
++1. **Existence and finiteness of h.** Choose the actual normalization
++parametrization γ(t)=(a(t),b(t)), with a,b∈C[t], and write
++Fγ=(p(t),q(t)). At least one of p,q is nonconstant: otherwise the
++positive-dimensional curve C lies in one fibre of the quasi-finite F.
++Relabel to make p nonconstant. Put A_D=C[p,q]⊂C[t]; this is the coordinate
++ring of D. If c is the leading coefficient of p, the monic equation
++c⁻¹(p(T)−p(t))=0 shows that t is integral over A_D. Thus C[t]=A_D[t]
++is a finite A_D-module, and A¹→D is finite and surjective.
++
++Let A_D^nor be the integral closure of A_D in Frac(A_D). The field
++inclusion Frac(A_D)⊂C(t) embeds A_D^nor into C[t]: its elements are
++integral over A_D, hence integral over C[t], and C[t] is integrally
++closed. This produces h. Any finite A_D-module generating set of C[t]
++also generates it over the intermediate ring A_D^nor. Hence h is finite;
++the integral inclusion gives surjectivity. Normalization of a finite-type
++affine curve over C is finite, so Dν is a smooth affine curve.
++
++2. **The whole pullback is reduced and all its components dominate D.**
++Use the scheme-theoretic pullback E=A²×_{A²}D. Its map f:E→D is étale,
++by base change. It is reduced, since an étale scheme over a reduced
++scheme is reduced; thus it agrees with the author's E=F⁻¹(D)_red.
++For an algebraic check, the affine coordinate ring B_E is flat over the
++domain A_D, hence injects into B_E⊗_{A_D}Frac(A_D). The latter is an
++étale algebra over a field, hence a product of finite separable field
++extensions and reduced. Therefore B_E is reduced.
++
++Every irreducible component Z of E dominates D. Indeed, remove the
++other finitely many components to obtain a nonempty open subset of E
++contained in Z. Its image is a nonempty open subset of D because étale
++maps are open. Since D is irreducible, that image is dense. E is pure
++of dimension one, and C is a closed irreducible curve inside E; hence
++C is one of its irreducible components.
++
++3. **Normalize before selecting the component.** Form
++
++    N = E ×_D Dν,        π:N→E,        g:N→Dν.
++
++The map π is finite, being a base change of the finite normalization
++Dν→D. The map g is étale, so N is smooth over C and therefore normal.
++Let V=D_reg. Over V the normalization Dν→D is an isomorphism, and so
++π is an isomorphism over E_V. This open subset is dense in every
++component of E by step 2. There are no extra components of N over the
++finite singular set of D: the same open-map argument applied to g
++shows that every component of N dominates Dν. Therefore π is finite
++and birational on every component, with precisely one generic component
++above each component of E. A finite normal scheme with this common total
++ring of fractions is the normalization of E. Consequently N=Eν.
++
++In a Noetherian normal scheme the irreducible components are disjoint
++and open and closed. Select now the component N_C lying over C. Its
++finite birational map to C identifies N_C with Cν. The restriction
++g|N_C is étale because N_C is open in N; it is precisely the map h
++constructed in step 1, by agreement on the generic point and separatedness.
++Thus h is étale. This argument retains all branches of E, normalizes
++them all, and selects C only afterward. It never calls C an open
++component of the unnormalized E.
++
++Notice the distinct finiteness statements: π:N→E is finite by base
++change; g:N→Dν need not be finite. Finiteness of its selected component
++h was proved separately in step 1.
++
++4. **Rationality and exactly one infinity point.** Let Dbar be the
++smooth projective completion of Dν. The nonconstant map h extends to
++a nonconstant map hbar:P¹→Dbar; a rational map from a smooth complete
++curve to a proper curve extends across its finitely many missing points.
++This map is finite and surjective. Riemann–Hurwitz in characteristic zero
++gives
++
++    −2 = deg(hbar)·(2 genus(Dbar)−2) + total_ramification.
++
++The ramification term is nonnegative, so genus(Dbar)=0 and Dbar≅P¹.
++The finite set T=Dbar\Dν is nonempty because Dν is a positive-dimensional
++affine curve. Since h(A¹)⊂Dν, all preimages under hbar of points in T
++belong to the singleton {∞}. Every point of T has a preimage by
++surjectivity, and different points have disjoint fibres. Hence |T|=1.
++Therefore Dν≅A¹. This argument does not discard any infinity point.
++
++Equivalently, once rationality is known, two distinct omitted points
++would supply a nonconstant unit on Dν; its injective pullback to C[t]
++would be a nonconstant unit, impossible. The author’s unit argument is
++valid provided rationality has first been established.
++
++5. **Degree one.** Under the two A¹ identifications h is a nonconstant
++polynomial r(t). Its étaleness says r′ has no zero in C. Thus r′ is a
++nonzero constant, and characteristic zero gives r(t)=αt+β, α≠0.
++This proves the claim.
++
++## Exact scope of étaleness
++
++Suppose F is polynomial and étale at every point of C, with no assumption
++away from C. Let U be its étale locus, so C⊂U. Repeat steps 2–3 with
++E_U=U×_{A²}D. It is still a reduced curve étale over D; C is still a
++closed irreducible component, because C was closed in A² and U contains
++all of C. Its full normalization component is still the entire Cν,
++not a punctured open subset. The same normalization/base-change proof
++makes h étale. Step 1 still applies to the polynomial parametrization
++of the complete C: étaleness at its points rules out a positive-dimensional
++fibre containing C. Steps 4–5 are unchanged. Thus this is an immediate
++valid refinement, not a claim that global étaleness can be inferred from
++curve behavior.
++
++For example G(x,y)=(x,xy²+y) restricts to the identity on C={x=0}, and
++J_G=1+2xy equals one everywhere on C. It satisfies this refined lemma
++on the whole fixed curve although G is not étale on the whole plane.
++Normalization rigidity on an orbit therefore cannot by itself detect
++Jacobian defects away from that orbit.
++
++## Independent controls
++
++These are exact hand-checkable geometric oracles, not checks that the
++repository state matches this proof.
++
++* **Required negative oracle, over C.** Let F₀(x,y)=(x²,y) and C={y=0}.
++  Then Cν=Dν=A¹, and h(t)=t² has degree two. The failed hypothesis is
++  exactly J_F₀(0,0)=0, with h′(0)=0. Here E is already smooth, and
++  normalization alone does not restore étaleness. Removing t=0 makes
++  t²:C*→C* finite étale of degree two; that removes a required finite
++  parameter and also violates the A¹-normalization hypothesis.
++* **Positive singular-curve oracle.** Let F₁(x,y)=(x,y+x²) and
++  C={y²=x³}, with normalization γ(t)=(t²,t³). The image parametrization
++  is (t²,t³+t⁴), and its function field contains
++  t=((t³+t⁴)−(t²)²)/t². Its integral closure is C[t], so h(t)=t.
++  J_F₁=1. The vanishing of γ′ at zero is harmless: ramification of a
++  singular parametrization is different from ramification of h.
++* **Deliberately mutated characteristic.** In characteristic p>0 the
++  entire map (x,y)↦(x^p−x,y) has Jacobian −1. On the x-axis its induced
++  normalization map is finite étale of degree p. This breaks only the
++  characteristic-zero conclusion in step 5 and confirms that the base
++  change argument alone cannot give degree one in arbitrary characteristic.
++
++### Explicit reducible étale pullback and every branch
++
++For this local-algebra control only, use X={x≠0}, Y={u≠0}, and the
++étale map (x,y)↦(u,v)=(x²,y). Let
++
++    D: v²=u(u−1)²,             Dν=C*,
++    ν_D(s)=(s²,s(s²−1)),       s≠0.
++
++D is irreducible: u is not a square in C(u). Its normalization is as
++displayed because s is integral (s²=u), lies in its fraction field
++(s=v/(u−1)), and C[s,s⁻¹] is normal. D has a node at (u,v)=(1,0),
++with the two normalization parameters s=1 and s=−1.
++
++The full pullback is
++
++    E=E_+∪E_−,     E_±: y=±x(x²−1),     x≠0.
++
++Its two components meet at (x,y)=(1,0) and (−1,0), with distinct slopes
++±2 at each meeting. Thus neither component is open and closed in E.
++The full normalization base change has coordinate ring
++
++    C[x,x⁻¹,s,s⁻¹]/(x²−s²)
++      ≅ C[x,x⁻¹] × C[x,x⁻¹],
++
++where the two factors have s=x and s=−x. The factors are comaximal
++because (s+x)−(s−x)=2x is a unit. Each resulting open-and-closed
++component maps isomorphically to Dν. Above the two crossing points of E
++there are all four pairs (x,s)∈{1,−1}². No finite branch was lost.
++This is a control of component selection, not an entire-plane Keller
++counterexample: the ambient map was restricted to x≠0.
++
++## Audit outcome, predecessor, and remaining boundary
++
++There is no invalid implication in author lemma A after spelling out
++the density/no-extra-component argument in step 3 and supplying
++rationality before the unit argument in step 4. These are completed
++justifications, not unresolved hypotheses.
++
++The archived predecessor, read at exactly
++`c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/keller-iteration-discrepancy-20260909.md`,
++final section “A bounded curve repair and its own endpoint”, proves
++a(C)=r·a(F(C)) and only eventual r=1 along an orbit. The present argument
++gives r=1 at every step. It does not overturn the archived warning that
++growth of plane-coordinate degree does not force growth of r.
++
++Conditional suffix: for every actual whole-plane étale F and every
++such C, all forward closed images C_n have normalization A¹ and all
++successive normalization maps have degree one. This follows inductively
++from the proved lemma. No collision, finite orbit, conductor upper bound,
++injectivity of a singular curve map, or ambient inverse follows.
++
++The first remaining bridge outside this lemma is a producer of actual
++distinct-point identifications, or another global restriction, on the
++same unrestricted Keller source. The next distinct mathematical test is
++whether the off-diagonal fibre product of F meets C_n×C_n for an actual
++specified orbit; normalization rigidity alone supplies no such meeting.
++The conductor identity and collision forcing are other workers’ scopes.
++
++Inputs and exact hashes are frozen in `evidence-freeze.json`. Since the
++author proposal and its freeze file were untracked, `input-evidence.patch`
++includes their full new-file additions: the empty ordinary tracked diff
++was not misrepresented as their complete evidence patch. No external
++literature novelty claim is made. Fresh independent review is required
++before controller promotion.
+--- /dev/null
++++ b/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/conductor-cocycle-proof/astra-ultra-wave-20260926/result.md
+@@ -0,0 +1,270 @@
++# Complete affine collision–conductor identity
++
++Status: independent author derivation; **fresh independent Luna review required**.
++Consumer: VALUATIVE_DYNAMICS. Job: conductor-cocycle-proof.
++Base inspected: `fee96b67c543684cac7a329bba8dca8c3d714fb7`.
++Exact input and output byte hashes are recorded in `freeze.json` beside this file.
++
++## Claim and scope
++
++Let F: A2_C -> A2_C be polynomial and étale. Let C be an irreducible
++closed reduced curve, D its reduced closed image, and f=F|C. Assume that
++the induced map h: C^nu -> D^nu is an isomorphism and that C^nu=A1.
++The normalization-isomorphism assertion is an input, not proved here.
++For every z in D, the analytic branches i of D at z have a canonical
++partition P_z: two branches share a block exactly when their unique
++source branches have the same basepoint p in f^(-1)(z).
++Then
++
++    delta_aff(D)-delta_aff(C)
++      = sum_z sum_{i<j in distinct blocks of P_z} I_z(i,j) >= 0.       (B1)
++
++Each internal branch delta and every contact within a source basepoint
++is retained. The equality case is equivalent to f being injective on
++closed points, and in that case **f is an isomorphism of affine curves**.
++No branch at infinity is counted or silently transported into this sum.
++
++The proof below also gives the complete intermediate normalization
++algebra and the componentwise change of its conductor ideal. The A1
++hypothesis is needed here only to write the common normalization ring
++as C[t]; the same argument works for any common affine normalization.
++
++## 1. Global algebra: finiteness and the equality case
++
++Use B=O(D), A=O(C), and T=C[t], identified through h. These letters are
++local proof notation, not the global Keller-lift B in the project contract.
++The actual maps give inclusions
++
++    B subset A subset T.
++
++Because T is the finite normalization of B, its B-submodule A is finite.
++Consequently f is finite and surjective; there are no missing affine
++target points. Both T/B and T/A have finite C-dimension, equal to the
++sums of the respective local delta invariants. The exact sequence
++
++    0 -> A/B -> T/B -> T/A -> 0                                (1)
++
++gives delta_aff(D)-delta_aff(C)=dim_C(A/B). In particular a zero
++increment implies A=B and f is an isomorphism. This implication does
++not rely on treating a finite bijective morphism as an isomorphism:
++such an inference alone would fail for the normalization of a cusp.
++
++## 2. All finite branches and the basepoint partition
++
++Fix z in D. Its normalization preimages correspond to all analytic
++branches at z. The isomorphism h puts those points in bijection with
++source normalization points, and nu_C assigns each to one p over z.
++This proves that P_z consists of disjoint nonempty blocks covering every
++target branch, with no duplication. This use of h is indispensable.
++
++Let R=C[[u,v]] be the completed ambient ring at z, and choose distinct
++irreducibles f_1,...,f_r with the reduced equation of D equal to their
++product. Put B_z^hat=R/(product_i f_i) and N_z=product_i C[[t_i]].
++The latter is the completed normalization, including singular branches.
++
++Étaleness and residue field C give an isomorphism of completed ambient
++plane rings at each p and z. Under it the local equation of C at p is,
++up to a unit, g_p=product_{i in P_z(p)} f_i. Indeed the reduced local
++equation of C divides the pulled-back equation of D, and the preceding
++normalization bijection identifies exactly which irreducible factors occur.
++Thus this is an isomorphism of the entire formal embedded germs, not
++just a finite jet or a branch-count statement.
++
++Completing the finite B-algebra A at z gives canonically
++
++    A_z^hat := A tensor_B B_z^hat
++              = product_{p over z} O_C,p^hat
++              = product_{p over z} R/(g_p),
++    B_z^hat subset A_z^hat subset N_z.                         (2)
++
++The product permits independent values at different source basepoints;
++within each factor its multiplication and every gluing condition survive.
++The normalized branch coordinates in (2) are identified by the actual h.
++Completion preserves all the finite lengths in question, and (1) gives
++
++    delta(D,z)-sum_{p over z} delta(C,p)
++                      = length_C(A_z^hat/B_z^hat).             (3)
++
++## 3. Exact two-block sequence and its uniform iteration
++
++For relatively prime reduced products g,h of distinct branch equations,
++there is an exact sequence
++
++    0 -> R/(gh) -> R/(g) direct-sum R/(h) -> R/(g,h) -> 0.       (4)
++
++The first map is diagonal restriction and the last takes the difference
++of the two residue classes. Exactness follows from (g) intersect (h)=(gh).
++The final length is I(g,h). Contact additivity is itself exact: in
++R/(g), multiplication by a factor h_1 with no common branch with g
++gives
++
++    0 -> R/(g,h_2) -> R/(g,h_1*h_2) -> R/(g,h_1) -> 0,
++
++where the first arrow multiplies by h_1. This proves
++I(g,h_1*h_2)=I(g,h_1)+I(g,h_2), and symmetry gives additivity in g.
++
++Iterate (4) over the source-basepoint blocks in (2). Each two-block
++term expands into the intersections between its individual branches.
++Every pair in different blocks occurs once and only once. Hence
++
++    length_C(A_z^hat/B_z^hat)
++         = sum_{i<j in distinct blocks} I(f_i,f_j).             (5)
++
++This is a proof for every finite branch set and all contact orders.
++Equivalently, iterating down to individual branches proves directly
++
++    delta(D,z)=sum_i delta(branch_i)+sum_{i<j} I(f_i,f_j).
++
++The first sum need not vanish. The second sum includes tangencies of
++arbitrarily high order even when both branches are smooth. Étaleness
++retains both terms for each source-basepoint block; only cross-block
++terms remain in (5). Summing (3) proves (B1).
++
++Distinct plane branches through z have positive finite intersection
++multiplicity. Thus a fiber with at least two source points contributes
++strictly positively, while a single-block fiber contributes zero.
++This proves the claimed equivalence with point injectivity; (1) proves
++the stronger isomorphism conclusion.
++
++## 4. The full conductor ideals, without a derivative surrogate
++
++Let N_i=C[[t_i]], B_i=R/(f_i), and let the intrinsic conductor of
++B_i subset N_i be t_i^(c_i) N_i. For any block S containing i,
++the elements of R/(product_{j in S}f_j) supported on the i-th
++normalization component are exactly
++
++    (product_{j in S, j != i} f_j)|_i * B_i.
++
++To see this, a lift in R must vanish on all other components, hence be
++divisible by their product; R is a unique factorization ring. Requiring
++that such an element remain in the ring after multiplication by every
++element of N_i then gives the exact i-th conductor component
++
++    t_i^(c_i + sum_{j in S, j != i} I(f_i,f_j)) N_i.           (6)
++
++Here ord_{t_i}(f_j|_i)=I(f_i,f_j). One elementary justification is to
++compare multiplication by f_j on B_i and N_i: the induced endomorphism
++of the finite-dimensional N_i/B_i has equal-dimensional kernel and
++cokernel, so length(B_i/f_j B_i)=length(N_i/f_j N_i).
++
++It follows from (6) that passing from A_z^hat to B_z^hat raises the
++i-th conductor exponent by exactly
++
++    d_i = sum_{j in a different source-basepoint block} I(f_i,f_j).
++
++Consequently sum_i d_i=2 length(A_z^hat/B_z^hat). This also records
++which normalized branches acquire each conductor increment. Formulae
++(2) and (4), rather than the exponent vector alone, retain the full
++completed subrings and their multiplication. No claim is made that a
++conductor ideal by itself determines the entire singularity algebra.
++
++## 5. Exact controls and their admitted scope
++
++All displayed local lengths are over C. Polynomial calculations use Q
++coefficients, embedded in C. Completion is at the displayed origin;
++in particular factors with nonzero constant term are units. The script
++`controls.py` independently checks the polynomial identities, Jacobians,
++local orders, and derivative gcds; its bounded samples are checks of
++the uniform derivations below, not the basis of their universal claims.
++
++**Cusp, with whole-plane étaleness.** Take C:(y^2=x^3), normalized by
++(t^2,t^3), and F(x,y)=(x,y+x^2), with Jacobian 1 everywhere. The target
++equation is (Y-X^2)^2=X^3. In the target coordinates u=X,v=Y-X^2,
++the source and target completed rings are both C[[t^2,t^3]], equal to
++C+t^2 C[[t]]. Their delta is 1 and conductor is t^2 C[[t]]. There is
++one branch and one source basepoint; the increment is zero. This checks
++explicitly that an intrinsic unibranch delta is preserved, not discarded.
++
++**Node and tacnode, including an arbitrary-contact family.** For k>=1,
++take the smooth graph C_k with parametrization (t,t(t^2-1)^k) and the
++polynomial map F(x,y)=(x^2,y). Its image has parametrization
++
++    (X,Y)=(t^2,t(t^2-1)^k),  Y^2=X(X-1)^(2k).
++
++The equation is irreducible and t=Y/(X-1)^k in its function field, so
++the normalization map is degree one. The sole singular target point
++is (1,0), supplied by t=+1 and -1. At these source points J_F=+2,-2.
++In the target formal coordinates u=X-1 and v=Y/sqrt(1+u), whose
++denominator is a unit, the branches are v=+u^k and v=-u^k. Thus
++
++    B_k={(a,b) in C[[u]]^2 : a-b is divisible by u^k},
++    N/B_k = C[[u]]/(u^k),  conductor(B_k,N)=u^k N.
++
++The source intermediate algebra is N because the smooth branches have
++different source basepoints. The increment is k. The cases k=1 and k=2
++are respectively a node and tacnode. These are actual polynomial curve
++maps but **not Keller maps**: J_F=0 along x=0. The map is étale on the
++entire open set x!=0 containing both colliding source germs. At t=0,
++where ambient étaleness fails, the source and target curve germs are
++nevertheless smooth (Y'(0)=(-1)^k), so no additional delta occurs.
++The global delta calculation is valid by this direct germ check, not
++by claiming these controls satisfy the whole-plane theorem hypotheses.
++
++For every k, the source derivative gcd is 1, and the target derivative
++gcd gcd(2t, d/dt[t(t^2-1)^k]) is also 1: the second derivative component
++is nonzero at t=0, the only possible root of the first. Nevertheless
++the delta increment is k. A derivative-gcd replacement therefore loses
++unbounded contact information even within this precisely stated control.
++
++**Mixed multibranch control, with one old and two new contacts.** In
++R=C[[u,v]], use the cusp f_1=v^2-u^3, tangent line f_2=v, and transverse
++line f_3=v-u. Their intrinsic deltas are (1,0,0), and the pairwise
++intersection multiplicities are I_12=3, I_13=2, I_23=1. Partition the
++branches into source basepoints {1,2} and {3}. The source is the disjoint
++union of these two plane germs; each ambient map to the target germ is
++the identity, hence formally étale. This is a formal/local model, with
++no assertion that it is a single global irreducible A1-normalized
++curve or the restriction of one entire Keller map.
++
++The completed source algebra is A=R/(f_1*f_2) direct-sum R/(f_3),
++and target algebra B=R/(f_1*f_2*f_3). Sequence (4) identifies
++
++    A/B = R/(v(v^2-u^3),v-u) = C[[u]]/(u^3(1-u)),
++
++of length 3. The factor 1-u is a unit here; counting its other root
++would be an incorrect global-polynomial calculation of a local length.
++The source delta is 1+3=4; the target delta is 1+3+2+1=7.
++With parameters (u,v)=(t^2,t^3),(s,0),(r,r), the conductor ideals in
++N=C[[t]] direct-sum C[[s]] direct-sum C[[r]] are
++
++    conductor(A,N) = t^5 C[[t]] direct-sum s^3 C[[s]] direct-sum C[[r]],
++    conductor(B,N) = t^7 C[[t]] direct-sum s^4 C[[s]] direct-sum r^3 C[[r]].
++
++The exponent shifts (2,1,3) have sum 6, twice the increment. The old
++cusp-line contact of order 3 and the intrinsic cusp delta 1 remain
++inside one source factor and cancel from (B1).
++
++**Deliberately failed étaleness hypothesis.** Take the line C:y=0
++and G(x,y)=(x^2,x^3+y). Its image is the cusp, and the normalization
++map is an isomorphism. The map on C identifies no distinct points,
++but delta increases from 0 to 1. Here J_G=2x vanishes at the source
++origin: the sole branch itself changes from smooth to cuspidal. This
++is a counterexample to (B1) with ambient étaleness removed, and also
++to the inference that normalization isomorphism plus point injectivity
++alone makes the singular curve restriction an isomorphism.
++
++## Return contract
++
++- Exact claim: (B1), the complete algebra (2), conductor formula (6),
++  and equivalence of zero increment, point injectivity, and isomorphy.
++- Proof/evidence: Sections 1–4 are uniform exact proofs. Section 5 gives
++  complete representative rings and explicitly scoped positive and
++  deliberately failed-hypothesis controls; `controls-output.json` records
++  exact polynomial checks. No finite-prefix experiment substitutes for proof.
++- First gap: none found in the conditional identity. Input A, identifying
++  the normalizations for the actual source, is separately audited. Beyond
++  this identity there is no supplied mechanism forcing a cross-block pair.
++- Conditional suffix: on any orbit where A applies, (B1) telescopes and
++  the increments are nonnegative; a zero step is a curve isomorphism.
++  A contradiction from positive increments still requires an independent
++  finite-conductor budget or another global obstruction.
++- Nonclaims: no normalization theorem is proved here; no collision,
++  bounded conductor, orbit periodicity, inverse theorem, or source-global
++  conclusion is obtained from the local or non-Keller controls. No infinity
++  invariant or derivative-gcd ledger replaces the complete affine algebra.
++- Next distinct test: for an actual Keller nonproper orbit, produce a point
++  of the off-diagonal fiber product of one orbit curve with itself over its
++  image, or identify an actual-source obstruction to its being empty. This
++  must use more than the completed étale germs, normalization degree, and
++  the cocycle, all of which permit a zero-increment orbit.
++- Admission: fresh independent review required; no controller promotion.
+--- /dev/null
++++ b/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/result.md
+@@ -0,0 +1,240 @@
++# Conditional periodic-curve rigidity, including the Jacobian constant
++
++Status: worker proof candidate; fresh independent Luna review required.
++Consumer: VALUATIVE_DYNAMICS. Capsule: periodic-source-curve.
++Initial base: `ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3`.
++No mathematical status or parent is promoted by this artifact.
++
++## Claim and candidate dependencies
++
++Let F:A²_C→A²_C be an entire polynomial Keller map with constant
++Jacobian determinant κ∈C*. Let C be an irreducible reduced closed plane
++curve with normalization ν:A¹→C. Assume, as an additional hypothesis,
++that F^m(C)=C for an integer m≥1. All images here are reduced closed
++images; the candidate normalization theorem ensures they are actual images.
++Set C_i=F^i(C), H=F^m, and Σ=ν⁻¹(Sing C), including every finite
++normalization parameter above every singular point. Then:
++
++1. Every F:C_i→C_(i+1) is an isomorphism of affine curves. In particular
++   H|C is an automorphism, lifted to h(t)=at+b on A¹, with a≠0.
++2. This h preserves the entire coordinate subalgebra O(C)⊂C[t], its
++   conductor, the full finite local algebras, the point-identification
++   relation, and all branch contacts. In particular h(Σ)=Σ.
++3. If k=|Σ|≥2, h has finite order r≤k and F^(mr)|C=id. More precisely,
++   for nonidentity h, its unique fixed point c has ε=1 if c∈Σ and ε=0
++   otherwise, and r divides k−ε.
++4. If Σ is empty, C≅A¹ and the return h can have infinite order. If
++   Σ={s}, then h(t)=s+a(t−s). Without a restriction on κ, a can have
++   infinite multiplicative order, even for an entire Keller map.
++5. The Jacobian sharpens the singular case. If κ is a root of unity,
++   every singular periodic C has a finite-order return restriction,
++   including |Σ|=1. If κ is not a root of unity, a singular periodic C
++   must have |Σ|=1 and infinite-order h. After u=t−s, necessarily
++
++       O(C)=C[u^p,u^q],   p,q≥2,   gcd(p,q)=1,
++       κ^m=a^(p+q).
++
++   This is an equality of the actual normalized coordinate subalgebra;
++   it does not claim an ambient polynomial change of coordinates.
++6. Whenever C is singular and F^N|C=id for N≥1, necessarily κ^N=1.
++   No ambient identity, finite order, or invertibility follows here.
++
++The author candidates used are sibling artifacts
++`normalization-basechange-proof/astra-ultra-wave-20260926/result.md` (A)
++and `conductor-cocycle-proof/astra-ultra-wave-20260926/result.md` (B).
++Their fresh Luna review is still pending. The exact premises used are:
++
++- A: for each whole closed A¹-normalized curve, the actual induced
++  normalization map under F is an isomorphism and the image is closed.
++- B, Section 1 only: in a common normalization T=C[t], the actual curve
++  map gives B_next⊂B_current⊂T, finite quotient lengths, and
++  δ_aff(C_next)−δ_aff(C_current)=dim_C(B_current/B_next).
++
++I independently checked A's finiteness argument, normalization after
++the full étale base change, component selection only after normalization,
++one-point-at-infinity argument, and characteristic-zero degree-one step.
++No gap was found in those dependencies. B's needed assertion is the
++elementary exact sequence proved again below. Neither the cross-branch
++formula nor B's explicit conductor-exponent formula is needed here.
++These checks are worker evidence, not the required fresh Luna admission.
++
++## 1. Periodicity eliminates every affine conductor increment
++
++Use the actual parametrizations γ_i=F^i∘ν:A¹→C_i. Candidate A says
++that each is a normalization parametrization. Pulling coordinate rings
++back by γ_i puts all of them inside the same T=C[t]:
++
++    B_i=γ_i*O(C_i),             B_(i+1)⊂B_i⊂T.
++
++The inclusions follow because F is polynomial. All T/B_i have finite
++C-dimension, equal to δ_aff(C_i), since normalization of an affine
++curve is finite and its discrepancy is supported at finitely many
++singular points. The exact sequence
++
++    0 → B_i/B_(i+1) → T/B_(i+1) → T/B_i → 0
++
++proves the claimed increment, including equality iff B_i=B_(i+1).
++Equal coordinate algebras under the actual pullback mean the curve
++map is an isomorphism; this is stronger than point injectivity and
++does not use the false general inference that finite bijective maps
++of singular curves are isomorphisms.
++
++Now telescope from i=0 to m−1. The geometric equality C_m=C_0 gives
++δ_aff(C_m)=δ_aff(C_0), so the sum of nonnegative quotient dimensions
++is zero. Every inclusion is equality and every restriction is an
++isomorphism. The finite orbit then repeats, proving the assertion at
++every index. Importantly, C_m=C_0 did not initially identify B_m with
++B_0: the moving parametrization gives B_m=h*B_0. Equality of those
++subalgebras is a conclusion of the length argument, not an assumption.
++
++The normalization lift of H is an automorphism of A¹, hence affine
++linear. Isomorphy of H|C gives h*B_0=B_0 and h(Σ)=Σ. It also preserves
++the conductor ideal c={v∈T:vT⊂B_0} and the full subalgebra B_0/c⊂T/c.
++Thus it preserves more than the total length or conductor exponents.
++For s,t∈A¹ the equivalence ν(s)=ν(t) holds iff ν(h(s))=ν(h(t)). At a
++point p∈C, the entire map H is étale and gives an isomorphism of the
++completed ambient plane local rings at p and H(p). Its induced curve
++map is an isomorphism, so every branch germ and every pairwise contact
++is transported, including all branches based at the same singular point.
++
++## 2. Exact affine action on the complete singular parameter set
++
++If Σ is nonempty, a nontrivial translation is impossible: it has no
++finite orbit over C. If h is nonidentity with a≠1, shift its unique
++fixed point c=b/(1−a) to zero, so h(u)=au. When |Σ|≥2 at least one
++parameter is not c. Its finite orbit forces a to be a root of unity,
++say of exact order r. All nonfixed orbits then have size r. Thus
++|Σ|=ε+rq for q≥1, proving the sharper bound and divisibility assertion.
++Equivalently, one can take an iterate fixing the finite set pointwise;
++an affine map fixing two distinct parameters is the identity.
++
++If |Σ|=1, its parameter s is fixed, but scaling about s need not have
++finite order. If |Σ|=0, ν is an isomorphism C≅A¹ and there is no finite
++singularity constraint at all. In this case h is the identity, an
++infinite-order nontrivial translation, or conjugate to multiplication
++by a; the last has finite order exactly when a is a root of unity.
++The cardinality used throughout is |ν⁻¹(Sing C)|, not |Sing C|.
++
++## 3. One singular parameter, infinite scaling, and determinant rigidity
++
++Suppose Σ={s}, put u=t−s, and suppose a has infinite multiplicative
++order. Write B=ν*O(C)⊂C[u]. The return makes B stable under the algebra
++automorphism σ:f(u)↦f(au). If f=Σ_(j=1)^d c_j u^(n_j)∈B has distinct
++exponents n_j and nonzero c_j, apply σ^i for 0≤i<d. The resulting
++Vandermonde matrix in the distinct numbers a^(n_j) is invertible.
++Consequently every u^(n_j) belongs to B. This holds for every f, so
++
++    B=C[u^S],  S={n≥0:u^n∈B},
++
++where S is an additive submonoid containing 0. Since C[u]/B has finite
++dimension, only finitely many exponents are missing from S. Thus S is
++a numerical semigroup, and its positive indecomposable elements are
++its unique minimal generating set.
++
++The sole singular point is ν(0). Its maximal ideal in B is the span
++of all positive monomials u^n, n∈S. Modulo its square, the monomials
++whose exponents are positive indecomposables form a basis: its square
++is exactly the span of the other positive monomials. A singular reduced
++plane curve has cotangent dimension two at its singular point, since
++its reduced local equation has no linear term. Thus there are exactly
++two minimal semigroup generators p,q. They are ≥2, since a generator
++1 would give B=C[u] and a smooth point, and gcd(p,q)=1 by cofiniteness.
++This proves B=C[u^p,u^q] as the actual embedded normalization algebra.
++
++On its singular cotangent space, H* has eigenvalues a^p and a^q.
++The map from the ambient cotangent to the curve cotangent is an
++isomorphism, again because the curve equation has no linear term.
++Therefore det DH at this fixed singular point is a^(p+q). The chain
++rule for the entire Keller map gives det DH=κ^m everywhere, proving
++
++    κ^m=a^(p+q).
++
++In particular a root-of-unity κ rules out this infinite-order case.
++Together with Section 2 this proves finite return order for every
++singular periodic curve whenever κ is a root of unity, especially κ=1.
++
++For completeness, let G=F^N fix any irreducible singular C pointwise,
++and write C=V(g) for its reduced irreducible equation. The vanishing
++ideal is (g), so G−Id=(gA,gB) for polynomials A,B. At a singular point
++p, g(p)=0 and dg(p)=0, hence DG(p)=I and κ^N=1. This proves item 6.
++If κ is not a root of unity, a finite return restriction is therefore
++impossible for singular C. Section 2 forces |Σ|=1 and infinite a, to
++which the monomial and determinant argument applies. This proves the
++complete dichotomy in item 5 without any ambient inverse theorem.
++
++## 4. Entire Keller controls and an exact failure of automatic periodicity
++
++All controls below are entire polynomial maps over C. Every displayed
++Jacobian is its actual determinant, not a normalization suppressed by
++a coordinate rescaling. The executable certificate checks the polynomial
++identities over Q or Q(a). The proofs above, not these examples, establish
++the uniform conclusions.
++
++- **Identity:** F=(x,y) fixes every curve. On the cusp y²=x³ with
++  ν(t)=(t²,t³), Σ={0}, h=t, δ_aff=1, and κ=1. Thus singularity alone
++  does not force a collision or a positive increment.
++- **Zero parameters, translation:** on the line y=0, F=(x+1,y) has
++  κ=1 and h=t+1 of infinite order. Also F=(2x,y/2) has κ=1 and h=2t
++  on this line. Thus determinant one gives no finite-order assertion
++  in the smooth case. No line injectivity theorem is used here.
++- **One parameter, infinite diagonal action:** on the cusp y²=x³,
++  F_a=(a²x,a³y), a≠0, induces h=at and has κ=a^5. In particular
++  a=2 gives F=(4x,8y), κ=32, and infinite return order with m=1.
++  Requiring κ=1 instead forces a^5=1 in this family; a primitive
++  fifth root gives a nonidentity restriction of order five. The same
++  calculation on y^p=x^q with ν=(t^p,t^q) gives κ=a^(p+q).
++- **One singular point but two singular parameters:** the node
++  C:y²=x²(x+1) has normalization ν(t)=(t²−1,t(t²−1)), sole singular
++  point (0,0), and Σ={−1,1}. The map F=(x,−y) has κ=−1 and induces
++  h=−t, of order two. Both parameters must be retained. The rational
++  inverse t=y/x away from the node, and the monic equation t²=x+1,
++  verify that this is the full A¹ normalization.
++- **Missing-periodicity control:** let F=(x+1,y), κ=1, and let C be
++  the cusp y²=x³. Then C_n:y²=(x−n)³ are pairwise distinct, since
++  their unique singular points are (n,0). Each has A¹ normalization,
++  δ_aff=1, and every step is an isomorphism. Hence all candidate
++  normalization and conductor conclusions can hold indefinitely
++  without a finite orbit. This control has no nonproper-value locus;
++  it refutes only automatic periodicity for an arbitrary admitted
++  curve, not a proposed producer using actual nonproperness data.
++
++The node and the diagonal cusp deliberately test the two common wrong
++mutations: counting singular curve points instead of normalization
++parameters, and silently replacing a nonzero constant determinant by 1.
++The translating cusp removes only the periodicity hypothesis from the
++geometric setup and shows that its conclusion cannot be recovered from
++constant affine conductor alone. Identity on a singular curve supplies
++the zero-increment positive control.
++
++## Return contract and first remaining bridge
++
++Claim: under candidate A and the re-proved global algebra part of B,
++the periodic-curve theorem above is proved, including singular-curve
++isomorphy, the complete parameter-set case distinction, and the exact
++Jacobian refinement. Fresh independent Luna review remains the admission
++gate. Exact input/output hashes and the frozen base-relative review
++patch are recorded in `evidence-freeze.json`.
++
++First mathematical gap outside this conditional theorem: there is no
++producer of a positive integer m with F^m(C)=C for a specified actual
++Keller source curve. In particular, if C is selected from an actual
++nonproper-value locus, its membership in that locus does not by itself
++supply closure of the finite component set under F. Such a closure
++statement would require proof; it is not supplied by A, B, or this packet.
++
++Next distinct test: for one source-admitted nonproper component, either
++prove its entire forward orbit lies in an explicitly finite collection
++of actual curves, with the F-action on that collection proved, or find
++the exact first failure of that proposed invariance. Finite containment
++alone gives eventual periodicity: use the eventual periodic curve, or
++prove return to the original C separately. No source curve, invariant
++collection, or recurrence is manufactured from local singularity data.
++
++Nonclaims: no periodicity is assumed without being stated; no collision,
++conductor upper bound, ambient identity, ambient finite order, ambient
++inverse, Jacobian-conjecture obstruction, or novelty claim is obtained.
++Even a successful periodicity producer still needs a separate source-wide
++consumer of the resulting curve restriction before an inverse could follow.
++An arbitrary singular curve is never substituted for an affine line in
++an injectivity-on-a-line theorem. No project status or shared state was
++changed. This packet preserves the VALUATIVE_DYNAMICS source gate.
+--- /dev/null
++++ b/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/controls.py
+@@ -0,0 +1,84 @@
++"""Exact behavioral oracles for the periodic-curve packet; no repo-state tests."""
++import json
++from pathlib import Path
++import sympy as s
++
++x, y, t, a, n = s.symbols("x y t a n")
++checks = {}
++
++
++def check(name, actual, expected):
++    difference = s.simplify(actual - expected)
++    checks[name] = {
++        "actual": str(s.factor(actual)),
++        "expected": str(s.factor(expected)),
++        "pass": difference == 0,
++    }
++    assert difference == 0, (name, actual, expected)
++
++
++def jacobian(mapping):
++    return s.det(s.Matrix(mapping).jacobian([x, y]))
++
++
++def restrict(mapping, parameter):
++    return [s.expand(f.subs({x: parameter[0], y: parameter[1]}, simultaneous=True))
++            for f in mapping]
++
++
++cusp = [t**2, t**3]
++cusp_equation = y**2 - x**3
++identity = [x, y]
++check("identity_jacobian", jacobian(identity), 1)
++for j, value in enumerate(restrict(identity, cusp)):
++    check(f"identity_cusp_coordinate_{j}", value, cusp[j])
++
++diagonal = [a**2*x, a**3*y]
++check("cusp_diagonal_jacobian", jacobian(diagonal), a**5)
++for j, value in enumerate(restrict(diagonal, cusp)):
++    check(f"cusp_diagonal_normalization_{j}", value, cusp[j].subs(t, a*t))
++check("infinite_cusp_example_jacobian", jacobian(diagonal).subs(a, 2), 32)
++check("determinant_one_mutation_error", jacobian(diagonal).subs(a, 2) - 1, 31)
++check("cusp_unique_singular_parameter_gcd",
++      s.monic(s.gcd(s.diff(cusp_equation, x).subs({x:t**2,y:t**3}),
++                    s.diff(cusp_equation, y).subs({x:t**2,y:t**3}))), t**3)
++
++node = [t**2-1, t*(t**2-1)]
++node_equation = y**2-x**2*(x+1)
++reflection = [x, -y]
++check("node_equation_on_normalization",
++      node_equation.subs({x:node[0],y:node[1]}, simultaneous=True), 0)
++check("node_reflection_jacobian", jacobian(reflection), -1)
++for j, value in enumerate(restrict(reflection, node)):
++    check(f"node_parameter_action_{j}", value, node[j].subs(t, -t))
++check("node_complete_singular_parameter_polynomial",
++      s.monic(s.gcd(s.diff(node_equation,x).subs({x:node[0],y:node[1]}, simultaneous=True),
++                    s.diff(node_equation,y).subs({x:node[0],y:node[1]}, simultaneous=True))), t**2-1)
++for parameter in (-1, 1):
++    for j in (0, 1):
++        check(f"node_singular_image_{parameter}_{j}", node[j].subs(t,parameter), 0)
++    check(f"node_tangent_slope_{parameter}",
++          (s.diff(node[1],t)/s.diff(node[0],t)).subs(t,parameter), parameter)
++
++translation = [x+1, y]
++check("line_translation_jacobian", jacobian(translation), 1)
++check("line_translation_parameter", restrict(translation,[t,0])[0], t+1)
++check("line_diagonal_det_one", jacobian([2*x,y/2]), 1)
++check("line_diagonal_parameter", restrict([2*x,y/2],[t,0])[0], 2*t)
++orbit_equation = y**2-(x-n)**3
++check("translated_cusp_orbit_equation",
++      orbit_equation.subs({x:t**2+n,y:t**3}, simultaneous=True), 0)
++check("translated_cusp_singular_x", s.diff(orbit_equation,x).subs({x:n,y:0}), 0)
++check("translated_cusp_singular_y", s.diff(orbit_equation,y).subs({x:n,y:0}), 0)
++check("translated_cusp_not_original_for_nonzero_n",
++      cusp_equation.subs({x:n,y:0}), -n**3)
++
++output = {
++    "coefficient_fields": ["Q", "Q(a)", "Q(n)"],
++    "interpretation": "Exact polynomial identities checking explicit controls; no finite-sample proof claim.",
++    "check_count": len(checks),
++    "all_passed": all(value["pass"] for value in checks.values()),
++    "checks": checks,
++}
++Path(__file__).with_name("controls-output.json").write_text(json.dumps(output, indent=2)+"\n")
++print(json.dumps({"check_count": output["check_count"], "all_passed": output["all_passed"]}))
+--- /dev/null
++++ b/research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/periodic-source-curve/astra-ultra-wave-20260926/controls-output.json
+@@ -0,0 +1,152 @@
++{
++  "coefficient_fields": [
++    "Q",
++    "Q(a)",
++    "Q(n)"
++  ],
++  "interpretation": "Exact polynomial identities checking explicit controls; no finite-sample proof claim.",
++  "check_count": 28,
++  "all_passed": true,
++  "checks": {
++    "identity_jacobian": {
++      "actual": "1",
++      "expected": "1",
++      "pass": true
++    },
++    "identity_cusp_coordinate_0": {
++      "actual": "t**2",
++      "expected": "t**2",
++      "pass": true
++    },
++    "identity_cusp_coordinate_1": {
++      "actual": "t**3",
++      "expected": "t**3",
++      "pass": true
++    },
++    "cusp_diagonal_jacobian": {
++      "actual": "a**5",
++      "expected": "a**5",
++      "pass": true
++    },
++    "cusp_diagonal_normalization_0": {
++      "actual": "a**2*t**2",
++      "expected": "a**2*t**2",
++      "pass": true
++    },
++    "cusp_diagonal_normalization_1": {
++      "actual": "a**3*t**3",
++      "expected": "a**3*t**3",
++      "pass": true
++    },
++    "infinite_cusp_example_jacobian": {
++      "actual": "32",
++      "expected": "32",
++      "pass": true
++    },
++    "determinant_one_mutation_error": {
++      "actual": "31",
++      "expected": "31",
++      "pass": true
++    },
++    "cusp_unique_singular_parameter_gcd": {
++      "actual": "t**3",
++      "expected": "t**3",
++      "pass": true
++    },
++    "node_equation_on_normalization": {
++      "actual": "0",
++      "expected": "0",
++      "pass": true
++    },
++    "node_reflection_jacobian": {
++      "actual": "-1",
++      "expected": "-1",
++      "pass": true
++    },
++    "node_parameter_action_0": {
++      "actual": "(t - 1)*(t + 1)",
++      "expected": "(t - 1)*(t + 1)",
++      "pass": true
++    },
++    "node_parameter_action_1": {
++      "actual": "-t*(t - 1)*(t + 1)",
++      "expected": "-t*(t - 1)*(t + 1)",
++      "pass": true
++    },
++    "node_complete_singular_parameter_polynomial": {
++      "actual": "(t - 1)*(t + 1)",
++      "expected": "(t - 1)*(t + 1)",
++      "pass": true
++    },
++    "node_singular_image_-1_0": {
++      "actual": "0",
++      "expected": "0",
++      "pass": true
++    },
++    "node_singular_image_-1_1": {
++      "actual": "0",
++      "expected": "0",
++      "pass": true
++    },
++    "node_tangent_slope_-1": {
++      "actual": "-1",
++      "expected": "-1",
++      "pass": true
++    },
++    "node_singular_image_1_0": {
++      "actual": "0",
++      "expected": "0",
++      "pass": true
++    },
++    "node_singular_image_1_1": {
++      "actual": "0",
++      "expected": "0",
++      "pass": true
++    },
++    "node_tangent_slope_1": {
++      "actual": "1",
++      "expected": "1",
++      "pass": true
++    },
++    "line_translation_jacobian": {
++      "actual": "1",
++      "expected": "1",
++      "pass": true
++    },
++    "line_translation_parameter": {
++      "actual": "t + 1",
++      "expected": "t + 1",
++      "pass": true
++    },
++    "line_diagonal_det_one": {
++      "actual": "1",
++      "expected": "1",
++      "pass": true
++    },
++    "line_diagonal_parameter": {
++      "actual": "2*t",
++      "expected": "2*t",
++      "pass": true
++    },
++    "translated_cusp_orbit_equation": {
++      "actual": "0",
++      "expected": "0",
++      "pass": true
++    },
++    "translated_cusp_singular_x": {
++      "actual": "0",
++      "expected": "0",
++      "pass": true
++    },
++    "translated_cusp_singular_y": {
++      "actual": "0",
++      "expected": "0",
++      "pass": true
++    },
++    "translated_cusp_not_original_for_nonzero_n": {
++      "actual": "-n**3",
++      "expected": "-n**3",
++      "pass": true
++    }
++  }
++}

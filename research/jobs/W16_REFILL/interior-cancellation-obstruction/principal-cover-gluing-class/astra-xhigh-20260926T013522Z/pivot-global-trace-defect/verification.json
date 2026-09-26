@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "field": "QQ",
+  "positive_source": "P=x, Q=y+x^2; polynomial homotopy and gauge identities",
+  "negative_germ": {
+    "jacobian": "-48*u**2",
+    "primitive_coefficients": [
+      "(c**6 + 4*c**3*u + 2*u**2)/(16*u**2)",
+      "(-c**4 - 2*c*u)/(24*u**2)"
+    ],
+    "lambda_of_d_eta": 1,
+    "lambda_annihilates_derivative_module": true,
+    "cover_derivative_pole": "(-c**5 - 3*c**2*u)/(8*u**2)"
+  },
+  "mutations_rejected": [
+    "coordinate derivatives substituted for target frame",
+    "ambient de Rham acyclicity forces relative class zero"
+  ],
+  "same_field_localization_jacobian": -24,
+  "global_finite_presentation": "-3*F**2 - 6*F*d**2 + 8*G*d + d**4",
+  "global_trace_denominator": "48*a",
+  "global_defect_ideal": [
+    "a",
+    "b",
+    "d"
+  ],
+  "global_defect_length": 1,
+  "scope": "Exact identity controls; no finite search proves the universal theorem."
+}

@@ -1,0 +1,1 @@
+segments by Sage braid_in_segment (QQbar endpoints): 0 2 3 4 5 6 7 13 15 16 17 19 20 21 23 24 27 28 30 31 32 33; by fastseg.sage (interval-Newton endpoints, same sirocco followstrand): 1 8 9 10 11 12 14 18 22 25 26 29; fastseg reproduced Sage's braids exactly on segments 0 2 3

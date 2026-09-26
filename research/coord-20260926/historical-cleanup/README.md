@@ -1,0 +1,35 @@
+# Historical evidence preserved at the final strategy checkpoint
+
+The cleanup preserves original evidence; it does not promote any mathematical
+claim. Current mathematical status and executable work remain in the proof
+graph and lane queue.
+
+- 877 compact historical files were committed at their original paths.
+- 139 larger payloads are stored losslessly in `../historical-payloads/`.
+  `payload-manifest.json` records original paths, byte counts and SHA-256 hashes,
+  together with the hashes of their gzip snapshots. The snapshots preserve
+  1,969,719,616 original bytes in 915,597,569 compressed bytes.
+- 91 regenerable or duplicate inputs were removed from the checkout into
+  `/Users/ert/proj/jc2-history-quarantine-20260926`. Their 8,875,850,286 original
+  bytes remain recoverable locally. `quarantine-receipt.json` records every move;
+  `cx-audit.json` records archived generators, exact indices, hashes, canonical
+  evidence and regeneration limits. They were not irreversibly deleted.
+
+To restore one compressed payload, use its exact original path from the manifest:
+
+```sh
+python3 research/coord-20260926/historical-cleanup/restore.py \
+  --path research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/planes/runs/line-control.json \
+  --destination /tmp/jc2-historical-replay
+```
+
+The helper verifies compressed and restored hashes, refuses overwrites, and
+requires a replay directory outside the shared checkout. It does not execute
+historical scripts or contact a host. Some computational replays also need the
+complete source package at archive commit
+`c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7`.
+
+The 91 quarantined files are not downloadable from this Git snapshot. Their
+small receipts and canonical evidence are preserved; the audit gives explicit
+regeneration instructions. Runtime timings and stopped checkpoints are not
+promised to reproduce byte-for-byte, which is why recovery copies were retained.

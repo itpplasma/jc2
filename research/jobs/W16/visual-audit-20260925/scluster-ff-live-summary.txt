@@ -1,0 +1,17 @@
+records 9970; status {'G-cyclic': 6270, 'seed-failed': 856, 'scanned': 2769, 'non-reduced': 39, 'skip-close-critical-values': 25, 'gap-error': 11}
+family       curves   G=Z scanned nonab-cert idx>=12 in-class
+a2h             437   426       2          1       2      379
+adj-cc          408    25     226        205     102      251
+adj-cn          361   188       0          0       0      185
+adj-fold        473   463       1          0       1      423
+adj-nofold     1813   266    1503       1311     597     1763
+adj-pfold       471   345      16         14      14      354
+adj-sparse      500    34     447        268      84      449
+any            2186  1605     280        102      46     1621
+e6f            2580  2485       1          0       1     2172
+uni             741   433     293         77      42      629
+scanned curves by max complete index: {0: 289, 6: 297, 8: 429, 10: 427, 11: 438, 12: 162, 13: 113, 14: 201, 15: 170, 18: 2, 20: 113, 22: 71, 24: 57}
+scanned curves by max D under (*) (-99 = no (*)-action): {0: 2002, -99: 766, 2: 1}
+nonabelian-certified curves over 14 types; top: [((4, 5), 496), ((6, 7), 390), ((3, 4), 318), ((5, 6), 296), ((7, 8), 249), ((8, 9), 139), ((3, 5), 42), ((3, 6), 25)]
+GAP flags on 1 curves; REPLAY-CONFIRMED counterexample seeds (node rule, D >= 1): 1
+  !!! cid 11605 adj-nofold (8,9) in_class=False {'ok': True, 'mu': 9, 'd': 7, 'S': 5, 'D': 2, 'star': True} p=[0, 2, 0, -2, 0, 2, -2, 0, 1] q=[0, -448, 126, 448, -189, -448, 658, -216, -224, 112]

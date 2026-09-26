@@ -1,0 +1,16 @@
+# Card: review of bb6 R1-R2 (R4 f=2, mu=11); the full review is in review.md
+- Claim: bb6 R1 holds. At mu=11 with an e=3,f=2 component, the boundary is exactly E(3,2) over D (cost 8, m0=2, all beta=0) plus E'(2,1) over some D' != D (b'=0), and nothing else. R2(D) holds: D={x^2=y^3}. R2(D') holds: D' is A^1-normalised with one place at infinity.
+- Evidence status: INDEPENDENT-PASS-WITH-SCOPE (R1; R2 for D and for D' globally). The claim that D' has only smooth branches is CONDITIONAL on ZC (AUTHOR-PROOF).
+- Base commit: dd735ccc (object sha256 763f8ea4...; C3 note a35f88a0 = the audited target).
+- Cell: FA/08 R4 f=2 at mu=11, moved to R7 (C reducible).
+- Mechanism: C3 cost table + (B1) arithmetic + PF collision bound (>=12>11) + IB + Palka Thm A (quoted-checked).
+- Depends on: C3 (IPWS, Luna), source-index budget (IPWS), IB as the C3 audit reconstructs it, Palka arXiv:1405.5391 Thm A; ZC for D'-branch smoothness only.
+- Consequence: "R4 f=2 mu=11 smooth D'" becomes IPWS (via SP, Lemma T, SF/SE, all IPWS). The consumers do not use ZC.
+- Control C*xC: fails at R1 line 1 (mu=1, no E). Danielewski: the target is not A^2, so Palka and IB do not start.
+- Control fold cusp: e=2 with a sole branch curve, so the E hypothesis fails. Briancon: no mate and no E budget.
+- Control 3D (docs/control-normalization.md): no componentwise A^1 Riemann-Hurwitz count, so C3 does not start. RK: the source is not A^2, so (B1) fails.
+- Germ no-go (review.md s.3): w^2=x^2-y^3 has e=2, k=1, ell=2, b=0 over a cusp. A local proof of D'-smoothness is therefore impossible without ZC's endpoint input.
+- First gap: review ZC (or prove b'=0 => smooth branch for e=2 on the actual plane boundary). Until then the mu=11 residual singular D' includes cuspidal-branch partners, not only nodal ones.
+- Checks: cusp_line_B.sage rerun exit 0 with identical output; budget_enum.py exit 0 (arithmetic sanity); Palka abstract fetched.
+- Non-claims: R3-R6, (L), singular D', mu>=12, and JC2 are not reviewed. No status change.
+- Directory: the harness-assigned bl1-review-bb6-r4f2-r1r2/ (the task text named bb6-r4-f2-smallest/review-opus/).

@@ -1,0 +1,14 @@
+{
+  "base": "286cddefa9f3eaef27bfee988c9fe58b2d3f8dbc",
+  "patch_sha256": "6374e8503fd130ba1e7e7f6954d2482e69b69e731b24e47b32f3ad576157dbd4",
+  "proof_sha256": "70f4a993b00cf8be9913e5c909a13e90a70f0dfdeba3dd19c8f6cc991f80d73b",
+  "inputs": {
+    "research/autonomous-20260922/singular-chart/01-singular-source-retained-chart.md": "28d11da5b7dcc9b1018842f6030abaf22325eba98639556f1804aa1bee3af324",
+    "research/autonomous-20260922/singular-chart/review-luna/review.md": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+    "research/frontier-parallel-20260921/T123/actual-gluing/02-minimal-source-caps-and-meridians.md": "eb3940f6d883622c3472319b02f95a77fd40f5e4f5b51ec10d9eb6bd599ddcd8",
+    "research/frontier-parallel-20260921/T123/actual-gluing/review-opus/review.md": "5a28dd30f45134bea2ca4d705865e8c789d218f7b0d4675b66534d16bc8b6020",
+    "research/frontier-parallel-20260921/T123/actual-gluing/04-canonical-ramification-slope-coupling.md": "85ee0c642bb686d40d6b7e27e3b46478097b502a6a2000f59391938334184d82",
+    "research/frontier-prompts-20260921/T123-GLUING/proof.md": "8838e16170bf3ecc3d6add2f0415c0d5a51bb24ff11f79f3bf500c479839a723",
+    "docs/ramification-controls-normalization-singularities.md": "f016540a579a5f77da5c629f83fcbd74ccb7df92529a8444f1e01ec9c4082384"
+  }
+}

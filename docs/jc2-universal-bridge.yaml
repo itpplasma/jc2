@@ -1,0 +1,220 @@
+schema_version: 2
+kind: mathematical_input_contract
+repository: itpplasma/jc2
+branch: worker/r7-jc2-bridge-joint-routing-gpt-5-6-sol-20260915-final
+date: '2026-09-15'
+author: GPT-5.6 Sol
+repository_promotion: 'NONE; new joint-routing theorem is AUTHOR PROOF pending independent review'
+
+status_semantics:
+  PROVED HERE: 'Argument supplied in the bridge delivery; no repository promotion implied.'
+  QUOTED-CHECKED: 'Imported from a reviewed main-branch theorem at exactly its reviewed scope.'
+  FALSE / COUNTEREXAMPLE: 'A tempting universal shortcut is false and is not used.'
+
+terminal_assessment:
+  applicability_bridge: 'PROVED HERE at author-proof evidence'
+  endpoint_bridge_prior_review: 'independent Opus CONDITIONAL-PASS; no contradiction'
+  old_AS_required_as_bridge_hypothesis: false
+  fixed_H5_required_as_universal_bridge_hypothesis: false
+  every_finite_root_covered: true
+  same_global_pair_through_H9_adapters: true
+  downstream_terminal_contact_emptiness: 'OUTSIDE THIS INPUT CONTRACT; remains a separate theorem target'
+  unrestricted_JC2: 'NOT CLAIMED'
+
+sources:
+  human_v1:
+    path: docs/jc2-universal-bridge.md
+  human_v2:
+    path: docs/jc2-universal-bridge-joint-routing.md
+  proof_v2:
+    path: research/general-pq-carry-20260911/r7-jc2-bridge-joint-routing-gpt-5-6-sol-20260915.md
+  checker_v1:
+    path: research/general-pq-carry-20260911/check_r7_jc2_universal_bridge.py
+  checker_v2:
+    path: research/general-pq-carry-20260911/check_r7_jc2_bridge_joint_routing.py
+  bridge_review:
+    path: research/general-pq-carry-20260911/controller-uniform/reviews/r7-jc2-universal-bridge-opus.md
+  H6:
+    path: research/general-pq-carry-20260911/h6-uniform-coverage-astra-20260914.md
+    review: research/general-pq-carry-20260911/controller-uniform/reviews/h6-astra.md
+  U1:
+    path: research/general-pq-carry-20260911/u1-universal-laurent-r4-gpt-6-astra-pro-20260914.md
+    review: research/general-pq-carry-20260911/controller-uniform/reviews/u1-astra-opusreview.md
+  H9_source:
+    path: research/general-pq-carry-20260911/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914.md
+  H9_positive_defect_sol:
+    path: research/general-pq-carry-20260911/r7-h9-nonprimitive-gpt-5-6-sol-20260915.md
+  H9_positive_defect_astra:
+    path: research/general-pq-carry-20260911/r7-h9-nonprimitive-gpt-6-astra-pro-20260915.md
+  H9_review:
+    path: research/general-pq-carry-20260911/controller-uniform/reviews/r7-h9-lanes-opus.md
+  H10:
+    path: research/general-pq-carry-20260911/r3-h10-universal-endgame-gpt-6-astra-pro-20260914.md
+  H10_review:
+    path: research/general-pq-carry-20260911/controller-uniform/reviews/r3-h10-universal-endgame-astra-opus-4.md
+  PLAN:
+    path: PLAN.md
+
+front_end:
+  witness: 'Choose a B-attaining standard counterexample witness; do not substitute degree-sum minimality.'
+  top_vertex: 'T=(U,V), U<V, U+V=B'
+  parameters: 'd=gcd(U,V); alpha=U/d; beta=V/d; p=d*m; q=d*n; gcd(alpha,beta)=gcd(m,n)=1'
+  actual_corner: 'primitive normal (rho,-h), rho>h>=1, gcd(rho,h)=1'
+  face: 'R=x^r0*y^s0*product_i(x^h*y^rho-lambda_i)^e_i'
+  W: 'rho*r0-h*s0'
+  angular_face: 'A(u)=u^r0*product_i(u^h-lambda_i)^e_i'
+  source_degree_parameter: 'a=rho-h; spectral source exponent p_source=a-1'
+
+translated_global_pair:
+  map: 'F=P(1+u*t^rho,t^(-h)); G=Q(1+u*t^rho,t^(-h))'
+  top_F: '[t^(mW)]F=a_m*A^m'
+  top_G: '[t^(nW)]G=a_n*A^n'
+  bottom_F: '[t^(-h*mV)]F=tau_m != 0'
+  bottom_G: '[t^(-h*nV)]G=tau_n != 0'
+  source: 'J(F,G)=-h*kappa*t^(rho-h-1), kappa != 0'
+  inverse_source_marks: '[x^i y^j]P_r=sum_(k=i)^(rU)(-1)^(k-i)binom(k,i)[u^k t^(rho*k-h*j)]F_r'
+  same_pair: true
+
+root_routing:
+  auxiliary_primitive: "C(u)=u*f(u^h), W*C'-(rho-h)*(A'/A)*C=-h"
+  root_data: 'For beta with E=ord_beta(A), set Z=(rho-h)*E-W and alpha_local=E/W.'
+  resonance: 'Z=0 is impossible.'
+  supercritical: 'Z>0 -> reviewed R7-H9 positive-defect finite continuation to classified source contact.'
+  subcritical: >-
+    Z<0 -> (rho-h)*alpha_local<1. Route to H10's complete local-alternative
+    theorem. Its regular lambda<=0 branch must be retained under this
+    inequality; if lambda>0 the guarded H10 positive-pole alternatives remain.
+  exhaustive: true
+
+adapter_contract:
+  one_step: 'delta=beta+v*tau^(-a0), t=tau^b0, a0,b0>=1'
+  exponent_map: '(k,j)->(k,b0*j-a0*k)'
+  image_test: 'ell+a0*k divisible by b0'
+  inverse_monomial: 'v^k*tau^ell -> w^k*t^((ell+a0*k)/b0), then w=delta-beta'
+  jacobian: 'b0*tau^(b0-a0-1)'
+  source_update: 'p_new+1=b0*(p_old+1)-a0; K_new=b0*K_old'
+  composite_source_exponent: 'p_s+1=(product b_i)*(p_0+1)-sum_i a_i*(product_{j>i} b_j)'
+  composite_source_coefficient: 'K_s=(product b_i)*K_0 != 0'
+  injective: true
+  unique_reconstruction: true
+  terminal_contacts_and_raw_H10_are_constraints_on_same_original_pair: true
+
+hypotheses:
+  - id: witness-minimality
+    statement: 'A hypothetical counterexample yields a B-attaining standard witness with coprime 1<m<n.'
+    status: QUOTED-CHECKED
+    sources: ['H6:section 1', 'bridge_review']
+
+  - id: tracked-preparation
+    statement: 'The affine preparation, standardizing translation and target scalings are recorded before the actual corner is frozen.'
+    status: QUOTED-CHECKED
+    sources: ['H6:section 1', 'bridge_review']
+
+  - id: actual-corner-data
+    statement: 'The actual primitive starting corner supplies rho,h,r0,s0,e_i,lambda_i and the full common face; A0 is not silently identified with T.'
+    status: QUOTED-CHECKED
+    sources: ['H6:sections 1-3', 'bridge_review']
+
+  - id: same-global-translated-pair
+    statement: 'One fixed source translation gives both components, the same starting face, exact monomial source and explicit nonzero constant polar endpoints.'
+    status: QUOTED-CHECKED
+    sources: ['human_v1:sections 3-4', 'bridge_review:sub-results 1-8']
+
+  - id: exact-polynomial-image
+    statement: 'The inverse binomial/lattice equations reconstruct the unique original polynomial pair and retain every zero/support/face mark.'
+    status: QUOTED-CHECKED
+    sources: ['human_v1:sections 3-4', 'bridge_review:sub-results 2,8']
+
+  - id: complete-two-projection-interface
+    statement: 'High and low root projections and every residual Laurent row are complete on the translated pair.'
+    status: QUOTED-CHECKED
+    sources: ['U1:sections 2,3,5', 'bridge_review:sub-results 4-7']
+
+  - id: h6-auxiliary-source-primitive
+    statement: "The actual H6 auxiliary face yields C=u*f(u^h) with W*C'-(rho-h)(A'/A)C=-h and f(0)!=0."
+    status: QUOTED-CHECKED
+    sources: ['H10:section 1', 'H6:section 2']
+
+  - id: no-critical-starting-root
+    statement: 'For every finite root beta of A with multiplicity E, (rho-h)E != W; C has a simple zero there and (W-(rho-h)E)C_1=-h.'
+    status: PROVED HERE
+    sources: ['proof_v2:Theorem 1', 'checker_v2:P1,P2,P8,P9']
+
+  - id: supercritical-root-consumer
+    statement: 'Every root with Z=(rho-h)E-W>0 is covered by reviewed positive-defect H9 termination, with no slope>1 assumption and all marks carried.'
+    status: QUOTED-CHECKED
+    sources: ['H9_positive_defect_sol:Theorem A', 'H9_positive_defect_astra:Theorem 3', 'H9_review:sub-results 6,9']
+
+  - id: subcritical-root-consumer
+    statement: >-
+      Every root with Z<0 satisfies (rho-h)E/W<1 and is covered by H10's
+      complete finite-place local-alternative theorem. The regular branch is
+      retained; positive-pole branches are still allowed when their own guards hold.
+    status: PROVED HERE
+    sources: ['proof_v2:Theorem 2', 'H10:Theorem 3', 'H10_review']
+
+  - id: exhaustive-root-routing
+    statement: 'Every finite root is in exactly one sign sector, each with a reviewed H9/H10 consumer; there is no equality sector.'
+    status: PROVED HERE
+    sources: ['proof_v2:Theorems 1-2', 'checker_v2:P3']
+
+  - id: one-step-adapter-injectivity
+    statement: 'Every H9 recentering/ramification adapter has the exact injective exponent image and explicit inverse on that image.'
+    status: PROVED HERE
+    sources: ['proof_v2:Theorem 3', 'checker_v2:P4-P6']
+
+  - id: source-preserved-through-adapter
+    statement: 'A constant nonzero monomial source stays constant and nonzero with the exact exponent recurrence under every adapter.'
+    status: PROVED HERE
+    sources: ['proof_v2:Theorems 3-4', 'checker_v2:P4,P7']
+
+  - id: composite-same-global-pair
+    statement: 'A finite H9 chain is injective on the complete coefficient array; terminal contact data and raw H10 equations are constraints on the same original F,G.'
+    status: PROVED HERE
+    sources: ['proof_v2:Theorem 4', 'checker_v2:P5-P7']
+
+  - id: all-negative-rows-retained
+    statement: 'No H9 adapter or H10 routing step deletes negative Laurent support, resonant constants or endpoint marks.'
+    status: PROVED HERE
+    sources: ['proof_v2:Theorems 3-4', 'U1', 'H9_positive_defect_sol:sections 1,5']
+
+  - id: old-strip-literal-invariance
+    statement: 'The source translation preserves the old strict strip literally.'
+    status: 'FALSE / COUNTEREXAMPLE'
+    replacement: 'Use exact inverse source-mark equations.'
+    sources: ['human_v1:section 3', 'bridge_review']
+
+  - id: deck-invariance-equals-descent
+    statement: 'Deck invariance alone implies source polynomiality.'
+    status: 'FALSE / COUNTEREXAMPLE'
+    replacement: 'Keep exact source lattice and inverse marks.'
+    sources: ['H6:section 3', 'human_v1:section 4']
+
+  - id: old-corner-fixes-old-opposite-type
+    statement: 'Starting-face data alone fix the old-chart opposite endpoint type.'
+    status: 'FALSE / COUNTEREXAMPLE'
+    replacement: 'Use the reviewed translated constant-polar endpoint.'
+    sources: ['U1:K1/K2 controls', 'bridge_review']
+
+non_inputs:
+  fixed_H5_universal_applicability:
+    disposition: 'NOT REQUIRED by joint route; H5 remains a specialization/calibration.'
+  legacy_AS_c_Eminus:
+    disposition: 'NOT REQUIRED by joint applicability route; superseded by positive-defect H9 plus complete H10 routing.'
+  universal_H9_simple_root_germ_for_every_corner:
+    disposition: 'NOT REQUIRED by joint route; reviewed positive-defect termination ends at the broader finite contact catalogue.'
+  terminal_contact_emptiness:
+    disposition: 'DOWNSTREAM theorem target. The bridge produces exact globally marked systems but does not assert they are empty.'
+  unrestricted_JC2:
+    disposition: 'DOWNSTREAM terminal objective, not an input hypothesis.'
+
+evidence:
+  prior_bridge_checker_exact_checks: 3669
+  prior_bridge_independent_review: 'Opus CONDITIONAL-PASS; no contradiction'
+  joint_checker_path: research/general-pq-carry-20260911/check_r7_jc2_bridge_joint_routing.py
+  joint_checker_scratch_replay_exact_checks: 39325
+  joint_checker_predictions_recorded_before_run: true
+  joint_routing_independent_review: NOT_RUN
+  full_repository_gate: NOT_RUN
+  main_or_max_writes: false
+  next_review_action: 'Independently audit Theorems 1-4 and whether reviewed H9/H10 scopes compose exactly as stated.'

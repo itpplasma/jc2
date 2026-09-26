@@ -1,0 +1,91 @@
+{
+  "package": "ROW8C_CONTACT",
+  "subclaim": "Actual-source rational-boundary ramification budget for each finite-normalizer prime over Gamma_3",
+  "assigned_base_commit": "1bf19dc05989d338dc28c557f72a7259b8966e86",
+  "freeze_base_commit": "89ff1de7aa86db6d54fa4953728f41499f7f41cd",
+  "candidate": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+  "candidate_sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+  "candidate_patch_sha256": "557f932ecb440992a356a0120791598410503a6fa436885dbe1adaaa4c46480b",
+  "status": "AUTHOR-PROOF; independently reviewed PASS WITH SCOPE; no authority promotion",
+  "result_class": "NARROWED",
+  "claim_scope": "For every actual finite-normalizer boundary prime B dominating the reviewed rational Gamma_3, the reviewed same-source P^2-at-infinity completion makes its normalization P^1. The complete local divisor terms satisfy S_{i,B,b}=ord_alpha(phi_i)e_b(qbar_B), and all selected finite-root ramification contributions obey the P^1-to-P^1 Riemann-Hurwitz budget sum(e_b-1)<=2 delta_B-2.",
+  "closest_control": "The target-only degree-three curve map in result.md realizes two named order-three local terms with other root terms untripled; it is not a surface normalizer, open plane source, or Keller pair. The earlier abstract finite-normalizer controls do not force the actual boundary normalization to be rational.",
+  "inputs": [
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "snapshot_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+      "use": "Same-source projective completion, full boundary as the total transform of source infinity, and proper birational Stein map to the normal finite middle surface."
+    },
+    {
+      "path": "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md",
+      "snapshot_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+      "use": "Scoped review of the actual-source completion; confirms strict source boundary and normalizer interpretation."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/result.md",
+      "sha256": "5ca58161e61e19c202aecbb45cd9cec80c3d35fe31474d79a9e53c8d9d2387a2",
+      "use": "Reviewed row-8c carrier and actual first-exceptional-prime setup."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/ROW8C-MULTICHART-GLUING/review-luna/review.md",
+      "sha256": "eaa7eabd333ec6f9604b68c1203067eaab3d246dd41485db22bd2811896dae94",
+      "use": "Independent review of the row-8c multichart input."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/result.md",
+      "sha256": "73759b9fce18d08fe8323535364bd4360ba3afc312473b03803626825785e364",
+      "use": "Rationality of Gamma_3 normalization."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/row8c-third-component-geometry/review-luna-low/review.md",
+      "sha256": "0cd88995106692784482d23efaad7dba5d1efd8684bbda6bc20a1b64b9fe6af7",
+      "use": "Independent review of the third-component geometry."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66",
+      "use": "m=9 target frame, H and kappa, and target root-pattern curve control."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8",
+      "use": "Scoped independent review of the target-only pencil classification and control."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "use": "Order-three coefficients of the two named actual first-exceptional primes."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+      "use": "Independent PASS-WITH-SCOPE review of the source-order addendum."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md",
+      "sha256": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174",
+      "use": "Reviewed complete local divisor accounting notation and finite-normalizer restriction identity."
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-correspondence/review.md",
+      "sha256": "7690209206a73edf200253b36e617fa55ede6642113298e226571d3079957706",
+      "use": "Independent PASS-WITH-SCOPE review; no global triplicity inferred."
+    }
+  ],
+  "limits": [
+    "No value or congruence for delta_B is derived.",
+    "No actual ramification profile or incidence of M0 and M1 with a given B is determined.",
+    "The complete local divisor terms are constrained only through their equality with local ramification indices and the global Riemann-Hurwitz budget.",
+    "The curve-level degree-three profile is not an actual-source or full-premise countermodel.",
+    "No m=9 exclusion, source realization, or JC2 conclusion is claimed."
+  ],
+  "provenance_note": "The first input path was corrected after independent review; the pinned source blob and SHA-256 are unchanged.",
+  "review": {
+    "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+    "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+    "verdict": "PASS WITH SCOPE",
+    "requested_scope": "Audit the rationality of every actual normalizer prime under the reviewed source completion, the local restriction/intersection identity including all multiplicities, the Riemann-Hurwitz budget, and the strict curve-control limitation."
+  }
+}

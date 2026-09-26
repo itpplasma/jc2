@@ -1,0 +1,40 @@
+{
+  "job_id": "COVERING_GLOBAL/r4-residue/e3-f2-source",
+  "consumer": "COVERING_R4_RESIDUAL",
+  "frozen_at": "2026-09-25",
+  "base_commit": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+  "artifact": {
+    "result": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
+    "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee"
+  },
+  "candidate_patch": {
+    "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/candidate.patch",
+    "format": "git diff --no-index /dev/null result.md",
+    "sha256": "edf2f1c8970212fd9380b2fd225c62e82612a5245ce40ae56bd8429f82e907aa"
+  },
+  "inputs": [
+    {
+      "path": "docs/cubic-ramification-and-residue-cover-bound.md",
+      "revision": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "sha256": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f"
+    },
+    {
+      "path": "docs/normalization-boundary-budget.md",
+      "revision": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "sha256": "c6d4358394230a4d23f9919827508f2a47bb49ba2f956743865994fd8a965b74"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "revision": "6f8ca69e26999ebcb016c442c5de96afbaf3fb96",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/final-assembly-20260921/12-coverage-refresh-20260923e.md",
+      "revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c872e4171e6db5baac0700d90bc935123fa0c810f203b5311ae2fb83abf978e4"
+    }
+  ],
+  "provenance_note": "The queue and proof graph are omitted as non-mathematical coordination context. No untracked control files are in the input set.",
+  "scope": "Only this assigned job subtree was written; no graph, queue, plan, or authoritative status was changed.",
+  "review_status": "No independent review was produced; C3 and its banked inputs remain author-proof pending review."
+}

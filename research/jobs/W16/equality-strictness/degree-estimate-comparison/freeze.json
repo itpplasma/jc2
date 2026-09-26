@@ -1,0 +1,50 @@
+{
+  "task": "W16/equality-strictness/degree-estimate-comparison",
+  "status": "SCOPED-DEGREE-ESTIMATE-OBSTRUCTION",
+  "frozen_date": "2026-09-25",
+  "base_commit": "97207f9a8d9fd029b9d1f5f1b70e841fe49a3aba",
+  "claim_scope": "Fixed P,Q in C[s,t] with exact nonzero constant Jacobian, deg_t(P)=dh, deg_t(Q)=dk, coprime h,k>=2, and leading coefficients alpha*r^h,beta*r^k. The direct positive integer weighted specializations of SU, MLY Proposition 1.2, and Vene\u0301reau all give M*w+sigma >= (d*(hk-h-k)+1)*M +(hk-h-k)*deg_s(r)+1; this allows equality w=dL+1 when the top W coefficient has degree at least L*deg_s(r)+1. No wider conclusion is claimed.",
+  "frozen_inputs": [
+    {
+      "path": "docs/proof-graph.yaml",
+      "revision": "working tree at review freeze",
+      "sha256": "985b4eb7d995de8b828db39a6db4fd9ad0b052c5db44680608f79d627b5581ff"
+    },
+    {
+      "path": "docs/lane-queue.yaml",
+      "revision": "working tree",
+      "sha256": "ee321a2aaa9bdf68132440e57da0a33f6861889b2f324ded5f0e22fb41243ae0"
+    },
+    {
+      "path": "research/controller-20260925/w16-equality-strictness/candidate.md",
+      "revision": "working tree",
+      "sha256": "bc684b0404a95068a39320fdd4724ab635b2dbd1173ad7e97c2109c583c54382"
+    },
+    {
+      "path": "research/controller-20260925/w16-equality-strictness/review-resolution.md",
+      "revision": "working tree",
+      "sha256": "862f9aa6bfd4ca071915b21489efc27db97b6348c1ef5c52106e5287c724e148"
+    },
+    {
+      "path": "research/lane-depth/W16/equality-strictness/independent-proof-2/review.md",
+      "revision": "working tree",
+      "sha256": "7f48d60ab64b47cd3899fa766ae46e338fb2b4598adf668b037c89f34aa8aca8"
+    }
+  ],
+  "result": {
+    "path": "research/jobs/W16/equality-strictness/degree-estimate-comparison/result.md",
+    "sha256": "5212e10920cb212321fe67181d7b0eb95aca7c4a9e3f40b192e49cd76fdc9a9b"
+  },
+  "patch": {
+    "path": "research/jobs/W16/equality-strictness/degree-estimate-comparison/candidate.patch",
+    "sha256": "97dbcffaf0bfe79aada0a55f08a6e4647bc8bbdb94a48beb8d749136a6ae28d6",
+    "scope": "Adds result.md against base_commit; no shared state edited"
+  },
+  "review_boundary": "Fresh independent review should verify the weighted Jacobian/form degree, SU reduced-pair specialization, Vene\u0301reau minimal polynomial degrees, and compatibility with the accepted coefficient identity. This artifact does not promote a parent.",
+  "nonclaims": [
+    "No proof of the W16 all-r equality exclusion is supplied; it is used only as an already-reviewed fixed-pair input.",
+    "No new strict partial-t-degree estimate beyond w>=dL+1 is proved from the cited degree estimates.",
+    "No claim that all possible uses of SU, MLY, or Vene\u0301reau are exhausted.",
+    "No chart admission, q_chart>1 transfer, literal target-ring integrality, or JC2 conclusion."
+  ]
+}

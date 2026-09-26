@@ -1,0 +1,1107 @@
+diff --git a/research/jobs/W16/q2-exact-all-rows-20260925/result.md b/research/jobs/W16/q2-exact-all-rows-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/q2-exact-all-rows-20260925/result.md
+@@ -0,0 +1,159 @@
++# Exact q=2, e=1, beta=w^2 profile: all-row obstruction
++
++25 September 2026. Conditional exact exclusion for one admitted chart and one
++terminal source-degree profile. This is not an actual-source admission theorem
++or a W16/JC2 closure.
++
++## Scope and admission boundary
++
++The candidate scalar tuple is
++
++```text
++q=2, e=1, n=3, beta(w)=w^2,
++d=3, R=3, h=2, k=3,
++deg_y(P)=6, deg_y(Q)=9,
++lc_y(P)=alpha*rho(X)^2, lc_y(Q)=gamma*rho(X)^3,
++deg(rho)=3, alpha*gamma != 0.
++```
++
++It passes the previously checked scalar restrictions: `b_e=b_1=0`, the
++interior support contains `b_2!=0`, the stabilizer gcd is `g=1`,
++`qR=6<=nd=9`, and the two off-residue bounds are `14<=18` and `20<=27`.
++Those checks do **not** establish an actual admitted chart. The conditional
++statement below applies only if one unchanged noninvertible polynomial Keller
++pair has an actual missing prime whose admitted chart is exactly
++`x=w^2`, `c=w^3*y+w^2`, under the BGV source hypotheses: the corresponding
++`V=X union M` is connected, affine, normal, `M_red=A^1`, and the reviewed
++Kummer chart theorem supplies the whole retained chart. No such source or
++chart realization is constructed here.
++
++Throughout, the source and cover fields remain distinct:
++`C(w^2,y) subsetneq C(w,y)` and `u=w^{-1}` is not declared a source
++coordinate. All calculations use the actual pullback of source polynomials.
++
++## Complete source/chart membership rows
++
++Write the unchanged source polynomials as
++
++```text
++P(X,Y)=sum_(j=0)^6 p_j(X)Y^j,
++Q(X,Y)=sum_(j=0)^9 q_j(X)Y^j.
++```
++
++For any `F=sum_(j=0)^D f_j(X)Y^j`, its chart pullback is
++
++```text
++F(w^2, w^(-3)(c-w^2))
++ = sum_(ell=0)^D c^ell * w^(-3D) H_(ell,F)(w),
++H_(ell,F)(w) = sum_(j=ell)^D binom(j,ell) f_j(w^2)
++                  (-w^2)^(j-ell) w^(3*(D-j)).
++```
++
++Thus the **complete** exact predicates are
++
++```text
++H_(ell,P)=sum_(j=ell)^6 binom(j,ell)(-1)^(j-ell)
++                 p_j(w^2) w^(18-j-2*ell),  deg_w H_(ell,P)<=18,
++                 ell=0,...,6;
++H_(ell,Q)=sum_(j=ell)^9 binom(j,ell)(-1)^(j-ell)
++                 q_j(w^2) w^(27-j-2*ell),  deg_w H_(ell,Q)<=27,
++                 ell=0,...,9.
++```
++
++A zero row is allowed. These all-row bounds are necessary and sufficient for
++both pullbacks to lie in `C[u,c]` while descending from the source ring. They
++are not replaced by `T intersect K_source`, nor by stabilizer invariance.
++
++### Equivalent weight-by-weight form
++
++For `F=sum c_(a,j) X^a Y^j` and each integer weight `nu`, define
++
++```text
++C_(nu,F)(z)=sum_(2a-j=nu) c_(a,j) z^j.
++```
++
++In the pullback, the contribution of weight `nu` to the coefficient of
++`c^ell` is
++
++```text
++[w^(nu-2*ell)] * sum_(2a-j=nu) c_(a,j) binom(j,ell)(-1)^(j-ell)
++ = [z^ell] C_(nu,F)(z-1).
++```
++
++Different weights give different powers of `w` in each fixed `ell` row, so
++there is no cancellation between them. The degree bound on `H_(ell,F)` says
++that every coefficient with `nu-2*ell>0` vanishes. Equivalently, for every
++positive `nu`,
++
++```text
++(z+1)^ceil(nu/2) divides C_(nu,F)(z).                 (W_nu)
++```
++
++This is an exact reformulation of all rows, not a truncation: `ell=0,...,
++ceil(nu/2)-1` are precisely the required vanishing Taylor coefficients of
++`C_(nu,F)(z-1)`. If there is no monomial of weight `nu`, the polynomial is
++zero and the condition is vacuous.
++
++## Contradiction for the fixed profile
++
++For `Q`, the terminal leading form has degree `9` in `X` and degree `9` in
++`Y`; hence the coefficient
++
++```text
++c_(9,9) = [X^9]q_9(X) = gamma * lc(rho)^3 != 0.
++```
++
++It contributes to weight `nu=2*9-9=9`. Since `deg_Y(Q)=9`, every monomial
++in `C_(9,Q)` has odd `Y`-degree `j in {1,3,5,7,9}`. Therefore `C_(9,Q)` is
++an odd polynomial of degree at most `9`, and its coefficient of `z^9` is
++nonzero.
++
++The exact source/chart membership rows require `(W_9)`, namely
++`(z+1)^5 | C_(9,Q)(z)`. Oddness then forces a zero of multiplicity at least
++`5` at `z=+1` as well: `C(-z)=-C(z)`. Thus `(z^2-1)^5` divides
++`C_(9,Q)`. A nonzero polynomial with this divisor has degree at least `10`,
++contradicting `deg C_(9,Q)<=9` and `c_(9,9)!=0`.
++
++Consequently no polynomial `Q` with the stipulated leading form and
++`Y`-degree can satisfy all exact q=2 chart membership rows. This already
++excludes the entire fixed profile conditionally on actual chart admission;
++there is no need for a finite CAS calculation or a source-coordinate change.
++It does not exclude profiles with other `beta`, other `q,e`, or higher
++`Y`-degrees, and it does not show the candidate scalar tuple is realized by
++an actual source.
++
++## Same-pair exact Jacobian system
++
++For completeness, the source Jacobian is imposed on these same coefficient
++arrays, not on a chart surrogate. For every `m=0,...,14`,
++
++```text
++J_m(X)=sum_(r+s=m+1) (s*p_r'(X)*q_s(X)-r*p_r(X)*q_s'(X)),
++J_0(X)=kappa in C*,       J_m(X)=0 for 1<=m<=14.
++```
++
++These are exactly all coefficients of `Y^m` in
++`P_X Q_Y-P_Y Q_X=kappa`; the chart pullback is then
++`Jac_(u,c)=-2*kappa` because `e=1`. The top row `m=14` is
++`9*p_6'*q_9-6*p_6*q_9'=0`, satisfied by the common-power leading forms.
++The next row, included to make the same-array coupling explicit, is
++
++```text
++m=13:
++8*p_6'*q_8 + 9*p_5'*q_9 - 6*p_6*q_8' - 5*p_5*q_9' = 0.
++```
++
++The exact system above is the full Jacobian condition. The membership
++contradiction occurs before any choice of its lower coefficients, so no
++solution of the full conjunction can exist; this does not use or import a
++q=1 recurrence.
++
++## Conclusion and exact scope
++
++The fixed scalar terminal profile `(2,1,3,3,2,3,w^2)` is impossible **if**
++it is supplied by an actual admitted chart of one original Keller source.
++The decisive implication uses all q>1 source-intersection rows for `Q`,
++not merely the scalar degree inequalities. It preserves `K_source != K_cover`
++and does not identify `u` with a source coordinate. Actual BGV source
++hypotheses and the existence of such a chart remain a separate admission
++question. No graph, queue, PLAN, or evidence status is changed.
+diff --git a/research/jobs/W16/q2-exact-all-rows-20260925/freeze.json b/research/jobs/W16/q2-exact-all-rows-20260925/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/q2-exact-all-rows-20260925/freeze.json
+@@ -0,0 +1,18 @@
++{
++  "base_commit": "107132bda1cfc9f85fab2b3e7a4468c36c4b3212",
++  "scope": "Exact conditional exclusion of q=2,e=1,n=3,beta=w^2; terminal source profile d=3,R=3,h=2,k=3; no actual chart realization claimed.",
++  "result": "research/jobs/W16/q2-exact-all-rows-20260925/result.md",
++  "result_sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2",
++  "candidate_patch": "research/jobs/W16/q2-exact-all-rows-20260925/candidate.patch",
++  "candidate_patch_sha256": "f32f37ec5656361c8c6bc4798cf96c63417bbe6c28b05b51e32e3b872e83bc70",
++  "inputs": {
++    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219",
++    "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
++    "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/result.md": "0fcd420ea86edf114c7c28bf7d2c528b4017bef2494f738bd7b4ada9d8036eac",
++    "research/lane-depth/W16/chart-coverage/q-greater-one/result.md": "9bd946c8066b04d02f05dfb144f32cbc7a27d44f72f0910d8166a34d573d1e9c",
++    "docs/queue/w16.yaml": "bda966670d47661f7ea71b3e3022dbf21ecb4dad2276bcbccb259d99eb059411",
++    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
++  },
++  "method": "Exact coefficient algebra; no CAS.",
++  "status": "AUTHOR-DERIVATION / CONDITIONAL; independent review required."
++}
+diff --git a/research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md b/research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md
+@@ -0,0 +1,45 @@
++# Independent review: q=2, e=1, beta=w^2 all-row obstruction
++
++**Verdict: PASS WITH SCOPE.** The exact pullback membership criterion, its weight decomposition, and the odd-weight contradiction are valid. They exclude the fixed terminal profile `(q,e,d,R,h,k,beta)=(2,1,3,3,2,3,w^2)` conditional on an actual admitted chart with exactly these parameters. This is a fixed-profile exclusion, not actual chart admission: neither the scalar compatibility checks nor this contradiction constructs an actual source chart. No universal q>1 result or W16/JC2 closure follows.
++
++## Frozen packet and input audit
++
++The checkout HEAD is the specified base `107132bda1cfc9f85fab2b3e7a4468c36c4b3212`. The candidate result and patch match their freeze SHA-256 values (`edacaac...277c2` and `f32f37e...3bc70`). The frozen source-degree terminal adapter, q>1 beta residue result, q>1 chart coverage result, and mathematical contract match their listed hashes when read from the specified base.
++
++Two freeze-input caveats do not affect the reviewed algebra. First, `research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/result.md` is absent from the base commit (though present in the current workspace); its recorded hash matches that workspace copy. I treated it as the prior scalar compatibility control and independently checked its displayed tuple arithmetic: `g=1`, `G=3`, `qR=6<=nd=9`, and off-residue bounds `14<=18`, `20<=27`. Those checks establish only scalar compatibility. Second, the freeze's listed `docs/queue/w16.yaml` hash does not match either the base-commit version or the current modified file. Per instruction, I read the queue only from the specified base; its base hash is `879c6704...7423bb`. The queue is not needed for the algebraic proof.
++
++## Exact membership rows and weights
++
++For a monomial `X^a Y^j`, substitution at this chart gives
++
++`X=w^2`, `Y=w^-3(c-w^2)`, hence
++
++`X^aY^j = sum_{ell=0}^j binom(j,ell)(-1)^(j-ell) c^ell w^(2a-j-2ell)`.
++
++Thus for `F=sum c_(a,j)X^aY^j` and `nu=2a-j`, the contribution of weight `nu` to the coefficient of `c^ell` is
++
++`w^(nu-2ell) [z^ell] C_(nu,F)(z-1)`, where `C_(nu,F)(z)=sum_(2a-j=nu)c_(a,j)z^j`.
++
++For a degree-`D` output, collecting all terms gives the packet's rows
++
++`H_(ell,F)=sum_(j=ell)^D binom(j,ell) f_j(w^2)(-w^2)^(j-ell)w^(3(D-j))`,
++
++with pullback `sum_ell c^ell w^(-3D)H_(ell,F)`. Every `H` is an ordinary polynomial: the least possible exponent in an individual term is `3D-j-2ell >= 0` for `j<=D`, `ell<=j`. Membership in `C[w^-1,c]` is therefore equivalent to `deg_w H_(ell,F)<=3D` for every row, including zero rows. Equivalently, no positive power of `w` may occur in any coefficient of `c^ell` after the common `w^-3D` factor.
++
++For fixed `ell`, distinct weights give distinct powers `w^(nu-2ell)`, so they cannot cancel across weights. The degree cap is exactly the vanishing of the positive-exponent terms `nu-2ell>0`. For each positive integer `nu`, this asks that the Taylor coefficients of `C_(nu,F)(z-1)` of orders `ell=0,...,ceil(nu/2)-1` vanish. This is equivalent to `(z+1)^ceil(nu/2) | C_(nu,F)(z)`. This derives the complete all-row condition and does not use a same-field `T intersect K_source` replacement.
++
++## Odd-weight contradiction and terminal leading coefficient
++
++The terminal leading form gives `q_9(X)=gamma*rho(X)^3`. Since `deg rho=3`, `deg q_9=9` and
++
++`[X^9]q_9(X)=gamma*lc(rho)^3 != 0`.
++
++The monomial `X^9Y^9` therefore gives a nonzero `z^9` coefficient in `C_(9,Q)`. All monomials of weight 9 have `j=2a-9`, hence odd `j`; because `0<=j<=9`, `C_(9,Q)` is an odd polynomial of degree at most 9. The all-row membership condition for `nu=9` requires `(z+1)^5 | C_(9,Q)(z)`. Oddness carries multiplicity five at `-1` to multiplicity five at `+1`. These are distinct roots, so `(z^2-1)^5` divides `C_(9,Q)`. A nonzero polynomial with this divisor has degree at least 10, contradicting degree at most 9. Nonzeroness is certified by the nonzero `z^9` coefficient above.
++
++This contradiction precedes any use of lower coefficient choices or the exact Jacobian equations. Adding the same-source-array Jacobian constraints cannot restore a polynomial already excluded by membership. The displayed Jacobian coefficient equations are consistent with the ordinary expansion of `P_XQ_Y-P_YQ_X`; no q=1 recurrence or q=1 same-field membership rule enters the argument.
++
++## Scope and first bridge
++
++There is no invalid bridge in the claimed conditional exclusion. The conclusion is: if a single actual admitted source chart has these exact q,e,beta data and the terminal source profile, then its source polynomial `Q` cannot have all its exact chart-membership rows. The calculation does not show that the scalar tuple is realized by an actual pair or chart, nor does it exclude other q,e,beta or degree profiles. In particular, fixed-profile exclusion must not be reported as actual chart admission or as a source-wide q>1 exclusion.
++
++Field distinction is preserved throughout: for `q=2`, `K_source=C(w^2,y)` is properly contained in `K_cover=C(w,y)`. The variable `u=w^-1` is used only as a chart coordinate; it is never asserted to be a source coordinate. No equality `K_source=K_cover` is used.
+diff --git a/research/jobs/W16/q2-weight-degree-family-20260925/result.md b/research/jobs/W16/q2-weight-degree-family-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/q2-weight-degree-family-20260925/result.md
+@@ -0,0 +1,140 @@
++# q=2 weight-divisibility exclusion for terminal degree families
++
++25 September 2026. Conditional all-row exclusion for the fixed admitted chart
++`q=2,e=1,n=3,beta(w)=w^2`. This extends the reviewed fixed profile to ranges
++of the terminal source degrees. It is not an admission theorem.
++
++## Theorem
++
++Assume one unchanged source pair has an actual admitted chart with
++`x=w^2`, `c=w^3 y+w^2`, and both source outputs belong to its whole chart
++ring `C[u,c]`, `u=w^-1`. Suppose the reviewed source-only terminal reduction
++has
++
++```text
++p=deg_y(P)=d h,  s=deg_y(Q)=d k,
++gcd(h,k)=1, h,k>=2,
++lc_y(P)=alpha rho(x)^h, lc_y(Q)=gamma rho(x)^k,
++R=deg rho, G=gcd(d,R)>=3.
++```
++
++Then the exact q=2 source-chart membership rows are impossible in either of
++these cases:
++
++1. `R>d`;
++2. `R=d` and `d` is odd.
++
++The source top-row bound also requires `2R<=3d`. Consequently every
++terminal profile in the first case that is compatible with the reviewed
++source filter lies in
++
++```text
++d < R <= floor(3d/2),   gcd(d,R)>=3,
++```
++and is excluded by chart membership. At the diagonal `R=d`, every odd
++`d>=3` profile is excluded. In particular, for `d=R=3`, **all** coprime
++`h,k>=2` are excluded, including the whole infinite family
++`(h,k)=(m,m+1)`, `m>=2` from the scalar compatibility control.
++
++This is conditional on the exact admitted beta profile `beta=w^2`. It does
++not exclude `R<d`, nor `R=d` with even `d`, nor charts with additional beta
++terms or different `(q,e)`. It does not establish that any such chart occurs
++for an actual Keller source.
++
++## Exact weight condition from all membership rows
++
++For a source polynomial
++`F(X,Y)=sum_(a,j) c_(a,j) X^a Y^j` with `deg_Y F=D`, define
++
++```text
++C_(nu,F)(z) = sum_(2a-j=nu) c_(a,j) z^j.
++```
++
++Under the actual chart substitution,
++
++```text
++X=w^2,  Y=w^-3(c-w^2),
++X^a Y^j = sum_(ell=0)^j binom(j,ell)(-1)^(j-ell)
++                         c^ell w^(2a-j-2ell).
++```
++
++The complete q=2 chart membership rows are equivalent to, for every
++positive integer `nu`,
++
++```text
++(z+1)^M | C_(nu,F)(z),       M=ceil(nu/2).             (1)
++```
++
++Indeed, at each fixed `ell`, distinct `nu` give distinct powers
++`w^(nu-2ell)`, so terms of different weights cannot cancel. Membership in
++`C[w^-1,c]` forbids the positive powers, hence the Taylor coefficients of
++`C_(nu,F)(z-1)` of orders `ell=0,...,M-1` vanish, exactly (1).
++
++Every monomial contributing to `C_(nu,F)` has `j congruent nu mod 2`,
++so
++
++```text
++C_(nu,F)(-z)=(-1)^nu C_(nu,F)(z).
++```
++
++If `nu>0`, (1) and this parity identity imply zeros of multiplicity at
++least `M` at both `z=-1` and `z=+1`. Thus a nonzero such weight polynomial
++must satisfy
++
++```text
++deg C_(nu,F) >= 2 ceil(nu/2).                         (2)
++```
++
++No source-field/Kummer-field identification is used: `w` is only the
++cover/chart parameter, and `K_source=C(w^2,y)` remains a proper subfield of
++`K_cover=C(w,y)`.
++
++## Apply the condition to the terminal leading monomials
++
++For `P`, the terminal leading coefficient has degree `hR` in `X`, and its
++leading coefficient is nonzero. Therefore the monomial
++`X^(hR)Y^(dh)` occurs with nonzero coefficient. It supplies a nonzero
++`z^(dh)` coefficient in the weight polynomial with
++
++```text
++D_P=dh,   nu_P=2hR-dh=h(2R-d).
++```
++Thus `deg C_(nu_P,P)=D_P`. Analogously
++
++```text
++D_Q=dk,   nu_Q=2kR-dk=k(2R-d),
++```
++and `deg C_(nu_Q,Q)=D_Q`.
++
++If `R>d`, then both `nu_P>D_P` and `nu_Q>D_Q`, and both weights are
++positive. Since `2 ceil(nu/2)>=nu`, (2) contradicts degree `D` for either
++output. In fact either output alone suffices.
++
++If `R=d`, then `nu_P=D_P` and `nu_Q=D_Q`. For an odd one of these degrees,
++(2) requires degree at least `D+1`, again a contradiction. When `d` is odd,
++`gcd(h,k)=1` prevents both `h,k` from being even, so at least one of `dh,dk`
++is odd. That output is excluded. When `d` is even, both degrees are even,
++and this leading-weight test gives no contradiction.
++
++The source top-row condition from the admitted chart is `2R<=3d`. Combined
++with `R>d`, it gives the stated exact range. The source terminal theorem
++also requires `gcd(d,R)>=3`; the exclusion applies only to the intersection
++of these ranges, with no assumption that every arithmetic profile in that
++intersection is realized.
++
++## What remains after this test
++
++For the exact chart `q=2,e=1,beta=w^2`, this argument leaves the terminal
++profiles with `R<d`, and the diagonal `R=d` with even `d` (always subject to
++`2R<=3d` and `gcd(d,R)>=3`). It uses the leading weight only; lower
++coefficient rows, the exact Jacobian, or other actual charts may impose
++additional restrictions, but none are claimed here. For `d=R=3`, the
++surviving diagonal-even alternative is absent, so all terminal ratio pairs
++are eliminated conditionally on this chart's actual admission.
++
++The fixed `(d,R,h,k)=(3,3,2,3)` packet is a special case. The prior scalar
++infinite family `(d,R,h,k)=(3,3,m,m+1)` is also covered for every `m>=2`;
++its scalar inequalities do not override the exact all-row membership
++obstruction.
++
++No graph, queue, PLAN, proof status, or admission predicate is changed.
+diff --git a/research/jobs/W16/q2-weight-degree-family-20260925/freeze.json b/research/jobs/W16/q2-weight-degree-family-20260925/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/q2-weight-degree-family-20260925/freeze.json
+@@ -0,0 +1,36 @@
++{
++  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
++  "scope": "Conditional all-row exclusion for q=2,e=1,beta=w^2 terminal profiles with R>d or R=d odd; no chart admission claim.",
++  "result": "research/jobs/W16/q2-weight-degree-family-20260925/result.md",
++  "result_sha256": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
++  "candidate_patch": "research/jobs/W16/q2-weight-degree-family-20260925/candidate.patch",
++  "candidate_patch_sha256": "93f8c8bd28bdef54907dde91cad8c55257b03287dd21bb46fd00461a973a3398",
++  "inputs": {
++    "research/jobs/W16/q2-exact-all-rows-20260925/result.md": {
++      "description": "prior exact weight/all-row derivation; fixed-profile result",
++      "sha256": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2"
++    },
++    "research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md": {
++      "description": "independent PASS WITH SCOPE for exact membership and weight divisibility",
++      "sha256": "205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026"
++    },
++    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md": {
++      "description": "terminal source profile and top-row source bound",
++      "sha256": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219"
++    },
++    "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md": {
++      "description": "scoped review of source terminal adapter",
++      "sha256": "f4ab8ed997b7f5b706b93d62a14d171e133cff8aa9a21f3d1b4926b77e53c634"
++    },
++    "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md": {
++      "description": "q>1 beta admission constraints; exact beta remains a conditional profile",
++      "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556"
++    },
++    "research/jobs/W16/qgreater-terminal-profile-falsifier-20260925/result.md": {
++      "description": "scalar infinite-family compatibility only",
++      "sha256": "0fcd420ea86edf114c7c28bf7d2c528b4017bef2494f738bd7b4ada9d8036eac"
++    }
++  },
++  "method": "Exact weight-polynomial divisibility and parity; no CAS.",
++  "status": "AUTHOR-DERIVATION / CONDITIONAL; independent review required."
++}
+diff --git a/research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md b/research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md
+@@ -0,0 +1,32 @@
++# Independent review: q=2 weight-degree family
++
++**Verdict: PASS WITH SCOPE.** The all-row weight divisibility argument correctly excludes the stated terminal profiles conditional on an actual admitted chart with exactly `q=2,e=1,beta(w)=w^2`. It does not establish chart admission or a source-wide exclusion.
++
++## Freeze and provenance check
++
++Reviewed the exact result and patch named by `freeze.json`, with base `117ed60745402fe6964669866bd2287c9da192d9` (also current `HEAD`). SHA-256 checks match:
++
++- result: `1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297`
++- patch: `93f8c8bd28bdef54907dde91cad8c55257b03287dd21bb46fd00461a973a3398`
++- prior all-row result: `edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2`
++- prior all-row review: `205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026`
++
++The two prior packet hashes match the entries in this result's freeze. The exact patch is a new-file patch for the supplied result and contains no other changes. I treated the prior packet only as an input and independently rederived the family argument.
++
++## Independent derivation
++
++For `X=w^2`, `Y=w^-3(c-w^2)`, a monomial expands as
++
++`X^aY^j = sum_(ell=0)^j binom(j,ell)(-1)^(j-ell)c^ell w^(2a-j-2ell)`.
++
++Group terms by `nu=2a-j` and define `C_(nu,F)(z)=sum_(2a-j=nu)c_(a,j)z^j`. At fixed `ell`, distinct `nu` have distinct powers `w^(nu-2ell)`, so they cannot cancel. Membership in `C[w^-1,c]` therefore requires, for each `nu>0`, the coefficients of `z^ell` in `C_(nu,F)(z-1)` to vanish for `ell=0,...,ceil(nu/2)-1`. This is exactly `(z+1)^M | C_(nu,F)(z)`, `M=ceil(nu/2)`, and accounts for every row.
++
++Since `j=2a-nu`, every term in this weight polynomial has parity `j == nu (mod 2)`, so `C(-z)=(-1)^nu C(z)`. Divisibility at `-1` with multiplicity `M` consequently gives the same multiplicity at `+1`. A nonzero weight polynomial must have degree at least `2M=2ceil(nu/2)`.
++
++For `P`, the leading term in `Y` is `alpha*rho(X)^h Y^(dh)`. Its nonzero `X^(hR)Y^(dh)` coefficient ensures that the weight `nu_P=h(2R-d)` polynomial has degree exactly `D_P=dh` (no other monomial contributes to its `z^D` term). Likewise `nu_Q=k(2R-d)` and `deg C_(nu_Q,Q)=D_Q=dk`. If `R>d`, each `nu>D`, contradicting the lower degree bound. If `R=d`, then `nu=D`; whenever `D` is odd, `2ceil(D/2)=D+1`, again a contradiction. For odd `d`, coprimality of `h,k` means they cannot both be even, so at least one of `dh,dk` is odd and the profile is excluded. For even `d`, both are even and this leading-weight argument does not exclude the diagonal.
++
++The top source row is `2R<=3d`; thus the `R>d` cases compatible with that filter have `d<R<=floor(3d/2)`, also subject to `gcd(d,R)>=3`. At `R=d`, all odd `d` (necessarily `d>=3` under `G>=3`) are excluded. The cases left by this test are `R<d`, and `R=d` with even `d`, subject to the stated source filters. In particular, at `d=R=3`, every coprime `h,k>=2` is excluded, including `(m,m+1)` for all `m>=2`.
++
++## Scope boundary
++
++The proof uses pullbacks of source polynomials into the cover chart and preserves `K_source=C(w^2,y) subsetneq K_cover=C(w,y)`; it does not identify `u` as a source coordinate. The profile `beta=w^2` is conditional: compatibility with necessary admission conditions is not construction of an actual source/chart. Additional beta terms, other `(q,e)`, and the surviving degree regimes are not excluded by this theorem. No graph, queue, PLAN, or proof status is changed.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md b/research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md
+@@ -0,0 +1,71 @@
++# Gwozdziewicz one-line consumer for the simple-root delta-one profile
++
++**Disposition: exact exclusion of the nonresonant root-fibre branch; resonant branch remains open.** This is a theorem-consumer adapter, not a proof of the full simple-root profile.
++
++## Fixed source and theorem
++
++Use the unchanged selected carrier from the simple-root packet:
++
++```text
++S = C[s,t],  T = C[u,c],  u=1/s,  c=s^3*t+s,
++I = S intersect T,  P,Q in I,  J_(s,t)(P,Q)=kappa in C*.
++```
++
++Thus `X=Spec(S)` is the actual affine source plane and the coordinates `s,t` are its source coordinates. The local PDF `literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf` states Theorem 1.1: over an algebraically closed field of characteristic zero, a polynomial map from the affine plane with nonzero constant Jacobian that is injective on one actual source affine line is a polynomial automorphism. The paper’s proof uses Abhyankar–Moh straightening and its Lemma 2.3. This matches `GWOZDZIEWICZ93-INJECTIVE-LINE` in `docs/literature-statements.yaml`.
++
++If this theorem makes `(P,Q)` an automorphism, then `S=C[P,Q]`. Since `P,Q in I subset T`, this would imply `s in T=C[u,c]`, contrary to the selected chart embedding (`s=1/u` has a pole at `u=0`). This is the same literal-chart consumer used in the reviewed one-bottom-zero application. The line theorem itself is applied before that consumer.
++
++## Nonresonant branch closes
++
++Let `L_a=V(s-a) subset Spec(S)`. This is an actual affine source line, parameterized by `t`; it is not a chart-boundary divisor. The simple-root packet proves that neither output vanishes identically on this fibre and defines finite positive `r_A=ord_z A(a,z)`, `r_B=ord_z B(a,z)`. If `k*r_A != h*r_B`, its exact Wronskian calculation gives
++
++```text
++deg_t P(a,t)=p-r_A,  deg_t Q(a,t)=q-r_B,
++(p-r_A)+(q-r_B)=1.
++```
++
++Both degrees are nonnegative integers, hence one is 1 and the other 0. The degree-one restriction has nonzero slope. Therefore
++
++```text
++t |-> (P(a,t),Q(a,t))
++```
++is injective. Gwozdziewicz Theorem 1.1 makes the unchanged `(P,Q)` an automorphism, contradicting `S=C[P,Q] subset T` and `s notin T`. This excludes exactly the nonresonant alternative of the reviewed simple-root profile under its stated selected-carrier and actual-source hypotheses.
++
++## Resonant branch is not closed by this consumer
++
++In the resonant case `k*r_A=h*r_B`, the packet gives `r_A=h*n`, `r_B=k*n`, `1<=n<=d-1`. Put `N=d-n`. Then
++
++```text
++deg_t P(a,t)=h*N >= h,
++deg_t Q(a,t)=k*N >= k.
++```
++
++The one-line theorem still applies if one proves that this polynomial parametrization is injective, but these degrees and `gcd(h,k)=1` alone do not do so. For example, for any integers `H,K>=2`, the degree-matched line polynomials
++
++```text
++f(t)=(t^2-1)*t^(H-2),
++g(t)=(t^2-1)*t^(K-2)
++```
++have degrees `H,K` and collide at `t=1,-1`. Taking `H=h*N`, `K=k*N` demonstrates the precise failure of a degree-only injectivity inference. This is only a line-level collision control; it is not asserted to satisfy the restricted power identity, the full `R_n/E_n` arrays, or literal membership.
++
++The other obvious source line `V(t)` is genuinely an affine line too, but the simple-root packet gives no injectivity for its restriction. The exact constant-Jacobian coefficient at `t=0` is only
++
++```text
++a_0'(s)*b_1(s) - a_1(s)*b_0'(s) = kappa.
++```
++This row alone permits a noninjective line restriction. For instance, set
++
++```text
++a_0=s^2-1, b_0=s^3-s, a_1=kappa, b_1=3*kappa*s/2.
++```
++Then `a_0'(s)b_1(s)-a_1(s)b_0'(s)=kappa`, while `(a_0,b_0)` sends both `s=1` and `s=-1` to `(0,0)`. This is an `E_0`-only control, not a full Keller pair and not claimed to satisfy the high-degree profile or all `H_j` rows.
++
++## Exact remaining test
++
++A valid continuation must use the same resonant pair and prove that its restriction to `V(s-a)` or `V(t)` is injective from more than the degree data / `E_0` row, or else derive a distinct contradiction from the complete same-pair `R_n`, `E_n`, and `H_j` system. No such derivation is supplied here. In particular, this packet does not close the resonant profile, the full delta-one branch, W16, or JC2.
++
++## Sources and provenance
++
++- Simple-root full-array narrowing: `research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md`.
++- Primary source: Gwozdziewicz, *Injectivity on one line*, arXiv:alg-geom/9305008v1, Theorem 1.1 and proof, pp. 1–2; local copy `literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf`.
++- Project statement: `docs/literature-statements.yaml`, `GWOZDZIEWICZ93-INJECTIVE-LINE`.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/freeze.json b/research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/freeze.json
+@@ -0,0 +1,19 @@
++{
++  "task": "W16 simple-root delta-one injective-line alternative consumer",
++  "base_commit": "117ed60745402fe6964669866bd2287c9da192d9",
++  "scope": "Exact exclusion of the nonresonant s=a fibre branch; resonant branch remains open.",
++  "inputs": {
++    "simple_root_result": "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md",
++    "simple_root_result_sha256": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
++    "literature_statement": "docs/literature-statements.yaml#GWOZDZIEWICZ93-INJECTIVE-LINE",
++    "literature_statement_sha256": "1a3e26be7f5c0f5edebb6592cfd587a0bb6cc7a62aed33aa37709d78d072df84",
++    "primary_pdf": "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf",
++    "primary_pdf_sha256": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a"
++  },
++  "result": "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md",
++  "result_sha256": "4c261b7f68df93ab2de876762dfce789eef0ce1ffa30f31c72502e578cd5a8a6",
++  "candidate_patch": "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/candidate.patch",
++  "candidate_patch_sha256": "dceb6511d3d9f96100a0fb2ab2038568e1cab37c5f8cf4ef1f955ff2b7168bf6",
++  "evidence": "AUTHOR-PROOF scoped adapter; independent review required before promotion.",
++  "no_graph_queue_or_plan_edits": true
++}
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/review-independent-luna-low/review.md b/research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/review-independent-luna-low/review.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/review-independent-luna-low/review.md
+@@ -0,0 +1,27 @@
++# Independent review: Gwozdziewicz one-line consumer
++
++Status: **PASS WITH SCOPE**
++
++Reviewed the theorem-sized adapter at `research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md`, frozen by its adjacent `freeze.json`. The frozen result, patch, base simple-root result, and local primary PDF hashes are recorded in `provenance.sha256`. The simple-root result itself cites its earlier independent review of the strict Wronskian/content calculation; I read that review and the corresponding vertical-content source result/review for the scope of the reused fibre assertion.
++
++## Independent bridge audit
++
++The selected source is exactly `S=C[s,t]`, so `L_a=V(s-a)` is an actual affine source line, parametrized by its source coordinate `t`. No chart coordinate is substituted for `t` or `s` in the line argument. Restricting the unchanged polynomial pair `(P,Q)` to this line gives a polynomial map from that line to `C^2`; the cited theorem requires only that its restriction be injective and that the full source Jacobian be a nonzero constant.
++
++The cited Gwozdziewicz Theorem 1.1, checked against the local arXiv v1 PDF, has exactly those hypotheses over an algebraically closed characteristic-zero field. Its conclusion is a polynomial automorphism of the affine source plane. The PDF’s proof straightens an embedded image of the line and applies Lemma 2.3; this is consistent with using an actual source line, not a curve in a compactification or a chart-boundary divisor.
++
++The contradiction is literal. If `(P,Q)` is an automorphism, then `C[P,Q]=C[s,t]=S`. Since both outputs lie in `I=S intersect T`, they lie in `T=C[u,c]`, so `C[P,Q]` is contained in `T`; this would put `s` in `T`. In the selected embedding `u=1/s`, `c=s^3*t+s`, the element `s=1/u` is not in `C[u,c]` (it has a pole at `u=0` in the rational chart coordinates). Hence the automorphism conclusion is impossible under the selected carrier assumptions.
++
++## Fibre-degree audit
++
++The base simple-root result establishes that on `s=a`, both `A(a,z)` and `B(a,z)` are nonzero polynomials with positive finite orders `r_A,r_B` at `z=0`. It also establishes the specialized Wronskian `Omega(a,z)` has exact order `D=p+q-2`. If `k r_A-h r_B` is nonzero, the leading coefficient in the expansion
++
++`Omega(a,z)=z^(r_A+r_B-1)((k r_A-h r_B)a_*b_*+O(z))`
++
++is nonzero. Thus `r_A+r_B-1=D`; using `p+q=D+2` gives `(p-r_A)+(q-r_B)=1`. The expansions `P(a,t)=t^p A(a,1/t)` and `Q(a,t)=t^q B(a,1/t)` show these are their exact degrees as polynomials in the actual line parameter `t`. They are nonnegative integers, so one is one and the other zero. A degree-one coordinate restriction is affine with nonzero slope, and the paired map `t -> (P(a,t),Q(a,t))` is injective. Applying the line theorem therefore is valid.
++
++The resonant case is correctly left open. There the leading Wronskian coefficient cancels, so the equality of orders does not follow; exact order only supplies the stated upper bound and common exponent. The packet explicitly limits the polynomial collision examples to a line-level degree-only control, and likewise limits the `E_0` example to one row. Neither is passed off as a full same-pair counterexample. The `V(t)` line is also a genuine source line, but no injectivity assertion for its restriction is made.
++
++## Scope
++
++Pass applies only to the nonresonant root-fibre alternative inside the frozen selected `q_chart=1,n=3,beta=s`, simple-root, even `d>=6` profile and its one unchanged pair, under the exact source and constant-J hypotheses. The literal chart-ring contradiction closes that alternative. The resonant alternative, full simple-root branch, full delta-one branch, W16, chart admission/transfer, and JC2 remain open. I found no invalid bridge in the claimed scoped exclusion.
+diff --git a/research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md b/research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md
+@@ -0,0 +1,197 @@
++# Nonzero-c2 branch: bottom rows of the same full arrays
++
++25 September 2026. This continuation couples the reviewed endpoint identities
++to the ordinary coefficient arrays of the same pair. It extracts a divisibility
++recurrence from every bottom power/Jacobian row and checks the first two levels.
++The first levels do not force a contradiction. No full compatible pair or
++all-d exclusion is claimed.
++
++## Scope and exact system
++
++Keep the reviewed selected carrier and one unchanged pair in
++`I=C[t,st,s^2*t,s^3*t+s]`, with `J_(s,t)(P,Q)=kappa!=0`, even `d>=4`,
++coprime `h,k>=2`, and
++
++```text
++p=dh, q=dk, L=hk-h-k, w=dL+2, D=p+q-2,
++S=sigma*(s-a)^3*(s-b), a!=b,
++rho=gamma*S^(d/2),
++in_t(P)=rho^h*t^p, in_t(Q)=rho^k*t^q.
++```
++
++Use the reviewed scalar normalization and write the same arrays in ordinary
++`t` and reversed `z=t^(-1)` form:
++
++```text
++P=sum_(n=0)^p a_n(s)t^n = t^p A(s,z),   A_i=a_(p-i),
++Q=sum_(n=0)^q b_n(s)t^n = t^q B(s,z),   B_i=b_(q-i),
++W=Q^h-P^k=sum_(n=0)^w g_n(s)t^n = t^w G(s,z), G_i=g_(w-i).
++```
++
++The exact full power and Jacobian identities are
++
++```text
++B^h-A^k = z^D G,                                      (R)
++A_s*(w*G-z*G_z) - (p*A-z*A_z)*G_s
++                                      = h*kappa*z*B^(h-1).   (J)
++```
++
++Since `D+w=dhk`, the ordinary bottom coefficient `g_n` is the coefficient
++of `z^(dhk-n)` in (R); this is the far-end row of the same full identity,
++not an independent endpoint array. The exact literal membership rows for
++each `F=sum_(n=0)^N f_n(s)t^n` are
++
++```text
++H_j^F(u)=sum_(n=j)^N (-1)^(n-j)*binom(n,j)
++                    *u^(2*n+j)*f_n(1/u) in C[u], 0<=j<=N.
++```
++
++Impose every row for `P` and `Q`; `W` is in `I` because `I` is a ring. For a
++full pair with `deg_t(W)=w`, its rows use `N=w`. The degree projections used
++below are only consequences of these complete rows: `deg(f_n)<=N+2n`, and,
++for the reviewed top coefficient of degree `2N`, `deg(f_0)<=N-1`.
++
++Let `a_0,b_0` be the bottom coefficients. The reviewed endpoint result gives
++
++```text
++r=b_0^h-a_0^k=g_0,            deg(r)<=w-1,
++c2=h*a_0*b_0' - k*b_0*a_0',
++b_0^(h-1)*c2 = a_0*r' - k*r*a_0',
++a_0^(k-1)*c2 = b_0*r' - h*r*b_0'.
++```
++
++This packet assumes `c2!=0`, so `a_0,b_0` are nonzero. Also `r'!=0`:
++if `deg(r)=0`, the reviewed endpoint degree split either forces both bottom
++coefficients constant (then `c2=0`) or gives `deg(r)>=m*L+1>0` in its
++high-degree branch. Here `L>=1` because `h,k` are coprime and at least two.
++
++## Exact bottom-row recurrence
++
++For each `n>=1`, define quantities from the same lower coefficients:
++
++```text
++ell_n = [t^n](sum_(i<n)b_i*t^i)^h - [t^n](sum_(i<n)a_i*t^i)^k,
++R_n   = g_n-ell_n,
++j_n   = sum_(i=1)^(n-1) ((n-i)*a_i'*b_(n-i)-i*a_i*b_(n-i)'),
++tau_n = kappa*[n=1]-j_n.
++```
++
++The coefficient of `t^n` in the full power relation and the coefficient of
++`t^(n-1)` in `J(P,Q)=kappa` are exactly
++
++```text
++R_n = h*b_0^(h-1)*b_n - k*a_0^(k-1)*a_n,
++n*(a_0'*b_n-a_n*b_0') = tau_n.
++```
++
++Eliminating the shared `a_n,b_n` gives, for every such row,
++
++```text
++r'*a_n = a_0'*R_n - (h/n)*b_0^(h-1)*tau_n,
++r'*b_n = b_0'*R_n - (k/n)*a_0^(k-1)*tau_n.       (B_n)
++```
++
++Thus both right sides must be divisible by the same nonzero `r'`; their
++quotients must be the actual array entries satisfying all `H` rows. For
++`n>w`, `g_n=0`; for `n>p` or `n>q`, the corresponding `a_n` or `b_n` is
++zero. These tail conditions remain part of (B_n), not new free variables.
++
++At the first two levels this reads
++
++```text
++n=1:  g_1=h*b_0^(h-1)*b_1-k*a_0^(k-1)*a_1,
++      kappa=a_0'*b_1-a_1*b_0',
++      r'*a_1=a_0'*g_1-h*kappa*b_0^(h-1),
++      r'*b_1=b_0'*g_1-k*kappa*a_0^(k-1).
++
++n=2:  ell_2=binom(h,2)*b_0^(h-2)*b_1^2
++              -binom(k,2)*a_0^(k-2)*a_1^2,
++      j_2=a_1'*b_1-a_1*b_1',   tau_2=-j_2,
++      R_2=g_2-ell_2,
++      r'*a_2=a_0'*R_2+(h/2)*b_0^(h-1)*j_2,
++      r'*b_2=b_0'*R_2+(k/2)*a_0^(k-1)*j_2.
++```
++
++The `n=1` Jacobian row also forces `gcd(a_0',b_0')=1`, since a common
++nonconstant divisor would divide `kappa`. Neither this coprimality nor the
++displayed `r'` divisibilities alone yield an incompatible degree bound here.
++The next exact obstruction is simultaneous solvability of all `(B_n)`, the
++full reversed `R` support rows, the full `J` rows, and every `H` row on these
++same arrays.
++
++## First-row control, not a full pair
++
++The following exact control shows compatibility of the endpoint equations and
++the first two bottom power/Jacobian coefficients, including literal
++membership of `P,Q`, for one allowed parameter choice. It is not a full-array
++control: its power difference has the wrong degree.
++
++Take `d=4,h=2,k=3,a=0,b=1,sigma=gamma=1`, so
++`S=s^3*(s-1)`, `rho=S^2`, `p=8,q=12,w=6`. Set `chi=s+s^3*t`, the ring
++generator, and define
++
++```text
++P=chi-t*chi^3+t^8*rho^2,
++Q=chi+1+t*(1-chi^3)+t^12*rho^3.
++```
++
++Both polynomials are in `I`. The pure top terms are in `I` because their
++coefficient degrees are `16=2p` and `24=2q`, so every displayed `H` row is
++polynomial; the lower terms are expressions in `t,chi`. Their prescribed
++leading `t` coefficients are `rho^2` and `rho^3`. The first bottom
++coefficients are
++
++```text
++a_0=s, a_1=0, a_2=-3*s^5,
++b_0=s+1, b_1=1, b_2=-3*s^5.
++```
++
++Consequently
++
++```text
++r=-s^3+s^2+2*s+1,  deg(r)=3<=w-1,
++c2=-s-3 != 0,
++g_1=2*(s+1),
++g_2=9*s^7-6*s^6-6*s^5+1,
++J(P,Q)|_(t^0)=1,  [t^1]J(P,Q)=0.
++```
++
++Direct substitution verifies both reviewed endpoint divisibilities. Also
++`deg(a_0),deg(a_1),deg(a_2)`, `deg(b_0),deg(b_1),deg(b_2)`, and
++`deg(g_0),deg(g_1),deg(g_2)` satisfy the corresponding coarse degree
++projections of the full membership rows. Since `I` is a ring, `W` has literal
++membership too. But the coefficient of `t^24` in `Q^2-P^3` cancels while
++the coefficient of `t^20` is `3*rho^4*s^9!=0`; hence `deg_t(W)=20`, not
++`w=6`. This control checks only the listed bottom `R/J` rows and does not
++solve the delayed full power or Jacobian rows.
++
++## Result and open bridge
++
++The endpoint divisibilities coupled to the first bottom rows give the exact
++same-array recurrence `(B_n)` and the derivative-coprimality condition. A
++finite low-row control shows no contradiction at the first two bottom levels,
++even with `P,Q` in `I` and their required top coefficients. Its failure at
++the full `W` degree is explicit. I do not infer feasibility or exclusion from
++this finite control.
++
++The first target-zero row beyond the required support is `n=w+1`: there
++`g_(w+1)=0`, so `(B_n)` requires
++
++```text
++r'*a_(w+1) = -a_0'*ell_(w+1)
++              -(h/(w+1))*b_0^(h-1)*tau_(w+1),
++r'*b_(w+1) = -b_0'*ell_(w+1)
++              -(k/(w+1))*a_0^(k-1)*tau_(w+1).
++```
++
++Here `a_(w+1)` or `b_(w+1)` is zero if the index exceeds its array's degree.
++This is the first support cut on the same arrays; the packet does not show it
++incompatible with the preceding rows in general. In the displayed `w=6`
++control, this exact row is already the first failure:
++`[t^7](Q^2-P^3)=3*s^16*(21*s+2) != 0`. The higher coefficient
++`[t^20](Q^2-P^3)=3*rho^4*s^9` also confirms `deg_t(W)=20`.
++
++The remaining task is to solve or contradict `(B_n)` together with the
++`z^m` rows of `B^h-A^k=z^D G`, every row of (J), and every `H_j^P,H_j^Q`
++for the same finite arrays. No uniform-in-`d` contradiction, narrowed
++all-array theorem, or W16/JC2 conclusion follows here.
+diff --git a/research/jobs/W16/visual-audit-20260925/kappa-radical-test/result.md b/research/jobs/W16/visual-audit-20260925/kappa-radical-test/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/visual-audit-20260925/kappa-radical-test/result.md
+@@ -0,0 +1,40 @@
++# Kappa radical test: exact status
++
++## Claim and scope
++
++Let `J` be the ideal in the 49 variables other than `b0_0`, generated by the 177 frozen rows over `Q`. The target is
++
++```text
++kappa = -a1_0*b1_3 + a1_0*b2_5 - a1_0*b3_7 + a1_0*b4_9 - a1_0*b5_11
++        + a1_3*b1_0 - a2_5*b1_0 + (2/3)*b1_0*b5_11.
++```
++
++The question is whether `kappa` is nilpotent modulo this unsaturated ideal, equivalently whether `kappa^m` belongs to `J` for some `m >= 1`, or whether the Rabinowitsch ideal `J + (1-z*kappa)` contains 1.
++
++## Established reduction
++
++The frozen 50-variable source has no `b0_0` in any of its 177 rows, while its target is `F = gamma*kappa`, with `gamma = gamma0 + 2*b0_0` and `kappa` in the other 49 variables. Thus the 50-variable ideal is the polynomial extension `J Q[vars,b0_0]`. For every `m >= 1`, coefficient extraction in `b0_0` gives the exact equivalence
++
++```text
++F^m belongs to J Q[vars,b0_0]  iff  kappa^m belongs to J.
++```
++
++The leading coefficient is `2^m`, a nonzero rational unit. This transfers a coefficient-ideal nilpotence certificate but does not establish one.
++
++## Computations and limits
++
++- An exact characteristic-zero block elimination targeted the 9 variables `a1_0,a1_3,a2_5,b1_0,b1_3,b2_5,b3_7,b4_9,b5_11`, eliminating the other 40 variables from the 49-variable `J`. Singular 4.4.1 `elim.lib::elim(...,"slimgb")` did not finish within 110 seconds (exit 124); it printed no basis. Therefore the full contraction `J intersect Q[active]` was not obtained. See `eliminate_active.sing` and `elimination-run.log`.
++- Exact sparse rational row reduction found that projection of the 177 source rows onto monomials involving any of the 40 eliminated variables has rank 152 and kernel dimension 25. Every kernel vector reconstructs to the zero polynomial in the full ring; there is no nonzero active-only polynomial among constant-coefficient `Q`-linear combinations of source rows. This is only a row-span statement, not a computation of the ideal contraction, which also permits polynomial multipliers. The exact script and summary are `active_row_span.py` and `active-row-span.json`.
++- The exact constant-coefficient row-span reduction of `kappa` leaves `kappa` itself as its residual. This rules out only a constant-coefficient source-row certificate for `kappa`, not ideal membership.
++- Numerical real least-squares searches with `kappa` constrained near 1 did not find a zero of the 177 rows: the best normalized residual norms were about `0.1599` and `0.1410` in the two bounded runs. These are candidate searches only.
++- A separate exact rational slice search tried 320 affine slices made linear by selecting independent nonactive supports (at most 9 free coordinates); it found no exact point with nonzero `kappa`. This restricted search does not rule out points elsewhere or over algebraic extensions.
++
++No saturation or finite-field-only verdict was used. No power-membership certificate, Rabinowitsch unit certificate, or exact point with `kappa != 0` was obtained. In particular, nilpotence of `kappa` in `Q[vars]/J` remains undecided; timeout and bounded-search failure are not evidence of nonmembership.
++
++## First gap and next exact step
++
++The unresolved step is the exact contraction/elimination with multipliers, or a direct characteristic-zero certificate for some `kappa^m in J` / `1 in J+(1-z*kappa)`. Alternatively, an exact algebraic point/map satisfying all 177 rows with nonzero `kappa` would refute nilpotence. The current computations establish neither. This sidecar makes no full-source or JC2 conclusion.
++
++## Frozen inputs
++
++The inputs and this report's supporting artifacts are pinned by `freeze.json` to source base `7e1db32b30944d129a72fed76bbfc66fb66c661d`; `runs.json` records command, version, exit status, and hashes for the bounded computations. `verify_freeze.py` passes for the exact source quartet and output inventory.
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md
+@@ -0,0 +1,113 @@
++# q=2 source intersection and B2 bridge
++
++25 September 2026. Conditional chart adapter for the exact reviewed profile
++`X=w^2`, `Y=w^-3(c-w^2)`, `u=w^-1`. This computes the source intersection
++inside the cover chart and identifies its abstract surface ring. It does not
++construct an admitted source chart or exclude arbitrary bracket-one pairs.
++
++## Exact intersection
++
++Let `S=C[X,Y]` and `T=C[u,c]` inside `C(w,Y)`, with `X=w^2`,
++`c=w^2+w^3Y`, and `u=w^-1`. Define
++
++```text
++Z=XY^2,       B=X^2Y^2-X=X(Z-1).
++```
++
++Then
++
++```text
++S intersect T = C[Y,Z,B]
++              ~= C[y,z,b]/(y^2 b-z(z-1)).
++```
++
++Proof: give `X,Y` weights `2,-1`. The reviewed exact all-row condition says
++that each positive weight part `C_n(z)` is divisible by
++`(z+1)^ceil(n/2)`. Its parity `C_n(-z)=(-1)^n C_n(z)` then gives the same
++multiplicity at `+1`. Write a polynomial as the sum of its weight parts;
++weights separate in every `c` row, so each part must satisfy this divisibility
++independently.
++
++For weight `-j<=0`, every monomial is `Y^j Z^a`, hence the part is in
++`C[Y,Z]`. Weight zero is included. At weight `2k>0`, every monomial is
++`X^k Z^a`, so the part is `X^k f(Z)`. The exact divisibility requires
++`(Z-1)^k | f`; therefore it is `B^k h(Z)`. At weight `2k+1>0`, the part
++has form `X^(k+1)Y f(Z)` and divisibility requires
++`(Z-1)^(k+1)|f`, giving `Y B^(k+1)h(Z)`. This proves containment in
++`C[Y,Z,B]` for every row, including arbitrary sums of rows.
++
++Conversely the substitutions give
++
++```text
++Y=u^3c-u,     Z=(u^2c-1)^2,     B=u^2c^2-2c,
++```
++so each generator belongs to `T`; they plainly belong to `S`. Directly,
++`Y^2B=Z(Z-1)`. This is the only relation: the image has transcendence degree
++two, while the displayed irreducible relation defines a two-dimensional
++hypersurface. Thus the induced hypersurface map has zero prime kernel beyond
++that relation.
++
++No source/cover field identification is used: `C(X,Y)=C(w^2,Y)` remains a
++proper subfield of `C(w,Y)`. The proof uses the reviewed all-row membership
++criterion directly, not stabilizer invariance.
++
++## Exact B2 identification and brackets
++
++With source bracket `{X,Y}=1`, set old Danielewski coordinates
++
++```text
++x=Y,       v=1-Z,       w=B,       a=1.
++```
++Then `x^2w=v(v-a)`, and direct source-bracket calculation gives
++
++```text
++{x,v}=x^2,       {x,w}=2v-a,       {v,w}=2xw.
++```
++For example `{Y,Z}=-Y^2`, `{Y,B}=1-2Z`, and
++`{Z,B}=2XY(1-Z)`, which yield the displayed signs after `v=1-Z`.
++Thus this is an exact Poisson isomorphism to the old `a=1` Danielewski ring,
++with volume form `dx wedge dv/x^2` in the established convention. The B2
++crosswalk scales the fibre coordinates between nonzero `a` parameters, so
++this is abstractly the same B2 surface as its `a=-4/27` presentation; bracket
++constants scale as specified in that crosswalk.
++
++## Transfer scope
++
++This adapter allows ring-theoretic and Poisson statements proved for the old
++B2 surface to be transported through this isomorphism, with the explicit
++coordinate and constant rescaling above. In particular, the existing scoped
++exclusions for named first-coordinate classes (fixed `f(q)`, one closed
++weight halfspace, its listed Poisson shears, constant-coefficient affine-r,
++the named two/three-layer classes, and the named reflection constructor)
++apply only when the transformed coordinate lies in one of those classes.
++
++The old two-chart result also supplies its scoped `delta>=4` bound for a
++hypothetical bracket-one pair, and its affine-extension construction remains
++a control against the stated fibration/canonical-divisor shortcut. Neither
++result excludes existence of a bracket-one pair. The adapter does not show
++that arbitrary source intersection generators would be an arbitrary
++bracket-one pair on B2, and does not exclude arbitrary bracket-one pairs or
++prove admission of the q=2 chart. A ring identification alone adds no source
++exclusion.
++
++## Freeze
++
++Base: `117ed60745402fe6964669866bd2287c9da192d9`.
++
++Exact input SHA-256:
++
++```text
++q2-weight-degree-family result       1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297
++q2-weight-degree-family review       fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d
++q2-exact-all-rows result             edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2
++q2-exact-all-rows review             205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026
++Danielewski proof                    37dd1f0410374a4a835d6bc1a53d1ffa80babf733675253d550825605c2a99f7
++Danielewski review                   c3b18180ec098e4d5894d3c3bc9208a983278e4b8b20a324c413775f597307f4
++unorthodox-ideas.md                  365f4040950f7d27c3f4b90614a23b3c158f378e01950d66146d8cf8a3e57d6e
++surface-scope-crosswalk README       61ac761f2e27a520838b038aaee1f5cbc03a333f5905ea17e520e8ccb74d798e
++```
++
++MODE / RESULT: REPAIR / exact source-intersection equality proved for this
++conditional chart. FIRST GAP: none in the intersection or ring identification;
++actual admission remains separate. NEXT ACTION: controller decides whether
++the scoped B2 adapter changes strategy. No state promotion is made here.
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/candidate.patch b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/candidate.patch
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/candidate.patch
+@@ -0,0 +1,119 @@
++diff --git a/q2-intersection-b2-bridge/result.md b/q2-intersection-b2-bridge/result.md
++new file mode 100644
++index 0000000..522ccbc
++--- /dev/null
+++++ b/q2-intersection-b2-bridge/result.md
++@@ -0,0 +1,113 @@
+++# q=2 source intersection and B2 bridge
+++
+++25 September 2026. Conditional chart adapter for the exact reviewed profile
+++`X=w^2`, `Y=w^-3(c-w^2)`, `u=w^-1`. This computes the source intersection
+++inside the cover chart and identifies its abstract surface ring. It does not
+++construct an admitted source chart or exclude arbitrary bracket-one pairs.
+++
+++## Exact intersection
+++
+++Let `S=C[X,Y]` and `T=C[u,c]` inside `C(w,Y)`, with `X=w^2`,
+++`c=w^2+w^3Y`, and `u=w^-1`. Define
+++
+++```text
+++Z=XY^2,       B=X^2Y^2-X=X(Z-1).
+++```
+++
+++Then
+++
+++```text
+++S intersect T = C[Y,Z,B]
+++              ~= C[y,z,b]/(y^2 b-z(z-1)).
+++```
+++
+++Proof: give `X,Y` weights `2,-1`. The reviewed exact all-row condition says
+++that each positive weight part `C_n(z)` is divisible by
+++`(z+1)^ceil(n/2)`. Its parity `C_n(-z)=(-1)^n C_n(z)` then gives the same
+++multiplicity at `+1`. Write a polynomial as the sum of its weight parts;
+++weights separate in every `c` row, so each part must satisfy this divisibility
+++independently.
+++
+++For weight `-j<=0`, every monomial is `Y^j Z^a`, hence the part is in
+++`C[Y,Z]`. Weight zero is included. At weight `2k>0`, every monomial is
+++`X^k Z^a`, so the part is `X^k f(Z)`. The exact divisibility requires
+++`(Z-1)^k | f`; therefore it is `B^k h(Z)`. At weight `2k+1>0`, the part
+++has form `X^(k+1)Y f(Z)` and divisibility requires
+++`(Z-1)^(k+1)|f`, giving `Y B^(k+1)h(Z)`. This proves containment in
+++`C[Y,Z,B]` for every row, including arbitrary sums of rows.
+++
+++Conversely the substitutions give
+++
+++```text
+++Y=u^3c-u,     Z=(u^2c-1)^2,     B=u^2c^2-2c,
+++```
+++so each generator belongs to `T`; they plainly belong to `S`. Directly,
+++`Y^2B=Z(Z-1)`. This is the only relation: the image has transcendence degree
+++two, while the displayed irreducible relation defines a two-dimensional
+++hypersurface. Thus the induced hypersurface map has zero prime kernel beyond
+++that relation.
+++
+++No source/cover field identification is used: `C(X,Y)=C(w^2,Y)` remains a
+++proper subfield of `C(w,Y)`. The proof uses the reviewed all-row membership
+++criterion directly, not stabilizer invariance.
+++
+++## Exact B2 identification and brackets
+++
+++With source bracket `{X,Y}=1`, set old Danielewski coordinates
+++
+++```text
+++x=Y,       v=1-Z,       w=B,       a=1.
+++```
+++Then `x^2w=v(v-a)`, and direct source-bracket calculation gives
+++
+++```text
+++{x,v}=x^2,       {x,w}=2v-a,       {v,w}=2xw.
+++```
+++For example `{Y,Z}=-Y^2`, `{Y,B}=1-2Z`, and
+++`{Z,B}=2XY(1-Z)`, which yield the displayed signs after `v=1-Z`.
+++Thus this is an exact Poisson isomorphism to the old `a=1` Danielewski ring,
+++with volume form `dx wedge dv/x^2` in the established convention. The B2
+++crosswalk scales the fibre coordinates between nonzero `a` parameters, so
+++this is abstractly the same B2 surface as its `a=-4/27` presentation; bracket
+++constants scale as specified in that crosswalk.
+++
+++## Transfer scope
+++
+++This adapter allows ring-theoretic and Poisson statements proved for the old
+++B2 surface to be transported through this isomorphism, with the explicit
+++coordinate and constant rescaling above. In particular, the existing scoped
+++exclusions for named first-coordinate classes (fixed `f(q)`, one closed
+++weight halfspace, its listed Poisson shears, constant-coefficient affine-r,
+++the named two/three-layer classes, and the named reflection constructor)
+++apply only when the transformed coordinate lies in one of those classes.
+++
+++The old two-chart result also supplies its scoped `delta>=4` bound for a
+++hypothetical bracket-one pair, and its affine-extension construction remains
+++a control against the stated fibration/canonical-divisor shortcut. Neither
+++result excludes existence of a bracket-one pair. The adapter does not show
+++that arbitrary source intersection generators would be an arbitrary
+++bracket-one pair on B2, and does not exclude arbitrary bracket-one pairs or
+++prove admission of the q=2 chart. A ring identification alone adds no source
+++exclusion.
+++
+++## Freeze
+++
+++Base: `117ed60745402fe6964669866bd2287c9da192d9`.
+++
+++Exact input SHA-256:
+++
+++```text
+++q2-weight-degree-family result       1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297
+++q2-weight-degree-family review       fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d
+++q2-exact-all-rows result             edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2
+++q2-exact-all-rows review             205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026
+++Danielewski proof                    37dd1f0410374a4a835d6bc1a53d1ffa80babf733675253d550825605c2a99f7
+++Danielewski review                   c3b18180ec098e4d5894d3c3bc9208a983278e4b8b20a324c413775f597307f4
+++unorthodox-ideas.md                  365f4040950f7d27c3f4b90614a23b3c158f378e01950d66146d8cf8a3e57d6e
+++surface-scope-crosswalk README       61ac761f2e27a520838b038aaee1f5cbc03a333f5905ea17e520e8ccb74d798e
+++```
+++
+++MODE / RESULT: REPAIR / exact source-intersection equality proved for this
+++conditional chart. FIRST GAP: none in the intersection or ring identification;
+++actual admission remains separate. NEXT ACTION: controller decides whether
+++the scoped B2 adapter changes strategy. No state promotion is made here.
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/freeze.json b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/freeze.json
+@@ -0,0 +1,21 @@
++{
++  "base": "117ed60745402fe6964669866bd2287c9da192d9",
++  "result": {
++    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md",
++    "sha256": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490"
++  },
++  "patch": {
++    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/candidate.patch",
++    "sha256": "9398ec9b1ff8f7bf96c1c70f5e62f4a20d833f51b4ecd2a0e2d7d36d15d2b9a7"
++  },
++  "inputs": {
++    "research/jobs/W16/q2-weight-degree-family-20260925/result.md": "1ce4a975161b08eb80bb2569e1c3866236609b20357930b5b9d2f019cea4d297",
++    "research/jobs/W16/q2-weight-degree-family-20260925/review-independent-luna-low/review.md": "fd32d58f3a68f01486d99a39a6ae7dc27f133e7ced3cb98ff95d7f8738dd2a8d",
++    "research/jobs/W16/q2-exact-all-rows-20260925/result.md": "edacaacb6ede5f3c98411825a2b0579794eff5c9371cc2721e3a8cbe6db277c2",
++    "research/jobs/W16/q2-exact-all-rows-20260925/review-independent-luna-low/review.md": "205e4437c2532196200f5068d7179512f46c22329954a2f9be952852ce986026",
++    "research/autonomous-20260922/danielewski-bracket/proof.md": "37dd1f0410374a4a835d6bc1a53d1ffa80babf733675253d550825605c2a99f7",
++    "research/autonomous-20260922/danielewski-bracket/review-luna/review.md": "c3b18180ec098e4d5894d3c3bc9208a983278e4b8b20a324c413775f597307f4",
++    "docs/unorthodox-ideas.md": "365f4040950f7d27c3f4b90614a23b3c158f378e01950d66146d8cf8a3e57d6e",
++    "research/a1-20260922/surface-scope-crosswalk/README.md": "61ac761f2e27a520838b038aaee1f5cbc03a333f5905ea17e520e8ccb74d798e"
++  }
++}

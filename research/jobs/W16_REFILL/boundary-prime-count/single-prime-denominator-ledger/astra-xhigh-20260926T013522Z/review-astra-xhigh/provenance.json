@@ -1,0 +1,266 @@
+{
+  "schema": "jc2-independent-proof-review-v1",
+  "created_at_utc": "2026-09-26T01:51:18.220038+00:00",
+  "reviewer": {
+    "role": "fresh independent mathematical reviewer",
+    "requested_model": "gpt-6-astra",
+    "requested_reasoning_effort": "xhigh",
+    "runtime_model_identity_independently_verified": false,
+    "subagents_used": false
+  },
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "base_commit_exists": true,
+  "head_observed_at_start": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_observed_at_finish": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "freeze": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/review-derivations/freeze.json",
+    "sha256": "aea740cdb08d26ebb3c1c7b16c223d7d9ec87fe230f6225648262d7855e740fd",
+    "base_matches": true,
+    "all_snapshot_hashes_match": true
+  },
+  "candidates": [
+    {
+      "id": "candidate-1",
+      "snapshot": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/review-derivations/candidate-1.md",
+      "author_path_for_patch_only": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-stabilizer/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "bd8f6b066a5d06c241b6dc35a53c3fb9d9863fb6b7abbc773fb69a364af70a5f",
+      "bytes": 11866,
+      "lines": 231,
+      "freeze_match": true,
+      "author_worktree_file_read": false,
+      "path_exists_at_base": false,
+      "base_blob_sha256": null,
+      "canonical_base_relative_patch_sha256": "22279772b54ed48d4569a6cc08a1c7a81c1df039c56feebeadb18a047e37d37f",
+      "canonical_patch_bytes": 12498,
+      "verdict": "PASS"
+    },
+    {
+      "id": "candidate-2",
+      "snapshot": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/review-derivations/candidate-2.md",
+      "author_path_for_patch_only": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-denominator-ledger/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "f83544e5aca0f58e063a2c3a0466999726bc64acde0a437232230c65cd02c86d",
+      "bytes": 13405,
+      "lines": 261,
+      "freeze_match": true,
+      "author_worktree_file_read": false,
+      "path_exists_at_base": false,
+      "base_blob_sha256": null,
+      "canonical_base_relative_patch_sha256": "dab460d146ce23f9f875f5bb5818e50aa78c9d10b6126ca822ea271d64d51781",
+      "canonical_patch_bytes": 14091,
+      "verdict": "PASS"
+    }
+  ],
+  "review_input_patch": {
+    "scope": "only the two immutable candidate snapshots at their author paths relative to the exact base; not the aggregate live worktree",
+    "sha256": "49c53865187c868893c284ad43d4a3c2b4ad0d0493ff45e90b97cdbdc9c7b025",
+    "bytes": 26589,
+    "recipe": "In freeze candidate order: git show base:relative_author_path or empty bytes if absent; prefix diff --git a/P b/P plus new file mode 100644 for absent paths; append Python difflib.unified_diff(old.decode().splitlines(keepends=True), snapshot.decode().splitlines(keepends=True), fromfile=a/P or /dev/null, tofile=b/P, n=3); concatenate UTF-8 bytes. Both snapshots end with newline.",
+    "patch_materialization": "not written; reconstructible from exact base, snapshots, and recipe"
+  },
+  "instructions_read": [
+    {
+      "path": "/home/ert/proj/jc2/AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "read_scope": "full"
+    },
+    {
+      "path": "/home/ert/proj/jc2/research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "read_scope": "full"
+    },
+    {
+      "path": "/home/ert/proj/jc2/docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "read_scope": "full"
+    },
+    {
+      "path": "/home/ert/proj/jc2/docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "read_scope": "lines 1-180 (entire file at reading)"
+    },
+    {
+      "path": "/home/ert/.codex/skills/proof-audit/SKILL.md",
+      "sha256": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d",
+      "read_scope": "full"
+    }
+  ],
+  "authoritative_context": {
+    "capsules": [
+      "W16_REFILL/boundary-prime-count/single-prime-stabilizer",
+      "W16_REFILL/boundary-prime-count/single-prime-denominator-ledger"
+    ],
+    "access": "python3 scripts/proof_context.py job JOB_ID",
+    "consumer": "W16_SCOPE_ASSEMBLY",
+    "use": "scope and task context only; no shared status promotion",
+    "verification_json": {
+      "path": "verification.json",
+      "sha256": "fa60fc7fdb58a261716b7e0cd0ef912173b9e77389976079732f2354e7ae5845",
+      "observed_status": "PASS",
+      "observed_checks": 28,
+      "interpretation": "existing repository report, not a proof test and not rerun in this review"
+    }
+  },
+  "cited_local_inputs": [
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md",
+      "git_blob_oid": "28271aab6a6101f79b54afebf26adc27046b99a7",
+      "sha256": "1049853fb4941e486af7fda0b81120e060ecdf11f8782b2b25b35cd5661c718a",
+      "bytes": 9638,
+      "lines": 104,
+      "read_scope": "full; local frames and global intersection"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md",
+      "git_blob_oid": "b4f88eba13376e8f11c7b5869c02d2b852af3479",
+      "sha256": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+      "bytes": 5891,
+      "lines": 40,
+      "read_scope": "full"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md",
+      "git_blob_oid": "bae56124e815b7e17dd54d946893009f55f28b45",
+      "sha256": "8c3c0aeec1950ccc8657d1e1a79a4faab0e3349fa19d4f57ece6f7420aaf38f8",
+      "bytes": 6517,
+      "lines": 155,
+      "read_scope": "lines 1-155; ramification and nonprincipal boundary premise"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/review-independent-luna-low-20260925/review.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/review-independent-luna-low-20260925/review.md",
+      "git_blob_oid": "ae743b9494412b6c7a78cd862e035b0023dde683",
+      "sha256": "5bc7b92d2c71a5dd3bf75692bb2204fd387baefcfa3dd5e7c230014bada75751",
+      "bytes": 2280,
+      "lines": 39,
+      "read_scope": "full"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md",
+      "git_blob_oid": "11912b1a1049b9d290ddbb57f9a54ab98b60d7a0",
+      "sha256": "121aa85747cd97fe5f22b6a3730c988b9252338370b55d4d2b03a7b5219a72ab",
+      "bytes": 2490,
+      "lines": 46,
+      "read_scope": "full; codimension-one ramification existence"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md",
+      "git_blob_oid": "dc2a68098daebc8633d681f502460b5e18de9d90",
+      "sha256": "116f82f01dc3780654feac735fbfd47192056ada7bb98556233cd0d5802ace67",
+      "bytes": 5451,
+      "lines": 25,
+      "read_scope": "full"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/result.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/result.md",
+      "git_blob_oid": "cad57778e86aa29a412d3ce8c7432b4eb1ec0c8d",
+      "sha256": "e50fe7d04e16e496bcb479a75452a83c309d8349d29f91f731ead04e0bc2adef",
+      "bytes": 8949,
+      "lines": 58,
+      "read_scope": "full; used only for candidate 1 automorphism corollary"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/review-independent-luna-low/review.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/review-independent-luna-low/review.md",
+      "git_blob_oid": "1a7861b5140f3b214256b1ee9c2a919f32fe237d",
+      "sha256": "c0c742a1dca926d69723e82ca2af74620a8a864a16b6caaffafe2a51d89dcbce",
+      "bytes": 5469,
+      "lines": 41,
+      "read_scope": "full; inherited faithful restriction result"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/inverse-consumer/multichart-gluing-20260925/result.md",
+      "git_blob_oid": "0aa6f130974349dff322416756213e235fa0c2d9",
+      "sha256": "39a9c697493fd4766f6198eee52c757c57e8047f9ce70272d836c98e0b1312fb",
+      "bytes": 5206,
+      "lines": 100,
+      "read_scope": "full; carrier scope only, not a new chart audit"
+    },
+    {
+      "path": "research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/inverse-consumer/multichart-gluing-20260925/review-independent-luna-low/review.md",
+      "git_blob_oid": "3aff3f0a7280740e1d29c7eb33765fd6e2172d64",
+      "sha256": "ae45a511847e85f208a4c129b5f42b0de5007bcb0d1c408c6b1ce0200a26631c",
+      "bytes": 4088,
+      "lines": 75,
+      "read_scope": "full"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md",
+      "git_blob_oid": "1275ddba81796a34531862cbce19adc514d8b413",
+      "sha256": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+      "bytes": 10583,
+      "lines": 201,
+      "read_scope": "lines 1-125; nonprincipality and source-open ideal"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md",
+      "read_from": "git show 8d79d4c75b1371c08145689836c485408e20c8ab:research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md",
+      "git_blob_oid": "b7325836938318d73528c46b3618693e54d4e707",
+      "sha256": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+      "bytes": 7232,
+      "lines": 136,
+      "read_scope": "full"
+    }
+  ],
+  "independent_mathematical_audit": {
+    "first_bad_bridge": null,
+    "replacement_argument_required": false,
+    "method": "Reconstruct compatible coefficient fields and both local frames, primitive witness by finite bad-locus avoidance, Laurent-series leading terms, all retained height-one localizations, finite presentation and Hom localization, normal-domain intersections, global symbolic-power witnesses, valuation bounds for finite stable R-submodules.",
+    "theorem_verdicts": {
+      "C1.1": "PASS",
+      "C1.2": "PASS",
+      "C1.3": "PASS",
+      "C1.4": "PASS",
+      "C2.1": "PASS",
+      "C2.2": "PASS",
+      "C2.3": "PASS",
+      "C2.4": "PASS",
+      "C2.5": "PASS",
+      "C2.6": "PASS (formal scalar ledger only)"
+    },
+    "exclusion_claim": "none; nonstabilization is compatible with a hypothetical singleton source"
+  },
+  "independent_exact_oracle": {
+    "result": "PASS",
+    "assertions": 112,
+    "sympy_version": "1.14.0",
+    "source_sha256": "534e4544e0f1cc57afb4ed5bc05c7e4a025c39dd1dc89cb0e0b4fe6e98dd273c",
+    "source_python": "import sympy as s\nfrom fractions import Fraction\n\nt,w=s.symbols('t w')\ndef order0(expr):\n    num,den=s.fraction(s.cancel(expr))\n    if num==0:return s.oo\n    def low(poly):return min(m[0] for m,c in s.Poly(poly,t).terms() if c!=0)\n    return low(num)-low(den)\nchecks=0\nfor e in (2,3,4):\n for f in (1,2):\n  U=t**e*(1+t)+w**(2*f); V=w**f\n  mat=s.Matrix([[s.diff(U,t),s.diff(U,w)],[s.diff(V,t),s.diff(V,w)]])\n  inv=mat.inv()\n  def d(expr,col):return s.cancel(inv[0,col]*s.diff(expr,t)+inv[1,col]*s.diff(expr,w))\n  for col in (0,1):\n   assert d(U,col)==int(col==0); assert d(V,col)==int(col==1); checks+=2\n  tangent=s.simplify(2*V*inv[:,0]+inv[:,1])\n  assert tangent[0]==0 and s.cancel(tangent[1]-1/(f*w**(f-1)))==0;checks+=2\n  expr=t*(1+w)\n  coeff=s.Integer(1)\n  for n in range(5):\n   if n:expr=d(expr,0);coeff*=s.Rational(1-(n-1)*e,e)\n   assert order0(expr)==1-n*e;checks+=1\n   lead=s.cancel(expr/t**(1-n*e)).subs(t,0)\n   assert s.simplify(lead-(1+w)*coeff)==0;checks+=1\n  h=U-V**2\n  assert order0(h*d(t,0))==1;checks+=1\n# Negative controls use the pure model, where the stated termination is valid.\nfor e in (1,2,3,4):\n def pure(expr):return s.cancel(s.diff(expr,t)/(e*t**(e-1)))\n assert pure(t**e)==1 and pure(pure(t**e))==0;checks+=2\n if e==1:\n  assert pure(t)==1 and pure(pure(t))==0;checks+=2\nprint({'result':'PASS','independent_exact_assertions':checks,'model':'U=t^e(1+t)+w^(2f), V=w^f','e':[2,3,4],'residue_degrees':[1,2],'jet_orders':[0,1,2,3,4],'scope':'local DVR formula oracle only; no Keller source or universal proof','sympy':s.__version__})\n",
+    "execution": "python3 through an in-memory heredoc; no script file written",
+    "scope": "supplementary local formula oracle with nonconstant unit and residue degrees 1 and 2; not a Keller source or all-order proof",
+    "author_control_scripts_executed": false,
+    "author_test_counts_independently_certified": false
+  },
+  "review_artifact": {
+    "path": "/home/ert/proj/jc2/research/jobs/W16_REFILL/boundary-prime-count/single-prime-denominator-ledger/astra-xhigh-20260926T013522Z/review-astra-xhigh/review.md",
+    "sha256": "799af37ba9c182e58fa60323c57bf4670ab02e0a6b603e76b4cb6833978eb0dc",
+    "bytes": 21597,
+    "lines": 351
+  },
+  "writes": {
+    "allowed_directory": "/home/ert/proj/jc2/research/jobs/W16_REFILL/boundary-prime-count/single-prime-denominator-ledger/astra-xhigh-20260926T013522Z/review-astra-xhigh",
+    "authored_files": [
+      "review.md",
+      "provenance.json"
+    ],
+    "author_edits": false,
+    "shared_state_edits": false,
+    "git_commits": false,
+    "git_pushes": false,
+    "remote_hosts_contacted": false,
+    "external_web_sources_used": false
+  },
+  "limitations": [
+    "Runtime model configuration is recorded as requested rather than independently attested.",
+    "Author metadata and scripts outside the two immutable snapshots were not used to amend the mathematical candidates.",
+    "Earlier local reviewed results are inherited only within the explicitly stated carrier; no new source-admission or chart-coverage theorem is claimed."
+  ]
+}

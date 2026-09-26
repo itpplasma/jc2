@@ -1,0 +1,36 @@
+{
+  "job_id": "COVERING_GLOBAL/r4-residue/higher-f",
+  "consumer": "COVERING_R4_RESIDUAL",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "base_was_HEAD_at_task_start": true,
+  "frozen_at": "2026-09-25",
+  "state": "scoped-cap-and-block",
+  "result_path": "research/jobs/COVERING_GLOBAL/r4-residue/higher-f/result.md",
+  "inputs": [
+    {
+      "path": "docs/cubic-ramification-and-residue-cover-bound.md",
+      "sha256": "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "docs/normalization-boundary-budget.md",
+      "sha256": "c6d4358394230a4d23f9919827508f2a47bb49ba2f956743865994fd8a965b74",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
+      "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee",
+      "source_ref": "worktree"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md",
+      "sha256": "29c53adfeafee6ed253e8f3d10f163dc61ebc8eed0847f0cf351b8faae03633c",
+      "source_ref": "worktree"
+    }
+  ],
+  "review_status": "No fresh independent review of this capsule synthesis; cited input reviews retain their stated scopes.",
+  "result_sha256": "3d9157c1c6369457a7b6528bb3886c2bf683aa6eb09ff2c5c45ab0285989cd78",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/r4-residue/higher-f/candidate.patch",
+  "candidate_patch_format": "git diff --no-index --binary /dev/null result.md; one-file result artifact",
+  "candidate_patch_sha256": "bc4184c2cac703956b08b12e29e43ed73f7cbf07ddccbc4bacf50125e7cd1cd3"
+}

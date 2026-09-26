@@ -1,0 +1,11 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/blowdown-invariance",
+  "base_commit": "570518ba1380042ca20d526f0702443abc0bb823",
+  "source_pins": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/source-pins.json",
+  "source_pins_sha256": "d9b320c092269a48b626eaeb1844cea2fa2312dedecb04a0370feec26085812f",
+  "artifact": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result.md",
+  "artifact_sha256": "15f6414b4b36b56da404e66392f73b1a1789a83de97b59e02dc9f2c4f5c81c91",
+  "artifact_patch_sha256": "b36b643f24c09a54782bade9998515cf0b44807d1cbd75b35ad6f439f7a33586",
+  "status": "NARROWED; independent review not performed",
+  "scope": "Track the two degree-three equation-slot incidences on the reviewed original-source completion through boundary blowups and contractions; retain the reviewed conditional r_C>=3, epsilon_B>=4, mu>=24 consequence without claiming prime realization."
+}

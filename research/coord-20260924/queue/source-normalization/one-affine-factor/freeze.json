@@ -1,0 +1,22 @@
+{
+  "base_commit": "3450a34d4f6a132eb9520a61b72d3ab3b33fd60b",
+  "candidate": "result.md",
+  "candidate_sha256": "ac306cac8cce0ed42561b0f8872183b5eb4edb4abd3916cce271fbab21eb838d",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "f842a77c6545584940013a17685a6a6013c370e3f5bfdaf0347833d98020563f",
+  "worktree_patch_sha256": "f842a77c6545584940013a17685a6a6013c370e3f5bfdaf0347833d98020563f",
+  "patch_files": ["result.md"],
+  "input_sha256": {
+    "AGENTS.md": "7ffce1c9ffe04025b2f7f1dd338239b4c9f05b1680077370a1d6b9a6f2c7113f",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/worker-preamble.md": "4a06b6a2dc3af494f849154591d7f065553786cd2fe749bfd11a1042eedf9150",
+    "docs/agent/research-workflow.md": "901343685c9e9750cd840088e4ddeae5095efa8f319a62de5a1e04ee17926182",
+    "docs/agent/queue-lifecycle.md": "8532bcd31eb7908cfcb87ef3fcc57677a410c56c11b0657d444de516dc2dc911",
+    "research/coord-20260924/queue/source-normalization/full-stabilizer/result.md": "337a52ad0d78b73aa422d6e26d9d9d56edb42fca65925c4507d91ea22fa30412",
+    "research/coord-20260924/queue/source-normalization/full-stabilizer/review-luna-max/review.md": "408ddf00859551861d498ccd606e99751becb47eb03853f74cb87987fc29f859",
+    "research/connector-20260924/marked-shear-normal-form/proof.md": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+    "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919"
+  },
+  "status": "AUTHOR-PROOF; independent review pending",
+  "scope": "Reduced beta_2 o alpha o beta_1 words over C, with each beta_i triangular outside the affine intersection and alpha affine with nonzero lower-left coefficient; exact D0 valuation excludes v(XY)=1."
+}

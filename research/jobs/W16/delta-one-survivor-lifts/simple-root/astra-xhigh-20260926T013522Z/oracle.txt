@@ -1,0 +1,8 @@
+PASS: array Jacobian from source derivatives; exact shear invariance.
+PASS: weighted identities, gcd condition, and critical-weight exception.
+PASS: m=3 prefix face fails the independent polynomial-square oracle.
+PASS: nonzero-J positive control, primitive, residue sign, sign mutation.
+PASS: exact zero-J simple-root control; nonconstant-J mutation survives extension.
+PASS: [3,1] zero-J control and simple-root local-unit extension.
+PASS: hostile prefix still fails global R/J; transformed minimum z exponents [-4, -6]
+ALL CHECKS PASS. These finite exact oracles do not replace the uniform proof.

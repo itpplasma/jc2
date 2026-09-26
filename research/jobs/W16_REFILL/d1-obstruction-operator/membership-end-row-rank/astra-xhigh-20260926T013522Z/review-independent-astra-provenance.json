@@ -1,0 +1,104 @@
+{
+  "schema": "independent-proof-audit-provenance-v1",
+  "recorded_at_utc": "2026-09-26T01:52:50.259064+00:00",
+  "reviewer_request": "Fresh independent Astra xhigh reviewer for lead7, explicitly requested by user",
+  "delegation": "none; no other agent or model invocation",
+  "consumer": "W16_INTEGRALITY",
+  "job": "W16_REFILL/d1-obstruction-operator/membership-end-row-rank",
+  "verdict": "PASS",
+  "scope": "Uniform conditional reduction and uniqueness for fixed P and B0; no exclusion or source admission",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_review_finish": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "freeze_path": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/freeze.json",
+  "freeze_sha256": "18931685fdd53cc9dc6e759cf8f157db17f9a2a008b4494257ec5e25a6533cd8",
+  "input_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.md": "0bafd3583e325d8d56b1014f3b30acd203a612030ead7a4c45d92cf9925024e0",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/result.md": "7b5bbff9cf4804d2187ebf53b0682c2ed0df0ff601984f36a1d854ed87594fa4",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/review-independent-luna-low/review.md": "a8e5b04933a96704c1e4e8d103cd82e945f638753441c780da721160e7fd7007",
+    "research/jobs/W16/strict-delta-one/strict-one-certificate/result.md": "e54d70021b11e748cf8d13aa0a6dc36b7c04b742b19308856a9b975df34be0fd",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md": "a89a27918ef6b9e576b020a7e1eba6ab4353903bb1853aadde8a426132b3e2cd",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md": "352799ad3140c3868e95c5698e3579bdd44722070ae95365dfe19cb871eb2f6a",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-endpoint-chain-20260925/result.md": "3bb4bfcedfd16521252fcf88c2cf0d0a7da0889e76a8c2938ea8b2e0479b6b5b",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-endpoint-chain-20260925/review-independent-luna-low-20260925/review.md": "cebb8566015c59b9f8abbf9a8aa9f145dd59de33acd52185087fce240c4b5b96",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-low-endpoint-jets-20260925/result.md": "ce456d7b13d505ba5a17b525ba86e9490bce2d51f5e6b6d3eebd5d3f4557174e",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/result.md": "840a15d38a73c10db5743746fbfa923568bd231172461536ef0a06d1e9c49cec",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-family-j2-transfer-independent-luna-low-20260925/review.md": "6cda16d71d59059667ff0c159dfc4a61c5a3878c350da3679ad1f0494e55a11f",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/result.md": "4bc5fca4adc4299bf6b37a412b9c9746c0e6de7a031d1b7e679d4d63aa9b4256",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/review-independent-luna-current/review.md": "70cf8f99e4e65bd9c44733c1d85bbecf997c0c6712354ce7b8229cb15771b61c",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/result.md": "b197e5ac9b07b7c139c235dcfc5edceb810f8766dc2fa0c0b890e89b73fcaf7c",
+    "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-current/review.md": "b53501d8e899e0c68289244c6d8444239b699bc4a0465f671afe69e396d1d57f"
+  },
+  "all_input_blobs_match_base": true,
+  "input_worktree_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "candidate_artifact_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/result.md": "628a14513f291a570fd2a8df3c5d18d00f9e5a4632b984689843b18b4e8f793a",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/verify.py": "7b225897b406ab670c2026da4b8dfb6086946ba49731442ec24da088d47e8f60"
+  },
+  "candidate_worktree_patch_sha256": "5308701f7abd44c015fc2c26f7d6895d00ad169ad0974e3739513c542528d7b9",
+  "patch_reconstruction": "Concatenate git diff --no-index -- /dev/null PATH stdout for artifact paths in listed insertion order; patches not duplicated on disk.",
+  "checked_before_and_after_review": true,
+  "read_depth": {
+    "AGENTS.md": "full",
+    "research/AGENTS.md": "full",
+    "docs/agent/rules.md": "full; review/evidence and source-scope rules applied",
+    "docs/agent/mathematical-contract.md": "full; source transfer and exact computation rules applied",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/freeze.json": "full; all listed hashes checked against files and all input blobs against base",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/result.md": "all 233 lines; claims independently reconstructed",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/verify.py": "full; inspected before executing unchanged",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "lines 1-70 and 74-150; chart, intersection proof and exact-J transfer",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "full; exact R/J/H specification and scope",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/dplus1.md": "lines 1-85; prior necessary compression and coefficient orientation"
+  },
+  "skill": {
+    "path": "/home/ert/.codex/skills/proof-audit/SKILL.md",
+    "read_depth": "full",
+    "sha256": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d"
+  },
+  "capsule_access": "python3 scripts/proof_context.py job W16_REFILL/d1-obstruction-operator/membership-end-row-rank; task, consumer and package inspected; mutable graph prose not used as a mathematical premise",
+  "other_frozen_inputs": "Hash-verified only unless listed in read_depth. Prior review verdicts and profile-continuation conclusions were unnecessary for the proof.",
+  "mathematical_conventions": {
+    "field": "C for proof; Q for exact controls",
+    "source_chart": "C[s,t] intersect C[u,c], u=1/s, c=s+s^3*t",
+    "jacobian": "P_s*Q_t-P_t*Q_s",
+    "formal_localization": "C(s)[[z]] only in proof; final polynomial equations retain every s-fibre",
+    "parameter_localization": "All permitted pivot/profile opens; tau*kappa nonzero; no polynomial root factor in s inverted",
+    "column_order": "x_(j,ell) for increasing j then ell, followed by tau,kappa",
+    "coefficient_bounds": "Proved membership bound deg_s([t^j]F)<=N+2j for F in I_N; no degree cutoff"
+  },
+  "controls": [
+    {
+      "command": "timeout 120s python3 research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/verify.py",
+      "exit_code": 0,
+      "observed_tool_wall_seconds": 0.883164136,
+      "status": "PASS; frozen script unchanged"
+    },
+    {
+      "command": "timeout 120s python3 research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra-controls.py",
+      "exit_code": 0,
+      "observed_tool_wall_seconds": 0.932957246,
+      "status": "PASS; literal Laurent kernels, swapped h/k and scales, strict zero-J pair, high-support mutation, pivot switching, repeated roots, augmented-rank incompatibility, p=2 kernel, endpoint/leading-ratio mutations"
+    }
+  ],
+  "control_output_record": {
+    "path": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra-controls.txt",
+    "method": "Verbatim stdout transcribed from observed successful tool results, with command and timing metadata"
+  },
+  "runtime": {
+    "python": "3.14.7",
+    "sympy": "1.14.0"
+  },
+  "output_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra.md": "9f06f2efa40d16b2c4b91ac4c847a27df5e720737a95eb7252ef8f2c30c0c336",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra-controls.py": "4e43ceca460f6317c31554b6265ce64bfbd9b64d7ba7b328012f67c924a36133",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra-controls.txt": "1035d579daafdee681b343c82e338b3dcf6533fd7abe49444b3851a3bf28665d"
+  },
+  "side_effects": "Only the four review/provenance/control files in this packet were written; no candidate/shared-state edits, commits, pushes, network calls, or external hosts",
+  "unresolved": "Compatibility on every permitted P remains undecided; constant column rank is not an exclusion"
+}

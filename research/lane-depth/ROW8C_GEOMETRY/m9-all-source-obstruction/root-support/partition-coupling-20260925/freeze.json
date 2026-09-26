@@ -1,0 +1,32 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/partition-coupling-20260925",
+  "base_commit": "fa05a2d86e2c48285ea1786edc3142394d5947f4",
+  "branch": "main",
+  "status": "NARROWED / source adapter open; no independent review requested yet",
+  "claim_scope": "Test whether reviewed source-proximity, full-contact, RH, capacity and source-infinity identities yield a new partition restriction, using the unreviewed same-prime curve/valuation control only as a hostile curve profile. No actual-source realization or partition exclusion.",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/partition-coupling-20260925/result.md",
+    "sha256": "9c7228965d07f8788b4dc6974a64e8514a269cb3a3eb17d5a7cce3480fa9b694",
+    "lines": 50
+  },
+  "candidate_patch": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/partition-coupling-20260925/candidate.patch",
+    "sha256": "8b843d503c5174a0a34a2fa35afb089a61c9814d4640476dfe64f0cece05c0db",
+    "scope": "result.md only"
+  },
+  "input_policy": "Exact byte hashes of the live worktree files read; the result and patch are uncommitted and tied to base_commit plus these input digests.",
+  "inputs": [
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/continuation.md", "sha256": "899fc321d7779126727c3c77a285642bcb4352ac3f94abe209b327d7d87a0cfe", "role": "reviewed simultaneous allocation ledger"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/continuation-20260925/review.md", "sha256": "998896bf77bd43fbbfd2287ed19a65945413e2ef1f6bcb688b8081743d971d56", "role": "independent review of allocation ledger"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/result.md", "sha256": "b9c1c66aa9597be1427f20a6be0a9df7d402cb808ccd042c80544e63a7bb5458", "role": "seven-root actual retained-incidence theorem"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/review-luna-independent/review.md", "sha256": "8490ace94b25ab557f125d5275d8aab7d2d2556c5ef003edc76532e531b03b9c", "role": "independent review of all-root theorem"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md", "sha256": "e3d9fc49ecea68669c06f6a3a19e000ebc0ef3c381cb3a050ffc94f7538489fe", "role": "reviewed source degree and complete capacity inputs"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md", "sha256": "3af536cde1598ba4b8653173d468bbba9df0046401925e1c089c04397ec6eccc", "role": "independent review of source-capacity identities"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md", "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f", "role": "reviewed source divisor and plane-degree identities"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md", "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702", "role": "source-boundary RH and signed ledger scope"},
+    {"path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md", "sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097", "role": "independent review; missing-prime scope not transferred"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/result.md", "sha256": "df171344bc2f54aa1f27a61ae38ebc3318434e929c47ad5733edf5d45c1a351e", "role": "unreviewed same-prime curve/valuation hostile profile only"},
+    {"path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/continuation-20260925/global-residue-maps/freeze.json", "sha256": "326dc34cac20106566e8426e9246c6330bdc885955f2c6b74012acb778ee564b", "role": "unreviewed control scope and provenance"}
+  ],
+  "not_used": "No transfer of the hostile curve profile to an actual Keller source; no reuse of the active nodal-monodromy packet; no deletion or reassignment of actual retained, missing, or exceptional terms; no parent promotion."
+}

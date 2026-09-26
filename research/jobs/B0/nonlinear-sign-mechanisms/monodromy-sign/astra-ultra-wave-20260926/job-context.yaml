@@ -1,0 +1,65 @@
+job:
+  task: Connect the full marked monodromy action to simultaneous sign contributions
+    and test whether group data adds a source-specific restriction.
+  id: B0/nonlinear-sign-mechanisms/monodromy-sign
+  lane: B0
+  package: nonlinear-sign-mechanisms
+  state: open
+  output: research/jobs/B0/nonlinear-sign-mechanisms/monodromy-sign
+consumer: B0_NEW_GLOBAL_INPUT
+consumer_leverage_prior: 1
+lane_scope: Prospective universal RNS route; new joint source input must precede global-sign
+  application.
+package:
+  id: nonlinear-sign-mechanisms
+  target: Seek a genuinely new nonlinear or integral global constraint on the sign
+    ledger.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: The alleged constraint follows from the exhausted linear or pointwise
+    equations alone.
+readiness:
+  id: B0/nonlinear-sign-mechanisms/monodromy-sign
+  lane: B0
+  package: nonlinear-sign-mechanisms
+  consumer: B0_NEW_GLOBAL_INPUT
+  runnable: true
+  blocked_by: []
+  state: open
+  output: research/jobs/B0/nonlinear-sign-mechanisms/monodromy-sign
+current_graph_context:
+- id: B0_NEW_GLOBAL_INPUT
+  status: OPEN
+  statement: A reviewed joint factor/boundary invariant absent from the localized
+    and arbitrary-jet adjunction-sign controls.
+  source_ref: working-tree
+- id: B0_GLOBAL_SIGN
+  status: OPEN
+  sharpness: L3
+  wall: approaching
+  statement: Prove the global cross-factor divisor sign at the complete literal RNS
+    source, not independently on each factor.
+  boundary: The archived 52-luna-review-adjunction-sign-strata says Delta=e/gcd(e,I)-1
+    at clean points and positive finite ramification survives the known identities.
+    This is a source-global exclusion target, not an easy L3 local sign lemma.
+  next_test: Identify a cross-factor invariant that distinguishes the full Keller
+    pair from arbitrary-order local controls.
+  controls: Local full-J, one-factor and arbitrary finite-jet arguments have explicit
+    controls. Reopen only with a genuinely new joint factor/global boundary relation.
+  start_requires:
+  - B0_NEW_GLOBAL_INPUT
+  evidence_refs:
+  - B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN
+  files:
+  - research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md
+  output: research/coord-20260924/queue/b0
+  source_ref: working-tree
+- id: RNS_SCOPE_ASSEMBLY
+  status: OPEN
+  statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal
+    descent, including all boundary cases.
+  source_ref: working-tree
+evidence_files:
+- research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md
+instruction: Work only this consumer-scoped capsule. Return proof, narrowing, no-go
+  or block; never promote parents.
+

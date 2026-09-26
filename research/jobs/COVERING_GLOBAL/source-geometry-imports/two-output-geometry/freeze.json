@@ -1,0 +1,28 @@
+{
+  "job_id": "COVERING_GLOBAL/source-geometry-imports/two-output-geometry",
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "worktree_patch_sha256": "e9855fb7372e7f952e9459bc2c4b972f483f79b6484f0f181af0ad4d7ef48864",
+  "artifact_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md",
+  "artifact_sha256": "de5c257cc890f40e1225c68e8169eec83db5d1ebd8b13893d384836f700f00cb",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/candidate.patch",
+  "candidate_patch_sha256": "e9855fb7372e7f952e9459bc2c4b972f483f79b6484f0f181af0ad4d7ef48864",
+  "candidate_patch_scope": "git diff --no-index --binary /dev/null result.md; contains only this job result",
+  "source_evidence": {
+    "source_result": {
+      "path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md",
+      "sha256": "cb28d677a67e43b0474cb0c002d7dc1d53b9e222f66fbb1c8b7432e25fbe6a89"
+    },
+    "independent_review": {
+      "path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md",
+      "sha256": "f4ba20f5f0f68e700287fe03190139662f70f0cb41ed51fdacc702d14478e78f",
+      "verdict": "PASS WITH SCOPE for the same-source directional ramification ledger; no parent closure"
+    },
+    "source_freeze": {
+      "path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/freeze.json",
+      "sha256": "ba35fca32dff7ceda246d6614e6f0d0a5489b8e4210cd1c0a9ee11bb2cb94661",
+      "base_commit": "2d0ce5d8f44ce857cd9f03560cc8c70da59b5ca5"
+    },
+    "review_scope_note": "The job copy implements the review's requested crosswalk wording repair. The independent review applies to the underlying calculation; this copy is a source-transfer summary and has no new mathematical claim."
+  },
+  "scope": "Actual R4 degree-eleven two-output carrier: (R_u,R_v)=(12,18), so 2g_v+k_v=9; open five-profile residual and no R4/R6/R7 or JC2 closure."
+}

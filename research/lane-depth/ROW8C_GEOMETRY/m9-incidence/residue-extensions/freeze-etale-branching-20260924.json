@@ -1,0 +1,57 @@
+{
+  "job": "ROW8C_GEOMETRY/m9-incidence/residue-extensions",
+  "base_commit": "7cbec3cf9e09ff3fbeab7935191d982dea2bfb44",
+  "status": "AUTHOR-PROOF; retained-prime branch support proved; RH-only consumer leaves explicit residual; old boundary-tree transfer narrowed to missing primes pending review",
+  "scope": "For actual retained B over Gamma_3 from the reviewed adapter, locate ramification of q_B over affine target; combine marked index-3 points with full RH without inferring a degree/global capacity bound.",
+  "inputs": {
+    "AGENTS.md": "572194ce7f80547f111a33dd7dda669e83258f49bfb274e5fbc1ac491e058531",
+    "docs/proof-graph.yaml": "b970f20b0a1b95534e8a0e32fc0f339d29c9cd350146c381209642c25106d709",
+    "docs/queue/row8c-geometry.yaml": "d59c16b8b6a979abbd46d456a7acaf6f88b61eb517fab654aef11ce4405e0d33",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/candidate.patch": "46311aa41cf0c52cdb7d12412b2556bb2631a49fe074f84c39da7022f748a347",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/candidate.patch": "39318271f9fe0a7dd0a425888a6522b2530f6fd951be191f4b3c30b5eb06c0f3",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd",
+    "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+    "research/coord-20260924/queue/contact/m9-source-incidence/result.md": "a62f3278edfb682f7c6159f02293ab9f88ede70d7f88ee62b01cac5f4983d074",
+    "research/coord-20260924/queue/contact/m9-source-incidence/freeze.json": "d25596c5a633b924e8ccc3b7422f9da6e4f4c63b404a248086b41d1a95beabdf",
+    "research/coord-20260924/queue/contact/m9-source-incidence/review-luna-low/review.md": "3beb9ee889646accba85b3a284bb13501e79817de7db1a854b8fc6dc6a03f807",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/result-center-invariant-20260924.md": "b09cc4eca57904124a2143eb230e8fb8c308d807caf3a89f3ac16c2c4bf4baf4",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/freeze-center-invariant-20260924.json": "6eae5eb959b5fdc760bf79291ce4cd5335d20a45364643d98731c621514a3384",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/blowdown-invariance/review-luna/review.md": "4d62d73ada8ff409fafcaa58db9dc85243d777c939365f80a753f8f4fb3380ee",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/freeze.json": "c80f77aeec013a0bbb2247a97091650d77bd25df757bc8ba8d180862bc468d28",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json": "e52892cb9b7d168798250638fc890a9ebc3d57bc194146fae1a86e9145f1224f",
+    "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+    "research/coord-20260924/queue/contact/m9-split-prime/result.md": "bc5da39bd4487b5191205afa058eb0c1b02129e5298ee37b7025a8afebe8ee30",
+    "research/coord-20260924/queue/contact/m9-split-prime/freeze.json": "a440bd0f1fdb1754ae3ff360b291335292f1b158005eb0e63c287912a27342ea",
+    "research/coord-20260924/queue/contact/m9-split-prime/review-luna-max/review.md": "955681f170673406261fc392efcb82c27a0038c329706b160585f110e785334f"
+  },
+  "input_policy": "Each input hash is for its Git blob at base_commit; later shared worktree changes are excluded.",
+  "historical_inputs": [
+    {
+      "path": "research/frontier-global-20260920/C/201-actual-keller-source-interface.md",
+      "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+      "use": "Exact source completion premise quoted by the old m9-source-incidence freeze."
+    }
+  ],
+  "result_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md",
+  "result_sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1",
+  "candidate_patch_path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/candidate-etale-branching.patch",
+  "candidate_patch_sha256": "abcfa74a4226a6615697928e156410cd42101ef9cc90d93a66d2572c24ca51c3",
+  "review_request": [
+    "Audit the etale-on-X argument on normalized branches, including singular target and source curve points.",
+    "Verify that Sigma_B is finite and that q_B is finite etale after deleting q_B(Sigma_B).",
+    "Check the complete RH partition, the B0=B1 and B0!=B1 cases, and all points over target infinity.",
+    "Reconstruct the old source-prime correspondence: the missing-prime hypothesis in source-boundary RH versus the retained adapter; assess the proposed scope narrowing without promoting any parent."
+  ]
+}

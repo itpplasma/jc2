@@ -1,0 +1,27 @@
+Independent oracle receipt — uniform hyperelliptic sections
+Date: 2026-09-22
+
+Input:
+  base commit: f933fb8b79578788c4780ea97239bb391400c2ff
+  frozen proof SHA256: 4c88514a96c92f8c37b5493c41a98c6bf9f18ec733dd6bdb9d6ba4de8b6d32cf
+  frozen proof addition patch SHA256: b11d8d8c4a5069b1b1b6070e65d165aabf7b1697f409cf7f59848cce2fd03059
+  ambient-control SHA256: 50bb2d4538a2eeb997731f827fcdada5eeb25b9b2eb1010d8a92222df021862f
+  ambient-control addition patch SHA256: 0c2a6acd84c276a66dc72f90c7c376c86d9fb335f4ded19eede453638df80faa
+
+Oracle:
+  file: review-luna/independent_oracle.py
+  SHA256: 65ee10c4095d0b2308f4272e912534bde8c3c51bd05fd87117f6a1ed284d23f1
+  interpreter: /Users/ert/code/infra/.venv/bin/python
+  SymPy: installed in that environment
+
+Commands:
+  PYTHONDONTWRITEBYTECODE=1 /Users/ert/code/infra/.venv/bin/python -m py_compile review-luna/independent_oracle.py
+  PYTHONDONTWRITEBYTECODE=1 /Users/ert/code/infra/.venv/bin/python review-luna/independent_oracle.py
+
+Independent checks:
+  * exact genus-one sharp and genus-two positive sections;
+  * symbolic g=2 coefficient determinant, plus h(0)=0/repeated-root
+    mutations and an allowed repeated root of f;
+  * the two-block Abel-integral expansion and infinity-order arithmetic;
+  * strict conductor threshold N>=3g and the four-node equality control;
+  * exact ambient-adapter ring identity, companion equation, and restriction.

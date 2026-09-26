@@ -1,0 +1,22 @@
+# Independent audit — G08 divisor dictionary
+
+**Verdict: PASS WITH SCOPE.** The frozen candidate and patch are the reviewed objects: all source-manifest entries match, candidate SHA256 is `06aa33c03e73527f52a50f65ae453f7f2daa4c3ecb65ffbfa8855c1a61ac0256`, patch SHA256 is `ba2ed8e3a8854c1bb02f91890f71bebbaafdbd99ffb8be22665f5a5638650038`, and HEAD is the stated base `de4c2a107186eeec260021c83740fa3a409a2290`. I independently derived the local orders and generic-fibre counts below.
+
+## Audit
+
+For a blowup at a smooth point of one boundary component, a local equation is (s=0) and the chart (s=r, w=r v) gives (ds\wedge dw=r\,dr\wedge dv). Thus the exceptional order of a 2-form is the old order along that component plus one. At a crossing (s w=0), the same chart gives (ds\wedge dw=r\,dr\wedge dv); a monomial (s^a w^b) contributes (a+b+1). For (t), exceptional valuation is the sum of its signed orders on the branches; (m=-v(t)) therefore stays fixed at a one-component center and adds at a crossing. This verifies the listed ((m,k,u)) recurrences, including (u=k+m+1), the strict-transform invariance, and the off-divisor value ((0,1,2)). In the identity control, (S) has ((0,-2,-1)), (F_0) has ((-1,0,0)), and (F_\infty) has ((1,-2,0)); their three listed blowup cases give ((0,-1,0)), ((1,-1,1)), and respectively ((1,-3,-1)), ((-1,-1,-1)). The stated target roles follow by restricting (P=t,Q=z) to the exceptional curves. A blowup over a resolved morphism's boundary point maps its exceptional to that point; at an unresolved target indeterminacy, the candidate correctly declines to infer target degree from ((m,k)).
+
+At a generic point of (H_P), write (Q=s^{-q}h) and (P=p_0(w)+O(s)), with (p'_0\ne0). The term (p'_0dw\wedge(-q h(0,w)s^{-q-1}ds)) is uniquely of order (-q-1); the other wedge term has order at least (-q). Therefore (k=-q-1), and (u=m-q). Swapping coordinates gives the (H_Q) identity. On a generic completed (P=\lambda) fibre, (Q) has degree ([\mathbb C(x,y):\mathbb C(P,Q)]=\mu); its poles are exactly intersections with divisors where (P) varies and (Q) has a pole. A divisor contributes (q d_P), hence \(\sum_{H_P}q d_P=\mu\), and symmetrically for (H_Q). It follows algebraically that \(\sum_{H_P}m d_P=\mu+\sum_{H_P}u d_P\).
+
+For the source pole formula, the generic (P=\lambda) fibre has (\deg_zP) points over a generic finite (t), hence this is the degree of (t) on its complete normalization. A missing divisor (Z_i) contributes (f_i n_P(D_i)) points and pole order (m_i) at each. Any other pole of (t) on that generic fibre is a target-polar intersection in (H_P), contributing (m_C d_P(C)); components on which (P) is constant or identically infinite are avoided by generic finite (\lambda). Thus (1) holds with both classes present. Splitting the signed polar identity into (m>0) and (m\le0) gives (7): the latter terms contribute the explicit deficit (-q d_P), or (-p d_Q). The signs needed to discard that deficit are not asserted as consequences of G01.
+
+The identity automorphism with (t=x,z=y,P=t,Q=z) has (H_P=S=(z=\infty)\), where (m=0,k=-2,u=-1,q=d_P=1). Its target-polar total is still \(\mu=1\), while its positive-(m) source polar sum is zero. This disproves a universal floor (R_P\ge\mu) for arbitrary source directions and so blocks an unqualified transfer of the special (t=xy) floor. It does not refute a theorem restricted to that special projection or to a class with additional sign/admission hypotheses. The candidate states this limitation and makes no JC2 consequence.
+
+## Scope and non-claims
+
+- The source chart, clean completion, full normalizer, generic-line result, Euler budget (8), and reviewed G01/F01/normalization inputs are hypotheses/imported results, not reproved here.
+- The target maps are resolved on a common smooth model; all boundary and finite-base exceptional components remain in the sums. Actual missing primes are distinct from completion and target-polar components. The (e_i) Euler contribution and (f_i n_T(D_i)) curve-count contribution are not multiplied together.
+- The polar identities require the stated genericity, degrees on normalizations, and common resolved model. They give exact bookkeeping, not signs for (m_C,u_C), a polar floor for arbitrary projections, a bound on source degrees, or a contradiction.
+- No JC2 proof or counterexample follows. The special (t=xy) floor remains limited to its reviewed hypotheses; this packet neither extends nor challenges that scoped theorem.
+
+No invalid bridge found within this scope.
