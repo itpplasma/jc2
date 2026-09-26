@@ -1,0 +1,30 @@
+{
+  "status": "WORKER RESULT; independent review pending",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "inputs": {
+    "paired_bound": {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "4c732d793be708cc8dea21a520d6f79ac05dcb7df852113aa494d7988a656802"
+    },
+    "exact_jacobian": {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/codex-luna-exact-jacobian-20260926/result.md",
+      "sha256": "8fffe475da05e86cd4f8df4ee59d6aeb73ffcee4b46398b048255dbcad132389"
+    },
+    "full_factor_divisor": {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/codex-luna-full-factor-divisor-20260926/result.md",
+      "sha256": "885a5d98e0e06ae4945849c0c0101f5fa217a5f941f9d66c694b6e68b91cfbfc"
+    },
+    "independent_exact_j_review": {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/intersection-luna-check-20260926/result.md",
+      "sha256": "717101d92c1826c4cf632169de960d4c09162194864725d09cffa29c58481e69"
+    }
+  },
+  "outputs": {
+    "result.md": "23a5ffea3e06e66dea1d0c78d28d426c4c54dd0f0edc57e6c958a939dd5c088e"
+  },
+  "owned_addition_patch": {
+    "sha256": "30b26d344ee31ec98bfdc1b9cfa98bf573bd30f639309d9c1dc21fd3ae17df53",
+    "recipe": "From repository root: git diff --no-index --no-ext-diff --no-color -- /dev/null research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/codex-luna-complementary-paired-bounds-20260926/result.md | sha256sum; freeze.json is excluded."
+  },
+  "scope": "Separate factor and full-cofactor bounds for both m=9 paired remainders, combined with the exact-J identity. No shared state, scripts, tests, commits, pushes, or other capsules changed."
+}

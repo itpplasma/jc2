@@ -1,0 +1,20 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "observed_head": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "status": "SCOPED-PRECISE-BLOCK",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling",
+  "result_file": "result.md",
+  "result_sha256": "dac043dea6c2306e406389603a9f116618723420261964cdc8dbb715f72d3fb9",
+  "oracle_file": "verify_coupling.py",
+  "oracle_sha256": "451cb5862b56cead94f2aab687c4ae55b2a472bf876b3b48acfea3130cefdfd4",
+  "patch_file": "candidate.patch",
+  "worktree_patch_sha256": "ac07281859f600de2933cf3740ad6ebadcdfad9d62878e362774ad31b64d62ec",
+  "patch_recipe": "Concatenate git diff --no-index -- /dev/null PATH for result.md then verify_coupling.py; freeze excluded.",
+  "verification": {
+    "command": "python3 research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-same-field-multiplication-20260926/verify_coupling.py",
+    "status": "PASS: exact shared-field congruences (M), n=19",
+    "arbitrary_degree": "Closed formulas in result.md establish (M) for every n>=2 in the triangular automorphism family.",
+    "nodal_pullback_control": "Prior exact oracle was rerun; confirms degree-19 J, full nodal pullback, mixed determinant, and cofactor-gradient rows. Its own prior freeze records oracle digest 543f03dcceec490facf513174f0e814e21834b509662d29f034542a1cf8d5152."
+  }
+}

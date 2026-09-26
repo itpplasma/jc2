@@ -1,0 +1,17 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "scope": "Same unchanged m=9 source; derive exact-J factor/cofactor restriction at every source-infinity place, conditional line cofactor degree; no promotion or edits outside this capsule",
+  "result": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/l6w1-pencil-20260926/result.md",
+  "result_sha256": "299f3b0224b6395c1846550cfceccd967c1794ab062748798bfed02274fb3006",
+  "candidate_patch": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/l6w1-pencil-20260926/candidate.patch",
+  "candidate_patch_sha256": "d3d9eede75615808aceb4faa50a791704d58d54857a2f36b1f7e47f6213ddd80",
+  "patch_digest_definition": "SHA-256 of unified add-file patch for result.md",
+  "input_sha256": {
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/luna-exact-j-infinity-20260926/result.md": "6d111dcc0af7edc43aaf3d6a2f081292457e3910ad76101692fd5dbba70a694e",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md": "0628d293a67c9cff3f7c828118a8db9c851045952e6de3fcf818e984d676dce7"
+  },
+  "status": "narrowing; exact-J nonlinear-factor identity and conditional quadratic line-cofactor restriction; no line forcing or nonlinear degree bound",
+  "disposition": "Every actual factor and every normalization place is retained. Pointwise pole orders differ by -e over target infinity; common shift remains uncontrolled by available inputs.",
+  "no_tests": true
+}

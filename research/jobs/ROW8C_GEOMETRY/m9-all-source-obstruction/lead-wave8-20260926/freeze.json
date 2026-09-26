@@ -1,0 +1,27 @@
+{
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "integration_base_commit": "292d756cf6216204c0f41071038c7ddefaa80c40",
+  "dispatch_base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "scope": "Seven assigned ROW8C_GEOMETRY wave-8 job subtrees only; no graph/queue/status promotion",
+  "candidate_patch": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/lead-wave8-20260926/candidate.patch",
+  "candidate_patch_sha256": "94cad6ac30a45bc2f6e87f34521b64b510562c3e66d6d9d88dd1e0420de5977c",
+  "candidate_patch_recipe": "SHA-256 of binary git diff from integration_base_commit over staged research/jobs/ROW8C_GEOMETRY changes; freeze.json and candidate.patch excluded, all job outputs and lead result included",
+  "lead_result": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/lead-wave8-20260926/result.md",
+  "lead_result_sha256": "8511476dbe48436b9821415c963e1119e93e63324d2968b89e738aa7295a78d",
+  "workers": [
+    {"id":"/root/wave8_lead6_row8c/l6w1_pencil","job":"m9-all-source-obstruction/pencil-sections","result_sha256":"299f3b0224b6395c1846550cfceccd967c1794ab062748798bfed02274fb3006","review":"no fresh independent review"},
+    {"id":"/root/wave8_lead6_row8c/l6w2_nonlinear","job":"m9-all-source-obstruction/nonlinear-rh","result":"existing luna-endpoint-intersection-20260926/result.md","result_sha256":"77d787486a664c1d13dab487147572459d78118ecd9038d68455c2e755dba3b1","review":"existing neighboring reviews; this wave recheck is not a fresh independent review"},
+    {"id":"/root/wave7_lead2_integrality/worker_reverse_endpoint","job":"m9-joint-source-graph/cofactor-coupling","result_sha256":"dac043dea6c2306e406389603a9f116618723420261964cdc8dbb715f72d3fb9","review":"fresh independent review required before promotion; no review performed"},
+    {"id":"/root/wave8_lead6_row8c/l6w4_intersection","job":"geometry-scope/intersection-consumer","result_sha256":"23a5ffea3e06e66dea1d0c78d28d426c4c54dd0f0edc57e6c958a939dd5c088e","review":"independent review pending"},
+    {"id":"/root/wave8_lead6_row8c/l6w5_literature","job":"joint-graph-literature/double-point-conductor-theorems","result_sha256":"a0982fbaa8ab3b598554b80716ddc86a1e71d903077be5eb9d26fcdca95ff48e","review":"primary theorem read at cited version/pages/hypotheses; no independent review"},
+    {"id":"/root/wave8_lead6_row8c/l6w6_gradient","job":"m9-factor-cofactor-exact-j/gradient-ideal-boundary","result_sha256":"eef542e7f4ed45f90015ff0c6d86d8523941eeaf7f50b7beb969bd072a561005","review":"no fresh independent review"},
+    {"id":"/root/wave8_lead6_row8c/l6w7_f3","job":"m9-factor-cofactor-exact-j/f3-factor-certificate","result_sha256":"8dcb16adb26cfd4f5873f7accd6436f0646fc7061a2c03008828d2d833534fcb","review":"no independent review"}
+  ],
+  "literature_pdf_external_to_owned_job_subtrees": {
+    "path": "literature/kleiman-lipman-ulrich-1996-multiple-point-schemes-alg-geom-9412010v2.pdf",
+    "sha256": "f1cea8a235102f83bd7de78eb1a3771aef910c9c5501dee012a22ddd59f70475",
+    "staged": false,
+    "reason": "lead push ownership is limited to assigned research/jobs/ROW8C_GEOMETRY subtrees"
+  },
+  "promotion": "none"
+}
