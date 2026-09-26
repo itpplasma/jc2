@@ -1,175 +1,95 @@
-# Covering assembly: exact proof paths and final missed-path audit
+# Complete covering proof path, source clauses and fallbacks
 
-26 September 2026. Consumer owned: COVERING_CASE_ASSEMBLY. Bounded Astra
-strategy audit; no children, execution wave, graph/queue edits or promotion.
-Read current `proof_context.py status`, lead-synthesis, dispatched capsule
-records, `docs/proof-graph.yaml`, `docs/queue/covering-global.yaml`, and the
-source/control packets cited below. **This route is not near complete.**
+26 September 2026. Architecture continuation from 4d967f008699ed1548b17e5db8da5bc41682c136. Prior advisory text remains at that immutable ref. No graph promotion. New helper mathematics in ../cross-lane-bridges/lemmas.md requires independent review. No unrestricted proof is asserted here.
 
-## 1. The actual terminal chain
+## A. One complete carrier and one explicit coverage theorem
 
-Use ONE unchanged Keller map F=(P,Q), J(P,Q)=kappa!=0, and
-R=C[P,Q] subset S=C[x,y], K=Frac(R), L=Frac(S), mu=[L:K]. Let A be the
-integral closure of R in L, X=Spec S, Y=Spec A, pi:Y->Spec R,
-M=Y minus X, and D=(pi(M))_red. G0 supplies its stated complete source
-object; it does not supply every later smoothness, prime-count, residue,
-cap, support, depth, or framing hypothesis.
+Fix arbitrary P,Q in S=C[x,y], J(P,Q)=kappa!=0, R=C[P,Q], L=Frac S, K=Frac R and mu=[L:K]. A is the integral closure of R in L; X=Spec S is the actual open in Y=Spec A, and pi:Y->Spec R is finite. Keep the complete missing set M and D=(pi(M))_red. Use the already-reviewed source normalization and per-prime/common-frame adapters. A Kummer cover is not Y; a source chart exponent is neither a residue degree nor a monodromy cycle length.
 
-The graph's actual logical path is:
+The indispensable coverage claim is a SOURCE-level implication
 
-    COVERING_SOURCE_COVERAGE
-      AND COVERING_CASE_ASSEMBLY
-      -> absence of every actual nonproper Keller source
-      -> proper F -> finite etale F -> mu=1 -> INVERSE_THEOREM.
+    every hypothetical noninverse source F
+      -> at least one fully admitted reviewed exclusion H_j(F),
+         OR a remaining predicate R4(F), R6(F), or R7(F).
 
-    COVERING_CASE_ASSEMBLY requires ALL:
-      reconciled G0/R1/R2/R3/R5 prefix and all other scoped closures;
-      COVERING_R4_RESIDUAL;
-      COVERING_R6_RESIDUAL;
-      COVERING_R7_RESIDUAL.
+Each predicate is evaluated on THIS whole carrier. It includes every actual prime, every residue map, finite singular branch, retained sheet, infinity end, depth and connector frame required by its consumer. The predicates may overlap. Neither a list of labels nor compatible local assignments proves their exhaustive admission. Conversely no numerical example of a hypothetical counterexample is required: derive the implications for arbitrary symbolic source data.
 
-R4/R6/R7 overlap; they are not independent success events or a disjoint
-partition. Row8c is a gate, not an additional R8 class. Source coverage
-must prove an exhaustive predicate disjunction on the complete SAME carrier.
-Compatible contract assignments and cluster seeds are not source realizations.
+The current graph represents the closing work as
 
-The conditional terminal suffix is short: proper+quasi-finite is finite;
-F is etale, and a connected finite etale cover of complex A2 has degree one.
-Finite birationality over the normal target gives S=R. Then x=g1(P,Q),
-y=g2(P,Q) with polynomial g1,g2; algebraic independence of P,Q gives the
-other two identities P(g1,g2)=r and Q(g1,g2)=s. No rational-inverse shortcut
-is needed. This suffix does not repair admission or any residual exclusion.
+    COVERING_SOURCE_COVERAGE AND
+    [reconciled historical prefix AND R4 AND R6 AND R7]
+       -> no actual nonproper Keller source -> properness -> inverse.
 
-## 2. What is reviewed, and what remains an author candidate
+The prefix means applicability/composition of the existing G0/R1/R2/R3/R5 closures and later scoped results, not re-proving them. An R4 subfamily may be discharged by proving that it satisfies ALL entrance clauses of an already excluded R6/R7 family. Do not count overlapping predicates as independent probabilities or duplicate obligations.
 
-**Reviewed facts at scope.** W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP
-places actual per-prime opens X union M_i in one Y and makes distinct actual
-missing primes disjoint. W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION supplies
-one common source frame and its auxiliary cover, conditional on per-prime
-admission. The cover is NOT Y; q_chart is neither residue degree nor normal
-ramification. Its existence does not prove source finiteness or integrality.
+Owners: covering-admission-audit/{predicate-derivation-table,disjunction-landing,carrier-clause-matrix,omitted-strata-audit,singular-normalizer-test}; exhaustive-cover/r3-r5-prefix. Return the first missing source implication, not an abstract passport declared to be a source.
 
-Reviewed covering facts retain the C3 imported-input conditions, the R4
-higher-residue ledger, the exact separated-two-active deep R6 exclusion, and
-the R7 one-cycle marking/cap no-go scopes. The degree-eleven carrier's S_11
-monodromy is conditional on its complete source contract. None is a witness
-or exhaustive exclusion of the residual classes.
+## B. R4: transfer the full higher-residue carrier or exclude it directly
 
-**Author candidates requiring their own review.** The central-gate wave's
-complete-retention Euler consumer, retained-marking centralizer theorem, and
-framed complete-valuation consumer remain separate from their proposed source
-producers. Their exact controls remain useful even before promotion.
+Keep e=3,f=2 distinct from the map degree and chart exponents. The C3 residue deductions are conditional on their named QS/QSE/ZC, boundary-budget and PF/IB hypotheses; a review of the deduction is not a review of every input. The degree-eleven S_11 carrier is a conditional model, not a realized or universally admitted Keller source.
 
-## 3. Strongest candidate class-bypass: finite retention
+Concrete chain:
 
-For a DECLARED residual class first prove a prime ell divides mu and every
-generic retained count d_i. Keep all index-one missing primes distinct from
-retained primes. Choose a finite set Z containing every point at which the
-chosen support stratification or retained-fiber count changes. Put
-D_i^o=D_i minus Z, and n_z=|F^(-1)(z)| for the entire retained fiber in X.
-The complete constructible Euler formula is
+    source -> complete prime/residue/retained/infinity carrier
+       -> exact same-carrier transfer to a reviewed R6 or R7 exclusion
+          OR a direct source-polynomial/cofactor/topology contradiction
+       -> this R4 predicate excluded.
 
-    1=mu*chi(A2 minus D)+sum_i d_i*chi(D_i^o)+sum_(z in Z) n_z.
+For the transfer, supply actual maps and a clause-by-clause entrance proof, including inactive components, index-one omissions, shared ends, and residue degree. If one clause fails, keep its complementary source predicate and try the other transfer or a direct exclusion. Matching generic cycle types or the local map psi=t^2 alone is insufficient.
 
-Consequently sum_z n_z=1 mod ell. This arithmetic suffix forces a finite
-retention defect; it does not prohibit that defect.
+For a direct topology test, construct the full van-Kampen/groupoid action with all finite critical values and infinity. Any forbidden permutation relation must be forced by the same source, not selected because it kills S_11. The orbit-index lemma L4 is a consumer only after source generation and an independent cost bound are supplied. Trivial centralizer is compatible with S_11 and is not a contradiction.
 
-**New theorem gap / strongest candidate lemma:** on the admitted class,
-use disjoint actual missing primes AND the original whole-plane equations
-and nonzero J to prove ell divides every complete n_z (or their complete
-sum). That contradicts the displayed identity and excludes the class directly.
-It would bypass global central-action construction, the historical gate,
-and its downstream consumer FOR THAT CLASS. It does not prove common-prime
-admission, cover all R4/R6/R7 sources, or complete the prefix/coverage gates.
+Existing owners: r4-residue/{e3-f2-source,missing-prime-split,r4-r6-adapter,r4-r7-adapter,r4-terminal}; r4-carrier-inertia/{u-fibre-hurwitz-tuple,v-profile-hurwitz-exclusion,van-kampen-incidence-audit,r6-r7-action-degree-match}. A failed finite carrier test excludes only that carrier, unless the source entrance is exhaustive.
 
-**First falsifier:** an exact finite normal cover with an etale open of Euler
-characteristic one, pairwise-disjoint missing primes, divisible generic counts,
-and a nondivisible complete finite retained count. A permutation ledger does
-not test this geometric premise. The square-map control on
-(C minus {0,1})^2 has mu=4, counts (0,0,2,2), and n_(1,1)=1, but its
-missing divisors intersect. It defeats generic divisibility alone; it neither
-refutes nor proves the disjointness repair. Disjoint M_i in Y does NOT imply
-disjoint image curves pi(M_i), separated infinity ends, or disjoint branch
-retained sets. A local argument must handle their complete images and fibers.
+## C. R6 and R7: preserve the alternative routes and the remaining siblings
 
-Existing owners: `COVERING_GLOBAL/disjoint-boundary-retention/disjoint-defect-countercontrol`
-and `.../same-normalizer-adapter`. No new capsule is needed.
+R6 has a depth route and direct-exclusion alternatives. Its depth route requires BOTH the historical central gate AND the exact deep SP1/SP3 producer plus its per-piece consumer. The reviewed I=1, irreducible A1-normalized support result does not cover I>=2 or reducible support. The g=2 inequality and the B_g!=0 case remain their own consumer obligations. After a scoped depth exclusion, all other uncovered R6 source contracts still need coverage.
 
-## 4. Deck regularity and simultaneous invariant-output cancellation
+Next precise R6 tests: derive the actual full-support predicate for one-active, common-end and three-or-more-active configurations; prove the missing per-piece inequality at g=2 with its nonzero conditions; OR find a direct full-source contradiction for one of those classes. The separated-two-active result covers only its exact disjoint-at-infinity predicate. No theorem puts every deep source there.
 
-Exact entrance: an actual global central action already exists on the SAME
-complete cover. It extends to a finite-order K-automorphism sigma of L and
-of the finite normalizer Y, not automatically of the original S.
-The producer must use BOTH identities P(sigma(x),sigma(y))=P and
-Q(sigma(x),sigma(y))=Q, with J(P,Q)=kappa, to rule out every affine pole
-of sigma(x),sigma(y). Nonnegative orders at all affine primes imply membership
-in S; finite order supplies the inverse. Together with G0's no isolated
-omissions, this preserves X and every actual retained marking.
+R7's sole-active route requires BOTH the historical gate AND its GI-visible original source-face or full based-complement generation input, followed by the actual contradiction consumer. One ramified inertia cycle gives one ramified missing prime but leaves fixed/index-one omissions and inactive components. The one-nonzero-root equality slice is not excluded by the root count alone. Normal generation is not ordinary based generation. Multiple-active and other uncovered supports remain separate.
 
-The author centralizer consumer then forces sigma=identity: the admitted
-finite group acts freely on the original plane, while chi(A2)=1. This gives
-the historical central condition on that admitted action. It does NOT by
-itself exclude the source: R7 still needs its stated source-face/based-generation
-and subsequent consumer; R6 additionally needs piece-to-global extension.
+Next precise R7 tests: derive the source-face condition on the unchanged chart, or construct the complete based relation with every inactive component and actual transport. If neither holds, use a direct sole-active exclusion and keep the other R7 cases. A CAP sum with no upper bound cannot exclude the equality slice.
 
-Controls: the retention-swap (x,y)->(x,-y) on the punctured source for
-F0=(x,y^2) has centrality and Euler one but exchanges an actual retained and
-missing prime. The rational involution (x,y)->(1/x,-x^2 y) preserves standard
-volume but has affine poles. Neither is an original-plane Keller counterexample;
-both defeat omitted premises. A trivial centralizer also gives no contradiction:
-the conditional S_11 degree-eleven carrier already has trivial centralizer.
-Thus universal deck regularity is not a universal covering exclusion.
+Owners: r6-deep/{deep-admission,sp1,sp3,higher-i,per-piece-descent,rigid-protection,r6-independent}; r7-support/{based-generation,multiple-active,sole-active-marks,sole-active-bypass}. A direct source-class exclusion bypasses the historical gate for THAT class; do not add the gate back as a redundant AND requirement.
 
-Existing producer: `COVERING_GLOBAL/global-source-action/source-polynomial-marking`;
-review consumer: `COVERING_GLOBAL/central-gate/one-orbit`; literature adapter,
-if necessary: `COVERING_GLOBAL/global-action-literature/birational-action-regularity`.
+## D. Historical central gate: three correctly scoped approaches
 
-## 5. Framed finite-place law
+D1: full literal Row8c PLUS a transfer to every historical configuration consumed by the depth/sole-active arguments. geometry-path.md now supplies the complete geometric and topological path, including complementary literal cases. Distinct-image m7/m9 alone is not the full literal theorem, and the literal theorem alone is not the historical gate.
 
-Exact entrance: one actual admitted residue-one prime with complete
-normalization P1, one possible exceptional infinity place, and the prescribed
-historical target-normal frame. Extract
-from the same P,Q the degree-e coefficient a_G and target transition tau;
-use a_eta=a_G/tau, including the deep characteristic twist k->k-J.
-A source-frame change contributes an e-th power; target framing is extra data.
+D2: actual deck action and original-plane regularity. First source-admit a global nontrivial central action; a piece-central R6 action needs its own extension. A finite-order K-automorphism sigma of L extends to Y, but not automatically to X. The missing regularity producer must show
 
-**New theorem gap:** derive the complete finite valuation law modulo e from
-the unchanged polynomial Keller equations, keeping every end and branch.
-The author complete-valuation consumer then forces the correctly framed
-infinity order divisible by e, hence central orbit length one. Higher residue
-or several distinguished ends require their own admission and full valuation
-record; principalness or a root of a_G alone is insufficient.
+    v_h(sigma(x))>=0 and v_h(sigma(y))>=0
 
-The localized (e,r,s)=(3,2,3) control has a_eta=t^-4 and a compensating deleted
-finite place. The (2,3,5) control has a_G=5t^8 but a_eta=t^-7 because the
-transition is 5t^15. They invalidate volume-only and unframed-root arguments.
-Existing producer: `COVERING_GLOBAL/global-source-action/framed-finite-defect-law`;
-consumer/control review: `COVERING_GLOBAL/central-gate/central-divisibility`.
+for every irreducible affine source polynomial h. Because S is a normal UFD, these conditions put both functions in S. Finite order gives the polynomial inverse. If it fixes a source point, etaleness of F and F sigma=F make sigma the identity locally, hence globally. A nontrivial finite deck subgroup would therefore act freely on A2; its finite quotient gives 1=|G| chi(A2/G), impossible for |G|>1. This is the conditional group-action suffix, not a proof that every mu>1 source admits such a subgroup. The conditional S_11 carrier has trivial centralizer, so universal action admission would be false at that abstract scope.
 
-## 6. Residual and admission obligations that survive all three paths
+Fallback when affine poles survive: record their COMPLETE invariant-output cancellation equations for the same P,Q and the exact offending prime, not just the Jacobian of sigma. The symplectic rational involution (x,y)->(1/x,-x^2 y) demonstrates that volume preservation alone does not remove poles. The retained/missing-swap control demonstrates why regularity of the original open matters. Owners: global-source-action/source-polynomial-marking, global-action-literature/birational-action-regularity, central-gate/one-orbit.
 
-| Obligation | Existing capsule(s); exact unresolved scope |
-|---|---|
-| Complete carrier and common normalizer | `COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter`; identify maps, fields, actual primes and retainedness, not matching labels. |
-| Exhaustive source disjunction | `COVERING_GLOBAL/covering-admission-audit/disjunction-landing`, `predicate-derivation-table`; each clause must follow from that source or remain a hypothesis. |
-| Finite exceptional strata | `COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit`, `singular-normalizer-test`; justify whether Z=Sing(D) suffices. Otherwise include smooth residue/retention-jump values as well. |
-| Prefix | `COVERING_GLOBAL/exhaustive-cover/r3-r5-prefix`; R3 still needs the composition review and cited Seifert-classification receipt. Preserve other reviewed prefix scopes. |
-| R4 | `COVERING_GLOBAL/r4-residue/e3-f2-source`, `r4-terminal`, `r4-r6-adapter`, `r4-r7-adapter`; f=2, shared ends and multiple inertia cycles miss the named narrower entrances. C3's imported assumptions remain explicit. |
-| R6 | `COVERING_GLOBAL/r6-deep/deep-admission`, `sp1`, `higher-i`, `per-piece-descent`, `rigid-protection`; irreducible A1 normalization and I=1 do not cover reducible/I>=2 sources. g=2 and B_g!=0 remain consumer gaps. The reviewed separated-two-active bypass covers only its predicate. |
-| R7 | `COVERING_GLOBAL/r7-support/based-generation`, `multiple-active`, `sole-active-marks`; retain inactive support and index-one omissions. One ramified cycle leaves the equality slice; GI-visible source-face or full based relations are not produced. |
-| Historical Row8c transfer | `COVERING_GLOBAL/central-gate/literal-admission`, `distinct-admission`; full literal exclusion plus transfer is needed on that route. m7/m9 geometry alone is insufficient. |
-| Terminal assembly | `COVERING_GLOBAL/covering-terminal/logical-minimization`, `case-consumer`, `properness-bridge`, `cover-degree`, `inverse-polynomial`, `identity-transport`, `terminal-adversary`. |
+D3: framed finite-place law. On an admitted residue-one prime with complete normalization P1 and the specified historical frame, compute a_eta=a_G/tau using BOTH source outputs and the target-normal transition. Derive the complete finite valuation sum modulo e, including all deleted/retained places and the deep characteristic twist. A correctly framed complete valuation law can force the infinity order divisible by e. It remains a new source theorem; a global root of a_G or a principal-divisor total is insufficient. Higher residue and several distinguished ends require additional entrance, not an analogy. Owners: global-source-action/framed-finite-defect-law and central-gate/central-divisibility. Keep the (3,2,3) and (2,3,5) framed controls.
 
-Final missed-path verdict: no established arrow bypasses ALL residual and
-source-coverage gates. The finite-retention lemma is the best scoped alternative,
-not a disguised complete proof. Common-prime admission is indispensable;
-fixed inertia sheets are not automatically retained, and normal generation
-is not ordinary based generation. No extra capsule is proposed: all next
-obligations already have owners. Review the conditional consumers, then test
-one fully admitted carrier and return its first failed source clause.
+## E. Finite-retention bypass: minimal target and the exact failed weaker claim
 
-Evidence anchors: `docs/proof-graph.yaml` COVERING_* nodes/routes;
-`research/coord-20260926/replenishment/whole-proof-gap-challenge.md`;
-`research/jobs/COVERING_GLOBAL/central-gate/{gate-bypass,one-orbit,central-divisibility}/astra-ultra-wave-20260926/result.md`;
-`research/jobs/COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/result.md`;
-`research/jobs/COVERING_GLOBAL/source-geometry-imports/{two-output-geometry,continuation-20260925}/result.md`.
+On a DECLARED residual class, first prove that some prime ell divides mu and EVERY generic retained count d_i. Choose Z to contain every jump of the complete retained-fibre stratification, including jumps at smooth points of D if present. With D_i^o=D_i minus Z and n_z=|F^(-1)(z)| counting the WHOLE retained fibre,
+
+    1=mu chi(A2\D)+sum_i d_i chi(D_i^o)+sum_(z in Z) n_z.
+
+Thus sum n_z=1 modulo ell. The MINIMAL contradictory input is ell dividing that complete SUM; proving each n_z divisible is stronger than needed. A source theorem producing the contradictory sum would exclude the admitted class directly, without a deck action or subsequent R6/R7 gate consumer. If no common prime exists, this bypass is unavailable for that source: retain it in another branch.
+
+The new exact countercontrol is already written in connector-global-bridges/proofs.md section 4:
+
+    pi(x,y)=(x,y^4-4y^3/3+4x^2 y),
+    M=(x^2+y^3-y^2=0), U=A2\M.
+
+It has degree four, an etale open of Euler characteristic one, one irreducible (hence pairwise-disjoint) missing prime, generic retained count two and complete retained count one over the origin. Its omitted curve is nodal and U is not A2. After independent review, it defeats disjointness-only retention divisibility, not the stronger original-plane/smooth-A1-boundary hypotheses or an r>=2-only theorem. Do not repeat a blind search for this weaker countercontrol.
+
+A legitimate repair must use the source condition it fails at a named step: original polynomial extension, actual smooth boundary, or a specified multiple-prime configuration. Pairwise-disjoint missing divisors can have intersecting target images. Fixed permutation sheets are not automatically retained. Complete branch sets, not scalar generic counts, must control n_z.
+
+Owners: disjoint-boundary-retention/{disjoint-defect-countercontrol,same-normalizer-adapter}; central-gate/gate-bypass. If this repair fails, preserve the Euler consumer and stop that producer; do not declare all covering approaches refuted.
+
+## F. Exact terminal suffix and completion receipt
+
+Once the SOURCE-complete exclusions make F proper, quasi-finiteness makes it finite. The connected finite etale cover of complex A2 has degree one; the already-reviewed terminal inverse lemma then applies. Alternatively any source-complete argument yielding mu=1 enters that lemma directly.
+
+With R=S, choose x=g1(P,Q), y=g2(P,Q). The two substitution identities are separate. Algebraic independence of P,Q makes substitution injective and gives P(g1,g2)=r, Q(g1,g2)=s as well. For F'=tau o F o sigma^-1, transport a proved inverse by G=sigma^-1 o G' o tau and check both compositions. A formal, rational, or cover-only inverse is not the immutable target.
+
+A complete covering receipt must identify: the quantified source cover; exact scopes of all reused exclusions; the reconciled prefix; each R4/R6/R7 source type eliminated or lawfully transferred; every exceptional finite stratum; historical-gate uses or direct bypasses; and all four inverse identities. No packet can mark this complete merely because every residual label has a queue owner. The live graph retains its OPEN nodes until those mathematical obligations are proved and independently reviewed.
