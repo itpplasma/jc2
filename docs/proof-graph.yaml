@@ -1636,8 +1636,11 @@ nodes:
     source invariant G>=3 even for a singleton q>1 chart, without transferring q=1 coefficient consumers. The beta/gcd/stabilizer restrictions
     are necessary profiles, not actual realizations. Fitting, norm, different, trace-dual, weighted primitive and rational-quotient principal-part
     ledgers add no new cross-prime restriction beyond the full source identities.
-  next_test: For an actual q_i>1 chart, combine the terminal source profile G>=3 with every exact membership row and the source Jacobian to prove incompatibility or produce a full compatible array. For q=1, eliminate the remaining nonzero-J R/J/H systems. Conditional multi-prime coefficient exclusion may assume r>=2 and use the reviewed same-source adapter; it needs no universal prime-count theorem, while singleton assembly remains open. Independently, seek a source-side all-order producer of literal reciprocal integrality or an impossible condition on the complete boundary data. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
-  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY]
+    For an actually admitted pure-beta q=2,e=1 chart, an independent review now forces the source Euler x-component
+    to have deg_Y U>=3; under the same-source common-leading-form compression this gives ell>=4. This is a lower-complexity
+    barrier, not an exclusion of the remaining q=2 pure-beta family.
+  next_test: For the actual pure-beta q=2,e=1 residual, start at the reviewed ell>=4 barrier and the exact B2 intersection, then solve the remaining same-source all-weight Jacobian/membership system; the new weight-convolution packet is author evidence pending review. For other actual q_i>1 charts, combine the terminal source profile G>=3 with every exact membership row and the source Jacobian to prove incompatibility or produce a full compatible array. For q=1, eliminate the remaining nonzero-J R/J/H systems. Conditional multi-prime coefficient exclusion may assume r>=2 and use the reviewed same-source adapter; it needs no universal prime-count theorem, while singleton assembly remains open. Independently, seek a source-side all-order producer of literal reciprocal integrality or an impossible condition on the complete boundary data. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
+  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
@@ -3300,6 +3303,30 @@ nodes:
   - research/jobs/W16/q2-weight-residual-control-20260925/candidate.patch
   - research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/review.md
   - research/jobs/W16/q2-weight-residual-control-20260925/review-independent-luna-low/provenance.md
+- id: W16_Q2_PURE_BETA_EULER_BARRIER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Exclude all low-Euler-degree fields arising from one unchanged polynomial Keller pair in the exact pure-beta q=2,e=1 chart.
+  result: >-
+    In source coordinates X=u^-2, Y=u^3*c-u, let V=U*d/dX+Z*d/dY be the weighted Euler field of the same
+    polynomial pair, with positive coprime eigenweights h,k and nonzero constant source Jacobian. The reviewed
+    Hamiltonian/membership-strip argument proves deg_Y(U)>=3. Under the separately stated same-source
+    common-leading-form compression, deg_Y(U)=ell-1, hence ell>=4. The proof keeps K_source properly inside the
+    Kummer cover, treats the affine-generator equilibrium strata including n=2 separately, and does not rely on
+    the surviving rational first integral being absent.
+  boundary: >-
+    Conditional on an actually admitted pure-beta q=2,e=1 chart and the unchanged polynomial source pair.
+    This is a lower-complexity barrier only: Euler degree at least three, equivalently ell>=4 under the common-leading-form
+    hypotheses, remains possible. It proves neither chart admission, a complete q=2 pure-beta exclusion, a source-wide
+    selector, W16, nor JC2. Mixed beta and e>1 are outside this node.
+  next_test: Parametrize the exact B2 membership equations and impose the full constant-Jacobian system at ell>=4 on the same source pair; review the queued weight-convolution reduction before consuming it.
+  review: research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-affine-generator-exclusion.md
+  evidence_refs: [W16_Q2_INTERSECTION_DANIELEWSKI_B2_ADAPTER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL]
+  files:
+  - research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md
+  - research/coord-20260926/connector-global-bridges/pure-beta-euler-frontier.md
+  - research/coord-20260926/connector-global-bridges/check_pure_beta_affine.py
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-affine-generator-exclusion.md
+
 - id: W16_Q2_BETA_W4_INTERSECTION_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Compute the exact q=2,e=1,beta=w^2+lambda*w^4 source/chart intersection and derive its conditional Jacobian obstruction.
