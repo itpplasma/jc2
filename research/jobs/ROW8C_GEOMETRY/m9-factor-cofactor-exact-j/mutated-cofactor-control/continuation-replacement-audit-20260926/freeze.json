@@ -1,0 +1,22 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/continuation-replacement-audit-20260926/candidate.patch",
+  "worktree_patch_sha256": "e6366c224e0f63fb2a8bde7815b81f8e14a12b52562d08470cf4eba8852a6083",
+  "result": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/continuation-replacement-audit-20260926/result.md",
+  "result_sha256": "82796cd83395bf1f20bcf24ec6425f83160a3e9a01be31d2d69bae88b0d31a75",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-same-factor-tower-20260926/result.md",
+      "sha256": "f411fbc2b08cc1beaaa7bdee147003469094906a0ea74745a5edb17dce9e7d83"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-factor-conormal-20260926/factor_identity_followup.md",
+      "sha256": "0b93aa9189e9f347df9ead2e65d98c6fef3949f89617192212c1321b3057bda3"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/corrigendum.md",
+      "sha256": "0615bcd823d1de96fba10700868eca7d3a9112d17ae2ca0d8556641fd418a999"
+    }
+  ],
+  "status": "precise block: no justified nonvacuous job-1 replacement in current packet; normalization-place transport and complete conormal-divisor data required"
+}

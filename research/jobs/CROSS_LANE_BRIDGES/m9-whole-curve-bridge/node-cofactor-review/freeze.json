@@ -1,30 +1,28 @@
 {
-  "status": "INDEPENDENT LUNA REVIEW; conditional incidence record only; no m9 exclusion",
-  "base_commit": "4958b19cbb629e2af87fdef79e22cd78bef1712b",
+  "status": "FRESH NEXT-TEST; scoped no-go pending independent review",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
   "consumer": "ROW8C_GEOM_CONSUMPTION",
   "capsule": "CROSS_LANE_BRIDGES/m9-whole-curve-bridge/node-cofactor-review",
-  "claim": "L2 identities and full omitted-place accounting are correct for one actual Keller source; no source-derived forbidden edge or incompatible cofactor boundary budget is obtained.",
+  "claim": "The full divisor of the cofactor differential plus Riemann-Hurwitz reproduces the diagonal-free complete row/column budget; it gives no source-derived forbidden retained-factor edge or incompatible budget.",
   "inputs": [
     {
       "path": "research/coord-20260926/cross-lane-bridges/lemmas.md",
       "sha256": "05ebb977141f144c535d53f4ac140b2b9f35ef2eb9d95bd65fc2c47e71e5dc1d"
     }
   ],
-  "prior_detailed_review": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/bridge-L2-L3-review-20260926/review.md",
   "artifact": {
     "path": "research/jobs/CROSS_LANE_BRIDGES/m9-whole-curve-bridge/node-cofactor-review/result.md",
-    "sha256": "2e9f5da85188352d3161481d9de7cb1114829f80f7fa3eb60983dbea7eb81923"
+    "sha256": "df7e638e453396c9ee08949bbd5c778ea67c4f371c9d185d76fc1f9738f6b132"
   },
   "output_only_worktree_patch": {
-    "sha256": "97a08df0fc5ee3e117a961de601f6bf2cde737efc4f86e95c25a7dff67956e02",
+    "sha256": "7eb8c0c1f942031c14d3c9c900fac581ebfddb23c43b9bddbd2f06b691b9c4b7",
     "reproduce": "git diff --no-index --binary /dev/null research/jobs/CROSS_LANE_BRIDGES/m9-whole-curve-bridge/node-cofactor-review/result.md; hash stdout (exit 1 expected)"
   },
   "review_scope": [
-    "normalization and etale branch maps",
-    "complete N_ij margins with omitted ramification",
-    "self-node versus inter-component cofactor orders",
-    "finite-z and infinity boundary terms",
-    "differential identity and identity-map control",
-    "missing source-derived forbidden relation"
+    "divisor identity on the full projective completion",
+    "all omitted finite-z and infinity places",
+    "self-node poles of eta and absence of self-node cofactor zeros",
+    "Riemann-Hurwitz/differential-degree budget",
+    "whether the resulting complete budget constrains off-diagonal N_ij"
   ]
 }

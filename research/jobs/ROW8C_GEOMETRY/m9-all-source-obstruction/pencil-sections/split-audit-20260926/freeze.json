@@ -1,0 +1,18 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "scope": "Fresh audit of whether same-source exact-J factor/cofactor data constrain the infinity split or force a line; no promotion",
+  "result": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/split-audit-20260926/result.md",
+  "result_sha256": "c7ef26e8c398208cd5d3b4ee91c689fd8b63c3d913c6d2de84bf3ab26903ae34",
+  "candidate_patch": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/split-audit-20260926/candidate.patch",
+  "candidate_patch_sha256": "4dff0ca3863b728fe853e8edc20833af34647fe3fed0bc8ffb85463f9d79c157",
+  "patch_digest_definition": "SHA-256 of unified add-file patch for result.md",
+  "input_sha256": {
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/luna-exact-j-infinity-20260926/result.md": "6d111dcc0af7edc43aaf3d6a2f081292457e3910ad76101692fd5dbba70a694e",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-independent-worker-20260926/result.md": "6061f66ba02a57cf4a4c7dec495c63c44abbe0eaf96456c0292adb4abc153b36",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md": "0628d293a67c9cff3f7c828118a8db9c851045952e6de3fcf818e984d676dce7"
+  },
+  "status": "narrowed; exact-J equations fix relative gradient orders and leading ratio but leave common-shift ambiguity; actual realization and line forcing unresolved",
+  "disposition": "No actual split bound or line factor follows from supplied coefficients. Formal order shifts are not actual Keller examples. Next input is branchwise coefficient expansion of the same homogenized constant-J and factorization equations.",
+  "no_tests": true
+}

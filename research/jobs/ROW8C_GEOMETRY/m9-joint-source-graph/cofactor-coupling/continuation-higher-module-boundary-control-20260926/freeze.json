@@ -1,0 +1,45 @@
+{
+  "status": "WORKER PRECISE SCOPED BLOCK / FINITE HOSTILE CONTROL; fresh independent Luna review required; not promoted",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling",
+  "claim": "For arbitrary finite support with J(P,Q)=1 the first differential graph layer is exhausted by the marginal derivative identities, and its exterior powers add no relation. A degree-19 polynomial automorphism control has complete affine nodal pullback/cofactor and a source-target-identical projective boundary frame; it confirms the universal differential candidate does not constrain divisors. No higher multiplication/normal-extension class producing an m9 incidence or cofactor restriction is derived from current inputs.",
+  "inputs": [
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "sha256": "25a7cc52479fe76bee9f4853db34af927bdcaa77d6d894cb0f067876f0a18536"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-mixed-gradient-20260926/result.md",
+      "sha256": "6718ecea2a3b086a6fc1669ed1fa237ad2e82721071fae4f376234a039d988bd"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-joint-module-ledger-20260926/result.md",
+      "sha256": "f10370e41088c5b5309229359f36299703501c28796bb82d2ab7298166efcf39"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-arbitrary-degree-automorphism-20260926/result.md",
+      "sha256": "ec7d6b7cd0007f961931ea35a07363a0e9994d500a933d740cbe0f35e1f53add"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-higher-module-boundary-control-20260926/result.md",
+    "sha256": "c78ffb50c9470a43ee08bf562b4f4d268575f7fc76d65a0b92db772070603475"
+  },
+  "oracle": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-arbitrary-degree-automorphism-20260926/oracle.py",
+    "sha256": "543f03dcceec490facf513174f0e814e21834b509662d29f034542a1cf8d5152",
+    "command": "python3 research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-arbitrary-degree-automorphism-20260926/oracle.py",
+    "output": "PASS exact coefficient oracle n=19; same-graph mixed determinant=1; full nodal pullback has six nonzero coefficients and both gradient rows agree."
+  },
+  "output_only_worktree_patch": {
+    "sha256": "acc33251ad0be7aa2573398a8bba74b8cbc103d5dda1c566a6723ddf4893e3a1",
+    "reproduce": "From repository root: git diff --no-index --no-ext-diff --no-color -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-higher-module-boundary-control-20260926/result.md | sha256sum; freeze.json excluded. This hashes only the owned result artifact, not unrelated shared worktree changes."
+  },
+  "scope": [
+    "first differential and product-rule relation route only",
+    "finite automorphism control is not an admitted m=9 split-chart pair",
+    "higher multiplication/normal-extension class remains open",
+    "no m=9 exclusion, m=7 claim, or parent promotion"
+  ]
+}

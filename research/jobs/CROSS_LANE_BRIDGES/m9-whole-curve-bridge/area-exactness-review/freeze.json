@@ -1,27 +1,43 @@
 {
-  "status": "INDEPENDENT LUNA REVIEW; conditional exactness theorem only; no m9 exclusion",
-  "base_commit": "4958b19cbb629e2af87fdef79e22cd78bef1712b",
+  "status": "scoped no-go: source-forced nonexact x dy is impossible under L3; no m9 exclusion",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
   "consumer": "ROW8C_GEOM_CONSUMPTION",
   "capsule": "CROSS_LANE_BRIDGES/m9-whole-curve-bridge/area-exactness-review",
-  "claim": "For every actual normalized component, the same-source polynomial primitive proves x dy is exact, hence in d L(D_omega) with every omitted finite-z and infinity place retained. Profile-specific orders are unavailable without the actual component equations.",
+  "claim": "The same-source polynomial primitive makes x dy exact on every actual normalized m9 component under L3. Therefore no actual component can supply the required nonexact profile; this closes only M9-AREA's nonexactness route, not the source class.",
   "inputs": [
     {
+      "path": "docs/queue/cross-lane-bridges.yaml",
+      "commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+      "sha256": "1bb24676a18fa915b4c9cd0a0c22e26464bef091578257703c7341f6189e8b67"
+    },
+    {
       "path": "research/coord-20260926/cross-lane-bridges/lemmas.md",
-      "commit": "4958b19cb",
+      "commit": "cad573c12911ab688aa21afc9cea734e9539237a",
       "sha256": "05ebb977141f144c535d53f4ac140b2b9f35ef2eb9d95bd65fc2c47e71e5dc1d"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+      "sha256": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173"
+    },
+    {
+      "path": "research/coord-20260926/proof-paths/geometry-path.md",
+      "commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+      "sha256": "9f441ca30fd595d222147ddc025176d76391da279173b5932a730a4f0d364287"
     }
   ],
   "artifact": {
     "path": "research/jobs/CROSS_LANE_BRIDGES/m9-whole-curve-bridge/area-exactness-review/result.md",
-    "sha256": "3d3a2a2bc237cc14bef0ed0d0f0e014626b93f7bd8d2191a52a2c714cfbdde72"
+    "sha256": "b0f63979f9c3254f50bf359d502e43ee13608789d35a488f69e4609225300477"
   },
   "output_only_worktree_patch": {
-    "sha256": "2fbf14ab728124d9ee96ec0b6a43ce46a629ea0d5a12c0097c251aed244ea8d6"
+    "scope": "git diff --binary -- area-exactness-review/result.md",
+    "sha256": "9d29f6b15ef8b728194fe9b2849cccb406ba1b8eed175a4ed2df3970beea63c2"
   },
   "review_scope": [
-    "same-source polynomial primitive on every normalized component",
-    "complete-pole dL(D_omega) test",
-    "finite-z omitted ends and all infinity points",
-    "source-forced nonexactness is unavailable"
+    "capsule next_test: source-forced nonexactness against universal same-source primitive",
+    "all finite-z omitted ends and all infinity points in D_omega",
+    "exact membership in d L(D_omega) on each actual component",
+    "scope limited to M9-AREA; preserve incidence and endpoint alternatives"
   ]
 }

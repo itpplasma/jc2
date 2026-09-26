@@ -1,31 +1,42 @@
-# Area exactness review
+# Area exactness review: next-test disposition
 
-Review base: `origin/main` at `4958b19cb` (worktree `/private/tmp/jc2-m9-area-review-20260926`). Scope: L3 of `research/coord-20260926/cross-lane-bridges/lemmas.md` and its complete-curve consumer C1.
+Frozen against base `cad573c12911ab688aa21afc9cea734e9539237a`. This is a fresh, scoped resolution of the capsule's `next_test`, not a new source profile or an m9 exclusion.
 
-## Verdict
+## Decision
 
-L3 is correct for every normalized component of an actual polynomial Keller source, provided `kappa=J(P,Q) != 0` and the component maps to the stated normalization of `G=0` as in L2. It gives an explicit rational primitive in the same source function field. Therefore an actual component cannot furnish the proposed nonexact `x dy` profile. This rules out source-forced nonexactness of this differential; it does not itself prove a candidate hypothetical profile is source-realizable or exclude a source.
+No source-forced nonexact profile of `x dy` can survive the universal same-source primitive under L3's hypotheses. For every actual normalized component of the stated Keller source, `x dy` is exact in that component's own function field. Thus the M9-AREA contradiction mechanism is unavailable for this source class as formulated. This does not show that any hypothetical curve profile is source-realizable, nor does exactness prove or disprove existence of the source. Keep M9-INCIDENCE and M9-ENDPOINT as distinct alternatives.
 
-## Reconstruction
+## Same-source primitive
 
-Write `theta=A dx+B dy=P dQ-kappa*x dy`, where `A=P Q_x` and `B=P Q_y-kappa*x`. Then
+Put `kappa=J(P,Q) != 0` and `theta=P dQ-kappa*x dy`. In coordinates, `theta=A dx+B dy` with `A=P Q_x` and `B=P Q_y-kappa*x`. Then
 
-`d theta=(B_x-A_y) dx wedge dy=(J(P,Q)-kappa) dx wedge dy=0`.
+`B_x-A_y = J(P,Q)-kappa = 0`.
 
-The polynomial de Rham complex of `A^2_C` has `H^1=0`; concretely, integrate `A` in `x`. The difference between `B` and the resulting `y` derivative has zero `x` derivative by closedness, so it is a polynomial in `y` and can be integrated. This gives a polynomial `K(x,y)` with `dK=theta`.
+A closed polynomial one-form on `A^2_C` has a polynomial primitive `K`: integrate `A` in `x`; closedness makes the residual `dy` coefficient independent of `x`, so it can then be integrated in `y`. This `K` is built from the same original `P,Q`.
 
-On the base normalization, `P=z^2`, `Q=z^3+z`, hence
+On each normalized component in the L2 setup, the map to the nodal-target normalization has `P=z^2`, `Q=z^3+z`. Hence
 
-`P dQ=z^2(3z^2+1)dz=d(3z^5/5+z^3/3)=d phi`.
+`P dQ = (3z^4+z^2) dz = d(3z^5/5+z^3/3)`.
 
-Pull both identities back to any normalized source component `B_i^nu`. Since `kappa` is a nonzero constant,
+Pulling `theta=dK` and this identity to the component gives
 
-`x_i dy_i = d f_i`, where `f_i=(phi(z)-K(x_i,y_i))/kappa`.
+`x dy = d f`,  `f=(3z^5/5+z^3/3-K(x,y))/kappa`.
 
-This is an identity in that component's function field, not merely a residue cancellation or a construction on the base curve. It applies to every component and retains the original `P,Q`, `x,y`, and one polynomial `K`.
+The same polynomial `K` and source coordinates `x,y` occur on every component. This is rational exactness in the actual component field, not an inference from residues or from a separately chosen curve control.
 
-For the C1 test, let `Cbar_i` be the smooth projective completion and `omega_i=x_i dy_i`. The coordinates `x_i,y_i` are regular on the affine normalization, so `omega_i` has no affine poles. Its complete pole set is in `Cbar_i\B_i^nu`; retain every omitted point, including ones over finite `z`, and all points over `z=infinity`. At each such place with `ord_p(omega_i)=-m_p<0`, set the coefficient of `D_omega` to `m_p-1`; places with no pole have coefficient zero. As `omega_i=df_i`, characteristic zero gives `ord_p(f_i)=-(m_p-1)` at a pole of `f_i`, and `f_i` has no poles elsewhere. Thus `f_i` belongs to `L(D_omega)` and `omega_i` belongs to `d L(D_omega)`. Exactness also excludes simple poles (their residues would be nonzero).
+## Complete-pole test and scope
 
-## Exact missing data
+Let `Cbar` be the smooth projective completion of one normalized component and `omega=x dy`. On its affine normalization, `x,y` are regular, so `omega` has no affine poles. Its possible poles on `Cbar` lie among **all** omitted points: retain every omitted end over finite `z` and every point over `z=infinity`; do not discard points based on a chosen chart or branch. For each such point `p`, inspect `ord_p(omega)` and set
 
-No equations for a particular actual `B_i^nu`, its function field, or the rational functions `x_i,y_i` are supplied in this capsule. Thus a profile-specific list of omitted places and exact orders, a complete Riemann–Roch basis, and a matrix certificate cannot be instantiated. Those data are needed to audit a proposed profile computationally, but not to prove L3 or C1 membership: the displayed same-source primitive is already a universal certificate. A nonexact control such as `x=z, y=1/z` is only a curve control; it cannot be transferred as an actual Keller component without contradicting this primitive identity.
+`D_omega = sum_p max(-ord_p(omega)-1,0) p`,
+
+where the sum can equivalently range over every point of `Cbar` (non-poles contribute zero). In characteristic zero, a pole of a rational primitive of order `n` differentiates to a pole of order exactly `n+1`. Therefore for this exact `omega=df`, `f` has no poles away from poles of `omega`, and its order at a pole of order `m` of `omega` is at most `m-1`. Thus `f` belongs to `L(D_omega)` and `omega` belongs to `d L(D_omega)`. Exactness also forces every residue to vanish, including at the retained finite and infinite boundary places.
+
+No component equations or local uniformizers are specified here, so individual boundary points, their exact orders, a complete Riemann–Roch basis, and a profile-specific matrix certificate cannot be listed. They are unnecessary to decide this next test: the same-source primitive universally supplies membership. The result blocks only an argument that an actual component must have nonexact `x dy`; it does not rule out actual components, and it does not establish the source hypotheses for arbitrary curve controls such as `x=z, y=1/z`.
+
+## Evidence
+
+- Capsule contract and next test: `docs/queue/cross-lane-bridges.yaml`, `area-exactness-review`.
+- L3: `research/coord-20260926/cross-lane-bridges/lemmas.md`.
+- Complete pole-bounded exactness lemma C1: `research/coord-20260926/connector-global-bridges/architecture-fallbacks.md`.
+- m9 mechanism scope: `research/coord-20260926/proof-paths/geometry-path.md`, section B.

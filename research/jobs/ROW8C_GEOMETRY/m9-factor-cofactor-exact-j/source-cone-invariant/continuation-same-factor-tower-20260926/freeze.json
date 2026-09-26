@@ -1,0 +1,31 @@
+{
+  "status": "scoped no-go / precise block; not independently reviewed or promoted",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "capsule": "ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant",
+  "claim": "For one actual factor and full cofactor, the exact-J tower reduces to the known factor-gradient identity; current evidence has no transport to the complete marked-plus-infinity divisor that would constrain root grouping.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-factor-conormal-20260926/factor_identity_followup.md",
+      "sha256": "0b93aa9189e9f347df9ead2e65d98c6fef3949f89617192212c1321b3057bda3"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/intersection-luna-check-20260926/result.md",
+      "sha256": "717101d92c1826c4cf632169de960d4c09162194864725d09cffa29c58481e69"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/result.md",
+      "sha256": "64e5ae3619e2af6f555e9feed4a7b8213897bfb31b63e978a556bf1b03aa2b0c"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-luna-20260926/result.md",
+      "sha256": "c55c0ab5878dfb716f02f7c68fbd9c653a6eaac25b79e4ae3e8595f4b4d1a564"
+    }
+  ],
+  "output": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-same-factor-tower-20260926/result.md",
+    "sha256": "f411fbc2b08cc1beaaa7bdee147003469094906a0ea74745a5edb17dce9e7d83"
+  },
+  "output_patch_sha256": "b27bc8703b24e36b4eaa0e3b6fd03ea7b20d855f471281671ebe1f6d852f412d",
+  "patch_path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-same-factor-tower-20260926/candidate.patch",
+  "scope": "same-source factor/cofactor and exact-J tower for ROW8C_GEOM_CONSUMPTION; no promotion or route exclusion"
+}

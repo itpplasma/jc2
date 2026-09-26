@@ -1,0 +1,35 @@
+{
+  "status": "PRECISE BLOCK; no filtered test or exclusion",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality",
+  "claim": "The degree-filtered endpoint membership test cannot be evaluated from the supplied symbolic endpoint pair and residual; exact same-source coefficient data and complete finite-prime/normalizer support are required.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-luna-20260926/result.md",
+      "sha256": "81399acc4a83148a9aaf48e0fa418c2b84fae34b0b48e1d53f5be3aad9c265c4"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/endpoint-normal-derivative-20260926/result.md",
+      "sha256": "586ccbeb38484e52d150519680c8536c1bb083cec9a792a597e9da7c788e5fe4"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/source-support-termination-20260926/result.md",
+      "sha256": "ebd68247e9ff5b6fb65b30770e799c646e76494f34a873f7223118f38b392259"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/degree-filter-adapter-20260926/result.md",
+    "sha256": "3aeb9bb53b1fc01fc76cc736654c22e8e63e3aa1c20cf3cad120720c3c68e7a5"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "7620e6bb76f3c87928db4051596dfe31087ff64d921f6cca22edecce729f5a2e",
+    "reproduce": "git diff --no-index -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/degree-filter-adapter-20260926/result.md; hash stdout (exit 1 expected)"
+  },
+  "scope": [
+    "Degree-filtered membership requires exact p, q, lambda, d, and complete H coefficients for one unchanged source.",
+    "All actual retained/missing finite primes, coincidences, and complete normalizer must be retained.",
+    "Any source-wide bound must also preserve the same source's full infinity-branch/divisor ledger.",
+    "No independent oracle was run because no concrete candidate was supplied."
+  ]
+}
