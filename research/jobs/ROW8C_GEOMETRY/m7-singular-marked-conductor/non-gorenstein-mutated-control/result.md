@@ -4,10 +4,13 @@
 branch orders of the two generators can be held fixed while changing the
 source curve ring from Gorenstein to non-Gorenstein. In this example the
 normalization correction changes from −2 to −1. Thus branch data alone do
-not determine the correction length. The local hypothesis changed is that the
-curve ring is Gorenstein (equivalently here, its numerical semigroup is
-symmetric). This does not establish that an actual m=7 marked prime satisfies
-or violates that hypothesis.
+not determine the correction length. The varied local hypothesis is
+Gorensteinness (equivalently here, symmetry of the numerical semigroup):
+\(A_G\) has type one and \(A_N\) has type two. This is an extra local
+hypothesis toggled by the controls, not a source hypothesis known to hold or
+fail for any actual m=7 marked prime. The controls preserve the abstract
+normalization, one-branch condition, named ideal generators, and their orders,
+but do not preserve or verify the full polynomial Keller-source hypotheses.
 
 ## Matched branch data
 
@@ -22,8 +25,9 @@ normalized generator orders are respectively \((3,5)\) in both. The value
 semigroup of \(A_G\) is \(\langle3,5\rangle\), with gaps \(1,2,4,7\) and
 Frobenius number 7; it is symmetric, so this plane-branch ring is Gorenstein.
 The semigroup of \(A_N\) is \(\langle3,4,5\rangle\), with gaps \(1,2\) and
-Frobenius number 2. It is not symmetric (for example 1 is a gap but
-\(2-1=1\) is also a gap), hence \(A_N\) is not Gorenstein.
+Frobenius number 2. Its pseudo-Frobenius numbers are 1 and 2, so its type is
+two. Equivalently it is not symmetric (1 and its complement 2−1 are both
+gaps), hence \(A_N\) is not Gorenstein.
 
 ## Exact correction computation
 
@@ -62,14 +66,21 @@ This verifies the stated formal complete-local-ring arithmetic directly from
 semigroup monomial bases and the exact normalization sequence. No repository
 source verifier applies to these abstract controls, and no independent review
 has been performed. They are not Keller sources, actual marked primes, or
-counterexamples to an actual-source assertion. The changed property is solely
-the local ring's Gorenstein status; the setup does not preserve the full
-polynomial source hypotheses or global m=7 incidence/conductor data.
+counterexamples to an actual-source assertion. The varied property is the
+local ring's Gorenstein status; the setup does not preserve the full polynomial
+source hypotheses or global m=7 incidence/conductor data.
 
-**Next falsifier:** derive from an actual m=7 Keller normalizer one singular
-marked local ring \(A\), its embedded functions \(\Delta,R(Q)\), and its
-normalization/conductor, then compute \(K\) and \(C/JC\) there. In particular,
-source-derived Gorensteinness together with matched actual branch orders would
-falsify using this control to infer a changed correction for that source. Until
-that adapter exists, this is a scoped illustration that the branch-order data
-alone do not fix the correction.
+**Hostile actual-source falsifier:** give a frozen literal m=7 Keller pair and
+one actual singular marked \((B,y)\), then derive on that same source chart its
+completed image ring \(A\subset\bar A\), the restrictions of the original
+\(\Delta,R(Q_B)\) to every normalization branch, and its conductor. If the
+actual ring is forced Gorenstein and the actual ideal has matched branch
+orders \((3,5)\), this non-Gorenstein mutation is inadmissible for that source
+and cannot explain its correction. If the actual \(K_J,C/JC\) contradict
+either matched-control value under a verified ring-and-ideal identification,
+the control computation or that identification is false. Conversely, an
+actual non-Gorenstein ring with these orders alone is insufficient: transfer
+of the \(-1\) value requires the same-source adapter to identify the full
+local ring and actual two-output ideal. Until that adapter exists, this is a
+discriminator showing only that branch orders do not fix the correction over
+the class of abstract local rings.
