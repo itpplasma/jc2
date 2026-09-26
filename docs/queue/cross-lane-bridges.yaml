@@ -20,7 +20,8 @@ packages:
   - research/coord-20260926/cross-lane-bridges/check_lemmas.py
   jobs:
     correction-sign-review:
-      state: narrowed
+      state: done
+      result: "research/jobs/CROSS_LANE_BRIDGES/m7-normalization-bridge/correction-sign-review/result.md"
       candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
       review_policy: Fresh independent proof reconstruction, not replay of the author's controls.
       task: >-
@@ -32,7 +33,8 @@ packages:
         On a pass, hand this bound to the existing singular-marked-conductor owner. It does not allocate
         either output divisor or bound the complete T_iB. On failure retain the exact valid ring scope.
     conductor-cutoff-review:
-      state: narrowed
+      state: done
+      result: "research/jobs/CROSS_LANE_BRIDGES/m7-normalization-bridge/conductor-cutoff-review/result.md"
       candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
       review_policy: Independently verify the derived cutoff and exact finite-algebra calculation.
       task: >-
@@ -54,7 +56,8 @@ packages:
   - research/coord-20260926/cross-lane-bridges/check_lemmas.py
   jobs:
     node-cofactor-review:
-      state: narrowed
+      state: done
+      result: "research/jobs/CROSS_LANE_BRIDGES/m9-whole-curve-bridge/node-cofactor-review/result.md"
       candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
       review_policy: Fresh source and algebraic-geometric reconstruction, including normalization base change.
       task: >-
@@ -66,7 +69,8 @@ packages:
         Pass the exact record to the existing cofactor-coupling owner. A source-derived forbidden edge or
         incompatible complete budget remains a new theorem; disjoint missing primes do not forbid retained crossings.
     area-exactness-review:
-      state: narrowed
+      state: retired
+      result: "research/jobs/CROSS_LANE_BRIDGES/m9-whole-curve-bridge/area-exactness-review/result.md"
       candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
       review_policy: Independently reconstruct the same-source primitive and complete-curve consumer.
       task: >-
@@ -104,7 +108,8 @@ packages:
   falsifier: A linear-image point is substituted for a decomposable pair or an unjustified finite support bound is universalized.
   jobs:
     rank-one-certificate-review:
-      state: narrowed
+      state: done
+      result: "research/jobs/CROSS_LANE_BRIDGES/decomposable-section-system/rank-one-certificate-review/review-independent-luna-20260926/review.md"
       candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
       review_policy: Fresh independent algebraic reconstruction with all affine offsets and saturation factors.
       task: >-

@@ -40,9 +40,9 @@ packages:
       evidence_scope: "Fresh independent Luna PASS WITH SCOPE: endpoint conductor identity gives unfiltered membership only; bounded-degree membership and a degree obstruction remain open."
       review: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-luna-20260926/review-independent-luna-20260926/review.md"
       review_provenance: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-luna-20260926/review-independent-luna-20260926/provenance.json"
-      state: narrowed
-      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-luna-20260926/result.md"
-      next_test: "Test degree-filtered membership A_<=d for the full residual, or exhibit same-source E1 of degree <=d; unfiltered conductor membership is settled."
+      state: blocked
+      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/degree-filter-adapter-20260926/result.md"
+      next_test: "Unblock with a concrete same-source endpoint pair and coefficient-complete residual, then test A_{<=d} membership."
     root-support:
       task: Every root has a retained index-three branch, but every numerical partition survives the known
         ledgers.
@@ -102,8 +102,8 @@ packages:
       evidence_scope: The N-46 infinity remainder is sharp for arbitrary-degree scalar controls. Imported author/Astra
         evidence; not fresh Luna certification.
       state: narrowed
-      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-luna-20260926/result.md"
-      next_test: "Bound the infinity split between cofactor and gradients, or prove an actual line factor occurs."
+      result: "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/split-audit-20260926/result.md"
+      next_test: "Bound the common shift in gradient orders from the same exact-J data, or force an actual line factor at infinity."
     nodal-monodromy:
       task: Construct the source filling subgroup from actual polynomial factors of the pullback of the complete nonproper
         divisor, with common based paths. A nonzero quotient character after all allowed fixed meridians are killed
@@ -722,9 +722,9 @@ packages:
         Find an exact-J invariant beyond the origin scalar J(P,Q)(0,0)=1 by projecting the coefficient
         equation, after imposing all four source-cone inequalities, onto a layer that no fixed
         transverse jet sees.
-      result: "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-luna-20260926/result.md"
+      result: "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-same-factor-tower-20260926/result.md"
       next_test: "Couple the exact-J tower to the same actual factor and full cofactor to derive a new root-grouping or double-root constraint."
-      state: narrowed
+      state: retired
       falsifier: every projection collapses to a finite jet or to the origin Jacobian scalar.
     gradient-ideal-boundary:
       task: >-
@@ -739,9 +739,9 @@ packages:
         Construct a source-polynomial control with an actual factorization h*C satisfying both chart
         product identities and the origin coefficient equation but violating the job-1 constraint,
         isolating the exact-J hypothesis it uses.
-      result: "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/continuation-luna-20260926/result.md"
-      next_test: "Replace job-1 with a nonvacuous source constraint distinct from the origin Jacobian coefficient before testing the control."
-      state: narrowed
+      result: "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/continuation-replacement-audit-20260926/result.md"
+      next_test: "Unblock with a justified nonvacuous source constraint and normalization-place transport data; do not reuse the contradictory origin-Jacobian control."
+      state: blocked
       falsifier: no such control exists, or the candidate constraint holds for every control.
 - id: m7-singular-marked-conductor
   target: >-
@@ -781,8 +781,8 @@ packages:
         an actual m=7 prime B over Gamma_3 have non-unit conductor, retaining every prime and both signs
         of a_B.
       result: "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/singular-marked-census/result.md"
-      next_test: "Compute every marked point and local ring on one frozen actual m=7 source."
-      state: narrowed
+      next_test: "Unblock with a frozen actual m=7 source and complete admitted-prime point/local-ring census."
+      state: blocked
       falsifier: smoothness is assumed from the two selected m9 adapter points.
     actual-normalized-local-ring:
       task: >-
@@ -797,8 +797,8 @@ packages:
         Compute the embedding of omega_Abar into omega_A and its quotient length at each actual singular
         marked point and decide Gorenstein versus non-Gorenstein type from source data.
       result: "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/dualizing-embedding-length/result.md"
-      next_test: "At an actual marked source point, compute the dualizing module and both correction terms."
-      state: narrowed
+      next_test: "Unblock with one completed image subring from an actual source chart, including every branch over the marked point."
+      state: blocked
       falsifier: >-
         the length is read off the generic finite-duality sequence without the actual module type.
     correction-blowup-law:
@@ -806,8 +806,8 @@ packages:
         Derive how length(K_J)-length(C/JC) for J=(Delta,R(Q_B)) transforms under one source blowup at a
         singular marked point, retaining every exceptional coefficient.
       result: "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/correction-blowup-law/result.md"
-      next_test: "Evaluate the weak-transform identity on a source-derived blowup at an actual marked point."
-      state: narrowed
+      next_test: "Unblock with a source-derived m=7 blowup chart, strict transforms, branch valuations, and stagewise correction lengths."
+      state: blocked
       falsifier: the law is stated only for a principal ideal, where the two corrections cancel.
     component-resolved-allocation:
       task: >-
@@ -823,7 +823,7 @@ packages:
         and show which source hypothesis changes the correction value.
       result: "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/non-gorenstein-mutated-control/result.md"
       next_test: "Derive an actual marked local ring and compute both conductor-correction terms."
-      state: narrowed
+      state: done
       falsifier: the control satisfies every listed source hypothesis while changing the value.
     m9-cusp-conductor-transfer:
       task: >-
@@ -831,8 +831,8 @@ packages:
         normalizer through the source-centre criterion, and compute its conductor length without
         substituting (z^2+1).
       result: "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/m9-cusp-conductor-transfer/result.md"
-      next_test: "Identify the relevant m=7 point and compute its local ring and correction; do not transfer m=9 without an adapter."
-      state: narrowed
+      next_test: "Unblock with an actual marked m=7 source point and source-derived adapter; do not transfer m=9 cusp data by analogy."
+      state: blocked
       falsifier: the target conductor or the chart delta is equated with the source-curve conductor.
 - id: m9-joint-source-graph
   consumer: ROW8C_GEOM_CONSUMPTION
@@ -845,14 +845,14 @@ packages:
   strategy: research/coord-20260926/replenishment/idea-selection-geometry.md
   jobs:
     cofactor-coupling:
-      result: "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-mixed-gradient-20260926/result.md"
+      result: "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-higher-module-boundary-control-20260926/result.md"
       state: narrowed
       task: Couple both primitive coordinate eliminants E_x and E_y through the actual graph ideal (U-P(X,Y),V-Q(X,Y))
         in the same source field; independent root pairings are forbidden. On one common resolution retain the entire
         nodal pullback Q^2-P(P+1)^2, every actual cofactor, all retained/missing primes and source/target infinity.
         Derive a mixed coefficient or module constraint beyond the marginal eliminant and complete factor-gradient
         identities, and test its persistence for one finite pair at arbitrary degree.
-      next_test: "Find a same-source mixed relation beyond marginal derivative and product-rule identities that persists at arbitrary support."
+      next_test: "Find a source-admitted higher multiplication or normal-extension relation constraining the complete m=9 cofactor."
 - id: joint-graph-literature
   consumer: ROW8C_GEOM_CONSUMPTION
   inputs:

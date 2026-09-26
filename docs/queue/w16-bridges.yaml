@@ -121,7 +121,8 @@ packages:
   falsifier: The source ratio is lost, the extension is not finite, a place is omitted, or a leading-form model replaces the complete derivation.
   jobs:
     rational-slice-family-review:
-      state: narrowed
+      state: done
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/rational-slice-family-review/actual-chart-next-test.md"
       candidate: research/coord-20260926/connector-global-bridges/proofs.md
       review_policy: Fresh independent mathematical review; include the new complete-curve fallback proof.
       task: >-
@@ -134,6 +135,7 @@ packages:
         the complete finite-dimensional exactness test; neither genus nor affine regularity decides the question.
     all-q-euler-adapter-review:
       state: narrowed
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/result-ell3.md"
       candidate: research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
       review_policy: Audit actual source and Kummer fields, not an abstract isomorphic ring.
       task: >-
@@ -141,11 +143,10 @@ packages:
         invariant A^k/B^h. Audit architecture-fallbacks.md section D general ell=w-d*(hk-h-k) compression
         and polynomial exact division. Distinguish q_out from q_chart and explicitly reject transport of
         constant eigenvalues through a nonconstant multiplier. Return the complete faithful field interface.
-      next_test: >-
-        A failed special-field adapter leaves the exact general Dhat available. Higher ell requires its own
-        full coefficient constraints, not an extrapolation of the affine-in-t equilibrium formulas.
+      next_test: "Derive actual ell>=3 membership constraints with j=b2*kappa*u; do not transfer the ell=2 affine-in-t calculation."
     q2-pure-beta-field-transfer:
       state: narrowed
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/next-test.md"
       candidate: research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md
       review_policy: Fresh independent reconstruction of source membership, polynomial eigenfunctions, all equilibrium strata and the separate n=2 calculation; author checks are not review.
       task: >-
@@ -158,15 +159,10 @@ packages:
         when 3*deg(a)<=n. On the same original source consume deg_y V(x)>=q_chart+1 and ell>=q_chart+2,
         not a guessed bound on P,Q. The old rational first integral remains valid and is NOT a polynomial pair.
         Preserve the separately pending source-delay-one and higher-delay chart proofs and all running packets.
-      next_test: >-
-        If accepted, do not rediscover the affine-a band: the q=2 pure-beta residual starts at deg_y H>=4.
-        Within the quadratic-x representation, keep a(0)!=0 and deg(a)>=2. For squarefree a use the exact
-        F divisibility and deg(F)<=deg(a)+2 system; for repeated roots first account for automatic factors
-        that are not equilibria. At deg_y H>=2*q_chart include the additional intersection generators.
-        Repair only a failed review stratum; preserve the older lower-strip theorem. No mixed-beta, e>1
-        or universal chart-coverage conclusion follows, and no new full-family solver or priority is introduced.
+      next_test: "Impose exact J2 and all later same-array Jacobian and membership rows; do not repeat the field derivation."
     q3-mixed-beta-field-transfer:
-      state: open
+      state: blocked
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/t0-same-array-next-discriminator-20260926.md"
       task: >-
         Retain the actual q=3,e=1 beta support {2,3,5}, all required lower support and same-array equations.
         Derive the complete polynomial chart field and its parameter strata. Test faithful finite-cover
@@ -176,26 +172,19 @@ packages:
         Separate original-source ell=2, conditionally excluded by the pending e>=2q barrier, from ell>=3.
         At a simple leading-source-slope root test the explicit q_new=1 chart construction. Recompute
         all partial degrees after exchanging source coordinates; selected chart entrance is not delay descent.
-      next_test: >-
-        Record every uncovered beta stratum for the singleton/general-q owners. An exact primitive refutes
-        this no-slice adapter only; preserve field identities and switch to the complete source-array route.
+      next_test: "Unblock after the packet supplies the same-source coefficient arrays and ordered lower rows for the q=3 test."
     all-prime-adapter-coverage:
-      state: open
+      state: narrowed
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/source-selector-and-branch-retest-20260926.md"
       task: >-
         Prove or delimit architecture-fallbacks.md A's quantified disjunction: every hypothetical noninverse
         supplies at least one ACTUAL prime satisfying an excluded model, or meets a direct global contradiction.
         Retain singleton, mixed-q, singular and higher-delay records. Match full hypothesis lists to the same
         original source. A finite list of predicates is not their exhaustive admission theorem.
-      next_test: >-
-        If universal chart exclusion fails, test the existing r=1 versus r>=2 split without requiring a
-        universal prime-count theorem. Reuse the exact same-source beta-bearing coupling. Do not require
-        reciprocal integrality after a direct source-complete exclusion, and do not infer a global degree
-        upper bound from its incompatible proposed lower bound.
-        Test the new exact split only after its reviews: ell=2 needs e>=2q, equality has an explicit
-        source-field descent, and ell>=3 simple roots construct actual q_new=1 primes. No theorem here
-        guarantees a simple root, bounds ell, or makes successive chart changes terminate.
+      next_test: "Apply reviewed ell=2 equality and ell>=3 simple-root results to source-wide singleton and r>=2 branches without assuming a universal selector."
     source-delay-one-barrier-review:
-      state: narrowed
+      state: done
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/source-delay-one-barrier-review/result.md"
       candidate: research/coord-20260926/connector-global-bridges/source-delay-one-slope-barrier.md
       review_policy: Fresh independent reconstruction of the original-source theorem and every equality-stratum transfer; exact checks are not review.
       task: >-
@@ -210,6 +199,7 @@ packages:
         conditional on its accepted inputs. Do not exclude any higher-delay or whole q2/q3 family.
     higher-delay-simple-root-review:
       state: narrowed
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/higher-delay-simple-root-review/source-euler-selector-result.md"
       candidate: research/coord-20260926/connector-global-bridges/higher-delay-simple-root-chart.md
       review_policy: Fresh independent reconstruction, including finite Newton termination and the actual-normalizer map.
       task: >-
@@ -218,7 +208,4 @@ packages:
         and residue kills only b1. Verify quasi-finiteness, the normalizer open immersion, finite
         boundary image and e_new=ell-1. Check the ell=3 selected-chart map and explicitly refuse
         to transport partial degrees or infer iterative delay descent without a separate proof.
-      next_test: >-
-        Return the precise chart-entrance theorem and its missing universal simple-root selector.
-        If actual-prime transfer fails, retain the proved polynomial extension and nonconstant boundary.
-        Hand changed-source degree recomputation to existing source/coverage owners, not a duplicate solver.
+      next_test: "Test for a source-wide simple-root selector using the full chart-entrance conditions; leading identities alone do not force one."

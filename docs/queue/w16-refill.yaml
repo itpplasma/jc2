@@ -45,8 +45,8 @@ packages:
       evidence_scope: A universal J2 primitive leaves only exceptional polynomial-image conditions. Imported author/Astra
         evidence; not fresh Luna certification.
       state: narrowed
-      result: "research/jobs/W16_REFILL/d1-obstruction-operator/second-layer-quotient/w1-second-layer-intersection-20260926/result.md"
-      next_test: "On valid (2,3), d>=3 arrays, decide the full R/J/H system with A2 slice, membership caps, endpoints and nonzero kappa, or exhibit a complete array."
+      result: "research/jobs/W16_REFILL/d1-obstruction-operator/second-layer-quotient/worker-second-layer-full-array-20260926/result.md"
+      next_test: "Decide the full (2,3), d>=3 R/J/H system with A2, all memberships, endpoints, and kappa!=0 on one pair."
     rootwise-to-global-image:
       task: Use the saturated local congruences and hatted infinity condition as one exact second-layer parameterization.
         Then prove a full-power/termination restriction on those affine fibres coupled to the retained low endpoint.
@@ -60,8 +60,8 @@ packages:
       evidence_scope: Fresh independent Luna review corrects H^Q_2 for d=1,p=2,q=3,deg(r)=3. Its leading u^-1 terms
         cancel; the complete same-array residual remains undecided. No full-array exclusion or source transfer follows.
       state: narrowed
-      result: "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/result.md"
-      next_test: "Solve or exclude the same-array R0-R6, K1-K2, E0, shared T/B3 endpoint system with all seven corrected membership rows and polynomial termination; do not infer a full polynomial from separate local solutions."
+      result: "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-corrected-global-image-20260926/result.md"
+      next_test: "Solve or exclude the corrected same-array R0-R6,K1-K2,E0,T/B3 system with all seven memberships and polynomial termination."
     rank-drop-stratification:
       task: Insert the actual shifted power coefficient for G2, eliminate the single scalar C, and retain saturated
         compatibility, all membership rows, high endpoint and a0_prime*b1-a1*b0_prime=kappa. The target is a nonzero
@@ -73,8 +73,8 @@ packages:
       evidence_scope: Uniform second-layer normal form removes the need for another local rank census. Imported author/Astra
         evidence; not fresh Luna certification.
       state: narrowed
-      result: "research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/worker-rank-drop-full-system-20260926/result.md"
-      next_test: "Saturate all power rows, remaining membership rows, and both endpoints with the repeated-root profile."
+      result: "research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/worker-repeated-root-rank-stratification-20260926/result.md"
+      next_test: "Saturate all remaining power rows, memberships, and endpoints on every repeated-root stratum while retaining kappa!=0."
     reverse-endpoint-operator:
       task: On the linear-C endpoint stratum eliminate finite corrections preserving A0,B0 and endpoint jets against
         every power-support row and nonzero-J forcing. Separate shared-simple-root and possible double-root strata.
@@ -86,8 +86,8 @@ packages:
       evidence_scope: Endpoint lifts exist but need not satisfy complete residual support. Imported author/Astra evidence;
         not fresh Luna certification.
       state: narrowed
-      result: "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/worker-reverse-endpoint-audit-20260926/result.md"
-      next_test: "Test full support, every literal H row, and exact nonzero constant J on the same saturated linear-C root strata."
+      result: "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/worker-full-support-root-strata-20260926/result.md"
+      next_test: "Combine all power/membership rows with exact nonzero J on the same saturated endpoint strata."
     resonance-orbit-test:
       task: Reopen only with a global finite-termination certificate nonzero on every fixed-C stratum, including C=0
         and all exceptional zeros. Do not normalize C to zero by target conjugacy. Keep one source and its degree profile
@@ -122,8 +122,8 @@ packages:
         not repeat the superseded finite-prefix task.
       strategy: research/coord-20260926/replenishment/idea-selection-w16.md
       state: narrowed
-      result: "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/lead-synthesis-20260926/result.md"
-      next_test: "Eliminate compatibility minors on every maximal-minor patch over repeated-root Euler/profile strata, or exhibit a full-array point."
+      result: "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/result-worker5-20260926.md"
+      next_test: "Eliminate the aligned repeated-root Euler stratum on every maximal-minor patch, including vanishing-minor loci."
     prefix-lift-boundary:
       task: Impose the proved first-face divisibility locus, then test the explicit common-root principal-part class
         including its boundary component against the complete pair. Do not choose constants independently at roots.
@@ -137,8 +137,8 @@ packages:
       evidence_scope: First-face divisibility and a common-root principal-part class replace independent jet choices.
         Imported author/Astra evidence; not fresh Luna certification.
       state: narrowed
-      result: "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-boundary-endpoint-decoupling-20260926/result.md"
-      next_test: "Resolve boundary principal parts against the complete power/J/membership system and termination."
+      result: "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-polynomial-termination-boundary-20260926/result.md"
+      next_test: "Move beyond the excluded fixed representative and test variable P with all power, Jacobian, membership, endpoint, and termination constraints."
 - id: c2-tail-intersection
   target: Find a genuine termination obstruction after the first zero-support row in the selected [3,1], delta=1, c2 nonzero branch, with even d>=4.
   consumer: W16_INTEGRALITY
@@ -206,8 +206,8 @@ packages:
       task: For the actual line s=a form the saturated off-diagonal equations P(a,t1)=P(a,t2), Q(a,t1)=Q(a,t2). Differentiate the same-pair equations transversely using J=kappa and derive the exact motion law of the collision scheme. Retain singular collisions and ramification of its parameter projection.
       falsifier: An immersed polynomial curve is assumed injective or the diagonal saturation is omitted.
       state: narrowed
-      result: "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/dzero-ramification-20260926.md"
-      next_test: "Resolve the full saturated D=0 scheme, including singular and nonreduced components, against later power/J/membership rows."
+      result: "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/fixed-line-dzero-narrowing-20260926.md"
+      next_test: "Extend the fixed s=0 D=0 elimination to moving collision fibres with full power, Jacobian, and membership rows."
     second-neighbourhood-matching:
       task: Audit the all-degree localization theorem and complete source adapter K=kP_t Q-hP Q_t=A(s)t+B(s). With a
         simple root of A, use the exact contradiction instead of another second-neighbourhood calculation. Repeated-root
@@ -223,8 +223,8 @@ packages:
       review_policy: Fresh independent Luna reconstruction of this exact frozen scope before controller promotion; do
         not repeat the superseded finite-prefix task.
       review_provenance: "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/independent-audit/provenance.json"
-      state: narrowed
-      result: "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/repeated-root-fiber-split-20260926/result.md"
+      state: done
+      result: "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/repeated-root-full-array-20260926/result.md"
       next_test: "Test both repeated-root branches against complete source arrays, literal membership, and every power/Jacobian row."
     collision-conductor-cost:
       task: Compute the conductor and delta-invariant contributions of the resonant line image from its exact polynomial parametrization, then derive which of these contributions constrain the transverse exact-J equations. Include infinity and distinguish self-intersections from nonprimitive parametrization.
@@ -234,8 +234,8 @@ packages:
     late-support-coefficient-ideal:
       task: Use the reviewed block [t^w]W_i=0 for i<=mL and its next nonzero coefficient to form the eliminated ideal on the transverse coefficients, retaining the full source degree and kappa saturation. Seek a relation beyond the known first off-line support identity, uniform in admissible d,h,k.
       falsifier: The first passing support relation is relabelled as a new obstruction.
-      state: narrowed
-      result: "research/jobs/W16_REFILL/resonant-line-thickenings/late-support-coefficient-ideal/support-maximum-audit.md"
+      state: done
+      result: "research/jobs/W16_REFILL/resonant-line-thickenings/late-support-coefficient-ideal/worker2-support-ideal-residue-check.md"
       next_test: "Test the support ideal and residue step without treating the known first relation as a new obstruction."
     parallel-line-consumer:
       task: Vary the actual affine source lines s=c while retaining the fixed global coordinate system and original chart memberships. Determine whether the resonant profile forces an injective restriction on any other line, or produce the exact off-diagonal condition preventing this. Apply the one-line theorem only after injectivity on an actual source line is proved.
@@ -252,7 +252,7 @@ packages:
       falsifier: Surviving finitely many rows is described as an actual source or failure of one array as a uniform exclusion.
       state: narrowed
       result: "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/result.md"
-      next_test: "Vary all degree-compatible lower jets and impose literal membership plus every power/Jacobian row; test whether the rank defect persists."
+      next_test: "Stratify the full 12-parameter lower-jet family under every support, Jacobian, membership, and endpoint row; samples are controls only."
 - id: delayed-cohomology-return
   target: Extract new forced differential obstructions after the first Kummer exactness test on G>=3 delayed q=1 profiles.
   consumer: W16_INTEGRALITY
@@ -297,8 +297,8 @@ packages:
       evidence_scope: Endpoint reduction leaves at most one scalar period obstruction. Imported author/Astra evidence;
         not fresh Luna certification.
       state: narrowed
-      result: "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/endpoint-uniform-restriction-20260926/result.md"
-      next_test: "Determine the nonzero-J scalar image from the complete power-and-membership system."
+      result: "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/constructible-scalar-image-20260926/result.md"
+      next_test: "Decide the three-root scalar image on the full kappa!=0 locus from the complete power and membership system."
     resonant-kernel-membership:
       task: Determine uniformly as P varies whether the nonzero constant class belongs to the complete Jacobian image
         on the exact finite membership space modulo the classified kernel. Then impose the full residual power-degree
@@ -349,8 +349,8 @@ packages:
       evidence_scope: Complete mate spectrum leaves one effective Jacobian scalar and a residual band. Imported author/Astra
         evidence; not fresh Luna certification.
       state: narrowed
-      result: "research/jobs/W16_REFILL/delayed-cohomology-return/row-return-semigroup/lower-row-joint-system-20260926/result.md"
-      next_test: "Find one same-P array satisfying every affine row, or prove the fixed-P consistency criterion fails uniformly."
+      result: "research/jobs/W16_REFILL/delayed-cohomology-return/row-return-semigroup/fixed-p-monomial-band-20260926/result-worker6-20260926.md"
+      next_test: "Resolve d=2,r=1 and lower-t shapes with corrected c^4 exponent u^12 A(1/u)^2 and every same-array row."
     two-chart-primitive-compatibility:
       task: Replace the mismatch search by a proof that an affine pole persists modulo homogeneous freedom under every
         permitted lower-P-array deformation. Preserve finite polynomial termination, exact Jacobian and both endpoint
@@ -384,8 +384,8 @@ packages:
       evidence_scope: The residue exceptional locus survives; a finite polynomial elliptic pencil is forced. Imported
         author/Astra evidence; not fresh Luna certification.
       state: narrowed
-      result: "research/jobs/W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus/endpoint-resultant/degree-bound.md"
-      next_test: "Sharpen endpoint-divided resultant bounds using all rows or derive an actual affine critical point."
+      result: "research/jobs/W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus/worker7-nonzero-resultant-endpoint-block-20260926.md"
+      next_test: "Decide whether constant or endpoint-supported resultant roots can occur, or force an affine critical point from all source rows."
 - id: q2-even-diagonal
   target: Resolve distinct compatibility mechanisms on the pure q=2,e=1,beta=w^2 residual R=d with even d>=4 and G>=3.
   consumer: W16_SCOPE_ASSEMBLY
@@ -513,8 +513,8 @@ packages:
       continuation_review_provenance: research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low-corrected/provenance.json
       note: >-
         Corrected continuation independently reviewed PASS WITH SCOPE. It gives the exact next same-pair Jacobian row, the root-stratified affine correction module, and its intersection with the whole-weight membership subspaces; the corrected coefficient ceiling is sharp. The existence or emptiness of this intersection for nonzero U remains open, so the parent task stays open. No chart admission, W16, or JC2 conclusion follows.
-      state: narrowed
-      result: "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/all-row-normalized-recurrence.md"
+      state: retired
+      result: "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/endpoint-low-tail-control.md"
       next_test: "Complete the recurrence with termination, every membership row, and both endpoints, or derive a uniform contradiction."
     negative-weight-bracket:
       task: On the subrange 2R<=d, determine all nonpositive leading-weight possibilities and the cross-weight terms needed for a constant bracket in I. Compare the exact allowed support with the named B2 halfspace exclusions and preserve mixed-weight repairs.
@@ -606,20 +606,20 @@ packages:
       task: For admitted e=2 charts after b2=0, separate beta support by residue classes modulo q and derive the first lower-row compatibility operator on the unchanged source coefficients. Test whether two nonzero residue classes impose incompatible corrections, preserving all permitted stabilizers and the actual source Jacobian.
       falsifier: Independent coefficient arrays are assigned to different beta residues.
       state: narrowed
-      result: "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/continuation-codex-luna-20260926/joint-system-no-go.md"
-      next_test: "Eliminate every H row jointly with the exact-J tower on the same arrays, or construct a complete compatible pair."
+      result: "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/continuation-codex-luna-20260926/top-row-narrowing.md"
+      next_test: "Use lower exact-J and literal membership rows with the top support congruence on one unchanged e=2 pair."
     generic-q-lower-jacobian:
       task: Derive the first genuinely forced lower-row identity in source coordinates for arbitrary admitted q,e,beta after the source terminal-degree reduction. Compare it with the full transformed determinant -q*kappa*u^(e-1); identify the exact extra terms that prevent using the selected q=1 R/J recurrence.
       falsifier: The transformed determinant is replaced by a nonzero constant in cover coordinates.
       state: narrowed
-      result: "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/result.md"
-      next_test: "Eliminate the full q>1 same-source system jointly, or prove actual q=1 admission in that frame."
+      result: "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/source-lower-row-reduction-20260926.md"
+      next_test: "Continue full H/J on the same arrays, treating the rho=dth-power exception and actual q=1 admission separately."
     distinct-q-common-array:
       task: For two actual admitted primes with unequal q values, stack their exact membership operators on one shared source coefficient vector and compute the first nontrivial joint image condition beyond the common-rho top bounds. Preserve the common Kummer normalization and aggregate coincident target images.
       falsifier: Each chart is solved independently and the resulting arrays are then combined.
       state: narrowed
-      result: "research/jobs/W16_REFILL/general-q-source-intersection/distinct-q-common-array/continuation-codex-luna-20260926/result.md"
-      next_test: "Derive a mismatch from admitted beta profiles, or impose all H and exact-J rows on the same P,Q arrays."
+      result: "research/jobs/W16_REFILL/general-q-source-intersection/distinct-q-common-array/continuation-codex-luna-full-system-20260926.md"
+      next_test: "Impose all H and D rows jointly on one actual pair; necessary beta profiles alone do not force mismatch."
     tail-profile-admission-test:
       task: Test whether the full source polynomial maps and exact-J beta residue force any actual missing prime into an already excluded tail class, using the complete set of primes rather than numerical profile witnesses. Return a genuine sufficient source predicate or an explicit missing implication with surviving admissible profiles.
       state: "done"
@@ -717,8 +717,8 @@ packages:
       evidence_scope: The collision pencil has an explicit properness criterion but no empty-fibre producer. Imported
         author/Astra evidence; not fresh Luna certification.
       state: narrowed
-      result: "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/luna-exceptional-row-derivative-20260926/result.md"
-      next_test: "Propagate all exceptional rows through saturated endpoints and roots of rho; prove rank zero or an empty fibre."
+      result: "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/luna-transverse-jet-ledger-20260926/result.md"
+      next_test: "Resolve the remaining case where both root-specialized component degrees are at least two, retaining all endpoints and source data."
     fixed-list-generator-change:
       task: Reopen only with an additional condition from the unchanged polynomial P,Q placing the constant target frame
         in G_A, or a justified normalized/minimal generating list with a new bound. The proposed bound must survive
@@ -749,8 +749,8 @@ packages:
       freeze: research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/astra-xhigh-20260926T013522Z/freeze.json
       evidence_scope: Forced denominator zeros do not pay the proposed conductor/ramification cost. Imported author/Astra
         evidence; not fresh Luna certification.
-      state: narrowed
-      result: "research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/same-source-secants-conductor-20260926/result.md"
+      state: retired
+      result: "research/jobs/W16_REFILL/interior-cancellation-obstruction/source-curve-ramification-length/closure-divisor-connection-20260926.md"
       next_test: "Resolve exceptional omitted source lines or prove off-diagonal incidence empty."
 - id: content-fibre-joint-elimination
   target: >-
@@ -815,8 +815,8 @@ packages:
         correction Z and P(a,t)=0 identically.
       falsifier: an exact prefix with a content root at the marked point.
       state: narrowed
-      result: "research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926/result.md"
-      next_test: "Solve or exclude the full same-array system with a marked content root and every power, Jacobian, and membership row."
+      result: "research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-marked-root-full-system-20260926/result.md"
+      next_test: "Use only reviewed v4 reciprocal-variable rows to decide full same-array compatibility with a marked content root."
     content-boundary-control:
       task: >-
         Construct or refute an exact finite same-pair control with Pi!=1 satisfying the fibre
@@ -935,8 +935,8 @@ packages:
       evidence_scope: Class-rank and principal-open criteria leave q=1,e>=3. Imported author/Astra evidence; not fresh
         Luna certification.
       state: narrowed
-      result: "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/continuation-singleton-support-codex-20260926/result.md"
-      next_test: "Eliminate same-array membership, endpoints, and constant-J for q=1,e>=3, or exhibit a complete actual-source array."
+      result: "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/continuation-single-prime-codex-luna-20260926/result.md"
+      next_test: "Eliminate or realize the full q=1,e>=3 same-source array; the class-only hostile family is not a Keller source."
     single-prime-stabilizer:
       task: Reopen only with an actual source-induced symmetry outside the classified stabilizer or a new restriction
         on the complete target image curve. Show why the whole polynomial source produces it; more regular-lattice or

@@ -586,7 +586,7 @@ packages:
         For 0<beta<M derive rho=M-beta exactly and test whether the gap q-M=beta is attainable with P|_E
         finite nonconstant, or prove A_E>M+rho strictly.
       result: "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/result.md"
-      next_test: "Exclude or realize remaining positive gaps 1<=q-M<=beta-1 on an actual polynomial Keller source."
+      next_test: "Find a source-wide restriction on the remaining positive-gap range 1<=e<=beta-1 while retaining every branch."
       review: "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/review-independent-luna/review.md"
       review_provenance: "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/review-independent-luna/provenance.md"
       evidence_scope: "Fresh Luna PASS WITH SCOPE: the unequal endpoint q-M=beta is excluded under the stated source hypotheses; remaining positive gaps are open."
@@ -598,7 +598,7 @@ packages:
         For beta=M>=2 and c!=0 test whether vanishing of M*U*dV/dt-rho*V*dU/dt at order M+rho-1 is
         compatible with the Keller identity and nonconstant P|_E.
       result: "research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/result.md"
-      next_test: "Determine whether whole-plane polynomial extension excludes or realizes strict-triangle equal-pole profiles."
+      next_test: "Resolve whole-plane polynomial extension versus strict-triangle equal-pole profiles, with a cancellation-depth bound or actual source control."
       state: narrowed
       falsifier: a source-valid local model with rho<M.
     y-chart-symmetry:
@@ -607,14 +607,14 @@ packages:
         inequality, testing whether it improves q<=2M-1.
       result: "research/jobs/UFC/volume-discrepancy-profile/y-chart-symmetry/result.md"
       next_test: "Find a source-derived reason for rho>=2 or a stronger inequality."
-      state: narrowed
+      state: done
       falsifier: the two chart inequalities coincide identically.
     g10b-survivor-coupling:
       task: >-
         Evaluate q=3M-A_E on the G10b survivor E over the common derivative basepoint and record which
         (M,rho,delta) triples survive (6).
       result: "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/result.md"
-      next_test: "Exclude or realize residual G10b center profiles on an actual source, retaining the unequal-endpoint exclusion."
+      next_test: "Complete independent Luna review, then test actual-source realization or exclusion of the residual G10b profile."
       state: narrowed
       falsifier: no (M,rho) value is excluded for E.
     hq-symmetric-bound:
@@ -622,7 +622,7 @@ packages:
         Prove the H_Q statement (P pole, Q finite) and test whether a divisor polar for both outputs
         satisfies both bounds jointly against the G08 dictionary.
       result: "research/jobs/UFC/volume-discrepancy-profile/hq-symmetric-bound/result.md"
-      next_test: "Find an actual polynomial-source H_Q valuation with p>M or a source theorem excluding it."
+      next_test: "Derive an actual polynomial-source H_Q valuation with p>M or prove a source theorem excluding it."
       state: narrowed
       falsifier: the two bounds are inconsistent on a both-polar divisor.
     rational-control-suite:
@@ -631,7 +631,7 @@ packages:
         exact A_E values to certify where each bound uses polynomial extension.
       result: "research/jobs/UFC/volume-discrepancy-profile/rational-control-suite/result.md"
       next_test: "Find a source-valid restriction ruling out the Kummer endpoint mechanism despite the rational controls’ affine poles."
-      state: narrowed
+      state: retired
       falsifier: a bound holding unchanged on a control with affine poles.
 - id: label-transport
   target: >-
