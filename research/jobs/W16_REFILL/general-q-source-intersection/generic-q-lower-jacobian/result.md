@@ -65,7 +65,7 @@ The source membership coefficients feeding these rows, for an output
 `F=sum_(j=0)^D f_j(x)y^j`, are exactly
 
 ```text
-A_l(u) = u^(-nD) H_(l,F)(u^(-1)),
+A_l(u) = u^(nD) H_(l,F)(u^(-1)),
 H_(l,F)(w) = sum_(j=l)^D binom(j,l) f_j(w^q)
                      (-beta(w))^(j-l) w^(n*(D-j)),
 0<=l<=D.
@@ -108,7 +108,7 @@ any cover coefficient as a source coefficient. For one actual chart let
 `n=q+e`; for the unchanged terminal source outputs of y-degrees `p,s`, put
 
 ```text
-U_l(w)=w^(n*p) H_(l,P)(w),   V_l(w)=w^(n*s) H_(l,Q)(w),  l=0,1.
+U_l(w)=w^(-n*p) H_(l,P)(w),   V_l(w)=w^(-n*s) H_(l,Q)(w),  l=0,1.
 ```
 
 These are simply `A_l(1/w), B_l(1/w)` as Laurent polynomials. Substituting
