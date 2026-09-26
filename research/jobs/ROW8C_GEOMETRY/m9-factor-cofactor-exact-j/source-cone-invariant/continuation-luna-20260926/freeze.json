@@ -1,0 +1,25 @@
+{
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "scope": "ROW8C_GEOM_CONSUMPTION; shortlist-08 exact-cone coefficient projection for the unchanged m=9 source pair/factors",
+  "status": "scoped-no-go-for-fixed-layer-or-finite-coefficient-projection; no promotion",
+  "inputs": {
+    "shortlist08_corrigendum.md": "0615bcd823d1de96fba10700868eca7d3a9112d17ae2ca0d8556641fd418a999",
+    "shortlist08_review.md": "7e0e687ec36c9d268027da60077bd28bd7f519d830b75823f15a5fb9d09b2f69",
+    "shortlist01_result.md": "2b3578521083513c8c635e0a6ab2c4e58502b77f552f0029a5f4631cd115607f",
+    "shortlist01_review.md": "19995686281ec3517c5d0c76d7c8a7b583becd9287537d7164056d74b76531eb",
+    "factorwise_result.md": "306190bb55c33a0f4087d5eb54e91a8dee0f6d16fc615668c21882acfd7e7051",
+    "factorwise_review.md": "41cf21c5d21074643d15d187497d4fded993c3dcc7281790a3d8b373c2f0af68"
+  },
+  "result": {
+    "path": "result.md",
+    "sha256": "c55c0ab5878dfb716f02f7c68fbd9c653a6eaac25b79e4ae3e8595f4b4d1a564"
+  },
+  "add_only_patch": {
+    "path": "candidate.patch",
+    "paths": ["research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-luna-20260926/result.md"],
+    "sha256": "9b0d7f1d87b7dbd15b91b2266b5d119da1451fa80567ea940595f416bdca71f0",
+    "reproduce": "git diff --no-index -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-luna-20260926/result.md"
+  },
+  "no_tests": true,
+  "fresh_independent_luna_review_required_before_promotion": true
+}

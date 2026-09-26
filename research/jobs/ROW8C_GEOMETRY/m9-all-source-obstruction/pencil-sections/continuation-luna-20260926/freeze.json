@@ -1,0 +1,17 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections",
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "scope": "Same actual m=9 factor and full-cofactor exact-J divisor ledger; no promotion or shared-state edits",
+  "result": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-luna-20260926/result.md",
+  "result_sha256": "b85ab6f3f48df70d2450b8b02316c4055df01afbbedf51535fc8b69c284d536b",
+  "candidate_patch": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-luna-20260926/candidate.patch",
+  "candidate_patch_sha256": "972e7d7a974a081e46f019af0d3b97a19127fba3cdb7125cbf769e120520bc74",
+  "patch_digest_definition": "SHA-256 of unified add-file patch for result.md",
+  "input_sha256": {
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/luna-exact-j-infinity-20260926/result.md": "6d111dcc0af7edc43aaf3d6a2f081292457e3910ad76101692fd5dbba70a694e",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md": "0628d293a67c9cff3f7c828118a8db9c851045952e6de3fcf818e984d676dce7"
+  },
+  "status": "narrowed; exact divisor equations derive from the existing same-source exact-J identities; fresh independent review required",
+  "disposition": "All finite-place orders are classified, while infinity pole sums are fixed at 3 delta and 4 delta. The split among cofactor and gradients remains free at infinity and delta is unbounded by these identities.",
+  "no_tests": true
+}

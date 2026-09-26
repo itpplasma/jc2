@@ -1,0 +1,26 @@
+{
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "worktree_patch": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/continuation-luna-20260926/candidate.patch",
+  "worktree_patch_sha256": "876d9bcd82beb97ead2ca87a5cc9cd7cdffee475214edc76efb16e3d99a10ebd",
+  "result": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/continuation-luna-20260926/result.md",
+  "result_sha256": "27e6a650301db4b8689a8ca8f4061f889350e09a258204365e84e8a75d1b974b",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-luna-20260926/result.md",
+      "sha256": "c55c0ab5878dfb716f02f7c68fbd9c653a6eaac25b79e4ae3e8595f4b4d1a564"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/corrigendum.md",
+      "sha256": "0615bcd823d1de96fba10700868eca7d3a9112d17ae2ca0d8556641fd418a999"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/result.md",
+      "sha256": "2b3578521083513c8c635e0a6ab2c4e58502b77f552f0029a5f4631cd115607f"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/review-luna-low/review.md",
+      "sha256": "19995686281ec3517c5d0c76d7c8a7b583becd9287537d7164056d74b76531eb"
+    }
+  ],
+  "status": "scoped logical block; no source-polynomial control claimed"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "AUTHOR-LEVEL; fresh independent Luna review required; not promoted",
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality",
+  "claim": "Endpoint multiplier lambda generates the conductor of C[p,q] in C[x], so unfiltered membership of lambda*H(p,q) is automatic; degree-filtered membership remains open.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/endpoint-normal-derivative-20260926/result.md",
+      "sha256": "586ccbeb38484e52d150519680c8536c1bb083cec9a792a597e9da7c788e5fe4"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md",
+      "sha256": "aaacf5c55ec2de9814b872154b98f1a6a2e355973882e093911b018597b15ca0"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-luna-20260926/result.md",
+    "sha256": "81399acc4a83148a9aaf48e0fa418c2b84fae34b0b48e1d53f5be3aad9c265c4"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "ef1acec66c068fb68da5e48d4b529396c358800ee6f205e3e49561c4ae3e483f",
+    "reproduce": "git diff --no-index -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-luna-20260926/result.md; hash stdout (exit 1 expected)"
+  },
+  "review_scope": [
+    "endpoint map finite/birational normalization",
+    "conductor via finite duality and pulled-back dualizing differential",
+    "filtered degree obstruction remains undetermined"
+  ]
+}

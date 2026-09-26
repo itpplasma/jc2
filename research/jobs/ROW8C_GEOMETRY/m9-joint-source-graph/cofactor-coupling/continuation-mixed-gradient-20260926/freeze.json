@@ -1,0 +1,48 @@
+{
+  "status": "WORKER SCOPED REDUCTION/NO-GO; fresh independent Luna review required; not promoted",
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling",
+  "claim": "The direct same-source mixed determinant of the primitive x- and y-eliminants equals the product of their z-derivatives divided by J; when J=1 this is precisely the differentiated exact-J identity. The complete pullback cofactor gradients add only product-rule identities and give no further divisor restriction by themselves.",
+  "inputs": [
+    {
+      "path": "research/coord-20260926/replenishment/idea-selection-geometry.md",
+      "sha256": "c0983036c64e0dfec61bb8d9c4ffa2421ff662a9398928f886dfd7e3110a2a05"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "f6f783c3c98d737cf9edc64431eb85cc038b5a2957cccf775b87da43b64a1893"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "0628d293a67c9cff3f7c828118a8db9c851045952e6de3fcf818e984d676dce7"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/codex-luna-exact-jacobian-20260926/result.md",
+      "sha256": "8fffe475da05e86cd4f8df4ee59d6aeb73ffcee4b46398b048255dbcad132389"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/codex-luna-full-factor-divisor-20260926/result.md",
+      "sha256": "885a5d98e0e06ae4945849c0c0101f5fa217a5f941f9d66c694b6e68b91cfbfc"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/intersection-luna-check-20260926/result.md",
+      "sha256": "717101d92c1826c4cf632169de960d4c09162194864725d09cffa29c58481e69"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-mixed-gradient-20260926/result.md",
+    "sha256": "6718ecea2a3b086a6fc1669ed1fa237ad2e82721071fae4f376234a039d988bd"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "81d725b2caf9ca9f657d580936bf3630db1bdfee924b5b467f56de10b147ca43",
+    "reproduce": "From repository root: git diff --no-index --no-ext-diff --no-color -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-mixed-gradient-20260926/result.md | sha256sum; freeze.json excluded. This hashes only the owned result artifact, not unrelated shared worktree changes."
+  },
+  "review_scope": [
+    "derivation and orientation/sign of the mixed determinant from both marginal derivative identities",
+    "whether the determinant is only the exact-J equation in the common source field",
+    "cofactor gradient scope on the full nodal pullback and persistence under resolution",
+    "control calculations for the arbitrary-a non-Keller family and the degree-46 missing-pair gate",
+    "finite two-chart jet interpretation and stated scope limits"
+  ]
+}

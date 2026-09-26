@@ -1,0 +1,26 @@
+{
+  "status": "WORKER RESULT; independent review pending",
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "inputs": {
+    "prior_full_factor_divisor": {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/codex-luna-full-factor-divisor-20260926/result.md",
+      "sha256": "885a5d98e0e06ae4945849c0c0101f5fa217a5f941f9d66c694b6e68b91cfbfc"
+    },
+    "prior_independent_review": {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/intersection-luna-check-20260926/result.md",
+      "sha256": "717101d92c1826c4cf632169de960d4c09162194864725d09cffa29c58481e69"
+    },
+    "paired_bound": {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "4c732d793be708cc8dea21a520d6f79ac05dcb7df852113aa494d7988a656802"
+    }
+  },
+  "outputs": {
+    "result.md": "caeb97e5db2b522ff76b6b5ec1466e6eee55e3dd8dde7a87c49ee1aefcb32851"
+  },
+  "owned_addition_patch": {
+    "sha256": "1ecb13957ac69457426a96662707c182c1eb080ecc41439a31f85854fb128226",
+    "recipe": "From repository root: git diff --no-index --no-ext-diff --no-color -- /dev/null research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/continuation-luna-20260926/result.md | sha256sum; freeze.json is excluded."
+  },
+  "scope": "Natural principal-ideal/divisor and polynomial Bezout no-go for the assigned m=9 exact-J factor-block test; no shared state or promotion."
+}

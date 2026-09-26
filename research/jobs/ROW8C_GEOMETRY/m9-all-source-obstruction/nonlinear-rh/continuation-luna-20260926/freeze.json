@@ -1,0 +1,31 @@
+{
+  "capsule": "ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh",
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "candidate": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-luna-20260926/result.md",
+  "candidate_sha256": "93639df41ce65483efd8804853b939a7a4cf414432a20b100a2cfd57f2df5158",
+  "worktree_patch_sha256": "5cd9370d03851d27e09b2a2a503ed60797e068cec950dabb49a5a9c31245cefb",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/luna-endpoint-intersection-20260926/result.md",
+      "sha256": "77d787486a664c1d13dab487147572459d78118ecd9038d68455c2e755dba3b1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md",
+      "sha256": "ae42573acc610f467e7117c3a65eb21babbd74c779fd8b96ae7d18073c43bc42"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md",
+      "sha256": "cfc00fc048df4374e7e249a90feb11d8efe4c3073296cecb7d26eebb1055006d"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "6c376fe81112205abbd4c7d0403c20e7924290b92b8deb9dea447499c7a3c9b2"
+    }
+  ],
+  "result": "scoped-no-go",
+  "scope": "Fixed finite chart order on the specified two-chart carrier, preserving the seven m=9 adapters and source-polynomial membership; no exact global J=1 pair, full-normalizer exhaustion, or endpoint violation is established."
+}
