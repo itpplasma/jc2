@@ -94,3 +94,115 @@ obtained, and no claim is made about actual chart admission, other profiles,
 or W16 closure. The requested global mechanism remains open at the step of
 proving that this saturated ideal is empty or finding an exact full-array
 point in it.
+
+## Uniform completion from the full-array Newton support argument
+
+**Author claim under lead audit: conditional exact exclusion.** The argument
+would exclude the full resonant simple-root coefficient system uniformly if
+its Newton-support bound applies to every monomial in the actual arrays. The
+lead audit below has not verified that bridge, so the exclusion is not adopted
+as established. The finite `d=6,h=2,k=3` second-row rejection above remains
+valid only for that particular jet.
+
+Keep the selected carrier `I=C[t,st,s^2*t,c]`, `c=s+s^3*t`, the same
+`P,Q in I`, `J_(s,t)(P,Q)=kappa!=0`, and `d=2m>=6`, `gcd(h,k)=1`,
+`h,k>=2`. Put `x=s-a`, `z=1/t`, and write the actual arrays
+
+```text
+P=t^p A(x,z), Q=t^q B(x,z), W=Q^h-lambda P^k=t^w G(x,z),
+p=2mh, q=2mk, rho=m(hk-h-k)+1, w=2rho, D=p+q-2.
+```
+All rows through these actual source degrees, including both endpoints and
+zero padding, are retained. The full same-array power and Jacobian identities
+are
+
+```text
+B^h-lambda A^k=z^D G,
+A_x(wG-zG_z)-(pA-zA_z)G_x=h*kappa*z*B^(h-1).
+```
+The first follows from the full power identity; the second from
+`J(P,W)=h*kappa*Q^(h-1)`. No chosen mate or line pair is substituted.
+Every literal membership row remains imposed on the unchanged `P,Q in I`;
+only the consequence `P,Q in C[s,t]` is needed in the argument that follows.
+
+For each monomial `x^v z^i`, `i>0`, in A, B, G assign respectively
+`(mh-v)/i`, `(mk-v)/i`, `(rho-v)/i`, and let `r` be the maximum of these
+finitely many values and zero. If `r>1/2`, take the lowest weighted forms
+`F,V,H` for weights `(wt(x),wt(z))=(1,r)`. They have weights `mh,mk,rho`
+and contain the nonzero leading monomials `alpha*x^(mh)`, `beta*x^(mk)`,
+`gamma*x^rho`; at least one has another term. The lowest-weight parts of
+the full identities give
+
+```text
+V^h=lambda F^k,
+F_x(wH-zH_z)-(pF-zF_z)H_x=0,
+```
+since `D*r+rho-h*mk=D*(r-1/2)>0` and the Jacobian forcing has weight
+`mh+rho-1+r`, strictly above the possible left-side weight `mh+rho-1`.
+Weighted Euler identities reduce the second equation to
+
+```text
+(2-1/r)*(rho*F_x*H-mh*F*H_x)=0.
+```
+Thus `F^rho/H^(mh)` is independent of x. Comparing its x-leading
+coefficient, then using UFD and `gcd(h,k)=1`, `gcd(m,rho)=1`, gives
+
+```text
+(F/alpha)^rho=(H/gamma)^(mh), (V/beta)^h=(F/alpha)^k,
+F=alpha*T^(mh), V=beta*T^(mk), H=gamma*T^rho,
+```
+where T is monic in x of degree one. Write `T=x+f(z)`. Weighted
+homogeneity, using the coefficient of `x^(mh-1)`, gives `f=bz^n`,
+`nr=1`, `b!=0`; since `r>1/2`, `n=1` and `r=1`.
+
+Translate once, `x=y-bz`. This preserves both full identities exactly; the
+added `-b` terms in the z derivatives cancel in the Jacobian identity. The
+least total-degree forms become the pure leading powers of y. If the new
+maximum support ratio were still greater than `1/2`, the same argument would
+force it to equal 1, contradicting those pure leading forms. Therefore after
+this possible translation every monomial `y^v z^i` satisfies
+
+```text
+2v+i>=2mh in A,   2v+i>=2mk in B,   2v+i>=2rho in G.
+```
+This is a complete-support conclusion, uniform in m,h,k, rather than a
+finite list of next rows.
+
+Substitute `y=Yz^2` and divide by the original powers of z. The same
+functions extend as polynomials
+`Ptilde(Y,z)=P(a-bz+Yz^2,1/z)` and similarly for Q. On `z!=0` the inverse
+is `z=1/t`, `Y=(s-a)t^2+b*t`; the source pair and its membership rows are
+unchanged. The polynomial one-form `P dQ-kappa*s dt` is closed and has a
+polynomial primitive K. Pull it back and restrict to `Y=0`. A polynomial
+differential and the derivative of a Laurent polynomial have zero residue,
+whereas `s dt=(-a z^-2+b z^-1)dz`; hence `kappa*b=0`, so `b=0`. At this
+endpoint `P(a,1/z),Q(a,1/z)` are polynomials in z and, from the original
+pair, in `z^-1`, so both are constant. Then both t-derivatives vanish on
+`s=a`, contradicting `J=kappa!=0`.
+
+The candidate claims this eliminates the complete same-pair support ideal
+under the stated simple-root hypotheses. It does not prove chart admission or
+close W16/JC2, and it does not cover other root profiles or q>1. The referenced
+independent review is not treated as resolving the lead audit below.
+
+## Lead audit: support-maximum bridge unresolved
+
+The Newton-support construction defines its maximum using `(e-v)/i` only
+for `i>0`, then treats the resulting forms as if every array monomial has
+ordinary positive weight `v+r*i<=e`. This does not account for `i=0,v>e`
+or `i>0,v>e`: those terms are omitted from the maximum, while their positive
+weight can exceed `e`. The exact coefficient ring alone does not remove them.
+For example, with `p=2mh`, the allowed member `c^(p-1)` of
+`I=C[t,st,s^2*t,c]` has a `t^(p-1)` coefficient `s^(3p-3)`. Adding it to a
+polynomial with fixed top coefficient `alpha*(s-a)^(mh)` preserves that top
+coefficient and membership but creates an `A` support monomial
+`x^(3p-3)z`, with exponent `v>nu=mh`. This is a control against deriving
+the claimed bound from source membership and top root order alone; it is not
+a solution of the coupled power/Jacobian system.
+
+The decisive missing bridge is either (i) a proof from the full same-pair
+identities and literal rows that all omitted high-`v` terms vanish (or cannot
+enter the selected initial form), or (ii) a corrected Newton filtration that
+includes them and still yields the claimed identities. Until then, the
+residue contradiction and chart extension are valid only conditional on the
+support inequalities, and no full-array exclusion follows from this packet.
