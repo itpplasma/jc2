@@ -2,9 +2,10 @@
 
 26 September 2026. Conditional on the reviewed chart intersection, this packet
 freezes the full coefficient elimination problem at fixed degrees and gives an
-unbounded exact control family for its high-end proportionality plus low-end
+unbounded exact control family on every strict subdiagonal stratum
+`0<=R<d`, including `R=0`, for its high-end proportionality plus low-end
 constant-Jacobian subsystem. Thus that two-end subsystem has no degree-uniform
-contradiction under the current hypotheses. The full intermediate Jacobian
+contradiction on the requested strict subdiagonal range. The full intermediate Jacobian
 rows remain unresolved.
 
 ## Conditional chart and surviving profiles
@@ -32,9 +33,9 @@ R=deg(rho), G=gcd(d,R)>=3, 2R<=3d.
 ```
 
 The reviewed all-row endpoint test has already removed `R>d` and odd `R=d`.
-This packet handles every profile that test leaves: `R=0`; `0<R<d`; and
-`R=d` with even `d`. In the latter case `G=d>=3`. Scale alpha and gamma into
-the arrays below; both are arbitrary nonzero constants.
+This packet handles the requested strict subdiagonal profiles `R=0` and
+`0<R<d`. The separate diagonal `R=d` even case is outside this capsule. Scale
+alpha and gamma into the arrays below; both are arbitrary nonzero constants.
 
 ## Exact fixed-degree elimination problem
 
@@ -98,11 +99,9 @@ For the second case `d-2M_a>=0`; it equals `2(d-a)` when
 The corresponding weight polynomial is divisible by
 `(z+1)^M_a`; blocks for distinct `a` have distinct weights. Hence
 `H_d,rho` has exact q=2 membership, degree `d`, and leading coefficient
-`rho(X)`. The formula includes `R=0` without a completion, and `R=d` even;
-at `a=d`, the block is `(z^2-1)^(d/2)`, so its possible `Y^0` term is
-constant in `X`.
+`rho(X)`. For `R=0`, this formula is the single block `rho*Y^d`.
 
-For any fixed `kappa!=0`, let
+For `0<=R<d` and any fixed `kappa!=0`, let
 
 ```text
 B(X,Y)=X^2Y^2-X,
@@ -118,19 +117,19 @@ proportionality equations, including the `R>0` relation
 `B_(s-1)=0` proportional to `A_(p-1)=0`, hold. The constants `alpha,gamma`
 are arbitrary nonzero leading factors.
 
-At the other end, `P_0=alpha*H(X,0)^h+kappa*X`, `P_1=0`, and `Q_1=1`.
-For `R=d` even, `H(X,0)` is constant; in the other surviving cases it is
-zero. Also `Q_0` is constant (zero except possibly in that even-diagonal
-case). Consequently the exact constant row is
+At the other end, since `R<d`, no block of `H` contains `Y^0`; hence
+`H(X,0)=0`. Therefore `P_0=kappa*X`, `P_1=0`, and `Q_1=1`. The exact
+constant row is
 
 ```text
 J_0=P_0' Q_1-P_1 Q_0'=kappa.
 ```
 
-Thus, for unbounded families of allowed `d,h,k,R` and arbitrary nonconstant
-`rho` where `R>0`, the all-row membership predicates, the prescribed top
-forms, the high-end first-subdiagonal proportionality, and the nonzero
-constant Jacobian row are simultaneously compatible. This is a precise
+Thus, for unbounded families of allowed `d,h,k,R` with `0<=R<d`, and
+arbitrary `rho` of degree `R` (including constant `rho` at `R=0`), the
+all-row membership predicates, the prescribed top forms, the high-end
+first-subdiagonal proportionality, and the nonzero constant Jacobian row are
+simultaneously compatible. This is a precise
 counterfamily to a degree-independent eliminant using only these two ends.
 
 The full Jacobian is explicitly
@@ -156,11 +155,15 @@ recurrence. No global support inference is made from B2 grading.
 
 The exact next eliminant must include the interior rows `J_m=0` for all
 `1<=m<=p+s-1` on the same coefficient arrays. The family above shows why
-the top proportionality plus `J_0=kappa` is insufficient; it does not show
-that an eliminant containing every interior row is impossible. The unresolved
-question is whether that full family of degree-dependent systems admits a
-uniform algebraic certificate, or a nontrivial compatible solution, under
-only the current chart and terminal-profile hypotheses.
+the top proportionality plus `J_0=kappa` is insufficient across `0<=R<d`;
+it does not show that an eliminant containing every interior row is impossible.
+For example, `d=6n`, `R=3n`, `h=2`, `k=3`, and any `rho` of degree `3n`
+give an unbounded nonconstant family with `gcd(d,R)=3n>=3`; the constant
+case is also covered by `R=0` and `d=3n`. The unresolved question is whether
+the full family of degree-dependent systems admits a uniform algebraic
+certificate, or a nontrivial compatible solution, under only the current
+chart and terminal-profile hypotheses. The even-diagonal `R=d` case is outside
+this capsule.
 
 ## Status and nonclaims
 

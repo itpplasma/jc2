@@ -40,7 +40,6 @@ def jac(F, G):
 profiles = [
     (6, 0, 2, 3, 1),
     (6, 3, 2, 3, X**3 + 2*X + 1),
-    (6, 6, 2, 3, X**6),
 ]
 for d, R, h, k, rho in profiles:
     rho = s.sympify(rho)
@@ -53,8 +52,8 @@ for d, R, h, k, rho in profiles:
     check_member(P)
     check_member(Q)
     p, q = d*h, d*k
-    assert s.Poly(P, Y).coeff_monomial(Y**p) == rho**h
-    assert s.Poly(Q, Y).coeff_monomial(Y**q) == rho**k
+    assert s.expand(s.Poly(P, Y).coeff_monomial(Y**p) - rho**h) == 0
+    assert s.expand(s.Poly(Q, Y).coeff_monomial(Y**q) - rho**k) == 0
     assert s.Poly(P, Y).coeff_monomial(Y**(p-1)) == 0
     assert s.Poly(Q, Y).coeff_monomial(Y**(q-1)) == 0
     J = jac(P, Q)
