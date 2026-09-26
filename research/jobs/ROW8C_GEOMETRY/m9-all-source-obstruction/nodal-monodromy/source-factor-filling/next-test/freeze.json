@@ -1,0 +1,12 @@
+{
+  "status": "WORKER EVIDENCE; review required before integration",
+  "assignment_base_commit": "758f8c25d50eb25e81d7069b3e4926b6f28b0aa6",
+  "observed_head_at_freeze": "758f8c25d50eb25e81d7069b3e4926b6f28b0aa6",
+  "scope": "Check whether the frozen m=9 carrier determines actual pullback factors and common based source meridians",
+  "input_packet": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/source-factor-filling/result.md",
+  "reviewed_context": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-independent-luna/review.md",
+  "result_sha256": "b1c8e7f0ff66e9f29098bb61095d987ce661c0a136b65f3879b899d73573e7df",
+  "patch_sha256": "afbd4574304ac791b23585228cc8a2794ce511694eac7379630400557013d5b7",
+  "patch_digest_command": "git diff --no-index -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/source-factor-filling/next-test/result.md | sha256sum",
+  "disposition": "Precise data block; no actual-source character obstruction or m=9 exclusion claimed"
+}

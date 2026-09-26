@@ -1,0 +1,11 @@
+{
+  "status": "WORKER EVIDENCE; review required before integration",
+  "assignment_base_commit": "0b6d8451eb46f106ff05ab402b23a734aad01e44",
+  "observed_head_at_freeze": "758f8c25d50eb25e81d7069b3e4926b6f28b0aa6",
+  "scope": "Evaluate the complete scalar discriminant/Euler mechanism on the same frozen m=9 source as far as actual component data permit",
+  "input_packet": "research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/continuation-componentwise-20260926/result.md",
+  "result_sha256": "b52a5717b1ac164f20a3b16351b3a2fc9ed0a77ebeaa28256e3e855c55cc1a8d",
+  "patch_sha256": "eb1f48e24fd414cdd5cf9273acd3aa265b260bc10c78ec6b5cd3aa273601029c",
+  "patch_digest_command": "git diff --no-index -- /dev/null research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/continuation-componentwise-20260926/result.md | sha256sum",
+  "disposition": "Known two components evaluated; full finite discriminant blocked; infinity reduction conditional on fresh review"
+}

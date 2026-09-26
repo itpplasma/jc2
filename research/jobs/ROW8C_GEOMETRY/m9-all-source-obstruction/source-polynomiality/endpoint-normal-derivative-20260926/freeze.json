@@ -1,0 +1,11 @@
+{
+  "status": "WORKER EVIDENCE; review required before integration",
+  "assignment_base_commit": "0b6d8451eb46f106ff05ab402b23a734aad01e44",
+  "observed_head_at_freeze": "758f8c25d50eb25e81d7069b3e4926b6f28b0aa6",
+  "scope": "Derive the endpoint normal derivative condition for the first positive eliminant coefficient on the unchanged m=9 Keller source",
+  "input_packet": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/endpoint-normal-derivative-20260926/result.md",
+  "result_sha256": "586ccbeb38484e52d150519680c8536c1bb083cec9a792a597e9da7c788e5fe4",
+  "patch_sha256": "9318ef149a01e742e3f169faccf5abad26ce3f04b0b9d2d3d72e9b4e6af0c57b",
+  "patch_digest_command": "git diff --no-index -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/endpoint-normal-derivative-20260926/result.md | sha256sum",
+  "disposition": "Genuine narrowing; exact source-specific condition only, no uniform degree exclusion or m=7 transfer"
+}

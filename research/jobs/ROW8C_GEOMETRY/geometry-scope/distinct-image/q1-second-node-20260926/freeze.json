@@ -1,0 +1,51 @@
+{
+  "assignment_base_commit": "0b6d8451eb46f106ff05ab402b23a734aad01e44",
+  "observed_current_commit": "04ff5b108da73dff7d2c018c7ca7ea4ae6efdc1d",
+  "status": "SCOPED NARROWING; independent review pending",
+  "scope": "q1 normalization fibres and complete Euler coupling for ROW8C_GEOMETRY/geometry-scope/distinct-image; no promotion",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440"
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/codex-luna-20260926/result.md",
+      "sha256": "d1c08d3842d744659017f48f3a0d61f9813b23eb8017edebaf041335d6cc6167"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "587a1d717bda8dc995ae31c5f8a8b2ac61759760431633ee5556c51d64d405f7"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/result.md",
+      "sha256": "24cb85b45d7eb2ea074acfa19f6558baf2bf57e5c8a3e03c1fbd9c0ec24ef69d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/geometry-scope/distinct-image/coincidence-no-crossing-20260925/review-independent-luna/review.md",
+      "sha256": "fd18045b4603bca51b2d5fb7cafb25ac15a6e354cf196be847f95530b638b648"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/q1-second-node-20260926/result.md",
+      "sha256": "9ec88e4da1b54d358696e8817e621b9276a1462d62a153a819e6de3233afd27c"
+    }
+  ],
+  "owned_addition_patch": {
+    "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/distinct-image/q1-second-node-20260926/candidate.patch",
+    "sha256": "646835635d0fc901c764c973c5ecd6221a9476cedca6a96b91bab8f9b2eee60f"
+  },
+  "review": "Independent review pending; no local checker is a theorem oracle for this narrowing."
+}
