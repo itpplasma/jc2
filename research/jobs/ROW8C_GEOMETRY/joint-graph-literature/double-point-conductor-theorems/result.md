@@ -27,3 +27,36 @@ Accordingly the theorem supplies no relation between `E_x(U,V,X)` and `E_y(U,V,Y
 **Failed hypothesis/bridge:** no cited double-point, conductor, or polar theorem found here applies to the actual m=9 two-coordinate eliminant pair with a single finite birational codimension-one source map and all required branches. The available normalization theorem determines a known conductor ledger, not new mixed multiplication data. The requested mixed relation remains open.
 
 Local primary PDF, exact v2 used: `literature/kleiman-lipman-ulrich-1996-multiple-point-schemes-alg-geom-9412010v2.pdf` (SHA-256 `f1cea8a235102f83bd7de78eb1a3771aef910c9c5501dee012a22ddd59f70475`).
+
+## Follow-up test: higher multiplication data
+
+I tested the missing mixed-information gate with the same-field power-basis
+discriminant identity recorded in
+`m9-joint-source-graph/cofactor-coupling/continuation-normal-extension-discriminant-20260926/result.md`.
+For a genuine finite extension `L/K`, it couples the two primitive equations
+through one change-of-basis matrix, so it is not a function of their marginal
+characteristic polynomials alone. It still supplies no usable restriction for
+the two specified controls:
+
+* On the sharp degree-46 scalar polynomial `H_*`, there is no supplied pair
+  `(P,Q)` with `H_*=G(P,Q)` and exact `J=1`. Thus `K`, `L`, the primitive
+  equations, and the change-of-basis matrix are not instantiated. This is the
+  named realization gate; manufacturing a lift would change the control.
+* For `Q=x^a y-1`, `P=xQ`, the actual function fields coincide: in
+  `K=C(P,Q)`, `x=P/Q` and `y=(Q+1)/x^a`, hence `L=K` and `mu=1`. Both
+  coordinates have linear primitive equations. Their monic discriminants are
+  both 1, and the one-by-one power-basis change matrix has determinant 1.
+  Consequently the discriminant identity adds no mixed coefficient or
+  valuation condition, despite this pair's exact marginal eliminants. Also
+  `J=x^aQ`, so this is only the requested non-Keller eliminant control, not an
+  exact-J counterexample.
+
+This tests and rejects the power-basis discriminant as the needed adapter for
+these controls: it is undefined at the scalar realization gate and vacuous on
+the realized degree-one extension. It does not show that all mixed multiplication
+classes are vacuous for an actual exact-J source. The precise remaining block is
+to produce a nontrivial same-source multiplication/module invariant whose
+valuation or coefficient is forced by the admitted chart equations and exact
+`J=1`, while remaining defined on an actual source; neither control supplies
+that missing input. No extension beyond the conductor theorem and this scoped
+discriminator test is claimed.

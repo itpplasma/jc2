@@ -1,0 +1,15 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "branch": "codex/wave10-lead5-20260926",
+  "worktree": "/tmp/jc2-wave10-lead5-20260926",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/source-global-relation-20260926/result.md",
+  "artifact_sha256": "ce55a6a04aa0374b0f12af710b2e7b4a0e9fc7a89403d30c543b4f53e1fd7176",
+  "patch_sha256": "36e3f4d5b49c5fea74b9b74dcc1cb4df235d6f75821581d81be3556109bf5166",
+  "patch_scope": "single assigned capsule result only",
+  "patch_digest_definition": "SHA-256 of unified add-file patch",
+  "inputs": [
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-luna-20260926/result.md",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/luna-endpoint-intersection-20260926/result.md"
+  ],
+  "review_status": "not independently reviewed; scoped disposition only; no promotion"
+}

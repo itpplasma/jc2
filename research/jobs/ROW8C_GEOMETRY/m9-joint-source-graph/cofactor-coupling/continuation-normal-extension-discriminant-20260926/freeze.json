@@ -1,0 +1,41 @@
+{
+  "status": "WORKER GENUINE NARROWING / PRECISE ADAPTER BLOCK; not promoted",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "branch": "codex/wave10-lead5-20260926",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling",
+  "claim": "For one admitted-source function field K subset L, the power-basis discriminants of primitive x and y differ by the square of the same-field change-of-basis determinant. This higher multiplication identity gives no complete m=9 cofactor or forbidden-edge bound absent source-derived valuation control for that determinant and both discriminants at every retained/missing/exceptional finite and infinite place.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-same-field-multiplication-20260926/result.md",
+      "sha256": "dac043dea6c2306e406389603a9f116618723420261964cdc8dbb715f72d3fb9"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-higher-module-boundary-control-20260926/result.md",
+      "sha256": "c78ffb50c9470a43ee08bf562b4f4d268575f7fc76d65a0b92db772070603475"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/correspondence-audit.md",
+      "sha256": "75b4d3cc7a36d1c10d8195005ac8c796d3e5dad18afb187f4ef7b61b7c17c174"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-normal-extension-discriminant-20260926/result.md",
+    "sha256": "dee925bb0762d2f92519e936be39c1e8c7c720a3547811030212245febca8ec6"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "dee925bb0762d2f92519e936be39c1e8c7c720a3547811030212245febca8ec6",
+    "reproduce": "From repository root: git diff --no-index --no-ext-diff --no-color -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-normal-extension-discriminant-20260926/result.md | sha256sum; freeze.json excluded. This hashes only the owned result artifact, not unrelated shared worktree changes."
+  },
+  "scope": [
+    "one higher multiplication / trace-discriminant relation in the same admitted-source field",
+    "no source-specific valuation adapter for the complete m=9 cofactor",
+    "all finite and infinite ledger terms remain unresolved",
+    "no m=9 exclusion, m=7 claim, or parent promotion",
+    "fresh independent review required before any decisive promotion"
+  ]
+}

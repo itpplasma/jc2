@@ -1,0 +1,18 @@
+{
+  "task": "ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "scope": "Same-source m=9 local differential refinement of the exact-J infinity common-shift question; no promotion",
+  "result": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/common-shift-20260926/result.md",
+  "result_sha256": "59bc73a82881877b33ea06e552db7c5f358f844a5d315845552713bc9a86dc75",
+  "candidate_patch": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/common-shift-20260926/candidate.patch",
+  "candidate_patch_sha256": "f6603fc2f32d668125f46fa9383a57cde10f71b0a95a1a0ab37a58024fb05079",
+  "patch_digest_definition": "SHA-256 of unified add-file patch for result.md",
+  "input_sha256": {
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/luna-exact-j-infinity-20260926/result.md": "6d111dcc0af7edc43aaf3d6a2f081292457e3910ad76101692fd5dbba70a694e",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-independent-worker-20260926/result.md": "6061f66ba02a57cf4a4c7dec495c63c44abbe0eaf96456c0292adb4abc153b36",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/split-audit-20260926/result.md": "c7ef26e8c398208cd5d3b4ee91c689fd8b63c3d913c6d2de84bf3ab26903ae34"
+  },
+  "status": "narrowed; exact common shift equals branch conormal-scale order, which the frozen source inputs do not provide",
+  "disposition": "Precise block at missing actual branch expansions of source coordinates and factor gradients; no split bound, line factor, or source exclusion",
+  "no_tests": true
+}

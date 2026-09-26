@@ -1,0 +1,15 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "branch": "codex/wave10-lead5-20260926",
+  "worktree": "/tmp/jc2-wave10-lead5-20260926",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/f3-factor-certificate/result.md",
+  "artifact_sha256": "801057fc959e8c4878bdaaeb6c8df9b126b3d8312549b293570016c7ab8241ed",
+  "patch_sha256": "5d0eb4d443573907a3e48c5b891f47113861933dcd84f770dcd0918982181207",
+  "patch_scope": "single assigned capsule result only",
+  "patch_digest_definition": "SHA-256 of git diff against assigned base for this result path",
+  "inputs": [
+    "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/conductor-contact/continuation-20260925.md",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/root-support/partition-coupling-20260925/result.md"
+  ],
+  "review_status": "not independently reviewed; scoped disposition only; no promotion"
+}

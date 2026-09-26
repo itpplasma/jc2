@@ -1,0 +1,8 @@
+{
+  "task_base": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/gradient-ideal-boundary/continuation-20260926.md",
+  "artifact_sha256": "7f23fc910371669fb697b46e2bc99388bfde19dd6353ea8f434c2aebcd1dda89",
+  "patch_sha256": "d27f465d2104f73e97e23f3cccde60282c21672529492ca9301773e2541adc01",
+  "patch_scope": "new artifact only; assigned job subtree",
+  "review_status": "not independently reviewed; no promotion"
+}

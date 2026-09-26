@@ -1,0 +1,12 @@
+{
+  "status": "worker scoped block; independent review required before any decisive mathematical use",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "worktree": "/tmp/jc2-wave10-lead5-20260926",
+  "branch": "codex/wave10-lead5-20260926",
+  "scope": "m=7 same-factor complete divisor test against both paired rows; no parent promotion",
+  "output": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/m7-full-divisor-20260926.md",
+  "output_sha256": "b2b2c9cbebc4199ec4b48a9c42a0df424a4355d91641fcce8cfafd1ea5cdf8b2",
+  "patch_recipe": "From worktree root: git diff --no-index --no-ext-diff --no-color -- /dev/null research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/m7-full-divisor-20260926.md",
+  "patch_sha256": "f18129f1a6208edc87b3bd38d729302613d2119e33459d14a1d4877ecc14578b",
+  "verification": "No tests run; proof is an exact symbolic divisor identity and a precise limitation of what its complete degree equation implies."
+}

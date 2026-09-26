@@ -1,0 +1,14 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "branch": "codex/wave10-lead5-20260926",
+  "worktree": "/tmp/jc2-wave10-lead5-20260926",
+  "artifact": "research/jobs/ROW8C_GEOMETRY/joint-graph-literature/double-point-conductor-theorems/result.md",
+  "artifact_sha256": "d2303ecfb3e705b94f383ac7bdbe7552d77a9adbc145643196ca2772cd83e8be",
+  "patch_sha256": "e489f3c29998b36dd04b89e983f58c9cbf5907be25d4ef2c4935c85529a79e5e",
+  "patch_scope": "single assigned capsule result only",
+  "patch_digest_definition": "SHA-256 of git diff against assigned base for this result path",
+  "inputs": [
+    "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-normal-extension-discriminant-20260926/result.md"
+  ],
+  "review_status": "not independently reviewed; scoped disposition only; no promotion"
+}
