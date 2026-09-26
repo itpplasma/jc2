@@ -24,7 +24,9 @@ packages:
   falsifier: A local unit changes an exponent, a field stratum or endpoint is omitted, or rational-weight elimination is misrepresented as a characteristic-p source proof.
   jobs:
     local-unit-transfer-review:
-      state: narrowed
+      state: done
+      result: research/jobs/W16_BRIDGES/delta-one-closure-bridges/local-unit-transfer-review/result.md
+      freeze: research/jobs/W16_BRIDGES/delta-one-closure-bridges/local-unit-transfer-review/freeze.json
       candidate: research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
       review_policy: Fresh independent reconstruction; do not equate the author's exact checks with review.
       task: >-
@@ -37,7 +39,9 @@ packages:
         isolate the first source-to-order or local-unit mismatch; retain the local theorem and repair only that
         adapter. Do not resume an already-covered prefix search or change parent status yourself.
     cubic-source-compression-review:
-      state: narrowed
+      state: done
+      result: research/jobs/W16_BRIDGES/delta-one-closure-bridges/cubic-source-compression-review/result.md
+      freeze: research/jobs/W16_BRIDGES/delta-one-closure-bridges/cubic-source-compression-review/freeze.json
       candidate: research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
       review_policy: Review the unchanged-source derivation independently, including marked root position a.
       task: >-
@@ -48,7 +52,9 @@ packages:
         Return the exact cubic polynomial-field family. If chart transport fails, preserve the field-level
         theorem as conditional and name the unforced coefficient; do not create a different source by normalizing it.
     cubic-equilibria-termination-review:
-      state: narrowed
+      state: done
+      result: research/jobs/W16_BRIDGES/delta-one-closure-bridges/cubic-equilibria-termination-review/review.md
+      freeze: research/jobs/W16_BRIDGES/delta-one-closure-bridges/cubic-equilibria-termination-review/freeze.json
       candidate: research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
       review_policy: Independently reconstruct every stratum and the infinite coefficient-chain proof.
       task: >-
@@ -60,7 +66,9 @@ packages:
         A pass excludes the full selected cubic profile only with the passed source compression. A failure
         reopens only its precise equilibrium or resonance stratum; retain the other exact exclusions.
     two-cubic-all-weights:
-      state: narrowed
+      state: done
+      result: research/jobs/W16_BRIDGES/delta-one-closure-bridges/two-cubic-all-weights/result.md
+      freeze: research/jobs/W16_BRIDGES/delta-one-closure-bridges/two-cubic-all-weights/freeze.json
       candidate: research/coord-20260926/connector-global-bridges/two-cubic-all-weights-exclusion.md
       review_policy: Fresh independent review of source adapter AND all four exact field-elimination strata.
       task: >-
