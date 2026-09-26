@@ -1,0 +1,9 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "result": "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/elimination-test-20260926/result.md",
+  "result_sha256": "a47732a1f1f9ab8ad002d2093127f845f071350dd4cce5844df682f255c189a4",
+  "scoped_patch_sha256": "a47732a1f1f9ab8ad002d2093127f845f071350dd4cce5844df682f255c189a4",
+  "patch_scope": "New result.md only; freeze excluded from the digest.",
+  "scope": "Radical elimination criterion for componentwise constancy on the underlying full fixed-profile kappa-nonzero variety; decisive elimination remains uncomputed.",
+  "review_status": "unreviewed scoped narrowing; criterion audited for nonreduced equations"
+}

@@ -1,0 +1,11 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "result": "result.md",
+  "result_sha256": "792e65e9733043064562adb1991b8811b558ca6103aaa94156f21b1851824a74",
+  "scope": "new result.md addition under the assigned content-versus-ode-root job subtree only",
+  "source_inputs": [
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md",
+    "research/jobs/W16_REFILL/content-fibre-joint-elimination/content-membership-rows/continuation-worker-wave8-20260926/result.md"
+  ]
+}
