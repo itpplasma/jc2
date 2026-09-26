@@ -1,0 +1,1550 @@
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/freeze.json
+@@ -0,0 +1,59 @@
++{
++  "status": "AUTHOR-PROOF; not independently reviewed",
++  "base_commit": "98bc6dc2197fc0f0b75e731c8288b781e6f709aa",
++  "frozen_utc": "2026-09-23T16:55:35.916466+00:00",
++  "proof_sha256": "536aef7757d13c678a8e5142a1681e7e5d5daa7233a6a1151116cf912c266c4d",
++  "candidate_patch_sha256": "13b8b5dbb2a44befe59d188514305d50d9706d84ff5f2abd2db1d69f849ab219",
++  "source_inputs_patch_sha256": "0002d83bc5c7c1ad49d724d28747184651524dcbd84435ebd56531b34298ddfc",
++  "scope": "Exact common original-plane d=18 chart; supplies G1 prime polygon and edge input only. No numerical degree floor or universal admission.",
++  "sources": {
++    "research/coord-20260922/bl2-r8c-72-108-leading-form/proof.md": {
++      "sha256": "288e8ba953ae3dc82ac6f2b387cc46b784911d1d04be74e7db4f059836970f40",
++      "in_base": true
++    },
++    "research/coord-20260922/bl3-review-thm-d-72-108/review.md": {
++      "sha256": "dae43eeab37c509bb6d3c7758fd53f488b518dbd2cb8bff8cfe25ed8f7d56647",
++      "in_base": true
++    },
++    "research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md": {
++      "sha256": "db25a62559c785bb03986fb1d1e949a084cc66a14b31798df55f4f7fef9e9a5d",
++      "in_base": false
++    },
++    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/proof.md": {
++      "sha256": "3bae0b34d2ae9cf1b909147b0063f8e38f21164546d38a53813fb3bc11ea2acf",
++      "in_base": false
++    },
++    "research/autonomous-20260923/d18-g3-weighted-jacobian-low/review-luna-repair/review.md": {
++      "sha256": "8774fc0c9600aa8dde90865846b3afc03a9494938d3ed3a3c0dcb2219b67776e",
++      "in_base": false
++    },
++    "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md": {
++      "sha256": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853",
++      "in_base": true
++    },
++    "research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md": {
++      "sha256": "fca347ff5847200fbf7d5d95f4671822cc0d89a35e5683c050ff2a8678d1874a",
++      "in_base": true
++    },
++    "research/autonomous-20260923/row8c-line-injectivity-floor-low/sources/gwozdziewicz-1993-v1.pdf": {
++      "sha256": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a",
++      "in_base": true
++    },
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf": {
++      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++      "in_base": false
++    },
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf": {
++      "sha256": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
++      "in_base": false
++    },
++    "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf": {
++      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++      "in_base": false
++    },
++    "research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/sources/1605.09430v2.pdf": {
++      "sha256": "c3828c7911619aff1c3ffa86bdb00f3822ab30c4f4af23f6abdb2baff6a4afab",
++      "in_base": false
++    }
++  }
++}
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-bl3/d18-g1-author/proof.md
+@@ -0,0 +1,297 @@
++# The d=18 full corner adapter after G3
++
++23 September 2026. **AUTHOR-PROOF; fresh independent review required.**
++Author: the dedicated Astra Max strategy worker, at the controller's explicit
++request. This is a new source application, not an audit or self-review.
++G3 is a separately authored input; its repaired version has a fresh scoped
++Luna pass. This adapter has not been independently reviewed.
++No authoritative status, index, commit, or remote branch is changed here.
++
++## Claim and original carrier
++
++Let the noninvertible polynomial Keller pair `(P,Q)` on the original plane
++`C[f,u]` satisfy the common TD/T chart contract, including E1 poles `(2,3)`,
++u-degrees `(18,27)` and ordinary degrees `(72,108)`. Assume the G3 result:
++in weight `w(f)=1,w(u)=-1` the leading forms are
++
++    b f^54 u^18,  c f^81 u^27,  b c != 0.
++
++These are supplied by the frozen G3 packet from the chart hypotheses and
++the polynomial Keller condition; they are not inferred from ordinary degree
++alone. The packet also proves `beta_4=[f^2]b_17=0`.
++
++After the polynomial source translation used in Theorem D and harmless
++constant translations of the outputs, put `(U,V)=(u,f)`. Then the **same
++polynomial pair**, before any Laurent substitutions of GGHV22, has polygons
++
++    N(P) = 2*conv{(0,0),(1,0),(9,24),(9,27),(0,9)},
++    N(Q) = 3*conv{(0,0),(1,0),(9,24),(9,27),(0,9)}.
++
++Moreover its upper edges are nonzero scalar multiples of
++
++    [V(V^2 U-alpha_1)]^18,  [V(V^2 U-alpha_1)]^27,
++
++and its lower sloping edges are nonzero scalar multiples of
++
++    [U(U V^3-alpha_2)^8]^2,  [U(U V^3-alpha_2)^8]^3,
++
++where `alpha_1 alpha_2 != 0`. These are precisely the polynomial polygon
++and edge inputs at the beginning of GGHV22 Proposition 4.1. This supplies
++G1' at the exact chart scope, **conditional on the stated G3 and imported
++standard-pair results**. It asserts no universal numerical degree floor,
++chart production, or unrestricted JC2 conclusion. Composition with the
++remainder of Proposition 4.1 and Corollary 5.7 is left to independent review;
++this packet does not re-audit their subsequent Laurent transformations or
++polynomial-system contradiction.
++
++## Inputs and source versions
++
++The manifest records exact hashes and base commit. The following are the
++mathematical inputs, with their scope kept separate.
++
++1. Theorem D and its reconciled review give a standard `(2,3)`-pair in the
++   polynomial frame `(U,V)`, with initial corner `(9,27)`. Standardization is
++   the source translation `f -> f+lambda`, preserving the leading data.
++2. GGHV, [arXiv:1708.07936v1](https://arxiv.org/pdf/1708.07936v1), Theorem
++   2.20, printed pp.12–14, and the complete-chain table in section 6, p.28:
++   the row for this initial corner and ratio has
++   `A0=(9,27), A1=(9,24), A2=(11/3,8)`; the theorem then gives
++   `l0=l1=1,l2=3`, as verified below.
++   The theorem is stated for every standard pair. The table's completeness
++   is a published enumeration imported at that scope, not reimplemented
++   here. The original-frame consequences of this row are proved below.
++3. GGV, [arXiv:1401.1784v3](https://arxiv.org/pdf/1401.1784v3), Remark 1.8,
++   Theorem 2.6(1), and Corollary 7.4, printed pp.4, 8, 41–42. These give the
++   endpoint convention, a **polynomial** homogeneous auxiliary element,
++   and propagation of a power along a positive-valuation interval. Their
++   application below uses no global minimality.
++4. The frozen `d18-g3-weighted-jacobian-low/proof.md`, including both output
++   leading forms. Its primary input is GGV lower-side Corollary 1.6, already
++   imported as `GGV16-C16-SLOPE1`. Its repaired proof, SHA-256 beginning
++   `3bae0b34d2ae9cf1`, has the fresh pass in `review-luna-repair/review.md`.
++5. Gwozdziewicz, [Injectivity on one line, Theorem 1.1](https://arxiv.org/pdf/alg-geom/9305008v1),
++   imported as `GWOZDZIEWICZ93-INJECTIVE-LINE` and used in the reviewed
++   `row8c-line-injectivity-floor-low/proof.md` and `review-luna/review.md`,
++   is used only to rule out a constant restriction on an actual source
++   coordinate line of a noninvertible Keller pair.
++
++The older Luna reading that treated Corollary D as unconditional is not an
++input. The reconciliation correctly identifies the missing adapter; this
++packet attempts to supply it. Neither the disputed arbitrary-pair numerical
++GGHV22 statement nor the nonminimal rectangle-normalization proposal is used.
++
++## 1. The two initial corners are on the original standard pair
++
++The table assignment uses the pair's actual standard degrees, with no
++normalization inequality or small-case elimination. Section 6 lists all
++chains through maximum degree 150. Its family table on p.27 has no entry
++of maximum degree 108. The length-one table has a 108 row with initial
++corner `(8,28)`, which does not match this pair. The length-two table on
++p.28 has exactly the row `(9,27),(9,24),(11/3,8),(m,n)=(2,3),108` with this
++initial corner and degree. The sole length-three row has maximum degree
++144. Therefore the row used here is forced within that published census.
++No proof that the separate case of maximum degree 75 is impossible is used.
++
++Use the order and notation of GGHV Theorem 2.20 in this paragraph. A transition
++from `Ai` to `Ai+1` has equal value at its direction, in either clause (7) or
++(8). Thus `A0-A1=(0,3)` gives `(rho0,sigma0)=(1,0)`.
++The two possible transition clauses both give `l1=1`. Likewise
++`A1-A2=(16/3,16)` gives `(rho1,sigma1)=(3,-1)`. Since the actual P endpoint
++`m A2=(22/3,16)` is not integral, it cannot belong to a pair in `L(1)`;
++clause (7) is impossible at this
++step, and clause (8) gives `l2=lcm(3,1)=3`. Clause (13), with
++`l0=l1=1,l2=3`, now states directly that `t=1`,
++the initial corner is II.a, the second is II.b, and
++
++    (P0,Q0)=(P1,Q1)=(P,Q).
++
++Clause (7) therefore gives `A0'=A1=(9,24)`. In the polynomial frame `(U,V)`
++the vertical face of `P` runs from `(18,48)` to `(18,54)`. Write
++
++    [U^18]P=A(V),  deg A=54, ord_0 A=48.
++
++The leading-u Jacobian coefficient gives `[U^27]Q=B(V)` with
++`B^2` a nonzero scalar multiple of `A^3`. Thus `deg B=81` and `ord_0 B=72`.
++In particular each of `A,B` has at least two distinct roots: zero and a
++nonzero root of its remaining polynomial factor over C.
++
++Since `A1` is the
++last original corner of type II.b, its start `A1'` has positive `(1,-1)`
++value. It lies on the same line as `A1`, and is an integral point in the
++nonnegative quadrant (Theorem 2.20 and the standard-pair valid-edge input).
++Consequently
++
++    A1'=(9-t,24-3t),  t in Z,
++    t<=8,  -15+2t>0.
++
++Hence `t=8` and `A1'=(1,0)`. This proves the lower endpoint in the original
++pair, rather than identifying it with a corner produced only after a
++fractional substitution. In particular
++
++    v_(3,-1)(P)=6,  v_(3,-1)(Q)=9.
++
++The Q endpoint and its value also follow from proportional leading forms at
++this positive-valuation regular corner and the coprime output ratio 2:3.
++
++## 2. All hypotheses of Corollary 7.4
++
++Temporarily swap the variables: `(X,Y)=(V,U)=(f,u)`, using the standardized
++polynomial pair, and retain the letters `P,Q`. This swap is a polynomial
++source automorphism, changing only the sign of the constant Jacobian.
++
++Take the GGV direction `(rho0,sigma0)=(0,1)`. The ordinary-degree ratio and
++Y-degree ratio are both 2:3. Its valuation is `18>0` on `P`. It is in
++`Dir(P)`, since the coefficient `A(X)` has order 48 and degree 54, so the
++Y-leading face contains at least two monomials. By Remark 1.8, the start
++maximizes `(1,-1)`, and therefore
++
++    st_(0,1)(P)=(54,18),  st_(0,1)(Q)=(81,27),
++    (1/2)st(P)=(1/3)st(Q)=(27,9).
++
++Thus `b=9<a=27`, with `l=1`, as required in Corollary 7.4.
++
++Here `(0,1)` belongs to `V_{>0}`, since `rho0+sigma0=1`. Theorem 2.6(1)
++supplies a polynomial `(0,1)`-homogeneous `F`, of weight one,
++with `[F,ell_(0,1)(P)]=ell_(0,1)(P)`. Hence `F=Y r(X)` with `r` polynomial,
++and direct differentiation gives
++
++    18 A r' - A' r = A.                                      (1)
++
++Every root of `A` must be a root of `r`: dividing (1) by `A` shows that the
++simple pole in `(A'/A)r` cannot otherwise cancel. Since `A` has at least
++two distinct roots, `deg r>=2`. If `deg r=k>1`, the coefficient in degree
++`54+k-1` on the left side of (1) is the product of the leading coefficients
++times `18k-54`. The right side has degree 54. Therefore `k=3`.
++It follows that
++
++    st_(0,1)(F)=(3,1)=(1/9)(27,9).
++
++This verifies the extra `p/q` hypothesis of Corollary 7.4 with `p=1,q=9`.
++It is not a consequence of the successor window alone. Repeating exactly
++this argument for `Q` gives `27 B r_Q'-B' r_Q=B`, `deg r_Q=3`, and the same
++`p/q=1/9`, with output ratio 3:2. Both corollary applications are therefore
++available.
++
++## 3. Positivity and the first upper edge
++
++The source translation `f -> f+lambda` preserves G3's leading forms: every
++new monomial from a positive power of f has a smaller `(1,-1)` weight in
++the frame `(X,Y)`. Thus `(54,18)` and `(81,27)` are the unique maximizers of
++`X-degree minus Y-degree` for `P,Q`, respectively.
++
++Consider `P` first, and rotate a normal clockwise from `(0,1)` toward
++`(0,-1)`. Immediately after `(0,1)` the maximizing vertex is `(54,18)`.
++There is no edge before or at `(1,-1)`: every support point has `Y<=18`
++and `X-Y<=36`, with the latter equality only at `(54,18)`. Any normal in
++that intervening cone consequently has that same unique maximizing vertex.
++Let `theta=(rho,sigma)` be the first subsequent edge. It exists because
++`P(X,0)` is a nonconstant polynomial: its positive-X axis monomial beats
++the vertex `(54,18)` at normals sufficiently close to `(0,-1)` with
++positive first coordinate. Thus a change of vertex occurs strictly before
++that bottom normal.
++
++For clarity, that last source fact does not follow from a formal polygon.
++If `P(X,0)` were constant, then `P_X(X,0)=0` and the Keller identity on
++the line would read `-P_Y(X,0) Q_X(X,0)=kappa`. Both factors in `C[X]`
++would be nonzero constants, so `Q(X,0)` would be affine with nonzero
++slope. The map would be injective on the full
++line `Y=0`; the reviewed injective-line theorem would make it invertible.
++This contradicts the standing hypothesis. Thus, writing `d=deg P(X,0)>0`,
++every normal with `rho>0` satisfies `v_(rho,sigma)(P)>=rho*d>0`.
++
++We have therefore checked the positive-valuation interval required by
++Corollary 7.4, including `theta`: it lies between that corollary's lower
++endpoint and `(0,1)`, and satisfies
++
++    (0,-1)<theta<(1,-1),  rho>0,  sigma/rho<-1.
++
++Explicitly, Proposition 7.3 defines the lower endpoint `tilde_theta` as
++the least direction in `Dir(P)` between `(0,-1)` and `(0,1)` for which
++every intermediate valuation up to `(0,1)` is positive. At `(0,1)` the
++valuation is 18; all other directions from `theta` to `(0,1)` have
++`rho>0` and the displayed axis-monomial lower bound. Hence `theta`
++belongs to the defining set, so `tilde_theta<=theta`, exactly as required.
++
++The corollary gives `ell_theta(P)=R^18` for a homogeneous Laurent polynomial
++`R in C[X,X^-1,Y]`. Since its eighteenth power is polynomial, its minimum
++X-exponent is nonnegative, so `R` is polynomial. Its greatest Y-exponent is
++one, and its high-Y endpoint is `(3,1)`, since the P face contains `(54,18)`.
++Homogeneity, `rho!=0`, and the nontriviality of the edge force
++
++    R=a X^3Y+b X^k,  a b !=0,  k in Z_{>=0}.
++
++Equal weights give `k=3+sigma/rho<2`. Positivity gives `k*rho>0`.
++Thus `k=1`, `theta=(1,-2)`, and
++
++    ell_(1,-2)(P)=c [X(X^2Y-alpha_1)]^18,  alpha_1!=0.       (2)
++
++The same argument for Q, whose `(1,-1)` maximizer is `(81,27)` and whose
++restriction to `Y=0` is nonconstant for the same reason, yields an exponent
++27 and that same edge direction. At this direction the leading Jacobian
++bracket vanishes, since the positive weights are 18 and 27. Consequently
++the two binomial roots in (2) agree; the Q face is a nonzero scalar multiple
++of `[X(X^2Y-alpha_1)]^27`.
++
++Returning to `(U,V)`, the missing upper endpoints are `(0,18)` and `(0,27)`.
++Their normalized endpoint is `(0,9)`, with exactly the pure-power upper
++edge asserted at the beginning of GGHV22 Proposition 4.1.
++
++## 4. Lower edge power and complete polygons
++
++The original lower face of P, with endpoints `(2,0)` and `(18,48)`, has
++the form
++
++    ell_(3,-1)(P)=U^2 p(U V^3),  deg p=16,  p(0)!=0.
++
++The transition from `A1` to `A2=(11/3,8)` is type II.b. Theorem 2.20(8)
++identifies the second coordinate of A2 with `m_lambda/m`, so the chosen
++nonzero root of its face polynomial in `z=U^(1/3)V` has multiplicity 16.
++That face polynomial is `p(z^3)`. The substitution `z -> z^3` is unramified
++at a nonzero root, so p has a nonzero root `alpha_2` of multiplicity 16.
++Its degree is 16. Hence
++
++    ell_(3,-1)(P)=c U^2(U V^3-alpha_2)^16,  alpha_2!=0.
++
++The paired Q face has weight 9, the bracket of the faces is zero, and the
++coprime weight ratio is 2:3. Unique factorization yields the same root and
++the corresponding expression `c' U^3(U V^3-alpha_2)^24`.
++
++Every support point `(i,j)` of P now satisfies
++
++    i,j>=0,  i<=18,  3i-j<=6,  j-2i<=18.
++
++These half-planes cut out exactly the five-vertex polygon in the claim.
++The four nonzero vertices occur in the proved faces. A constant target
++translation ensures that the origin occurs as well, without changing any
++of the three positive-weight faces or the Jacobian. The analogous Q
++inequalities are `i<=27`, `3i-j<=9`, `j-2i<=27`, and give its claimed polygon.
++Thus no extra polygon completeness or absence-of-edges inference is hidden
++in the conclusion.
++
++## Scope, falsifier, and review checkpoint
++
++G3 and its chart envelope alone do not force these polygons. For example,
++with `L=f^3u`, the dependent pair
++
++    P0=(L^9+f)^2,  Q0=(L^9+f)^3
++
++obeys the original chart coefficient bounds, u-degrees, ordinary degrees,
++and monomial G3 faces. Its upper axis endpoint is different. It has zero
++Jacobian and lacks the required nontrivial initial vertical edge. It fails
++the source and chain hypotheses at precisely the two steps used here.
++
++The decisive new information is the actual complete-chain row together
++with the polynomial auxiliary element from the joint Keller condition.
++The cheapest meaningful review reconstructs clause (13)'s original-frame
++identification, equation (1), and Corollary 7.4's interval and endpoint.
++There is no finite numerical search to mistake for a proof.
++
++The argument is plane-specific: it uses two-variable Newton polygons,
++their Poisson bracket, and an injective affine source line. The three-variable
++normalization control has none of this chart/corner contract; no
++dimension-free conclusion about its invertibility is asserted.
++
++The valid conditional consumer is GGHV22 Proposition 4.1 at its now explicit
++polygon/edge input, followed by the published contradiction in Corollary
++5.7. A reviewer must still check that composition before anyone records the
++exact d=18 cell excluded. No universal admission theorem is supplied.
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/sources.json
+@@ -0,0 +1,336 @@
++{
++  "kind": "strategy source freeze; no independent theorem review",
++  "frozen_at_utc": "2026-09-23T16:18:37.104571+00:00",
++  "initial_read_base": "9fbd1c8909319be24c07cba410bffe8d12d918a2",
++  "base_commit": "58e7287e69c3db917db6239a50d2407e6de11249",
++  "strategy_sha256": "0ecb36df7a0cd4e85815579d4c689262c3ab5e8c1e1070cc07e29d295b98e19f",
++  "strategy_patch_sha256": "d6ab523adcc6d1111b2bbece3da17b4ad707fccebcee54f860cd69caadd6fbea",
++  "source_inputs_patch_sha256": "c1d354eb33da9038c2c668eaca1a25e735c828392709702221418aa37d42446c",
++  "source_files": [
++    {
++      "path": "docs/target.md",
++      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/frontier-index.md",
++      "sha256": "0247de618b8233a5d850abd23d25aeb80259f65298aa55e0292d2fbb4d91a197",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/repo-atlas.md",
++      "sha256": "5dccc8e081a74f1f59fa9f48bca6e7fe1a18259ed99ffa4ed67043d595b95065",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "PLAN.md",
++      "sha256": "c2fb07e256a77c422a9b9b9b506c15026afd8637e7b28d759c3328eb86e979dc",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/strategy-review-20260922-coordinator.md",
++      "sha256": "84d292c493356f39c31e4d64873d3cccb9fd4db43c98a24e7b3810409e1ce52c",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/agent/mathematical-contract.md",
++      "sha256": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/control-normalization.md",
++      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/results-registry.md",
++      "sha256": "d192eae3c636d3129162908326fbcd297978d2582119a27e6a8d3c1668c7c87e",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "docs/literature-statements.yaml",
++      "sha256": "c2f37059002cc9374f328c8a2dda4e1b94e504bc18fe9276089684ff7ed2782b",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/final-assembly-20260921/17-coverage-refresh-20260923-loop2.md",
++      "sha256": "f295ffae0392f795bc117fc524bb6b5f6de8ae61fa3109b5a87db4a3e34c5b8d",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md",
++      "sha256": "6664e8e7cbc25465824964b3de342171da351c2d883cd9f740ec513de6086c34",
++      "in_base": false,
++      "changed_from_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl2-r8c-72-108-leading-form/proof.md",
++      "sha256": "288e8ba953ae3dc82ac6f2b387cc46b784911d1d04be74e7db4f059836970f40",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r8c-72-108-leading-form/review-luna/review.md",
++      "sha256": "671921f69cf920e7c39888b9d630a8051cbb6c0e6c1560851cf6ad412ebd46c4",
++      "in_base": false,
++      "changed_from_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl2-review-chart-combination-72-108/review.md",
++      "sha256": "6814210685dec4ae2353bcd90cb09dda811ffffa4921303ea5210a6cfb6e9fe9",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bb3-r8c-keller-leading-forms/proof.md",
++      "sha256": "6c4090fad60d2cb85b88d5cfba6124fa2418cd8c5b9677294bafd7a1c08864df",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md",
++      "sha256": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/proof.md",
++      "sha256": "6eacc80d91c561ad538b79f1e7cb69a8c6752be14658670bf2a4cb3d8b695a3f",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl1-r8c-b1-valuative-adjacency/review-opus/review.md",
++      "sha256": "1e0f01079841a3da2bcab9f01473f30fe1c6e1b64c23079f395c2cb38c8c1105",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/proof.md",
++      "sha256": "ae62e9971bcca65ae60f515d4235374c965dae7d2309ed36e4940f5e31824a8e",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r8c-b1-target-keyroot-descent/review-opus/review.md",
++      "sha256": "f7b9baeaea90ecc5ab5b8d0e23fc864d5981723de10f46b3acbb54579e08416e",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h8-h9-low/proof.md",
++      "sha256": "a305289f250fc3280d3e570496cf72d6c7e34713def3634cd9e8accbfe523fed",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h8-h9-low/review-luna/review.md",
++      "sha256": "caaf824c52342d56c4b9ef6108bc19a312afbd53084ca0a748887897723eabf5",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md",
++      "sha256": "5aabe44b3a358dfaef990b08a7a1524f0e65e59b1a21cc802aa9d467b9266853",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md",
++      "sha256": "fca347ff5847200fbf7d5d95f4671822cc0d89a35e5683c050ff2a8678d1874a",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-h19-first-survivor-low/proof.md",
++      "sha256": "e75ff8650c61d204cd678b90f7e3c1a5e1485a3956e03e4a5cd8183daa9f093b",
++      "in_base": false,
++      "changed_from_base": true
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-stub-producer-low/proof.md",
++      "sha256": "c95c95e05b2590a45f86ed789867decc7fe9b041785d66225f657342551f7a6e",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/row8c-stub-producer-low/review-luna/review.md",
++      "sha256": "e947a15e1cc8989c4fc7b2e9fefe25212565798661a47c0fb82d1ce3a3c562e6",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/proof.md",
++      "sha256": "8615a653b6ca69c523a214d2c3e62304f77e5126482b80f64c6cc0592b6bf218",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r4-vertical-orbit-bound-low/review-luna/review.md",
++      "sha256": "f95a907e081ba115467bb03535c0a7826073a7de1ce158659dbfff9eea14440a",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/proof.md",
++      "sha256": "a1f616d2ca6ab8824af9fc0307fda2cdcbaff0876f39af77e0ffa7469d7218ba",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r4-r3-local-orbit-low/review-luna/review.md",
++      "sha256": "e5051adc47b4128eb8b25d81e3419afceb240000aef4e796eea821f1159a0366",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/corrected-first-coefficient.md",
++      "sha256": "f8985e87090178d8818e40c8c0cd38c7468d7d913502bba217e5dccbf8bad4ce",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/next-coefficient.md",
++      "sha256": "10a248bdc9fc9ac4c80231c0f7e31a95efae8ad1f5893de5e9c05179f9e70e58",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/review-luna/review.md",
++      "sha256": "8061969119653ee843bee7a42880d6d01c2145f36a4e94deea9cbcf72c9b5f91",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/composite-degree-46-descent-low/next-coefficient-low/review-luna-next/review.md",
++      "sha256": "f9352f7f4994dcaa746090e196cab02d8823ff912e6ac83b3cea191382af9194",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bb3-r6b-lemma-w-all-types/proof.md",
++      "sha256": "c865ec360baf38c4ddef1d6a594f3ddb1dc4d4a3c1575156ca209830e7c187c4",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md",
++      "sha256": "b5ec6d5f948a9ec06af8bf3c8cbb8b351ccc6a949dd4618ae76bcb5d2f602565",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md",
++      "sha256": "730745bc339eba4c51f7a879a63a6d53ac132f13c5098f95ef3cc81456029e96",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/connector-20260923/r6-c25-a17-e5/extension.md",
++      "sha256": "a9d31b2a73ab74b55376af42c43957dd7d9bd83c54ed4318ec337214f995306c",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/connector-20260923/r6-c25-a17-e5/review-luna/extension-review.md",
++      "sha256": "0ba1334c479935494d2b133d71c8ef71ec53c6766bcb0b0b5f1dd6568cae37a0",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r7v-rational-fibre-adapter/proof.md",
++      "sha256": "e078b099c8649c7c429333c35f251aa3576c5dbd48a81f37f28541cb6cf6fe57",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/proof.md",
++      "sha256": "99ae35a492496f124d29b73de9dcd816dea4db9aa344f7dac775a4ecc69f3597",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/review-opus/review.md",
++      "sha256": "3681a0e48cb20d03c96ed45e59d75d1ee66ca36e2b3f0c35f2b0be57cbc23ce1",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl2-r7-nodal-iii-star-deck-lemma/review-luna/review.md",
++      "sha256": "2a12b2e14db4eed6bd872051bd2db2d191e35fee4577971c43991db1d252e848",
++      "in_base": false,
++      "changed_from_base": true
++    },
++    {
++      "path": "research/coord-20260922/bl1-r7-L-deck-budget-lemma/proof.md",
++      "sha256": "3b7c09cbeeb65ff27a58dd0264e43948a974911f34f062ae4d72d558aaf0a378",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/coord-20260922/bl1-r7-L-deck-budget-lemma/review-opus/review.md",
++      "sha256": "901165d3347c6fd494a0f3cb4b329570305c4aca0d4d4969f21f195ff5e930fe",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r7-fixed-core-setwise-low/proof.md",
++      "sha256": "4ba472c104dc33e811391921de2f7f16e951247c8fe3ea706388cd35d085dd40",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260923/r7-connector-producer-low/proof.md",
++      "sha256": "18d0900d7d81871e50e6c3b040cd490218a7fbac0b689022578edc5208650361",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260922/danielewski-all-degree-time-obstruction/boundary-line-obstruction.md",
++      "sha256": "1306f08e862c8dee911dbbd1d982d11145351a12ec76be799a83a066357b621d",
++      "in_base": true,
++      "changed_from_base": false
++    },
++    {
++      "path": "research/autonomous-20260922/danielewski-all-degree-time-obstruction/review-boundary-astra/review.md",
++      "sha256": "afed61bacddfd7d3089039a135f868bbf608ec05b8b5a19f919f3552420e8368",
++      "in_base": true,
++      "changed_from_base": false
++    }
++  ],
++  "primary_sources": [
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1401.1784v3.pdf",
++      "url": "https://arxiv.org/pdf/1401.1784v3",
++      "sha256": "8b4267512c438c7ceda7e30cb63c225a554cf0d2195dc6325e9d1e42ab520c60",
++      "read_depth": "Definition 4.3 and Proposition 4.7 statement/proof, printed pp.15\u201318"
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/1708.07936v1.pdf",
++      "url": "https://arxiv.org/pdf/1708.07936v1",
++      "sha256": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
++      "read_depth": "Theorem 2.20, Remarks 2.22\u20132.24, sections 5\u20136, printed pp.12\u201317 and 24\u201329; tables read, algorithms not independently replayed"
++    },
++    {
++      "path": "research/autonomous-20260923/gghv-per-pair-scope-repair-low/sources/2204.14178v1.pdf",
++      "url": "https://arxiv.org/pdf/2204.14178v1",
++      "sha256": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
++      "read_depth": "Theorem 2.1, p.3 table, Proposition 4.1; section 5 theorem/corollary statements; not a fresh proof audit of all eliminations"
++    },
++    {
++      "url": "https://arxiv.org/pdf/alg-geom/9305008v1",
++      "read_depth": "Primary two-page theorem and proof read through web PDF extraction; existing source-pinned reviewed project import reused."
++    }
++  ],
++  "scope_note": "Authority documents are routing indexes. Exact proofs and existing scoped reviews govern statements. Changed or untracked text inputs are recoverable from source-inputs.patch over base_commit. Proposed two-degree normalization adapter is not reviewed."
++}
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/strategy.md
+@@ -0,0 +1,81 @@
++# Strategy after bl2: use the original source in the remaining chart and covering problems
++
++- Reader: the JC2 controller; assessment independent of Claude's next strategy.
++- Mode: DISCOVER / route selection, with proposed adapters kept separate from reviewed conclusions.
++- Terminal claim: the four polynomial inverse identities in `docs/target.md`, or an exact characteristic-zero Keller counterexample with a noninvertibility certificate.
++- Status: STRATEGY, not a theorem review or authority update. JC2 remains OPEN.
++- Initial read base: `9fbd1c8909319be24c07cba410bffe8d12d918a2`; source freeze is recorded in `sources.json`.
++- Established inputs: exact proofs and scoped reviews listed in `sources.json`; FA17 is a historical coverage snapshot.
++- First global gaps: row-8c source admission and complete-support monodromy transport; chart calculations do not produce either.
++- Decisive controls: the retained valuation with no pole-one coordinate, the R4 degree-three orbit action, the R7 connector controls, and the repeated-root first-output family.
++- New information to exploit: an actual source affine line, both degrees of an actual inverse source automorphism, and relations in the whole branch complement.
++- No authority files, existing proofs, commits, remote branches, or protected hosts are changed by this packet.
++
++The next batch should first consume the source information already available. The newly reviewed source-line adapter replaces a run of small NQ cases, and the standard-pair tables can replace the d=8 coefficient chase **within the chart**, if the pending normalization review passes. The next original proof attempt should then couple the same chart's E1 valuation to the actual standard-pair corner chain. Increasing a numerical bound alone will leave the same unrestricted obstruction.
++
++The most useful parallel covering task is the mixed nodal/cuspidal III* line and then a genuinely complete three-component support. R4's new orbit bound does not extend by counting alone. Its reviewed degree-three control realizes the cusp braid action on eight sheets and becomes transitive on eleven after three partner transpositions. A further R4 exclusion must use relations involving those partner meridians.
++
++## Primary-source correction and immediate consumers
++
++I read the actual primary texts: GGV [1401.1784v3](https://arxiv.org/pdf/1401.1784v3), Definition 4.3 and Proposition 4.7, printed pp.15–18; GGHV [1708.07936v1](https://arxiv.org/pdf/1708.07936v1), Theorem 2.20, Remarks 2.22–2.24, and §§5–6, printed pp.12–17 and 24–29; and GGHV [2204.14178v1](https://arxiv.org/pdf/2204.14178v1), Theorem 2.1, the p.3 table, Proposition 4.1 and §5's stated exclusion.
++
++Theorem 2.20 and the admissible-chain restrictions apply to every **standard** `(m,n)`-pair. The surrounding discussion of the minimum B does not restrict that theorem. Section 5's sum-16 corner has only the family `(4,12)`, with ordered ratios `(2j+3,3j+4)` or their exchange; §6 contains the two sum-36 corners `(8,28)` and `(9,27)`. Thus table applicability to an already standard pair is available. Transfer from arbitrary original coordinates still needs its own argument. The quoted literal arbitrary-pair statement of GGHV22 does not resolve the shear objection.
++
++The frozen [Low repair](../gghv-per-pair-scope-repair-low/proof.md) supplies a proposed nonminimal source normalization with rectangle corners `m(a,b), n(a,b)` and `G=aM+bN >= G0=a+b`. Its new transfer is AUTHOR-PROOF pending fresh Luna review. If it passes, its scoped conclusions exclude the entire Theorem-T d=8 chart, not just odd `s=3,5,7`, and recover the ratio-2:3 alternative `G=36` or `G>=42`. The [fresh Luna review of Thm D](../../coord-20260922/bl2-r8c-72-108-leading-form/review-luna/review.md) passes the chart-to-standard-pair dictionary and the direct `(9,27)` corner application. It retains the stated literature consumer excluding that exact chart cell, and supplies no universal numerical floor. Neither result supplies a chart for an arbitrary row-8c source.
++
++The reviewed [injective-source-line consumer](../../autonomous-20260922/danielewski-all-degree-time-obstruction/boundary-line-obstruction.md) gives a shorter NQ checkpoint. Under the actual NQ/TD contract, `L0={f=0}` is an affine line in the original plane and `19 deg(P|L0)<=p_N=2h_N`. A noninvertible Keller pair must have `deg(P|L0)>=2`: degree one makes the restriction injective; if P is constant there, restriction of the Jacobian forces Q to be affine linear. Gwozdziewicz's [Theorem 1.1](https://arxiv.org/pdf/alg-geom/9305008v1) then makes the map invertible. The separately authored [h_N>=19 adapter now has fresh Luna IPWS](../row8c-line-injectivity-floor-low/review-luna/review.md). It uses no E2 degree identity. The reviewed h=7,8,9 proofs remain valid, but no further one-integer-at-a-time campaign below 19 is needed.
++
++The same consumer disposes of case (i) of the author-level rational-fibre lemma RF, conditional on RF's claimed source rectification: its `C1=A1` is carried to an actual affine source line by a polynomial source automorphism and Q restricts with degree one. RF case (ii), with `C1=C*`, remains a different problem. A rational first component with reducible fibres is not covered by the rational/irreducible-fibre theorem.
++
++## Best next chart attack
++
++**Proposed implication.** Exclude every actual common TD/T chart with reduced u-degree ratio 2:3 by incompatibility between its E1 expansion and its complete standard-pair corner chain. Retain the original carrier `C[f,u]`, the actual retained line, and the polynomial Jacobian equation throughout. The first new lemma should transport **both** ordinary degree and u-degree under the same source automorphism, rather than use another unqualified degree list.
++
++Assume the Low normalization lemma has passed and write its inverse as `(A(f,u),B(f,u))`. Put `p=deg_u A`, `q=deg_u B`. A rectangle corner gives
++
++    deg_u(P,Q)=(m g,n g),  g=ap+bq.
++
++If p and q are positive, the corner is the unique monomial of maximal u-weight, so `g>=a+b=G0`. If q=0, B is a polynomial coordinate depending only on f, hence affine in f; the Jacobian of the source automorphism makes A affine in u, so `(p,q)=(1,0)` and `g=a`. The other zero case gives `g=b`. In the zero-weight case the top column cannot disappear: its nonzero coefficient polynomial is evaluated at a transcendental affine coordinate. This is a proposed elementary adapter, **not independently reviewed here**.
++
++The cheapest falsifier is a genuine polynomial automorphism applied to a rectangle polynomial: test both positive u-weights and each zero-weight case, including nonconstant leading coefficients and translations. This is a behavioral identity, not a reproduction of a degree table. Its consumer is the whole common chart, not a chosen coefficient family. Proposed owner: the existing GGHV Low author after its current review, with a fresh Luna reviewer for the changed adapter.
++
++The first numerical checkpoint is `d=22, g=11`. At `G=42`, the relevant standard sum-42 corners in §6 are `(7,35)` and `(12,30)`; g=11 is neither coordinate and is below G0. A normalized sum-36 exception cannot raise its total gcd to 42 by a nonlinear inverse because its least corner coordinate is at least eight. Thus the proposed adapter should remove this cell and isolate `G=44, A0=(11,33)`, with degrees `(88,132)`, subject to checking every possible normalized predecessor. **This is a candidate checkpoint, not a new certified floor.**
++
++At `(11,33)`, the table's next corner is `(19/4,8)`. Read and reconstruct its actual characteristic chain, then impose the E1 expansion `lambda=f^3u+f^-2 beta(f)`, `deg beta<=4`, and the bound on the Laurent coefficients of P. The information target is a contradiction in a lower joint-Jacobian coefficient or a proved impossible source-line restriction. If the complete constraints admit a formal or polynomial non-Keller model, record exactly which further source condition is missing. An unbounded induction needs a decreasing invariant of **actual** source/target polynomial data.
++
++Two tempting continuations are currently unjustified. Replacing a proper-power leading generator `m=g^k` by g changes the exponents of the initial pair to `(2k,3k)` and does not make g a polynomial output or preserve the NQ contract. Likewise, even polynomiality of every quartic approximate-root coefficient would not put that root in `C[P,Q]`. These are missing producers, not refutations of all key-polynomial methods.
++
++## Decisive checkpoints across the residual covering cells
++
++Owners below are proposed author roles; the controller assigns them. Existing scoped reviews are reused. Every genuinely new theorem or source application goes to a fresh Luna reviewer.
++
++| Residual and exact next implication | Information beyond the closest control; first decisive checkpoint | Proposed owner and consumer |
++|---|---|---|
++| **Row 8c admission:** actual full cable/finite-normalizer data force the needed source chart or an alternative injective source line. | The reviewed stub control has original A2, volume order two, and retained degrees `(2,3)`, yet every coordinate pole is divisible by three. Test the full marked corner correction and finite map against this **intrinsic coordinate-pole obstruction** before another boundary contraction argument. Pole one is a necessary chart condition, not by itself a sufficient stub theorem. | Source-admission Low author; row 8c (b1),(b2), and the R6 depth gate. |
++| **Row 8c (b1) at h=19:** use global polynomiality and the E1/M conditions on the first nodal line configuration. | The new H19 author packet gives three twig data, line degrees `(2,3)`, and an immersed nodal cubic. Its exact formal control `P=u²+c(f), Q=u³+(3/2)c(f)u`, `c²=4/9+4f/3`, has J=1 and every N/E3 support bound. Thus further finite f-adic scans cannot supply the needed contradiction. Derive a global polynomial-mate obstruction retaining E1 and M; review H19 before promoting its no-go. | NQ author, Max after this explicit Low obstruction; source-line/key-polynomial mechanism. |
++| **Row 8c topological realizations:** exclude or realize the full j=2 `(1,2,3)` assembly. | Q-side transport is already realized at degree 54. Supply the complementary P1/P2 cover, marked gluing and Kc/Kp simultaneously. An isolated Q slope or an S3 filling is insufficient. Other `(1,1,4)` and j>=3 cells need their own same-source entrance. | Full-cover Low author; row 8c (a),(c),(d). |
++| **R4 f=2:** exclude the complete cusp-plus-partner carrier at vertical degree three. | The reviewed SL2(F3)-type eight-sheet action defeats cusp-only intransitivity. Use a complete five-puncture vertical presentation of an immersed `(deg x,deg y)=(4,3)` partner, with actual self-node/mutual-contact relations and all eleven-sheet source budget markings. A surviving full action retires only those constraints, not the Keller source. | R4 monodromy Low author; r>=3 at mu=11, then mu>=12 only with a new carrier. |
++| **R5(ii):** retain the closed sector. | Non-special coprime marked ends are already excluded for every missing-prime count. Any extension must name the removed special-infinity, reducibility, or marked-end hypothesis; no repeat trace classification is warranted. | Controller routes genuine extensions to R6/R7. |
++| **R6(a'), I=2:** extend the id-12 sample theorem with a faithful parameter-stratum argument. | Review the symbolic U12 extension independently; then use a genuinely changed projection on its eight residual curves and ids 7,8. Constancy requires a proved equisingular locus and complete exceptional set, not two matching samples. Higher I and multiplicity-three cases do not inherit this census. | Existing stratum author; actual mu=9 survivor. |
++| **R6 depth>=2:** prove a source-faithful level-one subtree inequality. | Keep one actual glued trace, its orientations and Chern pairing. The retired per-side Euler identity cannot be summed back into validity. First test the g=2 primitive end with all adjoining pieces retained, or return a full gluing control. | Boundary/cover author; consumes row-8c admission where required. |
++| **R6(b):** use the reviewed type-independent entrance and close one remaining cap assembly after C410 review. | The bb3 scoped review already supplies `mu=2e`, cusp `(2,2e-1)`, and excludes e<=4 at every `(4,10)` end level. Thus C410 would leave j=5 at e=5,6 and generic e=5..9. First decide the literal `C_(2,15)(T(2,5))` marked cover at e=5, mu=10, retaining every companion. The sharp ceiling itself closes no cell; I=2 needs distinct source input. | Independent cap/companion Low author; R6(b), not all degree types. |
++| **R6(c):** decide one Q3/Q4 algebraic orbit without losing the marked finite quotient. | Reuse the reviewed Galois/profinite transfer only at its precise marked scope. Obtain one certified braid calculation in an algebraic embedding and a genuinely separate projection or presentation check. A numerical root or timeout is not an orbit exclusion. | Exact-CAS Low author; Q3, Q4 and the eight quadratic values. |
++| **R7 nodal III*:** extend N3 over each genuine remaining stratum. | Separate projection artifacts from mutual tangencies, node incidences, the order-four point and the mixed line `b=-2/3`. A generic projection may remove the artifact; on the mixed line derive the cusp/node relation using the full support and retain the source Euler excess. Neither N3's abelian argument nor Thm L's deck symmetry is automatic there. | III* Low author; all mu in that two-component support, also some R4 partners. |
++| **R7 k>=3, equal kappa, E=0 chains and r0>=3:** obtain a common-frame global relation. | Start with an excluded III* pair plus a smooth third component and compute the complete complement presentation. Test whether the third connector preserves the same fixed core once all source defects are charged. Deleting that component only produces a quotient group. The reviewed local tube and five-sheet controls forbid inferring invariance locally. Then test the `(3,9,3)` chain and the `(3,4)` cusp support only if the relation actually applies. | Global-transport Low author, Max after a concrete failure; general R7 and row-8c multicomponent support. |
++| **R7 sole-active A6:** remove the two C* components left by RF. | First review RF and apply the injective-line consumer to its A1 alternative. At d=10, keep both fibres P=±2 in one SNC completion, with the two polar sections and the trisection. Test the multiplicity/intersection equations and the actual affine C* embeddings. Fibre Euler characteristics and Q-degrees already admit the model. | Rational-fibre/source-boundary Low author; A6 d>=10, not all rational P. |
++
++The R6 proposal is independent of the chart programme and has a precise finite first test. Its [bb3 review](../../coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md) explicitly covers every actual irreducible `(4,10), I=1, e<=4` end level, including `a2=15`, and reconstructs the general entrance. Reuse that proof instead of reopening it through C410's cautious wording. For `a2=15,e=5`, transport the actual peripheral slopes into the [j=3 companion method](../../connector-20260923/r6-c25-a17-e5/extension.md), retaining its reviewed bound `D_i<=5L_i/3`, then solve the whole Hermite-lattice, source-homology and simultaneous-filling conditions. An empty complete specification excludes the cell; a surviving full record identifies the first geometric condition still unused. Extending to e=6 is a distinct continuation after the e=5 result. Keep an independently derived presentation or filling calculation as the oracle; do not rerun the same characterizations in two scripts.
++
++## Other live lanes and exact retirements
++
++The covering route remains first in unrestricted reach because it constrains the complete finite normalizer and the simply connected plane source. The chart route now has stronger consumers but still requires admission. Their interaction is the strongest allocation: an actual chart can rule out a covering survivor, while a covering theorem can remove the need for a chart in an entire support class.
++
++The literal-integrality A1 route still needs `u in integral closure of C[A,B]` in the same chart. Trace extension, finite moments and a fixed Jacobian jet are defeated at their reviewed scopes. Reopen it for a monic identity produced by the joint equations or lawful polynomial descent that preserves the source; do not transfer an auxiliary field root as an output. The odd-s coefficient repair is valid new source information: `alpha|p7` and radical divisibility of the next coefficient. The family `P_e=(f^e u^4+4u^3)^2+f u^6+u` attains the remaining pole `ord(t2)=1-e`. Thus root-divisor nonsingularity plus the acquired leading face cannot supply the missing e−1 orders. If d=8 is excluded in the chart by the literature adapter, another quartic coefficient theorem needs a chart-free consumer or an all-g mechanism before receiving a long continuation.
++
++The F surface route is a counterexample hedge with no universal reduction into its surface. All separated, bounded-coordinate, additive and stated mixed families are already excluded at their full reviewed hypotheses. Its next meaningful test is an actual regular submersion with **both** retained-line restriction degrees at least two, outside those classes; `(2,1)` is already realized. Even such a submersion would still need a regular mate. More seed-orbit searches or polar counts inside the reviewed families add no new obstruction.
++
++The Kaliman genus-drop formulation is an exact terminal reformulation, not an easier numerical producer. Connection finiteness, local tangency exclusion and target-line counts cannot be promoted from their existing controls. The two-map/triad and asymmetric C lanes retain conditional consumers, but lack coverage into a useful Kaliman direction or full kernel invariance. Formal work should encode a newly reviewed adapter that removes an actual assembly dependency; completing a conditional shell does not change the frontier.
++
++The following narrow retirements should be carried into the controller's ledger after the relevant fresh reviews: arbitrary-coordinate GGHV degree transfer without normalization; weak geometric stub production; extending VOB to r=3 from cusp types and braid alone; excluding `(2:3)` data by leading forms alone; obtaining full repeated-root divisibility from radical divisibility plus root-divisor nonsingularity; and, if H19 passes, excluding its nodal line using N/E3 support and finitely many f-adic Jacobian equations. Preserve their valid suffixes: standard-pair tables, the short-stub coordinate theorem, VOB at r<=2, source-assisted key roots with full global data, and the corrected Faber/section estimates.
++
++Every universal proposal above uses a plane-specific bridge: embedded affine lines and Newton polygons, surface boundary intersections, or the complete complement of plane curves with actual missing-curve markings. The three-dimensional constant-Jacobian control has no such bridge. Nothing here supplies a dimension-free implication from a smooth finite normalization, an exact volume form, or a local action to inversion.
+--- /dev/null
++++ b/research/autonomous-20260923/gghv-per-pair-scope-repair-low/proof.md
+@@ -0,0 +1,192 @@
++# Per-pair degree filters from standard-pair corner tables
++
++23 September 2026. AUTHOR-PROOF, awaiting fresh independent review.
++Owner: gghv_table_scope_astra_low. Reader: the independent mathematical reviewer.
++No authority, promotion, or route-ledger changes are made here.
++
++The corner tables classify standard pairs. Applying them to degrees in an
++arbitrary polynomial coordinate system needs a normalization argument. This
++packet reconstructs that argument, proves the ratio-2:3 floor used by the
++common row-8c chart, and excludes its broader d=8 branch.
++
++## 1. Primary sources and scope
++
++The exact PDFs are retained under `sources/`; hashes are in `freeze.json`.
++
++- GGV, *On the shape of possible counterexamples to the Jacobian Conjecture*,
++  [arXiv:1401.1784v3](https://arxiv.org/pdf/1401.1784v3), 30 May 2016:
++  Definition 4.3, printed p.15; Proposition 4.7 and proof, pp.16–18;
++  Proposition 5.20 and Corollary 5.21, p.29. The published 2017 PDF could not
++  be retrieved; this packet pins its argument to this primary preprint version.
++- GGHV, *Some algorithms related to the Jacobian Conjecture*,
++  [arXiv:1708.07936v1](https://arxiv.org/pdf/1708.07936v1), 26 August 2017:
++  Theorem 2.20, pp.12–14; Remarks 2.22–2.24 and Definition 2.25, pp.14–17;
++  section 5, pp.24–26; section 6, pp.27–29.
++- GGHV, *Increasing the degree of a possible counterexample to the Jacobian
++  Conjecture from 100 to 108*,
++  [arXiv:2204.14178v1](https://arxiv.org/pdf/2204.14178v1), 29 April 2022:
++  Theorem 2.1, p.2, and its table, p.3.
++
++Theorem 2.20 applies to every standard (m,n)-pair. Its hypotheses contain no
++global-minimum condition. Its admissibility machinery and section 3 family
++restrictions therefore apply at that scope. The preceding discussion of the
++minimum B supplies an application, not a restriction of Theorem 2.20.
++Sections 5–6 enumerate those admissible chains and their allowed ratios.
++The standard-pair convention, including m,n>1, must still be supplied.
++
++GGV Proposition 4.7 is stated for a globally minimal pair, and guarantees
++degree preservation there. Its proof contains the weaker normalization for
++nonminimal pairs reconstructed below. Calling the full stated proposition
++universal would be an incorrect citation.
++
++GGHV22 Theorem 2.1 is stated for every counterexample: the maximum ordinary
++degree is at least 125 unless the degrees are (72,108), up to exchange.
++This is a primary-checked quoted theorem. The present packet checks the
++normalization and table-scope issue, not every elimination or enumeration
++behind that theorem. Its eliminations are retained as external dependencies.
++
++## 2. Nonminimal normalization lemma
++
++Let (P,Q) be a noninvertible plane Keller pair over C whose ordinary degrees
++have reduced ratio m:n, with coprime m,n>1. There is a standard pair
++(P0,Q0), obtained by a polynomial source automorphism, with rectangle
++corners m(a,b), n(a,b), where a,b are positive integers and a<b. If G is
++the gcd of the original degrees, then
++
++    G0 = a+b <= G,    deg P0=mG0,    deg Q0=nG0,
++    G = Ma+Nb,
++
++where M,N are the positive degrees of the two coordinates of the inverse
++source automorphism. Thus both degrees do not increase, and their reduced
++ratio is unchanged. If G=G0 then M=N=1. If the inverse is nonlinear, then
++
++    G >= G0 + min(a,b).
++
++Proof. The beginning of the proof of Proposition 4.7 uses only that the pair
++is a counterexample. Its cited rectangle theorem produces an automorphism
++and a corner (A,B) with support of the transformed P contained in
++[0,A] x [0,B], containing (A,B), and 0<A<B. The same proof, through
++(4.9) and (4.12), gives a common rational ratio and the analogous rectangle
++for Q. Write the corners m0(a,b), n0(a,b) with coprime positive m0,n0.
++
++Let psi be the inverse source automorphism and let M=deg psi(x),
++N=deg psi(y). Both are positive. Every support monomial other than the
++rectangle corner has strictly smaller M,N-weight: each exponent is bounded
++by its corner exponent and at least one inequality is strict. The substituted
++corner has degree equal to its weight, with nonzero leading coefficient in
++the integral domain C[x,y]. Therefore it cannot cancel against another term.
++Consequently the original degrees are
++
++    m0(Ma+Nb), n0(Ma+Nb).
++
++This identifies m0,n0 with the original m,n, in their original order; in
++particular they exceed one. The transformed pair is thus an (m,n)-pair under
++Definition 4.3. No minimality has been used. The end of Proposition 4.7
++uses minimality precisely to force equality of the original and transformed
++gcds; we do not make that step.
++
++Proposition 5.20 now makes the pair standard by a translation y -> y+lambda,
++preserving degrees and en10. This translation preserves the support
++rectangles and their nonzero corner terms as well. Applying the same
++positive-weight argument to the inverse of the complete normalization gives
++the displayed formula. Since a,b>0 and M,N>=1, its inequalities and equality
++case follow. All maps are polynomial source automorphisms, so they preserve
++Keller status and noninvertibility. QED.
++
++This proof uses the rectangle theorem quoted inside Proposition 4.7 as an
++external geometric dependency. It reconstructs its application, not an
++independent proof of that theorem.
++
++## 3. The G=16 exclusion at every ratio (2,s)
++
++No noninvertible plane Keller pair has ordinary degree ratio 2:s and gcd 16,
++for any odd integer s>1.
++
++Indeed the lemma produces a standard pair with the same ratio and G0<=16.
++The per-pair Heitmann bound, already imported in the repository, gives
++G0>=16. Thus G0=16. Section 5 of GGHV17 lists exactly one family with
++a+b=16: F1, with corner (4,12) and allowed ordered ratios
++
++    (m,n)=(2j+3,3j+4), j>=0,
++
++or their exchange. Neither entry equals 2. This contradicts the preserved
++reduced ratio (2,s). This exclusion uses the full unbounded family, not the
++section 6 cutoff. In particular G=16 at ratio 2:3 is excluded.
++
++For the exact Theorem T chart with d=8, the existing reviewed bookkeeping
++gives g=4, r=2, odd positive s, and G in {16,17}. The case G=16,s>1 is
++excluded above for every s. The case s=1 is already excluded by the reviewed
++fixed-output degree bound, because the second output then has degree 16.
++The G=17 cases are excluded by the existing separately reviewed prime-gcd
++adapter (including its s=1 treatment). Consequently d=8 is excluded in the
++Theorem T chart even without the additional TD ratio-2:3 hypothesis.
++The former s>=9 floor was a weaker consequence; (32,144) is also excluded
++by this argument. No arbitrary row-8c chart-production claim is made.
++
++## 4. Ratio 2:3 and the inverse-automorphism gap
++
++For any noninvertible plane Keller pair with ordinary degrees (2G,3G),
++either G=36 or G>=42.
++
++Suppose G<=41. The lemma produces a standard pair with ratio 2:3 and
++G0<=41. Its maximum degree is below125. The GGHV17 tables, followed by
++the GGHV22 eliminations at standard-pair scope, leave only G0=36.
++Section 6 lists the two possible initial corners of sum36 as (8,28) and
++(9,27), allowing exchange of the output ordering. Retaining both corners
++is conservative; one is further eliminated in GGHV22.
++
++If the inverse source automorphism is affine, G=36. Otherwise the lemma gives
++
++    G >= 36+min(a,b) >= 44,
++
++contradicting G<=41. This excludes G=37,38,39,40,41, as well as all G<36.
++It does not require an arbitrary original pair to have its original degrees
++in the standard-pair table.
++
++On the common exact chart of Theorem T and TD(iv), their reviewed inputs
++give d=2g, u-degrees (2g,3g), total degrees (2G,3G), and
++
++    16 <= G <= 4g+1 = 2d+1.
++
++Thus the first numerical possibility has d=18, g=9, G=36, and degrees
++(72,108). For the alternative G>=42, even d must be at least22.
++The existing prime-gcd adapter can additionally restrict G>=42 to composite
++values. It is a separate dependency. The exceptional degree pair is retained
++as a possibility, not realized or excluded.
++
++## 5. H108 and the first bad bridge
++
++The first invalid general transfer would be: a nonminimal counterexample
++normalizes to a standard pair with the same degrees because Proposition 4.7
++says so. It does not say so without minimality. The inequality lemma repairs
++that transfer, and the corner gap supplies the equality information needed
++for the near-exception values 37–41.
++
++H108, the per-pair maximum-degree lower bound 108, is explicitly a consequence
++of the universally stated GGHV22 Theorem 2.1. This audit finds no reason to
++replace that quoted theorem by a B-minimal statement. Independently, for
++nondividing degree ratios, normalization does not increase either degree,
++so the lower bound on standard pairs passes directly to the original pair.
++For arbitrary pairs with dividing degrees, the usual repeated triangular
++target degree reduction is an additional producer before applying our lemma;
++its complete proof is not reconstructed here. Therefore this packet does not
++claim an independent all-pair proof of H108 from the tables alone.
++
++Likewise this packet does not independently reprove the entire universally
++stated 125-or-exception theorem. Its narrower per-pair conclusions above have
++their source-normalization steps supplied explicitly.
++
++Closest controls are the retained (72,108) numerical exception and a
++nonlinear inverse applied to a rectangle: the latter increases G and exposes
++why degree preservation needs proof. These are not asserted counterexamples.
++The argument is plane-specific through the rectangle theorem, standard-pair
++corner theory, and the cited plane degree eliminations; it supplies no
++dimension-free inversion claim. No exact computation is decisive.
++
++Local consumers read: Theorem T in
++`research/coord-20260922/bb7-c3-faber-prime-degree/proof.md`; the combination
++review in `research/autonomous-20260923/row8c-d18-combination-review-luna/review.md`;
++and the source-pinned GGHV adapter in
++`research/autonomous-20260923/d8-g16-gghv-bound-low/proof.md`.
++Their common-chart production assumptions and quoted literature dependencies
++remain explicit. Freeze data identifies the exact versions used.
+--- /dev/null
++++ b/research/autonomous-20260923/gghv-per-pair-scope-repair-low/review-luna/review.md
+@@ -0,0 +1,133 @@
++# Independent source-scope review
++
++Review date: 2026-09-23. The reviewed proof packet is frozen at base
++`9fbd1c8909319be24c07cba410bffe8d12d918a2` with worktree patch SHA-256
++`9a6ad79bb80a96bcc88eae6739b4312b51daa1953a150a54de706c1a6e6b59d7`.
++The proof, three source PDFs, and the cited Claude review match the hashes in
++`freeze.json`. No authority file was changed.
++
++**VERDICT: FAIL WITH SCOPE** for the compound ratio-2:3 floor and the claimed
++`d >= 18` numerical floor. The nonminimal normalization lemma and the `G=16`
++ratio exclusion pass. The table-to-standard-pair transfer passes. One raw
++standard-pair row at `G0=25` is not closed by a proof in the frozen packet or
++the cited literature route as currently available.
++
++**REVIEWED SCOPE:** the nonminimal normalization formula; applicability of
++GGHV17 §§5–6 to arbitrary standard pairs; the `G=16`, ratio `(2,s)` exclusion;
++the raw ratio-2:3 table rows through `G0=41`; and the conditional arithmetic
++from the ratio-2:3 filter to the common-chart `d` floor. The source tables are
++read as published and were not re-enumerated algorithmically.
++
++**FIRST BAD BRIDGE:** after the GGV17 Table 6 standard-pair filter, discarding
++the F2 row `(m,n)=(2,3)`, with degrees `(50,75)` and `G0=25`, as though the
++case-75 elimination were a checked per-pair premise. GGHV22 p.3 cites GGHV14
++§5 for this row. GGHV14v3 §5 says that it does not prove the preliminary
++reduction of a hypothetical `(50,75)` counterexample to the displayed
++Laurent-series cases, including the asserted `gamma=2` or `3` dichotomy. The
++following algebra therefore does not close the row from the source route I
++could verify. This is an OPEN case in this audit, not a counterexample.
++
++**EVIDENCE:**
++
++1. **Nonminimal normalization: PASS.** GGV17 Proposition 4.7 is stated for a
++   minimal pair, and its degree-preservation step (4.10) uses minimality after
++   the weaker estimate (4.11). The earlier rectangle construction through
++   (4.9), however, supplies a common ordered ratio and support rectangles for
++   a nonminimal pair. If the normalized corners are `m(a,b)` and `n(a,b)` and
++   `psi` is the inverse of the full source normalization, put
++   `M=deg psi(x)` and `N=deg psi(y)`. Every noncorner support monomial has
++   strictly smaller `(M,N)` weight than the corner. The corner substitution
++   has a nonzero top homogeneous product, so it cannot cancel. Hence
++
++       deg P = m(Ma+Nb),   deg Q = n(Ma+Nb),
++       G = Ma+Nb,          G0 = a+b <= G.
++
++   If `psi` is nonlinear, at least one of `M,N` is at least two, giving
++   `G >= G0 + min(a,b)`; if `G=G0`, then `M=N=1` and `psi` is affine. This
++   preserves the original reduced ratio and its order. Proposition 5.20
++   standardizes every `(m,n)`-pair by a source translation and preserves the
++   relevant degree and corner data. No minimality is used in this reconstructed
++   formula.
++
++2. **Arbitrary standard-pair table scope: PASS, with the table imported.**
++   GGHV17 Theorem 2.20 is expressly for each standard `(m,n)`-pair; it has no
++   global-minimum hypothesis. Its §§5–6 tables are necessary filters at that
++   scope. For an arbitrary original pair, the lemma above sends it to a
++   standard pair with the same ordered reduced ratio and `G0 <= G`, so the
++   table is applied to `G0`, not incorrectly to the original pair. This audit
++   accepts the printed table contents; it does not rerun the algorithms.
++
++3. **`G=16`, ratio `(2,s)`: PASS.** The imported per-pair lower bound gives
++   `G0 >= 16`, while normalization gives `G0 <= 16`; therefore `G0=16`.
++   GGHV17 §5 has just the F1 corner `(4,12)` at this sum, with ordered ratios
++   `(2j+3,3j+4)` or their swaps. Neither orientation has a component equal to
++   `2`, contradicting reduced ratio `(2,s)` for odd `s>1`. The full unbounded
++   F1 family is used, not the section-6 cutoff. This independently excludes
++   the `G=16, (32,48)` common-chart branch. A separate Opus-reviewed packet
++   now supplies an overlapping `G=16` theorem; it is not used here.
++
++4. **Raw ratio-2:3 rows and the 37–41 interval.** GGV17 Table 6, together with
++   its listed family row, has the following ratio-2:3 possibilities at
++   `G0 <= 41`: `G0=25` (`50,75`), `28` (`56,84`), `32` (`64,96`), `33`
++   (`66,99`), `36` (`72,108`), and `40` (`80,120`, with output order
++   exchanged in the source row). There is no row at 37, 38, 39, or 41.
++   The F22 row at 32 is excluded by GGHV17 Proposition 6.1, which says it
++   cannot arise from a standard pair as in Theorem 2.20. The prime `G0=33`
++   is excluded by the imported Abhyankar–Heitmann gcd restriction. GGHV22
++   §6 gives a direct exclusion for the F9 `(56,84)` shape; its stated
++   polynomial-pair hypotheses do not require global minimality.
++
++   The sole raw row in 37–41 is `G0=40`. The GGHV22 §3 argument swaps output
++   order so that the degree-120 component is the `P` whose corner is
++   `A0=(8,32)`, then translates `y -> y+lambda` to obtain the lower corner
++   `(8,4)`. The citation to GGV16 Definition 3.21 alone is too narrow if read
++   as requiring the translated pair to remain standard. There is, however, an
++   exact source repair: the shear preserves the base `(m,n)`-pair conditions
++   (`v11`, `v10`, and `en1,0`), and GGV16 §3.1 Remark 3.20 constructs an
++   admissible chain from **any** `(m,n)`-pair, not just a standard or minimal
++   pair. Definition 3.17 makes its endpoint a possible lower corner.
++   Proposition 3.29 excludes every endpoint `p(n',n'-1)` for `n' >= 2`, and
++   `(8,4)=4(2,1)`. Thus I find a valid arbitrary-pair chain route for the G40
++   elimination. This direct primary-text scope is broader than the existing
++   repository literature note's minimal-pair summary; no authority edit is
++   made here.
++
++   The remaining F2 row at `G0=25` is different. GGHV22 p.3 marks `(50,75)`
++   as discarded by GGHV14 §5. In the primary GGHV14v3 text, p.20, the authors
++   explicitly leave the preliminary reduction unproved before asserting the
++   Laurent cases and the `gamma` dichotomy used by the subsequent calculations.
++   Neither the frozen proof nor its frozen dependency list supplies a separate
++   complete proof of this degree-pair exclusion. Since 25 is composite, the
++   imported prime-gcd restriction does not remove it. This is the first
++   unresolved table bridge; consequently the stated `G0=36 or G0>=42` filter
++   does not pass at arbitrary-pair scope in this packet.
++
++**REPLACEMENT ARGUMENT:** the normalization formula above replaces the
++minimal-only degree equality in Proposition 4.7. For G40, use GGV16
++Definition 3.17 + Remark 3.20 + Proposition 3.29 after the shear, rather than
++relying only on Definition 3.21's standard-pair wording. No replacement is
++available here for the G0=25 case-75 elimination.
++
++**CONDITIONAL SUFFIX THAT SURVIVES:** if a complete per-pair exclusion of
++`(50,75)` is supplied, the remaining rows through 41 are removed except for
++`G0=36`; the two G0=36 corners have coordinates `(8,28)` and `(9,27)`, so a
++nonlinear inverse raises `G` by at least 8 and gives `G>=44`. The normalization
++formula then yields `G=36` or `G>=42`. On the exact common chart, if
++`16 <= G <= 2d+1` and `d` is even, this would imply `d>=18`; at `d=18`, only
++`G=36`, hence `(72,108)`, remains numerically. That cell is retained as a
++possibility here; this review does not realize or exclude it. Without closing
++G0=25, the restored `d>=18` floor is not established.
++
++**NON-CLAIMS:** GGHV22 Theorem 2.1 prints a universal degree statement, but
++this review does not reconstruct its whole proof for arbitrary pairs and does
++not refute the printed mathematical statement. Shearing a hypothetical
++`(72,108)` pair to `(108,108)` is a scope alarm, not a known counterexample.
++The H108 assertion remains QUOTED-CHECKED only. No source table was
++algorithmically recomputed, and no d18 cell-exclusion claim is made.
++
++**REOPENING CONDITION:** close the F2 `(50,75)` row with a complete
++characteristic-zero argument whose reductions cover every polynomial pair at
++those exact degrees, or supply a different per-pair mechanism that removes
++`G0=25`. Then rerun only the finite numerical implication to the common-chart
++floor; the ratio-2:3 `G0=36` cell still requires its separate chart-level
++analysis.
+--- /dev/null
++++ b/research/autonomous-20260923/gghv-u-degree-transport-low/proof.md
+@@ -0,0 +1,193 @@
++# Transport of source-coordinate degree through rectangle normalization
++
++23 September 2026. AUTHOR-PROOF, conditional on the separately frozen
++nonminimal normalization lemma; the lower-degree floor additionally imports
++the stated scoped standard-pair eliminations.
++Owner: gghv_table_scope_astra_low. No self-review or authority changes.
++
++The common TD/T chart measures ordinary degree and u-degree in the same
++original ring C[f,u]. Keeping both measurements through its actual source
++normalization excludes d=20 and all but one numerical case at d=22.
++
++## 1. Carrier and inputs
++
++Use the source normalization in
++`../gghv-per-pair-scope-repair-low/proof.md`, sections 1–2. Its status remains
++conditional here pending independent review. For an original plane Keller
++pair with reduced degree ratio m:n, m,n>1, it gives a standard pair
++(P0,Q0) with support rectangles having nonzero corners m(a,b), n(a,b),
++0<a<b. The original pair is
++
++    P=P0(A(f,u),B(f,u)), Q=Q0(A(f,u),B(f,u)),
++
++where (A,B) is an actual polynomial automorphism of the original source.
++Set M=deg A, N=deg B, p=deg_u A, q=deg_u B. The earlier lemma gives
++ordinary gcd G=aM+bN and normalized gcd G0=a+b.
++
++The primary table source is GGHV, arXiv:1708.07936v1, Theorem 2.20 and
++section 6, printed pp.12–14 and 27–29. Exact PDF hashes and the prior packet
++are pinned in `freeze.json`; source PDFs are retained in that packet.
++The finite tables are used at standard-pair scope. The census below keeps
++ALL their ratio-2:3 rows through normalized sum45, including rows later
++eliminated. Thus the d20 and d22 conclusions need no GGHV22 elimination.
++The full lower-degree floor separately consumes the known standard-case
++exclusions of maximum degrees84,96,99 and the reviewed Theorem D case.
++In particular the disputed G0=40 elimination is never used. The controller
++reports that its GGV16 Proposition 3.29 consumer may require global
++minimality, not merely standardness. The literal arbitrary-coordinate
++125-or-exception theorem is not used here.
++
++## 2. The u-degree lemma
++
++For any rectangle polynomial R with nonzero corner (c,e), c,e>0, and any
++polynomial automorphism (A,B) of C[f,u],
++
++    deg_u R(A,B) = c p + e q.
++
++If p,q>0, every other support monomial has strictly smaller (p,q)-weight.
++The corner term has nonzero leading u-coefficient in C[f], an integral
++domain, so it cannot cancel. This proves the formula in that case, even
++for substitutions with nonconstant leading coefficients.
++
++Suppose q=0. Then B=b(f). Since the automorphism has a nonzero constant
++Jacobian, its determinant is -A_u b'(f). Both factors are polynomials,
++so both are nonzero constants. Thus B=beta f+gamma and
++A=alpha u+h(f), with alpha,beta nonzero constants. In particular p=1.
++Write R=sum_i r_i(y)x^i. The top column r_c is nonzero, because its y^e
++coefficient is the rectangle corner coefficient. Its substitution
++r_c(beta f+gamma) is nonzero, and the coefficient of u^c is
++alpha^c r_c(beta f+gamma). No lower column contributes to u^c.
++Thus deg_u R(A,B)=c. The case p=0 is symmetric and gives q=1 and degree e.
++Both p=q=0 are impossible for an automorphism. QED.
++
++Apply this lemma to P0 and Q0. Their reduced u-degree ratio is also m:n,
++and the u-degree gcd is
++
++    g=ap+bq.
++
++Consequently exactly the following alternatives are possible:
++
++    p,q>0: g>=G0;
++    (p,q)=(1,0): g=a;
++    (p,q)=(0,1): g=b.
++
++These statements retain the original coordinate u. They do not declare a
++new normalized coordinate to be the chart coordinate. The standardizing
++translations from the previous packet are included in the same (A,B).
++
++The inexpensive falsifier probes in `check.py` directly substitute seven
++explicit automorphisms into three rectangle polynomials and expand them
++exactly with SymPy. They include both zero-weight orientations, nonlinear
++shears, translations, and two positive weights. Nonconstant top-column
++coefficients test possible zero-weight cancellation. A deliberately
++noninvertible substitution B=0 makes a top column disappear, showing why
++the zero-weight argument needs its hypothesis. These finite probes are
++corroboration; the universal result is proved above. They construct no
++Keller counterexample.
++
++## 3. Complete predecessor census through G=45
++
++On the common TD/T chart, the reviewed inputs give m=2,n=3, d=2g and
++
++    deg(P,Q)=(2G,3G), 16<=G<=4g+1.
++
++We do not use the preceding packet's proposed G=36-or-G>=42 conclusion:
++the independent scope audit flags its removal of G0=40. For G<=45,
++every standard predecessor satisfies G0<=45, hence maximum degree <=135,
++within the section 6 cutoff150. Keeping all raw ratio-2:3 rows, including
++those later eliminated, gives:
++
++| G0 | Initial corners, allowing output exchange |
++| --- | --- |
++| 25 | (5,20) |
++| 28 | (7,21) |
++| 32 | (8,24) |
++| 33 | (9,24) |
++| 36 | (8,28), (9,27) |
++| 40 | (8,32) |
++| 42 | (7,35), (12,30) |
++| 44 | (11,33) |
++| 45 | (9,36), (12,33) |
++
++The two length-one sum45 rows share (9,36), with opposite output ratios;
++the length-two sum45 row also begins at (9,36). The first four rows are
++families F2/F3, F9, F22, F17 in the section 6 family list. Family F1 has
++no ratio2:3 member. The later tables supply the other rows. This is the
++complete raw normalized-predecessor census at this bound, not an assertion
++that original coordinate degrees themselves appear in the table. In
++particular sum40 is retained regardless of the disputed later elimination.
++
++## 4. The d=22 cell and lower degrees
++
++At d=22, g=11 and G<=45. In the census every G0 exceeds11, so the
++positive-weight alternative is impossible. The gcd g must therefore
++equal one corner coordinate. Only (11,33) has such a coordinate.
++It forces (p,q)=(1,0), G0=44, and
++
++    G=11M+33N, M,N>=1.
++
++Together with G<=45 this implies M=N=1 and G=44. Thus the inverse source
++map is affine, with B=beta f+gamma and A=alpha u+delta f+epsilon,
++alpha beta nonzero. The only remaining numerical cell at d=22 is
++
++    deg_u(P,Q)=(22,33), deg(P,Q)=(88,132), A0=(11,33).
++
++In particular G=36, G=40 and G=42 are impossible there; so are every other
++G<=45 except44, without using any later elimination of a table row. G=45 also needs to be
++checked, because the chart upper bound is45; it is excluded by this same
++complete census. G=44 cannot come from a sum36, sum40 or sum42 predecessor
++because none of those corners has a coordinate11. The (11,33) row has
++next corner (19/4,8) in the length-one table. No coefficient-system
++exclusion for that row is asserted.
++
++The same raw census supplies the lower-degree checkpoints without
++assuming a universal ordinary-degree floor. For g<=10 and G<=4g+1, all
++normalized sums exceed g, so g must equal a corner coordinate. Heitmann's
++per-pair G>=16 first gives g>=4. For g=4,5,6 there is no compatible
++corner with G0<=4g+1. For g=7 the only corner is (7,21), and
++7M+21N<=29 forces M=N=1, G=28. For g=8 the only corner is (8,24), and
++8M+24N<=33 forces M=N=1, G=32. These are the standard cases of maximum
++degrees84 and96, respectively. Their scoped exclusions are imported from
++GGHV22 section3 (or its alternative section6) and GGHV17 Proposition6.1.
++Thus d<18 is excluded with those stated literature consumers.
++
++At d=18, g=9 and G<=37, the only compatible corners are (9,24) and
++(9,27). In both cases the inverse is affine: any nonlinear inverse raises
++G by at least9 above G0. They give G=33 and G=36, respectively. The
++first is the standard maximum-degree99 case excluded in GGHV22 section5.
++The second has original degrees(72,108) and u-degrees(18,27); the
++independently reviewed Theorem D consumer excludes this exact common-chart
++case. We reuse that scoped exclusion; it is not authored or reviewed here.
++
++At d=20, g=10 and G<=41, none of the available raw corners has coordinate10,
++and positive weights would give g>=25. Hence d=20 is excluded without any
++GGHV22 elimination. In particular the disputed (8,32) row is incompatible.
++TD requires d even, so there are no intervening odd-d cells. Conditional
++on the specified lower-degree literature consumers and Theorem D's actual
++common-chart contract, the first surviving numerical cell is therefore
++d=22, G=44, degrees(88,132), with precisely the normalized predecessor
++(11,33). This is a numerical survivor, not a Keller realization.
++
++## 5. Scope and controls
++
++No bad bridge was found in the proposed u-degree formula. The potential
++failure was cancellation along a zero-weight edge; the actual polynomial
++automorphism forces an affine transcendental substitution and prevents it.
++Dropping invertibility can cause the tested failure. The d22 checkpoint
++required adding G=45 to the proposed census; omitting it would leave a gap.
++The pending normalization review also flagged the sum40 elimination. Keeping
++that row changes no chart conclusion here: its possible g values are 8,32,
++or at least40, incompatible with g=10 or11. This repairs those chart
++consumers without claiming that arbitrary G=40 pairs are excluded.
++
++The first remaining step is to use the full joint Keller equation and the
++actual E1 chart expansion on the (11,33) chain. The degree transport alone
++does not exclude that chain, produce a chart for general row8c sources,
++or solve unrestricted JC2. The plane-specific imported rectangle and
++corner results keep the three-dimensional control outside this argument.
++
++Local source inputs are the prior normalization packet, Theorem T and its
++review, TD(iv), and the fresh Theorem D review at
++`research/coord-20260922/bl2-r8c-72-108-leading-form/review-luna/review.md`.
++Their exact bytes are pinned in the manifest. In particular D is used only
++at its actual (72,108), u-degree(18,27), common-chart scope.
+--- /dev/null
++++ b/research/autonomous-20260923/gghv-u-degree-transport-low/review-luna/review.md
+@@ -0,0 +1,51 @@
++# Independent Luna review: source-coordinate u-degree transport and chart filters
++
++- **Verdict:** `FAIL WITH SCOPE` for the full lower-degree / “first surviving d=22” conclusion. `INDEPENDENT-PASS-WITH-SCOPE` for the d=20 exclusion and the d=22 numerical filter, conditional on the stated nonminimal normalization lemma, Theorem T chart inputs, and the cited standard-pair results.
++- **Reviewed scope:** source-coordinate u-degree under inverse polynomial automorphism; zero-weight edge cases and possible top-column cancellation; completeness of the raw ratio-(2,3) standard-pair census for normalized sums at most 45; d=20 and d=22 conclusions; imported d=18 and lower-degree consumers.
++- **First bad bridge:** importing Corollary D to eliminate the exact chart cell `(72,108)`, `deg_u=(18,27)`. The fresh reconciliation at `research/autonomous-20260923/d18-corner-bridge-reconciliation-luna/review.md` finds this exclusion conditional on an unproved GGV17 successor / upper-corner bridge (`G1'`), equivalently the two stated chart coefficient equalities. Thus the proof does not establish that d=22 is the first surviving chart value; d=18, `G=36`, remains unresolved.
++
++## Frozen inputs
++
++- Base commit: `6ec31595f790075f92e7c32c0d9af56324bae0bc`.
++- Frozen candidate patch SHA-256: `8e91a1e9947231baaa50e614bdfc1b47bd0af8d1298b6d1f4a83ed69a430759e`.
++- `proof.md` SHA-256: `37c60dd88838afdeaa3a282c595ad5d15fceea4f96b4748adcd52517360db5b6`.
++- The input manifest pins the checker, its output, the normalization packet, Theorem T and its review, Theorem D and its review, and the three primary-source PDFs. I read the source normalization argument and the exact GGHV17 table passages directly from the pinned PDFs. The current D18 reconciliation supersedes the earlier Theorem D review only for the Corollary D source adapter; it leaves Theorem D's chart-to-standard-pair dictionary intact.
++
++## Source normalization and degree transport
++
++The normalization argument is sound at its stated conditional scope. The cited rectangle theorem gives the transformed pair support in `[0,ma]×[0,mb]` and an attained corner `(ma,mb)`, with `a,b>0`. For any inverse source automorphism with coordinate total degrees `M,N>0`, every other supported monomial has strictly smaller `(M,N)`-weight than that corner. The leading homogeneous term of the substituted corner is nonzero in the domain `C[x,y]`, so it cannot cancel with lower-weight terms. This gives original degrees `mG,nG` with `G=Ma+Nb` and normalized sum `G0=a+b≤G`; nonlinear inverse coordinates raise `G` by at least `min(a,b)`. The standardizing translation preserves the rectangle and its corner. This reconstructs the nonminimal degree inequality without making the degree-preservation claim of GGV Proposition 4.7. The geometric rectangle theorem remains an explicit external dependency, as the author packet states.
++
++For the u-degree lemma, if `p=deg_u A>0` and `q=deg_u B>0`, the attained corner term of `R(A,B)` has u-degree `cp+eq`; every other rectangle monomial has strictly smaller weighted degree. Its top u-coefficient is a product of nonzero leading coefficients in `C[f]`, hence nonzero. There is no cancellation at the top degree.
++
++If `q=0`, then `B=B(f)` and the automorphism determinant is `-A_u B_f`, a nonzero constant. Since both factors are polynomials, each is a nonzero constant. Therefore `B=βf+γ` and `A=αu+h(f)`, with `αβ≠0`. Writing `R=Σ_i r_i(y)x^i`, the coefficient of `u^c` in `R(A,B)` is exactly `α^c r_c(βf+γ)`, which is nonzero: the rectangle corner ensures `r_c` is nonzero. No lower x-column can contribute to `u^c`. Thus `deg_u R(A,B)=c`. The `p=0` case is symmetric; both cannot be zero for an automorphism. This also handles nonconstant top-column coefficients. The finite checker is only corroborative; the symbolic argument supplies the universal result.
++
++## Raw standard-pair census and chart consequences
++
++The table census is complete for the stated bound. If `G0≤45` and the standard degree ratio is `2:3`, then the maximum degree is `3G0≤135`; the GGHV17 Section 6 census explicitly enumerates possible pairs through maximum degree 150. Filtering its family table and its complete-chain tables, allowing output exchange as the source does, gives exactly:
++
++| `G0` | Initial corners |
++|---:|---|
++| 25 | `(5,20)` |
++| 28 | `(7,21)` |
++| 32 | `(8,24)` |
++| 33 | `(9,24)` |
++| 36 | `(8,28)`, `(9,27)` |
++| 40 | `(8,32)` |
++| 42 | `(7,35)`, `(12,30)` |
++| 44 | `(11,33)` |
++| 45 | `(9,36)`, `(12,33)` |
++
++This is the raw census: it retains `(8,32)` at sum 40 and does not use the disputed later sum-40 elimination. The finite table is applied to a standard pair, exactly the scope of GGHV17 Theorem 2.20 and Section 6. It is not being transferred directly to the original unnormalized degrees.
++
++On the exact chart, `g=deg_u(P,Q)/gcd(2,3)=d/2`, and `G≤4g+1`. The alternatives proved by the transport lemma are: positive weights give `g≥G0`; a zero weight gives `g=a` or `g=b`. With Theorem T's `G0≥16`, this proves:
++
++- **d=20:** `g=10`. Positive weights are impossible because `G0≥16`; none of the complete raw corners through `G≤41` has coordinate 10. So d=20 is excluded without any corner elimination, including the sum-40 row.
++- **d=22:** `g=11`, `G≤45`. Positive weights are impossible, and the only corner with coordinate 11 is `(11,33)`. It forces `G0=44`, the zero-weight orientation `(p,q)=(1,0)`, and `G=11M+33N`. Since `M,N≥1` and `G≤45`, `M=N=1`, hence `G=44`. Thus all other `G≤45` values, including `G=45`, are excluded at d=22. The sole numerical survivor is `(deg P,deg Q)=(88,132)` with normalized predecessor `(11,33)`. This is a numerical filter, not a construction of a Keller pair.
++
++## Lower-degree scope and surviving suffix
++
++The raw census also supports the stated conditional checks at `d=8,10,12,14,16` and the `d=18,G=33` branch, provided the separately cited scoped standard-pair eliminations are applied. For d=18, the `G0=36`, `(9,27)` predecessor has `G=36` and is affine under the transport inequality; the chart's `(72,108)`, u-degree `(18,27)` cell is therefore exactly the D18 consumer. The D18 reconciliation confirms that its chart dictionary and standard-pair identification pass, but the subsequent GGHV22 polygon exclusion does not follow without the missing `G1'` upper-corner adapter. This is the first unsupported bridge in the claimed complete lower-degree floor. It is not a counterexample to the exclusion theorem; the source implication is simply unproved at this scope.
++
++Consequently, the proof establishes a scoped d=20 filter and a scoped d=22 filter. It does **not** establish that d=22 is the first surviving numerical chart cell, nor a complete degree floor below 22. The exact d=18 cell remains open. The valid suffix at d=22 is independent of the disputed G=40 elimination and of the conditional D18 corner adapter.
++
++No counterexample is constructed. No project authority, PLAN, graph, or status file was edited.
+--- /dev/null
++++ b/research/autonomous-20260923/r6-j7-cap-low/freeze.json
+@@ -0,0 +1,10 @@
++{
++  "base_commit": "f64d2345a44326655ef3c262a30a1fcd062b2c77",
++  "patch_sha256": "a8e22489411f006e87ab370f408d4c10aa61219e96cb4581ef46b478949e0695",
++  "files": {
++    "research/autonomous-20260923/r6-j7-cap-low/proof.md": "1603b0aefbd02b5c351bad9b00ac525c8f2399c35e4b07272ba036c761bdfc61",
++    "research/autonomous-20260923/r6-j7-cap-low/check.py": "1a3f8aca3f172b39031a5757e2e2892059ceeef5877a002abfddd5ebc726d8bd",
++    "research/autonomous-20260923/r6-j7-cap-low/checks.json": "4417a68b0e98621cd5d96aba14d7170b40b056e86bd162723340adc4d599de91",
++    "research/autonomous-20260923/r6-j7-cap-low/inputs.json": "94eb62e0578a772291956e6f488c5ff689e5922798b0425a7e467eb5a85e864e"
++  }
++}
+--- /dev/null
++++ b/research/autonomous-20260923/r6-j7-cap-low/proof.md
+@@ -0,0 +1,168 @@
++# Full special (4,10), I=1, j=7 source-sector exclusion
++
++23 September 2026. **AUTHOR-PROOF; fresh independent review required.**
++Owner: independent Astra Low R6 cap worker. No authoritative edits.
++
++## Theorem and original source
++
++There is no actual plane polynomial Keller map over C whose complete
++nonempty reduced nonproper divisor D is irreducible, has birational
++polynomial normalization A1 -> D of exact coordinate degrees (4,10),
++intrinsic finite excess I=1, and first odd literal infinity exponent
++j=7. Its literal marked end is C_(2,13)(T(2,5)). No normal-index
++bound is assumed. The new cap calculation excludes e=5,6; the final
++composition uses the reviewed cusp ceiling and earlier low-index and
++node-free exclusions.
++
++Keep R=C[P,Q] inside S=C[x,y], its actual finite normalizer Y, the
++original open plane X=Spec S, full missing support, retained labels,
++one connector frame, and the full actual-source C/126 and C/287
++interfaces. Lowercase p(t),q(t) parametrize D, not the Keller map;
++birational means C(p,q)=C(t), not C[p,q]=C[t]. Intrinsic I is the
++sum of mult(beta)-1 over all finite analytic branches.
++
++## Reviewed inputs
++
++1. `research/frontier-prompts-20260921/R1-TUBE/slack-one-445e31a3-astra/01-source-extension.md`
++   sections 0--3 and its `review-luna-full-8037da93/review.md`:
++   the degree-free I=1 actual-source entrance at a finite multibranch
++   point gives e>=2, mu=2e, smooth Y, one residue-one missing M=A1
++   of index e, and a finite isolated cusp (2,2e-1). Only the reviewed
++   01 scope is used, not its rejected later composition.
++2. `research/coord-20260922/w7r3-r6a-cap-si-scope-audit/proof.md` with
++   `review-opus/review.md`, and the actual (4,10) application in
++   `research/coord-20260922/bb3-r6b-lemma-w-all-types/review-opus/review.md`
++   section 3: CAP-SI identifies the literal cable a=20-j. The latter
++   review also excludes e<=4 at every odd a from 1 to 19, with its
++   repair R1 included. Author-level Lemma W is not an input.
++3. `research/unblock-round-20260920/torsion/workers-20260921/SI-stein-trace/bridge-b-astra/proof.md`
++   and `review-luna-20260922/review.md`: signed marked-cap reduction.
++4. `research/connector-20260923/r6-c25-a17-e5/proof.md`, sections 1--3,
++   and `review-luna/review.md`; its `extension.md`, sections 1--2,
++   and `review-luna/extension-review.md`: full source star, S3 integral
++   homology, companion Euler equation, and ordinary one-boundary
++   companion obstruction. The same companion T(2,5) is retained;
++   the changed a=13 outer slope is derived below.
++5. `research/coord-20260922/bl2-r6b-410-cusp-ceiling/proof.md`, with
++   `research/coord-20260922/bl3-review-c410-cusp-ceiling/review.md`:
++   C410 gives n<=11 for a finite cusp (2,n) on a birational polynomial
++   (4,10) curve whose first odd literal infinity exponent j is >=5.
++6. `research/frontier-prompts-20260921/R1-TUBE/source-equality-04b870fa-astra/node-free-exclusion.md`
++   with `review-node-free-694ae756/review.md`: a complete nonempty
++   irreducible A1-normalized actual nonproper divisor cannot be
++   unibranch at every finite point, with no degree or end restriction.
++
++All these inputs already have their cited scoped independent reviews;
++the manifest pins their bytes. This author packet does not self-review.
++
++## Changed cap equations and the A=1 checkpoint
++
++For a=13, the exact signed constants are
++
++    c_inf=2(2-1)(5-1)+(13-1)=20, B=2*13-20=6.
++
++Put G=gcd(e,6), N=e/G, A=6/G. The distinguished cable C_* has
++fibre degree N and lifted fibre A*m_M-N*lambda. With k retained
++boundaries its degree is N(G+k), 0<=k<=G. After the retained fillings,
++its base genus b, outer boundary count t>=1, and inherited order-two
++cone count v satisfy
++
++    4b+2(t-1)+v=G-k.                                  (1)
++
++The missing filling adds a genuine cone of order A only if A>1.
++If A=1 it is a regular filling, not a further order-two cone.
++Embedding the filled piece in the actual S3 forces b=0 and v<=1;
++only when A is even and >1 may one infer v=0 in advance.
++
++Retain all lifted companion tori. The source incidence graph is a
++tree, and all other cable components become solid-torus leaves under
++retained filling. Consequently each raw companion has exactly one
++edge to C_*; fill its attached retained leaves to obtain Q_i inside
++the same S3. Let L_i be its edge degree, n_i its fibre degree,
++q_i=L_i/n_i, and r_i its number of retained leaves. The reviewed
++star and regular-fill calculations give
++
++    D_i=n_i(q_i+r_i), sum L_i=N(G+k), sum D_i=2e,
++    7r_i=3q_i+E_i, E_i in {10,5,2,-3}.                 (2)
++
++For completeness, Q_i has genus-zero base and at most one cone of
++each order 2 and 5, since it is a one-boundary submanifold of S3.
++Its orbifold Euler characteristic is
++1-a2/2-4a5/5=-3(q_i+r_i)/10+r_i, giving (2).
++Retained leaves have degree n_i and fill regularly because their
++meridian m0 is trivial and h0=10m0+ell0. None is discarded.
++
++An ordinary one-boundary degree-D companion cover inside S3 requires
++gcd(D,10)=1. Indeed without retained leaves its negative base Euler
++characteristic can only be -3/10 among the homology-allowed values
++1,1/2,1/5,-3/10. Its base degree is therefore one and its fibre is a
++full D-cycle. The torus-knot relations x^2=y^5=h0 require square and
++fifth roots of that cycle; thus 2 and 5 must be invertible modulo D.
++In particular even D is impossible.
++
++## e=5 and e=6 exclusions
++
++At e=5, (G,N,A)=(1,5,6). The genuine even-order cap forces v=0,
++so (1) gives k=1,t=1. All 2e sheets lie in C_*; the sole companion
++has no retained leaves and is an ordinary degree-ten cover. This
++contradicts the preceding obstruction.
++
++At e=6, (G,N,A)=(6,1,1). On the target splice torus the positive
++meridian and preferred longitude give
++
++    hC=13m0+2ell0, d=7m0+ell0, h0=10m0+ell0=7d-3hC.
++
++The determinant of (d,hC) is one. Since N=1, hC acts trivially on
++each distinguished outer torus orbit. Its degree ell=L orbit is a
++single cycle of d. Hence h0=d^7 has cycle length n=L/gcd(L,7), and
++
++    q=L/n=gcd(L,7) in {1,7}.                         (3)
++
++For q=7, the right side 3q+E of (2) is 31,26,23 or18; none is
++divisible by seven. Thus q=7 is impossible. For q=1 it is 13,8,5
++or0; only the last gives a nonnegative integer r, namely r=0.
++All companions therefore have D_i=L_i. Summing (2) yields
++12=6+k, so k=6=G. Now (1), by nonnegativity alone, forces
++b=0,t=1,v=0. The sole companion is an ordinary degree-twelve
++one-boundary cover, impossible.
++
++This step does not pretend that the A=1 cap produces a cone. Even
++allowing v=1 at the checkpoint leaves no record after the degree
++totals are imposed. This is the cheapest decisive test of the regular
++cap case; no simultaneous-filling or uniqueness theorem is needed.
++
++## Full actual-source composition
++
++Write u=q^(-1/10) and p=u^(-4) sum_i a_i u^i at the unique normalized
++end. The first odd nonzero index is j in both C410 and CAP-SI.
++Thus j=7 gives a1=a3=a5=0,a7!=0, so C410's j>=5 assumption holds,
++and CAP-SI gives a=20-j=13. Root-of-unity choices preserve these
++vanishing conditions. Exact degrees and C(p,q)=C(t) are precisely
++C410's polynomial-curve hypotheses.
++
++If D has no finite multibranch point, input 6 excludes it. Otherwise
++input 1 gives the cusp (2,2e-1), and input 5 implies
++
++    2e-1<=11, hence 2<=e<=6.
++
++The cusp exponent is unrelated to the cable fibre variable N=e/G.
++It is the exponent of the same finite branch of the same D in both
++imported statements. Input 2 excludes e=2,3,4, and the new cap
++argument excludes e=5,6. This exhausts all cases and proves the theorem.
++
++## Evidence boundary
++
++The new information beyond the closest arithmetic controls is the
++literal outer slope (3) together with all companion sheet totals in
++the same S3. The consumer is precisely special j=7 R6(b). The exact
++script checks the slope by finite torus translation and reconstructs
++the companion equation from rational orbifold Euler characteristic;
++the written finite exhaustion is the proof, not a numerical search.
++The known local q=3,r=2 record is retained as a positive Euler control.
++
++No abstract-cover sufficiency, j>=9, I>=2, reducible support, other
++degree frame or unrestricted JC2 claim is made. The source S3 and
++plane-curve cusp bound are dimension-two inputs absent from the
++five-dimensional boundary of docs/control-normalization.md's control.
++Fresh review must especially check the A=1 distinction, literal slope,
++all-source sheet count and finite-multibranch/all-unibranch composition.

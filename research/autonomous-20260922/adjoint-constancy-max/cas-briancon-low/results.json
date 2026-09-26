@@ -1,0 +1,159 @@
+{
+  "coefficient_field": "Q (embedded in C); no denominators except 3",
+  "maps": [
+    {
+      "name": "identity",
+      "X": "x",
+      "Y": "y",
+      "coordinate_degrees": [
+        1,
+        1
+      ],
+      "degrees_u_p_h": [
+        10,
+        3,
+        8
+      ],
+      "cutoff": 8,
+      "jacobian": 1,
+      "constant_rank": 3
+    },
+    {
+      "name": "swap",
+      "X": "y",
+      "Y": "x",
+      "coordinate_degrees": [
+        1,
+        1
+      ],
+      "degrees_u_p_h": [
+        10,
+        3,
+        8
+      ],
+      "cutoff": 8,
+      "jacobian": -1,
+      "constant_rank": 3
+    },
+    {
+      "name": "x_plus_y2",
+      "X": "x + y**2",
+      "Y": "y",
+      "coordinate_degrees": [
+        2,
+        1
+      ],
+      "degrees_u_p_h": [
+        16,
+        5,
+        13
+      ],
+      "cutoff": 14,
+      "jacobian": 1,
+      "constant_rank": 3
+    },
+    {
+      "name": "x_minus_y2",
+      "X": "x - y**2",
+      "Y": "y",
+      "coordinate_degrees": [
+        2,
+        1
+      ],
+      "degrees_u_p_h": [
+        16,
+        5,
+        13
+      ],
+      "cutoff": 14,
+      "jacobian": 1,
+      "constant_rank": 3
+    },
+    {
+      "name": "y_plus_x2",
+      "X": "x",
+      "Y": "x**2 + y",
+      "coordinate_degrees": [
+        1,
+        2
+      ],
+      "degrees_u_p_h": [
+        14,
+        4,
+        11
+      ],
+      "cutoff": 12,
+      "jacobian": 1,
+      "constant_rank": 3
+    },
+    {
+      "name": "y_minus_x2",
+      "X": "x",
+      "Y": "-x**2 + y",
+      "coordinate_degrees": [
+        1,
+        2
+      ],
+      "degrees_u_p_h": [
+        14,
+        4,
+        11
+      ],
+      "cutoff": 12,
+      "jacobian": 1,
+      "constant_rank": 3
+    },
+    {
+      "name": "two_shears",
+      "X": "x + y**2",
+      "Y": "y + (x + y**2)**2",
+      "coordinate_degrees": [
+        2,
+        4
+      ],
+      "degrees_u_p_h": [
+        28,
+        8,
+        22
+      ],
+      "cutoff": 26,
+      "jacobian": 1,
+      "constant_rank": 3
+    },
+    {
+      "name": "inverse_two_shears",
+      "X": "x - (-x**2 + y)**2",
+      "Y": "-x**2 + y",
+      "coordinate_degrees": [
+        4,
+        2
+      ],
+      "degrees_u_p_h": [
+        32,
+        10,
+        26
+      ],
+      "cutoff": 30,
+      "jacobian": 1,
+      "constant_rank": 3
+    },
+    {
+      "name": "affine_mixed",
+      "X": "x + y + 1",
+      "Y": "x + 2*y - 1",
+      "coordinate_degrees": [
+        1,
+        1
+      ],
+      "degrees_u_p_h": [
+        10,
+        3,
+        8
+      ],
+      "cutoff": 8,
+      "jacobian": 1,
+      "constant_rank": 3
+    }
+  ],
+  "result": "All named maps preserve full rank-three constant span; no division needed."
+}

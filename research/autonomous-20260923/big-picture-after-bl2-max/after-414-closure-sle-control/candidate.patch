@@ -1,0 +1,333 @@
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-414-closure-sle-control/strategy.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-414-closure-sle-control/strategy.md
+new file mode 100644
+index 00000000..3af9c433
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-414-closure-sle-control/strategy.md
+@@ -0,0 +1,126 @@
++# Strategy after the full (4,14) I=1 closure and SLE control
++
++23 September 2026. Astra Max strategy only, not a proof or review. Source base:
++`4edf680f0c966e006a8fd3df58eb631b01931c05`, plus the separately frozen fresh
++nodal review in `campaign-row8c-nodal/review-astra/`. Exact input hashes are
++in `source-pins.json`. No authoritative status is changed.
++
++**Covering remains the lead route.** The strongest new information is
++compatibility of objects belonging to the same complete source: exact fibre
++orders on shared boundary tori, and marked cusp subgroups generating the full
++curve-complement group. FF is now a productive part of covering, not merely
++a proposed universal inequality. Its universal statement is still open.
++No new theorem makes arbitrary row8c admission or the R4 triad a demonstrated
++shorter route to all four inverse identities.
++
++The allocation should favour a source-specific theorem with unbounded-index
++consequences, while preserving one sustained original-plane/full-J attack on
++row8c. Do not replace either with successive numerical floors or a larger
++finite monodromy scan whose cutoff has no source bound.
++
++## Changes which must be subtracted from the queue
++
++* **R6 complete irreducible (4,14), I=1 is CLOSED at every index.** In the
++  reviewed actual S3 assembly, exact fibre order gives `N|L_i`, and the two
++  slopes in the same lattice give `q_i|Nj`. Both are necessary: at `(j,e)=(5,8)`
++  the remaining determinant-compatible edges have size five but would need
++  an element of order two. The old 17- and 11-cell lists are historical.
++  Protected-rigid `(4,14), I>=2` is outside this closure.
++* **The exact id7 q1 orbit is CLOSED:** `81c^2-296c+272=0`. Its reviewed
++  full group is Z, and its two ordinary nodes contradict the actual node
++  rule at every nontrivial index. This exceptional curve also has a
++  nonordinary two-branch germ: the nodes/unibranch FF budget is not its
++  literal consumer. Other id7 parameters, including q2, remain open.
++* **SA9 is CLOSED.** Its full actual-source composition and the infinity
++  lemma have separate scoped passes. Do not spend another task on the
++  type-6a census or the already consumed type-6b lattice theorem.
++* **FF(C25) and the literal two-A6 degree-at-most-ten class are IPWS.** The
++  latter has `p=t^3+t^2`, `q'=hp'`, cusp orders at least seven at both critical
++  parameters, and birationality. Classification gives `q=lambda Q+P(p)`;
++  its two actual cusp groups share a meridian and generate the full group.
++  This is all-index, but no theorem admits the live mu=10 permutation
++  profile to the degree-ten class. Higher q degree remains a real gap.
++* **The admitted common-chart floor is even d>=26.** All d=24 cells are
++  closed at the unchanged printed-table/E1 trust. The reviewed d42 control
++  now retires `literal chart + complete admissible arithmetic chain +
++  polynomial face auxiliary => strict SLE gate`. Its eta=(-4,7) edge is
++  destroyed by the centre shear. It is non-Keller and does not refute a
++  producer retaining the full Jacobian/global G0 certificate. Actual
++  type-II q=1 is already impossible; that is no longer a live escape.
++* **Nodal adjunction is now a reviewed conditional consumer and a no-go for
++  aggregate counting.** The corrected differential and pointwise conductor
++  identities pass. Their sum is the existing nodal-fibre/RH identity, and
++  omitted nodal indices cancel locally. No NQ class is excluded. The
++  reviewed NQ floor remains h_N>=80 here; the h_N>=87 composition is not
++  being promoted.
++
++## Ranked next producers
++
++The first choice is **degree-independent marked generation for actual
++trigonal supports**, with the degree-eleven family as the first bounded
++falsifier. Keep `p=t^3+t^2`, `q'=hp'`, both transverse cusp orders at least
++seven, and the complete polynomial curve. Derive the full degree-eleven
++linear normal form modulo `q -> lambda q+P(p)`; stratify its genuine
++singularity changes and infinity, then acquire the two marked cusp groups
++from the complete braid presentation. A proof that they share a meridian
++and generate G gives FF for that family at every index. A full-G node-rule
++action with D>=1 refutes FF there; a proper cusp-generated subgroup only
++refutes this stronger generation producer. Neither an NG action nor a
++sample at one parameter settles the family. The long-range target is a
++theorem removing the q-degree bound, not an unsupported admission to ten.
++
++The second choice is to generalize the successful **same-source edge
++compatibility** beyond the completed I=1 (4,14) profile. Reuse the reviewed
++proof, rather than recensus its eleven closed cells. The first different
++nonprimitive profile (6,9) and the first depth-two source are useful tests:
++the actual edge maps and exact orders must be produced before using a
++scalar cap equation. This also identifies the concrete information missing
++from isolated R4 caps and the Q54 row8c restriction.
++
++R4's five-horizontal source is worth sustained work, but it is not yet a
++faster universal alternative. The three polar sections and two irreducible
++quartic missing curves, with indices 3 and 2, are reviewed actual-source
++data. Additional vertical fibres remain allowed (`n=4+s`). Neither three
++mate poles nor a rational parameter over C(u) supplies three original
++toric roots. A global polynomial-mate or boundary-incidence theorem is
++still required.
++
++## One decisive checkpoint per live blocker
++
++Every entry below is a PROPOSAL, not new evidence. A failure retires only
++the implication tested, never the entire source class.
++
++| Live blocker and original carrier | First unsupported bridge; decisive next test | Closest control / independent check |
++|---|---|---|
++| **R7 sole-active / FF**, first live trigonal mu=10 and higher q-degree | Complete the degree-eleven two-cusp normal form and its marked full-group generation, then prove transport on each actual parameter stratum. This tests the first unreviewed extension of the degree-ten theorem without assuming a q-degree bound for Keller sources. | Reviewed C25 and two-A6 are calibrations. NG E6 families with D=1 lack full-curve relations. Reconstruct local markings from a second projection or an explicit inverse free-basis certificate; singularity counts alone do not verify conjugators. |
++| **R6(a') id8**, I=2, mu=9 | Derive or refute the actual-source FC meridian restriction `2^2 1^5` or `3 1^6`. Ten sampled full-group actions pass the reviewed FA/FB filters and fail only FC. A valid source proof of FC is the meaningful next step; parameter-stratum constancy is separately needed for a family closure. | The reviewed I=2 two-prime ledger defeats the I=1 scalar squeeze. Independently reconstruct ramified-prime/residue contributions to a meridian; do not treat the code filter as a theorem. |
++| **Other id7 / R6(a') strata** | Next exact target: q2, `c^2-6c+24=0`, in the already specified id7 p,q family. Obtain a marked cyclic/full-group certificate or a complete source-bounded mu=9 obstruction, then separately prove the parameter transport. | q1 is closed and must not be repeated. Its exceptional two-branch germ shows why the source consumer must be checked rather than importing the unibranch FF budget. Use exact algebraic coefficients and two projections plus a word certificate. |
++| **R6(b) other degree types**, first (6,9), I=1 | Produce its actual distinguished edge, both primitive fibre slopes and exact fibre orders on the same normalizer/source S3. Only then derive the analogue of `N|L` and determinant divisibility. A scalar passport satisfying separate cap conditions is not this producer. | The determinant-compatible (5,8) star killed by exact order is the calibration. An actual marked cover passing both new edge restrictions would defeat an arithmetic-only extension, not realize a Keller source. |
++| **R6(c) protected-rigid I>=2**, Q3/Q4 and a=28/3 | Complete the frozen Q3 full-complement computation at the exact real root in (6.48,6.49), retaining every segment and meridian; prove an abelian finite-image obstruction and check the precise Galois-transfer scope. The existing I=1 bridge is unavailable. | Q3's independent sheared discriminant still has 21 rather than 23 distinct roots: changing projection does not supply generic constancy. Replay with the normalization tracker and a full group/word certificate. Q4 and a=28/3 need their own source inputs. |
++| **R7 multiple-active / shared-end / Delta / singular-partner sectors** | Acquire a complete marked quotient for one actual residual stratum, including all active meridians and retained connector loops. At an exact sampled Z^2 exceptional point, an all-index group certificate plus the reviewed fixed-sheet consumer is decisive; extending it requires a stratum theorem. | The reviewed node-tangency A4 quotient refutes unstratified Z^2 claims. Finite scans through mu=20 or 24 do not close the remaining strata or equal-kappa/singular-partner classes. |
++| **R7 E=0 and higher AM chains**, first (k,m,e)=(3,9,3) | Decide the existing six-variable, thirteen-equation characteristic-zero square system for the exact monic cubic chain, or acquire the actual Orevkov quotient needed by the zero-excess consumer. A unit-ideal certificate is a bounded route falsifier; a solution must satisfy the squarefree and nonzero-root conditions. | Existing rational CAS runs timed out, giving no verdict. The fixed-core/longitude controls prevent importing ordinary generation from local branch separation. The support differs from the solved cubic pair plus vertical lines. |
++| **R4 mu=11,r=4**, plus higher r and mu | For the reviewed three-pole degree-eleven mate, test existence over k=C(u) with the two irreducible quartic ramification divisors and the actual cusp-value markings. An exact k-rational mate realizing all generic marks would retire a generic-fibre-only contradiction and force use of the A2 boundary; an impossibility theorem would close r=4. Keep the original polynomial-mate condition for any final source exclusion. | The reviewed eleven-sheet (5,4,2) line passport already survives braid/RH. There is no u-degree search bound. Do not set vertical s=0 or identify the rational triad parameter with a polynomial source coordinate. Higher r and mu are not admitted to this carrier. |
++| **Row8c covering and R6 depth>=2**, (N)/(1,9), U0/Kc/Kp, then j>=3 | Build or obstruct an actual complementary P1/P2 restriction matching the literal Q54 outer lattices and every retained filling. For the root route, determine the produced prime's actual index and attachment; existence of another e>=2 prime is insufficient. First obtain a source-derived degree/complexity bound before an exhaustive multi-piece search. | Q54 has no completed complementary cover and permits an o=9 cap of index 36. An independently produced first-blowup e=2 prime cannot attach there or to its immediate neighbours; deeper placement remains open. Never silently assume FIRST or PLACE. |
++| **Arbitrary row8c admission**, nonmonomial original E/M carrier | Prove a full-J source property that produces an E-pole-one polynomial coordinate, or excludes the first-free nonmonomial carrier. Retain polynomiality on the original A2 at every boundary component. The first test of any proposed support bound is the reviewed unbounded-support control; the first test of a root count is the actual missing-prime budget. | Corrected GI1-GI7 layers pass; the face B^6(B-1)^4 is not GI-visible. Full-J root-to-prime and its R4/R7 budgets are reviewed consumers, not coordinate or extra-root producers. More finite jets do not address termination of a polynomial mate. |
++| **Admitted chart d>=26** | Use the full GGV certificate to produce an eligible edge AFTER centre removal, or prove propagation across a higher-weight centre shear. First test the proposed premise on the reviewed d42 control. A d26 G=51-53 census is a separate finite closure, not evidence for this uniform producer. | The d42 control has a polynomial face auxiliary and a complete admissible arithmetic chain, but no constant Jacobian/global G0 certificate. Actual q>1 is settled; shear survival is the missing bridge. |
++| **Nodal NQ / proper-sheet admission** | On the unchanged curve H=0 from g(F)=fH, derive individual original-plane branch conductors c_b and contacts rho_b,lambda_b at an omitted place and insert them into the reviewed pointwise identities. For a proper-sheet route, separately prove existence of a smooth component disjoint from the missing divisor before using an embedded-line consumer. | The summed conductor identity is now a reviewed no-go; nodal e_b cancels. The localized nonproper curve control defeats curve-only properness. Step E/S4 and the proposed m-sensitive projection formulas remain author-level inputs until separately reviewed. |
++
++## What computation, numerics and literature can now do
++
++Exact CAS has delivered decisive results when the bound came from the
++source: the finite (4,14) index ceiling, degree-ten curve classification,
++and exact algebraic id7 orbit. Certified braid continuation supplies global
++connector words, which raw local monodromy scans lack. Use numerics to
++locate candidate strata or braids, followed by exact source reconstruction.
++Use primary-source literature to identify a missing global certificate or
++transport theorem; another quotation of a degree floor does not produce
++admission. None of these methods currently gives a finite general search
++for a polynomial mate or an arbitrary row8c source.
++
++The dimension-two input remains explicit: the original filled boundary S3
++and its same-edge maps, or the plane-curve incidence/node interface and
++same-source Euler budget. The finite-set FF inequality alone is
++dimension-free; the three-dimensional control lacks the plane consumer.
++The full-J root argument uses a surface resolution and unit two-form.
++No completed finite class, reviewed control, or conditional consumer is
++being treated as assembly of the four unrestricted inverse identities.
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-414-closure-sle-control/source-pins.json b/research/autonomous-20260923/big-picture-after-bl2-max/after-414-closure-sle-control/source-pins.json
+new file mode 100644
+index 00000000..2a8cc8c8
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-414-closure-sle-control/source-pins.json
+@@ -0,0 +1,195 @@
++{
++  "base": "4edf680f0c966e006a8fd3df58eb631b01931c05",
++  "sources": [
++    {
++      "path": "docs/frontier-index.md",
++      "sha256": "f9bd16be691317e4663fa17caa7e38f7ad1c740a8dea1d478e776d4d7cdfa5b3",
++      "base_blob": "67968f1c54f93c58453778722ecb524fddb8a64d"
++    },
++    {
++      "path": "PLAN.md",
++      "sha256": "af75eafb814eb246ecba528fb8b1596e110923558e90cda71e30ec93200c47cc",
++      "base_blob": "44320c147146a1d55c4b22c0b037c9cd3a4db781"
++    },
++    {
++      "path": "docs/results-registry.md",
++      "sha256": "3bb84988fb4e5ad9afe7b5f1842711ea7e69f41bbd489269324d41dffdba9123",
++      "base_blob": "17495109347922129287a3ac36d6399be52aa9df"
++    },
++    {
++      "path": "research/final-assembly-20260921/24-coverage-refresh-20260923-loopC3.md",
++      "sha256": "0c5f134508c5dcd27a93940d0419fe8619efd74a9a4161c494d9ac03a02f283d",
++      "base_blob": "92b0f8a5ab5bfc49b2752386905497dae001ab41"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-r6-414-ege5-uniform/proof.md",
++      "sha256": "e4dff32fc1f0cba1c6a35c499d2b72efcc47d471bb51040e529602dc65981a2e",
++      "base_blob": "09a59af4cbf4148515a3e791338da3312c250148"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-r6-414-ege5-uniform/review-astra/review.md",
++      "sha256": "285e2b25fbda135cd8514be6215041452aa95d9227dfecfe25bc295da6921d72",
++      "base_blob": "b023a8bef8b33c1789ef1ea1d6ad023a700710c3"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-ffc-id7/result.md",
++      "sha256": "0e7a8c4ec8fb401c7bdd63cf89d7913c37addb462d75e940c558fb253bd08127",
++      "base_blob": "ca5419926a9214d0778f0431a6e6861ab623886f"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-review-ffc-id7-q1/review.md",
++      "sha256": "556db48525437f1d4462e62af155da47429c86562f2f43150182318222f1b020",
++      "base_blob": "af4ac09dd120274770dc49e8231e54377926abde"
++    },
++    {
++      "path": "research/autonomous-20260923/ffc-c25-all-index-low/proof.md",
++      "sha256": "8163e137543cf8ef844df94efe2b9e6282abbd7d743b7bdbd3428c1fdb8e65dd",
++      "base_blob": "cd792dc69e3f381585029dadf9e2524d37e9a978"
++    },
++    {
++      "path": "research/autonomous-20260923/ffc-c25-all-index-low/review-astra/review.md",
++      "sha256": "f53d4e4ee2d6f1a8712f00f29d99d764bc96e8c16553096d5938ef82ce99bec5",
++      "base_blob": "7d081ec900168549c50f0ff3e64f272b2c1823ae"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-r7-trigonal-marked/proof.md",
++      "sha256": "e1fba164c7a0fc234bb7f0d8a251af1a1192f3651a9a1b18269a73feede7bcf7",
++      "base_blob": "95cb7af6385d692e58817e58a1d740ea4b7720f4"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-r7-trigonal-marked/review-astra/review.md",
++      "sha256": "94b02c7cbb1a6132192600a5549ac4c35931bbb9f7aa6171290b18639d846eda",
++      "base_blob": "0c247e10e0183082256760c40e20b5f0e433e1f5"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/proof.md",
++      "sha256": "107060333a9cf640f956ddff45c9551c9687b9f4fe36a8f2b47f38e4953ebc45",
++      "base_blob": "2bf5fe82617dadfa8c4fd05aa8576887fec4aa68"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-sle-uniform-chart-max/review-astra/review.md",
++      "sha256": "953fca2551734eaeeea41e1ce5f2e5b336168f76912d9efc2fbe89638a3f143d",
++      "base_blob": "d6bba2a24bdd6e5a908f1768910e09ef4067c715"
++    },
++    {
++      "path": "research/autonomous-20260923/campaign-row8c-nodal/proof.md",
++      "sha256": "049a1d2ef94c0b0301409e75584d2bd9d7d8128465cbfa254cdbb254bd35cd8e",
++      "base_blob": null
++    },
++    {
++      "path": "research/autonomous-20260923/campaign-row8c-nodal/review-astra/review.md",
++      "sha256": "b8741b51b969b8d759f9e0eb2ff47778d2f61287bad644a474dbcd99f8365a4a",
++      "base_blob": null
++    },
++    {
++      "path": "research/connector-20260923/r7-mu9-infinity-obstruction/review-luna/review.md",
++      "sha256": "45327823b6d4ecb147d9d959a07a4d3228b4d240d2b8ab4aba952fff36c5808d",
++      "base_blob": "f0580e7dd32075892c1f11023314e0aa243b3499"
++    },
++    {
++      "path": "research/connector-20260923/r7-mu9-infinity-obstruction/review-luna/sa9-composition-review.md",
++      "sha256": "6b471db714adde2ed02867cb801dc91ca30d2b3d1064310d35ffa74d24975b36",
++      "base_blob": "a701fb6bc25e6604b525955fe14e7cc7971a94ad"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md",
++      "sha256": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06",
++      "base_blob": "167591d89dde726a6790e091c45d7c1710f3a2d9"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md",
++      "sha256": "ba29e05c10395a95249ae09e266e95e28464bde231c93be8b5cc9d37e0367aa2",
++      "base_blob": "c2483d0f2c2815bd479912e130ae6ef1a3b5a302"
++    },
++    {
++      "path": "research/autonomous-20260923/campaign-r4-f2-highr/proof.md",
++      "sha256": "fc0182c40f934bf03e576ed0b545891a61e7c98616877762b52e2272a1178564",
++      "base_blob": "8a3c7aedd5c88ce837d84d0dc4bce46874501bcb"
++    },
++    {
++      "path": "research/autonomous-20260923/campaign-r4-f2-highr/review-luna/review.md",
++      "sha256": "7d4ca13a27137185de627f5411ef10c72e0d8f2f0d41994e0b95f0251bae3c88",
++      "base_blob": "c978cdcd535a2ab0ca3511dfdb8da90a52eb46e7"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md",
++      "sha256": "5475210e4623e5d75538d038c66aa852841208350eafed203b144bd0dd36ee1e",
++      "base_blob": "159030ae06b82f9368a89fb7b4bb955526f08118"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-row8c-global-bridge/positive/review-luna/review.md",
++      "sha256": "b82239615e7a86849f6ec7e4dde542298a606806bdc4e6991c7802089887c4c5",
++      "base_blob": "3594bd7ee27701cf031281ce9d93e3385e5be78e"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-row8c-global-bridge/placement-q54/certificate.md",
++      "sha256": "563590acded1aa8cf510b89f60384ced5fa1b478140565fef14f7c31bb85fec0",
++      "base_blob": null
++    },
++    {
++      "path": "research/autonomous-20260923/r4-root-prime-crosslane-low/review-astra/review.md",
++      "sha256": "50c53dc2b2c9e1d40f524d6f72cd855d511952cd14e0506a29d1d06a8f8780d6",
++      "base_blob": "8970ad66b8ddb1c6615f40623186169c29b4f066"
++    },
++    {
++      "path": "research/autonomous-20260923/astra-root-prime-r7-soleactive/review-astra/review.md",
++      "sha256": "7ca65328a9dfa7bd57aa98ff13e04a2482e76acc5370d8de0fb48548a6abff77",
++      "base_blob": "ee1d253f9be4dcb16938eb79eebb2a91e5dc1461"
++    },
++    {
++      "path": "research/coord-20260922/existential-generation/review-astra/review.md",
++      "sha256": "7476ff13635cc3593813d8cb809b760db72f60f9a42334aec4cb2467fe91b693",
++      "base_blob": "058ee4acc2a187722e4d0f5b97338980dc4cbbf6"
++    },
++    {
++      "path": "research/coord-20260922/bn3-chart-c42-swapped-edge-return/review-opus/review.md",
++      "sha256": "b0158ec07058fb0cdcc9d944350377df6a9a815105efd231efe65849f0404dd9",
++      "base_blob": "1b8b208546310b8fb0e3fda992505acd353f8fbd"
++    },
++    {
++      "path": "research/coord-20260922/bn3-chart-c48-lower-corner-return/review-opus/review.md",
++      "sha256": "bf9a1355bf8ac2a8e35b99c991e0af5be7e88b3e1721b53768a3f99ae223992d",
++      "base_blob": "6bdc74336510ac5a85b6d0f45986e73d3bca06ba"
++    },
++    {
++      "path": "research/coord-20260922/hpc-monodromy/README.md",
++      "sha256": "8b425efdf9a6eba57054146e1eed1ce53c12378e0121b18edbb528040e006561",
++      "base_blob": "cbf1a8f527c36184b3aae02ccc65bf7706fa304b"
++    },
++    {
++      "path": "research/coord-20260922/hpc-monodromy/item4/postfilter_r6.g",
++      "sha256": "0e3cb34a041f392e70abf957d829184905d92438b043682a2f2d2f6128a757bb",
++      "base_blob": "bcf22bb338327eadcc01d8bf7c9b8d20ebd1aa64"
++    },
++    {
++      "path": "research/autonomous-20260923/campaign-r6a-id7/zvk_algebraic.sage",
++      "sha256": "b1151f3b68aa7fdf534f1a6e1b04e29bcd40ec07f29b84f4728357a08362fc9f",
++      "base_blob": "802eac8976e1ef64645669fb7675727334fb307a"
++    },
++    {
++      "path": "research/autonomous-20260923/campaign-r6c-class/proof.md",
++      "sha256": "a51f0b09f4b9ec297f20882fc49dbbe713751c0ba22360a98b302068aab1553f",
++      "base_blob": null
++    },
++    {
++      "path": "research/autonomous-20260923/campaign-r6c-class/frontier.md",
++      "sha256": "e0f6c6092a5a94e1d2545ed58c4cb94fd380dcd563021a4fa3bfd3d0d0677874",
++      "base_blob": null
++    },
++    {
++      "path": "research/coord-20260922/bm3-r6c-414-orbit-representatives/proof.md",
++      "sha256": "3c5815abd49a0279d412345e4726cde37cde88dd9b594e60602d661566ffa995",
++      "base_blob": "da1cb67a3934e3ff11414896e4cdbc3e41b17dc0"
++    },
++    {
++      "path": "research/autonomous-20260923/campaign-r7-e0/proof.md",
++      "sha256": "0725841f7c3ef8c9476b45628ecbe4cdff00371a6d49e87cebb4c513bbf4d882",
++      "base_blob": null
++    },
++    {
++      "path": "research/coord-20260922/bn3-adm-step-e-embedded-a1-fibre/proof.md",
++      "sha256": "60fdd1ebab523b956d19bfe3e9f9c144d4b1ea75be5d4b748506428b93c93ed7",
++      "base_blob": "fd6dc3c396641c6c990806abc19c6e1aa1d4794a"
++    }
++  ]
++}

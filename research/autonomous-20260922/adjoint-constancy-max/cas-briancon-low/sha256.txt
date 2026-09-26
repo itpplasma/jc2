@@ -1,0 +1,7 @@
+d99c9c07236ece2d9612ec8ac2172a246240447bbcdb908136b20d6454e7f808  research/autonomous-20260922/adjoint-constancy-max/cas-briancon-low/check.py
+6a4df2fd71c1c587e27656e4c515f591f2fdfeae3753c75c49473142be8e09ed  research/autonomous-20260922/adjoint-constancy-max/cas-briancon-low/results.json
+f0ab4baa72617d1ee770137cb0ca2881276ff7b86b8030fde2effc42757d58a3  research/autonomous-20260922/adjoint-constancy-max/cas-briancon-low/result.md
+ae725f58c7565ae693a9b7ed470f39bab77846f9e166b9525c1020cc5dd713c0  research/autonomous-20260922/briancon-volume-low/checkpoint.md
+97fb17f950bc793807a94b8e2728bee656598aa20f46cde9444f419c704a5ea5  research/autonomous-20260922/briancon-volume-low/review-astra/review.md
+39cc7b962a141b70c35ce5d4cb67de776b9d51dab2d22240bcbdb0fde72f7cc2  research/autonomous-20260922/adjoint-carrier-low/proof.md
+a2721bb321e4e7ccb6a64b8ff82ca05b5fb21a49a5ada462682ab6639d77e5c7  research/autonomous-20260922/adjoint-carrier-low/review-astra/review.md

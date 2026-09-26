@@ -1,0 +1,54 @@
+{
+  "status": "AUTHOR-PROOF; fresh independent review pending",
+  "claim": "For n = 6q + 3 (q >= 0), every reviewed six-sheet 6a meridian representation of T(2,n), with both meridians 4-cycles whose supports have union six and whose image is the degree-six S4 action, has branched-cover H1 = Z/(2q+1) = Z/(n/3).",
+  "scope_boundary": "This is a local link theorem. It does not exclude the coprime (6a,6a) or (6a,6b) source profiles and does not close SA9. The actual-plane LAT consequence in proof.md is only a conditional consumer of reviewed source inputs.",
+  "review_base_commit": "e47afe2a43f687b0220102fce94c47f7a5d4cc12",
+  "capture_commit": "d23f3842787691667a51614eedc15eee6fb96887",
+  "packet_manifest_sha256": "ac4fb080b97191fe7cb258e95582f025c950f70f4b242111c4023d7e31cd443b",
+  "manifest_hash_convention": "SHA-256 of compact sorted-key JSON serialization of the files array below; files are hashed by exact bytes.",
+  "files": [
+    {
+      "path": "research/autonomous-20260923/campaign-r7-sa9/proof.md",
+      "sha256": "0b9ef553ef7f5767a59c8f4dfa478abdab73bb513dcb17362a92f4e575908052"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-sa9/check.py",
+      "sha256": "a32c96bbbb8c6539f030cbe71f1e0bcf9841d62457e8e9a88b767e1694430b46"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-sa9/oracle.sage.py",
+      "sha256": "88b2c4609c1760b67764c883d977a16a074056296f2c8d8e0d111097a166ce15"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-sa9/runs.md",
+      "sha256": "eae942bb7d4a6995e162da7a279459f873667ffd9b96c9425f7644e0af670b6b"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-sa9/check.log",
+      "sha256": "66bc0d4b8da21a592e0ae3a0cfa144fe54f1cf357987f5e5714f75a78026618c"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-sa9/oracle.log",
+      "sha256": "de6eeb08bb15c763b627b731c119fb898cb89740cf4334798c51ade446785e02"
+    },
+    {
+      "path": "research/autonomous-20260923/campaign-r7-sa9/oracle-first-attempt.log",
+      "sha256": "c9f9ca3717928f7fed9faead176577133ff6ee4e6b01a361c6aff7ff04fe29ad"
+    }
+  ],
+  "mathematical_input": [
+    {
+      "path": "research/coord-20260922/bm3-r7v-sole-active-r3-mu8-4cycle/proof.md",
+      "sha256": "54cb77159c0ba4cfa0617eb0803b5cb490577a14a170b439c6841cc23807c9c6"
+    },
+    {
+      "path": "research/coord-20260922/bm3-bm3-r7v-sole-active-r3-mu8-4cycle/review-opus/review.md",
+      "sha256": "e127f0577a16543104cb4921c1d6f433babb714643435d7f68ddd3cd6d69eba0"
+    }
+  ],
+  "verification": [
+    "timeout 120 python3 research/autonomous-20260923/campaign-r7-sa9/check.py (exit 0; check.log)",
+    "timeout 120 sage -python research/autonomous-20260923/campaign-r7-sa9/oracle.sage.py (exit 0; oracle.log)"
+  ],
+  "independent_review": "not performed by the author; do not promote from this packet alone"
+}

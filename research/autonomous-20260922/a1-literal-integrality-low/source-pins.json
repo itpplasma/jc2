@@ -1,0 +1,9 @@
+{
+  "base": "9f978f7a148acc15d3d644db056768df38f4ac76",
+  "sha256": {
+    "research/autonomous-20260922/singular-chart/review-luna/review.md": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+    "research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/02-result.md": "a299f68525a4040b600017768e811ad942c99e9161bc4b374ecf77b94cf5426d",
+    "research/frontier-prompts-20260922/W16-DEGREE-COVERAGE/review-luna-20260922/review.md": "57e92fecc1c7bd5befe424cd92933c05cfa4109594daa2b5d2da1bb89dd151a7",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  }
+}

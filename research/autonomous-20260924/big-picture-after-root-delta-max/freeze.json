@@ -1,0 +1,11 @@
+{
+  "base": "0ca981ca5228eb4310b478a2107fa0f99d3c490f",
+  "observed_head": "008ccc7c5b396f4910d3e938f1f2c3f15261c4b1",
+  "status": "STRATEGY ONLY; no authority promotion",
+  "files": {
+    "strategy.md": "e81de385b9865a1180b9d4e12f66637155828f72e415e68ece3c0889f620dbce",
+    "source-inputs.patch": "e71c4d30950a8591f7ddefeb467e6bea5f2604810844085735d699736c1f7481",
+    "source-pins.json": "67d617ffbf0672745ef1fe27d49c422dfdde3bed1ccab091d794ca873343120b",
+    "candidate.patch": "03cf1a98d9d4a7c94827c1fd5b6083aa714f31224920c8a7f5a9cb92568d067d"
+  }
+}

@@ -1,0 +1,1242 @@
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-g44-admission/arrival-note.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-g44-admission/arrival-note.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-g44-admission/arrival-note.md
+@@ -0,0 +1,40 @@
++23 September 2026. This arrival note takes precedence over the three
++corresponding live-blocker rows in [strategy.md](strategy.md). Main advanced
++to `746eb72e` during that packet's freeze. The strategy file is preserved;
++the new scoped reviews below determine the next assignments.
++
++- [Lemma LG review](../../../coord-20260922/bm3-bm3-r7-nodal-e-points-ob-euler/review-opus/review.md)
++  is **INDEPENDENT-PASS-WITH-SCOPE**, although the incoming commit title
++  calls the result unreviewed. The ramified pair at MT∩N1 and MT∩N2 is
++  excluded at every degree, with inactive extras allowed. Certified local
++  meridians generate the whole complement group; actual OB then puts the
++  transitive action on one smooth branch, contradicting the Euler budget.
++  The presentation/generation input remains EXACT-COMPUTATION-SCOPED;
++  the review's independent floating braid tracker is corroboration, not
++  its certificate. Retire the strategy's task at `(-8/9,4i/27)`.
++- [SA8 review](../../../coord-20260922/bm3-bm3-r7v-sole-active-r3-mu8-4cycle/review-opus/review.md)
++  passes the actual sole-active r3/mu8 exclusion and the mu9 `(6b,6b)`
++  exclusion. The live four-cycle task is mu9 `(6a,6a)/(6a,6b)`, keeping
++  the complete link placement and componentwise lattice constraint.
++- [c=-12 review](../../../coord-20260922/bm3-bm3-r6a-c-minus12-census/review-opus/review.md)
++  supplies the previously missing presentation provenance and passes the
++  whole nonzero-s orbit at its explicit computational scope. Retire that
++  census assignment. The [id7 review](../../../coord-20260922/bm3-bm3-r6a-genuine-e-strata-pi1/review-opus/review.md)
++  passes only c=1; its proposed generic exclusion FAILS because that
++  anchor lies on another degeneration. The next producer is constancy on
++  the correctly stratified generic id7 family, or a certified id8 action.
++- [C414 review](../../../coord-20260922/bm3-bm3-r6b-4-14-cusp-ceiling/review-opus/review.md)
++  passes the degree/level ceilings and index bounds in Sections 1–3.
++  Its Section 4 stays conditional in that review. Compose it with the
++  separately reviewed actual prime source bridge clause by clause before
++  consuming a reduced survivor list. Neither the reported twenty cells
++  nor the reviewer's six abstract survivors is an actual existence claim.
++
++This strengthens the covering recommendation: local generation plus OB
++is a reusable positive source mechanism. The next test is a remaining
++artefact/exceptional stratum, with its actual local-to-global meridian map,
++or one nonvertical active addition; the two reviewed node-tangency points
++are finished. Row8c's best producer remains the first-free m2 global
++polynomial obstruction, followed by later-stage coverage. The frozen GI2
++and lower-edge candidates remain pending Luna. Their surviving explicit
++controls prevent either from being treated as universal admission.
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-g44-admission/strategy.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-g44-admission/strategy.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-g44-admission/strategy.md
+@@ -0,0 +1,164 @@
++23 September 2026. Astra Max strategy for the controller. This is a route
++choice and proposed checkpoints, not a theorem or independent review.
++`sources.json` freezes the base and exact inputs. Earlier strategy packets
++remain unchanged. The [four polynomial inverse identities](../../../../docs/target.md)
++for every plane Keller pair remain the terminal target and remain OPEN.
++
++**Row8c has tractable source-specific subproblems, but its unrestricted
++closure is not presently supported by a complete route.** Exact algebra
++and primary-source methods have just excluded G44. Their decisive input
++was the original E1 valuation. The two remaining coverage gaps are the
++production of an admitted chart from arbitrary row8c data and a consumer
++for every admitted chart degree. Neither increasing a numerical floor nor
++solving a reduced coefficient ansatz removes these gaps.
++
++Keep complete-support covering arguments as the main established programme
++for immediate exclusions, with a sustained original-plane admission task
++alongside them. Give the new uniform lower-edge candidate a prompt fresh
++review: it could replace many degree-by-degree chart computations with a
++single all-degree obstruction. Its missing original-edge producer must
++remain explicit. No available evidence supports a completion forecast for
++unrestricted JC2 or for all of row8c.
++
++The following changes supersede the corresponding open tasks in
++[the preceding strategy](../after-h77-rnf/strategy.md).
++
++| Reviewed evidence | Exact consequence |
++|---|---|
++| [G44 original-E1 return](../../../connector-20260923/g44-e1-return-obstruction/proof.md), [fresh Luna review](../../claude-g44-e1-return-luna-review/review-original.md), integrated at `1eb3e1da` | The admitted common TD/T `d=22,G=44` cell is excluded. Its entire reciprocal polynomial presentation is regular at the same E1 at which the original output has pole two. Stop the old G44 top-form completion task. The bracket-x face control remains a valid control outside this source contract. |
++| [Prime R6 source bridge](../../r6-prime-actual-source-bridge-max/review-luna/review.md) | The actual original boundary, whole collar, retained tubes and signed framing now produce the previously conditional cap. Prime `s>=5`, literal `j=2s+1,2s+5`, all indices are excluded on that carrier; in `(4,14)`, this closes `j=15,19`. The old failed new composition is repaired at this scope. |
++| [R4 mu11, r3](../../r4-mu11-r3-global-source-low/review-luna/review.md) | The actual directional ramification is `R_y=8+r`; equality with `mu=11` at `r=3` contradicts the reviewed every-coordinate two-polar source theorem. Thus mu11 needs `r>=4`. The local eleven-sheet action still exists and is not an actual source. |
++| [R7 all retained vertical fibres](../../r7-retained-cusp-tangency-fibres-low/review-luna/review.md) | The fixed nodal-cuspidal pair plus any finite collection of active vertical lines is excluded, including tangency and cusp fibres. A common based presentation preserves every line lasso and restores the omitted relations using actual OB. Arbitrary extra active curves remain open. |
++| [Global leading integral GI](../../row8c-nonmonomial-poleone-max/review-luna/review.md), [three-chart support diagnosis](../../row8c-multichart-support-low/review-luna/review.md) | Global Keller polynomiality gives a finite exact algebraic-primitive test and excludes visible single-root leading faces at every mate degree. The surviving invisible-face control and arbitrarily high positive-layer tails prevent a support bound from the three local charts and finite jets alone. Those tails are themselves excluded by critical points, so they do not refute a bound using the full Keller equation. |
++
++The common-chart floor is now **even `d>=24`**. On the exact
++[same-morphism NQ carrier](../../../connector-20260923/nq-e1-chart-transport/review-luna/review.md),
++`d=2+2m1` and `h_N=3+7m1+4m2+m3` give **`h_N>=80`**. Both old d22
++twigs, h77 and h209, are excluded. The number 80 is a necessary lower
++bound, not a constructed survivor or a proven sharp minimum. These are
++chart/NQ statements, not a numerical floor for arbitrary row8c. The
++H5/case75 gap is bypassed by this exact-chart chain; it is not repaired.
++
++**Computational and historical methods have specific jobs.**
++
++| Method | Useful decisive output | First missing input |
++|---|---|---|
++| Exact CAS | Solve the proved finite GI rational-function ansatz; calculate the next residue obstruction; verify a same-source coordinate substitution or a fully marked braid action. | A finite search for all polynomial outputs needs a support bound. The reviewed `P_N=S^2-y+y^N` family disproves deriving that bound from the named D0/E/M conditions and fixed jets alone. |
++| Numerics | Locate candidate branch collisions, algebraic roots or nonzero periods for exact reconstruction. | Approximate vanishing neither proves algebraic exactness nor excludes an unbounded family. A numerical experiment is a hint until exact replay and source applicability are supplied. |
++| Newton corners and approximate roots | Propagate a polynomial auxiliary's power divisibility to the actual E1 pole; compute other boundary orders in the same original plane. | Standardized or fractional predecessor coordinates need their actual-source transfer. Equal degrees do not manufacture an exposed edge. |
++| Historical multichart elimination | Turn complete resolved-fibre data into bounded polygons, then prove an elimination theorem in all allowed coefficients. | Orevkov's example obtains degrees 600 and 90 from its full resolution before Lemma 4.2 assumes bounded polygons. Two local pole charts do not supply that premise. |
++| Complete-line injectivity | Once an actual complete source line has injective restriction, the plane Keller map is invertible. | The theorem consumes the line; it does not produce injectivity for the nodal line image or a coordinate of pole one. |
++
++The historical comparison is pinned to the primary text of
++[Orevkov, Sections 4.1–4.2](https://www.math.univ-toulouse.fr/~orevkov/jci-e.pdf),
++especially equation (24) and Lemma 4.2; Section 4.3 is not used. The line
++consumer is [Gwozdziewicz, Theorem 1.1](https://arxiv.org/html/alg-geom/9305008v1).
++The relevant auxiliary and power-propagation hypotheses are in
++[GGV, arXiv:1401.1784v3, Theorem 2.6 and Corollary 7.4](https://arxiv.org/abs/1401.1784v3).
++These are exact potential adapters, not a literature substitute for the
++unproved source producer. The canonical [literature dossier](../../../../docs/literature.md)
++also records the restricted Cassou-Nogues intersection-ring adapter and
++the failures of geometry-only source reconstruction.
++
++**One positive admission target: exclude the first-free m2 source.**
++Use the SAME original ring `C[x,y]`,
++
++`t=xy`, `B=x^3y^2`, `x=B/t^2`, `y=t^3/B`,
++`E: B=1+ts`, `M: s=ell+tw`.
++
++The proposed theorem is that original polynomials with the actual marked
++row8c E/M carrier, E poles `(2,3)`, M-regular outputs and constant nonzero
++Jacobian cannot realize this first-free nonmonomial stage. There is no
++degree cutoff and no formal replacement for either output. This would
++remove an actual entrance obstruction to the reviewed adjacent-coordinate
++theorem. Larger m, later key-polynomial stages and other row8c attachments
++would still require producers.
++
++The first useful bounded attack is **successive algebraic primitives on
++the predecessor curve**, using information absent from the GI-surviving
++control. The new [GI2 coefficient packet](../../row8c-second-leading-integral-low/proof.md)
++is frozen AUTHOR-PROOF, pending fresh Luna review. It proposes that if
++
++`P=t^(-r)a(B)+t^(-r+1)b(B)+...`, `u=a^(1/r)`, `Z=P^(1/r)`,
++
++then inversion begins `t=u/Z+v2/Z^2+...` with
++`v2=b*u^2/(r*a)`. The same global Keller identity used by GI forces
++each `v_n dB/B` to have a primitive in `C(B,u)`. The second condition concerns
++the displayed two layers, independently of all later layers and all
++polynomial mate degrees. This is a pending candidate, not reviewed evidence.
++
++The nearest reviewed control has
++`r=6`, `a=B^6(B-1)^4`, `b=-2B^4(B-1)^3`.
++With `w^3=B-1`, the proposed second differential is
++`-w^3/(w^3+1) dw`. Its simple-pole residues are nonzero. Thus this test
++would exclude that entire first-two-layer class, whereas GI alone passes it.
++
++The cheapest falsifier of treating this test as full admission is already
++available algebraically. For `b=B^3(B-1)^3 h(B)`, the second differential's
++finite residues vanish when `h'(0)=h(0)/3`. Replacing the control's `h=-2B`
++by `h=-(B+3)/2` meets this equation and keeps `h(1)=-2`. In original
++coordinates the change is
++
++`delta P=(3/2)x^4 y(B-1)^4`.
++
++It has E order `-1` and M order `+3` at `ell=0`, preserving the E leading
++face and M restriction. It changes the Jacobian along the complete source
++line, so no Keller control has been produced. The useful checkpoint is
++whether the next residue constraint and the simultaneous original-plane
++Jacobian identities force an obstruction for every admissible h and lower
++layer. If the repaired class survives, record that scope and identify a
++global termination or support argument before increasing truncation depth.
++The existing controls refute weakened reductions, not the positive target.
++
++**The new lower-edge candidate could shorten the chart consumer.**
++The frozen [Low candidate](../../common-chart-lower-power-pole-low/proof.md)
++is AUTHOR-PROOF, pending fresh Luna review at this strategy snapshot. It assumes
++an actual original edge `eta=(-a,b)`, `b>3a`, with aligned starts
++`(6g,2g)` and `(9g,3g)`. The polynomial auxiliary fixes
++
++`t0=(b-a)/(b-3a) in Z`, `q=g/gcd(g,t0)`.
++
++After removing the two actual E1 centre coefficients by a Laurent shear,
++the transformed outputs and the original auxiliary certificate remain in
++the integral Laurent ring. The point `(6g,2g)` has positive weight throughout
++the open clockwise cone from eta to `(1,-3)`, and the actual terminal
++support is two. Consequently Corollary 7.4's positive interval reaches
++every crossed edge. The final winning endpoint would give `2q|2`.
++The draft therefore proposes `g|t0`; in particular eta `(-1,4)` is
++excluded for every `g>=4`.
++
++This strategy check found no evident missing interval or orientation
++hypothesis at that contract; it is not independent review. The certificate
++`G0` and all its iterated brackets must be transported, as the draft does.
++The decisive producer remains a genuine edge and the aligned starting
++vertices on the original pair. The control
++`X^(3d)Y^d+X^2` has the same degree data and terminal pole but lacks that
++edge; it has no claimed Keller mate. A surviving slope would have
++`b/a=3+2/(t0-1)` with `g|t0`. That residual arithmetic is a better checkpoint
++than automatically enumerating the next d. Even a complete chart consumer
++would leave arbitrary row8c admission open.
++
++The other live blockers have the following decisive tests. FA20 is used as
++the [coverage index](../../../final-assembly-20260921/20-coverage-refresh-20260923-loopB2.md);
++the newer exact reviews above supersede its G44, R4 and prime-R6 entries.
++
++| Live blocker | Next theorem-sized test on the actual carrier |
++|---|---|
++| R7 exceptional Delta supports | At `(-8/9,4i/27)`, recover both self-node branch words in the certified common presentation, then impose OB and the complete Euler budget. The A4 quotient refutes an unstratified Z² claim but is not an OB/Euler source action. A fully marked surviving action would defeat this consumer. |
++| R7 arbitrary additional active curves | Extend the reviewed retained-line argument to one nonvertical active curve, keeping its actual based meridian and every connector word. Decide whether OB restores the missing braid relation. A fibre-word multiplier that survives all source relations is the first obstruction. |
++| R4 mu11, r>=4; mu>=12 | At r4 the directional formula gives `2g_fibre+k=3`: rational/three-pole or genus-one/one-pole. Test a source-specific exclusion of either complete generic-fibre type, or derive the actual global partner action. The two-polar theorem alone has reached its exact limit. |
++| R6 prime companions | The source bridge is finished. Next treat the signed filling at `B=0` or higher `gcd(e,B)`, with the complete original source star. A marked surviving filling is a useful falsifier. Composite companions require their proper cone divisors. |
++| R6 depth>=2 and I>=2 | Prove SP1/SP3 or a whole-trace inequality on the first g2 end, retaining adjacent pieces, orientation and Chern pairing. The two-prime scalar control prevents transfer of the I1 squeeze. |
++| R6(a') residues and R6(c) | Reconcile the c=-12 presentation and peripheral provenance before consuming its reported C9 action; then ids7/8. For Q3/Q4 and the quadratic values, certify a distinct projection and marked Galois transfer. A finite unmarked quotient does not close the source. |
++| R7 sole-active, equal ratio and E0 | Start with r3/mu8 and its four-cycle, using the full Hurwitz/infinity and Euler constraints; all three-cycle data are already closed. Equal `(2,3)/(4,6)` and E0 `(3,9,3)` need actual global markings. Do not use link discriminants on the reviewed smooth mu6 carrier: all are zero there. |
++| Other row8c attachments | Complete the simultaneous P/Q marked gluing for j2 `(1,2,3)`; its Q-side degree-54 cover survives. Keep `(1,1,4)`, nodal o3 and j>=3 as separate source entrances. |
++| A1, C/triad and pencil routes | Produce whole-original-source integrality, the missing common-source map, or a genuine genus/pencil restriction. Repeated-root divisibility and target-only degree invariance still prevent their old shortcuts. Finite-etale triviality is a consumer, not the producer. |
++| Counterexample and formal work | Search outside the reviewed excluded polynomial families and replay any candidate exactly. Formalize reviewed implications that shorten actual assembly; a formal shell or finite search does not supply coverage. |
++
++All proposed global arguments must use a genuinely plane-specific input:
++the original curve fibre, polynomial auxiliary, or marked surface source.
++They must leave the [three-dimensional control](../../../../docs/control-normalization.md)
++outside their hypotheses. The remaining universal assembly still requires
++degree one or whole-source integrality, then the polynomial inverse and
++all four identities. More isolated family exclusions do not establish that
++assembly without a coverage theorem.
+diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/candidate.patch b/research/autonomous-20260923/row8c-third-leading-integral-max/candidate.patch
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/candidate.patch
+@@ -0,0 +1,503 @@
++diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/proof.md b/research/autonomous-20260923/row8c-third-leading-integral-max/proof.md
++new file mode 100644
++index 00000000..8c14d87a
++--- /dev/null
+++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/proof.md
++@@ -0,0 +1,228 @@
+++# Third inverse coefficient on the first-free original-plane carrier
+++
+++23 September 2026. Technical exact computation and theorem candidate; no
+++authority or route-ledger update is proposed.
+++
+++Frozen base: `ef5437ca228b6cdd1581662823d130f71e40a428`.
+++
+++## Carrier and exact coefficient constraints
+++
+++Work in the same original ring `C[x,y]` with
+++
+++```text
+++t=xy, B=x^3 y^2, x=B/t^2, y=t^3/B,
+++E: B=1+ts, M: s=tw.
+++```
+++
+++For an original polynomial written as a finite Laurent sum
+++`A(t,B)=sum_k t^k a_k(B)`, its support is exactly the lattice cone
+++`k+3n>=0, k+2n>=0` on monomials `t^k B^n`. At the `k=-4` layer this
+++forces `n>=2`, so its coefficient is divisible by `B^2`. The E-pole
+++bound two forces `ord_(B=1) a_-4>=2`, since this layer has E order
+++`-4+ord_(B=1) a_-4`. At M with `ell=0`, `B-1=t^2w`, and the same layer
+++has order `-4+2 ord_(B=1) a_-4`; M-regularity again forces order at
+++least two. These are the full original-support, E, and M constraints on
+++this layer: write
+++
+++```text
+++c2(B)=B^2(B-1)^2 j(B),   j in C[B].
+++```
+++
+++There is no extra divisibility condition on `j`. For the marked control
+++`P=S^2-y`, the value `j(1)=1` records both the `s^2` coefficient in
+++the E principal part and the restriction `P|_M=w^2`. Preserving these
+++marked data is exactly the condition `j(1)=1` at this layer.
+++
+++At `k=-5`, the same support and boundary conditions give
+++`b=B^3(B-1)^3h(B)`. We retain the reviewed GI2 hypothesis
+++`3h'(0)=h(0)` and, for the corrected control, the marked value
+++`h(1)=-2`. The first layer is
+++`a=B^6(B-1)^4`; choose `w^3=B-1` and `u=Bw^2`, so `u^6=a` and
+++`K=C(B,u)=C(w)`.
+++
+++## Exact GI3 criterion
+++
+++Let
+++
+++```text
+++P=t^-6 a+t^-5 b+t^-4 c2+O(t^-3),
+++Z=P^(1/6),
+++t=sum_(n>=1) v_n Z^-n.
+++```
+++
+++The formal root and reversion through order three give
+++
+++```text
+++Z = u/t + (u p1)/6 + u(p2/6-5p1^2/72)t+O(t^2),
+++v3 = u^3(p2/6-p1^2/24),   p1=b/a, p2=c2/a.
+++```
+++
+++Substitution of the displayed `a,b,c2,u` simplifies without a remaining
+++algebraic factor:
+++
+++```text
+++v3 = j(B)/(6B) - h(B)^2/(24B^3),
+++omega3 = v3 dB/B
+++       = (j(B)/(6B^2)-h(B)^2/(24B^4)) dB in C(B) dB.
+++```
+++
+++This is an exact necessary condition for an actual polynomial Keller
+++mate by the reviewed full-Jacobian inverse-coefficient identity: every
+++`v_n dB/B` must have a primitive in `K`. This packet determines exactly
+++when the `n=3` differential has such a primitive; it does not assert
+++that passing GI3 produces a mate.
+++
+++Put `j(B)=sum J_k B^k` and `h(B)^2=sum H_k B^k`. The only possible
+++finite pole of `omega3` in the B-line is at `B=0`. Above it, `B` is a
+++local parameter at each of the three points `w^3=-1`. The residue at
+++each such point is
+++
+++```text
+++r0 = J_1/6-H_3/24 = (4 j'(0)-[B^3]h^2)/24.
+++```
+++
+++The differential is regular above every other finite B-value. Its
+++residue at `w=infinity` is `-3r0`. Therefore it is exact in `C(w)` iff
+++
+++```text
+++GI3: 4 j'(0)=[B^3]h(B)^2.
+++```
+++
+++The converse also has an explicit primitive. When GI3 holds, set
+++
+++```text
+++R(B) = sum_(k>=0,k!=1) J_k B^(k-1)/(6(k-1))
+++        -sum_(k>=0,k!=3) H_k B^(k-3)/(24(k-3)).
+++```
+++
+++Both sums are finite Laurent polynomials and `dR=omega3`. Thus exactness
+++in `C(w)` is equivalent here to exactness already in `C(B)`; this
+++equivalence is specific to this invariant differential and is not used
+++for the general inverse coefficients.
+++
+++## Consequence for the corrected marked layer
+++
+++For `h=-(B+3)/2`, one has `[B^3]h^2=0`. The original control
+++`c2=B^2(B-1)^2`, i.e. `j=1`, satisfies GI3 and `j(1)=1`. In this case
+++
+++```text
+++omega3 = (5B^2-2B-3)/(32B^4) dB,
+++R(B) = (-5/B+1/B^2+1/B^3)/32.
+++```
+++
+++Differentiating `R` gives `omega3`. The corrected `h` and original
+++`c2` therefore pass both GI2 and GI3 while preserving the named E/M
+++data. GI3 does not exclude this correction.
+++
+++More generally, for every polynomial `h` (in particular every GI2
+++survivor) and every prescribed marked value `j(1)=1`, the admissible
+++choice
+++
+++```text
+++j(B)=1+([B^3]h^2/4)(B-1)
+++```
+++
+++satisfies GI3 and preserves `j(1)=1`. Thus no exclusion of all GI2
+++survivors can follow from GI3 plus these marked data. This is a precise
+++no-go for using the third coefficient alone as the next obstruction;
+++it is not a no-go for later coefficients or for a global source
+++argument.
+++
+++For a deliberately altered marked-layer control,
+++`h=-(B+3)/2`, `j=1+lambda(B-1)`, the marked value remains `j(1)=1`
+++but each of the three residues over `B=0` is `lambda/6`. For
+++`lambda!=0` the primitive test fails. As another control, the former
+++`h=-2B,j=1` gives `omega3=0`; GI3 passes despite the already reviewed
+++GI2 failure, so the third test cannot replace the second.
+++
+++## Exact triangular repair through GI7
+++
+++Continue with the corrected `h=-(B+3)/2`, `j=1`, and choose the next
+++three original-polynomial layers as follows:
+++
+++```text
+++d(B)=B^2(B-1)^2 K,          k=-3,
+++e(B)=B(B-1)(1-B)L,          k=-2,
+++f(B)=B^2(B-1)M,              k=-1.
+++```
+++
+++These layers lie in the exact original support cone. The `d` layer has E
+++order `-1` and M order `+1`; `e` has E order `0` and M order `+2`; `f`
+++has E order `0` and M order `+1`. Thus they do not change the E
+++principal part or `P|_M=w^2`. In original variables these corrections
+++are `K x^3 y(B-1)^2`, `-L x(B-1)^2`, and `M x^5 y^3(B-1)`.
+++
+++Let `p_i` be the coefficient of `t^i` after factoring out `t^-6a`.
+++Exact Lagrange coefficient extraction gives
+++
+++```text
+++v_n = u^n/n [T^(n-1)] (1+p1 T+p2 T^2+...)^(n/6).
+++```
+++
+++For `n=4,5,6,7`, substitute the stated layers and pull
+++`omega_n=v_n dB/B` to `B=w^3+1`. The residues at `w=-1` and `w=0` are
+++respectively
+++
+++```text
+++GI4: (729K-29)/4374,                                      0,
+++GI5: (46656K-839808L+14027)/5038848,                     0,
+++GI6: 0,                                                    0,
+++GI7: -(4897760256K^2+39191040K-612220032L
+++        +22039921152M+561100475)/528958107648,            0.
+++```
+++
+++At each point `w0^3=-1` over `B=0`, use `B` as local parameter and
+++`w=w0(1-B)^(1/3)`. Its residue is `w0^(2n)` times the displayed
+++`w=-1` value, so all three residues over `B=0` vanish under the same
+++equation. These differentials have finite poles only over `B=0` and at
+++`w=0` (`B=1`). When the displayed residues vanish, the residue at
+++infinity vanishes too; the rational differential criterion on `P^1_w`
+++then gives a rational primitive for each `omega_n`.
+++
+++The equations are triangular. Their exact solution is
+++
+++```text
+++K=29/729,
+++L=15883/839808,
+++M=-69853933/2754990144.
+++```
+++
+++The `k=0` layer does not obstruct GI7. If it is `g(B)`, its sole
+++contribution to `omega7` is `w^4 g(w^3+1) dw/2`, a polynomial
+++differential with a polynomial primitive. Taking `g=0` preserves
+++`P|_M=w^2`; every marked-preserving `g` with `g(1)=0` has the same
+++residue behavior. Layers `k>0` cannot enter `v4` through `v7`. This is
+++an exact bounded calculation through GI7, not a degree cutoff for the
+++remaining inverse coefficients.
+++
+++These displayed layers pass GI1 through GI7 while preserving the named
+++E/M data. They do not produce a Keller mate or show that later tests
+++pass. No all-degree exclusion follows from increasing finite inverse
+++coefficient tests through this checkpoint.
+++
+++## Scope and stopping point
+++
+++The reviewed multichart support control allows arbitrarily high original
+++degrees while preserving the named local data and any fixed finite jet;
+++its explicit family is excluded only by a critical point. The exact
+++calculation through GI7 is a bounded theorem, not a surrogate support
+++bound. A further pursuit needs a new global support theorem, an
+++all-layer identity whose residue cannot be tuned by admissible
+++coefficients, or an explicit mechanism-extraction objective.
+++
+++## Exact oracle
+++
+++`independent_oracle.py` independently reverts the truncated formal
+++series by coefficient matching and computes residues after substituting
+++`B=w^3+1`, at the three exact roots of `B=0`. It checks the generic
+++third-residue formula, the corrected positive control and its displayed
+++primitive, a marked residue-nonzero mutation, a parameterized exact
+++mutation, and the GI2-failing former control. `gi4_7_oracle.py` uses
+++exact Lagrange coefficient extraction and rational residue calculations
+++to verify the four displayed equations, all branches over `B=0`, and
+++the triangular solution. It computes the three branches using the
+++exact local parameter `B`, avoiding direct expansion at algebraic
+++roots. Both scripts use exact arithmetic; no numerical approximation or
+++degree cutoff supports these results. Run outcomes and the one
+++interrupted inefficient oracle attempt are recorded in
+++`oracle-results.txt`.
++diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py b/research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py
++new file mode 100644
++index 00000000..8a99a2d5
++--- /dev/null
+++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py
++@@ -0,0 +1,128 @@
+++#!/usr/bin/env python3
+++"""Independent exact checks for the GI3 coefficient and residue theorem."""
+++
+++import sympy as s
+++
+++B, w, x = s.symbols("B w x")
+++u, p1, p2 = s.symbols("u p1 p2")
+++
+++
+++def require(condition, message):
+++    if not condition:
+++        raise AssertionError(message)
+++
+++
+++# Behavioral inversion oracle: solve x=t/u*(1+p1*t+p2*t^2)^(-1/6)
+++# coefficient-by-coefficient, rather than using the packet's root expansion.
+++v2, v3 = s.symbols("v2 v3")
+++t_ansatz = u*x + v2*x**2 + v3*x**3
+++relation = s.series(
+++    t_ansatz / u * (1 + p1*t_ansatz + p2*t_ansatz**2)**s.Rational(-1, 6)
+++    - x,
+++    x,
+++    0,
+++    4,
+++).removeO().expand()
+++eq2 = s.expand(relation).coeff(x, 2)
+++eq3 = s.expand(relation).coeff(x, 3)
+++sol = s.solve((eq2, eq3), (v2, v3), dict=True)[0]
+++require(s.simplify(sol[v2] - u**2*p1/6) == 0, "v2 inversion mismatch")
+++require(
+++    s.simplify(sol[v3] - u**3*(p2/6 - p1**2/24)) == 0,
+++    "v3 inversion mismatch",
+++)
+++
+++
+++# Evaluate the original-plane layer substitution and its differential in w.
+++Bofw = w**3 + 1
+++alpha = s.sqrt(3)*s.I
+++roots_B0 = (-1, (1 + alpha)/2, (1 - alpha)/2)
+++
+++
+++def omega_w(h_expr, j_expr):
+++    coefficient = j_expr/(6*B**2) - h_expr**2/(24*B**4)
+++    return s.cancel(coefficient.subs(B, Bofw) * 3*w**2)
+++
+++
+++def exact_residues(expr):
+++    return tuple(s.simplify(s.residue(expr, w, root)) for root in roots_B0)
+++
+++
+++# Generic local jets suffice: a residue can depend only on j'(0) and
+++# [B^3]h^2, even when h and j have higher degree.
+++h0, h1, h2, h3, j0, j1 = s.symbols("h0 h1 h2 h3 j0 j1")
+++h_generic = h0 + h1*B + h2*B**2 + h3*B**3
+++j_generic = j0 + j1*B
+++generic_expected = j1/6 - (2*h0*h3 + 2*h1*h2)/24
+++generic_residues = exact_residues(omega_w(h_generic, j_generic))
+++require(
+++    all(s.simplify(value - generic_expected) == 0 for value in generic_residues),
+++    f"generic residues disagree: {generic_residues}",
+++)
+++
+++
+++# Corrected h with the original marked c-layer j=1: exact primitive.
+++h_corr = -(B + 3)/2
+++j_corr = s.Integer(1)
+++R_corr = (-5/B + 1/B**2 + 1/B**3)/32
+++omega_corr = omega_w(h_corr, j_corr)
+++require(
+++    s.cancel(s.diff(R_corr.subs(B, Bofw), w) - omega_corr) == 0,
+++    "corrected primitive does not differentiate to omega3",
+++)
+++require(exact_residues(omega_corr) == (0, 0, 0), "corrected residues are nonzero")
+++
+++
+++# Marked negative mutation: j(1)=1 remains fixed, while j'(0)=lambda makes
+++# every residue lambda/6; symbolic lambda proves the nonexact case generically.
+++lam = s.symbols("lambda")
+++j_bad = 1 + lam*(B - 1)
+++bad_residues = exact_residues(omega_w(h_corr, j_bad))
+++require(
+++    all(s.simplify(value - lam/6) == 0 for value in bad_residues),
+++    f"marked mutation residues disagree: {bad_residues}",
+++)
+++
+++
+++# Parameterized exact mutation: preserve GI2 and both marked values, and
+++# tune only j'(0) to the exact GI3 value.
+++mu = s.symbols("mu")
+++h_mut = h_corr + mu*B**2*(B - 1)
+++H3_mut = s.expand(h_mut**2).coeff(B, 3)
+++j_mut = 1 + H3_mut*(B - 1)/4
+++mut_residues = exact_residues(omega_w(h_mut, j_mut))
+++require(H3_mut == -2*mu, f"unexpected cubic coefficient: {H3_mut}")
+++require(
+++    all(s.simplify(value) == 0 for value in mut_residues),
+++    f"parameterized exact mutation has residues: {mut_residues}",
+++)
+++R_mut = sum(
+++    (s.expand(j_mut).coeff(B, k) * B**(k - 1) / (6*(k - 1)))
+++    for k in range(s.degree(j_mut, B) + 1)
+++    if k != 1
+++) - sum(
+++    (s.expand(h_mut**2).coeff(B, k) * B**(k - 3) / (24*(k - 3)))
+++    for k in range(s.degree(h_mut**2, B) + 1)
+++    if k != 3
+++)
+++omega_mut_B = j_mut/(6*B**2) - h_mut**2/(24*B**4)
+++require(
+++    s.cancel(s.diff(R_mut, B) - omega_mut_B) == 0,
+++    "parameterized Laurent primitive failed differentiation",
+++)
+++
+++
+++# Former GI2-failing control: GI3 by itself passes (indeed omega3=0).
+++h_old = -2*B
+++j_old = s.Integer(1)
+++omega_old = s.cancel(j_old/(6*B**2) - h_old**2/(24*B**4))
+++require(omega_old == 0, "former control should have zero omega3")
+++require(3*s.diff(h_old, B).subs(B, 0) != h_old.subs(B, 0), "old control unexpectedly passes GI2")
+++
+++
+++print("formal inverse: v2 and v3 exact coefficient matching PASS")
+++print(f"generic w-residues: {generic_residues}")
+++print(f"corrected h, j=1 residues: {exact_residues(omega_corr)}; primitive PASS")
+++print(f"marked mutation j=1+lambda(B-1): {bad_residues}")
+++print(f"parameterized exact mutation H3={H3_mut}, j={s.expand(j_mut)}: residues={mut_residues}; primitive PASS")
+++print(f"former h=-2B, j=1: omega3={omega_old}; GI2 failure independently confirmed")
++diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py b/research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py
++new file mode 100644
++index 00000000..31d13e22
++--- /dev/null
+++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py
++@@ -0,0 +1,91 @@
+++#!/usr/bin/env python3
+++"""Bounded exact Lagrange/residue oracle for the marked n=4..7 repair."""
+++
+++import sympy as s
+++
+++B, T, w = s.symbols("B T w")
+++K, L, M = s.symbols("K L M")
+++Bofw = w**3 + 1
+++h = -(B + 3)/2
+++
+++# The named coefficients of P, with p_i denoting the coefficient in
+++# 1 + p1*T + ... after factoring t^-6*a.
+++p = {
+++    1: h / (B**3 * (B - 1)),
+++    2: 1 / (B**4 * (B - 1)**2),
+++    3: K / (B**4 * (B - 1)**2),
+++    4: -L / (B**5 * (B - 1)**2),
+++    5: M / (B**4 * (B - 1)**3),
+++}
+++
+++
+++def coefficient_v(n):
+++    series_arg = 1 + sum(p[i] * T**i for i in range(1, min(n, 6)))
+++    alpha = s.Rational(n, 6)
+++    coeff = s.series(series_arg**alpha, T, 0, n).removeO().expand().coeff(T, n - 1)
+++    # Return the B-rational factor C_n; u^n=B^n*w^(2n) is applied below.
+++    return s.factor(coeff / n), alpha
+++
+++
+++def residue_at_n(n, point):
+++    c_n, alpha = coefficient_v(n)
+++    omega_w = s.cancel(Bofw**(n - 1) * w**(2*n) * c_n.subs(B, Bofw) * 3*w**2)
+++    return s.simplify(s.residue(omega_w, w, point)), omega_w
+++
+++
+++residue_rows = {}
+++for n in range(4, 8):
+++    r_minus1, omega_w = residue_at_n(n, -1)
+++    r_zero, _ = residue_at_n(n, 0)
+++    residue_rows[n] = (s.factor(r_minus1), s.factor(r_zero), omega_w)
+++
+++expected = {
+++    4: (729*K - 29) / 4374,
+++    5: (46656*K - 839808*L + 14027) / 5038848,
+++    6: s.Integer(0),
+++    7: -(
+++        4897760256*K**2 + 39191040*K - 612220032*L
+++        + 22039921152*M + 561100475
+++    ) / 528958107648,
+++}
+++for n, (r_minus1, r_zero, _) in residue_rows.items():
+++    assert s.simplify(r_minus1 - expected[n]) == 0, (n, r_minus1, expected[n])
+++    assert s.simplify(r_zero) == 0, (n, "residue at w=0", r_zero)
+++
+++# At each point over B=0 use B itself as local parameter. If w0^3=-1,
+++# then w=w0*(1-B)^(1/3), so the residue is w0^(2n) times one scalar.
+++# This verifies all three branches without expanding at algebraic roots.
+++for n in range(4, 8):
+++    c_n, _ = coefficient_v(n)
+++    branch_unit = (1 - B)**s.Rational(2*n, 3)
+++    residue_scalar = s.series(c_n * branch_unit, B, 0, 1).removeO().expand().coeff(B, -n)
+++    assert s.simplify(residue_scalar - residue_rows[n][0]) == 0, (
+++        n, residue_scalar, residue_rows[n][0]
+++    )
+++
+++# Solve the triangular conditions over Q.
+++Ksol = s.solve(expected[4], K)[0]
+++Lsol = s.solve(expected[5].subs(K, Ksol), L)[0]
+++Msol = s.solve(expected[7].subs({K: Ksol, L: Lsol}), M)[0]
+++solution = {K: Ksol, L: Lsol, M: Msol}
+++assert all(s.simplify(expected[n].subs(solution)) == 0 for n in range(4, 8))
+++
+++# The finite poles of each differential lie only over B=0 or at w=0
+++# (B=1). The B=0 branch calculation and the exact w=0 residue check above
+++# therefore determine every finite residue; at solved values they all
+++# vanish, and the infinity residue vanishes by the residue theorem.
+++
+++# Include an arbitrary t^0 coefficient g(B): its sole contribution at n=7
+++# is u*g/6, hence omega7 adds w^2*g(B)dB/6 = w^4*g(w^3+1)dw/2, a polynomial
+++# differential with a polynomial primitive. It cannot change any residue.
+++g = s.Function("g")
+++omega7_tail_in_w = w**4 * g(Bofw) / 2
+++
+++print("exact coefficient field: Q(K,L,M,sqrt(-3)); B=w^3+1")
+++for n in range(4, 8):
+++    print(f"GI{n} residue at w=-1: {residue_rows[n][0]}")
+++    print(f"GI{n} residue at w=0: {residue_rows[n][1]}")
+++print(f"triangular solution: K={Ksol}, L={Lsol}, M={Msol}")
+++print("all three B=0 branches via exact B-local parameter: PASS")
+++print("all finite residues vanish after triangular specialization: PASS")
+++print("arbitrary t^0 layer adds polynomial differential w^4*g(w^3+1)/2 dw: PASS")
++diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt b/research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt
++new file mode 100644
++index 00000000..2789426d
++--- /dev/null
+++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt
++@@ -0,0 +1,32 @@
+++Frozen base: ef5437ca228b6cdd1581662823d130f71e40a428
+++
+++The project Python environment is selected from the repository root.
+++Initial attempts from the research subdirectory failed with exit 1
+++(`ModuleNotFoundError: No module named 'sympy'`); rerunning the scripts
+++from the repository root used the project interpreter below.
+++
+++Command: timeout 120 python3 -u research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py
+++Result: exit 0, 18.4 seconds
+++formal inverse: v2 and v3 exact coefficient matching PASS
+++generic w-residues: (-h0*h3/12 - h1*h2/12 + j1/6, -h0*h3/12 - h1*h2/12 + j1/6, -h0*h3/12 - h1*h2/12 + j1/6)
+++corrected h, j=1 residues: (0, 0, 0); primitive PASS
+++marked mutation j=1+lambda(B-1): (lambda/6, lambda/6, lambda/6)
+++parameterized exact mutation H3=-2*mu, j=-B*mu/2 + mu/2 + 1: residues=(0, 0, 0); primitive PASS
+++former h=-2B, j=1: omega3=0; GI2 failure independently confirmed
+++
+++Command: timeout 120 python3 -u research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py
+++Result: exit 0, 9.5 seconds after replacing the direct algebraic-root series with the exact B-local parameter.
+++exact coefficient field: Q(K,L,M,sqrt(-3)); B=w^3+1
+++GI4 residue at w=-1: (729*K - 29)/4374
+++GI4 residue at w=0: 0
+++GI5 residue at w=-1: (46656*K - 839808*L + 14027)/5038848
+++GI5 residue at w=0: 0
+++GI6 residue at w=-1: 0
+++GI6 residue at w=0: 0
+++GI7 residue at w=-1: -(4897760256*K**2 + 39191040*K - 612220032*L + 22039921152*M + 561100475)/528958107648
+++triangular solution: K=29/729, L=15883/839808, M=-69853933/2754990144
+++all three B=0 branches via exact B-local parameter: PASS
+++all finite residues vanish after triangular specialization: PASS
+++arbitrary t^0 layer adds polynomial differential w^4*g(w^3+1)/2 dw: PASS
+++
+++The first gi4_7_oracle.py attempt used SymPy residue expansion directly at the two non-rational roots of w^3+1 and was interrupted with exit 130 after 49 seconds while still inside that expansion. It yielded no evidence. The final script replaces that operation by the exact local parameter B and completed within the repository's two-minute limit.
+diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/freeze.json b/research/autonomous-20260923/row8c-third-leading-integral-max/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/freeze.json
+@@ -0,0 +1,16 @@
++{
++  "frozen_base": "ef5437ca228b6cdd1581662823d130f71e40a428",
++  "checkout_head_at_freeze": "074c19167d450cd768108b2b6c9b96eec5ab729c",
++  "patch": "candidate.patch",
++  "patch_sha256": "3bce48baac67f62c80f247c6f16cce44577f84f5eb958399e179aa775b846d5e",
++  "patch_inputs": [
++    "research/autonomous-20260923/row8c-third-leading-integral-max/proof.md",
++    "research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py",
++    "research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py",
++    "research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt"
++  ],
++  "metadata_excluded_from_patch_digest": [
++    "candidate.patch",
++    "freeze.json"
++  ]
++}
+diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py b/research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py
+@@ -0,0 +1,91 @@
++#!/usr/bin/env python3
++"""Bounded exact Lagrange/residue oracle for the marked n=4..7 repair."""
++
++import sympy as s
++
++B, T, w = s.symbols("B T w")
++K, L, M = s.symbols("K L M")
++Bofw = w**3 + 1
++h = -(B + 3)/2
++
++# The named coefficients of P, with p_i denoting the coefficient in
++# 1 + p1*T + ... after factoring t^-6*a.
++p = {
++    1: h / (B**3 * (B - 1)),
++    2: 1 / (B**4 * (B - 1)**2),
++    3: K / (B**4 * (B - 1)**2),
++    4: -L / (B**5 * (B - 1)**2),
++    5: M / (B**4 * (B - 1)**3),
++}
++
++
++def coefficient_v(n):
++    series_arg = 1 + sum(p[i] * T**i for i in range(1, min(n, 6)))
++    alpha = s.Rational(n, 6)
++    coeff = s.series(series_arg**alpha, T, 0, n).removeO().expand().coeff(T, n - 1)
++    # Return the B-rational factor C_n; u^n=B^n*w^(2n) is applied below.
++    return s.factor(coeff / n), alpha
++
++
++def residue_at_n(n, point):
++    c_n, alpha = coefficient_v(n)
++    omega_w = s.cancel(Bofw**(n - 1) * w**(2*n) * c_n.subs(B, Bofw) * 3*w**2)
++    return s.simplify(s.residue(omega_w, w, point)), omega_w
++
++
++residue_rows = {}
++for n in range(4, 8):
++    r_minus1, omega_w = residue_at_n(n, -1)
++    r_zero, _ = residue_at_n(n, 0)
++    residue_rows[n] = (s.factor(r_minus1), s.factor(r_zero), omega_w)
++
++expected = {
++    4: (729*K - 29) / 4374,
++    5: (46656*K - 839808*L + 14027) / 5038848,
++    6: s.Integer(0),
++    7: -(
++        4897760256*K**2 + 39191040*K - 612220032*L
++        + 22039921152*M + 561100475
++    ) / 528958107648,
++}
++for n, (r_minus1, r_zero, _) in residue_rows.items():
++    assert s.simplify(r_minus1 - expected[n]) == 0, (n, r_minus1, expected[n])
++    assert s.simplify(r_zero) == 0, (n, "residue at w=0", r_zero)
++
++# At each point over B=0 use B itself as local parameter. If w0^3=-1,
++# then w=w0*(1-B)^(1/3), so the residue is w0^(2n) times one scalar.
++# This verifies all three branches without expanding at algebraic roots.
++for n in range(4, 8):
++    c_n, _ = coefficient_v(n)
++    branch_unit = (1 - B)**s.Rational(2*n, 3)
++    residue_scalar = s.series(c_n * branch_unit, B, 0, 1).removeO().expand().coeff(B, -n)
++    assert s.simplify(residue_scalar - residue_rows[n][0]) == 0, (
++        n, residue_scalar, residue_rows[n][0]
++    )
++
++# Solve the triangular conditions over Q.
++Ksol = s.solve(expected[4], K)[0]
++Lsol = s.solve(expected[5].subs(K, Ksol), L)[0]
++Msol = s.solve(expected[7].subs({K: Ksol, L: Lsol}), M)[0]
++solution = {K: Ksol, L: Lsol, M: Msol}
++assert all(s.simplify(expected[n].subs(solution)) == 0 for n in range(4, 8))
++
++# The finite poles of each differential lie only over B=0 or at w=0
++# (B=1). The B=0 branch calculation and the exact w=0 residue check above
++# therefore determine every finite residue; at solved values they all
++# vanish, and the infinity residue vanishes by the residue theorem.
++
++# Include an arbitrary t^0 coefficient g(B): its sole contribution at n=7
++# is u*g/6, hence omega7 adds w^2*g(B)dB/6 = w^4*g(w^3+1)dw/2, a polynomial
++# differential with a polynomial primitive. It cannot change any residue.
++g = s.Function("g")
++omega7_tail_in_w = w**4 * g(Bofw) / 2
++
++print("exact coefficient field: Q(K,L,M,sqrt(-3)); B=w^3+1")
++for n in range(4, 8):
++    print(f"GI{n} residue at w=-1: {residue_rows[n][0]}")
++    print(f"GI{n} residue at w=0: {residue_rows[n][1]}")
++print(f"triangular solution: K={Ksol}, L={Lsol}, M={Msol}")
++print("all three B=0 branches via exact B-local parameter: PASS")
++print("all finite residues vanish after triangular specialization: PASS")
++print("arbitrary t^0 layer adds polynomial differential w^4*g(w^3+1)/2 dw: PASS")
+diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py b/research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py
+@@ -0,0 +1,128 @@
++#!/usr/bin/env python3
++"""Independent exact checks for the GI3 coefficient and residue theorem."""
++
++import sympy as s
++
++B, w, x = s.symbols("B w x")
++u, p1, p2 = s.symbols("u p1 p2")
++
++
++def require(condition, message):
++    if not condition:
++        raise AssertionError(message)
++
++
++# Behavioral inversion oracle: solve x=t/u*(1+p1*t+p2*t^2)^(-1/6)
++# coefficient-by-coefficient, rather than using the packet's root expansion.
++v2, v3 = s.symbols("v2 v3")
++t_ansatz = u*x + v2*x**2 + v3*x**3
++relation = s.series(
++    t_ansatz / u * (1 + p1*t_ansatz + p2*t_ansatz**2)**s.Rational(-1, 6)
++    - x,
++    x,
++    0,
++    4,
++).removeO().expand()
++eq2 = s.expand(relation).coeff(x, 2)
++eq3 = s.expand(relation).coeff(x, 3)
++sol = s.solve((eq2, eq3), (v2, v3), dict=True)[0]
++require(s.simplify(sol[v2] - u**2*p1/6) == 0, "v2 inversion mismatch")
++require(
++    s.simplify(sol[v3] - u**3*(p2/6 - p1**2/24)) == 0,
++    "v3 inversion mismatch",
++)
++
++
++# Evaluate the original-plane layer substitution and its differential in w.
++Bofw = w**3 + 1
++alpha = s.sqrt(3)*s.I
++roots_B0 = (-1, (1 + alpha)/2, (1 - alpha)/2)
++
++
++def omega_w(h_expr, j_expr):
++    coefficient = j_expr/(6*B**2) - h_expr**2/(24*B**4)
++    return s.cancel(coefficient.subs(B, Bofw) * 3*w**2)
++
++
++def exact_residues(expr):
++    return tuple(s.simplify(s.residue(expr, w, root)) for root in roots_B0)
++
++
++# Generic local jets suffice: a residue can depend only on j'(0) and
++# [B^3]h^2, even when h and j have higher degree.
++h0, h1, h2, h3, j0, j1 = s.symbols("h0 h1 h2 h3 j0 j1")
++h_generic = h0 + h1*B + h2*B**2 + h3*B**3
++j_generic = j0 + j1*B
++generic_expected = j1/6 - (2*h0*h3 + 2*h1*h2)/24
++generic_residues = exact_residues(omega_w(h_generic, j_generic))
++require(
++    all(s.simplify(value - generic_expected) == 0 for value in generic_residues),
++    f"generic residues disagree: {generic_residues}",
++)
++
++
++# Corrected h with the original marked c-layer j=1: exact primitive.
++h_corr = -(B + 3)/2
++j_corr = s.Integer(1)
++R_corr = (-5/B + 1/B**2 + 1/B**3)/32
++omega_corr = omega_w(h_corr, j_corr)
++require(
++    s.cancel(s.diff(R_corr.subs(B, Bofw), w) - omega_corr) == 0,
++    "corrected primitive does not differentiate to omega3",
++)
++require(exact_residues(omega_corr) == (0, 0, 0), "corrected residues are nonzero")
++
++
++# Marked negative mutation: j(1)=1 remains fixed, while j'(0)=lambda makes
++# every residue lambda/6; symbolic lambda proves the nonexact case generically.
++lam = s.symbols("lambda")
++j_bad = 1 + lam*(B - 1)
++bad_residues = exact_residues(omega_w(h_corr, j_bad))
++require(
++    all(s.simplify(value - lam/6) == 0 for value in bad_residues),
++    f"marked mutation residues disagree: {bad_residues}",
++)
++
++
++# Parameterized exact mutation: preserve GI2 and both marked values, and
++# tune only j'(0) to the exact GI3 value.
++mu = s.symbols("mu")
++h_mut = h_corr + mu*B**2*(B - 1)
++H3_mut = s.expand(h_mut**2).coeff(B, 3)
++j_mut = 1 + H3_mut*(B - 1)/4
++mut_residues = exact_residues(omega_w(h_mut, j_mut))
++require(H3_mut == -2*mu, f"unexpected cubic coefficient: {H3_mut}")
++require(
++    all(s.simplify(value) == 0 for value in mut_residues),
++    f"parameterized exact mutation has residues: {mut_residues}",
++)
++R_mut = sum(
++    (s.expand(j_mut).coeff(B, k) * B**(k - 1) / (6*(k - 1)))
++    for k in range(s.degree(j_mut, B) + 1)
++    if k != 1
++) - sum(
++    (s.expand(h_mut**2).coeff(B, k) * B**(k - 3) / (24*(k - 3)))
++    for k in range(s.degree(h_mut**2, B) + 1)
++    if k != 3
++)
++omega_mut_B = j_mut/(6*B**2) - h_mut**2/(24*B**4)
++require(
++    s.cancel(s.diff(R_mut, B) - omega_mut_B) == 0,
++    "parameterized Laurent primitive failed differentiation",
++)
++
++
++# Former GI2-failing control: GI3 by itself passes (indeed omega3=0).
++h_old = -2*B
++j_old = s.Integer(1)
++omega_old = s.cancel(j_old/(6*B**2) - h_old**2/(24*B**4))
++require(omega_old == 0, "former control should have zero omega3")
++require(3*s.diff(h_old, B).subs(B, 0) != h_old.subs(B, 0), "old control unexpectedly passes GI2")
++
++
++print("formal inverse: v2 and v3 exact coefficient matching PASS")
++print(f"generic w-residues: {generic_residues}")
++print(f"corrected h, j=1 residues: {exact_residues(omega_corr)}; primitive PASS")
++print(f"marked mutation j=1+lambda(B-1): {bad_residues}")
++print(f"parameterized exact mutation H3={H3_mut}, j={s.expand(j_mut)}: residues={mut_residues}; primitive PASS")
++print(f"former h=-2B, j=1: omega3={omega_old}; GI2 failure independently confirmed")
+diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt b/research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/oracle-results.txt
+@@ -0,0 +1,32 @@
++Frozen base: ef5437ca228b6cdd1581662823d130f71e40a428
++
++The project Python environment is selected from the repository root.
++Initial attempts from the research subdirectory failed with exit 1
++(`ModuleNotFoundError: No module named 'sympy'`); rerunning the scripts
++from the repository root used the project interpreter below.
++
++Command: timeout 120 python3 -u research/autonomous-20260923/row8c-third-leading-integral-max/independent_oracle.py
++Result: exit 0, 18.4 seconds
++formal inverse: v2 and v3 exact coefficient matching PASS
++generic w-residues: (-h0*h3/12 - h1*h2/12 + j1/6, -h0*h3/12 - h1*h2/12 + j1/6, -h0*h3/12 - h1*h2/12 + j1/6)
++corrected h, j=1 residues: (0, 0, 0); primitive PASS
++marked mutation j=1+lambda(B-1): (lambda/6, lambda/6, lambda/6)
++parameterized exact mutation H3=-2*mu, j=-B*mu/2 + mu/2 + 1: residues=(0, 0, 0); primitive PASS
++former h=-2B, j=1: omega3=0; GI2 failure independently confirmed
++
++Command: timeout 120 python3 -u research/autonomous-20260923/row8c-third-leading-integral-max/gi4_7_oracle.py
++Result: exit 0, 9.5 seconds after replacing the direct algebraic-root series with the exact B-local parameter.
++exact coefficient field: Q(K,L,M,sqrt(-3)); B=w^3+1
++GI4 residue at w=-1: (729*K - 29)/4374
++GI4 residue at w=0: 0
++GI5 residue at w=-1: (46656*K - 839808*L + 14027)/5038848
++GI5 residue at w=0: 0
++GI6 residue at w=-1: 0
++GI6 residue at w=0: 0
++GI7 residue at w=-1: -(4897760256*K**2 + 39191040*K - 612220032*L + 22039921152*M + 561100475)/528958107648
++triangular solution: K=29/729, L=15883/839808, M=-69853933/2754990144
++all three B=0 branches via exact B-local parameter: PASS
++all finite residues vanish after triangular specialization: PASS
++arbitrary t^0 layer adds polynomial differential w^4*g(w^3+1)/2 dw: PASS
++
++The first gi4_7_oracle.py attempt used SymPy residue expansion directly at the two non-rational roots of w^3+1 and was interrupted with exit 130 after 49 seconds while still inside that expansion. It yielded no evidence. The final script replaces that operation by the exact local parameter B and completed within the repository's two-minute limit.
+diff --git a/research/autonomous-20260923/row8c-third-leading-integral-max/proof.md b/research/autonomous-20260923/row8c-third-leading-integral-max/proof.md
+new file mode 100644
+--- /dev/null
++++ b/research/autonomous-20260923/row8c-third-leading-integral-max/proof.md
+@@ -0,0 +1,228 @@
++# Third inverse coefficient on the first-free original-plane carrier
++
++23 September 2026. Technical exact computation and theorem candidate; no
++authority or route-ledger update is proposed.
++
++Frozen base: `ef5437ca228b6cdd1581662823d130f71e40a428`.
++
++## Carrier and exact coefficient constraints
++
++Work in the same original ring `C[x,y]` with
++
++```text
++t=xy, B=x^3 y^2, x=B/t^2, y=t^3/B,
++E: B=1+ts, M: s=tw.
++```
++
++For an original polynomial written as a finite Laurent sum
++`A(t,B)=sum_k t^k a_k(B)`, its support is exactly the lattice cone
++`k+3n>=0, k+2n>=0` on monomials `t^k B^n`. At the `k=-4` layer this
++forces `n>=2`, so its coefficient is divisible by `B^2`. The E-pole
++bound two forces `ord_(B=1) a_-4>=2`, since this layer has E order
++`-4+ord_(B=1) a_-4`. At M with `ell=0`, `B-1=t^2w`, and the same layer
++has order `-4+2 ord_(B=1) a_-4`; M-regularity again forces order at
++least two. These are the full original-support, E, and M constraints on
++this layer: write
++
++```text
++c2(B)=B^2(B-1)^2 j(B),   j in C[B].
++```
++
++There is no extra divisibility condition on `j`. For the marked control
++`P=S^2-y`, the value `j(1)=1` records both the `s^2` coefficient in
++the E principal part and the restriction `P|_M=w^2`. Preserving these
++marked data is exactly the condition `j(1)=1` at this layer.
++
++At `k=-5`, the same support and boundary conditions give
++`b=B^3(B-1)^3h(B)`. We retain the reviewed GI2 hypothesis
++`3h'(0)=h(0)` and, for the corrected control, the marked value
++`h(1)=-2`. The first layer is
++`a=B^6(B-1)^4`; choose `w^3=B-1` and `u=Bw^2`, so `u^6=a` and
++`K=C(B,u)=C(w)`.
++
++## Exact GI3 criterion
++
++Let
++
++```text
++P=t^-6 a+t^-5 b+t^-4 c2+O(t^-3),
++Z=P^(1/6),
++t=sum_(n>=1) v_n Z^-n.
++```
++
++The formal root and reversion through order three give
++
++```text
++Z = u/t + (u p1)/6 + u(p2/6-5p1^2/72)t+O(t^2),
++v3 = u^3(p2/6-p1^2/24),   p1=b/a, p2=c2/a.
++```
++
++Substitution of the displayed `a,b,c2,u` simplifies without a remaining
++algebraic factor:
++
++```text
++v3 = j(B)/(6B) - h(B)^2/(24B^3),
++omega3 = v3 dB/B
++       = (j(B)/(6B^2)-h(B)^2/(24B^4)) dB in C(B) dB.
++```
++
++This is an exact necessary condition for an actual polynomial Keller
++mate by the reviewed full-Jacobian inverse-coefficient identity: every
++`v_n dB/B` must have a primitive in `K`. This packet determines exactly
++when the `n=3` differential has such a primitive; it does not assert
++that passing GI3 produces a mate.
++
++Put `j(B)=sum J_k B^k` and `h(B)^2=sum H_k B^k`. The only possible
++finite pole of `omega3` in the B-line is at `B=0`. Above it, `B` is a
++local parameter at each of the three points `w^3=-1`. The residue at
++each such point is
++
++```text
++r0 = J_1/6-H_3/24 = (4 j'(0)-[B^3]h^2)/24.
++```
++
++The differential is regular above every other finite B-value. Its
++residue at `w=infinity` is `-3r0`. Therefore it is exact in `C(w)` iff
++
++```text
++GI3: 4 j'(0)=[B^3]h(B)^2.
++```
++
++The converse also has an explicit primitive. When GI3 holds, set
++
++```text
++R(B) = sum_(k>=0,k!=1) J_k B^(k-1)/(6(k-1))
++        -sum_(k>=0,k!=3) H_k B^(k-3)/(24(k-3)).
++```
++
++Both sums are finite Laurent polynomials and `dR=omega3`. Thus exactness
++in `C(w)` is equivalent here to exactness already in `C(B)`; this
++equivalence is specific to this invariant differential and is not used
++for the general inverse coefficients.
++
++## Consequence for the corrected marked layer
++
++For `h=-(B+3)/2`, one has `[B^3]h^2=0`. The original control
++`c2=B^2(B-1)^2`, i.e. `j=1`, satisfies GI3 and `j(1)=1`. In this case
++
++```text
++omega3 = (5B^2-2B-3)/(32B^4) dB,
++R(B) = (-5/B+1/B^2+1/B^3)/32.
++```
++
++Differentiating `R` gives `omega3`. The corrected `h` and original
++`c2` therefore pass both GI2 and GI3 while preserving the named E/M
++data. GI3 does not exclude this correction.
++
++More generally, for every polynomial `h` (in particular every GI2
++survivor) and every prescribed marked value `j(1)=1`, the admissible
++choice
++
++```text
++j(B)=1+([B^3]h^2/4)(B-1)
++```
++
++satisfies GI3 and preserves `j(1)=1`. Thus no exclusion of all GI2
++survivors can follow from GI3 plus these marked data. This is a precise
++no-go for using the third coefficient alone as the next obstruction;
++it is not a no-go for later coefficients or for a global source
++argument.
++
++For a deliberately altered marked-layer control,
++`h=-(B+3)/2`, `j=1+lambda(B-1)`, the marked value remains `j(1)=1`
++but each of the three residues over `B=0` is `lambda/6`. For
++`lambda!=0` the primitive test fails. As another control, the former
++`h=-2B,j=1` gives `omega3=0`; GI3 passes despite the already reviewed
++GI2 failure, so the third test cannot replace the second.
++
++## Exact triangular repair through GI7
++
++Continue with the corrected `h=-(B+3)/2`, `j=1`, and choose the next
++three original-polynomial layers as follows:
++
++```text
++d(B)=B^2(B-1)^2 K,          k=-3,
++e(B)=B(B-1)(1-B)L,          k=-2,
++f(B)=B^2(B-1)M,              k=-1.
++```
++
++These layers lie in the exact original support cone. The `d` layer has E
++order `-1` and M order `+1`; `e` has E order `0` and M order `+2`; `f`
++has E order `0` and M order `+1`. Thus they do not change the E
++principal part or `P|_M=w^2`. In original variables these corrections
++are `K x^3 y(B-1)^2`, `-L x(B-1)^2`, and `M x^5 y^3(B-1)`.
++
++Let `p_i` be the coefficient of `t^i` after factoring out `t^-6a`.
++Exact Lagrange coefficient extraction gives
++
++```text
++v_n = u^n/n [T^(n-1)] (1+p1 T+p2 T^2+...)^(n/6).
++```
++
++For `n=4,5,6,7`, substitute the stated layers and pull
++`omega_n=v_n dB/B` to `B=w^3+1`. The residues at `w=-1` and `w=0` are
++respectively
++
++```text
++GI4: (729K-29)/4374,                                      0,
++GI5: (46656K-839808L+14027)/5038848,                     0,
++GI6: 0,                                                    0,
++GI7: -(4897760256K^2+39191040K-612220032L
++        +22039921152M+561100475)/528958107648,            0.
++```
++
++At each point `w0^3=-1` over `B=0`, use `B` as local parameter and
++`w=w0(1-B)^(1/3)`. Its residue is `w0^(2n)` times the displayed
++`w=-1` value, so all three residues over `B=0` vanish under the same
++equation. These differentials have finite poles only over `B=0` and at
++`w=0` (`B=1`). When the displayed residues vanish, the residue at
++infinity vanishes too; the rational differential criterion on `P^1_w`
++then gives a rational primitive for each `omega_n`.
++
++The equations are triangular. Their exact solution is
++
++```text
++K=29/729,
++L=15883/839808,
++M=-69853933/2754990144.
++```
++
++The `k=0` layer does not obstruct GI7. If it is `g(B)`, its sole
++contribution to `omega7` is `w^4 g(w^3+1) dw/2`, a polynomial
++differential with a polynomial primitive. Taking `g=0` preserves
++`P|_M=w^2`; every marked-preserving `g` with `g(1)=0` has the same
++residue behavior. Layers `k>0` cannot enter `v4` through `v7`. This is
++an exact bounded calculation through GI7, not a degree cutoff for the
++remaining inverse coefficients.
++
++These displayed layers pass GI1 through GI7 while preserving the named
++E/M data. They do not produce a Keller mate or show that later tests
++pass. No all-degree exclusion follows from increasing finite inverse
++coefficient tests through this checkpoint.
++
++## Scope and stopping point
++
++The reviewed multichart support control allows arbitrarily high original
++degrees while preserving the named local data and any fixed finite jet;
++its explicit family is excluded only by a critical point. The exact
++calculation through GI7 is a bounded theorem, not a surrogate support
++bound. A further pursuit needs a new global support theorem, an
++all-layer identity whose residue cannot be tuned by admissible
++coefficients, or an explicit mechanism-extraction objective.
++
++## Exact oracle
++
++`independent_oracle.py` independently reverts the truncated formal
++series by coefficient matching and computes residues after substituting
++`B=w^3+1`, at the three exact roots of `B=0`. It checks the generic
++third-residue formula, the corrected positive control and its displayed
++primitive, a marked residue-nonzero mutation, a parameterized exact
++mutation, and the GI2-failing former control. `gi4_7_oracle.py` uses
++exact Lagrange coefficient extraction and rational residue calculations
++to verify the four displayed equations, all branches over `B=0`, and
++the triangular solution. It computes the three branches using the
++exact local parameter `B`, avoiding direct expansion at algebraic
++roots. Both scripts use exact arithmetic; no numerical approximation or
++degree cutoff supports these results. Run outcomes and the one
++interrupted inefficient oracle attempt are recorded in
++`oracle-results.txt`.

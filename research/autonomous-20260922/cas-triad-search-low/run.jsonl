@@ -1,0 +1,63 @@
+{"label": "coordinate-positive", "A": "x", "H": "x*y", "B": "x**2*y - 1", "degree": 6, "shape": [37, 28], "consistent": true, "u": "-x**3*y**2 + x**2*y + x*y", "free_parameters": 0, "gradient_basis": ["x**2 + x - 2*y", "x*y - y", "y**2 - y"], "nonsingular": false, "seconds": 0.026}
+{"label": "noncoordinate", "A": "x*y - 1", "H": "x", "B": "x**2*y - x - 1", "degree": 8, "shape": [68, 45], "consistent": false, "seconds": 0.055}
+{"label": "noncoordinate", "A": "x*y - 1", "H": "y", "B": "x*y**2 - y - 1", "degree": 8, "shape": [68, 45], "consistent": false, "seconds": 0.051}
+{"label": "noncoordinate", "A": "x*y - 1", "H": "x + y", "B": "x**2*y + x*y**2 - x - y - 1", "degree": 8, "shape": [68, 45], "consistent": false, "seconds": 0.07}
+{"label": "noncoordinate", "A": "x*y - 1", "H": "x*y", "B": "x**2*y**2 - x*y - 1", "degree": 8, "shape": [78, 45], "consistent": false, "seconds": 0.055}
+{"label": "noncoordinate", "A": "x*y - 1", "H": "x**2*y", "B": "x**3*y**2 - x**2*y - 1", "degree": 8, "shape": [87, 45], "consistent": false, "seconds": 0.063}
+{"label": "noncoordinate", "A": "x*y - 1", "H": "x*y + 1", "B": "x**2*y**2 - 2", "degree": 8, "shape": [77, 45], "consistent": false, "seconds": 0.037}
+{"label": "noncoordinate", "A": "x**2*y - 1", "H": "x", "B": "x**3*y - x - 1", "degree": 8, "shape": [82, 45], "consistent": false, "seconds": 0.054}
+{"label": "noncoordinate", "A": "x**2*y - 1", "H": "y", "B": "x**2*y**2 - y - 1", "degree": 8, "shape": [82, 45], "consistent": false, "seconds": 0.055}
+{"label": "noncoordinate", "A": "x**2*y - 1", "H": "x + y", "B": "x**3*y + x**2*y**2 - x - y - 1", "degree": 8, "shape": [82, 45], "consistent": false, "seconds": 0.075}
+{"label": "noncoordinate", "A": "x**2*y - 1", "H": "x*y", "B": "x**3*y**2 - x*y - 1", "degree": 8, "shape": [92, 45], "consistent": false, "seconds": 0.061}
+{"label": "noncoordinate", "A": "x**2*y - 1", "H": "x**2*y", "B": "x**4*y**2 - x**2*y - 1", "degree": 8, "shape": [89, 45], "consistent": false, "seconds": 0.063}
+{"label": "noncoordinate", "A": "x**2*y - 1", "H": "x*y + 1", "B": "x**3*y**2 + x**2*y - x*y - 2", "degree": 8, "shape": [93, 45], "consistent": false, "seconds": 0.064}
+{"label": "noncoordinate", "A": "x*y*(x*y - 1)", "H": "x", "B": "x**3*y**2 - x**2*y - 1", "degree": 8, "shape": [99, 45], "consistent": false, "seconds": 0.077}
+{"label": "noncoordinate", "A": "x*y*(x*y - 1)", "H": "y", "B": "x**2*y**3 - x*y**2 - 1", "degree": 8, "shape": [99, 45], "consistent": false, "seconds": 0.078}
+{"label": "noncoordinate", "A": "x*y*(x*y - 1)", "H": "x + y", "B": "x**3*y**2 + x**2*y**3 - x**2*y - x*y**2 - 1", "degree": 8, "shape": [99, 45], "consistent": false, "seconds": 0.1}
+{"label": "noncoordinate", "A": "x*y*(x*y - 1)", "H": "x*y", "B": "x**3*y**3 - x**2*y**2 - 1", "degree": 8, "shape": [113, 45], "consistent": false, "seconds": 0.08}
+{"label": "noncoordinate", "A": "x*y*(x*y - 1)", "H": "x**2*y", "B": "x**4*y**3 - x**3*y**2 - 1", "degree": 8, "shape": [120, 45], "consistent": false, "seconds": 0.082}
+{"label": "noncoordinate", "A": "x*y*(x*y - 1)", "H": "x*y + 1", "B": "x**3*y**3 - x*y - 1", "degree": 8, "shape": [109, 45], "consistent": false, "seconds": 0.069}
+{"label": "noncoordinate", "A": "x**2 + y**2 - 1", "H": "x", "B": "x**3 + x*y**2 - x - 1", "degree": 8, "shape": [78, 45], "consistent": false, "seconds": 0.076}
+{"label": "noncoordinate", "A": "x**2 + y**2 - 1", "H": "y", "B": "x**2*y + y**3 - y - 1", "degree": 8, "shape": [78, 45], "consistent": false, "seconds": 0.076}
+{"label": "noncoordinate", "A": "x**2 + y**2 - 1", "H": "x + y", "B": "x**3 + x**2*y + x*y**2 - x + y**3 - y - 1", "degree": 8, "shape": [78, 45], "consistent": false, "seconds": 0.115}
+{"label": "noncoordinate", "A": "x**2 + y**2 - 1", "H": "x*y", "B": "x**3*y + x*y**3 - x*y - 1", "degree": 8, "shape": [90, 45], "consistent": false, "seconds": 0.086}
+{"label": "noncoordinate", "A": "x**2 + y**2 - 1", "H": "x**2*y", "B": "x**4*y + x**2*y**3 - x**2*y - 1", "degree": 8, "shape": [99, 45], "consistent": false, "seconds": 0.09}
+{"label": "noncoordinate", "A": "x**2 + y**2 - 1", "H": "x*y + 1", "B": "x**3*y + x**2 + x*y**3 - x*y + y**2 - 2", "degree": 8, "shape": [91, 45], "consistent": false, "seconds": 0.085}
+{"label": "noncoordinate", "A": "x**2*y + x*y - 1", "H": "x", "B": "x**3*y + x**2*y - x - 1", "degree": 8, "shape": [85, 45], "consistent": false, "seconds": 0.084}
+{"label": "noncoordinate", "A": "x**2*y + x*y - 1", "H": "y", "B": "x**2*y**2 + x*y**2 - y - 1", "degree": 8, "shape": [86, 45], "consistent": false, "seconds": 0.089}
+{"label": "noncoordinate", "A": "x**2*y + x*y - 1", "H": "x + y", "B": "x**3*y + x**2*y**2 + x**2*y + x*y**2 - x - y - 1", "degree": 8, "shape": [86, 45], "consistent": false, "seconds": 0.124}
+{"label": "noncoordinate", "A": "x**2*y + x*y - 1", "H": "x*y", "B": "x**3*y**2 + x**2*y**2 - x*y - 1", "degree": 8, "shape": [97, 45], "consistent": false, "seconds": 0.092}
+{"label": "noncoordinate", "A": "x**2*y + x*y - 1", "H": "x**2*y", "B": "x**4*y**2 + x**3*y**2 - x**2*y - 1", "degree": 8, "shape": [106, 45], "consistent": false, "seconds": 0.095}
+{"label": "noncoordinate", "A": "x**2*y + x*y - 1", "H": "x*y + 1", "B": "x**3*y**2 + x**2*y**2 + x**2*y - 2", "degree": 8, "shape": [98, 45], "consistent": false, "seconds": 0.087}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "0", "B": "x", "degree": 10, "shape": [74, 66], "consistent": true, "u": "-x**2*y**2/2 + x**2*y/2 + x*y - x/2", "free_parameters": 0, "gradient_basis": ["x", "y - 1/2"], "nonsingular": false, "seconds": 0.059}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "1", "B": "x*y + x - 1", "degree": 10, "shape": [74, 66], "consistent": true, "u": "x**2*y**2/2 + x**2*y/2 - x*y - x/2", "free_parameters": 0, "gradient_basis": ["x", "y + 1/2"], "nonsingular": false, "seconds": 0.064}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x", "B": "x**2*y", "degree": 10, "shape": [83, 66], "consistent": true, "u": "x**3*y**2/2 - x**2*y**2/2 - x**2*y/2 + x*y", "free_parameters": 0, "gradient_basis": ["x**2 - 2*x", "y"], "nonsingular": false, "seconds": 0.056}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "y", "B": "x*y**2 + x - y", "degree": 10, "shape": [95, 66], "consistent": false, "seconds": 0.09}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x*y", "B": "x**2*y**2 - x*y + x", "degree": 10, "shape": [107, 66], "consistent": false, "seconds": 0.097}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x + y", "B": "x**2*y + x*y**2 - y", "degree": 10, "shape": [95, 66], "consistent": false, "seconds": 0.095}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x**2*y", "B": "x**3*y**2 - x**2*y + x", "degree": 10, "shape": [115, 66], "consistent": true, "u": "x**4*y**3/2 - x**3*y**2 - x**2*y**2/2 + x**2*y + x*y - x/2", "free_parameters": 0, "gradient_basis": ["x - 40*y**2/21 - 4*y/21 + 4/7", "y**3 + y**2 - 3/8"], "nonsingular": false, "seconds": 0.103}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x*y + 1", "B": "x**2*y**2 + x - 1", "degree": 10, "shape": [107, 66], "consistent": false, "seconds": 0.076}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "0", "B": "x**2", "degree": 10, "shape": [76, 66], "consistent": true, "u": "x**3*y/4 - x**2*y**2/4 - x**2/4 + x*y/2", "free_parameters": 0, "gradient_basis": ["x", "y"], "nonsingular": false, "seconds": 0.059}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "1", "B": "x**2 + x*y - 1", "degree": 10, "shape": [76, 66], "consistent": true, "u": "x**3*y/4 + x**2*y**2/4 - x**2/4 - x*y/2", "free_parameters": 0, "gradient_basis": ["x", "y"], "nonsingular": false, "seconds": 0.068}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x", "B": "x**2*y + x**2 - x", "degree": 10, "shape": [97, 66], "consistent": false, "seconds": 0.09}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "y", "B": "x**2 + x*y**2 - y", "degree": 10, "shape": [97, 66], "consistent": false, "seconds": 0.093}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x*y", "B": "x**2*y**2 + x**2 - x*y", "degree": 10, "shape": [108, 66], "consistent": false, "seconds": 0.1}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x + y", "B": "x**2*y + x**2 + x*y**2 - x - y", "degree": 10, "shape": [97, 66], "consistent": false, "seconds": 0.12}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x**2*y", "B": "x**3*y**2 - x**2*y + x**2", "degree": 10, "shape": [108, 66], "consistent": false, "seconds": 0.103}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x*y + 1", "B": "x**2*y**2 + x**2 - 1", "degree": 10, "shape": [108, 66], "consistent": false, "seconds": 0.078}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "0", "B": "y", "degree": 10, "shape": [74, 66], "consistent": true, "u": "x**2*y**2/2 - x*y**2/2 - x*y + y/2", "free_parameters": 0, "gradient_basis": ["x - 1/2", "y"], "nonsingular": false, "seconds": 0.05}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "1", "B": "x*y + y - 1", "degree": 10, "shape": [74, 66], "consistent": true, "u": "-x**2*y**2/2 - x*y**2/2 + x*y + y/2", "free_parameters": 0, "gradient_basis": ["x + 1/2", "y"], "nonsingular": false, "seconds": 0.063}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x", "B": "x**2*y - x + y", "degree": 10, "shape": [95, 66], "consistent": false, "seconds": 0.089}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "y", "B": "x*y**2", "degree": 10, "shape": [83, 66], "consistent": true, "u": "-x**2*y**3/2 + x**2*y**2/2 + x*y**2/2 - x*y", "free_parameters": 0, "gradient_basis": ["x", "y**2 - 2*y"], "nonsingular": false, "seconds": 0.056}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x*y", "B": "x**2*y**2 - x*y + y", "degree": 10, "shape": [107, 66], "consistent": false, "seconds": 0.096}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x + y", "B": "x**2*y + x*y**2 - x", "degree": 10, "shape": [95, 66], "consistent": false, "seconds": 0.095}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x**2*y", "B": "x**3*y**2 - x**2*y + y", "degree": 10, "shape": [119, 66], "consistent": false, "seconds": 0.102}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x*y + 1", "B": "x**2*y**2 + y - 1", "degree": 10, "shape": [107, 66], "consistent": false, "seconds": 0.079}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "0", "B": "y**2", "degree": 10, "shape": [76, 66], "consistent": true, "u": "x**2*y**2/4 - x*y**3/4 - x*y/2 + y**2/4", "free_parameters": 0, "gradient_basis": ["x", "y"], "nonsingular": false, "seconds": 0.06}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "1", "B": "x*y + y**2 - 1", "degree": 10, "shape": [76, 66], "consistent": true, "u": "-x**2*y**2/4 - x*y**3/4 + x*y/2 + y**2/4", "free_parameters": 0, "gradient_basis": ["x", "y"], "nonsingular": false, "seconds": 0.068}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x", "B": "x**2*y - x + y**2", "degree": 10, "shape": [97, 66], "consistent": false, "seconds": 0.093}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "y", "B": "x*y**2 + y**2 - y", "degree": 10, "shape": [97, 66], "consistent": false, "seconds": 0.092}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x*y", "B": "x**2*y**2 - x*y + y**2", "degree": 10, "shape": [108, 66], "consistent": false, "seconds": 0.1}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x + y", "B": "x**2*y + x*y**2 - x + y**2 - y", "degree": 10, "shape": [97, 66], "consistent": false, "seconds": 0.12}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x**2*y", "B": "x**3*y**2 - x**2*y + y**2", "degree": 10, "shape": [119, 66], "consistent": false, "seconds": 0.105}
+{"label": "nonconstant-unit", "A": "x*y - 1", "H": "x*y + 1", "B": "x**2*y**2 + y**2 - 1", "degree": 10, "shape": [108, 66], "consistent": false, "seconds": 0.078}

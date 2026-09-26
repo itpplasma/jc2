@@ -1,0 +1,17 @@
+// Independent generic reference for the lambda=3 second projection, a=2.
+ring K = 0,(xp,yv,t),dp;
+poly p = t^4 + 4*t;
+poly w1 = t^2;
+poly w3 = t^6 + 6*t^3 + 6;
+poly w5 = t^10 + 10*t^7 + 30*t^4 + 20*t;
+poly w7 = t^14 + 14*t^11 + 70*t^8 + 140*t^5 + 70*t^2;
+poly q = w7 - (3*2/10)*w5 + 2*w3 + (70-6*2)*w1;
+poly F = resultant(p-xp-3*q, q-yv, t);
+poly D = resultant(F, diff(F,yv), yv);
+poly G = gcd(D, diff(D,xp));
+intvec vdF = deg(F);
+intvec vdD = deg(D);
+intvec vdG = deg(G);
+print("a=2 direct-Singular sheared resultant degree vector=" + string(vdF));
+print("a=2 direct-Singular discriminant resultant degree vector=" + string(vdD));
+print("a=2 direct-Singular squarefree degree=" + string(vdD[1]-vdG[1]));

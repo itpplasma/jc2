@@ -1,0 +1,16 @@
+{
+  "base": "0ca981ca5228eb4310b478a2107fa0f99d3c490f",
+  "patch_sha256": "bbc7c736b8cffc19cd519001557aa2dbacd6120751bbb67888bbb1d849c5880c",
+  "files": {
+    "research/autonomous-20260924/row8c-rm-leaf-entrance-low/proof.md": "f94614eafdbc42f25a126941c14b94926f359f682cece5af989b3be8069348eb"
+  },
+  "dependencies": {
+    "research/autonomous-20260923/row8c-index-placement-max/proof.md": "6ff59b33f4e5d55d2f11903a922d7e0d495b11e8ec6a66d628937beed787ff88",
+    "research/autonomous-20260923/row8c-index-placement-max/review-astra/review.md": "c205c13595965f79f01a1900b01d6bf2b8996348b98ad07d503527137a94d13d",
+    "research/frontier-global-20260920/C/201-actual-keller-source-interface.md": "1894446186b2eb2de07599a12f03140c36812f53e221f84ab314a8a125e409be",
+    "research/frontier-global-20260920/C/202-luna-review-actual-keller-source.md": "ae6dd997fc7d5bbb31089c180ebe8ea44fa075c15ccb6de70f799d93dafb7236",
+    "research/autonomous-20260923/row8c-admission-max/proof.md": "c66f37f63c04976d25c0c60faba70d84ef578d2b1026f0108baefc785cda5513",
+    "research/coord-20260922/bb3-r8c-keller-leading-forms/review-opus/review.md": "850b71d2797ed18b46c9ed40d3552b6614289a08fa3b81d80485d08ccd30b30b"
+  },
+  "status": "AUTHOR-PROOF; no independent review; elementary conditional RM entrance corollary"
+}

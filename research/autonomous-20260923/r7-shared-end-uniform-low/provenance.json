@@ -1,0 +1,15 @@
+{
+  "base": "6ca209141208d3aa78fba24f125e30aa5dfa8580",
+  "files": {
+    "packet.md": "f1f7294f9f8fee6d2ddeee4a6348a4def704134d919853b736d89594af009ab8",
+    "check.sage": "38693dff0779051ffb604412852a204c072a80beaeed3e0987ea92e1a2d719eb",
+    "case-0-0.json": "48152d5cb60d5dece8466bbe26ce83e3ff94a1f9ce8d832a4c912927c7accf99",
+    "case-0-0.log": "20a23d3033c6e04ccbce28231a15ad8d726e6cbdb37bdcddb4fb34571c8ac279",
+    "case-0-2.json": "b430f3cf43cff2441d701ee516599914018f379842cb32844e83ea5df6f28671",
+    "case-0-2.log": "7526555aa8a015b1b8a6ac31b0233b2a549bf0ec583e3c2c53645e1989f4c8d6"
+  },
+  "exit_codes": {
+    "case-0-0": 0,
+    "case-0-2": 0
+  }
+}

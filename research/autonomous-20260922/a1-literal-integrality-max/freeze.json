@@ -1,0 +1,9 @@
+{
+  "base": "abd26e9aa9fcd5307e6dcbdd0e12f73a166cf45c",
+  "status": "AUTHOR-PROOF; no independent review",
+  "patch_sha256": "3e09eedd21d9fa50b644c9d1675d8463d6402e2b71f38ecdeedaa43cbc6cc4bd",
+  "files": {
+    "research/autonomous-20260922/a1-literal-integrality-max/proof.md": "dd02cbbd56d01df74a5c657734424b57b0b2edad7e46c40d539941540652e5f3",
+    "research/autonomous-20260922/a1-literal-integrality-max/source-pins.json": "9844a6e7cdbc395780df95e70a960e1c637e5f8c15043401de5b9bc3d0e3501c"
+  }
+}

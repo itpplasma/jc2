@@ -1,0 +1,28 @@
+{
+  "status": "AUTHOR-PROOF for scoped arithmetic; PLACE and FIRST remain OPEN; no complete-source falsifier; independent review required",
+  "base_commit": "8c98d2f031d285936dbcc16b82a3e6c203a1c6b1",
+  "candidate_patch_sha256": "abf7c9d670a846b31079d392e367d9cc10a5f58c3103b40fa8ce0194d2c49c49",
+  "source_inputs_patch_sha256": "80bae529123b0d165179d0130e97d0d6a66ed96072a07ff740ccb76271910f26",
+  "files": {
+    "research/autonomous-20260923/astra-row8c-global-bridge/placement-q54/certificate.md": "563590acded1aa8cf510b89f60384ced5fa1b478140565fef14f7c31bb85fec0",
+    "research/autonomous-20260923/astra-row8c-global-bridge/placement-q54/check.py": "02cd070e4c63f79b3b80c168c3e1321f7e2a48f083e13e5980b0cf0e8c2eee26"
+  },
+  "source_sha256": {
+    "research/autonomous-20260923/astra-row8c-global-bridge/positive/proof.md": "5475210e4623e5d75538d038c66aa852841208350eafed203b144bd0dd36ee1e",
+    "research/autonomous-20260923/astra-row8c-global-bridge/proof.md": "79c9de568a2e9e6f3a2b1362eca29ff77ab7188bc5696af484f01ac28e550467",
+    "research/autonomous-20260923/row8c-two-level-transport-low/proof.md": "9a7c4f5bf5ca8ba282d405a11614533f5fcbf55b9e45af1fbb2a8fa9516867b0",
+    "research/autonomous-20260923/row8c-two-level-transport-low/review-luna/review.md": "f0184002170bb0edc9319cf6dc1fd74304d9dda4dee326b10aeb02b2a4a690fc",
+    "research/autonomous-20260923/row8c-two-level-transport-low/witness.json": "af7c18c45739168f2840b8dbb5b6c047208c1edeab62775d4e44ca30398f41cf",
+    "research/autonomous-20260923/row8c-multichart-support-low/proof.md": "fa4a5afe6f85d0016fa791e0cc4e0744db19efb6af79b8e2a0045ec4e5a11c28",
+    "research/autonomous-20260923/row8c-multichart-support-low/review-luna/review.md": "ca519fa9d9dda8f21bd70777c252b360af269bbd139608c8a34e5afa52bab30d",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/proof.md": "8ef56944104b3bcd7ea63129ab71ab360b5b903a76292dd51e502ee4f380997f",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-max/review-luna/review.md": "1210c2e65a543f782a503bc4d7a4a97cc4d6075db591ee41682800e425a4e5bf",
+    "research/coord-20260922/bb3-r8c-B-orbit-bound/proof.md": "380ea65aad71492293ac483a3bc6b69b1da84d185618d53dc0563306c40fa447",
+    "research/coord-20260922/bb3-r8c-B-orbit-bound/review-opus/review.md": "090e55060c0afebedcf2aee8e1c1f4b561587e3d87a0c12870e51072c3fc7ddb",
+    "research/coord-20260922/bb4-r8c-two-level-u/proof.md": "384a210ee2c566065cae38c5232688a34dc025fdc2756c47c807d3052018c1c5",
+    "research/final-assembly-20260921/22-coverage-refresh-20260923-loopC1.md": "a76167f16fd11a3b60d394d8a645a3fd8b38a26df9d6d57efff3f9bac59dbe22",
+    "research/autonomous-20260923/big-picture-after-bl2-max/after-basepoint-r4-triad/strategy.md": "52c2d5fecc93179d3621d49e68b29343400700f0f0ca30b5f801ae18bd136adb"
+  },
+  "check_exit_code": 0,
+  "check_log_sha256": "862acf590706f2d883e4646d79a67812df3f1f5a551e4c2d16b86c4b6d02a224"
+}

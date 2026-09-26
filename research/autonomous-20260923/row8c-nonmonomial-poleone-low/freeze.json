@@ -1,0 +1,10 @@
+{
+  "base_commit": "304052a51d8063b6c28fc9f23179b5c07962497d",
+  "candidate_patch_sha256": "87497d60310e53a2824498f4e5732e47197a50d130025c71703e7108bcac9251",
+  "files": {
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-low/proof.md": "184be1dcf8c0160cba3db9b651db4d64ab881e50ee6f9263ae171fe259d85523",
+    "research/autonomous-20260923/row8c-nonmonomial-poleone-low/check.py": "1d2b1fcb0af6c5bf185576b0f109171213540e3d337aa97016d91fa434fdf58c"
+  },
+  "status": "AUTHOR-PROOF control; nonmonomial global Keller exclusion OPEN",
+  "check": "python3 research/autonomous-20260923/row8c-nonmonomial-poleone-low/check.py PASS"
+}

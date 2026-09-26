@@ -1,0 +1,4 @@
+5d7207d15752a0fb166c1de6733935983e021511ce5759b88582c0a6b3992bb1  research/autonomous-20260922/cas-triad-search-low/search.py
+687c33029fb4252b0a179d253aee82ce65751d8741b10b811f86bae15d0dc915  research/autonomous-20260922/cas-triad-search-low/results.json
+6b80f4bf1d03f603d860b280e8c18a2bd51bdf5312d20e456933b133d5a4d611  research/autonomous-20260922/cas-triad-search-low/run.jsonl
+8b18256f5b268c091b2d67bc545de553e16469b6f279c65b11f377798e4f1c26  research/autonomous-20260922/cas-triad-search-low/findings.md

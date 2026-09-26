@@ -1,0 +1,1049 @@
+diff --git a/PLAN.md b/PLAN.md
+index 9ad40675..e0d63102 100644
+--- a/PLAN.md
++++ b/PLAN.md
+@@ -1,6 +1,6 @@
+ # JC2 live plan
+ 
+-22 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
++24 September 2026. Unrestricted JC2 remains **OPEN**. This is the sole live
+ queue. Start from the one-page [frontier index](docs/frontier-index.md). DC2 and HC4 are [parked as routes to JC2](docs/lifts-cannot-escape-jc2-20260922.md): their lifts are blind to mu, so their hard core is JC2. The [coordinator strategy](docs/strategy-review-20260922-coordinator.md) explains
+ selection; exact proofs and scoped reviews govern evidence. All lanes are
+ available. One universal argument may bypass unfinished historical routes.
+@@ -861,10 +861,23 @@ docs/frontier-index.md.
+   found these RED-list coverage holes and checked the degree-one four-identity endpoint. Its
+   conditional t=2 concern predates the Luna-reviewed one-prime composition recorded above;
+   its irreducible r=1 wall is now a reviewed descent into the remaining cells.
+-- Running: the self-steering workflow v10 (w10r*); its integrator pushes each round.
+-
+-**Parallel coordinators (23 September).** Two agents work this repository in parallel: Claude (this
+-coordinator, covering route) and a Sol/Astra (Codex) agent. Sync rules for both:
++- Historical: the Fable self-steering workflow v10 (w10r*) is not an active
++  controller while Fable is unavailable; Codex owns integration and pushes.
++
++**Active ownership (24 September).** Fable/Claude is unavailable. Codex is
++the sole controller for the live queue across **all lanes**, including
++R4–R7, row 8c, A1 and alternate routes. Codex owns assignments,
++authoritative status, integration, review routing and Git synchronization;
++workers return evidence and do not self-promote. The prior lane reservations
++and handoffs below are historical and no longer restrict work. Preserve
++their reviewed results and all unrelated shared-checkout edits. If Fable
++returns, reconcile its exact commits and work in progress before assigning
++overlapping files. Use the current `AGENTS.md` Astra allocation for new
++authors, reviews and escalations.
++
++**Historical parallel coordinators (23 September; superseded).** Two agents
++worked this repository in parallel: Claude (covering route) and a Sol/Astra
++(Codex) agent. Their former sync rules were:
+ - `git fetch` and merge origin/main before every launch, integration and commit;
+ - stage explicit paths only; never overwrite or revert the other agent's files or uncommitted edits;
+ - before starting a task, read the other agent's commits since your last sync
+@@ -872,7 +885,7 @@ coordinator, covering route) and a Sol/Astra (Codex) agent. Sync rules for both:
+   for the task's objects, so no result is derived twice;
+ - record each learning taken from the other agent as one line in docs/frontier-index.md.
+ 
+-Current split, updated 23 September 11:50:
++Former split, recorded 23 September 11:50:
+ - The connector and Sol/Astra take R7 with several active components. They own the fixed-core and
+   common-fibre route (research/connector-20260923/multi-active-fixed-core/, Theorem A PASS and Theorem B
+   PASS in Luna review), which goes around row 8c through generation. Claude does not start R7
+@@ -891,11 +904,11 @@ Current split, updated 23 September 11:50:
+   One component removes only the shared-fibre compatibility condition;
+   existence of a collapsed normalization or target fibre is still unproved.
+   If the other cases can be covered by product theorems, R7 closes without row 8c.
+-- Latest user direction: Sol/Astra also pursues independent positive R4-R7
++- Then-current user direction: Sol/Astra also pursues independent positive R4-R7
+   attacks in parallel with Claude, reading his current state but verifying any
+   unreviewed bridge before use. File ownership and Luna review gates remain
+   separate; either agent may pivot to a different mechanism.
+-- Earlier split (still valid for the rest): Claude takes the covering-route residual cells R1-R7 and G0 of
++- Earlier split (no longer active): Claude took the covering-route residual cells R1-R7 and G0 of
+   [FA/06](research/final-assembly-20260921/06-coverage-refresh-20260922.md) section 9, plus their reviews.
+ - Sol/Astra keeps the lanes it holds (A1-EXACT, F-SURFACE/D0-CHANGE, autonomous-20260922,
+   docs/unorthodox-ideas.md).
+@@ -908,7 +921,8 @@ Shared must-reads: the [registry](docs/results-registry.md), its
+ [assessment](research/coord-20260922/registry/assessment.md), and the
+ [R1 crosswalk](research/coord-20260922/relation-r1-programme/README.md).
+ 
+-Coordinator (Claude, user-appointed 22 September evening). Current user model
++Historical coordinator (Claude, user-appointed 22 September evening; superseded
++by active ownership above). Previous user model
+ policy: Astra Low first authorship attempts, Astra Max for escalation and
+ strategy, and fresh Luna agents for independent reviews. Earlier valid
+ reviews retain their scope. Authors never review themselves. The [fifth reassessment](research/coord-20260922/big-picture/round-5.md)
+diff --git a/research/autonomous-20260923/r4-rm-horizontal-entrance-low/proof.md b/research/autonomous-20260923/r4-rm-horizontal-entrance-low/proof.md
+new file mode 100644
+index 00000000..a6f5e40c
+--- /dev/null
++++ b/research/autonomous-20260923/r4-rm-horizontal-entrance-low/proof.md
+@@ -0,0 +1,105 @@
++# R4: exact triad valuations and the missing RM entrance
++
++23 September 2026. AUTHOR-PROOF, not independently reviewed.
++Base: 4da77022870789282966614411f775bd970e53a6.
++Owner: r4_root_budget_crosslane. No R4 exclusion is claimed.
++
++## Same-source implication
++
++Assume the exact reviewed five-horizontal R4 mu=11, r=4 source adapter
++in `../astra-triad-all-noncoordinate/r4-five-horizontal/proof.md` and its
++Luna review. Retain all vertical omissions. Write k=C(u), t=B/W,
++W=B-A, and κ=Jac(u,v)≠0. Let R,S be its two monic irreducible quartics
++and α,β,γ its positive mate-pole orders, whose sum is eleven.
++
++Then, for some c∈k*, the ORIGINAL polynomials satisfy in the same field
++
++    W=c t^α(t−1)^β/(R²S),   A=(t−1)W,   B=tW.                 (1)
++
++Their valuations on the complete generic source P1_k are exactly:
++
++| prime | W | A | B | original source volume form |
++|---|---:|---:|---:|---:|
++| t=0 | α | α | α+1 | −α−1 |
++| t=1 | β | β+1 | β | −β−1 |
++| t=∞ | γ+1 | γ | γ | −γ−1 |
++| R=0 (H_E) | −2 | −2 | −2 | 2 |
++| S=0 (H_E') | −1 | −1 | −1 | 1 |
++
++The form column is the divisorial order on the ruled SURFACE, computed
++at each generic horizontal point, rather than a restriction of a two-form
++to a curve. Each of A,B,W has degree twelve as a rational function on
++P1_k: its complete pole divisor is 2[p_E]+[p_E'], of degree twelve.
++
++Consequently none of the five generic horizontal divisors is a direct
++entrance to Theorem RM in `../row8c-index-placement-max/proof.md`:
++the three mate-polar sections have negative volume order; the remaining
++two have both Keller outputs finite. This conclusion does not assume RM
++validity. Any use of RM as a theorem remains CONDITIONAL on its review.
++
++## Proof
++
++The source adapter gives Jac(u,t)=AB/W=t(t−1)W. Applying the chain rule
++in C(u,t) to the SAME original mate gives
++
++    κ=v_t Jac(u,t)=v_t t(t−1)W.
++
++Its reviewed differential dictionary is
++
++    v_t=λ R²S/[t^(α+1)(t−1)^(β+1)],  λ∈k*.
++
++Taking c=κ/λ proves (1). The first four polynomial columns now follow by
++ordinary valuations; at infinity α+β−12=−γ−1 is the degree of W, so its
++valuation there is γ+1. Since R and S are quartics, distinct, and avoid
++0,1,∞, the pole divisor of every one of A,B,W is exactly the asserted
++degree-twelve divisor. This uses the actual same-source mate, not an
++arbitrary rational degree-eleven function.
++
++If a,b are the original source coordinates, the Keller identity says
++
++    da∧db=κ^−1 du∧dv=κ^−1 v_t du∧dt.
++
++At a generic finite horizontal point, u is a separating parameter on
++the curve, so du∧dt has order zero. At infinity, with z=1/t, dt=−z^−2 dz.
++Thus the pole orders of the form at the three sections are respectively
++−α−1, −β−1, −γ−1. At H_E,H_E', v_t has orders two and one and the form
++has those orders. Both u,v are regular at their generic points because
++these are the original finite-normalizer missing primes. These observations
++prove the table and the no-direct-entrance conclusion.
++
++## Precise remaining producer and cheapest test
++
++RM requires a positive output pole on a boundary with NONNEGATIVE volume
++order, and a leading root at a smooth point away from other boundary
++components. The horizontal adapter supplies no such generic boundary.
++Original-polynomial A,B have poles on H_E,H_E', but replacing a Keller
++output by A or B is unlicensed: no constant Jacobian mate for them is
++given, and the identity above does not give one.
++
++A positive cross-lane proof must therefore analyze SPECIAL boundary
++points or vertical valuations, or construct a different lawful source
++boundary model. On a resolution of this ruled model its first checkpoint
++is to exhibit a specific valuation with nonnegative volume order, a genuine
++u- or v-pole, and a leading root, retaining the original two missing-prime
++markings. Poles of coefficients c,λ,R,S at special u-values and crossings
++of horizontal curves cannot be silently discarded. Blowing up a generic
++polar-section point is not automatically an entrance: its first exceptional
++volume order is −α, −β, or −γ, still negative.
++
++The cheapest hostile check for any proposed entrance is the original
++volume-order calculation above, before invoking RM or counting roots.
++The fact that all three polynomials vanish at all three polar ends, while
++having poles only at the two finite missing primes, specifically blocks
++reading their three zero locations as three output-polar RM roots.
++
++This is a new same-source valuation dictionary and an exact diagnosis of
++the direct-horizontal proposal, not a no-go theorem for all cross-lane
++arguments. It supplies no full non-Keller control realizing the R4 carrier.
++The complete prime budget remains two; no third prime, forbidden index,
++or source-coordinate Newton-face producer has been established. The
++dimension-two calculation uses a surface two-form and the complete generic
++curve; it makes no assertion about the three-dimensional control.
++
++No CAS or finite search is used. The degree-twelve calculation is a
++consequence, not an independent behavioral test. Only the controller may
++promote this result after a fresh independent review.
+diff --git a/research/autonomous-20260924/row8c-rm-leaf-entrance-low/proof.md b/research/autonomous-20260924/row8c-rm-leaf-entrance-low/proof.md
+new file mode 100644
+index 00000000..c8d8c6ee
+--- /dev/null
++++ b/research/autonomous-20260924/row8c-rm-leaf-entrance-low/proof.md
+@@ -0,0 +1,131 @@
++# Contracting a marked missing leaf supplies exactly its existing RM budget
++
++24 September 2026. AUTHOR-PROOF; independent review required.
++Owner: row8c_rm_universal_entrance_low. Base: 0ca981ca5228eb4310b478a2107fa0f99d3c490f.
++No arbitrary row-8c admission or new exclusion is claimed.
++
++## Exact original-source implication
++
++Let F=(P,Q) be an original polynomial Keller map, with actual finite
++normalizer Y. Let S be a smooth projective completion of this SAME
++source plane, with full SNC boundary D, resolving BOTH maps P,Q to P1.
++Suppose a boundary component M is the strict transform of an actual
++missing prime Z_M, is a (-1)-curve, and has precisely one neighbour E
++in the full boundary. Assume its normal ramification index e is at
++least two. Let f be its residue degree and W its actual target image.
++
++Contract just M, obtaining pi:S->S0 and p=pi(M). This is a uniquely
++specified intermediate model once (S,M) is fixed; it is not a model
++selected by abstract cable labels. Then:
++
++1. S0 still completes the original source plane; p is a smooth point
++   of E0=pi(E), away from all other boundary components. The original
++   volume form has order k=e-2>=0 along E0.
++2. For either output T nonconstant on M, E0 has T-pole order
++   r_T=deg(T|M)=f deg(T|W). Its polar leading coefficient has a root
++   at p of multiplicity h_T=r_T.
++3. The entire collection of actual Y-primes centered at p is the
++   singleton {Z_M}. Thus the RM identity at p is exactly
++
++       h_T = 1 * f * deg(T|W).
++
++   If both outputs are nonconstant, the vector RM identity consumes
++   exactly the existing marked cap, with no additional prime.
++
++In particular, an e=3, residue-one leaf of literal projection degrees
++(2,3) gives a volume-order-one predecessor and an unsplit leading-root
++vector (2,3). This is a positive conditional entrance to RM, but it
++does not give the split face [s(s-1)]^2, a second root, a global
++pole-one coordinate, or the NQ/TD full boundary corridor.
++
++Original carrier: the same resolved original plane and actual Y.
++Extra information beyond Q54: an algebraic (-1) boundary leaf resolving
++both output pencils, with its actual prime marking. Q54 does not
++provide this. Consumer: the reviewed RM theorem. First checkpoint:
++whether the marked topological cap admits precisely this simultaneous
++pencil model without changing the leaf hypothesis. This remains OPEN
++for arbitrary row 8c.
++
++## Proof
++
++A smooth rational (-1) leaf contracts to a smooth boundary point, and
++the inverse operation is one free boundary blowup. Its complement is
++the unchanged original affine plane. Write local parameters (t,u) at
++p with E0=(t=0). Since the divisor of the original volume form is
++supported on the full boundary, near p it equals
++
++    t^k U(t,u) dt wedge du,
++
++where U is a unit. Under the free blowup u=tw its exceptional order
++is k+1. The actual Keller identity gives order e-1 along M: at its
++generic finite target image the tangential map is separable and the
++normal ramification contributes e-1. Hence k=e-2.
++
++Fix T nonconstant on M. The morphism T:S->P1 restricts to a
++nonconstant morphism on M=P1 and therefore takes the value infinity.
++All polar components of T belong to D, because T is polynomial on
++the original plane. M itself is not polar. Since its sole boundary
++neighbour is E, E must be a polar component, and T^{-1}(infinity)
++meets M only at q=E intersection M. If its multiplicity on E is r,
++the local equation of this infinity fibre at q is a unit times a
++local equation of E to the power r: no other polar component passes
++through q. The boundary is SNC, so its restriction to M has a zero
++of order r. Consequently deg(T|M)=r. The function-field tower gives
++deg(T|M)=f deg(T|W).
++
++On S0, T has no local pole outside t=0. Therefore H=t^r T is regular
++near p by normality, and its restriction to t=0 is not identically
++zero. Also H(p)=0: a unit H would give v_M(T)=-r, whereas T is
++finite at the generic point of M. Thus p is an RM leading root.
++
++The morphism S->P1 x P1 has a Stein factor equal to the normalization
++of this target in the original source field, restricting to Y over
++the affine target. Every actual missing prime has its strict transform
++on S, with unchanged divisorial valuation. A prime whose center on
++S0 is p must therefore have its strict transform among the divisors
++contracted by pi. The only such divisor is M. Conversely M has center
++p. Thus Z_p={Z_M}, and v_M(t)=1. Applying reviewed RM gives h_T=r_T,
++proving all the assertions. No smoothness of Y is used.
++
++## Exact limits of the selection and of further blowups
++
++This lemma retains the simultaneous-pencil resolution hypothesis.
++Starting from a model resolving only F:S->P2 does not license it:
++the rational projections P2-->P1 can have base points at infinity,
++and resolving them can alter M's self-intersection and valence.
++Likewise a topological solid-torus cap is not a specified algebraic
++(-1) divisor. No such conversion is inferred here.
++
++On a model where both pencils are already resolved there is no RM
++leading root at a smooth point of a polar boundary component away
++from the other boundary components. Indeed the morphism to P1 takes
++infinity there, and 1/T is locally a unit times t^r; its reciprocal
++has unit polar leading coefficient. Further resolution therefore
++cannot itself manufacture the desired entrance. This does NOT
++refute existence of a suitable intermediate blowdown model: the
++lemma above constructs one under its explicit leaf hypothesis.
++
++The decisive missing step is now precise: either supply the marked
++simultaneous-pencil leaf model from the complete row-8c source, and
++then supply a SECOND root not accounting for that leaf; or select
++another intermediate model whose complete RM sum exceeds an actual
++global budget. Contracting the known leaf and recounting its degree
++alone gives equality and cannot exceed that budget.
++
++## Dependencies and evidence
++
++The exact dependency is Theorem RM and its scoped independent review
++in research/autonomous-20260923/row8c-index-placement-max/. The actual
++normalizer/strict-transform dictionary is the one in
++research/frontier-global-20260920/C/201-actual-keller-source-interface.md
++and its 202 scoped review. The closest covering control is
++research/autonomous-20260923/row8c-two-level-transport-low/proof.md;
++the nonstub and formal nonstub controls remain outside this lemma's
++simultaneously resolved global Keller hypotheses. No control is
++combined into a synthetic source.
++
++This is a surface argument using contraction of one rational curve,
++intersection with a pencil fibre, and the surface RM theorem. It makes
++no dimension-free inversion assertion and does not affect the C3
++normalization control. No CAS claim, test run, independent review,
++universal exclusion, authority update, commit, or push is asserted.
+diff --git a/research/autonomous-20260923/campaign-r6a-id7/packet.md b/research/autonomous-20260923/campaign-r6a-id7/packet.md
+new file mode 100644
+index 00000000..2f2e9368
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r6a-id7/packet.md
+@@ -0,0 +1,77 @@
++# R6(a') id7 off c=1: frozen checkpoint
++
++**Status:** OPEN; exact computations only. This packet freezes the source-family discriminants and the completed ZVK/GAP samples. It does not establish a uniform theorem over the parameter complement. **Owner:** worker packet only; no authority status or Git index changes.
++
++**Terminal claim in scope:** on the genuine E stratum id7 of the special (4,6), I=2, mu=9 family, determine whether the actual polynomial source can support the marked degree-9 monodromy away from the already reviewed c=1 orbit. For a mu=9 survivor the reviewed ledger leaves meridian profile `2^2 1^5` or `3 1^6`. The c=1 result does not give a generic anchor. Any use of these two profiles on a singular parameter component requires rechecking its local source marking.
++
++**Frozen source context:** attack began at base `94a2552d2798d20ac0e6c2796aa9ce65402d7506`; the shared checkout advanced while this packet was being prepared. The tracked reading inputs at that base are hashed in `inputs.sha256`; the self-contained scripts and exact outputs here are hashed in `manifest.sha256`. No authority files or index entries were edited. The reviewed result in `research/coord-20260922/bm3-r6a-genuine-e-strata-pi1/proof.md` is only the c=1 orbit.
++
++## Exact parameter reductions
++
++For id7, `s != 0`, the weighted action `(s,m,k) -> (lambda*s,lambda^2*m,lambda^3*k)` sets `s=1`; write `c=m/s^2`, so `k=54-30c`. Rebuilding from the actual source derivatives gives
++
++```text
++p(t) = t^4 + (2c-2)t^2 + 4ct
++q(t) = t^6 + (16-6c)t^3 + (18c-3c^2-27)t^2 + (54c-30c^2)t.
++```
++
++`stratify.sage` independently rebuilds `Res_t(p-x,q-y)`, its y-discriminant, and the 13 ambient E factors without loading bb8's saved factor object. On id7 their restrictions have the following distinct roots:
++
++```text
++4/3, 1/4, 2, 4, 1, -2, 0,
++q1: 81c^2-296c+272 = 0,   c=(148 +/- 8 i sqrt(2))/81,
++q2: c^2-6c+24 = 0,         c=3 +/- i sqrt(15),
++q3: 4c^2-13c+12 = 0,        c=(13 +/- i sqrt(23))/8.
++```
++
++The ambient vertical-projection E discriminant therefore has 13 distinct points on the residue line (seven rational points and six quadratic roots). The factor `s` restricts to a nonzero constant and contributes no point. `q3` is not present in the tested direct-source pair discriminant below; this computation does not classify its source-geometric role.
++
++The independent direct-source calculation in `source_nodes.sing` sets
++`A=(p(a)-p(b))/(a-b)` and `B=(q(a)-q(b))/(a-b)`. It obtains
++
++```text
++Res_b(A,B) = -8 (a^2-2a+1+2c) H6(a,c) (a^2-a+c)^2,
++```
++
++where the first two factors are the off-diagonal pair factors, the last factor is the cusp-parameter polynomial squared, and `H6` is the explicit degree-six factor printed in `points/source_nodes.log`. After removing the cusp-square factor, the off-diagonal pair polynomial's exact `Res_a(M,dM/da)` factors over Q(c) are
++
++```text
++c, c-2, 4c-1, c^2-6c+24, 3c-4, 81c^2-296c+272, c-1, c+2, c-4.
++```
++
++The auxiliary exact incidences are: node/cusp `c, q2, q1, c+2, 4c-1`; node/fold `c-2,c-4,c+2`; cusp-parameter collision `4c-1`; cusp/fold-parameter collision `c+2`. Thus the candidate intrinsic source-discriminant points are the seven rational values and q1/q2, with q3 absent. This candidate detects the computed pair collisions, cusp collisions, and fold incidences; no argument here proves it is a complete discriminant for topological triviality of the affine complement family.
++
++## Actual-source complement computations
++
++For rational samples, `zvk_oracle.sage` computes a lexicographic elimination equation from `(t,p(t),q(t))`, compares it with the independent resultant, and checks irreducibility/squarefreeness before ZVK. GAP's `LowIndexSubgroupsFpGroup(9)` supplies the finite degree-nine census. The script also applies a provisional cycle-profile filter to the listed ZVK presentation generators; the identification of those generators with the actual-source marked meridians is not independently certified here. The saved exact logs are in `points/`.
++
++| residue c | exact ZVK presentation summary | GAP / mark result |
++|---|---|---|
++| `3` | prior exact rational run: source-first elimination agreed with resultant (scalar 1); projections `alpha=0,1/3,-2/7` each returned one generator, no relators, abelianization `Z` | each reported one index-9 class and order-9 image with 9-cycle meridian data. The original stdout was not retained in `points/`; this is an execution-record summary, not a frozen raw transcript. |
++| `0`, `1/4`, `4/3`, `-2` | both projections `alpha=0,1/3` give `pi_1 = Z` (one generator, no relators); resultant scalar checked exactly | for each, the alpha=0 presentation has one index-9 class and its meridian is a 9-cycle |
++| `4` | both projections give 2 generators, 2 relators, abelianization `Z` | index-9 class profile `[1,1,1,2,1,3,1,4,1]`; one index-9 class, image order 9, both tested presentation generators act as 9-cycles |
++| `2` | both projections give 4 generators, 6 relators, abelianization `Z` | GAP profile `[1,1,2,9,2,20,7,47,25]`; none of the 25 index-9 actions gives every tested presentation generator cycle profile in `{2^2 1^5, 3 1^6}` |
++| `q2`, choosing `c=3+i sqrt(15)` | exact QQbar implicitization/resultant scalar 1. `alpha=0` gives one generator, no relators; `alpha=-2/7` gives 3 generators, 5 relators | alpha=0 GAP finds one index-9 class with tested presentation-generator cycle `[9]`; the provisional filter is empty. GAP simplification leaves the alpha=-2/7 presentation at 3 generators/5 relators; equivalence to `Z` was not established. |
++
++The rational point results are point computations, not component results. At c=2 and q2, the displayed cycle filter is not an exclusion: the local source type may change on these discriminant points, and the map from actual-source marked meridians to the ZVK presentation generators remains to be certified. c=1 was not recomputed here; its reviewed packet is not a generic-id7 proof.
++
++`zvk_algebraic.sage q2` also previously emitted a Sirocco abort on the `alpha=1/3` run; that output is inconclusive. The alpha=-2/7 presentation is not a second group oracle for `Z`, since GAP simplification did not identify it with `Z`. No q1 group computation was run in this lane. A separate fresh Astra lane is handling q1.
++
++## First gap and non-claims
++
++**First gap:** prove topological constancy of the actual affine complements on each genuine parameter component, or stratify further and certify a representative on every resulting component; reconstruct the actual-source marked local meridians in the computed ZVK presentation. The c=3 point is only one sample on the open parameter locus, and its group cannot be transported across the candidate source discriminant without an applicable theorem.
++
++**Non-claims:** the source-pair polynomial is not yet proved to be a complete topological discriminant; q1 is uncomputed here; q2's second projection is unresolved; the marked criterion has not been validated at special local types; no uniform theorem or exclusion for id7 off c=1 follows from this packet. The sheared projection-discriminant attempt timed out at the local 120-second cap and its alternate Singular projection introduced extra projection-dependent factors; neither result is used.
++
++## Reproduction
++
++From the repository root, exact runs used SageMath 10.9 and Singular 4.4.1 with two-minute caps:
++
++```sh
++timeout 120 sage research/autonomous-20260923/campaign-r6a-id7/stratify.sage
++timeout 120 Singular research/autonomous-20260923/campaign-r6a-id7/source_nodes.sing
++timeout 120 sage research/autonomous-20260923/campaign-r6a-id7/zvk_oracle.sage c2 2 0 1/3
++timeout 120 sage research/autonomous-20260923/campaign-r6a-id7/zvk_algebraic.sage q2
++```
++
++The captured outputs are `points/stratify.log`, `points/source_nodes.log`, `points/c2.log`, and `points/q2.log`, respectively. Other rational samples are retained in the adjacent `points/*.log` files. The exact source scripts, outputs, and this packet are pinned by `manifest.sha256`.
+diff --git a/research/autonomous-20260923/campaign-r6c-class/proof.md b/research/autonomous-20260923/campaign-r6c-class/proof.md
+new file mode 100644
+index 00000000..c96d7288
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r6c-class/proof.md
+@@ -0,0 +1,105 @@
++# Exact obstruction to the second-projection shortcut at R6(c) Q3
++
++23 September 2026. AUTHOR-PROOF of a scoped route obstruction; no R6 closure.
++Owner: campaign-r6c-class. The exact inputs and oracle code are frozen here.
++
++## Claim and carrier
++
++Let `a` be any root of
++
++```text
++a^6 - (113480/1971)a^5 + (73045600/53217)a^4
++    - (307424000/17739)a^3 + (2166400000/17739)a^2
++    - (24217600000/53217)a + 12416000000/17739.
++```
++
++This polynomial is irreducible over `Q`. Its two real roots are approximately
++`6.48359861020500` and `11.7094413064989`; the selected root is the unique
++one in `(6.48,6.49)`. The original affine curve `C_a` is the image of
++
++```text
++p(t) = t^4+4t,
++q_a(t) = t^14+14t^11+70t^8+140t^5+70t^2
++         -(3a/10)(t^10+10t^7+30t^4+20t)
++         +a(t^6+6t^3+6)+(70-6a)t^2.
++```
++
++This is the exact protected-rigid `(4,14)`, `s=7` family. Its two fixed
++normalization points over `t^2-t+1=0` have branch multiplicity at least two,
++so its intrinsic excess is at least two. Its protected coefficient is
++`nu_1=112-12a`; at the selected root, `nu_1>34.12`, so the member is not the
++unprotected value `a=28/3`.
++
++The mechanism tested is the proposed second-projection repair of Lemma LC:
++replace `x` by `x'+3y`, then use the discriminant root count of the resulting
++`y`-projection to transport the generic complement-group verdict through the
++exceptional parameter. The tested sheared normalization is
++`(x',y)=(p(t)-3q_a(t),q_a(t))`.
++
++## Exact computation
++
++Set `F_a(x',y)` to the implicit equation of that sheared curve and
++`D_a(x')=disc_y(F_a)`. In characteristic zero the number of distinct roots
++of `D_a` is `deg(D_a)-deg(gcd(D_a,D_a'))`.
++
++For the Q3 number field `K=Q[a]/(Q3(a))`, `q3_shear_singular.sing` builds
++`F_a` directly from the normalization by a resultant, then computes the
++discriminant resultant and the exact gcd in Singular. The result is
++`deg(D_a)=37` and squarefree degree `21`. An independent Sage calculation
++in `check_second_projection.sage` starts with the unsheared implicit
++resultant and makes the coordinate substitution; it gives the same degree
++37 and squarefree degree 21. The leading coefficient in `y` is a nonzero
++constant: `p-3q_a` and `q_a` both have degree 14 and leading coefficients
++`-3` and `1`, so the resultant is a constant multiple of the monic product
++over the 14 roots of `p-3q_a-x'`.
++
++At the generic reference `a=2`, exact direct construction in Singular gives
++`deg(D_2)=37` and squarefree degree `23`. The existing bb5 packet records
++`a=2` outside its bad set and proves `pi_1(A^2 minus C_2)=Z` by its reviewed
++Lemma LC and two-oracle sample. The mismatch `21 != 23` therefore shows that
++the sheared discriminant retains a genuine collision at Q3. The second
++projection does not satisfy the constant-root-count hypothesis needed to
++extend the generic Z verdict across Q3.
++
++Because the calculation is over the irreducible Q3 number field, applying
++any of its six `Q`-embeddings preserves the polynomial gcd degree. Thus the
++same failure holds for all six Q3 conjugates; it does not depend on a
++floating-point root sample. The local exact checks and exit codes are in
++`computation_receipt.md`; the independent Singular outputs are saved beside
++their source scripts.
++
++## Cheapest source-transfer falsifier and source scope
++
++The separate scalar shortcut from the reviewed I=1 SP1/SP3 producer is
++already blocked at I=2 by the exact reviewed ledger
++`e=4,c=2,J=2,L=0,mu=9`. It satisfies the scalar counts with separately
++realizable local germs and chart-tail congruences. That control constructs
++neither a complete cover nor a protected-rigid Keller source, so it retires
++only the scalar one-prime implication. No SP1/SP3 theorem reviewed at I=1 is
++used here.
++
++For a future Q3 computation that proves the *whole* complement group
++abelian, the existing Luna-reviewed abelian-complement consumer applies to
++an actual plane Keller source with this complete divisor: it uses the
++connected finite-etale complement cover, transfer of meridians, retained
++sheets and normal generation. It requires no I=1 source producer. The full
++complement group remains the necessary input; local branch groups alone do
++not suffice.
++
++## Scope and first unresolved step
++
++This is a no-go theorem for one proposed bridge: the `lambda=3`
++second-projection Lemma-LC shortcut cannot close the Q3 orbit. It is not a
++counterexample to JC2, does not compute `pi_1(A^2 minus C_a)` at Q3, and
++constructs no Keller map or full source normalizer. The exact local
++all-at-once ZVK attempt exceeded 120 seconds after reporting the original
++x-discriminant pattern; the geometric stage isolated 11 critical
++values and 34 segments. The next useful step is the frozen segmented
++number-field monodromy job, first validating its segment braids before any
++group conclusion. Q4, the other `(4,14)` exceptional values, other degree frames,
++I>=3, and the unrestricted R6(c) class stay open.
++
++Dimension-specific scope: this computation concerns complements of actual
++plane curves and its potential Keller consumer is specific to a plane
++Keller map. The smooth finite C3 normalization control has a surface as its
++nonproper set, so this calculation and consumer do not transfer to it.
+diff --git a/research/autonomous-20260923/campaign-r7-e0/proof.md b/research/autonomous-20260923/campaign-r7-e0/proof.md
+new file mode 100644
+index 00000000..6feac2f7
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r7-e0/proof.md
+@@ -0,0 +1,130 @@
++# R7 E=0 chain (3,9,3): reduced exact square system and source-transfer audit
++
++23 September 2026. **OPEN.** This packet does not exclude the chain and does not
++construct an actual Keller source. It records a smaller exact necessary system
++for the old Lemma-R polynomial family, and identifies the first missing
++original-source implication for the currently reviewed R7 tools.
++
++## Exact chain model
++
++The assigned residual is the length-three monic cubic chain from
++`research/coord-20260922/bb4-r7-chain-3-9-3-henon/proof.md`:
++
++```text
++E(s) = s^3 + e2*s^2 + e1*s + e0
++B(u) = u^3 + b2*u^2 + b1*u + b0
++A(x) = x^3 + a2*x^2 + a1*x + a0
++X(s) = s + B(E(s))
++Y(s) = A(X(s)) + E(s)
++```
++
++It parametrizes a coordinate line before the Lemma-R intersection condition.
++The condition is `Y(s)=c(s-a)H(s)^2`, with `deg H=13`, `H` squarefree,
++and `H(a)!=0`. Since `Y` is monic of degree 27, absorb the nonzero scalar in
++`H` and take `c=1`, `H` monic.
++
++The equation system can be reduced without losing any candidate:
++
++1. Translate the line parameter so its distinguished simple root is `s=0`.
++2. Translate the intermediate variable `u=E(s)` to set `e0=0`, compensating
++   in `A` and `B`; this leaves the polynomial `Y(s)` unchanged.
++3. Translate `x` to set `b0=0`, again compensating in `A` and preserving
++   `Y(s)`.
++4. Now `E(0)=B(0)=X(0)=0`; the root equation `Y(0)=0` forces `a0=0`.
++
++Thus every candidate is represented in the six-parameter family
++
++```text
++E = s^3 + e2*s^2 + e1*s
++B = E^3 + b2*E^2 + b1*E
++X = s + B
++A = X^3 + a2*X^2 + a1*X
++Y = A + E
++```
++
++and `D=Y/s` is monic of degree 26. The top 13 coefficients of a monic square
++`H^2` determine the coefficients of monic `H` recursively. The remaining
++coefficients in degrees 0 through 12 give 13 polynomial equations in
++`(a2,a1,b2,b1,e2,e1)`. This is a necessary system only; it deliberately omits
++the open conditions that `H` be squarefree and `H(0)!=0`. A unit ideal over
++`Q` would therefore exclude the candidate; a nonunit ideal would need those
++conditions checked.
++
++## Computation
++
++`square_system.sing` constructs the quotient and recursive equations directly
++in Singular over `Q`. `recurrence_control.sing` independently checks the
++square-recursion behavior on an exact monic square and on its `+1` mutation;
++it reports remainders 0 and 1, while an independent gcd check gives degrees
++13 and 0.
++
++The six-variable rational `std(I)` and `slimgb(I)` runs both reached the
++two-minute timeout after constructing 13 equations. No unit-ideal or
++nonunit-ideal result was obtained. These timeouts are not evidence for either
++emptiness or existence. The earlier 22-variable formulation in the bb4 packet
++also did not finish. Each basis choice has a frozen executable:
++
++```sh
++timeout 120 Singular -q research/autonomous-20260923/campaign-r7-e0/square_system_std.sing
++timeout 120 Singular -q research/autonomous-20260923/campaign-r7-e0/square_system.sing
++timeout 20 Singular -q research/autonomous-20260923/campaign-r7-e0/recurrence_control.sing
++```
++
++## Transfer audit against reviewed R7 results
++
++The original-source zero-excess theorem `C_20260922_ZERO_EXCESS_OREVKOV_EXCLUSION`
++excludes an actual Keller source if its Orevkov quotient `O(W)` is abelian.
++Theorem 1' also gives a weighted meridional-rank necessary condition. Neither
++theorem identifies `O(W)` for the (18,27) chain carrier. The closest reflected
++one-component result, Lemma R / Theorem P in
++`research/coord-20260922/bb1-r7-u1star-uniform/proof.md`, closes the `e=1`
++chain and explicitly leaves `e>=3` to an orbit-coordinate argument. Its
++remaining `U1*` complement-group question for the (18,27) profile is still
++open; the exact (6,9) computation cannot be transferred to this degree.
++
++The source-preserving active-core theorem is a valid consumer once a
++source-labelled set of local branch factors generates transitively in one
++common tube frame. The chain supplies 13 nodal points in its reflected
++component, so reviewed Orevkov branch separation applies locally. It does not
++supply ordinary generation by those local factors. The reviewed hostile
++control `C_20260923_R7_FIXED_CORE_SETWISE_LOCAL_CONTROL` shows that coherent
++local tubes, disjoint branch factors, and the saturated Euler ledger alone
++need not preserve their common fixed-sheet core under an unacquired
++cross-branch longitude. `C_20260923_R7_TUBE_LONGITUDE_CONTROL` further requires
++acquisition of the full local groups at every puncture encircled by a
++connector. This is the first unsupported bridge for a retained-sheet
++exclusion of this chain.
++
++The reviewed retained-fibre exclusions have a different exact support:
++the nodal cubic `y^2=x(x+1)^2`, the cusp cubic
++`(y-1)^2=(x+2/3)^3`, and specified active vertical lines. Their marked
++presentations and branch corridors do not apply to a single reflected
++(18,27) component with 13 self-nodes. No presentation or source-labelled
++peripheral comparison for the latter is supplied by those results.
++
++The reviewed R5 whole-boundary Stein argument requires an irreducible,
++non-special, coprime `T(r,s)` marked end and specified singular missing-prime
++quotient caps. The R6 prime-companion bridge requires the literal
++`(4,2s)`, intrinsic `I=1` end. The (18,27) chain has neither admitted marked
++end, and its proposed R7 support is reducible; importing a cap, framing, or
++Stein trace from either contract would create data absent from this source.
++The C3 smooth-normalizer control also supplies no plane-source boundary or
++marked cap.
++
++Accordingly, the reviewed principles do not exclude the actual reducible R7
++`(3,9,3)` cell on their current hypotheses. A theorem-sized next step would
++need one of: (i) a characteristic-zero certificate for the 13-equation
++necessary ideal, (ii) a source-specific proof that the common-tube factors
++generate and hence activate the fixed-sheet consumer, or (iii) a literal
++original-source cap/Stein construction whose marked clauses are derived for
++this non-coprime reducible support. The task-relevant proof dependency remains
++OPEN.
++
++## Freeze
++
++Initial source-read commit: `074c19167d450cd768108b2b6c9b96eec5ab729c`.
++Freeze base: `d23f3842787691667a51614eedc15eee6fb96887`. The checkout and
++`origin/main` advanced after that source cutoff; the 21 tracked proof inputs in
++`freeze.json` are byte-identical at the freeze base, observed checkout, and
++observed `origin/main`. This packet owns only this directory; no authority
++document, index, plan, graph, or ledger was changed by this packet.
+diff --git a/research/autonomous-20260923/campaign-r7-sa9/proof.md b/research/autonomous-20260923/campaign-r7-sa9/proof.md
+new file mode 100644
+index 00000000..faf45d11
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-r7-sa9/proof.md
+@@ -0,0 +1,136 @@
++# Uniform 6a link homology in the sole-active r=3, mu=9 cell
++
++Status: AUTHOR-PROOF for the local link theorem below; the actual-source
++application is conditional only on the reviewed SA8 entrance and LAT. This
++packet does not exclude the coprime mu=9 profiles or close SA9.
++
++Author checkpoint when first derived: `7a64bc9b6f2e787069f13407053c52b011b05fa5`.
++Review base: `e47afe2a43f687b0220102fce94c47f7a5d4cc12`; the frozen SA7,
++SA8, PIN, all-n A6 and LAT inputs below are unchanged between these commits.
++The independent integer-chain oracle is `oracle.sage.py`; the finite local
++pair and symbolic block-chain replay is `check.py`. No review has been
++requested by the author.
++
++## Theorem
++
++Let `n=6q+3`, `q>=0`. Take a transitive six-sheeted representation of the
++torus-knot group `T(2,n)` in the reviewed 6a meridian profile: both meridians
++are 4-cycles, their supports have union six, and their image is the degree-six
++S4 action. The first homology of the associated branched cover of `S^3` is
++
++    H_1 = Z/(2q+1) = Z/(n/3).
++
++The order-one case `n=3` means the zero group.
++
++## Local representation and marking
++
++The reviewed SA8 census identifies the 6a profile by `ord(ab)=3`,
++`n=3 mod 6`, and image S4. Fixing one meridian to
++
++    a = (0 1 2 3)
++
++on sheets `0,...,5`, the exact S6 enumeration in `check.py` finds four second
++meridians `b` satisfying the 6a relation, support, and image-order conditions.
++They form one orbit under the centralizer of `a`. Thus every ordered local
++pair is simultaneously conjugate to
++
++    b = (1 4 3 5).
++
++Here words act on the right and are read from left to right. The product `ab`
++is `(0 4 3)(1 2 5)`, so `(ab)^3=(ba)^3=1`. This finite classification is only
++used to identify the local branched cover; it does not replace the uniform
++homology calculation.
++
++## Covering chains and branched filling
++
++Use the meridional presentation
++
++    <a,b | (ab)^k a = (ba)^k b>,     k=(n-1)/2=3q+1.
++
++The connected presentation cover has vertices `v_0,...,v_5` and oriented
++edges `a_i:i->a(i)` and `b_i:i->b(i)`. Branched filling kills one lifted
++meridian cycle for each cycle of each meridian permutation. In edge notation,
++the six filling cycles are
++
++    a_0+a_1+a_2+a_3, a_4, a_5,
++    b_1+b_4+b_3+b_5, b_0, b_2.
++
++The generators `a,b` are two based Wirtinger meridians of the same knot
++peripheral class. The standard branched-fill construction kills the lifted
++meridian powers on every peripheral orbit; recording the cycles for both
++based generators is the same normal meridian filling used in the reviewed
++A6 covering-chain proof, and adds no extra filling relation.
++
++Consequently the filled `C_1` quotient is free with basis
++
++    A=a_1, B=a_2, C=a_3, D=b_3, E=b_4, F=b_5,
++
++where `a_0=-A-B-C`, `a_4=a_5=0`, `b_1=-D-E-F`, and `b_0=b_2=0`.
++The boundary matrix, with rows `v_0,...,v_5` and columns `A,...,F`, is
++
++    [ 0  0  1  0  0  0 ]
++    [-1  0  0  0  0  1 ]
++    [ 1 -1  0  0  0  0 ]
++    [ 0  1 -1 -1  1  0 ]
++    [ 0  0  0  0 -1  0 ]
++    [ 0  0  0  1  0 -1 ] .
++
++Solving these six integer equations gives the primitive kernel generator
++
++    c = A+B+D+F,     ker(d_1)=Z c.
++
++Write `W_i` for the chain of the lifted path `aba` minus the lifted path
++`bab`, both starting at sheet `i`; write `V_i` for the lifted chain
++`(ab)^3-(ba)^3` from `i`. Reducing the six lifted paths in the filled edge
++basis gives
++
++| starting sheet `i` | 0 | 1 | 2 | 3 | 4 | 5 |
++|---|---:|---:|---:|---:|---:|---:|
++| `W_i` | 0 | `c` | 0 | `-c` | 0 | 0 |
++| `V_i` | 0 | `2c` | 0 | `-2c` | 0 | 0 |
++
++Since `(ab)^3` and `(ba)^3` return every sheet to itself, each inserted
++three-block contributes the same lifted cycle at the same starting sheet.
++For arbitrary `q`, the six lifted relator chains are therefore exactly
++`q V_i + W_i`; their image in `ker(d_1)` is `(2q+1)Zc`. Hence
++
++    H_1 = ker(d_1) / im(d_2) = Zc/(2q+1)Zc.
++
++The calculation is integral and uniform in `q`; no extrapolation from a
++finite list of knot exponents is used. The link homology depends only on the
++presentation cover and the meridian fillings, so higher cells of a knot
++exterior presentation are immaterial to `H_1`.
++
++## Actual-plane source consequence and boundary
++
++For an actual sole-active `r=3, mu=9` Keller source, reviewed SA8 gives `u=0`
++and the two distinct cusp places have 6a or 6b local orbits. Each nontrivial
++local orbit is a point outside the original plane, so with `u=0` both marked
++singular points lie on the same unique missing curve `Z`. Theorem A gives
++rational-homology-sphere links, and the plumbing identification in reviewed
++LAT identifies their finite link `H_1` with their exceptional discriminant
++groups. Thus two 6a cusps with exponents `n_+,n_-` can pass LAT only if
++
++    gcd(n_+/3, n_-/3)=1.
++
++When this holds, the abstract direct sum is cyclic and can embed in `Q/Z`;
++LAT alone leaves such a marked source profile open. For a 6a/6b pair, the
++reviewed 6b result gives 3-torsion in the finite local link group, so LAT
++excludes the pair when `3 | n_6a/3` (equivalently `9 | n_6a`). The pairs with
++coprime local orders remain open. These are necessary source-lattice filters,
++not constructions of Keller pairs.
++
++The argument is specific to the original plane: LAT uses the unimodular
++intersection lattice of a compactification of `A^2`. A `C x C*` control lacks
++that boundary basis, and the three-dimensional control has no curve-generated
++middle-dimensional lattice. No invertibility conclusion for a control is
++claimed.
++
++## Reproduction
++
++`check.py` enumerates the finite six-sheet 6a pairs and verifies the symbolic
++block-chain table using integer edge vectors. `oracle.sage.py` independently
++uses Sage permutation groups and Sage integer matrices to enumerate the pair
++class, construct lifted edge chains, compute the integral boundary kernel,
++and replay several exponents through exact matrix arithmetic. The uniform
++step itself is the displayed identity `qV_i+W_i`.
+diff --git a/research/autonomous-20260923/campaign-row8c-tail/proof.md b/research/autonomous-20260923/campaign-row8c-tail/proof.md
+new file mode 100644
+index 00000000..bbf7ed13
+--- /dev/null
++++ b/research/autonomous-20260923/campaign-row8c-tail/proof.md
+@@ -0,0 +1,121 @@
++# All-degree polar bound for the GI1–GI7 repaired row-8c tail
++
++**Worker result:** theorem-sized exact packet for one fixed base polynomial; no authority-file update, stage, commit, or push. Frozen source checkout: `4e601b78827b83f23b7fc3112a83a352ccf6854a` (main at packet freeze). Independent review remains outstanding.
++
++## Claim
++
++Let
++
++```text
++B=x^3 y^2,  W=x^2 y,
++S=x(1-B)+W^3(B-1)^2,
++K=29/729,  L=15883/839808,
++M=-69853933/2754990144,
++A=S^2-y + (3/2)x^4 y(B-1)^4
++       + K x^3 y(B-1)^2 - L x(B-1)^2 + M x^5 y^3(B-1).
++```
++
++For every $H\in y^2\mathbb C[y]$, $P_H=A+H(y)$ has an affine critical point. Hence no polynomial $Q$ can satisfy $J(P_H,Q)\in\mathbb C^*$. This covers every degree of the invisible tail while fixing all displayed $k\le -1$ Laurent layers and taking the $k=0$ layer to be zero.
++
++The constants and terms are the corrected $m=2,c=1,\ell=0,r=6$ carrier: $h=-(B+3)/2$, $j=1$, and the triangular GI4–GI7 constants $K,L,M$. The tail $H(y)$ begins at original $t$-order $k\ge6$, so it does not change those layers.
++
++## Component and projective boundary census
++
++Put $C=V(A_x)\subset\mathbb A^2$. Exact absolute factorization in Singular (`absolute-factor.sing`, `absolute-factor.out`) returns one nonconstant absolute factor, with multiplicity one. Thus $C$ has one irreducible component over $\mathbb C$; it is not a vertical-line component.
++
++The degree is 37 and the top homogeneous form is
++
++\[
++(A_x)_{37}=24X^{23}Y^{14}.
++\]
++Therefore the projective closure meets the line at infinity only at ([1:0:0]) and ([0:1:0]), with total intersection multiplicities 14 and 23. The two local Newton–Puiseux charts below account for all 37 normalization branches counted with their ramification indices. The exact substitution checker is `newton_puiseux_oracle.py`; `projective_oracle.sage.py` independently reconstructs $A,A_x,A_y$, resolves both repeated $a=\pm1$ branches and the marked $M$-place in a second chart, and verifies the projective faces and divisor-degree counts in Sage.
++
++At $[1:0:0]$, take $z=1/x$ and
++\[
++F(z,y)=z^{23}A_x(1/z,y),\qquad F(0,y)=24y^{14}.
++\]
++Thus every place there has finite $y$-limit $0$. The first Newton face, with $z=t^2$ and $y=t^3V$, is
++\[
++12V^6(V-1)^3(V+1)^3(2V^2-1)=0.
++\]
++The roots $V=\pm1/\sqrt2$ are simple and conjugate under $t\mapsto-t$, giving one normalized place with ramification index 2 and
++\[
++\operatorname{ord}(A_y)=-9.
++\]
++
++The conjugate repeated roots $V=\pm1$ split into three normalized places total. For $V=1+ct+\cdots$, the next face is $12c(2c-1)(4c-1)$. Its two nonzero simple roots give the following places; the $V=-1$ expansions are their $t\mapsto-t$ conjugates:
++
++| Representative Puiseux expansion | First coefficient of (A_y) | \(\operatorname{ord}(A_y)\) |
++|---|---:|---:|
++| $V=1+\frac12t-\frac{13967}{5832}t^2+\frac{18565530371}{1377495072}t^3+\cdots$ | $-2245/4374$ | $-4$ |
++| $V=1+\frac14t+\frac{2165}{23328}t^2+\cdots$ | $-1/24$ | $-5$ |
++
++The residual root $c=0$ continues at weight 3. Its next face is
++\[
++12c-\frac{69853933}{918330048}=0,
++\qquad c=-M/4\ne0.
++\]
++This is the marked $M$-place. In coordinates $t_0=xy$, $B=x^3y^2$, set $B=1+t_0^2w$. The equation $A_x=0$, after multiplication by $t_0^2$, has local form
++\[
++6w+3Mt_0+O((t_0,w)^2)=0.
++\]
++Since the $w$-derivative is 6, this gives one smooth normalized place $w=-Mt_0/2+\cdots$. Exact substitution into $A_y$ gives
++\[
++A_y=-\frac{M^2}{6t_0}+O(1),
++\]
++so this place also has a pole.
++
++The remaining multiplicity-six root $V=0$ first separates at weight $8/5$: with $z=t^5$, $y=at^8$, its face is $6a(1+2a^5)$. The five nonzero roots $a^5=-1/2$ are one normalized place (ramification 5), and direct substitution gives $A_y=-\frac32t^{-20}+\cdots$. The residual root separates at weight 2: $z=t$, $y=at^2$ gives $2+6a=0$, hence $a=-1/3$, one place of ramification 1, and $A_y=\frac32t^{-4}+\cdots$.
++
++| Newton branch representative | Ramification index | ord(A_y) |
++|---|---:|---:|
++| V=±1/√2 | 2 | -9 |
++| V=±1, c=1/2 | 2 | -4 |
++| V=±1, c=1/4 | 2 | -5 |
++| V=±1, residual c=0, then c3=-M/4 | 2 | -1 |
++| V=0, a^5=-1/2 | 5 | -20 |
++| V=0, residual a=-1/3 | 1 | -4 |
++
++These six normalized places comprise four of index 2, one of index 5 and one of index 1; their indices sum to $8+5+1=14$. Every finite-$y$ boundary place has an $A_y$-pole, with orders
++\[
++9,4,5,1,20,4.
++\]
++
++At $[0:1:0]$, put $z=1/y$ and $G(z,x)=z^{14}A_x(x,1/z)$. Here $G(0,x)=24x^{23}$. Its successive nonzero Newton faces are:
++
++| $(p,q)$ for $x=at^p,z=t^q$ | Face equation for $a\ne0$ | $-\operatorname{ord}(y)=q$ | $\operatorname{ord}(A_y)$ |
++|---|---|---:|---:|
++| $(9,16)$ | $a^{16}=69853933/8264970432$ | 16 | 0 |
++| $(2,3)$ | $a^3=5/8$ | 3 | 0 |
++| $(3,4)$ | $a^4=104208363/698539330$ | 4 | 0 |
++
++Each edge root is simple; the roots on each edge are conjugate into one place because $\gcd(p,q)=1$. The residual multiplicities pass successively from 7 to 4 to 0, so this list exhausts the 23 intersection multiplicity over $[0:1:0]$. These are exactly the $y$-pole places, with pole orders $16,3,4$; $A_y$ is regular and nonzero at all of them.
++
++As a separate divisor check, $A_x(x,0)=2x-15883/839808$, so $y$ has one simple affine zero at $x=15883/1679616$. Its other zeros have order 3 at each of the four index-2 finite-$y$ places, order 8 at the index-5 place, and order 2 at the index-1 place. Total zero order is $1+4\cdot3+8+2=23$, equal to the total pole order $16+3+4=23$. The line-at-infinity intersection check is likewise $14+23=37=\deg A_x$.
++
++## The polar bound and critical point
++
++Write $g=A_y|_{\widetilde C}$ and $y=y|_{\widetilde C}$ on the projective normalization. The complete boundary census shows
++
++\[
++M_0:=\max_{p:\operatorname{ord}_p(y)<0}
++\frac{\max(0,-\operatorname{ord}_p(g))}{-\operatorname{ord}_p(y)}=0,
++\]
++
++because $g=-1+O(t)$ at all three $y$-pole places. Thus every nonconstant $H\in y^2\mathbb C[y]$, for which $\deg H'\ge1>M_0$, makes $g+H'(y)$ have a pole at every $y$-pole place. At every finite-$y$ boundary place $g$ has a pole while $H'(y)$ is regular, so $g+H'(y)$ also has a pole there. If $H=0$, $g$ itself has poles at the six finite-$y$ places and is regular nonzero at the $y$-pole places.
++
++Consequently $g+H'(y)$ is a nonconstant meromorphic function on the complete irreducible curve $\widetilde C$ and has a zero. It has no zero at infinity, since it has a pole at every boundary place. That zero therefore lies on affine $C$, where $A_x=0$ and $A_y+H'(y)=0$. This is an affine critical point of $P_H$.
++
++## Controls and scope
++
++The bn1 multi-root second-layer packet varies general P,Q layers and finds its finite-layer equations underdetermined without a support bound. The independently reviewed three-chart support control likewise shows that fixed local poles and finite jets allow unbounded original degrees. This theorem fixes all layers in one A and varies only the one-variable tail H(y); its exact polar-divisor argument needs no degree scan, but it does not bound the general ansatz or establish row-8c admission.
++
++The c3 admission no-go is the negative control: for P0=S^2-y, P0_x=2SS_x and S=(1-B)(x+x^6y^3(1-B)), so B=1 is a component of P0_x=0. The parametrization x=u^2, y=u^-3 has finite y-limit 0 as u tends to infinity, while P0_y=-1 identically on S=0. Thus the uncorrected c3 carrier has a finite-y boundary place where the polar function is regular, so this criterion does not apply there. The GI2–GI7 corrections change the divisor calculation. No coordinate-admission implication or unrestricted JC2 conclusion is asserted.
++
++## Reproduction
++
++- `timeout 120 python3 research/autonomous-20260923/campaign-row8c-tail/newton_puiseux_oracle.py`
++- `timeout 120 sage -python research/autonomous-20260923/campaign-row8c-tail/projective_oracle.sage.py`
++- `timeout 120 Singular --quiet research/autonomous-20260923/campaign-row8c-tail/absolute-factor.sing`
++
++These exact computations are independent of any degree scan. SymPy checks the repeated-root Newton substitutions and marked-place expansion; Sage independently recomputes both projective charts, resolves the repeated ±1 roots and M-place in different coordinates, and checks the divisor-degree balances; Singular computes the absolute component factorization from the original A. The positive control is the fixed repaired A, the negative control is c3, and the SymPy oracle deliberately changes M to M+1 and verifies that the marked Newton-face residual shifts by exactly 3. All arithmetic is exact over Q, in source variable order x,y; Puiseux roots are taken over the algebraic closure. No saturation is used. The reciprocal projective charts localize at the indicated nonzero leading coordinates; the M-chart uses tau≠0 and B=1+tau²w, which is a unit near the place. The repeated roots ±1 and V=0 are treated separately, and all line-at-infinity points are exhausted by the two top-form coordinate points. Scripts, outputs, and SHA-256 source locks are listed in freeze.json.
+diff --git a/research/autonomous-20260923/big-picture-after-bl2-max/after-root-depth-69-degree11/strategy.md b/research/autonomous-20260923/big-picture-after-bl2-max/after-root-depth-69-degree11/strategy.md
+new file mode 100644
+index 00000000..9609cc85
+--- /dev/null
++++ b/research/autonomous-20260923/big-picture-after-bl2-max/after-root-depth-69-degree11/strategy.md
+@@ -0,0 +1,123 @@
++# Strategy after root depth, (6,9), and degree-eleven trigonal results
++
++23 September 2026. Astra Max strategy, not a proof or independent review.
++Read-only source base: `4da77022870789282966614411f775bd970e53a6`.
++Exact input bytes and their base blobs are in `source-pins.json`. The Delta
++candidate and Q54 placement diagnosis are explicitly unreviewed inputs.
++No authority, index, commit, push, or protected host is touched.
++
++**Covering remains the lead route.** Its recent successes use additional
++information belonging to the same original source: both fibre orders in
++one torus lattice, or full complement relations with their actual branch
++markings. FF is a productive part of that route; universal FF is still an
++open topological inequality. The new root theorem connects original
++polynomial geometry to covering more tightly, but supplies neither general
++row8c admission nor a universal index bound. Keep one sustained full-J
++admission attack and the R4 source attack; neither currently has a shorter
++established path to the four inverse identities. A1 and the F construction
++hedge have no new entrance theorem from this batch.
++
++The best immediate *bounded* test is the complete marked R6 `(j,e)=(2,3)`
++assembly. The best extension of the new R7 mechanism is a marked smoothing
++quotient at a cusp meeting an extra smooth branch. Neither should become
++another unbounded catalogue of conditional exclusions.
++
++## What the new evidence actually changes
++
++* **Root extraction, IPWS, `2d3aa235`.** On the same original polynomial
++  source, at `t=xy=0, B=x^(m+1)y^m=d!=0`, put `a=v(t)`, `b=v(B-d)` and let
++  `L` be the minimum extraction length. An actual missing prime satisfies
++  `e>=a+b` and `L<=e-1`. Index two forces the first exceptional and
++  `ord_d(a_k),ord_d(b_k)>=max(0,-k)` for every Laurent layer of both outputs.
++  The local rational unit-J control `P=z/t^n, Q=t^(n+1)/(n+1)` has
++  `(a,b,L,e)=(1,n,n,n+1)`. Thus local volume and a base point do **not**
++  force index two or bound extraction length. Original polynomiality
++  remains available as extra information. [Proof/review](../../row8c-fullj-admission-low/review-astra/review.md).
++* **R6 (6,9), I=1, IPWS, `af5689d9`.** The actual-source infinity bound is
++  `e<=20-j`. With `G=gcd(e,14-j)`, `N=e/G`, the same edge gives
++  `N|L_i` and `q_i|Nj`; these exclude `G=1` and all `j=1,7,13,17`.
++  Other levels survive. At `j=2,e=3` both degree-three trefoil companions
++  really exist with lattice `<2m_0,ell_0>` and `(q,r,n)=(2,1,1)`.
++  Their joint distinguished cable/cap/S3 assembly has not been produced.
++  This control retires companion-only exclusion of that cell, not its
++  complete source exclusion. [Proof/review](../../r6-69-shared-edge-low/review-astra/review.md).
++* **R7 degree at most eleven, IPWS, `4da77022`.** The literal class has
++  `p=t^3+t^2`, `q'=hp'`, two genuinely unibranch critical image cusps of
++  transverse order at least seven, and birationality. Its four tacnodal
++  parameters are excluded using
++  `G_near=G_special/<<[r,s]>>` in the same full three-generator frame.
++  Actual branch separation makes `r,s` commute. This is an all-index
++  source exclusion, **not** FF for arbitrary tacnode actions. The reviewed
++  nodal shared-meridian ingredient already covers coprime `(3,s)` degrees
++  with two unibranch cusps and otherwise nodes; the new advance is the
++  exceptional-stratum quotient, not an induction in `s`. Higher contacts,
++  endpoint multibranch images, noncoprime infinity and admission of a live
++  permutation profile still need their own bridges. [Proof/review](../../r7-trigonal-degree11-low/review-astra/review.md),
++  [uniform nodal transport](../../../frontier-global-20260920/C/258-complex-two-cusp-trigonal-deformation.md).
++* **Delta remains AUTHOR-PROOF + scoped computation.** The candidate now
++  proposes all three true strata, infinity-preserving simultaneous
++  resolution, exact anchor groups and every exceptional point. Its first
++  review target is the family-to-marked-complement transport and exception
++  coverage. The node-tangency A4 control remains valid; the candidate uses
++  the separate source local-generation consumer there. No Delta closure
++  is counted here. [Candidate](../../campaign-r7-delta/proof.md).
++
++The complete `(4,14), I=1` closure, id7 q1 closure, SA9 closure and admitted
++chart even `d>=26` remain subtracted. The reviewed NQ floor used here is
++`h_N>=80`; no unreviewed stronger composition is promoted. Reviewed GI8–GI10
++repairs now also rule out treating the first failed residue as universal.
++Their finite-polynomial control has an infinite inverse-coordinate Laurent
++tail: original polynomiality does not mean that inverse series terminates.
++No all-order Keller control is claimed.
++
++## One next producer or decisive test for each remaining blocker
++
++All entries are proposals. An abstract realization falsifies only the
++listed intermediate obstruction, not JC2. Existing independent reviews
++remain in force; this strategy assigns no new evidence status.
++
++| Blocker / unchanged original carrier | One next producer or test | Extra source information, control and independent oracle |
++|---|---|---|
++| **R6 (6,9), I=1**, first `j=2,e=3` | Decide existence of the distinguished `C_(3,16)(T(2,3))` cover with `G=3,N=1,A=4,k=1,v=1`, its two specified companion gluings and the actual simultaneous S3 filling. | Both marked trefoil companions already pass. Retain the cap and both boundary maps; independently reconstruct the full peripheral permutation action and filled fundamental group. A compatible full filling would retire this next topological obstruction, not create an algebraic source. |
++| **R7 sole-active / FF**, beyond the closed literal class | Prove or refute a same-frame smoothing quotient at the explicit degree-eleven curve `q=R+57Q` from the new packet, where an extra smooth branch meets a critical cusp. Preserve the cusp branch subgroup and generic meridian. | This removes the endpoint-image-unibranchness hypothesis at one exact first case. Original OB separates the smooth branch support from the cusp branch support. Reconstruct the full F3 relations before and after perturbation, including the third-strand connector. The Artin-four noncommuting action already shows why an unmarked local relation is insufficient. Success motivates a general contact lemma; it does not establish all-degree induction or all R7 admission. |
++| **R7 Delta and other multiple-active supports** | Finish the independent audit of the frozen Delta candidate's simultaneous embedded resolution of the projective pair, followed by its marked exception composition. | Exact anchors alone are insufficient; the A4 point forbids unstratified Z2. A second projection checks anchors, while the finite/infinite contact-tree construction is the transport oracle. If passed, subtract precisely Delta, then choose another actual support; do not duplicate this author work. |
++| **R6(a'), id8, I=2** | Derive the actual-source FC meridian restriction `2^2 1^5` or `3 1^6` for the surviving degree-nine actions. | The ten sampled actions pass FA/FB. Reconstruct the complete two-prime/residue ledger independently of the code filter. Even a proved FC does not supply parameter-stratum constancy. |
++| **Other id7 / R6(a') strata** | At the exact q2 orbit `c^2-6c+24=0`, obtain a marked full-complement cyclic certificate or its precise source-action obstruction. | q1 is closed. Its mixed local germ prevents automatic use of nodes/unibranch FF. Use exact algebraic coefficients, a second projection and a word certificate; family transport remains a separate obligation. |
++| **R6(c), protected-rigid I>=2** | Finish the Q3 full-complement certificate at the exact root in `(6.48,6.49)`, including every meridian and the required finite-image/Galois scope. | The independent sheared projection still has 21 rather than 23 discriminant roots; it does not imply generic constancy. Use the normalization tracker as independent oracle. Q4 and `a=28/3` remain outside that one test. |
++| **R7 E=0 / higher chains** | Decide the already frozen six-variable, thirteen-equation square system for `(k,m,e)=(3,9,3)`, retaining squarefreeness and the nonzero-root conditions. | The fixed cubic-chain source provides the finite bound. An exact unit-ideal certificate is decisive; a solution needs its actual Orevkov/source consumer. Timed-out rational CAS and local-generation controls have no exclusion force. |
++| **R4 mu=11, r=4** | Decide whether the reviewed generic fibre admits its degree-eleven rational mate with three rational poles, two irreducible degree-four omitted points of indices three and two, and the actual cusp-value markings. | The source supplies five horizontal curves, not eleven sections; `n=4+s` permits vertical fibres. The `(5,4,2)` line passport already passes RH/braid constraints. Check a proposed mate by exact differentiation and divisors over `C(u)`. A realization would retire generic-fibre-only obstruction and isolate the original A2 extension problem. Higher r/mu require another entrance. |
++| **Row8c covering / depth at least two**, first literal `(N)/(1,9)` | Produce the actual index **and marked attachment** of one forced root prime in the complete cover, using the original valuation through resolution to the target collar. | This is the active index-placement Max producer, still open. Q54's `o=9` piece allows `e=9,18,36`; its complementary covers are not supplied. Replay the resulting lattice/filling map independently. Neither the new depth bound nor a count of roots assigns that map. |
++| **Arbitrary row8c admission**, first-free nonmonomial carrier | Prove an all-order obstruction to a mate in the **original polynomial ring**, with the full Jacobian and all boundary regularity retained; formulate it as an original-ring support/solvability theorem. | GI tests through ten admit repairs, named local charts have unbounded polynomial support, and a finite original polynomial can have an infinite inverse-Z tail. Any proposed degree bound must survive these controls before an exhaustive search is meaningful. Exact residual calculations are tests of that theorem, not its replacement. |
++| **Admitted chart d>=26** | From the full-J/global G0 certificate, produce an eligible exposed edge after centre removal. | The reviewed non-Keller d42 chain and polynomial face auxiliary defeat the same assertion from chart/arithmetic data alone. Recompute its exact sheared support as the cheapest falsifier of a purportedly weaker premise. Another finite G-table scan does not supply this producer. |
++| **Nodal NQ / proper-sheet admission** | Determine the individual original-source conductor and contact terms at one omitted branch of `H=0`, where `g(F)=fH`. | The reviewed aggregate is exactly the old RH/nodal count; nodal indices cancel. Independently normalize the branch and compute valuations, rather than summing that identity again. The localized curve control prevents inferring properness from the curve alone. |
++| **A1 literal integrality** | Obtain a monic global relation for the same chart coordinate `u` over literal `C[A,B]` from the complete coupled Jacobian. | The reviewed `g=alpha`, `beta_tail e=-1 mod g` dictionary matches the actual missing prime but not the target cap frame. Moments, local norms and finite jets have controls. Check any claimed relation in the original ring and through every finite chart; no localization or substitution of the source intersection ring is allowed. |
++| **F counterexample hedge** | Produce one regular submersion on the exact retained-pole surface with both retained-line degrees at least two, outside the already excluded output classes. | A critical point excludes every mate degree. Use the saturated critical ideal on all charts as independent oracle. A submersion alone is still not a bracket-one pair or a plane counterexample. Kaliman genus-drop equivalence is likewise a terminal reformulation until a new strict source estimate appears. |
++
++## The cross-lane dividend and allocation
++
++The root budget is currently sharper on **R4** than on unrestricted row8c:
++R4 has only the two actual primes of indices three and two. Consequently,
++combining the reviewed scopes gives the conditional test `L<=2` and
++`a+b<=3` for every produced root prime. A root requiring `L>=3` or
++`a+b>=4`, or three distinct `(m,d)` in one fixed original coordinate system,
++would contradict that carrier. No such root is produced. In particular,
++three generic-fibre poles do not supply three toric roots. For row8c there
++is no reviewed uniform prime-index menu, and `L<=e-1` supplies no uniform
++bound. This explains why the new theorem helps placement research without
++making admission immediate.
++
++Prioritize complete marked source assembly and source-compatible smoothing;
++preserve the original-plane full-J and R4 attacks as distinct routes to new
++information. Exact CAS is useful at the source-bounded R6 cell and fixed
++polynomial/group systems. Numerics can suggest a stratum or connector, but
++must be replayed exactly. Literature helps only if it supplies the missing
++global source, marking, deformation or support theorem. No present method
++turns arbitrary row8c admission into a justified finite search. It remains
++worth sustained work, but the evidence does not make it the nearer route.
++
++The dimension-two inputs are the original filled boundary S3, full marked
++plane-curve complement and saturated source Euler/branch interface, or
++surface extraction with the unit two-form. The finite support inequality
++alone is dimension-free. None of these source adapters is furnished by the
++three-dimensional normalization control. No unrestricted inverse identity
++assembly has been completed.

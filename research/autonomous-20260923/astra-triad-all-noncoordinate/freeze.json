@@ -1,0 +1,20 @@
+{
+  "base": "a0d4b370926efe5e652fc66da93cada64ff6cd0f",
+  "patch_sha256": "20f35087011eee152b5a36e9b41286caa6c60218a389b8170f2a0235f275196d",
+  "files": {
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/proof.md": "298627060907170c192f4c812300028b199b602a705fbe875de31a176967865b",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/check.py": "af1e97fd34047aae61491e6796efdf490cabbbaac4b6fc82c130e9d69351cfbf",
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/check.log": "826a2e082454f081807bc75c2e2f13551f6e77bc8b3a6fd038921a60dacd3b47"
+  },
+  "dependencies": {
+    "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+    "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07",
+    "research/autonomous-20260922/darboux-triad/contraction-countercontrol-max.md": "5eded084e5c5d53d658d935ac17d8927eff06f43499d6577afe41cf7f9da5dfe",
+    "research/autonomous-20260922/darboux-triad/review-contraction-astra/review.md": "876fc7f5124dc75b4c5972e987d4fe33712097691fd0630849536939d486bc19",
+    "research/autonomous-20260922/three-contracted-fibres/max-proof.md": "9f949cfe3428345144fe932e3c027c9767d559f116747542e916c861233da150",
+    "research/autonomous-20260922/three-contracted-fibres/review-astra/review.md": "e040498df367404645ba37d1e2c8a2131af830dca290f0a29866534a2d6df440"
+  },
+  "command": "timeout 120 python3 research/autonomous-20260923/astra-triad-all-noncoordinate/check.py",
+  "exit_code": 0,
+  "status": "AUTHOR-PROOF; independent review required"
+}

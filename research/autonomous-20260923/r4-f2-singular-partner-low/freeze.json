@@ -1,0 +1,10 @@
+{
+  "base": "808de983330604939de64f046a728bc165ff8099",
+  "inputs": {
+    "research/coord-20260922/bl1-review-bb6-r4f2-r1r2/review.md": "8cd406d72830cd893e27e39a15a1831d2b84145135a01bc971c596a1e430d6bf",
+    "docs/zero-correction-cyclic-germs.md": "3b8452189a68878f8ea5bc0593e8bac913e15ba31bd7800ec7da5a20345ab8da",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+  },
+  "result_sha256": "9bb59f306e34e66d4d0350c918ea833207b4c3c452406157b270f0542abe94e6",
+  "patch_sha256": "b57bd4d865752fa3fa97ccba8c2cd392b3eda8d4f1a86aeaaba7302f6e802990"
+}

@@ -1,0 +1,11 @@
+{
+  "base": "c7307765403ec04acf50539f8a392af6524b4509",
+  "patch_sha256": "f75414cc5787286502bd4bcfc5385e5c31ef914e17dcdae8c0b66ac13834bbaa",
+  "files": {
+    "research/autonomous-20260922/secant-residue-defect-low/checkpoint.md": "9718bbeb6271636b9f72b384dcc6393ec0d3bbf0e1aa4b25e9c8cfbb8db8c7ee",
+    "research/autonomous-20260922/secant-residue-defect-low/weighted_check.py": "225a3f63afefec2d6a0e089eeb9d741be6010c88068ecb80b9cbf85f7cf2b6af",
+    "research/autonomous-20260922/secant-residue-defect-low/weighted-results.log": "c219f6532ab9df7690914cbebbacca86231d13a4b63ee1ca3f3af3b65d96d72d",
+    "research/autonomous-20260922/sheared-coboundary-secants/proof.md": "5c503379b1a80583a345f7bcd145a4b7ade7c639baa780392b04bf2a684dbcfd",
+    "research/autonomous-20260922/sheared-coboundary-secants/review-astra/review.md": "536a5d8ae1c7ab8c32e174647c5edc113299751c90594a241c8d536fbf974bc3"
+  }
+}
