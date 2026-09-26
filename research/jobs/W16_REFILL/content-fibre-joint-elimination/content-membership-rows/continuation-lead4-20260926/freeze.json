@@ -1,0 +1,9 @@
+{
+  "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+  "patch_sha256": "5d178939d0007026d99b8191b5e9fea0a58902d0d1faf25ca82778d5febb905d",
+  "files": {
+    "result.md": "f3859f6e3c689c73e76d5ace467e1b2e6aa67d4e9323a59912318076167e3769",
+    "check_prefix.py": "dd39cddb48aa2ad930994118aa22c48a606b6c635594399a3572cb891920b332"
+  },
+  "oracle": "python3 check_prefix.py; independent direct c=0 source substitution"
+}

@@ -1,0 +1,13 @@
+{
+  "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+  "worktree_patch_sha256": "cccdeb60a20eab731fb22047f7a90dcd8f0c4bd4b2627a78ca06c7b197626cb3",
+  "files": {
+    "result.md": "daf4353c1d00a9fbaeb95d8d8014d77529fd413d308ef0c7505e4857d9cb1c42",
+    "verify_r2_prefix.py": "353fab9112437ec253ea72d379de2abf825e4bdbbf6c4d3349062d11f9d9e316"
+  },
+  "oracle": {
+    "command": "python3 research/jobs/W16_REFILL/content-fibre-joint-elimination/content-boundary-control/continuation-lead4-20260926/verify_r2_prefix.py",
+    "outcome": "R2-P0-prefix: exact R2 identity and endpoint zero checks PASS"
+  },
+  "status": "uncommitted; no push or promotion"
+}

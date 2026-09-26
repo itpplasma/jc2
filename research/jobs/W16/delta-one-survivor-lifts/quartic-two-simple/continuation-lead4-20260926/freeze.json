@@ -1,0 +1,10 @@
+{
+  "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+  "worktree_patch_sha256": "36e0b22a8c6344fd4cfa1c740b9fa43f7565f0cc20205e2d3ec29be81ea71405",
+  "patch_scope": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-lead4-20260926",
+  "files": {
+    "result.md": "997b20ff6e938905eae264e0cebceed8efc748dba49957ac8b87e640ab727737"
+  },
+  "review_status": "author synthesis; no independent review performed",
+  "status": "uncommitted; no promotion"
+}

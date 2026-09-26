@@ -1,0 +1,9 @@
+{
+  "packet": "W16_REFILL/c2-tail-intersection/marked-two-root-saturation/continuation-lead4-20260926",
+  "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+  "worktree": "/private/tmp/jc2-marked-two-root-saturation-20260926",
+  "result_file_sha256": "8ef302e958b5595edcb1a9e61b8c9ab994cd318f42bdf0bd38891fa5b20a4dee",
+  "result_patch_sha256": "40d76d7ab1583e2f43568d574e980e6fc0205b63ee3d283ca966cbb2aa978eaf",
+  "patch_digest_scope": "git diff --no-index --binary /dev/null research/jobs/W16_REFILL/c2-tail-intersection/marked-two-root-saturation/continuation-lead4-20260926/result.md",
+  "tests": "none; no independent behavioral oracle applies"
+}

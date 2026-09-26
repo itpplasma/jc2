@@ -1,0 +1,10 @@
+{
+  "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+  "worktree_patch_sha256": "71672009068648378bf03dc45e54b80f88a05654f0597735a5bce0aedd59c6dd",
+  "patch_scope": "research/jobs/W16_REFILL/c2-tail-intersection/uniform-tail-descent-test/continuation-lead4-20260926",
+  "files": {
+    "result.md": "48ae87112e5293e1259432fc8c92651f4c21ca8fac6da3ede2bff7656f2b4ee2"
+  },
+  "review_status": "author synthesis; no independent review performed",
+  "status": "uncommitted; no promotion"
+}

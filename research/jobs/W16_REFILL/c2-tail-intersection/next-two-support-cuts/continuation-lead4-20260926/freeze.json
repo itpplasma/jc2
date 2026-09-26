@@ -1,0 +1,19 @@
+{
+  "task": "W16_REFILL/c2-tail-intersection/next-two-support-cuts continuation",
+  "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+  "worktree": "/private/tmp/jc2-w16-next-cuts-lead4-20260926",
+  "status": "SCOPED_BLOCK_FULL_IDEAL_NOT_ELIMINATED",
+  "scope": "W16_INTEGRALITY only; selected d=4,h=2,k=3 carrier; exact reversed R/J and all literal H rows retained in the stated block.",
+  "candidate": {
+    "result": "result.md",
+    "result_sha256": "d223b05ac1b9706450624223d16c4123ba557a629a89250e5f98c9c8a99b5b96",
+    "patch": "candidate.patch",
+    "patch_sha256": "797467d4c0bf2e7bcdc0a83f63fc6128f363d2f22a84b9527bdedcec62108cbf",
+    "patch_scope": "Continuation result only"
+  },
+  "verification": "No computation performed. The reversed coefficient indices were derived from the exact identities. Proposed future oracle is independent exact ideal elimination with a checked certificate.",
+  "nonclaims": [
+    "No emptiness or nonemptiness result for the full coefficient ideal.",
+    "No new profile exclusion, promotion, W16 result, or JC2 conclusion."
+  ]
+}

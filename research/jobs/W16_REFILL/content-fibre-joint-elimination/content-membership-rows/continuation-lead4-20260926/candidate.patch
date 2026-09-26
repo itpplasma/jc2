@@ -1,0 +1,152 @@
+diff --git a/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-membership-rows/continuation-lead4-20260926/result.md b/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-membership-rows/continuation-lead4-20260926/result.md
+new file mode 100644
+index 00000000..9f3dcc69
+--- /dev/null
++++ b/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-membership-rows/continuation-lead4-20260926/result.md
+@@ -0,0 +1,83 @@
++# Two-endpoint R2 lift: exceptional H0 rejects one fixed slice
++
++## Disposition and scope
++
++**Scoped no-go for one fixed first-layer/R2 lift.** In the selected strict
++`q_chart=1,n=3,beta_chart=s` carrier, take `d=2`, `(h,k)=(2,3)`,
++`r=s^3(s-1)`, and the two endpoint assignment
++`V_P={0}`, `V_Q={1}`. The following same coefficient slice satisfies the
++leading terms, the first common-power row, the `R_2` row, the joint content
++divisibilities for rows `m>=2`, and both exact endpoint fibre identities.
++It fails the exceptional `H_0` membership row at both endpoints. This rejects
++that slice, not the endpoint assignment or every R2 lift.
++
++Set `lambda=1`, `kappa != 0`, and write the ordinary source coefficients as
++`P=sum P_m t^m`, `Q=sum Q_m t^m`. The fixed slice is
++
++```text
++P_0=kappa*s, P_1=s^2, P_2=0,
++P_3=s^2*(s-1)^2, P_4=r^2;
++Q_0=-kappa*(s-1), Q_1=(s-1)^2, Q_2=Q_3=0,
++Q_4=3/8*s*(s-1)^3, Q_5=3/2*s^5*(s-1)^2, Q_6=r^3.
++```
++The `z`-array first layers are `A_1=P_3=s^2(s-1)^2` and
++`B_1=Q_5=3rA_1/2`. With `A_2=P_2=0`, the exact second power row gives
++`B_2=Q_4=3A_1^2/(8r)=3s(s-1)^3/8`. Each `P_m` (`m>=2`) is divisible
++by `U_P=s^2(s-1)` and each `Q_m` (`m>=2`) by `U_Q=s(s-1)^2`.
++
++At `s=0`, the displayed polynomials give `P(0,t)=0`, `Q(0,t)=t+kappa`,
++and `P_s(0,t)=kappa`; at `s=1`, they give `Q(1,t)=0`,
++`P(1,t)=t+kappa`, and `Q_s(1,t)=-kappa`. Thus both endpoint slopes and
++residues have the required values on this same slice. Direct coefficient
++substitution in the power identity gives `R_0=R_1=R_2=0`; the exact
++Jacobian coefficients likewise give `E_0=E_1=E_2=0`. These are finite rows,
++not a completed power or Jacobian system.
++
++## Exceptional membership-row obstruction
++
++The exact `j=0` row is
++
++```text
++H_0^F(u) = sum_m (-1)^m u^(2m) F_m(1/u).
++```
++For the displayed `P`, the coefficient of `u^(-1)` is `kappa`: `P_0` supplies
++it, while no `P_m`, `m>=1`, has an `s^(2m+1)` term. For `Q`, the coefficient
++is `-kappa` for the same reason. The independent direct substitution
++` s=1/u, t=(c-1/u)u^3 ` gives the full `c^0` rows
++
++```text
++H_0^P = kappa/u - u^4 + 2u^3 - 2u,
++H_0^Q = kappa - kappa/u - 3u^7/8 + 9u^6/8 - 21u^5/8
++       + 27u^4/8 - 5u^3/2 + 2u^2 - u.
++```
++Both violate polynomiality for `kappa != 0`. This is a real same-slice
++interaction: endpoint residues fix the nonzero linear coefficients of `P_0`
++and `Q_0`, while this particular tail has no exceptional-row term to cancel
++them. The exact `H_0` calculation is independently reproducible with
++`check_prefix.py`, which compares the row formula with direct substitution.
++
++## Global edge, transfer, and missing implication
++
++The edge advanced is only the rejection of the fixed coefficient slice above
++inside the selected conditional q=1 source carrier. Any actual source pair
++having exactly these coefficients is ruled out by `P,Q in I`; no conclusion
++transfers to another first layer, another R2 lift, a different source frame,
++q>1, or universal source coverage. The result does not imply W16 or literal
++integrality for the original problem.
++
++The first missing implication is a family-wide elimination showing that every
++endpoint-compatible first layer and every polynomial R2 lift forces the same
++uncancellable `H_0` residue (or another full-row contradiction), while
++retaining all power/Jacobian rows. Tails with nonzero coefficients at
++`s^(2m+1)` can cancel the exceptional residues, so the displayed slice does
++not establish that implication.
++
++**Named hostile falsifier:** `TERMINATED_TWO_ENDPOINT_ARRAY_AT_BUDGET` is a
++single unchanged polynomial pair with this `(d,h,k,r,V_P,V_Q)`, both exact
++endpoint fibres, every coefficient of `B^2-A^3=z^D G`, every exact-J row,
++and every literal membership row satisfied. Such a pair would show that the
++content budget is attained and defeat any proposed family-wide exclusion.
++No such array is exhibited here. An independent behavioral oracle for this
++scoped calculation is the direct source-to-cover substitution in
++`check_prefix.py`; it reports the nonzero negative-power coefficients rather
++than checking repository state.
+diff --git a/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-membership-rows/continuation-lead4-20260926/check_prefix.py b/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-membership-rows/continuation-lead4-20260926/check_prefix.py
+new file mode 100644
+index 00000000..862bd7a3
+--- /dev/null
++++ b/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-membership-rows/continuation-lead4-20260926/check_prefix.py
+@@ -0,0 +1,57 @@
++#!/usr/bin/env python3
++"""Direct c=0 source substitution oracle using finite Laurent maps only."""
++from fractions import Fraction
++
++# Each coefficient is a pair (constant, kappa coefficient), in Q[kappa].
++def add_poly(dst, src, scale=1):
++    for degree, (const, kap) in src.items():
++        old = dst.get(degree, (Fraction(0), Fraction(0)))
++        dst[degree] = (old[0] + scale * const, old[1] + scale * kap)
++    return {d: pair for d, pair in dst.items() if pair != (0, 0)}
++
++def direct_h0(source_coefficients):
++    """Set s=1/u, t=(c-1/u)u^3, then take the c^0 coefficient."""
++    out = {}
++    for t_degree, source_poly in source_coefficients.items():
++        for s_degree, coefficient in source_poly.items():
++            # At c=0, t=-u^2, so s^a*t^m maps to (-1)^m*u^(2m-a).
++            exponent = 2*t_degree - s_degree
++            scale = -1 if t_degree % 2 else 1
++            old = out.get(exponent, (Fraction(0), Fraction(0)))
++            out[exponent] = (old[0] + scale*coefficient[0],
++                             old[1] + scale*coefficient[1])
++    return {e: x for e, x in out.items() if x != (0, 0)}
++
++P = {
++    0: {1: (Fraction(0), Fraction(1))},
++    1: {2: (Fraction(1), Fraction(0))},
++    3: {4: (Fraction(1), Fraction(0)), 3: (Fraction(-2), Fraction(0)),
++        2: (Fraction(1), Fraction(0))},
++    4: {8: (Fraction(1), Fraction(0)), 7: (Fraction(-2), Fraction(0)),
++        6: (Fraction(1), Fraction(0))},
++}
++Q = {
++    0: {0: (Fraction(0), Fraction(1)), 1: (Fraction(0), Fraction(-1))},
++    1: {2: (Fraction(1), Fraction(0)), 1: (Fraction(-2), Fraction(0)),
++        0: (Fraction(1), Fraction(0))},
++    4: {4: (Fraction(3, 8), Fraction(0)), 3: (Fraction(-9, 8), Fraction(0)),
++        2: (Fraction(9, 8), Fraction(0)), 1: (Fraction(-3, 8), Fraction(0))},
++    5: {7: (Fraction(3, 2), Fraction(0)), 6: (Fraction(-3), Fraction(0)),
++        5: (Fraction(3, 2), Fraction(0))},
++    6: {12: (Fraction(1), Fraction(0)), 11: (Fraction(-3), Fraction(0)),
++        10: (Fraction(3), Fraction(0)), 9: (Fraction(-1), Fraction(0))},
++}
++
++expected = {
++    "P": {-1: (Fraction(0), Fraction(1)), 4: (Fraction(-1), Fraction(0)),
++          3: (Fraction(2), Fraction(0)), 1: (Fraction(-2), Fraction(0))},
++    "Q": {-1: (Fraction(0), Fraction(-1)), 0: (Fraction(0), Fraction(1)),
++          7: (Fraction(-3, 8), Fraction(0)), 6: (Fraction(9, 8), Fraction(0)),
++          5: (Fraction(-21, 8), Fraction(0)), 4: (Fraction(27, 8), Fraction(0)),
++          3: (Fraction(-5, 2), Fraction(0)), 2: (Fraction(2), Fraction(0)),
++          1: (Fraction(-1), Fraction(0))},
++}
++for name, coeffs in (("P", P), ("Q", Q)):
++    row = direct_h0(coeffs)
++    assert row == expected[name], (name, row, expected[name])
++    print(f"{name}: direct substitution gives {row[-1][1]}*kappa/u plus polynomial terms")

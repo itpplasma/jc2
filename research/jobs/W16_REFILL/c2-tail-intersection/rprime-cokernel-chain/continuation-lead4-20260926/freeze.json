@@ -1,0 +1,10 @@
+{
+  "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+  "worktree_patch_sha256": "679c93304410093d01991c8cf8cc71300b3b6b4c6b757995fdcc771e40ffa280",
+  "patch_scope": "research/jobs/W16_REFILL/c2-tail-intersection/rprime-cokernel-chain/continuation-lead4-20260926",
+  "files": {
+    "result.md": "f28b8d96f1ac545ce9cd036964c33df15c6d98ab519a6c171f70d6280a8a913c"
+  },
+  "review_status": "author synthesis; no independent review performed",
+  "status": "uncommitted; no promotion"
+}
