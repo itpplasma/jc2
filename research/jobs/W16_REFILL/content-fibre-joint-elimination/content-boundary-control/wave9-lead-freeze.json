@@ -1,0 +1,13 @@
+{
+  "task": "W16_REFILL/content-fibre-joint-elimination/content-boundary-control",
+  "base_commit": "0d2b127a937d061703394fc972a0384e0a5c543a",
+  "status": "scoped first-layer endpoint narrowing; no full-array result",
+  "result_sha256": "4b873e83fd83e388a27b519947706a33d5bb62e642876495b0a57aac4507a668",
+  "worktree_patch_sha256": "2049d90d9b893c2bd7764e8366e868f6bfdbdd3bd6248942726964e9982a932f",
+  "baseline_result_sha256": "e8c92b8f59a001531d94ddc0c29e633637d0d404c53d4ccb4b2b40dd47f21098",
+  "worker_provenance": {
+    "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+    "patch_sha256": "2049d90d9b893c2bd7764e8366e868f6bfdbdd3bd6248942726964e9982a932f"
+  },
+  "independent_review": "not run; direct divisibility and endpoint valuation only"
+}

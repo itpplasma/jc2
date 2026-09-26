@@ -1,0 +1,28 @@
+{
+  "task": "W16/global-mechanism-literature/polynomial-eigenfunction-theorems",
+  "base_commit": "0d2b127a937d061703394fc972a0384e0a5c543a",
+  "status": "scoped literature no-go; no W16 promotion",
+  "result_sha256": "bd2d0cb039d08bbcc70b342df684f6856f4b74fa6dcd435fe799d70153b37eec",
+  "worktree_patch_sha256": "1557eca9f3d9840ee882b481501efeea2b87a8381b753d53d33df95190b0d01c",
+  "patch_replay_command": "git diff --no-index --binary -- /dev/null research/jobs/W16/global-mechanism-literature/polynomial-eigenfunction-theorems/result.md",
+  "input_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260926/proof-paths/w16-mechanism.md": "938f99564f5ce9a1a46c5f8d98791a5d15f62e49d287ee52ae2259fd99f708e1"
+  },
+  "primary_source_pdfs_local_sha256": {
+    "research/jobs/W16/global-mechanism-literature/polynomial-eigenfunction-theorems/result.md": "bd2d0cb039d08bbcc70b342df684f6856f4b74fa6dcd435fe799d70153b37eec",
+    "literature/pereira-vector-fields-invariant-varieties-linear-systems-2001-v1.pdf": "5acbc42a2b36a36fa1f04b835b3d45bed9f3b9e049ffa909f58b693f5287f87f",
+    "literature/elkahoui-poincare-problem-2002-v1.pdf": "9026684ce445eab34ea10d191e6af2994cd2e4ef7b002975a58c05028d23fd9c"
+  },
+  "primary_sources": {
+    "Pereira 2001": "https://www.numdam.org/article/AIF_2001__51_5_1385_0.pdf",
+    "El Kahoui 2002": "https://ejde.math.txstate.edu/Volumes/2002/37/elkahoui.pdf"
+  },
+  "literature_read_depth": {
+    "Pereira": "Theorem 2 and proof, printed pp. 1390-1391",
+    "El Kahoui": "\u00a71 pp. 1-2; Theorems 4.2, 4.3, 4.5 and proofs pp. 18-20"
+  },
+  "actual_source_adapter": "Same actual polynomial pair P,Q with V(P)=hP, V(Q)=kQ, exact J=kappa!=0; simultaneous membership in the selected I=C[s,t] intersect C[u,c]. Reviewed candidates do not supply an all-degree obstruction or preserve both membership tests.",
+  "verification": "Primary source PDFs were read locally and their stated versions/pages checked. The PDFs remain in the local literature directory; they are not included in this W16-only commit scope."
+}

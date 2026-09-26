@@ -107,3 +107,26 @@ exclusion remains conditional on that representative. For `Pi=1`, the
 content-endpoint requirements are absent; (R2-family) remains a power-row
 condition, not an endpoint obstruction. No finite prefix has been promoted to
 a full source pair.
+
+## Endpoint split from the full first-layer family
+
+The R2-family condition has an equivalent valuation form. For
+`r=s^3(s-1)`, a polynomial first layer `A_1=f` lifts through R2 only if
+`r | f^2`, hence exactly if `s^2(s-1) | f`. Write
+`A_1=s^2(s-1)g(s)`.
+
+At the multiple root `s=0`, both content endpoint types already require only
+`A_1(0)=0`, and a P-content endpoint's stronger
+`A_1'(0)=0`; both hold for every such R2-compatible `A_1`. At the simple root
+`s=1`, P-content requires `A_1(1)=A_1'(1)=0`, so it adds exactly
+`g(1)=0`. Q-content requires `A_1(1)=0`, which R2 already supplies. Thus
+R2 plus the P-content endpoint narrows that stratum to
+`s^2(s-1)^2 | A_1`; R2 plus either Q-content endpoint, and R2 plus P-content
+at zero, yield no further first-layer narrowing. This does not test E2 or later
+rows, so none of these strata is excluded. For `Pi=1`, there is no endpoint
+condition, while the R2 divisibility still applies.
+
+**Status:** scoped narrowing only. The next falsifier remains an extension (or
+incompatibility proof) for these endpoint-compatible first-layer families under
+E2, all later R/J rows, both endpoint specializations, and every membership
+row on the same polynomial pair. No full extension is claimed.

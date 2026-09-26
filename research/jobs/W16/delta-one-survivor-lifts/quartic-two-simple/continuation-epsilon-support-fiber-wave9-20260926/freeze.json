@@ -1,0 +1,19 @@
+{
+  "task": "W16/delta-one-survivor-lifts/quartic-two-simple",
+  "base_commit": "0d2b127a937d061703394fc972a0384e0a5c543a",
+  "status": "exact fixed-fiber Groebner attempt timed out; no exclusion",
+  "patch_digest_scheme": "SHA256 over ordered relative path, NUL, file bytes, NUL",
+  "patch_digest": "7092dc51d05bc0ac805cffe120f1e9e5fda388267c622bd07ba523f87d6cebb4",
+  "files": {
+    "verify_power_support_fiber.py": "d1e24bfd49ed2069f81e759fa9c6d7e6416227062f99ba5f2215ce0dcc8c8c0c",
+    "result.md": "b831a597487ee31189d251d7df5081eb04b951facb9da253b21f119749688ab5"
+  },
+  "input_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/result.md": "07d57d783b960d55c752ad09751c055a94e022e1ad5c8c638b2e749d90464448",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/verify_sample.py": "5f9a28b0299b79c600cc4d8b77b2f3fed4056a468d82b55017c8bb400ecdb61d",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/freeze.json": "9656ddd8cccd6fc0b05296d7f5ca683ab1fbdb90fbe7532df6878efe02c99f7e",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-r2-j2-20260926/result.md": "de8bbc02a526e9038cd281f5470d44b4c570f59db37952f6a164af28374d5caa",
+    "research/jobs/W16/equality-strictness/vertical-content/result.md": "afd74091d5b250016ed4de679caaa28063487585379e62751fa550d2f1914e47"
+  },
+  "verification": "R21-R27 exact rational fiber ideal; Singular Groebner basis exceeded 115 s. R28/J2/H and global coefficient endpoints not imposed."
+}

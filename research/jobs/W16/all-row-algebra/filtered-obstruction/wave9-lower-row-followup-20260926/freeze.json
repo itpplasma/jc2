@@ -1,0 +1,15 @@
+{
+  "task": "W16/all-row-algebra/filtered-obstruction",
+  "base_commit": "0d2b127a937d061703394fc972a0384e0a5c543a",
+  "status": "precise mechanism block; no new all-row criterion to falsify",
+  "patch_digest_scheme": "SHA256 over ordered relative path, NUL, file bytes, NUL",
+  "patch_digest": "c589b18450eae4ed3eb9771f426a912e1fc340b4ddccc7636141313fd4b7c1dc",
+  "files": {
+    "result.md": "49bca69bca4942d34db907ee6a2c2c5e235a095fa2385ae079f34a5872cec1f1"
+  },
+  "input_sha256": {
+    "research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/result.md": "49620ba25973fc70445c1942053c678e69785a1b7f453bc91c4bbd23b770dc58",
+    "research/jobs/W16/all-row-algebra/filtered-obstruction-20260925/review-independent-audit-20260925/review.md": "79f5b73287bda08e5ee5a70c0ba71c650e21c38b7745f630a1e0b0f73e303783"
+  },
+  "verification": "Inspected frozen narrowed packet and independent review; no prefix rerun."
+}
