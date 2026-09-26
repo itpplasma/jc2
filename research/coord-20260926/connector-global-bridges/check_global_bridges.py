@@ -44,7 +44,7 @@ for a,b in [(2,3),(2,4),(3,3),(2,5),(3,4),(4,6),(5,7)]:
     Du=c*t**e*a*v**(a-1)
     Dv=c*t**e*b*u**(b-1)
     Dhat=lambda f:s.diff(f,u)*Du+s.diff(f,v)*Dv+s.diff(f,t)*Dt
-    zero(Dhat(u*t**a)-Dx.subs({x:u*t**a,y:y if False else v*t**b}))
+    zero(Dhat(u*t**a)-Dx.subs({x:u*t**a,y:v*t**b}))
     zero(Dhat(v*t**b)-Dy.subs({x:u*t**a,y:v*t**b}))
     zero(Dhat(v**a-u**b))
     z=c*t**e/(lam*e)

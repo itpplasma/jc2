@@ -30,6 +30,22 @@ Optimize for uniform mechanisms, not deeper finite prefixes. These hints guide
 work inside the dispatched capsule and consumer; they do not override dispatch,
 change priors, or authorize duplicate workers. Use current graph/evidence scopes.
 
+Current W16 handoff: `research/coord-20260926/connector-global-bridges/`.
+Before extending [3,1], [4,1,1], or cubic-root prefixes, read the exact
+pending-review adapters and cubic proof in `delta-one-and-chart-adapters.md`.
+The `W16_BRIDGES` capsules own these new reviews/transfers, not duplicate
+full-family solvers; existing owners retain synthesis. A queue DONE task is
+not a universal theorem: the inspected two-cubic review covers (h,k)=(2,5).
+Use `two-cubic-weight-system.md` for the explicit remaining weight test.
+
+For global field transfers, `proofs.md` supplies a pending-review rational-slice
+criterion and an unbounded Hamiltonian family. Prove the actual source-field
+adapter before applying it. The existing covering `disjoint-defect-countercontrol`
+owner should review its section 4 exact nodal countercontrol instead of launching
+another blind search: it defeats disjointness alone, not the stronger plane or
+smooth-A1-boundary hypotheses. Retire only the reviewed defeated scope. Preserve
+running frozen packets and do not promote these author results without fresh review.
+
 - **Compress the equations.** When several R/J/H rows survive, seek a recurrence,
   generating-function or differential identity, valuation/module obstruction,
   determinant, or endpoint argument controlling the whole finite array. Extend

@@ -1,0 +1,122 @@
+id: W16_BRIDGES
+state: available
+goal: INVERSE_THEOREM
+parents: [W16_INTEGRALITY, W16_SCOPE_ASSEMBLY]
+scope: Review and apply the exact newly supplied W16 source adapters; this namespace is not a new proof route.
+baseline: '90829f50a045f74941b0a9865c28f3cfca6ad3b5; author proofs only; no new accepted graph node.'
+boundary: >-
+  Keep one unchanged polynomial Keller pair, complete arrays and actual source fields. A pending review is not
+  a theorem. Conditional work may inspect an adapter before another review finishes, but controller promotion
+  requires every input. Existing profile owners retain full-family synthesis; do not launch duplicate row solvers.
+packages:
+- id: delta-one-closure-bridges
+  consumer: W16_INTEGRALITY
+  proof_path: research/coord-20260926/proof-paths/w16-mechanism.md
+  strategy: research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
+  inputs: [W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_ODE_SHAPES]
+  target: Independently validate the simple-root cross-profile corollary and full cubic exclusion, then expose the actual remaining weight scopes.
+  falsifier: A local unit changes an exponent or power constant, an equilibrium stratum is omitted, or a fixed-weight review is silently universalized.
+  jobs:
+    local-unit-transfer-review:
+      state: narrowed
+      candidate: research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
+      review_policy: Fresh independent reconstruction; do not equate the author's exact checks with review.
+      task: >-
+        Review section 1 against the frozen stronger simple-root theorem and its independent audit. Verify all
+        local orders, lambda cancellation and complete R/E identities for [3,1] at its SIMPLE root, [4,1,1]
+        at either simple root and [5,1]. Preserve arbitrary local units and all source endpoints. Return a
+        scoped exclusion or the first precise missing hypothesis, not another finite coefficient prefix.
+      next_test: On a pass, hand the exact corollary to strict-membership and quartic-two-simple owners; do not change their states yourself.
+    cubic-source-compression-review:
+      state: narrowed
+      candidate: research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
+      review_policy: Review the unchanged-source derivation independently, including marked root position a.
+      task: >-
+        Reconstruct sections 2.1-2.2: full power identity implies affine-in-t Euler coefficient with slope
+        proportional to S; actual chart membership forces deg b<=3, constant c and c=-B3 for the cubic
+        root. Verify division is exact, slope is nonzero and no unproved source coordinate change is used.
+      next_test: Return exactly the admitted cubic polynomial-field family, not a claim about every q=1 chart.
+    cubic-equilibria-termination-review:
+      state: narrowed
+      candidate: research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
+      review_policy: Independently reconstruct all strata and the infinite coefficient-chain proof; keep the source adapter explicit.
+      task: >-
+        Audit sections 2.3-2.4 for arbitrary coprime positive h,k>=2. Include B0 nonzero, B0 zero,
+        the absent-equilibrium fibre, constant F, and every justified division. Check the recurrence
+        n*(2beta+gamma)*c_n+alpha1*(n+1)*c_(n-1)/2=0 and the Jacobian-forced nonzero initial coefficient.
+        No fixed G2=G3=0 assumption or polynomial-degree census is allowed.
+      next_test: A pass removes the full selected cubic profile only after its source-compression review passes.
+    two-cubic-all-weights:
+      state: narrowed
+      candidate: research/coord-20260926/connector-global-bridges/two-cubic-weight-system.md
+      task: >-
+        Check the complete all-weight necessary field system and invariant-line endpoint argument in the
+        candidate. Then solve or sharpen its constant, linear, quadratic and cubic F strata with
+        tau=h+k, sigma=hk, alpha!=0 and b(1)b(-1)!=0. Produce a uniform exclusion, an exact exceptional
+        weight locus with a new constant-field test, or the first missing equation. The existing (2,5)
+        certificate is a calibration, not coverage of other h,k. Keep original chart endpoints in every transfer.
+      next_test: Use exact symbolic parameters or certificates over their parameter ring; numerical roots and one generic pivot do not cover exceptional strata.
+    selected-profile-exhaustion:
+      state: open
+      after:
+      - W16_BRIDGES/delta-one-closure-bridges/local-unit-transfer-review
+      - W16_BRIDGES/delta-one-closure-bridges/cubic-source-compression-review
+      - W16_BRIDGES/delta-one-closure-bridges/cubic-equilibria-termination-review
+      task: >-
+        Match every reviewed ODE shape to an exact same-source exclusion and its h,k,d range. Retain the
+        cubic family, square profiles, parity constraints and two-cubic weights outside (2,5). Identify
+        which old full-array jobs are covered and which remain mathematical gaps. Do not mark the selected
+        delta-one programme complete unless every row of this exhaustive scope table is proved.
+- id: global-constant-field-adapters
+  consumer: W16_SCOPE_ASSEMBLY
+  proof_path: research/coord-20260926/proof-paths/w16-assembly.md
+  strategy: research/coord-20260926/connector-global-bridges/proofs.md
+  inputs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION]
+  target: Turn the new all-degree constant-field theorem into a correctly sourced obstruction beyond the already-completed sextic field.
+  falsifier: The source ratio is lost, the common field is not a finite extension, an infinity place is omitted, or a leading form replaces the full derivation.
+  jobs:
+    rational-slice-family-review:
+      state: narrowed
+      candidate: research/coord-20260926/connector-global-bridges/proofs.md
+      review_policy: Fresh independent mathematical review, including the e=0 and exact-differential countercontrols.
+      task: >-
+        Reconstruct sections 1-3, including K(T) constants iff no rational slice, all gcd(a,b) infinity
+        branches of v^a-u^b=1, order (ab-a-b)/gcd(a,b)-1 of its dual form, the finite energy cover,
+        rational time change and finite-extension constants. Verify all a,b>=2 with ab-a-b>0, without
+        invoking the older strict degree-shift bound. Do not claim a new W16 source adapter from this theorem alone.
+    all-q-euler-adapter-review:
+      state: narrowed
+      candidate: research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
+      review_policy: Audit section 4 independently in the actual source and Kummer fields, not an abstract ring copy.
+      task: >-
+        Verify the all-q polynomial chart derivation Dhat, its exact multiplier Jc=-q*kappa*u^(e-1),
+        both output cofactors, divergence and invariant A^k/B^h. Establish the faithful original-source
+        inclusion. For e>1 explicitly reject transport of constant eigenvalues through the nonconstant
+        multiplier. Return the complete interface needed for a rational-slice obstruction.
+    q2-pure-beta-field-transfer:
+      state: open
+      task: >-
+        On one unchanged actually admitted q=2,e=1,pure-beta chart, derive the FULL Euler field from both
+        source outputs and all membership restrictions. Test an exact finite-field/time-change adapter
+        to the rational-slice or Fermat-Hamiltonian theorem. Distinguish the B2 native ring, source field
+        and Kummer cover. Return an exact adapter with exceptional parameters, or the first unforced
+        coefficient; do not repeat a native-ring identification or the already-excluded sextic calculation.
+      next_test: One concrete failed adapter plus one substantive repair ends that proposed transfer; preserve existing general-q source owners.
+    q3-mixed-beta-field-transfer:
+      state: open
+      task: >-
+        Use the admitted q=3,e=1 finite beta support {2,3,5}, retaining the required lower support and
+        every same-array equation, to derive a complete polynomial chart derivation. Seek a faithful
+        finite-cover reduction to delta+d/dT and compute the ACTUAL dual differential at every place.
+        Test rational exactness, not genus alone. Record an exact field adapter or its first unsupported
+        source hypothesis; no q=1 recurrence or freely chosen cover coefficients may be imported.
+      next_test: Transfer only a proved subset and report every uncovered beta stratum to the existing singleton/general-q owners.
+    all-prime-adapter-coverage:
+      state: open
+      task: >-
+        Express which actual per-prime source records satisfy the new field-adapter hypotheses, including
+        singleton, mixed-q and singular charts. Determine the weakest source-derived assertion ensuring
+        at least one excluded chart for every hypothetical noninverse, or list the exact uncovered
+        records. Reuse universal chart construction and the direct source-ratio contradiction; do not
+        require reciprocal integrality in addition to a complete chart exclusion or assume the selected model occurs.
+      next_test: A coverage predicate is not a proof of its source-wide truth. Keep every absent implication as a new theorem, not completed assembly.

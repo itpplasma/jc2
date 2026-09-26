@@ -1,0 +1,42 @@
+{
+  "author_session": "2026-09-26 connector global bridge pass",
+  "initial_read_base": "90750cb369d9e131233f9229550251d90884e213",
+  "frozen_author_proof_ref": "9f343e9281be34e8aee2907c1169a2518fea655e",
+  "integration_parent": "2b383fc10ada010d338f1387d8aba46c190ba0be",
+  "concurrent_commits_preserved": ["f1b8830bd293d9d81c84a2a036950f5f528d1eb9", "fb645e5182417107d32c708fe8f51741c21a938a", "2b383fc10ada010d338f1387d8aba46c190ba0be"],
+  "proofs": ["proofs.md", "delta-one-and-chart-adapters.md", "two-cubic-weight-system.md"],
+  "review_status": "AUTHOR; fresh independent mathematical review queued",
+  "graph_promotions": [],
+  "checks": [
+    {
+      "command": "python research/coord-20260926/connector-global-bridges/check_global_bridges.py",
+      "exit_code": 0,
+      "sympy_version": "1.14.0",
+      "source_sha256": "279b0897e3e228d469918420cefcecd3f5b7c4bb3bd722e19cd0a05534d0d2d9",
+      "stdout_sha256": "0be646e54405f560aa70d2bf811218ecdbec7b86803ef37d58f4b66b1419f156",
+      "scope": "Exact identities for seven exponent pairs, nodal retention countercontrol, and essential-hypothesis countercontrols; not a universal proof or topological verifier"
+    },
+    {
+      "command": "python research/coord-20260926/connector-global-bridges/check_delta_one_bridges.py",
+      "exit_code": 0,
+      "sympy_version": "1.14.0",
+      "source_sha256": "6aab26ba7a5c778c6d63c6fabadf9f5d94e89ec5029875ba0a91092b1649fc82",
+      "stdout_sha256": "f7b8e14fd643b5532b10ded83a447537854641ee317c7bf1f66250332426183f",
+      "scope": "Exact cubic and two-cubic field identities, symbolic all-q Euler identities, and six simple-root leading-order calibrations; not source-pair realizations"
+    }
+  ],
+  "queue_delta_validation": {
+    "status": "PASS",
+    "file": "docs/queue/w16-bridges.yaml",
+    "sha256": "d6313ceebf1c1c4524782df4c5c78294ebb3ba581e0682a9ab1eb20499e49f32",
+    "unique_jobs": 10,
+    "existing_consumers": ["W16_INTEGRALITY", "W16_SCOPE_ASSEMBLY"],
+    "checks": ["duplicate YAML keys rejected", "unique job IDs", "valid states", "after references resolve within the added package", "task length and required fields", "no additional manual scoring fields"],
+    "scope": "New queue document only; full repository dispatcher and regression suite were not run"
+  },
+  "priority_changes": {"W16_SCOPE_ASSEMBLY": [4,5], "COVERING_R4_RESIDUAL": [4,3]},
+  "priority_unchanged": "W16_INTEGRALITY remains 5; every other consumer prior preserved",
+  "runtime_observed": false,
+  "agents_launched": 0,
+  "preservation": "Existing job IDs, running frozen packets, mathematical graph states and the fixed 7x7 scheduler are unchanged"
+}
