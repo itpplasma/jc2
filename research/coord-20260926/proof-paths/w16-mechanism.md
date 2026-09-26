@@ -23,30 +23,31 @@ carrier, the path is:
    `W16_STRICT_DELTA_ONE_ODE_SHAPES` retain the full common-power,
    every Jacobian, and every membership row of the SAME finite P,Q.
    The ODE classification selects candidate root profiles, not source pairs.
-3. **AUTHOR:** for square resonance, the complete power cancellation gives
-   the source Euler field V(P)=hP,V(Q)=kQ and affine first component
-   `U=A(s)t+b(s)`, with A constant or proportional to `(s−a)^4,(s−a)^6`.
-   The imported constant and nested quartic proofs exclude those two
-   profiles; their fresh review remains separate from the sextic argument.
-4. **AUTHOR:** `euler-jumpstart.md` uses BOTH field membership tests AND
+3. **VERIFIED for the sextic source compression:** the same-source power
+   cancellation gives V(P)=hP,V(Q)=kQ and `U=A(s)t+b(s)`, with the
+   sextic slope `A=α(s−a)^6`; the fresh field review checks its chart rows.
+   The constant and nested quartic exclusions remain separate author results
+   pending their own review.
+4. **VERIFIED:** `euler-jumpstart.md` uses both field membership tests and
    V(z) membership, all five equilibrium strata, and all nonzero conditions
-   to reduce the sextic case to weights {2,3} and one explicit field family.
-   The legal linear normalization keeps a,e in the ORIGINAL chart; it
-   does not identify that chart with a new standard one.
-5. **AUTHOR:** `fisher-eigenfield-audit.md` embeds a stable polynomial
+   to reduce the sextic case to weights {2,3} and one explicit necessary
+   field family. The legal normalization keeps a,e in the original chart.
+   Independent Luna review: `research/jobs/W16/sextic-global-euler/field-classification-review/result.md`.
+5. **VERIFIED:** `fisher-eigenfield-audit.md` embeds a stable polynomial
    subfield K=C(r,q) in L=C(x,t), with [L:K]=2, and writes
    `D=E+δ`, `E=2r∂r+3q∂q`, `δ=q∂r+6r²∂q`.
-   Its uniform kernel/image proof gives K^D=C, hence L^V=C.
-6. **AUTHOR conditional conclusion:** the actual ratio P³/Q² is V-constant
-   and nonconstant when J(P,Q)≠0. This contradicts step 5. Therefore the
-   selected sextic source profile is impossible if steps 3–5 pass review.
-   Together with the separate constant/quartic results this would remove
-   square resonance, not every delta=1 profile or every admitted W16 chart.
+   Its all-degree kernel/image argument gives K^D=C and L^V=C.
+   Independent Luna review: `research/jobs/W16/sextic-global-euler/normalized-polynomial-eigenpair/result.md`.
+6. **VERIFIED conditional conclusion:** for the same actual selected-chart
+   pair, the ratio P³/Q² is V-constant, contradicting its nonzero Jacobian.
+   Thus this selected sextic source profile is excluded. This does not
+   remove the separate constant/quartic profiles or every delta=1 profile,
+   and it does not prove universal admission of the selected chart.
 
-The first actionable gap on THIS chain is **review**, not another coefficient
-search. The next branch-cover gaps are **assembly and new theorems**.
-Removing this selected profile is progress toward W16_INTEGRALITY; it is
-not a proof of literal reciprocal integrality or of that consumer as a whole.
+The sextic branch is now reviewed; the next gaps on THIS chain are **assembly
+and new theorems**, not another search inside this field. Removing this
+selected profile is progress toward W16_INTEGRALITY; it is not a proof of
+literal reciprocal integrality or of that consumer as a whole.
 
 The live route is explicitly
 `W16: INVERSE_THEOREM requires ALL(W16_INTEGRALITY,W16_SCOPE_ASSEMBLY)`.

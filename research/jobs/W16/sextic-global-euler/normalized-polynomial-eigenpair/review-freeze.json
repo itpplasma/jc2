@@ -1,0 +1,39 @@
+{
+  "task": "W16/sextic-global-euler/normalized-polynomial-eigenpair",
+  "reviewer": "Codex internal agent",
+  "model": "gpt-6-luna",
+  "review_base_commit": "aa6cc7cd65e00568413750542a7ab5ff5b660eee",
+  "candidate": {
+    "path": "research/coord-20260926/replenishment/fisher-eigenfield-audit.md",
+    "sha256": "815a1fc22cdb20e8b689644e11f408409f41eef800acbe99ebea9043af9bd373"
+  },
+  "candidate_freeze": {
+    "path": "research/coord-20260926/replenishment/fisher-eigenfield-freeze.json",
+    "sha256": "8d1f6272e1f93d1017b3ce437864a85ec52db816c2e998d2c77e9190713ef421"
+  },
+  "reviewed_check_artifacts": [
+    {
+      "path": "research/coord-20260926/replenishment/fisher-eigenfield-check.py",
+      "sha256": "d59cb346ad92426c8b3147a48be317be915857ffe1cb9264b952f4699620f0c1"
+    },
+    {
+      "path": "research/coord-20260926/replenishment/fisher-eigenfield-check.json",
+      "sha256": "ae908981b3cd3e0db13f937b3d48c8f8cfe7798319ce03cc56e5604f349fac81"
+    }
+  ],
+  "frozen_inputs": [
+    {
+      "path": "research/coord-20260926/replenishment/euler-jumpstart.md",
+      "sha256": "e517b6b1b404aee89f8b21f2fc9c583a83396f27258da89cf33f8cc068c89431"
+    },
+    {
+      "path": "research/coord-20260926/replenishment/euler-jumpstart-freeze.json",
+      "sha256": "c1076fcf2bdac299189b8360f6d30b7f44acc811fc13c3c49085d9f4fdf1041b"
+    }
+  ],
+  "review_output": "research/jobs/W16/sextic-global-euler/normalized-polynomial-eigenpair/result.md",
+  "review_output_sha256": "5b5b6286274bb8d59f5813ab76c7bb02e81957447ccf197ebcb6d9a93bb82b15",
+  "candidate_patch_sha256": "e0c36df28feb122c08e8f450ea9f51885493fbf4bbc0f251d1574d34767f3dfd",
+  "verdict": "PASS",
+  "scope": "All-degree normalized-field constant-field/eigenpair contradiction; source transfer is conditional on the separate field-classification review."
+}

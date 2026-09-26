@@ -1,0 +1,47 @@
+{
+  "task": "W16/sextic-global-euler/field-classification-review",
+  "reviewer": "Codex internal agent",
+  "model": "gpt-6-luna",
+  "review_base_commit": "aa6cc7cd65e00568413750542a7ab5ff5b660eee",
+  "candidate": {
+    "path": "research/coord-20260926/replenishment/euler-jumpstart.md",
+    "sha256": "e517b6b1b404aee89f8b21f2fc9c583a83396f27258da89cf33f8cc068c89431"
+  },
+  "candidate_freeze": {
+    "path": "research/coord-20260926/replenishment/euler-jumpstart-freeze.json",
+    "sha256": "c1076fcf2bdac299189b8360f6d30b7f44acc811fc13c3c49085d9f4fdf1041b"
+  },
+  "reviewed_check_artifacts": [
+    {
+      "path": "research/coord-20260926/replenishment/euler-jumpstart-check.py",
+      "sha256": "657595c9a5298ed2e85c48193923ca39a1e0f964cee464f2fb512b28e5011f5f"
+    },
+    {
+      "path": "research/coord-20260926/replenishment/euler-jumpstart-check.json",
+      "sha256": "c4f54c7d429c07efff3f75a3848c7cdab839dcde99ad6a02e57298e8b826f7dc"
+    }
+  ],
+  "frozen_inputs": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "619454e92f1aeeba8f6e44128c7d3f6ab066b32810afe11eae528938b847508f"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/quartic-refill/result.md",
+      "sha256": "bc996596043862b8258c56081bb45eefb441ac805882f9fd4b6edfc925c0eaab"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/sextic-profile/result.md",
+      "sha256": "5b6f7ea1ae98d4e051c94f0a013a8c148c90cedb089a7eaccee4706e25feb330"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/verify.py",
+      "sha256": "e84a0763b44c4ae57d633cd5042fdd0afd143cd16add629bedd7aeeb753f8c82"
+    }
+  ],
+  "review_output": "research/jobs/W16/sextic-global-euler/field-classification-review/result.md",
+  "review_output_sha256": "25d4eb6205969248618054db52b59e0fac3a8ae96b777a694b8c3713293316e1",
+  "candidate_patch_sha256": "e824ca2f47f201eed71e4dceb248dd04fab2d85623b3bdf2de481e7ec7f00c83",
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Same-source selected-chart Euler compression and exhaustive necessary sextic field classification; no eigenfunction realization, universal chart admission, or JC2 claim."
+}

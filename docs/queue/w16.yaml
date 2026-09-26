@@ -1511,7 +1511,7 @@ packages:
   strategy: research/coord-20260926/replenishment/euler-jumpstart.md
   jobs:
     field-classification-review:
-      state: narrowed
+      state: done
       candidate: research/coord-20260926/replenishment/euler-jumpstart.md
       freeze: research/coord-20260926/replenishment/euler-jumpstart-freeze.json
       review_policy: Fresh independent Luna reconstruction; author/Astra exact checks are not promotion.
@@ -1523,7 +1523,7 @@ packages:
         eigenfunctions, full source membership, or a Keller pair. Keep the existing nested quartic proof under its
         separate square-resonance review.
     normalized-polynomial-eigenpair:
-      state: narrowed
+      state: done
       candidate: research/coord-20260926/replenishment/fisher-eigenfield-audit.md
       freeze: research/coord-20260926/replenishment/fisher-eigenfield-freeze.json
       review_policy: Fresh independent Luna reconstruction; two Astra author audits and exact checks are not promotion.
