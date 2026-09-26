@@ -251,7 +251,7 @@ L=a*b-a-b>=1. Moreover a<=L+1 and b<=L+2. Therefore
 The exact finite arithmetic terminal set is
 
     {(d*a,d*b): d>=1, 2<=a<b, gcd(a,b)=1,
-                  d*(a*b-a-b)<e}.
+                  d*(a*b-a*b)<e}.
 
 This controls the COMPLEMENT of the old coprime-pole theorem: noncoprime
 positive poles can no longer grow independently of e after the lawful
@@ -260,7 +260,7 @@ delay. In the regular-coordinate alternative (R), q can remain unbounded.
 
 ## 6. Complete exclusion of terminal two-pole records at e=2
 
-Equation (2) forces d=1 and a*b-a*b=1, hence (q,r)=(2,3). The remaining
+Equation (2) forces d=1 and a*b-a-b=1, hence (q,r)=(2,3). The remaining
 case is excluded directly, without assuming the earlier all-residue author
 theorem has already passed review.
 
