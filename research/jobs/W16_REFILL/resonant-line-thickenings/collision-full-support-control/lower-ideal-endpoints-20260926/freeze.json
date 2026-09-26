@@ -1,0 +1,23 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "observed_head": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "capsule": "W16_REFILL/resonant-line-thickenings/collision-full-support-control",
+  "scope": "Fixed-fiber moving endpoints plus precise remaining lower-row/order-six ideal and determinant-stratum block; no all-parameter ideal classification.",
+  "artifact": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/lower-ideal-endpoints-20260926/result.md",
+  "artifact_sha256": "404f63f2243176b7281c7cf44a086ba91e40a57f55b85b26505ebe02ccb56331",
+  "candidate_patch": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/lower-ideal-endpoints-20260926/candidate.patch",
+  "worktree_patch_sha256": "45892dff57555bf12523c15c8edde451885bacccb7d9c7f85a96fa86251cc691",
+  "patch_scope": "One new result.md; freeze.json and candidate.patch excluded from patch digest.",
+  "inputs": {
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/result.md": "105675fba85dba316cb47610b6ab8a9bb1a573be689825fbc0c9c8166295916d",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_repair.py": "b7b90f4f95552ec8cd584e15c371149b13a90e2001276de6ef06ef6db4c56288",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_lower_jet_variants.py": "c38c1e3dc16324bba0b8bd3f1b037225b68021ef0092b647df7714ed38a846cd",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/order-six-moving-endpoints-20260926/verify_moving_endpoints.py": "18a79626509a7fbd5eec8a710260a0b51d9d12e930206e3b39678c4ef45e8a4d",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/order-six-moving-endpoints-20260926/freeze.json": "e6eaf8b474baace556271b7bcb73099031430dae1bacfea6fe9dacb7d1b40fca"
+  },
+  "verification": [
+    "Exact endpoint computation inherited from the frozen prior artifact: determinant 7/4 for divided-difference matrix at (s,t1,t2)=(0,1,-1).",
+    "Attempted direct symbolic lower-parameter substitution into the full-expansion verifier; interrupted after expansion stalled. No ideal or rank output claimed."
+  ],
+  "disposition": "Precise block; no commit or push."
+}

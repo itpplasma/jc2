@@ -114,13 +114,42 @@ class determined by its actual lower array, rather than a free residue that
 can be reset root by root. Establishing a propagated obstruction would
 require an additional identity relating these nonlinear classes while also
 respecting reversed-power support, all Jacobian rows, and all `H` membership
-rows. The reviewed `d=4` controls already show compatibility through `n=7`
-for one finite array; they fail at later full-system rows, so they do not
-supply that propagation identity.
+rows.
 
-**Disposition:** scoped exact module description / narrowing; no uniform
-contradiction, full-array construction, chart-admission result, or W16/JC2
-conclusion. No project state outside this capsule is changed.
+## Same-array transport through the first support cut
+
+The reviewed `d=4,h=2,k=3,w=6` control in
+`research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925`
+provides a precise limitation on such a transport claim. On its single
+coefficient array, the exact check verifies all `B_n` rows for `1<=n<=7`,
+the reversed `R` support condition through `g_7=0`, `J[t^0..t^6]=1,0,...,0`,
+and every literal `H` row for `P,Q` and actual-degree `W`. At `n=7=w+1`,
+the class `[v_7]` therefore vanishes in the same full cokernel
+`R/(r')`; explicitly, with `c=r'=-3s^2+2s+2`,
+
+```text
+ell_7=2A, tau_7=-A',
+c*U=-2A+(2/7)*(s+1)*A',
+c*V=-2A+(3/7)*s^2*A',
+a_7=U, b_7=V.
+```
+
+This is genuine same-array compatibility at the first target-zero row, not
+independent choices of residues at roots. The full multiplicity module is
+retained: here `r'` has two simple roots and `gcd(r,r')=1`, and the verified
+polynomial divisibilities hold at both. (The general module description
+above still retains any shared roots with their full `r'` multiplicity.) The
+control then fails at the next support row
+`[t^8](Q^2-P^3)=2V-3s^2*rho^2 != 0` and at `J[t^7]`; it is not a full pair.
+Thus any claimed universal cokernel propagation forcing a nonzero class by
+`n=w+1` is false in this scoped carrier. The example gives no transition
+identity valid for other parameters or later rows, and no full-array
+compatibility result.
+
+**Disposition:** scoped exact module description and a reviewed `d=4`
+narrowing through `n=w+1`; no uniform contradiction, full-array
+construction, chart-admission result, or W16/JC2 conclusion. No project state
+outside this capsule is changed.
 
 **Verifier/review status:** the presentation, determinant, Smith invariants,
 adjugate equations, and local CRT description are derived directly above.
@@ -130,6 +159,8 @@ this result.
 
 **Next falsifier:** derive a same-array identity that transports `[v_n]` to a
 later target-zero row and forces a nonzero local class at some root of `r'`,
-including roots shared with `r` and every multiplicity. In particular it
-must survive the cited `d=4` control through `n=w+1` and incorporate the next
-support, Jacobian, reversed-power, and membership rows.
+including roots shared with `r` and every multiplicity. It must pass the
+cited `d=4` control through `n=w+1` and incorporate the next support,
+Jacobian, reversed-power, and membership rows. Its reviewed exact check
+verifies the finite compatibility statement above; this capsule does not
+rerun that checker or claim an independent review of the new module synthesis.

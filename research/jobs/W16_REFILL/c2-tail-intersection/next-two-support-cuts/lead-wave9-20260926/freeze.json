@@ -1,0 +1,13 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "observed_head": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "capsule": "support_cuts",
+  "artifact": "research/jobs/W16_REFILL/c2-tail-intersection/next-two-support-cuts/result.md",
+  "artifact_sha256": "f831370160b06c61d826d9cdccbddc3c9134d3f563ddea028370f6fa9b6d0c24",
+  "worktree_patch_sha256": "b824e6eb4cc9b0cb341ddc238e9e782cabcb3e2579ff440a6bdac2d47be6e572",
+  "patch_files": [
+    "research/jobs/W16_REFILL/c2-tail-intersection/next-two-support-cuts/result.md"
+  ],
+  "patch_scope": "Only listed capsule evidence files; freeze manifest excluded from digest.",
+  "disposition": "Scoped result; no theorem promotion."
+}

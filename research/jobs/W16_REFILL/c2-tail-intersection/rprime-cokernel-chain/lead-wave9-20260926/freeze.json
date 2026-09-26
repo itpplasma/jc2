@@ -1,0 +1,13 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "observed_head": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "capsule": "cokernel",
+  "artifact": "research/jobs/W16_REFILL/c2-tail-intersection/rprime-cokernel-chain/result.md",
+  "artifact_sha256": "ff41596638962e06e62811c2860c0308bf20a2f854d64d8e7ade9f166aba7a11",
+  "worktree_patch_sha256": "089bed5069d9ebe65f0b62ae4df1f5b34309d7c5947ed7ad31e193e18f22de51",
+  "patch_files": [
+    "research/jobs/W16_REFILL/c2-tail-intersection/rprime-cokernel-chain/result.md"
+  ],
+  "patch_scope": "Only listed capsule evidence files; freeze manifest excluded from digest.",
+  "disposition": "Scoped result; no theorem promotion."
+}

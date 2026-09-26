@@ -1,0 +1,13 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "observed_head": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "capsule": "bottom_gcd",
+  "artifact": "research/jobs/W16_REFILL/c2-tail-intersection/bottom-pair-exceptional-gcd/result.md",
+  "artifact_sha256": "b3306aeca581a513e3cccca3fb7730de948f81603ee0497702bc0bf69fbe43a5",
+  "worktree_patch_sha256": "4a109fa483d508ed7d3f9441df858643ff35c01be0f75b72a16bcee78003a725",
+  "patch_files": [
+    "research/jobs/W16_REFILL/c2-tail-intersection/bottom-pair-exceptional-gcd/result.md"
+  ],
+  "patch_scope": "Only listed capsule evidence files; freeze manifest excluded from digest.",
+  "disposition": "Scoped result; no theorem promotion."
+}

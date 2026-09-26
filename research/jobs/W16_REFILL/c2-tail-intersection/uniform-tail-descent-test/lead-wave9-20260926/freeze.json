@@ -1,0 +1,13 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "observed_head": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "capsule": "tail",
+  "artifact": "research/jobs/W16_REFILL/c2-tail-intersection/uniform-tail-descent-test/lead-wave9-20260926/result.md",
+  "artifact_sha256": "e09db8ce5ba1c655cf65ec2d33deb595e24160c1f300714d1d66f1ff9da12f04",
+  "worktree_patch_sha256": "f92e0d81173719bdd75db1b3b718872d56c9a34bfe81412f76655c010c79c157",
+  "patch_files": [
+    "research/jobs/W16_REFILL/c2-tail-intersection/uniform-tail-descent-test/lead-wave9-20260926/result.md"
+  ],
+  "patch_scope": "Only listed capsule evidence files; freeze manifest excluded from digest.",
+  "disposition": "Scoped result; no theorem promotion."
+}

@@ -49,6 +49,48 @@ Their sum is `2w`. Since `deg(S)=4`, `deg(G_0)=4M=2w`; the two marked-root order
 
 The `n=w+1` equations above have divisor `r'(s)`, and their right sides involve the same bottom arrays and the lower-row expressions `ell_(w+1), tau_(w+1)`. The cited inputs give no vanishing order of either right side at `a` or `b`, no requirement that `r'(a)r'(b)=0`, and no lower bound on the orders of `a_(w+1)` or `b_(w+1)` there. The marked-root multiplicities of `G_0` constrain the top reversed coefficient only; they do not transfer to these ordinary tail coefficients by the displayed recurrence alone.
 
+## The next reversed coefficient: exact saturation, still no excess
+
+The selected `[3,1]` carrier has one additional same-array consequence from
+`c2-full-array-continuation-20260925/dplus1.md` (the sign-corrected formula
+in `continuation.md`). Write `x=s-a`, `Delta=b-a`, and
+`S=sigma*x^3*(x-Delta)`. Its exact `z^(D+1)` calculation gives
+
+```text
+G1/G0 = (w/p)*(A1/A0) + Z,
+Z = eta/(sigma*Delta*x^2),   eta=-2*kappa/(delta*d) != 0.
+```
+
+The polynomiality consequence recorded there is `S*A1/A0 in C[s]`, hence
+`S^(dh/2-1) | A1`, since `A0=rho^h=gamma^h*S^(dh/2)`. Literal membership
+gives `deg(A1)=deg(a_(p-1)) <= p+2`. But
+`deg(S^(dh/2-1))=2p-4 > p+2` for `p=dh>=8`. Therefore `A1=0`; this
+uses the selected-profile `z^(D+1)` identity in addition to the endpoint
+and first-cut hypotheses. Substitution now yields the exact polynomial
+
+```text
+G1 = G0*Z
+   = (delta*gamma^L*eta/Delta)*x^(3*M-2)*(x-Delta)^M,
+M=w/2=dL/2+1.
+```
+
+Thus the two distinct marked-root orders are `3*M-2` at `a` and `M` at
+`b`; their sum is `4*M-2=2*w-2`, exactly `deg(G1)`. This is again equality
+with the global degree of this coefficient, not an over-budget condition.
+The general literal bound for the ordinary coefficient `g_(w-1)` is
+`deg(g_(w-1)) <= w+2*(w-1)=3*w-2`, which leaves a slack of `w` over this
+degree. The exact orders therefore supply no contradiction against that
+membership projection. The endpoint identities in `a_0,b_0,r,c2` do not
+identify `G1` with `r'` or either endpoint tail quotient, so no transfer to
+`a_(w+1),b_(w+1)` follows from this calculation.
+
+This sharpens the root-only audit: `G0` and `G1` each use all the degree
+available after their forced marked orders, but the two coefficients are
+different polynomials and the known bounds compare each only to its own
+coefficient degree. A contradiction would require a further same-array row
+forcing additional vanishing or a relation between these top coefficients
+and the later ordinary tail entries; the cited rows provide neither.
+
 In particular, evaluating the two equations at `a,b` is not a valid CRT saturation argument unless additional same-array rows first establish root divisibility of the two numerators (or establish root orders of `r'` and the quotients). Such a result must be derived while retaining the actual `a_0,b_0`, rather than choosing root-normalizing coordinates. The degree budgets for `a_n,b_n` cannot presently be compared to a forced combined root order.
 
 ## Disposition and next falsifier

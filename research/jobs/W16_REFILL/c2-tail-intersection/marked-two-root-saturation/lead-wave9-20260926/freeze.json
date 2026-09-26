@@ -1,0 +1,13 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "observed_head": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "capsule": "marked_roots",
+  "artifact": "research/jobs/W16_REFILL/c2-tail-intersection/marked-two-root-saturation/result.md",
+  "artifact_sha256": "0f8d378889709733972e117d9945c5199062f15f9d72f69237c430c648442605",
+  "worktree_patch_sha256": "1d103dacf971c1c53f78edb6d5a9a212a25dc93e7c9f4bf0086c21dfbbffe643",
+  "patch_files": [
+    "research/jobs/W16_REFILL/c2-tail-intersection/marked-two-root-saturation/result.md"
+  ],
+  "patch_scope": "Only listed capsule evidence files; freeze manifest excluded from digest.",
+  "disposition": "Scoped result; no theorem promotion."
+}

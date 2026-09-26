@@ -1,0 +1,14 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "observed_head": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "capsule": "d4_repair",
+  "artifact": "research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/result.md",
+  "artifact_sha256": "96b9bc22b332ed0c1fc33f5a574bbe02f6c09ac6b82b1acdd476898751b8b40f",
+  "worktree_patch_sha256": "62479065b2f682c91c8b8991450cb53b06becad4ca220270c4582fc45a761e3a",
+  "patch_files": [
+    "research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/result.md",
+    "research/jobs/W16_REFILL/c2-tail-intersection/d4-repair-eliminant/check_eliminant.py"
+  ],
+  "patch_scope": "Only listed capsule evidence files; freeze manifest excluded from digest.",
+  "disposition": "Scoped result; no theorem promotion."
+}

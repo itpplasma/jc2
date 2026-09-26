@@ -1,98 +1,85 @@
-# Two cuts after the first support row
+# Two later support cuts: exact same-array system
 
-26 September 2026. This capsule keeps the selected `[3,1]`, `delta=1`,
-`c2!=0`, even-`d>=4` carrier and the exact same-array notation of the
-inherited packets. It gives the exact triangular compatibility locus at
-`n=w+2,w+3`, with every lower `a_i,b_i` retained. It finds no general
-incompatibility and does not classify that locus after imposing all reversed
-membership rows.
+This capsule tests the target-zero rows `n=w+2,w+3` for the selected
+`[3,1]`, `delta=1`, `c2!=0`, even `d>=4` branch. It gives their exact
+same-array equations, including the endpoint/free-index cases and the complete
+membership constraints. I do not obtain a uniform incompatibility or solve the
+resulting coefficient system.
 
-## Exact two-cut elimination
+Keep all notation and hypotheses of the two parent c2 packets. In particular,
+`p=dh`, `q=dk`, `w=d(hk-h-k)+2`, and the one unchanged pair has ordinary
+arrays `a_i,b_i,g_i`, endpoint coefficients `a_0,b_0`, and
+`r=b_0^h-a_0^k` with `r'!=0`. The exact power and Jacobian arrays are
+`Q^h-P^k=W` and `J(P,Q)=kappa`; the full reversed identity is
+`B^h-A^k=z^(p+q-2)G`. Every coefficient remains an element of `C[s]`.
 
-Use
+## The two cuts
 
-```text
-p=dh, q=dk, w=d(hk-h-k)+2,
-P=sum_(i=0)^p a_i(s)t^i, Q=sum_(i=0)^q b_i(s)t^i,
-W=Q^h-P^k=sum_(i=0)^w g_i(s)t^i,
-r=b_0^h-a_0^k, r'!=0,
-```
-
-with the endpoint identities and `c2!=0` hypotheses from the inherited
-`c2-nonzero-full-array` result. For every `m>w`, `g_m=0`. Define from the
-actual lower rows (not from a frozen control)
+For `n=w+2` and `n=w+3`, `g_n=0`. Define the lower-array quantities without
+freezing any coefficient:
 
 ```text
-ell_m = [t^m](sum_(i=0)^(m-1)b_i*t^i)^h
-        -[t^m](sum_(i=0)^(m-1)a_i*t^i)^k,
-j_m   = sum_(i=1)^(m-1)((m-i)*a_i'*b_(m-i)-i*a_i*b_(m-i)').
+ell_n = [t^n](sum_(i=0)^(n-1) b_i*t^i)^h
+      - [t^n](sum_(i=0)^(n-1) a_i*t^i)^k,
+j_n   = sum_(i=1)^(n-1) ((n-i)*a_i'*b_(n-i)-i*a_i*b_(n-i)'),
+tau_n = -j_n,       R_n=-ell_n.
 ```
 
-Since `m>=w+2>=8`, the Jacobian coefficient is `m(a_0'b_m-a_m b_0')=-j_m`.
-The power row is `-ell_m=h*b_0^(h-1)b_m-k*a_0^(k-1)a_m`. Eliminating the
-same `a_m,b_m` using `r'=h*b_0^(h-1)b_0'-k*a_0^(k-1)a_0'` gives the two
-forced numerators
+The exact power row, Jacobian row, and their elimination are therefore
 
 ```text
-F_m = -a_0'*ell_m + (h/m)*b_0^(h-1)*j_m,
-G_m = -b_0'*ell_m + (k/m)*a_0^(k-1)*j_m,
-r'*a_m=F_m,                    r'*b_m=G_m.       (C_m)
+h*b_0^(h-1)*b_n-k*a_0^(k-1)*a_n = -ell_n,
+n*(a_0'*b_n-a_n*b_0') = -j_n,
+r'*a_n = -a_0'*ell_n+(h/n)*b_0^(h-1)*j_n,
+r'*b_n = -b_0'*ell_n+(k/n)*a_0^(k-1)*j_n.
 ```
 
-Apply this separately at `m=w+2` and `m=w+3`, recomputing `ell_m,j_m`
-from all coefficients below that row. Thus the second cut includes the free
-coefficients from the first cut, as well as every earlier coefficient. The
-exact remaining freedom of these two ordinary power/Jacobian rows is:
+These equations are imposed at each of the two indices, using the same lower
+array and hence the same `ell_n,j_n`. They retain both `a_n,b_n` whenever
+`n<=p,q`, respectively. If `n>p`, set `a_n=0`; if `n>q`, set `b_n=0`.
+No variable is set to zero merely because `n>w`: the zero is the power
+coefficient `g_n`, while `a_n,b_n` can still occur in the shared power and
+Jacobian rows. Divisibility by `r'` is necessary, not sufficient; the quotients
+must equal these actual coefficient variables.
 
-* Choose any preceding coefficients that satisfy the inherited rows through
-  `w+1`, including the passing `C_(w+1)` cut.
-* At `m=w+2`, require `F_m,G_m` to be divisible by the same polynomial
-  `r'`. Their quotients uniquely force `a_m,b_m`. If `m>p` or `m>q`, the
-  corresponding coefficient is zero, so require its numerator to be zero.
-* Recompute `ell,j` with those forced values included and apply the same rule
-  at `m=w+3`.
-
-This is a necessary and sufficient description for these two eliminated
-ordinary rows conditional on the preceding rows; it is not a solution of the
-full system. In particular, it does not permit setting `a_(w+1),b_(w+1)`
-to the old control values: those entries remain free subject to the first cut
-and the other exact constraints.
-
-## Reversed membership constraints retained
-
-For each candidate array, impose all original rows, with no degree-bound
-replacement. For `F=P` with `N=p` and `F=Q` with `N=q`, write its coefficients
-as `f_n` (`a_n` or `b_n`) and require, for every `0<=j<=N`,
+For each of `n=w+2,w+3`, additionally impose the coefficient of
+`z^(dhk-n)` in the same reversed identity
 
 ```text
-H_j^F(u)=sum_(n=j)^N (-1)^(n-j)*binom(n,j)
-                    *u^(2*n+j)*f_n(1/u) in C[u].
+B(z)^h-A(z)^k = z^(p+q-2)G(z),
+A_i=a_(p-i), B_i=b_(q-i), G_i=g_(w-i).
 ```
 
-These constraints involve the full coefficient arrays, including the
-post-cut entries, so the divisibility locus from `(C_m)` alone is not the
-remaining freedom for literal membership. Also retain every coefficient of
-`B^h-A^k=z^D G`, every coefficient of the exact reversed Jacobian equation,
-the actual `deg_t(W)=w` condition, and the endpoint equations. I did not
-eliminate this combined ideal in arbitrary `d,h,k`.
+This is the same ordinary power equation written at the opposite end, not an
+independent array. In particular, all the higher `a_i,b_i` appearing in this
+reversed coefficient are retained, as are every other coefficient equation
+of this identity. Likewise impose every coefficient of
 
-## Disposition
+```text
+A_s*(w*G-z*G_z) - (p*A-z*A_z)*G_s
+                                      = h*kappa*z*B^(h-1).
+```
 
-The two-row elimination supplies explicit shared-recurrence numerators and a
-triangular parameterization of the coefficients forced at `w+2,w+3`. It
-does not yield a parameter-independent contradiction: the divisibility
-conditions still depend on all prior free coefficients, and the literal
-`H` constraints couple them to the rest of both arrays. No conclusion is
-drawn from the old `d=4` control's failure at `w+2`; that only rejects those
-particular frozen coefficients.
+Finally impose every literal membership row for both polynomials. Explicitly,
+for `F=P` with `N=p` and `F=Q` with `N=q`, and for every `0<=j<=N`, require
 
-Disposition: scoped algebraic characterization; no uniform narrowing or
-full-array verdict. No independent verifier or fresh review was run for this
-generic characterization. The inherited exact checker verifies only its
-finite `d=4` control, not the arbitrary-parameter formulas above.
+```text
+H_j^F(u)=sum_(m=j)^N (-1)^(m-j)*binom(m,j)
+                         *u^(2*m+j)*f_m(1/u) in C[u].
+```
 
-Next falsifier: eliminate the two divisibility conditions at `w+2,w+3`
-against the full reversed `H` rows and the remaining reversed `R/J` rows,
-while treating every coefficient below and above these cuts as a variable.
-Any claimed contradiction must survive those variables and the support
-conditions `a_n=0` for `n>p`, `b_n=0` for `n>q`.
+Here all `f_m=a_m` or `b_m` from these exact arrays are used. The degree
+projections `deg(f_m)<=N+2m` are consequences only and do not replace these
+rows. This spells out the two later support cuts as a constrained coefficient
+system; the two recurrence divisibilities alone do not decide it.
+
+## Outcome and boundary
+
+This is a precise surviving-freedom description of the requested cuts, rather
+than a proof that their solution set is nonempty: simultaneous polynomial
+solvability of the two cuts with all reversed `R`, full `J`, and `H` rows has
+not been established. Nor do I have a symbolic incompatibility for arbitrary
+admissible `d,h,k`. The finite `d=4` control in the parent support-cut packet
+fails at `n=w+2=8` (`[t^8](Q^2-P^3)=2V-3s^2*rho^2 != 0`), so it supplies no
+solution to this two-cut system and cannot certify a general exclusion. This
+result does not promote W16 or make a universal claim.
