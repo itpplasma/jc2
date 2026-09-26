@@ -111,14 +111,23 @@ packages:
   falsifier: A residue-degree-one conclusion is imported from a coprime irreducible or bounded-degree theorem.
   jobs:
     e3-f2-source:
-      task: C3 conditionally fixes the e=3,f=2 component map and finite marks; complete the remaining same-source carrier inventory and consumer matching.
+      task: Review the fixed-degree non-Keller normalization controls at their exact failed source hypotheses. Then
+        require complete original-source infinity and retained-mark data for any incidence bound; intrinsic curve marks
+        alone are insufficient.
       state: narrowed
-      result: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md
-      freeze: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/freeze.json
-      review: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md
-      evidence_refs: [COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL]
-      note: C3 deductions independently pass with scope conditional on imported QS/QSE/ZC, boundary-budget, PF/IB, and plane-source inputs; component map psi=t^2 and finite marks are fixed, but other components, full infinity data, and R6/R7 transfer remain open.
-      next_test: Record every missing component and its actual residue map, infinity point, finite marks, retained-sheet action, and support relation on the same hypothetical F; then test the named full-carrier consumers.
+      result: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/astra-xhigh-20260926T013522Z/result.md
+      evidence_refs:
+      - COVERING_R4_E3_F2_RESIDUE_MAP_CONDITIONAL
+      note: C3 deductions independently pass with scope conditional on imported QS/QSE/ZC, boundary-budget, PF/IB, and
+        plane-source inputs; component map psi=t^2 and finite marks are fixed, but other components, full infinity data,
+        and R6/R7 transfer remain open.
+      next_test: Review the fixed-degree non-Keller normalization controls at their exact failed source hypotheses.
+        Then require complete original-source infinity and retained-mark data for any incidence bound; intrinsic curve
+        marks alone are insufficient.
+      candidate: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/astra-xhigh-20260926T013522Z/result.md
+      review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
+        preserve all source admission gates.
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/astra-xhigh-20260926T013522Z/freeze.json
     residue-branch:
       task: Derive the complete finite and projective-infinity ramification ledger for the e=3,f=2 residue map.
       state: done
@@ -129,14 +138,23 @@ packages:
       note: Completed conditionally within the reviewed C3 profile; infinity ramification is not a plane-infinity germ or finite boundary-budget term.
       next_test: Continue through the same-source complete-carrier inventory in e3-f2-source.
     missing-prime-split:
-      task: Determine how multiple missing primes over one image component affect cycle type, fixed sheets, and the e=3 same-image budget.
+      task: Review the conditional deck restriction |Aut_K(L)| divides gcd(mu,1+n1) and the actual retained/missing
+        exchange. Do not construct a deck transformation from this bound. Couple the admitted actual action to whole-plane
+        regularity before any exclusion.
       state: narrowed
-      result: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/result.md
-      freeze: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/freeze.json
-      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
-      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
-      note: The conditional bookkeeping is reviewed; it does not prove one prime per image curve or complete source coverage.
-      next_test: Record all primes over each image curve on the same actual source and test a consumer admitting their joint cycle type.
+      result: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/astra-xhigh-20260926T013522Z/result.md
+      evidence_refs:
+      - COVERING_R4_RESIDUE_SCOPE_AUDIT
+      note: The conditional bookkeeping is reviewed; it does not prove one prime per image curve or complete source
+        coverage.
+      next_test: Review the conditional deck restriction |Aut_K(L)| divides gcd(mu,1+n1) and the actual retained/missing
+        exchange. Do not construct a deck transformation from this bound. Couple the admitted actual action to whole-plane
+        regularity before any exclusion.
+      candidate: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/astra-xhigh-20260926T013522Z/result.md
+      review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
+        preserve all source admission gates.
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/astra-xhigh-20260926T013522Z/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/missing-prime-split/astra-xhigh-20260926T013522Z/fresh-astra-deck-review.md
     r4-r6-adapter:
       task: Test the named degree-eleven R4 carrier against reviewed R6 special-infinity, SP1/SP3, and separated-end predicates.
       state: done
@@ -162,14 +180,23 @@ packages:
       evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
       note: f<=2 is specific to e=3; the global e*f<=mu-1 bound is not uniform without a mu bound. Universalization is blocked.
     r4-terminal:
-      task: State the exact complete residual after current higher-residue results and identify the next source-produced input.
+      task: Review the same-source tangent-fibre genus lower bound g_w>=2m-2 and its additive same-value variant. Derive
+        a conflicting upper bound from the complete actual source, retaining all tangent components and infinity marks;
+        the conditional genus bound does not close R4.
       state: narrowed
-      result: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/result.md
-      freeze: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/freeze.json
-      review: research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md
-      evidence_refs: [COVERING_R4_RESIDUE_SCOPE_AUDIT]
-      note: No complete same-source carrier inventory or exact R6/R7 consumer match is supplied; COVERING_R4_RESIDUAL remains open.
-      next_test: Produce the full omitted-divisor, residue-map, infinity, finite-mark, retained-sheet, support, and based-monodromy record for one unchanged actual F.
+      result: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/astra-xhigh-20260926T013522Z/result.md
+      evidence_refs:
+      - COVERING_R4_RESIDUE_SCOPE_AUDIT
+      note: No complete same-source carrier inventory or exact R6/R7 consumer match is supplied; COVERING_R4_RESIDUAL
+        remains open.
+      next_test: Review the same-source tangent-fibre genus lower bound g_w>=2m-2 and its additive same-value variant.
+        Derive a conflicting upper bound from the complete actual source, retaining all tangent components and infinity
+        marks; the conditional genus bound does not close R4.
+      candidate: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/astra-xhigh-20260926T013522Z/result.md
+      review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
+        preserve all source admission gates.
+      freeze: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/astra-xhigh-20260926T013522Z/freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-residue/r4-terminal/astra-xhigh-20260926T013522Z/fresh-astra-genus-review.md
 - id: r6-deep
   target: Resolve special-infinity depth and protected-rigid residuals without losing source scope.
   consumer: COVERING_R6_RESIDUAL
@@ -272,19 +299,23 @@ packages:
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
     central-divisibility:
-      task: Attack the central divisibility condition directly using actual component multiplicities and residue maps.
+      task: Independently review the complete framed normal-coefficient countercontrol and the conditional complete-valuation
+        divisibility consumer, preserving target-normal transition and every normalization end. This capsule owns the
+        consumer/control proof only.
       state: narrowed
-      next_test: Review the fully framed normal-coefficient control. Prove every valuation of the CORRECT target-fibre
-        class divisible by e on the complete actual curve; an unframed global divisor root is insufficient.
+      next_test: After review hand off the unproved original-source finite-place congruence to COVERING_GLOBAL/global-source-action/framed-finite-defect-law;
+        do not duplicate that producer.
       result: research/jobs/COVERING_GLOBAL/central-gate/central-divisibility/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/COVERING_GLOBAL/central-gate/central-divisibility/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
     one-orbit:
-      task: Seek a source-specific one-orbit theorem for the central fibre while preserving all marked sheets and support.
+      task: 'Independently review the frozen full-monodromy-centralizer theorem: the subgroup preserving every actual
+        retained marking is trivial on the unchanged plane source. Reconstruct all marking and Euler hypotheses and
+        the retention-swap countercontrol. This capsule owns the conditional consumer only.'
       state: narrowed
-      next_test: Review the full-centralizer retained-marking stabilizer theorem. Then prove actual R7 retained-set
-        invariance or R6 global extension; centrality plus Euler characteristic one fails on the control.
+      next_test: After a scoped review hand off the unproved source regularity/retainedness producer to COVERING_GLOBAL/global-source-action/source-polynomial-marking;
+        do not run a duplicate producer here.
       result: research/jobs/COVERING_GLOBAL/central-gate/one-orbit/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/COVERING_GLOBAL/central-gate/one-orbit/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
@@ -499,18 +530,29 @@ packages:
     Hurwitz-tuple non-existence as an unconditional source exclusion.
   jobs:
     u-fibre-hurwitz-tuple:
-      task: >-
-        Decide by exact search whether S_11 permutations with two (3,3,1^5) factors, four transpositions
-        and three pole cycles summing to eleven multiply to one and generate a transitive group.
-      state: open
-      falsifier: >-
-        no such tuple exists, contradicting the reviewed u-profile (0,3) and forcing a ledger recount.
+      task: Review the uniform construction for all ten three-pole partitions. If accepted, stop isolated u-tuple nonexistence;
+        the missing work is simultaneous same-carrier incidence and source admission.
+      state: narrowed
+      falsifier: no such tuple exists, contradicting the reviewed u-profile (0,3) and forcing a ledger recount.
+      next_test: Review the uniform construction for all ten three-pole partitions. If accepted, stop isolated u-tuple
+        nonexistence; the missing work is simultaneous same-carrier incidence and source admission.
+      result: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/result.md
+      candidate: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/result.md
+      review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
+        preserve all source admission gates.
+      freeze: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/u-fibre-hurwitz-tuple/astra-xhigh-20260926T013522Z/freeze.json
     v-profile-hurwitz-exclusion:
-      task: >-
-        For each profile (g_v,k_v) in {(0,9),(1,7),(2,5),(3,3),(4,1)}, decide whether three (3,3,1^5)
-        factors, six transpositions and k_v pole cycles admit a genus-g_v product-one transitive tuple.
-      state: open
+      task: Review the product-one transitive S11 constructions for all five profiles and 28 compatible partitions.
+        If accepted, stop isolated v-Hurwitz exclusion and couple the actual u/v fibres with the full common carrier.
+      state: narrowed
       falsifier: every profile admits a tuple, so this test eliminates nothing.
+      next_test: Review the product-one transitive S11 constructions for all five profiles and 28 compatible partitions.
+        If accepted, stop isolated v-Hurwitz exclusion and couple the actual u/v fibres with the full common carrier.
+      result: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/result.md
+      candidate: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/result.md
+      review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
+        preserve all source admission gates.
+      freeze: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/v-profile-hurwitz-exclusion/astra-xhigh-20260926T013522Z/freeze.json
     pencil-fibration-ledger:
       task: >-
         Compute the directional ledger for the general target pencil w=au+bv and for any target
@@ -521,23 +563,33 @@ packages:
         some target function yields (g,k)=(0,1), giving an A1-fibration candidate that the coordinate
         test missed.
     r6-r7-action-degree-match:
-      task: >-
-        Test each reviewed R6/R7 same-carrier action (the degree-nine Q4 action, the sole-active
-        one-cycle slice) against the degree-eleven S_11 and transposition requirement and return the
-        first mismatched label.
-      state: open
-      falsifier: >-
-        an existing action matches degree, D' transposition and D (3,3,1^5) type, so the crosswalk gains
-        a genuine same-carrier match.
+      task: Review the exact action-compression obstruction below eleven sheets. R6/R7 transfer needs an actual source/cover
+        and retained-mark adapter; matching scalar degree or sign representation is insufficient.
+      state: narrowed
+      falsifier: an existing action matches degree, D' transposition and D (3,3,1^5) type, so the crosswalk gains a
+        genuine same-carrier match.
+      next_test: Review the exact action-compression obstruction below eleven sheets. R6/R7 transfer needs an actual
+        source/cover and retained-mark adapter; matching scalar degree or sign representation is insufficient.
+      result: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/astra-xhigh-20260926T013522Z/result.md
+      candidate: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/astra-xhigh-20260926T013522Z/result.md
+      review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
+        preserve all source admission gates.
+      freeze: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/astra-xhigh-20260926T013522Z/freeze.json
     van-kampen-incidence-audit:
-      task: >-
-        List the D union D' incidence data (affine intersections, cusp, infinity attachments, D'
-        singularities on the (2,3) ray) needed for a Zariski-van Kampen presentation and record which
-        the contract fixes.
-      state: open
-      falsifier: >-
-        the contract already fixes all data, in which case the presentation itself must be written and
-        tested.
+      task: Fresh independent Luna audit of the frozen all-six-passport composition and all46 commit-pinned inputs.
+        Preserve every C3/ADM/QS and actual-source import as a separate premise. A conditional carrier exclusion does
+        not prove those premises or unrestricted R4. If a bridge fails, retain the valid suffix and name the exact repair.
+      state: narrowed
+      falsifier: the contract already fixes all data, in which case the presentation itself must be written and tested.
+      next_test: Fresh independent Luna audit of the frozen all-six-passport composition and all46 commit-pinned inputs.
+        Preserve every C3/ADM/QS and actual-source import as a separate premise. A conditional carrier exclusion does
+        not prove those premises or unrestricted R4. If a bridge fails, retain the valid suffix and name the exact repair.
+      result: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/astra-xhigh-20260926T013522Z/lead-composition-candidate.md
+      candidate: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/astra-xhigh-20260926T013522Z/lead-composition-candidate.md
+      review_policy: Fresh independent Luna reconstruction of this exact imported author/Astra scope before promotion;
+        preserve all source admission gates.
+      freeze: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/astra-xhigh-20260926T013522Z/lead-composition-freeze.json
+      review: research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/astra-xhigh-20260926T013522Z/fresh-astra-composition-review.md
     passport-clause-table:
       task: >-
         Apply the inertia types, S_11 and the five v-profiles as clauses to the three surviving
@@ -607,11 +659,14 @@ packages:
       falsifier: >-
         every clause follows from G0, which would make the bundles universal and contradict the packets.
     disjunction-landing:
-      task: >-
-        Evaluate the partition-predicates disjunction on the G0 object and assign each branch its
-        residual label among R1-R7 and the Row8c gate, or exhibit the first branch without a label.
+      task: Evaluate the partition-predicates disjunction on the G0 object and assign each branch its residual label
+        among R1-R7 and the Row8c gate, or exhibit the first branch without a label.
       state: open
       falsifier: a divisor branch has no assigned residual label, exposing an uncovered predicate.
+      next_test: Derive an exhaustive disjunction on ONE actual complete source using the full R6 irreducibility/depth
+        and R7 support/marking predicates, retaining singleton/multiple support and finite singular strata. Route each
+        branch to a scoped exclusion or name the exact uncovered predicate. Historical labels, overlapping ledger cells
+        and independent compatibility assignments are not a source-level disjunction.
     carrier-clause-matrix:
       task: >-
         Apply the r6-independent incidence trichotomy (one active component, shared ends, at least three
@@ -652,3 +707,82 @@ packages:
       falsifier: >-
         a seed passes every clause, contradicting the synthesis that cluster records are not Keller
         carriers.
+- id: global-source-action
+  consumer: COVERING_ROW8C_GATE
+  inputs:
+  - COVERING_ROW8C_GATE
+  target: Test original-polynomial-source constraints that could produce the historical central condition; preserve
+    the complete actual normalizer and target-fibre framing.
+  falsifier: The proposed condition also holds on the retained/missing swap or globally rooted but wrongly framed
+    controls; a target invariant or volume-preserving rational map is not automatically a plane automorphism.
+  strategy: research/coord-20260926/replenishment/idea-selection-covering.md
+  jobs:
+    source-polynomial-marking:
+      task: For the admitted sole-active R7 global central action, derive the complete affine pole profile of sigma(x),sigma(y)
+        from invariance of the SAME polynomial P,Q and J(P,Q)=kappa. Test whether simultaneous invariant-output
+        pole cancellation forces an actual critical divisor. Retain every index-one missing and retained prime.
+        Analyze the rational symplectic involution (x,y)->(1/x,-x^2*y) as a falsifier/calibration, then prove or
+        reject its transfer to the actual action; that toy calculation alone is not completion.
+      next_test: Return a source-derived pole exclusion for the admitted action or the exact surviving global pole
+        profile and missing implication. Do not assume regularity, substitute a localization, or infer it from Euler
+        characteristic or sheet labels. Review the author retained-marking consumer before applying it.
+      state: open
+    framed-finite-defect-law:
+      task: On one admitted actual residue-one missing prime with complete normalization P1, derive from the whole
+        polynomial Keller equation the finite-place transformation law for the degree-e normal coefficient a_eta=a_G/tau,
+        including the prescribed target-fibre frame and deep characteristic twist. Keep all singular, retained/missing,
+        inactive and infinity branches. Determine precisely which complete finite valuation sum is forced modulo
+        e.
+      next_test: Test the law against the localized (e,r,s)=(3,2,3) and (2,3,5) controls, retaining the finite place
+        and target-normal transition. A global root of a_G does not suffice. Return a new actual-source congruence
+        or the unaccounted marked source term, not another principal-divisor identity.
+      state: open
+- id: global-action-literature
+  consumer: COVERING_ROW8C_GATE
+  inputs:
+  - COVERING_ROW8C_GATE
+  target: Find a usable cross-field theorem on regularity of the actual finite-order rational deck action of the
+    whole polynomial source.
+  falsifier: Regularization is achieved only after changing the affine plane, deleting the pole divisor, assuming
+    a Galois full extension, or losing retained/missing marks.
+  jobs:
+    birational-action-regularity:
+      state: open
+      task: Study primary literature on finite birational group actions, invariant polynomial rings and preserved
+        algebraic volume forms. Seek a theorem forcing affine regularity of a particular finite-order rational action
+        fixing the same Keller pair; distinguish subgroup deck symmetry from a Galois full extension. Return exact
+        theorem/version and every needed source hypothesis, or a precise mismatch.
+      next_test: Test the rational symplectic involution and the retained/missing swap control before recommending
+        an import. A regular action on another birational surface is insufficient; preserve the original C[x,y]
+        and every affine prime.
+- id: disjoint-boundary-retention
+  consumer: COVERING_CASE_ASSEMBLY
+  inputs:
+  - W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP
+  - COVERING_CASE_ASSEMBLY
+  target: Test whether disjoint actual missing primes provide a global source restriction excluding the finite retained-fibre
+    defect on an admitted common-prime class.
+  falsifier: An exact finite normal cover with an etale open of Euler characteristic1, disjoint missing primes and
+    divisible generic retained counts still has the required nondivisible finite defect.
+  strategy: research/coord-20260926/replenishment/whole-proof-gap-challenge.md
+  jobs:
+    disjoint-defect-countercontrol:
+      state: open
+      task: Independently reconstruct the exact disjoint-missing-prime source input and the full finite-stratum
+        retention formula. On a declared common-prime-divisibility class, first seek an exact algebraic countercontrol
+        with disjoint missing primes and the forced exceptional retained count; a permutation ledger is insufficient.
+        Alternatively prove a complete local-retention lemma using the unchanged source equations and every finite
+        branch.
+      next_test: The sharp punctured square-map control fails disjointness and is only a calibration. A countercontrol
+        retires disjointness alone; a source-derived obstruction may bypass central-action and later gate consumers
+        only on its fully admitted class. Do not claim generic divisibility, exhaustive source coverage or JC2 from
+        the Euler suffix.
+    same-normalizer-adapter:
+      state: open
+      task: On one selected residual carrier, construct commuting maps from the reviewed actual W16 normalizer/common
+        source frame to the complete covering record. Match actual prime valuations, residue maps, source opens,
+        retainedness, singular points and all q>1 cover fields. Identify one duplicated admission obligation this
+        exact adapter removes.
+      next_test: Return a proved same-carrier arrow or the first incompatible/missing datum. The auxiliary Kummer
+        cover is not the original normalizer, and q_chart is not a residue or covering degree. Stop if the adapter
+        only renames an already-known diagram.

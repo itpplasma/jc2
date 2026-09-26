@@ -251,7 +251,7 @@ packages:
       one_bottom_zero_result: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/result.md
       one_bottom_zero_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/freeze.json
       one_bottom_zero_review: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/review.md
-      one_bottom_zero_review_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/freeze.json
+      one_bottom_zero_review_freeze: research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/one-bottom-zero-full-array-20260925/review-independent-luna-low/provenance.json
       one_bottom_zero_source_line_exclusion: research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md
       one_bottom_zero_source_line_review: research/jobs/W16/injective-line-one-bottom-zero-20260925/review-independent-luna-low/review.md
       note: >-
@@ -877,14 +877,13 @@ packages:
       evidence_scope: The old A1/A0=p/(s-a)^2 branch cannot terminate. Imported author/Astra evidence; not fresh Luna
         certification.
     square-resonance:
-      task: Review the nonzero constant Wronskian-slope theorem and exact constant-profile adapter. For remaining quartic/sextic
-        slopes, derive a global restriction retaining the full zero divisor and omitted vertical fibre before any row
-        extension; rationalizing the vector field on its complement cannot erase that fibre. Keep the unchanged polynomial
-        Keller pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source membership/endpoints
-        and actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its exact adapter.
+      task: Fresh Luna review of the imported constant-slope theorem AND the nested quartic-refill all-degree exclusion,
+        including polynomial chart membership, degree-two/no-equilibrium exceptions and the monomial termination obstruction.
+        Preserve all source assumptions. If accepted, retire those exact branches and hand the surviving sextic field
+        to the global eigenfunction continuation; do not rediscover the buried quartic proof.
       state: narrowed
       result: research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/result.md
-      freeze: research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/freeze.json
+      freeze: research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/quartic-refill/freeze.json
       continuation: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md
       continuation_freeze: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/freeze.json
       continuation_review: research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/review-independent-luna-low/review.md
@@ -909,18 +908,14 @@ packages:
         block: no same-pair elimination or full-array construction extends the reviewed aligned (3,2,3) sample, and
         a uniform corrected J2 formula alone gives no uniform exclusion; the earlier displayed J2 formulas in the parent
         and full-array results are stale.'
-      next_test: Review the nonzero constant Wronskian-slope theorem and exact constant-profile adapter. For remaining
-        quartic/sextic slopes, derive a global restriction retaining the full zero divisor and omitted vertical fibre
-        before any row extension; rationalizing the vector field on its complement cannot erase that fibre. Keep the
-        unchanged polynomial Keller pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal source
-        membership/endpoints and actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its exact
-        adapter.
-      review: research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/review-abstract-independent-astra-xhigh/review.md
+      next_test: Start from the nested quartic candidate and explicit Euler jump-start packet when available. Constant
+        and quartic scopes need separate exact review receipts. The sextic global polynomial-eigenfunction problem remains;
+        neither a compatible field nor matching equilibrium spectra realizes a Keller pair.
       evidence_scope: Constant branch is excluded; quartic/sextic branches survive. Imported author/Astra evidence;
         not fresh Luna certification.
-      candidate: research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/result.md
-      review_policy: Fresh independent Luna reconstruction of this exact frozen scope before controller promotion; do
-        not repeat the superseded finite-prefix task.
+      candidate: research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/quartic-refill/result.md
+      review_policy: Fresh independent Luna; root/Astra verification is author evidence only.
+      strategy: research/coord-20260926/replenishment/idea-selection-w16.md
 - id: strict-source-obstructions
   target: Find new exact-J constraints for unbounded q=1 source profiles with G=gcd(d,deg_s(rho))>=3, using vertical fibres or delayed forcing; fixed-profile certificate experiments are retired as source targets.
   consumer: W16_INTEGRALITY
@@ -1444,3 +1439,63 @@ packages:
         Reviewed reduction: line injectivity is equivalent to the divided-difference pair generating the unit ideal;
         the chart restrictions repeat the same equations. No actual-source relation forces that certificate, and the
         formal collision control is not a Keller counterexample.
+- id: global-mechanism-literature
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_INTEGRALITY
+  target: Import a source-faithful global polynomial-vector-field theorem into the surviving repeated-root Euler
+    problem.
+  falsifier: The theorem assumes a complete flow, polynomial coordinate conjugacy, genericity, an absent invariant
+    fibre, or an unproved degree bound.
+  jobs:
+    polynomial-eigenfunction-theorems:
+      state: open
+      task: Study primary literature from polynomial vector fields, Darboux eigenfunctions and invariant algebraic
+        curves for a theorem constraining TWO global polynomial eigenfunctions with constant nonzero Jacobian and
+        repeated-root affine slope. Compare its hypotheses with the actual W16 m4/m6 field and both chart memberships.
+        Return at most three exact theorem statements with page/version and complete source adapters, or the first
+        failed assumption for each.
+      next_test: Prefer a uniform polynomial extension/equilibrium/leading-derivation theorem that treats the whole
+        repeated-root fibre. Verify on the positive Keller, zero-J full-power and arbitrary-jet controls. Rational
+        first integrals, local analytic normal forms and theorem names alone add no input.
+- id: global-mechanism-surveys
+  consumer: W16_INTEGRALITY
+  inputs:
+  - W16_INTEGRALITY
+  target: Use bounded exact/CAS and conditional numerical pilots only to discriminate global finite-polynomial mechanisms
+    on surviving source strata.
+  falsifier: The survey repeats an excluded profile, a local prefix, generic rank, independently chosen field coefficients
+    or an unverified numerical point.
+  strategy: research/coord-20260926/replenishment/cluster-surveys-w16.md
+  jobs:
+    euler-strata-pilot:
+      state: open
+      task: Freeze the complete source-derived Euler-field coefficient locus and exact review scopes before a bounded
+        CAS pilot. Remove constant/quartic branches only after their reviews. On the surviving sextic strata retain
+        the repeated-root fibre, all equilibria and no-equilibrium cases, and every necessary chart condition. Return
+        a complete exact residual parameter component or an exclusion certificate; matching spectra alone is not
+        a polynomial eigenpair.
+      next_test: Use the exact jump-start coefficient table when available. Split only disjoint declared parameter
+        strata. Stop once a compatible global field is isolated; pass it to full polynomial eigenfunctions instead
+        of extending local jets. Any acluster/scluster pilot first checks actual software, allocation and limits;
+        none was launched in this strategy wave.
+    full-support-compatibility-pilot:
+      state: open
+      after:
+      - W16/global-mechanism-surveys/euler-strata-pilot
+      task: For one exact residual field component, impose its global polynomial eigenfunction equations simultaneously
+        with the complete P,Q-induced field identity, full Jacobian, power support and both chart memberships. Test
+        the all-support augmented compatibility on every pivot patch for at most two explicitly admissible degree
+        labels, with independent exact reconstruction.
+      next_test: A finite certificate proves only its declared scope. Continue only if it exposes an exceptional
+        component or a candidate degree-uniform identity; stop before default degree escalation. Retain discarded
+        denominators and all nonzero conditions, and use positive Keller and false finite-jet controls.
+    numerical-exceptional-strata:
+      state: blocked
+      task: Given an unresolved frozen finite FULL-system compatibility component and a named generic obstruction
+        to falsify, use a bounded numerical continuation pilot solely to find a reconstructible exceptional locus
+        or countercontrol. Keep every original equation, endpoint and nonvanishing condition.
+      next_test: Blocked until that explicit residual system and discriminator exist. Start with at most two systems,
+        four documented seeds each and32 paths each under the strategy pilot cap; exact algebraic reconstruction
+        and an independent full-system check are mandatory. Numerical nonexistence, small residuals or failed reconstruction
+        give no verdict.

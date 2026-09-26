@@ -742,3 +742,23 @@ packages:
         formula bound residual (7).
       state: open
       falsifier: (7) remains unbounded under both sign hypotheses.
+- id: paired-section-admission
+  consumer: UFC_SIGN
+  inputs:
+  - UFC_SIGN
+  target: Preserve a concrete global polynomial-section separator idea without pretending its complete source cluster
+    has been supplied.
+  falsifier: The proposed matrix uses only carrier sections, omits affine poles, changes support with the jet order,
+    or its Jacobian span contains1.
+  strategy: research/coord-20260926/replenishment/idea-selection-b0.md
+  jobs:
+    cluster-jacobian-separator:
+      state: blocked
+      task: Given a fully admitted original-plane blowup cluster and justified finite polynomial supports for both
+        outputs, form the exact Jacobian image with all endpoint, affine-offset and marked boundary rows. Seek a
+        separating linear functional annihilating that image but not1; linear-span membership is not decomposable
+        pair existence.
+      next_test: Blocked on the complete actual source-cluster/support adapter. Abstract boundary numbers and the
+        rational carrier are not that input. Reopen with ordered blowups, both pole divisors, all branches and original
+        affine regularity; if no separating functional exists, stop this linear mechanism rather than enlarge a
+        cutoff.

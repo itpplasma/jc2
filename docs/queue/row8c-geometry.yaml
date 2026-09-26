@@ -847,3 +847,41 @@ packages:
         substituting (z^2+1).
       state: open
       falsifier: the target conductor or the chart delta is equated with the source-curve conductor.
+- id: m9-joint-source-graph
+  consumer: ROW8C_GEOM_CONSUMPTION
+  inputs:
+  - ROW8C_DISTINCT_IMAGE_SECTOR
+  target: Test joint original-coordinate and complete cofactor information lost by marginal eliminants and scalar
+    boundary budgets on the admitted m9 source.
+  falsifier: The alleged new mixed relation reduces to the existing Jacobian/gradient equations, a norm identity,
+    the sharp degree floor, or arbitrary finite-jet lifting.
+  strategy: research/coord-20260926/replenishment/idea-selection-geometry.md
+  jobs:
+    cofactor-coupling:
+      state: open
+      task: Couple both primitive coordinate eliminants E_x and E_y through the actual graph ideal (U-P(X,Y),V-Q(X,Y))
+        in the same source field; independent root pairings are forbidden. On one common resolution retain the entire
+        nodal pullback Q^2-P(P+1)^2, every actual cofactor, all retained/missing primes and source/target infinity.
+        Derive a mixed coefficient or module constraint beyond the marginal eliminant and complete factor-gradient
+        identities, and test its persistence for one finite pair at arbitrary degree.
+      next_test: First decide whether the mixed relation adds any information after the full source equations. Test
+        against the degree46 scalar family at its missing pair-realization gate, the sharp polynomial non-Keller
+        Q=x^a*y-1,P=xQ family, and exact two-chart jets. Return an exact new restriction with a support-persistence
+        argument or a scoped reduction/no-go; no degree-ceiling search or invented source realization.
+- id: joint-graph-literature
+  consumer: ROW8C_GEOM_CONSUMPTION
+  inputs:
+  - ROW8C_DISTINCT_IMAGE_SECTOR
+  target: Find a mixed source-graph restriction beyond sharp scalar elimination and conductor budgets.
+  falsifier: The claimed input uses only determinant degrees, separate coordinate covers, generic projections or
+    one unmarked conductor sum.
+  jobs:
+    double-point-conductor-theorems:
+      state: open
+      task: Study primary singularity and elimination literature on double-point schemes, conductors, polar varieties
+        and finite-map graph algebras. Seek an exact relation between both original-coordinate eliminants and full
+        factor/cofactor normal data on one source, with all finite and infinity branches. Return a theorem and exact
+        m9 source adapter, or the failed hypothesis; preserve m7 as a separate scope.
+      next_test: Require mixed multiplication or extension information absent from marginal characteristic polynomials.
+        Test against the sharp degree46 scalar family at its missing realization gate and the polynomial non-Keller
+        eliminant control. A repackaged genus inequality is not new input.

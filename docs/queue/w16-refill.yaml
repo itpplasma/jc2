@@ -131,12 +131,11 @@ packages:
         transfer without its exact adapter.
       state: narrowed
       falsifier: A degree ceiling replaces the actual membership cancellations or a bounded rank calculation is universalized.
-      next_test: Audit the uniform all-support linear reduction and exact converse. Then, as the full P array varies,
-        test augmented compatibility minors on every pivot patch or derive an identity forcing the unique kappa numerator
-        to vanish, retaining both endpoints and all nonzero conditions. Constant rank of M or one generic pivot cannot
-        exclude a profile. Keep the unchanged polynomial Keller pair over C, complete finite P,Q arrays, exact nonzero
-        Jacobian, all literal source membership/endpoints and actual missing primes; no q=1-to-q>1 or source-to-cover
-        transfer without its exact adapter.
+      next_test: Fresh Luna review of the complete all-support linear reduction and its converse. Then express the repeated-root
+        Euler constraints from W16/delta-one-survivor-lifts/square-resonance in M(P)v=b(P) on EVERY maximal-minor patch,
+        keeping the unique Jacobian coordinate and both membership endpoints. Seek a uniform identity forcing kappa=0
+        or an exact surviving stratum. Constant rank, one generic pivot and independent rootwise constants are not the
+        discriminator.
       result: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/result.md
       review: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra.md
       freeze: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/freeze.json
@@ -145,6 +144,7 @@ packages:
       candidate: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/result.md
       review_policy: Fresh independent Luna reconstruction of this exact frozen scope before controller promotion; do
         not repeat the superseded finite-prefix task.
+      strategy: research/coord-20260926/replenishment/idea-selection-w16.md
     prefix-lift-boundary:
       task: Impose the proved first-face divisibility locus, then test the explicit common-root principal-part class
         including its boundary component against the complete pair. Do not choose constants independently at roots.

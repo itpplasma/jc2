@@ -212,3 +212,39 @@ packages:
       candidate: research/jobs/VALUATIVE_DYNAMICS/normalized-curve-collision/same-source-consumer/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+- id: marked-two-point-boundary
+  consumer: VALUATIVE_DYNAMICS
+  inputs:
+  - VALUATIVE_DYNAMICS
+  target: Preserve the two-projection separation-cost observable, conditional on a independently source-forced boundary
+    budget.
+  falsifier: The allowable pole divisor is chosen after a separation certificate or a missing/missing boundary limit
+    is counted as a retained collision.
+  strategy: research/coord-20260926/replenishment/idea-selection-dynamics.md
+  jobs:
+    separation-budget-admission:
+      state: blocked
+      task: On the normalized complete off-diagonal source correspondence, with both projections and every boundary
+        stratum marked, test a source-forced effective pole divisor D for a certificate a*(x1-x2)+b*(y1-y2)=1. Retain
+        codimension-two matching and distinguish retained/missing, missing/retained and missing/missing limits.
+      next_test: Blocked until an explicit allowable D is derived independently from the original polynomial source.
+        The unbudgeted unit-ideal statement is already implied by global etaleness. Reopen only with that input
+        and test G=(x,xy^2+y), the exact-J torus control, and the Henon calibration at their separate failed hypotheses;
+        do not request unbounded iteration or a generic collision theorem.
+- id: separation-budget-literature
+  consumer: VALUATIVE_DYNAMICS
+  inputs:
+  - VALUATIVE_DYNAMICS
+  target: Find a noncircular source-derived bound for the fully marked two-point separation certificate.
+  falsifier: The pole divisor is selected after the Bezout certificate, or the estimate grows without relation to
+    the actual source obstruction.
+  jobs:
+    effective-separation-theorems:
+      state: open
+      task: Study primary effective algebraic geometry and compactification literature for degree or pole bounds
+        on Bezout/separation certificates on the normalized source double-point correspondence. State the bound
+        in original polynomial-source data before choosing the certificate; retain both projections, codimension-two
+        matching and every boundary stratum. Return the exact theorem and adapter or a scoped no-import result.
+      next_test: Determine whether the resulting explicit upper bound can conflict with a marked lower cost, rather
+        than merely certify the already-known unit ideal. Test G=(x,xy^2+y), the exact-J torus map and an automorphism
+        separately; do not infer a uniform orbit budget from an iteration-dependent degree bound.

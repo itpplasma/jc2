@@ -93,7 +93,7 @@ metadata:
   last_strategy_round:
     date: '2026-09-26'
     base: ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3
-    path: research/coord-20260926/replenishment/grand-strategy-ultra.md
+    path: research/coord-20260926/replenishment/controller-strategy.md
     method: Astra Ultra strategy and author wave; controller consumes exact independently reviewed scopes. Existing dispatch selects highest
       current consumer leverage; priors retained.
     outcome: Reviewed bottom and boundary gates retire both Poisson proposal families. Imported affine-positive-profile exclusion registered.
