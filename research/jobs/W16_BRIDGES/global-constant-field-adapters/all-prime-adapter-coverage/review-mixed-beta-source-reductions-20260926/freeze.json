@@ -1,0 +1,15 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "input_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-source-reductions-20260926.md",
+  "input_sha256_at_base": "56b183c876ece799dac5ba74ef64bae55dfbed6dbedf053bbcc560833e6f7251",
+  "reviewed_scope": [
+    "Theorem A: deg(beta)=q+e+1 simple-pole source adapter and all-order equality of source intersections",
+    "Section 3: q=3,e=2 explicit family dichotomy"
+  ],
+  "excluded_scope": [
+    "Section 5 high-tail theorem",
+    "all other claims in the mixed-beta source reductions packet"
+  ],
+  "verdict": "PASS WITH SCOPE",
+  "review_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/review-mixed-beta-source-reductions-20260926/review.md"
+}

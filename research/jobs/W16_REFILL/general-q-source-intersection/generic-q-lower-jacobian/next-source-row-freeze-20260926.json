@@ -1,0 +1,30 @@
+{
+  "job": "W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "disposition": "narrowing/block",
+  "promotion": false,
+  "result": {
+    "path": "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/next-source-row-20260926.md",
+    "sha256": "f9bc9cce9abb81d7bde59c2dafb801e0b32df902d72502ed4a6f6bb479f26611"
+  },
+  "inputs": [
+    {
+      "path": "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/full-system-branch-audit-20260926.md",
+      "sha256": "544e52b066f7a18971315348a56932ac67fd6b1b08eca3c8676fc41a50d87991"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/source-lower-row-reduction-20260926.md",
+      "sha256": "78f39eb50654a7e57dbc2114daa1810057c3e3e55bea66a849e16968c515bc21"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/full-system-split-20260926.md",
+      "sha256": "4c896c47b6012cf45c51da5db9dd46f82132c36fce6eed97ed4c0d9c17e63aed"
+    }
+  ],
+  "worktree_patch": {
+    "path": "next-source-row-20260926.patch",
+    "sha256": "c4a1f6eafb15ac77cd9ba092a7a9237d631dc9136dc05f073a10179aba013b81",
+    "note": "git diff --no-index of the uncommitted result file against /dev/null; result SHA-256 is listed separately"
+  },
+  "status": "worker evidence only; no staging, commit, independent review, or promotion"
+}

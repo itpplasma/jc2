@@ -1,0 +1,21 @@
+{
+  "job": "W16_REFILL/general-q-source-intersection/e2-mixed-support-operator",
+  "worker": "worker7-next-jacobian-row-20260926",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "inputs": {
+    "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/worker6-lower-row-test-20260926.md": "c14ba592ba8ff51905d3b028236d287764dbca20b6f2a1b527af9da0971473b6",
+    "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/same-array-lower-row-coupling-20260926.md": "6e83bd2386569899296edb47d0f1595f711e9182454e66bcfd1b417f0041c868",
+    "research/coord-20260926/proof-paths/w16-assembly.md": "9830e9b197dcf5cbac48eb528e576ad84e85ef0c443e53da2156f7658e8a5d10"
+  },
+  "result": {
+    "path": "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/worker7-next-jacobian-row-20260926.md",
+    "sha256": "7aa0c117958fa28eaf9e7c001b6e0bf8a0ccfd85ecc3e23a9c973fbe52cac7e8",
+    "disposition": "precise block; next exact-J coefficient written for the same source arrays"
+  },
+  "worktree_patch": {
+    "path": "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/worker7-next-jacobian-row-20260926.patch",
+    "sha256": "6e0ada9926fc93805135403e34bc25d07ebf7c12d3d180e8f16b93f9e07aaf85"
+  },
+  "status": "worker evidence only; no commit, review, or promotion"
+}

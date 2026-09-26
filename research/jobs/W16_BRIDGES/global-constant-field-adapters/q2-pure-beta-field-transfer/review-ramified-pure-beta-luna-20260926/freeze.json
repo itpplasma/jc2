@@ -1,0 +1,18 @@
+{
+  "review": "independent mathematical audit of the ramified pure-beta normal form and two-ended descent",
+  "reviewer_role": "independent worker; no promotion authority",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "inputs": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/ramified-pure-beta-descent-20260926.md",
+      "sha256": "f1eca5b818738da4f736c6d896d458adcae95916b70faa38a8878bb6cfa2c7b0"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/two-ended-descent-20260926.md",
+      "sha256": "14a8987296f1a2f14ed83e60021edf1f50f7caf497d1a88ad4ea140f10aa7394"
+    }
+  ],
+  "scope": "Pure-beta actual chart x=u^(-q), y=u^(q+e)c-u^e with positive coprime q,e; source-ring adapter, extreme-weight argument, legal integral-power descent.",
+  "outcome": "PASS WITH SCOPE",
+  "boundary": "Does not exclude terminal nondividing h,k>=2; does not prove a mixed-beta adapter, source-wide selector, or W16/JC2 conclusion."
+}

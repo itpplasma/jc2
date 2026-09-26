@@ -1,0 +1,32 @@
+{
+  "task": "W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "result": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/result-ell4-ramified-profile-wave10.md",
+  "result_sha256": "43ca827ec810726e4827a248eb5da08a3dc739ef892e8c7d2226b0a64206dbe3",
+  "result_patch_sha256": "eb1d936e439c1a38755814f75d5907087fdedc43731697152c969c56b999d862",
+  "patch_digest_method": "SHA-256 of `git diff --no-index -- /dev/null <result>` output; result was untracked at freeze time",
+  "prior_inputs": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/result-ell3-membership-wave7.md",
+      "sha256": "0fbde3c503738a656dc7b199096c4de7c90af7af7b65f18c7a0faae37fc6bac4"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/independent-chart-field-audit-20260926/result.md",
+      "sha256": "71e90fcca06ce11143c1af74ecefa29434edb22c8426c53575b712da7f8f607f"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md",
+      "sha256": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "sha256": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173"
+    }
+  ],
+  "review_status": "pending fresh independent Luna review; prior ell=4 exclusion failed audit and is withdrawn",
+  "promotion": "none",
+  "scope": "Conditional membership narrowing only for q_chart=1, e=2, beta(w)=w, ell=4 with actual chart admission and same-source compression: a3(a)=a3'(a)=0. No accepted exclusion, universal selector, or W16 conclusion.",
+  "verdict": "FAIL WITH SCOPE",
+  "audit_note": "Withdrawn bridge: constant J(P,Q) and V(P)=hP,V(Q)=kQ do not imply det(DV)=hk at every source point; the nonlinear Keller-automorphism counterexample is recorded in the result."
+}
