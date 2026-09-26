@@ -98,3 +98,48 @@ mathematical bridge is to eliminate these equations with the full same-pair
 power/Jacobian coefficient arrays (including `P_0,P_1,Q_0,Q_1`) or construct
 one complete compatible array. Nothing here promotes the conditional chart
 carrier, proves universal source coverage, or changes W16 status.
+
+## Continuation audit: top rows and endpoint coupling
+
+The only single-term factored membership rows are the top rows `j=p` and
+`j=q`. They can be evaluated exactly without introducing quotient arrays.
+Since `P_p=alpha*r^h` and `U_P | P_p`,
+`deg(Ptilde_p)=h*deg(r)-kappa_P`; therefore
+
+```text
+ord_(u=0) Htilde_p^P = 3*p - h*deg(r) + kappa_P.
+```
+
+The required order `>=kappa_P` is exactly `h*deg(r)<=3*p`, or
+`deg(r)<=3*d`. Likewise the Q top row reduces to `deg(r)<=3*d`. Thus these
+two rows recover the already-known membership degree envelope and cannot
+sharpen the content-root budget. This calculation remains valid for
+nonempty content and becomes the ordinary top-row membership condition at
+`Pi=1`.
+
+The first potentially new factored row is `j=p-1` (or `q-1`): it mixes the
+leading quotient tail with the otherwise free coefficient
+`Ptilde_(p-1)` (respectively `Qtilde_(q-1)`). Its low-order equations alone
+do not determine either term. The exact exceptional rows retain the form
+
+```text
+H_0^P = P_0(1/u) + sum_(m=1)^p (-1)^m u^(2*m) P_m(1/u),
+H_1^P = u^3 P_1(1/u) + sum_(m=2)^p (-1)^(m-1)*m*u^(2*m+1) P_m(1/u),
+```
+
+with analogous Q formulas. Here only `Pi_P | P_0` and
+`Pi_P^2 | P_1` are available; replacing these rows by divisibility by
+`U_P` would be invalid. Their coupling to the factored rows is through the
+full power/Jacobian arrays and the endpoint residues at content roots. No
+coefficient-independence claim follows from their count. I did not find a
+valid elimination of that coupled system or a terminated array attaining
+the budget.
+
+**Continuation disposition: precise block remains.** The top-row reduction
+is an exact narrowing of the assigned discriminator: any sharper result
+must use at least one non-top H row together with the nonlinear same-pair
+identities or endpoint data. The next falsifier is an exact elimination of
+the `j=p-1,q-1` rows against those identities (preserving the separate
+`j=0,1` rows), or a complete terminated array satisfying the whole system
+at the budget. No verifier or independent review was run for this capsule;
+the conclusions here are direct coefficient computations only.

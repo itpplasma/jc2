@@ -1,0 +1,24 @@
+{
+  "task": "W16 c2-nonzero two support cuts",
+  "created": "2026-09-26",
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "status": "SCOPED_TWO_CUT_CHARACTERIZATION_NO_FULL_CONCLUSION",
+  "scope": "Same selected [3,1], delta=1, c2!=0 carrier; retain all coefficients and exact H rows; analyze n=w+2,w+3.",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d",
+    "research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md": "e61cc4acc768ae8e2b57edb368d80bd035d2b303e121b2145b75a95ae87d307c"
+  },
+  "candidate": {
+    "result": "result.md",
+    "result_sha256": "94466cf9b84e66b4ca039e10301337c3372ae962f7c44ce1ce8798f08353805c",
+    "patch": "candidate.patch",
+    "patch_sha256": "39e422503522246d7f09ce99284a2ce43ddb14e372ebdeb4f97125a25c158e9b",
+    "patch_scope": "New result.md only"
+  },
+  "verification": "No independent verifier or fresh review. Inherited exact finite-control checker does not verify the generic characterization.",
+  "nonclaims": [
+    "No arbitrary-parameter incompatibility proved.",
+    "No full compatible array, uniform exclusion, promotion, or W16/JC2 conclusion."
+  ]
+}

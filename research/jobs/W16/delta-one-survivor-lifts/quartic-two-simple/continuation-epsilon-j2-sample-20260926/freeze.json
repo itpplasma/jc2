@@ -1,0 +1,20 @@
+{
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "scope": "W16_INTEGRALITY; fixed q_chart=1,n=3,beta=s sample d=4,h=2,k=5,a=0,epsilon=1; nonzero Jacobian normalization kappa=-2; necessary rows only; no promotion",
+  "inputs": {
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-r2-j2-20260926/result.md": "de8bbc02a526e9038cd281f5470d44b4c570f59db37952f6a164af28374d5caa",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+  },
+  "artifacts_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/result.md": "07d57d783b960d55c752ad09751c055a94e022e1ad5c8c638b2e749d90464448",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/verify_sample.py": "5f9a28b0299b79c600cc4d8b77b2f3fed4056a468d82b55017c8bb400ecdb61d"
+  },
+  "patch_sha256": "beb9b422618be19a5677d127ae21857ac6f915a3ad2927d4a9786b81ff941606",
+  "verification": {
+    "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/verify_sample.py",
+    "exit_code": 0,
+    "result": "Exact SymPy matrix ranks: 38, augmented rank 38; 58 variables, nullity 20.",
+    "scope": "J2 and literal H^W_12 necessary rows only; no R28 support or endpoint elimination."
+  },
+  "disposition": "narrowing; independent review required"
+}

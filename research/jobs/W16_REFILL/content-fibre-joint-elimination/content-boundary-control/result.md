@@ -80,3 +80,30 @@ The assigned universal discriminator remains open: allow the full family of
 first-layer solutions and couple R2/E2, all array coefficients, both
 endpoint slope/residue systems, and every literal `H` row on the same pair.
 No promotion or shared-state edit was made.
+
+## Family-wide R2 consequence
+
+For an arbitrary polynomial first layer satisfying the first power row, write
+`A_1=f` and `B_1=(3/2)r f`. Keeping `A_2,B_2` free, the exact R2 equation is
+
+```text
+2r B_2 - 3r^2 A_2 = (3/4) f^2.                 (R2-family)
+```
+
+Consequently any polynomial lift through R2 requires `r | f^2`. In this
+profile `r=s^3(s-1)`, so `s^2(s-1) | A_1`. The forced multiplicities are
+`ord_0(A_1)>=2` and `ord_1(A_1)>=1`; at a multiple root these follow from
+`2 ord_a(A_1)>=ord_a(r)`. This family-wide condition is compatible with both
+candidate content endpoints: the P-content endpoint already requires
+`A_1(a)=A_1'(a)=0`, and at a Q-content endpoint the high `t` rows of P vanish,
+including `A_1(b)=0`. Thus R2 adds a genuine restriction on a free first layer,
+but its forced endpoint zeros do not exclude either kind of content fibre.
+
+There is no implied solution of R2 solely from this divisibility: polynomial
+`A_2,B_2` must solve the full identity (R2-family), then `E_2`, later power and
+Jacobian rows, both fibre specializations, and all literal membership rows
+must still hold on this same pair. The previous fixed-representative E2
+exclusion remains conditional on that representative. For `Pi=1`, the
+content-endpoint requirements are absent; (R2-family) remains a power-row
+condition, not an endpoint obstruction. No finite prefix has been promoted to
+a full source pair.
