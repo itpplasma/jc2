@@ -4,7 +4,7 @@
   "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
   "head_at_freeze": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
   "lead_result": "research/jobs/W16_REFILL/d1-obstruction-operator/lead-wave8-20260926/result.md",
-  "lead_result_sha256": "1f1f4988fdf0c0fefdefd9bb453771dcd21a993499493898d9024b0e74e91320",
+  "lead_result_sha256": "5f9898189c3b6db85141ff9c6061a685039a9c5f05c67198a9fc74be5772e81b",
   "worker_evidence_patch_sha256": "e9890f742fca758857e6794c742c120b0bc4de048acd7cc72230e2e011b30c83",
   "patch_scope": "Staged worker evidence paths for the six changed capsules; second-layer-quotient reuses committed input and has no wave-8 patch.",
   "worker_ids": {
@@ -17,8 +17,23 @@
     "row-return-semigroup": "/root/wave8_lead2_integrality/w16_row_return"
   },
   "review_status": {
-    "membership-end-row-rank": "fresh independent Luna review pending",
-    "rootwise-to-global-image": "fresh independent Luna review pending"
+    "membership-end-row-rank": {
+      "status": "PASS WITH SCOPE",
+      "review": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/review-independent-luna-wave8-20260926/review.md",
+      "review_input_commit": "b83435214d2188ae70da7f3ce306313b88cd73e1",
+      "review_input_result_sha256": "2315491261730f916346737687914a465d689444fa0d8396420629a59242382f",
+      "history": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/review-independent-luna-wave8-20260926/review-initial-incorrect-20260926.md",
+      "review_output_sha256": "31e40866be3d017117e258844f1a9e3fe5b79d0c92221bd19ee0e0f6170fc12b",
+      "review_freeze_sha256": "4f921577caaf73119a594b16dd79caabf38e377ec18f49c02d160a454269886b"
+    },
+    "rootwise-to-global-image": {
+      "status": "PASS WITH SCOPE",
+      "review": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-root-multiplicity-endpoint-20260926/review-independent-luna-wave8-20260926/review.md",
+      "review_input_commit": "b83435214d2188ae70da7f3ce306313b88cd73e1",
+      "review_input_result_sha256": "44b1039b962fb07933108317959873b7589b5498f4a811d8c53df616a467f896",
+      "review_output_sha256": "a9a52797f5dc307144a27e6efd51da633691d8ab5e2ec3fdcc713cad47997ddc",
+      "review_freeze_sha256": "4575807f8438981db144b71c836f6f24d03ed03b1b85e92aa32adaa2df1edbc9"
+    }
   },
   "nonclaims": [
     "No uniform W16_INTEGRALITY exclusion",

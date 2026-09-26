@@ -1,0 +1,10 @@
+{
+  "review": "PASS WITH SCOPE",
+  "reviewer": "independent Luna",
+  "base_commit": "b83435214d2188ae70da7f3ce306313b88cd73e1",
+  "artifact_base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "result_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-root-multiplicity-endpoint-20260926/result.md",
+  "result_sha256": "44b1039b962fb07933108317959873b7589b5498f4a811d8c53df616a467f896",
+  "scope": "fixed same-array d=1, p=2, q=3, deg(r)=3 system over C with R0-R2 and the retained endpoint kappa!=0",
+  "status": "independent mathematical review; review input frozen at exact committed result"
+}

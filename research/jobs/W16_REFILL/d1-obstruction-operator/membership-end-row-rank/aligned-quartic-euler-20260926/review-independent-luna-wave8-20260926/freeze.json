@@ -1,0 +1,20 @@
+{
+  "date": "2026-09-26",
+  "reviewer": "independent Luna",
+  "input_commit": "b83435214d2188ae70da7f3ce306313b88cd73e1",
+  "artifact_scoped_base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/worker-audit-20260926.md": "2315491261730f916346737687914a465d689444fa0d8396420629a59242382f",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/result.md": "a9d0d037542c94975999a40e201484b35c528a43c5902ad8437f20d7d51c025d",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/lead-synthesis-20260926/result.md": "9016422de0bc17f34b3515e0216a5b7e76e7f92a72f52b11da27ef560e4bc5ec",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/lead-wave8-20260926/freeze.json": "307e4c636e7b5a3a0e38cade897ce1fb324c73814be28cb3539cc8bf39c52675"
+  },
+  "review": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/review-independent-luna-wave8-20260926/review.md",
+  "review_sha256": "31e40866be3d017117e258844f1a9e3fe5b79d0c92221bd19ee0e0f6170fc12b",
+  "review_worktree_patch_sha256": "1b779dc76dc1f7b08f3b27a84df700a28e897ba349aebb8446be3faed3a96d3d",
+  "review_history": "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/review-independent-luna-wave8-20260926/review-initial-incorrect-20260926.md",
+  "review_history_sha256": "e0ff653b899ec2c04285889d133ea11af42aed482751cc8d24422a1006a44fb2",
+  "revision_note": "Initial review objected to the formal coordinates because it incorrectly gave z=s^3*t linear weight 5. Corrected review verifies E(z)=z*(5+2*beta+C*z) and the displayed coordinates.",
+  "verdict": "passes for the claimed exact aligned profile; all-pivot implication follows from the global contradiction.",
+  "scope": "Aligned (3,2,3) profile only; no broader W16, transfer, or integrality conclusion. No source changes, commit, push, or promotion."
+}
