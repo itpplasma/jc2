@@ -1,0 +1,42 @@
+{
+  "read_base": "64b8d24ec9b478138f3d3916d8f1fdee30d1ffd0",
+  "universal_target": "U2",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "status": "AUTHOR-PROOFS-PENDING-INDEPENDENT-REVIEW",
+  "artifacts": {
+    "fixed-degree-node-amplification-20260926.md": {
+      "sha256": "1541d862223b63bf04928d17d815cdb3acb8cd89871b1f3d5fdfbbada134827b",
+      "git_blob": "6dc43bc293012440324afc6a60722cf573f1290d",
+      "bytes": 20469
+    },
+    "check_fixed_degree_geometry.py": {
+      "sha256": "1169e3dc8d2d73e499f90f8ce1d58dd9e73b90fdb1a03d080032572f6793f838",
+      "git_blob": "db7705fe29ce73e5effaa925fb3698ec1b9335e5",
+      "bytes": 9565
+    },
+    "check_fixed_degree_geometry.checks.json": {
+      "sha256": "8c27097149e354bce575e3aa8e4b309fadb5b2938763ebcd2edf5fea588fa390",
+      "git_blob": "5f7f3d31df9f11bffc17d5a0ccd17ea2053219bb",
+      "bytes": 3936
+    }
+  },
+  "verification": {
+    "status": "PASS",
+    "assertions": 139,
+    "sympy": "1.14.0",
+    "command": "python3 check_fixed_degree_geometry.py",
+    "scope": "Exact finite interpolation, first-jet, inverse and declared control checks; not independent geometric review or a Keller counterexample."
+  },
+  "boundary": "No bound on affine nodes in terms of field degree is proved. No JC2 or W16 closure. Polynomial degree may grow. Every constructed example is conditional on an original counterexample.",
+  "external_dependencies": [
+    {
+      "source": "Borisov-Gabber-Vasiu, arXiv:2609.05746v1",
+      "scope": "Corollary 11.4, printed p.55; statement and displayed proof read via primary PDF/page image.",
+      "local_copy": false
+    },
+    {
+      "source": "Stacks Project, tag 03GV",
+      "scope": "Normalization commutes with smooth base change; statement and proof read."
+    }
+  ]
+}
