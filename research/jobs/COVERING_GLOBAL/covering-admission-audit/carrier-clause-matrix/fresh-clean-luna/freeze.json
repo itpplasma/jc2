@@ -1,0 +1,68 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix",
+  "artifact": "result.md",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "base_was_HEAD_at_start": true,
+  "base_status_clean": true,
+  "inputs": [
+    {
+      "path": "docs/target.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "research/coord-20260926/proof-paths/covering-assembly.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/review-independent-luna-low/review.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "29c53adfeafee6ed253e8f3d10f163dc61ebc8eed0847f0cf351b8faae03633c"
+    },
+    {
+      "path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "cb28d677a67e43b0474cb0c002d7dc1d53b9e222f66fbb1c8b7432e25fbe6a89"
+    },
+    {
+      "path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "f4ba20f5f0f68e700287fe03190139662f70f0cb41ed51fdacc702d14478e78f"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/lead-integration-20260926/result.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "399404bf3cb9d2942ad94a2d60c62a175b78213c856836e1d951b57a8452babc"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/result.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "774fbae1d403cc47312b4d146698b44f982117d1ebc7b8edbaec72a3994770b6"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r6-deep/r6-independent/review-independent-luna-low/review.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "eda76884a03f9c7926a312b991154a440588f171f3eb7ebda1bfdef9a4a94691"
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/central-gate/one-orbit/astra-ultra-wave-20260926/result.md",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "09be1b68db9e6c850823d6801ece5c28155671ae14ce542c31aa2ecdab9e33fc"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "source": "worktree@8f80d6be36f361b5f86190bea776a5c936a6eca6",
+      "sha256": "6c376fe81112205abbd4c7d0403c20e7924290b92b8deb9dea447499c7a3c9b2"
+    }
+  ],
+  "result_sha256": "1a9b64e08598dface98be9360adb2e74a4fe4a3c2634f54a8e863cabcae66d1a",
+  "scoped_patch_format": "git diff --no-index --binary /dev/null result.md (result artifact only)",
+  "scoped_patch_sha256": "b1ce92071c1e9129ab167c2dcfbfe4c6a921d10a70aabcbc5fc1185c717789af",
+  "scope": "fresh-clean-luna/ only; no shared-state edits"
+}

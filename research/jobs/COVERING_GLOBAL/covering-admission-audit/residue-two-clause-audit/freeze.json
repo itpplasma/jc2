@@ -1,0 +1,10 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-admission-audit/residue-two-clause-audit",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree_patch_sha256": "d628986e57b148caf7bcae0ea85a9872721128d8cc42af2ea121e0b4eb890414",
+  "worktree_patch_scope": "git diff --no-index --binary /dev/null result.md; this capsule result only",
+  "artifact_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/residue-two-clause-audit/result.md",
+  "artifact_sha256": "820e16db1551f8833dfc914a45775c127492e36d9221b6056f3a107687e1850f",
+  "disposition": "scoped no-go for transferring the archived author proof; no source existence/exclusion claim and no per-prime cap after deleting E",
+  "review_status": "author proof remains unreviewed; current scope packet review validates scope only"
+}

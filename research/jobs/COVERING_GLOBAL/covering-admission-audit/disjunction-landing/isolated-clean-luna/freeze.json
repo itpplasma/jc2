@@ -1,0 +1,30 @@
+{
+  "task": "COVERING_GLOBAL/covering-admission-audit/disjunction-landing",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree": "/tmp/jc2-wave7-lead7-disjunction-20260926",
+  "initial_worktree_clean": true,
+  "result": "research/jobs/COVERING_GLOBAL/covering-admission-audit/disjunction-landing/isolated-clean-luna/result.md",
+  "result_sha256": "38ac3a6889c18e7480f7bfd76057b3f63cd69316ccd15568df986f0970c857e4",
+  "scoped_patch_digest": {
+    "algorithm": "sha256",
+    "scope": "git diff --no-index --binary /dev/null result.md (result addition only; freeze excluded)",
+    "value": "167d1385d29b9084b2262fdeb4622e60686bb6b3cad0d1eb76ec9609a888b77e"
+  },
+  "historical_route": {
+    "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+    "path": "docs/route-ledger.md",
+    "git_blob": "ab0c4bb99fd1ed7b8c316f3b45eeac182788ad83"
+  },
+  "inputs": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260926/proof-paths/covering-assembly.md": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1",
+    "research/jobs/COVERING_GLOBAL/exhaustive-cover/partition-predicates/result.md": "6fb7b3dae6b633e1d22a23e3fad67f7429c81feb9fafb37ff5f7f7be4b3403bc",
+    "research/coord-20260922/g0-closure-review/review.md": "27b569702d9373dac4ba96eed054244c973a30932cd70bc43680c1525246146c",
+    "research/jobs/COVERING_GLOBAL/exhaustive-cover/r1-prefix/result.md": "4268edb561d1ec71c50036a7bf3440a399bf378f612181bbde6ac551748dd2ef",
+    "research/jobs/COVERING_GLOBAL/exhaustive-cover/r2-prefix/result.md": "d2d9623a22905e639c822b168343c1a32c122265ecf96376c443743e70ab6a4a",
+    "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e01394f92cb7abca00394",
+    "research/jobs/COVERING_GLOBAL/r6-deep/sp3/result.md": "cf6e68652ae148e62b6b8fb239a673a4226269f2a1079da2b2bf535c5824ef56",
+    "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md": "3936c9b09e027e4f87798e8c421236aa321f070bd5714e6d17a124e7f798a584"
+  }
+}

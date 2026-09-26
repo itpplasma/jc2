@@ -1,0 +1,17 @@
+{
+  "job_id": "COVERING_GLOBAL/covering-admission-audit/singular-normalizer-test",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree_patch_sha256": "ef5bdae752e44433d804568585345e90fc121716f39097ff6d3acfacc9a0f8b1",
+  "artifact_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/singular-normalizer-test/result.md",
+  "artifact_sha256": "59e96532d3a40c639e380b6b05036b9c7071e4711ae86eea681c824768f1d674",
+  "candidate_patch_scope": "git diff --binary --no-ext-diff -- assigned result.md; no shared state edits",
+  "inputs": [
+    "research/jobs/COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/result.md",
+    "research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/result.md",
+    "research/jobs/COVERING_GLOBAL/source-geometry-imports/normalizer-fibration/result.md",
+    "docs/plane-boundary-and-fibers.md"
+  ],
+  "disposition": "SCOPED-NO-GO: prime data and etale open source do not force a singular normalizer point or specialize full (F3)",
+  "candidate_patch_path": "research/jobs/COVERING_GLOBAL/covering-admission-audit/singular-normalizer-test/candidate.patch",
+  "candidate_patch_sha256": "ef5bdae752e44433d804568585345e90fc121716f39097ff6d3acfacc9a0f8b1"
+}

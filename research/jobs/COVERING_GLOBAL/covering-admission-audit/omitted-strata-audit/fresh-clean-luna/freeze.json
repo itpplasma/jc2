@@ -1,0 +1,20 @@
+{
+  "task": "COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree": "/tmp/jc2-wave7-lead7-fresh-20260926",
+  "result": "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/fresh-clean-luna/result.md",
+  "result_sha256": "aae7345cc5f77b93ab857d1aeaf981c91fe442786fbae89b07500aa0bea9c9f9",
+  "candidate_patch": "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/fresh-clean-luna/candidate.patch",
+  "candidate_patch_sha256": "09d56642bfc48a28a853d32a50793619cfc652f040f4eaa7b10986d9311aceae",
+  "scope": "One separately named result only; no shared graph, queue, script, or promotion edits.",
+  "input_sha256": {
+    "research/jobs/COVERING_GLOBAL/source-geometry-imports/singular-resolution/result.md": "a845aeb243c9a5063116ea12963af19377d826be01cf734ecf3193cc1a39000a",
+    "research/jobs/COVERING_GLOBAL/source-geometry-imports/stein-trace/result.md": "252a2261145ffe7ac2ef4a280d8d712826bcc8b7fb68ebd5ade649d80bf6f6e5",
+    "research/jobs/COVERING_GLOBAL/r4-residue/e3-f2-source/result.md": "b9cc60b7fc23748110b79930779de567ab8fc740fe920409b83e86c982ea94ee",
+    "docs/normalization-boundary-budget.md": "c6d4358394230a4d23f9919827508f2a47bb49ba2f956743865994fd8a965b74",
+    "docs/plane-boundary-and-fibers.md": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "research/coord-20260926/proof-paths/covering-assembly.md": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"
+  }
+}

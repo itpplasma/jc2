@@ -1,0 +1,23 @@
+{
+  "task": "COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table",
+  "worker": "fresh-clean-luna",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "base_worktree_state": "clean detached worktree before task edits",
+  "output": "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/fresh-clean-luna/result.md",
+  "result_sha256": "a3ecd1ea14fefece87ec7487f637519f12d04e41f4077e4984c97c4f414ba25c",
+  "scoped_patch": "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/fresh-clean-luna/candidate.patch",
+  "scoped_patch_sha256": "8bbf5329bb9a10e540b2d0a05953922f7605eaa02c67384e80c3082b8aa76cec",
+  "inputs": [
+    {"path": "docs/target.md", "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"},
+    {"path": "research/coord-20260926/proof-paths/covering-assembly.md", "sha256": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/partition-predicates/result.md", "sha256": "6fb7b3dae6b633e1d22a23e3fad67f7429c81feb9fafb37ff5f7f7be4b3403bc"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/r1-prefix/result.md", "sha256": "4268edb561d1ec71c50036a7bf3440a399bf378f612181bbde6ac551748dd2ef"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/r2-prefix/result.md", "sha256": "d2d9623a22905e639c822b168343c1a32c122265ecf96376c443743e70ab6a4a"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/r3-r5-prefix/result.md", "sha256": "a901cf5ab2d29b82a87287f8445949b28a3883cacc70f96478557518bacf8c83"},
+    {"path": "research/jobs/COVERING_GLOBAL/exhaustive-cover/uncovered-witness/result.md", "sha256": "51218ba2d43bab1b7309c40f1702ebde60c2f62952e013194f92cb7abca00394"},
+    {"path": "research/coord-20260922/g0-closure-review/review.md", "sha256": "27b569702d9373dac4ba96eed054244c973a30932cd70bc43680c1525246146c"},
+    {"path": "docs/proof-graph.yaml", "sha256": "6c376fe81112205abbd4c7d0403c20e7924290b92b8deb9dea447499c7a3c9b2"}
+  ],
+  "scope": "G0-derived clauses versus separate source admission for reviewed R1, R2, R3, R5(ii) bundles; preserve R4/R6/R7 overlaps and alternatives; no closure claims.",
+  "status": "scoped narrowing; no graph or shared-state changes"
+}

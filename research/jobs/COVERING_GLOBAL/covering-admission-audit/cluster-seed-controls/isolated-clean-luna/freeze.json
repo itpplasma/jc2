@@ -1,0 +1,23 @@
+{
+  "capsule": "COVERING_GLOBAL/covering-admission-audit/cluster-seed-controls",
+  "disposition": "scoped no-go at first source-level admission clause",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree": "/tmp/jc2-wave7-lead7-cluster-20260926",
+  "worktree_state_before_edit": "clean detached HEAD at exact base",
+  "controls": {
+    "scluster": "abstract adj-nofold (8,9), mu=9, D=2 seed",
+    "acluster": "abstract mu=6, D=1 seed"
+  },
+  "input_sha256": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260926/proof-paths/covering-assembly.md": "e8224d984f6ab1519afe539e2f6a7dbf3e44907a83cdbde15dddf44eaa6d5db1",
+    "research/jobs/COVERING_GLOBAL/covering-terminal/terminal-adversary/continuation-20260925/result.md": "aaf9f207c259d0c52463d88772234b75ab2f832326189603bdc0d9c7deeb756e",
+    "research/jobs/COVERING_GLOBAL/exhaustive-cover/partition-predicates/result.md": "6fb7b3dae6b633e1d22a23e3fad67f7429c81feb9fafb37ff5f7f7be4b3403bc"
+  },
+  "artifact_sha256": {
+    "result.md": "80cbaa48c6d0a09472f07a22b6ecf1806c995fb71d28d005527f2d26d25bea0b",
+    "candidate.patch": "83d47d295cb39cfac7797e9bb44e4556cfee8c6520c7d09ec730ff5b486bd152"
+  },
+  "scope": "No actual Keller source, counterexample, exclusion, or closure is asserted. No shared graph, queue, scripts, or promotion state edited."
+}
