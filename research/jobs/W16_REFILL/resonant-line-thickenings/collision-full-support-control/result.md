@@ -60,3 +60,32 @@ not pass the full `W2` power-support row. Exact expansion gives
 The verifier in this capsule instead solves `J1` jointly with every forbidden
 `W2[t^j]` row, `j=9..18`, before continuing to higher jets. Thus the corrected
 prefix above does not rely on the earlier second-jet claim.
+
+## First-jet variation control
+
+I varied the first transverse collision jet in the exact tangent-syzygy family
+
+```text
+r_lambda = r + lambda(t) p',   v_lambda = v + lambda(t) q'.
+```
+
+For every polynomial `lambda`, the line Jacobian remains exactly
+`r_lambda*q' - p'*v_lambda = 1`; the unchanged `p,q` retain both endpoint
+collisions. For `lambda=1/7, 1/3, 1, t`, the exact verifier re-solves the
+second through fifth transverse jets against all corresponding Jacobian and
+forbidden power-support rows, realizes each passing prefix in the same literal
+ring `I=C[t,st,s^2*t,c]`, and redoes the unrestricted degree-compatible
+order-six repair calculation. Each case again has matrix ranks `(27,28)` and
+no order-six repair. The base case `lambda=0` is included as a control. Re-run
+with `python3 research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_jet_variants.py`.
+
+This is a narrowing across five exact first-jet choices, not a uniform
+obstruction for all `lambda`, all admissible lower jets, or the resonant
+source profile. In particular, it does not show that the order-six obstruction
+is invariant under arbitrary changes of the higher collision jets. The next
+falsifier is to retain the full degree-compatible freedom in the lower jets
+(including polynomial `lambda` beyond this sample), impose each power row and
+exact Jacobian row jointly with literal membership, and determine whether the
+augmented rank defect persists on the resulting parameter strata or a complete
+array appears. Both endpoints, the unchanged line pair, and `kappa=1` must be
+retained.
