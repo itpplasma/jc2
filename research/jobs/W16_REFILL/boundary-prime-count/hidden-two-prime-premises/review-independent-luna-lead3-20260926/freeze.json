@@ -1,0 +1,13 @@
+{
+  "base_commit": "37388f81b2c79c3aee8eee9c73b23b2e9bc89d61",
+  "purpose": "Fresh independent Luna audit of the singleton q_chart=2,e_chart=1 corollary.",
+  "result_path": "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/continuation-luna-lead3-20260926/result.md",
+  "result_sha256": "09828848a821427566a4f388deeaffe327fc2c2e582ceec07af49d684dc8fc93",
+  "input_adapter_path": "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/luna-q2-e1-20260926/result.md",
+  "input_adapter_sha256": "e1708446818578a14a5c0689d4580986deb93ae99d9c5413c8e4c2502413acd3",
+  "input_adapter_existing_review_path": "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/review-luna-independent-20260926/review.md",
+  "input_adapter_existing_review_sha256": "82d332f1cf1bbf88faf14de319cd57e700b71a520e28a14e5b8d8acdda31b845",
+  "reviewer_distinct_from_result_author": true,
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Excludes an actually admitted (q_chart,e_chart)=(2,1) prime only when the complete actual missing boundary of the same source is a singleton; no universal chart admission or other profile exclusion."
+}
