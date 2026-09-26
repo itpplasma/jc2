@@ -1,0 +1,7 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "evidence_file": "research/jobs/W16_BRIDGES/global-constant-field-adapters/higher-delay-simple-root-review/source-euler-selector-result.md",
+  "evidence_sha256": "e34774f4b43c571fd9bb011542a83a7d81f2d1f435884db483f0c548b5d4f443",
+  "scope": "W16_BRIDGES/global-constant-field-adapters/higher-delay-simple-root-review",
+  "status": "narrowing: displayed leading source constraints do not prove a simple-root selector; full-source existence is not refuted"
+}

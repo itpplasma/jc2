@@ -1,0 +1,8 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "patch_sha256": "81c053e8868bef48a98b352b8a0e81595e1825481dbac5c5cfe9a49e55052dee",
+  "patch_definition": "SHA-256 of git diff --no-index -- /dev/null <evidence-file>",
+  "evidence_file": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/t0-same-array-next-discriminator-20260926.md",
+  "evidence_file_sha256": "ba6578201b8809a8af90df1c78d53be00cb3634bf30065023886b41969f4e108",
+  "result": "scoped block: same-source arrays and ordered rows absent"
+}

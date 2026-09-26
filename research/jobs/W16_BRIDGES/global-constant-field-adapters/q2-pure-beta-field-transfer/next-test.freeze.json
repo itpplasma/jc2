@@ -1,0 +1,8 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "evidence_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/next-test.md",
+  "worktree_patch_sha256": "4ecb0a454a954d6d177ef8667c65bd06999fd75f41ff13c23c58efab43ade7de",
+  "scope": "First same-array J_2 relation below top two rows; no full-J solution or source conclusion",
+  "promotion": "none"
+}

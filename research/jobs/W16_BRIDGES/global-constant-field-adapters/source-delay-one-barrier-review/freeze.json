@@ -1,0 +1,9 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/source-delay-one-barrier-review",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/source-delay-one-barrier-review/result.md",
+  "result_sha256": "a6fef25297191708c74727a2cab66914ee95358442f5072f49eb19cb76e6a1fc",
+  "result_patch_sha256": "71d18b9bc069bfa7d204db13b8463a914c8caf05ca0c42463add67417e44814e",
+  "scope": "Equality-consumer discriminator only; no promotion",
+  "disposition": "Conditional e>2q follows from the source-delay-one barrier after reviewed [6] and [3,3] selected-profile exclusions; upstream source-delay-one assumptions remain conditional"
+}

@@ -1,0 +1,9 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "capsule": "W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review",
+  "scope": "ell=3 actual higher-delay chart Dhat adapter and affine-in-t applicability only",
+  "result": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/result-ell3.md",
+  "patch_digest_sha256": "9ec8f9a2595b96b0a4238d4adbb3fffb40f1b895b6007c00394d290e8b47556f",
+  "patch_digest_scope": "SHA-256 of the sole substantive added evidence file result-ell3.md; freeze records this digest and base.",
+  "disposition": "conditional Dhat adapter passes; affine-in-t equilibrium formulas do not apply because exact ell=3 compression has nonzero a_2; no promotion"
+}
