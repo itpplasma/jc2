@@ -1,158 +1,149 @@
-# Proof-path audit: ROW8C_GEOM_CONSUMPTION
+# Row8c: complete geometry, topology and historical-transfer architecture
 
-26 September 2026. Bounded Astra Ultra audit; no independent Luna review,
-calculation, child, promotion, queue edit, or Git operation. This note owns only
-`ROW8C_GEOM_CONSUMPTION`; other consumers below are dependencies, not assignments.
-Public `docs/proof.md`, the immutable target, and current graph all leave JC2 open.
+26 September 2026. User-requested continuation from 4d967f008699ed1548b17e5db8da5bc41682c136.
+This replaces the earlier advisory path document, preserved at that immutable ref. Mathematical status remains in docs/proof-graph.yaml. New proofs in ../cross-lane-bridges/lemmas.md are AUTHOR claims awaiting independent review. No source exclusion or graph edge is promoted by this architecture.
 
-## Verdict and first false bridge
+## A. The exact route to JC2
 
-The joint source graph is a plausible producer of a **new theorem**, not an
-existing proof candidate whose remaining work is merely review or assembly.
-The first unsupported implication is:
+All predicates below refer to one unchanged hypothetical polynomial Keller pair, its finite normalization Y, original open X=A2, all actual missing primes, and complete branch/retained-sheet data. A symbolic universal proof about that source needs no explicit counterexample witness.
 
-    same finite P,Q + both coordinate eliminants + complete cofactor data
-        => a new nonzero obstruction excluding every admitted m9 source.
+The existing geometry route targets the DISTINCT-IMAGE literal sector, not all Row8c:
 
-The graph exists for every actual source. Its existence, derivative equations,
-or two primitive coordinate covers do not themselves produce that obstruction.
-The new capsule must construct a specific class or incompatible coefficient,
-prove that finite polynomial tails cannot kill it, and consume its nonvanishing.
-Calling this step “joint coupling” does not discharge it.
+    source-admitted m7 exclusion AND source-admitted m9 exclusion
+       AND the exact distinct-image case-coverage adapter
+        -> ROW8C_DISTINCT_IMAGE_SECTOR.
 
-The strongest concrete immediate candidate is a finite-support incompatibility
-using the imported Laurent-endpoint theorem together with the two eliminants
-and actual cofactors. It concerns the admitted m9 sector only. No m7 theorem,
-full literal Row8c exclusion, or historical central-fibre transfer follows yet.
+    (ROW8C_DISTINCT_IMAGE_SECTOR AND complementary literal cases)
+        OR a source-complete full-literal topological exclusion
+        -> ROW8C_SECTOR.
 
-## One unchanged source throughout
+    (ROW8C_SECTOR AND transfer to EVERY required historical configuration)
+        OR a direct proof of the historical central condition
+        -> COVERING_ROW8C_GATE.
 
-Use R=C[P,Q] inside S=C[x,y], K=Frac R, L=Frac S, mu=[L:K], A its finite
-normalization, X=Spec S open in Y=Spec A. Retain one finite coefficient array
-for each original P,Q and every row of J(P,Q)=kappa in C*. There is no degree
-ceiling and no replacement pair depending on a requested jet order.
-Use the actual graph ideal `(U-P(X,Y),V-Q(X,Y))`, not independent pairings of
-roots of E_x(U,V,w) and E_y(U,V,z). The joint field is L, of degree mu over K;
-the tensor product of separate coordinate covers need not be that field.
-On one common resolution keep x,y,P,Q and the complete reduced nodal pullback
-G=Q^2-P(P+1)^2=product h_B, with every C_B=G/h_B. Preserve every retained,
-missing, exceptional and contracted component, affine node branch, marked
-root and its actual grouping, and all source/target infinity points.
-Retained B_i have coefficient one; missing-prime costs cannot be assigned to them.
+A direct exclusion of a complete R6 or R7 source class may bypass that historical gate; it does not prove the gate for other classes. Downstream:
 
-## Proof-producing steps and the actual missing lemma
+    [gate AND the remaining deep source/consumer clauses] OR direct R6 exclusion,
+    together with all other uncovered R6 clauses -> COVERING_R6_RESIDUAL;
 
-All capsule IDs in this section have prefix `ROW8C_GEOMETRY/`.
+    [gate AND the GI-visible-face/full-based-generation clause and consumer]
+    OR direct sole-active exclusion, together with all other R7 supports
+        -> COVERING_R7_RESIDUAL.
 
-| Step | Existing capsules | What is available; exact remaining work |
-| --- | --- | --- |
-| 1. Certify imported source restrictions | `m9-all-source-obstruction/{source-polynomiality,nonlinear-rh,pencil-sections}` | **Review.** Imported author/Astra evidence supplies the primitive E_y coefficient budget, complete Laurent endpoint monomials, and actual cofactor/adjunction restrictions. These are necessary conditions, not m9 exclusions. |
-| 2. Produce a mixed invariant | `m9-joint-source-graph/cofactor-coupling`; `joint-graph-literature/double-point-conductor-theorems` | **New theorem.** Construct a relation involving the joint graph and an actual cofactor which is not merely the known marginal eliminant, determinant, gradient, or finite-jet identity. Literature needs an exact same-source adapter. |
-| 3. Turn it into an m9 contradiction | `m9-all-source-obstruction/nonlinear-rh`; `m9-factor-cofactor-exact-j/{coefficient-table-constraint,source-cone-invariant}`; `m9-all-source-obstruction/pencil-sections` | **New theorem.** Prove the explicit finite-support incompatibility stated below, or another source-wide contradiction with equally explicit consumer. A relation without a contradictory evaluation does not complete this step. |
-| 4. Exhaust m9 profiles | `m9-all-source-obstruction/{profile-exhaustion,root-support,residue-mod-three}` | **Assembly after a new theorem.** Cover every allowed retained-prime grouping, nonlinear factor, node fibre, and additional end. The marked seven roots alone do not exhaust every branch; the mod-three job remains gated on complete support. |
-| 5. Independently close m7 | `m7-global-incidence/{two-output-coupling,source-ideal,vertical-incidence,intersection-excess,incidence-exhaustion}`; dependency `m7-offline-residual/residual-control` | **New theorem, then assembly.** Bound the actual unramified incidence defect and complete transverse coefficient, with all conductor, exceptional and infinity terms; see below. No m9 constants transfer. |
-| 6. Consume both endpoint exclusions | `geometry-scope/{m7-m9-cover,all-ledger-consumer,independent-assembly}` | **Assembly only after 4 AND 5.** The first two completed jobs certify scope/consumer bookkeeping, not exclusion. The final assembly remains blocked. |
+Finally use covering-assembly.md: exhaustive SAME-SOURCE coverage AND reconciled historical prefix AND R4 AND R6 AND R7 -> no nonproper source -> finite etale -> degree one -> all four polynomial inverse identities. R4 is not discharged by a Row8c theorem. No new R8 residual class is invented. These formulas describe conditional obligations, not newly accepted implications.
 
-For step 3, set t=xy, D=x^3y^2 and write the entire finite Laurent pullback
-G(D/t^2,t^3/D)=sum_{j=l}^h A_j(t)D^j. The imported necessary theorem gives
-A_l=c_l t^a and A_h=c_h t^b, both nonzero Laurent units. A precise sufficient
-new lemma would show that the unchanged m9 chart restrictions, actual
-factor/cofactor equations and full finite source arrays force a nonzero root
-in C* of at least one endpoint A_l or A_h. The contradiction would be exact.
-This assertion is an unproved source-exclusion target, not a deduction from
-support geometry. The joint-graph job is useful only if it produces that
-assertion or an equally explicit incompatible observable uniformly over finite
-supports. Extending a finite coefficient prefix supplies no such theorem.
+## B. m9: a concrete complete-source record, not independent local curves
 
-An alternative within step 3 is a complete nonlinear-factor cofactor theorem
-which contradicts an unavoidable source factor. The imported line-factor test
-already says C_B restricted to an actual affine line factor is quadratic with
-two simple zeros. It rejects the degree-46 control's degree-16 restriction,
-but neither forces a line factor nor excludes all allowable quadratic cases.
-Thus “use the line test” is not yet a sector proof.
+Fix G=Q^2-P(P+1)^2=product h_i and C_i=G/h_i in the original polynomial ring. Retained factors h_i are NOT missing cap primes. Record every normalized component, its function field, both source coordinates, its map z to the normalization of the nodal target, and EVERY omitted place of its projective normalization.
 
-For step 5, the reviewed m7 identity separates
-`tau=m_i(q)(s_b-1)+(m_i(q)-3*iota)`.
-At an unramified zero the first term vanishes, while the second remains
-uncontrolled. The reviewed cross-ledger estimate caps I_iB and therefore gives
-only a **lower** bound on T_iB in `delta_B*d_i=3I_iB+T_iB`.
-A useful new m7 lemma must give a source-derived upper/sign bound on the full
-remaining ledger, with an explicit threshold contradicting the actual m7
-consumer. Neither that bound nor a sufficient numerical threshold is supplied
-by the joint-source proposal. Controlling the different alone, reversing the
-known inequality, or transferring the m9 number 46 would be false bridges.
+The new lemmas L2-L3 give exact source-derived constraints to review:
 
-## From this sector to the unrestricted terminal claim
+1. All AFFINE singularities of G are ordinary nodes above (-1,0); each has two normalized branches z=+i,-i. Each normalized component is etale over A1_z, but need not be finite over it.
+2. With n_i its compact-map degree, D_i(+/-i) the ramification-weighted OMITTED fibre contributions, and N_ij the actual pairing of node branches on components i,j,
 
-The graph's route expressions are candidate goals, not certified implications.
-Their exact scope prevents the following required steps from being collapsed:
+       sum_j N_ij=n_i-D_i(+i),
+       sum_j N_ji=n_i-D_i(-i).
 
-1. `ROW8C_CONTACT` AND `ROW8C_GEOM_CONSUMPTION` target
-   `ROW8C_DISTINCT_IMAGE_SECTOR`: both m7 and m9 at the declared literal scope.
-2. That result still needs exclusion of complementary literal cases and a
-   case-coverage certificate before `ROW8C_SECTOR`. The geometry packet supplies
-   no such complement theorem. `geometry-scope/independent-assembly` cannot
-   infer it from the distinct-image classification.
-3. Full literal Row8c is still not `COVERING_ROW8C_GATE`. The graph requires
-   transfer to **every required historical central-fibre configuration**, or
-   a direct gate proof/bypass. Existing owner capsules are
-   `COVERING_GLOBAL/central-gate/{gate-reconstruction,literal-admission,distinct-admission,central-countercontrol,gate-bypass}`.
-   Geometry's `geometry-scope/central-fibre-transfer` is blocked accordingly.
-4. The historical gate is itself insufficient for all R6 or R7. R6 still needs
-   the same-source deep SP1/SP3 producer on higher intrinsic excess/reducible
-   support and its per-piece consumer, plus other uncovered R6 contracts.
-   R7 still needs the sole-active GI-visible face or full based-generation
-   producer/consumer and all remaining multiple-active supports. Direct
-   exclusions may bypass this gate; they are alternative paths, not supplied
-   by the present geometry theorem. R4 higher-residue contracts remain separate.
-5. `COVERING_CASE_ASSEMBLY` requires the reconciled reviewed prefix AND the
-   R4, R6, R7 residual exclusions. `COVERING_SOURCE_COVERAGE` must independently
-   certify an exhaustive same-carrier cover, allowing overlaps. Existing audit
-   capsules include `COVERING_GLOBAL/covering-admission-audit/{predicate-derivation-table,disjunction-landing,carrier-clause-matrix,omitted-strata-audit}`.
-6. Only that complete covering path reaches `INVERSE_THEOREM`; its endpoint
-   must yield mu=1 or an equivalent polynomial inverse premise for every
-   unrestricted pair. `docs/proof.md` then consumes mu=1 via S intersect K=R
-   and proves all four inverse equations separately. A rational or formal
-   inverse alone does not satisfy `docs/target.md` or `JC2_RESOLUTION`.
+   n=sum n_i is a generic retained count over this curve, NOT automatically mu.
+3. Complete cofactor constraints are
 
-These are dependency reports only; this audit does not reassign or promote
-covering, normalizer, or inverse-consumer work.
+       degree div_aff(C_i)=sum_(j!=i)(N_ij+N_ji)
+                         =-sum_boundary ord(C_i),
+       kappa dx/(h_i)_y=C_i dz/(z^2+1).
 
-## Hostile controls and the missed-path check
+   Diagonal N_ii counts self-nodes and does not contribute cofactor zeros. Keep ends over finite z as well as infinity. Equality B_0=B_1 is not excluded by notation.
+4. The whole-source primitive gives x dy exact on every normalized component field. Use the complete-curve d L(D_omega) certificate from connector-global-bridges/architecture-fallbacks.md C1, not residues alone.
 
-The degree-46 scalar family realizes the sharp seven-branch geometry for every
-larger degree. It has no admitted P,Q pair: test its missing pair-realization
-condition without fabricating a source. `Q=x^a y-1,P=xQ` realizes the marginal
-eliminant budget at arbitrary a but has nonconstant J. Reviewed order-dependent
-polynomial lifts pass every fixed two-chart Jacobian order; rational H6/H7
-must be separated by an exhibited affine pole or source-ring failure.
-The fixed hyperbola example in imported `nonlinear-rh` passes its complete
-cofactor identity and arbitrary finite J-jets but has nonzero area residues:
-it calibrates why global endpoint information is stronger than those controls.
+### Three alternative m9 contradiction mechanisms
 
-**Missed-path check performed:** could horizontal primitivity of E_y bypass
-all sector work by giving an injective source line? No. Birationality and
-immersion on the normalization do not imply injectivity of the singular image.
-The already-used nodal parametrization `(z^2,z^3+z)` identifies z=i and z=-i.
-It is a curve control, not an admitted Keller restriction. A bypass would need
-an actual source-derived exclusion of every such collision on one original
-line, followed by the exact line consumer; neither is supplied by E_y or E_x.
-No new path is admitted from this check, and no duplicate line-injectivity job
-is proposed. The existing whole-pullback endpoint path in step 3 remains the
-concrete alternative to simply inventing another joint-graph module.
+M9-INCIDENCE: derive from the actual split charts a forbidden-pair relation E and/or independent cofactor boundary budgets. The complete rows/columns above must satisfy, for all sets I of row labels,
 
-## Audit inputs and next bounded action
+    sum_(i in I)(n_i-D_i(+i)) <= sum_(j in E(I))(n_j-D_j(-i)).
 
-Read current public status/target, lead-synthesis, exact scoped graph nodes and
-route AND/OR clauses, and current capsules named above. Mathematical inputs:
-`research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/`
-`{source-polynomiality,nonlinear-rh,pencil-sections}/astra-xhigh-20260926T013522Z/result.md`;
-reviewed graph records `ROW8C_M9_RETAINED_ROOT_PRIME_ADAPTER`,
-`ROW8C_M7_DIFFERENT_INCIDENCE_DECOMPOSITION`,
-`ROW8C_M7_MARKED_CROSS_LEDGER_RESTRICTION`,
-`ROW8C_M7_M9_LITERAL_COVERAGE_CAP_REPAIR`, and
-`ROW8C_CENTRAL_FIBRE_TRANSFER_SCOPE_REPAIR`.
-Next bounded action: independent review of the imported source/endpoint inputs,
-then one existing cofactor-coupling attempt required to produce the explicit
-incompatible observable in step 3 or return the first exact reduction/no-go.
-Do not count that review as the new m9 theorem or m9 completion as m7/JC2 closure.
+A source-forced violation excludes the class. Alternatively show the margins and exact cofactor budgets have no nonnegative integral N. The new theorem is the source restriction on edges/budgets, NOT the elementary inequality. With unrestricted edges and balanced totals, a compatible incidence table is expected and is not progress. Disjoint missing primes do not forbid crossings of retained factors.
+
+M9-AREA: source-admit an actual component and prove x dy NOT in d L(D_omega), using its complete curve and embedding. L3 gives the incompatible exactness. A nonzero residue suffices; if residues vanish, compute a complete basis and an exact linear inconsistency certificate. If a primitive exists, this mechanism fails for that profile: retain the primitive and try M9-INCIDENCE or M9-ENDPOINT, rather than increasing a guessed cutoff.
+
+M9-ENDPOINT: in t=xy,D=x^3 y^2 retain the full finite Laurent polynomial G=sum A_j(t)D^j. The imported source theorem requires both nonzero extreme A_l,A_h to be Laurent monomials. Derive a nonzero C* root of at least one from the SAME finite P,Q, complete factor/cofactor relations and exact nonzero Jacobian. This producer remains open. Fixed chart jets and independent eliminants do not force it; the order-dependent polynomial lift controls already prevent that shortcut. Every extra component, finite node and singular grouping stays in the full system.
+
+Each mechanism may exclude a subset. Exhaustion requires every admitted m9 profile to meet one of their full hypotheses, or an independently proved alternative exclusion. No single marked factor, affine-line test, seven-root count, or necessary incidence table establishes this universal disjunction.
+
+Existing owners, not duplicate solvers:
+- m9-joint-source-graph/cofactor-coupling: joint incidence/cofactor source restriction.
+- m9-factor-cofactor-exact-j/coefficient-table-constraint and source-cone-invariant: non-tautological full-source coefficient/budget consequences.
+- m9-all-source-obstruction/nonlinear-rh and source-polynomiality: area/endpoints with all places.
+- m9-all-source-obstruction/profile-exhaustion, root-support, residue-mod-three: exact admission after a real exclusion. Generic divisibility does not remove exceptional finite fibres.
+
+## C. m7: normalization is no longer a free correction; the global bound is still missing
+
+For each actual prime B and each singular marked point use the SAME local ring O, normalization, source-coordinate valuations, target residue map and marked ideal
+
+    I=(Delta_B,R(Q_B))=(h_0,h_1).
+
+Let m_b=min(ord_b Delta_B,ord_b R(Q_B)), and delta_y=length(Bnorm/O). Lemma L1 proves
+
+    sum_b m_b-delta_y <= length(O/I) <= sum_b m_b,
+    kappa_y(I)=-length(I/hO) in [-delta_y,0].
+
+A conductor-derived truncation at m_b+c_b computes this length EXACTLY. This turns the local task into finite linear algebra once the actual branch/conductor data are derived. It does not require numerical construction of a hypothetical counterexample. Symbolic families are legitimate; their conductor and leading-order jumps need complete strata.
+
+The next distinct problem is allocation, not another normalization identity. The common ideal records a minimum; it does NOT give the two separate orders of h_i. On one common resolution retain each component label through the same point, its retained/missing status, all total-transform coefficients, every exceptional contribution, and every infinity point. Equal target Q-values do not identify source branches. Keep the signed pair (v_B(x),v_B(y)), not only v_B(xy).
+
+The full consumer has
+
+    delta_B d_i = 3 I_iB + T_iB.
+
+If a reviewed complete-source cap gives I_iB <= C_iB and T_iB>=0 at that exact scope, then
+
+    T_iB >= max(0,delta_B d_i-3 C_iB).
+
+This is a LOWER bound. A useful new source theorem must independently provide an upper budget on the full remaining T, for example
+
+    sum lambda_iB T_iB <= U
+      < sum lambda_iB max(0,delta_B d_i-3 C_iB), lambda_iB>=0.
+
+That is an explicit sufficient contradiction threshold. Neither U nor the strict inequality has been proved; do not invent a number or reverse the known lower bound. The local kappa bound can be substituted only through a proved identity connecting it to I_iB or T_iB. It cannot be assigned as a signed divisor to whichever component makes the inequality work.
+
+Fallback C1: if normalized branch sums were the obstacle, use L1's exact finite computation and correct the complete ledger.
+Fallback C2: if the common ideal loses individual output orders, work with the two separate pullback divisors/cofactors; no length-only repair can recover discarded data.
+Fallback C3: if no full T upper budget is produced, test a whole-source differential obstruction on an actual rationally parameterized target component. In general the correct identity is [P dQ]=kappa[x dy] on its normalized source field. Only a proved polynomial target parametrization makes [P dQ]=0; the m9 formula must not be imported unchanged.
+Fallback C4: a compatible full ledger is a failure of that proposed inequality, not an actual Keller realization. Return its first source-extension equation to the same-array geometry owner.
+
+Existing owners: m7-singular-marked-conductor/{actual-normalized-local-ring,component-resolved-allocation,dualizing-embedding-length}; m7-global-incidence/{two-output-coupling,source-ideal,vertical-incidence,intersection-excess,incidence-exhaustion}; m7-offline-residual/residual-control. No m9 contact constant or missing-prime cost is transferred to a retained m7 prime.
+
+## D. Topological alternative: an explicit charge target with the geometric tubes preserved
+
+ROW8C_TOPOLOGY can target the FULL literal sector only after its scope theorem includes every literal source type. The necessary chain is
+
+    actual compactification and full labelled source cover
+       -> prescribed geometric tubes and endpoint-relative isotopies
+       -> complete braid/groupoid inclusions in one base frame
+       -> actual initial subgroup H0 and tube factors sigma_j
+       -> full-source generation/transitivity AND independent index budget
+       -> orbit-cost contradiction.
+
+Lemma L4 gives the exact final implication: if H0 has r orbits on the full fixed sheet set and the generated action is transitive, then sum ind(sigma_j)>=r-1. The target source theorem is a STRICT upper bound below r-1. Using a protected core requires invariance under every transported factor; otherwise charge the full sheets. Singleton fixedness is not a full-core budget.
+
+If a source-selected tube differs from an available path by a monodromy-kernel word, matching endpoints does not identify its geometric class. Fallback: compute the word in the full complement, retain its winding and inactive punctures, and either prove the required relative isotopy or keep that kernel action in the cost. If an Orevkov or abelian quotient is used, prove the ACTUAL source action kills its kernel first. A quotient with no such factorization is rejected, not a weaker proof.
+
+If full-complement ordinary generation is unavailable, normal generation alone cannot supply transitivity of the claimed subgroup. Reconstruct the source-induced groupoid inclusions and basepoint transports. If the index upper bound still fails, retain only the admitted subfamily and hand its exact complement to the geometric/full-literal scope owner. Larger anonymous permutation surveys do not repair missing source maps.
+
+Existing owners: ROW8C_TOPOLOGY/{actual-tube,marked-braid,groupoid-inclusions,full-core-charge,source-faithful-quotient,uniform-topological-scope}. The supplied orbit lemma is reviewed separately; the prescribed-tube existence, group action and source budget remain new theorems.
+
+## E. Complementary literal cases and the historical gate are separate tasks
+
+After distinct-image m7/m9, construct the complement of its exact entrance predicate on an arbitrary literal source. Test equality of the actual reduced image-curve ideals, not equality of two chosen root values. Include coincident-image configurations and every degeneracy or branch grouping excluded by the selected split chart. Prove that the tested predicates exhaust the literal source class. Listing names is not coverage.
+
+A complement may be handled by full-scope topology or a separate geometry theorem. Existing owners are geometry-scope/{distinct-image,m7-m9-cover,independent-assembly} and ROW8C_TOPOLOGY/topological-transfer/{coincident-images,source-coverage}. If those tasks require a new explicit complement lemma, name its full source predicate; do not silently mark it empty.
+
+For the historical gate, first reconstruct its o=1/e-divides-k condition in its OWN normal coefficient, target framing, characteristic depth, residue field and complete support. Then prove the literal source implication at every point where R6/R7 consume it. q_chart, ramification e, residue degree f and historical orbit length are different. The (r,s,e)=(2,3,3) control must not be interpreted as orbit length one by changing notation.
+
+Fallback: use covering-assembly.md's correctly framed finite-place law or a direct source-class exclusion. The nodal retention countercontrol in connector-global-bridges/proofs.md section 4 means disjointness alone is not an accepted bypass. A direct exclusion need not also prove the gate, but applies only to its actual covered class.
+
+Existing historical owners: COVERING_GLOBAL/central-gate/{gate-reconstruction,literal-admission,distinct-admission,central-countercontrol,gate-bypass}; geometry-scope/central-fibre-transfer and ROW8C_TOPOLOGY/topological-transfer keep their existing gates. R6 still needs the uncovered deep/SP1/SP3 and per-piece conditions; R7 still needs the source-face or full-based-generation consumer and other supports. See covering-assembly.md, not an invented edge Row8c -> JC2.
+
+## F. Completion receipt and stopping rules
+
+A successful result states its source predicate, exact lemma, every retained branch, all exceptional parameter strata, complete proof/certificate, first hostile control, and exact downstream consumer. Report which alternative was proved and which siblings remain. Review-only completion cannot close a mathematical gate. A failed bridge reopens only that bridge; preserve other scoped results.
+
+The new L1-L5 proofs and their checker are in ../cross-lane-bridges/. The source snapshots include the m7 component-resolved-allocation packet, m9 nonlinear-rh continuation, current geometry/topology queues and the earlier proof-path audits. No arbitrary-degree array census, source witness demand, new scheduler, or new lane quota is introduced.
