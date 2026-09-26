@@ -118,8 +118,21 @@ Inputs were read from the dispatched package, including the reviewed exact
 normalization sequence and principal-output cancellation, the m=7 local
 ideal identity and branch-length formula, and the complete different/incidence
 ledger. They establish (1), but do not name a blowup chart or provide the
-length data required to specialize (4). No capsule-specific verifier or
-independent review has been run; the formulas here are a conditional local
-algebra derivation, not a reviewed promotion. The next useful check is the
-actual-ring computation in the falsifier paragraph, followed by independent
-Luna review if it produces a decisive value or sign.
+length data required to specialize (4).
+
+The exact conditional formula received **PASS WITH SCOPE** from a fresh
+independent Luna review pinned to commit
+e1dd6e20e7483fa2eca97900f1083b3fcf794690 and the result-file SHA-256 recorded
+in `review-independent-luna-20260926/freeze.json`. The receipt is in
+`review-independent-luna-20260926/review.md`. The review confirms the length
+signs, exceptional factor, residual powers, and branch sum. No actual m=7
+blowup, invariance, sign, or graph closure is established. The next useful
+check is the actual-ring computation in the falsifier paragraph.
+
+## Proof-graph and global-path status
+
+No proof-graph edge is closed. This conditional local law remains within
+`NORMALIZER_DIVISOR_BRIDGE`; the controller path still needs the actual-source
+marked-ring adapter and complete component/infinity data feeding a downstream
+intersection consumer. The cited review validates only the local identity and
+its hypotheses; it does not supply that global bridge.
