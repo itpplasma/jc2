@@ -146,21 +146,20 @@ packages:
       next_test: "Expand both multiplied membership equations for ell>=3 on the same source arrays."
     q2-pure-beta-field-transfer:
       state: narrowed
-      freeze: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/wave7-lead1-freeze.json"
-      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/result-next.md"
+      freeze: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/weight-convolution-20260926.freeze.json"
+      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/weight-convolution-20260926.md"
       candidate: research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md
-      review_policy: Fresh independent reconstruction of source membership, polynomial eigenfunctions, all equilibrium strata and the separate n=2 calculation; author checks are not review.
+      review: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-affine-generator-exclusion.md"
+      review_policy: Fresh independent reconstruction of the new weight normal form and bracket convolution; the affine-generator Euler barrier already has an independent pass with scope.
       task: >-
-        Review pure-beta-affine-generator-exclusion.md and run check_pure_beta_affine.py. Reconstruct the
-        actual Euler-potential source bridge and complete membership strip from pure-beta-euler-frontier.md.
-        Audit the arbitrary-degree a(0)=0 exclusion using wt(x)=-n,wt(y)=1, including every weight-raising
-        perturbation and the polynomial gamma-eigenfunction obstruction. Independently verify the exact
-        equilibrium polynomial for affine a with arbitrary polynomial b,f, every root lost by division,
-        global squarefreeness/degree reduction and both n=2 strata. Check the squarefree-a extension only
-        when 3*deg(a)<=n. On the same original source consume deg_y V(x)>=q_chart+1 and ell>=q_chart+2,
-        not a guessed bound on P,Q. The old rational first integral remains valid and is NOT a polynomial pair.
-        Preserve the separately pending source-delay-one and higher-delay chart proofs and all running packets.
-      next_test: "Expand both actual chart-membership coefficient maps on the same source arrays, then impose J2 and the remaining rows."
+        Review weight-convolution-20260926.md and run check_weight_convolution.py. Verify the exact
+        all-weight membership parametrization in the actual q=2 source/chart intersection, the source
+        bracket operator, both z=0 and z=1 determinant laws, and the homogeneous complementary-weight
+        no-constant-bracket theorem. Preserve the same finite P,Q and source/cover distinction. On a pass,
+        combine the commuting extreme weight components with the independently reviewed pure-beta Euler
+        barrier deg_y V(x)>=3 (ell>=4) and the existing common-leading-form/key-form data. Do not assume
+        exponent divisibility or import a q=1 target shear.
+      next_test: "Prove a legal I_2-preserving target shear raises the lowest or lowers the highest weight, or isolate the first nondividing extreme-power pair and impose its adjacent one-variable convolution equations."
     q3-mixed-beta-field-transfer:
       state: blocked
       result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/t0-same-array-next-discriminator-20260926.md"
