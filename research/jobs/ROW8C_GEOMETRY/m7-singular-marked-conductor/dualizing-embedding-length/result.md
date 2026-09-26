@@ -1,0 +1,92 @@
+# Dualizing embedding versus the two-output length correction
+
+**Disposition: scoped narrowing / no source-derived singular-ring computation.**
+For the registered actual m=7 carrier, the common ideal at a marked point is
+known, and finite duality gives the length of the dualizing-module embedding
+defect. Neither determines the actual dualizing fractional ideal or the
+two-output correction at a singular marked point because no source-local
+presentation of that point is available in the dispatched evidence.
+
+## Actual-source data and exact identities
+
+At an actual prime (B) and finite marked point (y\in B), let
+\(A=\mathcal O_{B,y}\), \(\bar A\) its semilocal normalization,
+\(C=\bar A/A\), and \(\mathfrak c=(A:\bar A)=\operatorname{Ann}_A(C)\).
+The accepted source ideal identity gives
+\[
+J=(h_0,h_1)A=(\Delta,R(Q_B))A.
+\]
+For this one-dimensional local domain, finite duality gives
+\[
+0\to\omega_{\bar A}\to\omega_A\to
+\operatorname{Ext}^1_A(C,\omega_A)\to0,
+\qquad \ell(\omega_A/\omega_{\bar A})=\ell(C).
+\]
+This fixes the embedding defect's length, but not its fractional-ideal
+position in \(\omega_A\). In the Gorenstein case, after a choice of
+fractional differential generator, \(\omega_{\bar A}\) corresponds to
+\(\mathfrak c\omega_A\); absent Gorenstein/module-type data, the conductor
+does not specify the trace embedding.
+
+The independent normalization sequence for the actual two-output ideal is
+\[
+0\to K_J\to A/J\to\bar A/J\bar A\to C/JC\to0,
+\quad K_J=(J\bar A\cap A)/J,
+\]
+so
+\[
+\ell(A/J)=\sum_{b\mapsto y}\min(\operatorname{ord}_b\Delta,
+ \operatorname{ord}_bR(Q_B))
+ +\ell(K_J)-\ell(C/JC).
+\]
+The branch minima are known from the source identity; the actual source packet
+does not evaluate either correction term. The dualizing embedding defect is
+\(\ell(C)\), which is a separate quantity and does not fix either
+\(\ell(K_J)\) or \(\ell(C/JC)\). For a principal ideal \((h_i)\), the
+kernel and cokernel of multiplication by \(h_i\) on finite-length \(C\)
+have equal length, so those corrections cancel. There is no such cancellation
+for this two-generator \(J\).
+
+## Explicit fractional-ideal control and transfer obstruction
+
+The formal cusp \(A_0=\mathbb C[[t^2,t^3]]\subset\bar A_0=\mathbb C[[t]]\)
+illustrates the distinctions, but is not asserted to occur on an actual
+Keller source. Its conductor is \(t^2\bar A_0\), and with the differential
+generator \(dt/t^2\),
+\[
+\omega_{A_0}=A_0\,dt/t^2,\qquad
+\omega_{\bar A_0}=t^2\bar A_0\,dt/t^2\subset\omega_{A_0}.
+\]
+Thus the dualizing embedding quotient has length one. Set
+\(J_0=(t^2,t^3)\), matching the formal shape of the actual two-output
+identity. Then \(\ell(A_0/J_0)=1\),
+\(\ell(\bar A_0/J_0\bar A_0)=2\), \(K_{J_0}=0\), and
+\(\ell(C_0/J_0C_0)=1\). Hence the normalization equation is
+\(1=2+0-1\): the dualizing embedding defect does not absorb the two-output
+conductor correction or give it a nonnegative sign.
+
+The source-transfer obstruction is specific: the accepted m=7 data identify
+the actual normalized curves \(\widetilde B\), their finite maps, and the
+restrictions \(\Delta_B,R(Q_B)\), but provide no presentation of
+\(\mathcal O_{B,y}\) as a subring of its branch DVRs (nor its value
+semigroup, conductor, branch-gluing data, or module type) at singular marked
+points. Consequently the cusp calculation cannot be attached to any actual
+\(B,y\), and no source-derived \(\omega_A\), \(K_J\), or \(C/JC\) is
+computed. This does not assert that an actual singular marked point exists.
+
+## Status and next falsifier
+
+The finite-duality and cusp identities have prior independent review
+(`PASS WITH SCOPE` in
+`research/jobs/ROW8C_GEOMETRY/joint-divisor-mechanisms/conductor-saturation/duality-20260925/review-independent-audit.md`;
+the duality packet separately has `PASS-WITH-SCOPE`). This capsule result is
+new and has not had independent review; no capsule-specific verifier is
+registered or run. It makes no bound for \(T_{iB}\), \(\delta_B\), or
+\(\mu\), and no m=7, m=9, parent, or JC2 conclusion.
+
+The next falsifier is a single explicit actual split-chart Keller source and
+singular marked \((B,y)\) for which one computes the completed local subring
+\(A\subset\bar A\), conductor and dualizing fractional ideal, then evaluates
+\(K_J\) and \(C/JC\) for its actual \(J=(\Delta,R(Q_B))\). Until that
+source adapter is supplied, the abstract cusp yields no actual-source
+constraint. **Consumer:** `NORMALIZER_DIVISOR_BRIDGE`; local m=7 scope only.
