@@ -1,0 +1,60 @@
+{
+  "session": "2026-09-26 W16 pure-beta polynomial-eigenfunction frontier",
+  "initial_read_base": "0b62bdd06bbef09d59d1842c19a86410c2ec3a44",
+  "pre_publication_head": "8377b8d098e3caa6385d73af59ab4787dab9aefb",
+  "proof_checkpoint": "c018c01b871feabafcd1e327c4db4b63dc662423",
+  "checker_checkpoint": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "queue_checkpoint": "a4172383b8957681576c4d74977aae4b69ea4327",
+  "review_status": "AUTHOR PROOFS; fresh independent mathematical reconstruction queued",
+  "graph_promotions_by_this_pass": [],
+  "proof": {
+    "path": "research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md",
+    "git_blob_sha": "c62e3ec6083876f75967e88a41dd49291c6f3f52",
+    "field_scope": "n>=2, coprime positive integer h,k>=2, complete field with H=f(y)+a(y)G+b(y)Z; arbitrary polynomial f,b; exclusions for a(0)=0, affine a, and squarefree a with a(0)!=0 and 3deg(a)<=n",
+    "source_consequence": "Actually admitted pure-beta e=1 chart: deg_y V(x)>=q_chart+1; with the separate same-source common-leading-form identity, ell>=q_chart+2",
+    "not_claimed": ["all higher potentials excluded", "q=3 mixed-beta transfer", "e>1 transfer", "universal excluded-chart selection", "literal reciprocal integrality", "W16 closure", "JC2"]
+  },
+  "checks": {
+    "command": "python research/coord-20260926/connector-global-bridges/check_pure_beta_affine.py",
+    "actual_local_command": "python /mnt/data/w16_frontier/check_pure_beta_affine.py",
+    "exit_code": 0,
+    "sympy_version": "1.14.0",
+    "named_checks_passed": 163,
+    "checker_sha256": "3f39effb65edbdbf487afa712d014edd56e3f639540eb29fc1fb550d29b68edf",
+    "checker_git_blob_sha": "b77266dca9355a0cdcded00c3ff1dddf370b9a6e",
+    "readback_blob_matches_executed_bytes": true,
+    "stdout_sha256": "0e66f17ddc13249997f366cb5a1b32c474f497a98b13d351acf8423d5c84f66d",
+    "coverage": ["generic exact eliminant and determinant identities", "full arbitrary-a,b,f expansion", "low coefficients derived before their use with a global field-degree bound", "separate n=2 linear and quadratic spectral equations", "negative-x-weight polynomial eigen-operator and strict weight increase", "rational first-integral and rational-eigenfunction hostile controls", "squarefree higher-a leading coefficient"],
+    "scope": "Exact symbolic identities plus finite controls; not independent proof review, kernel checking, or a hypothetical Keller-source realization"
+  },
+  "queue_validation": {
+    "status": "PASS",
+    "path": "docs/queue/w16-bridges.yaml",
+    "old_git_blob_sha": "1bf9b5dd2449111a164e3b990e9880ee34648f61",
+    "new_git_blob_sha": "db7fed52e4d695432632c1595240fc4297ebf9d5",
+    "old_bytes_reconstructed_and_hash_matched": true,
+    "new_blob_matches_validated_local_bytes": true,
+    "jobs": 12,
+    "new_jobs": 0,
+    "all_job_ids_and_states_preserved": true,
+    "changed_jobs": ["W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer"],
+    "other_queue_change": "Two evidence-file pointers added to the same existing consumer package",
+    "checks": ["unique YAML keys", "unchanged job ID set", "unchanged state map", "valid states and task lengths", "after references resolve", "no additional manual scoring fields", "all other parsed queue content unchanged"],
+    "scope": "Updated queue namespace only; full repository dispatcher, graph loader and regression suite were not executed"
+  },
+  "integration": {
+    "base": "8377b8d098e3caa6385d73af59ab4787dab9aefb",
+    "head": "a4172383b8957681576c4d74977aae4b69ea4327",
+    "compare_status": "ahead",
+    "commits_including_concurrent_work": 4,
+    "proof_graph_changed": false,
+    "target_changed": false,
+    "concurrent_worker_packets_preserved": true,
+    "method": "Additive Contents API commits and a current-blob-SHA-guarded queue replacement; no force push or stale tree replacement"
+  },
+  "priority_changes": {},
+  "scheduler_changes": [],
+  "runtime_observed": false,
+  "agents_launched": 0,
+  "next_frontier": "After independent review: nonlinear a with a(0)!=0 in the exact quadratic-x representation, repeated-root eliminant corrections, and all additional intersection monomials at potential degree >=2q; mixed-beta/e>1 and source-wide coverage remain separate"
+}
