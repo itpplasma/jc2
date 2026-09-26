@@ -1,0 +1,13 @@
+{
+  "status": "AUTHOR-LEVEL scoped no-go; independent review pending",
+  "base_commit": "c5e923916b4526c5d4e5aa29deb877031c98c9c6",
+  "inputs": {
+    "prior_capsule_result": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/result.md",
+    "signed_factor_source": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-01-signed-factor/result.md"
+  },
+  "outputs": {
+    "result.md": "8fffe475da05e86cd4f8df4ee59d6aeb73ffcee4b46398b048255dbcad132389"
+  },
+  "owned_addition_patch_sha256": "3b195d508be1759f6084a5d1c39855937ec8eca324c40b34cd4fa53cca28a1b8",
+  "scope": "exact Jacobian identity on the actual m=9 factor block at its marked branches; no shared state or promotion"
+}

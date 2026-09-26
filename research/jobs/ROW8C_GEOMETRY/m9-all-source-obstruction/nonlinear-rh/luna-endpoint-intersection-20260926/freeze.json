@@ -1,0 +1,26 @@
+{
+  "capsule": "ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh",
+  "base_commit": "34791bdb4a388666acca2cf00ea2991faf4cb3e8",
+  "candidate": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/luna-endpoint-intersection-20260926/result.md",
+  "candidate_sha256": "77d787486a664c1d13dab487147572459d78118ecd9038d68455c2e755dba3b1",
+  "worktree_patch_sha256": "5a0ef083e8feff338aa5f2e421b4a02f639f789d7305b79bce3c02708d1dc9b8",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "4d57cf94e9de764767c25160c888debe712d9b3f9291d32d27dcfb39901e679d"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md",
+      "sha256": "aaacf5c55ec2de9814b872154b98f1a6a2e355973882e093911b018597b15ca0"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-independent-luna/review.md",
+      "sha256": "f7b1cb765a29d40bd7a34591b6c72e2ac238cd6d8ee00dc392da94dca78cd374"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "349315b5db9c6213ca9dc3f4262c1e8ec5fba68d0faf01021c7ad22992220dfd"
+    }
+  ],
+  "result": "scoped-no-go"
+}

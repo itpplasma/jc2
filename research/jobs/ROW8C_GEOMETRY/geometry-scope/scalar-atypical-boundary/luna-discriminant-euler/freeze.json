@@ -1,0 +1,9 @@
+{
+  "base_commit": "7807689016905cba70efca78805f1d2d36465573",
+  "result": "result.md",
+  "result_sha256": "1559e6dade691301ef4d507f2828d4312d9db2388350945ab1d84b65b3703335",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "8caec2fd92188ad2f0fd28ef0906c0b4d64f7dacd29de2e5dcdfa5b38da7e92c",
+  "scope": "ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary",
+  "status": "narrowing"
+}
