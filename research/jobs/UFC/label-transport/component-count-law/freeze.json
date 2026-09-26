@@ -3,10 +3,10 @@
   "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
   "source_ref": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
   "result": "result.md",
-  "result_sha256": "4ca989cc10d13f04972c639f8fb08c350c109d9a332497fc36f789f65e8a17fb",
+  "result_sha256": "12afe7cbaf2dc2f2b4cc168fa3f064befffaab17fdbc49435a32fcf7a7085fed",
   "candidate_patch": "candidate.patch",
-  "candidate_patch_sha256": "1d88efafd38d2838847a299645e8ef0170055fee1536e41901f8dc26143c5bb3",
-  "claim_status": "EXACT NARROWING; no cross-critical-value component-label transport",
+  "candidate_patch_sha256": "b4a925db7c736abd8d6e20a00a3ca461c86eca75d77383b9a8de8d5588f6aa60",
+  "claim_status": "PRECISE BLOCK on cross-critical r_p/genus constancy; componentwise and aggregate CL retained",
   "review_status": "not independently reviewed in this package",
   "authority_files_edited": false,
   "commit_or_push": false,
@@ -14,5 +14,15 @@
     "base": "Exact assigned base commit confirmed as shared HEAD before writing.",
     "candidate_outputs": "candidate.patch is the unified addition of result.md; both output hashes recorded.",
     "scope": "Componentwise RH law for affine fibre components under actual Keller nonvanishing; no cross-fibre label transport, T1 sign, or T2 degree-one claim."
+  },
+  "wave10_followup": {
+    "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+    "prior_packet_base": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+    "candidate_patch_path": "research/jobs/UFC/label-transport/component-count-law/candidate.patch",
+    "candidate_patch_sha256": "831b100ee120aba33ab15f743f09edf8a9c49e2be0abdb90a4254a66437cddfc",
+    "candidate_patch_scope": "zero-context binary diff from exact Wave 10 base, result.md only",
+    "result_sha256": "12afe7cbaf2dc2f2b4cc168fa3f064befffaab17fdbc49435a32fcf7a7085fed",
+    "review_status": "follow-up not independently reviewed",
+    "promotion": false
   }
 }

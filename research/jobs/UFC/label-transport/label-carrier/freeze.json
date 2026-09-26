@@ -1,8 +1,18 @@
 {
   "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
   "worktree_patch": "research/jobs/UFC/label-transport/label-carrier/candidate.patch",
-  "worktree_patch_sha256": "0655aa4d0b051731c9b72ba58d971acc285e58ad9ff52f2dcfb542248726b14b",
-  "result_sha256": "2a2f29ede0d28c2fb3488643c3ff78f20b586f92b47aa2f415401797cbb107ae",
+  "worktree_patch_sha256": "63b1dfdf8ebfc60f4fa05b743850d518b4bb38fe10d2a6c644b07b107de40a58",
+  "result_sha256": "70116ba4a21c1777e5bcd092969445c092925156b4f24918de104f2ae48393d8",
   "scope": "UFC_SIGN label-carrier capsule only",
-  "review": "not independently reviewed"
+  "review": "not independently reviewed",
+  "wave10_followup": {
+    "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+    "prior_packet_base": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+    "candidate_patch_path": "research/jobs/UFC/label-transport/label-carrier/candidate.patch",
+    "candidate_patch_sha256": "5033697d3984dd250586ff08a19e332e156f7477b56d4021ff0fa63bf5ffdced",
+    "candidate_patch_scope": "zero-context binary diff from exact Wave 10 base, result.md only",
+    "result_sha256": "70116ba4a21c1777e5bcd092969445c092925156b4f24918de104f2ae48393d8",
+    "review_status": "follow-up not independently reviewed",
+    "promotion": false
+  }
 }

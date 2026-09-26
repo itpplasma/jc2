@@ -1,0 +1,12 @@
+{
+  "wave10_followup": {
+    "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+    "prior_packet_base": null,
+    "candidate_patch_path": "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/candidate.patch",
+    "candidate_patch_sha256": "11bbd5c575b9e893905b1a44c0e17f1150c92b1b6d05a7840157205923a2a325",
+    "candidate_patch_scope": "zero-context binary diff from exact Wave 10 base, result.md only",
+    "result_sha256": "f67040492170de276bf9d767416035bc51289384cb1db924a40128728348d6cf",
+    "review_status": "follow-up not independently reviewed",
+    "promotion": false
+  }
+}

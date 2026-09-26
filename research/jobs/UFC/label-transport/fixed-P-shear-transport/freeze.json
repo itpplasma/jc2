@@ -1,8 +1,18 @@
 {
   "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
   "worktree_patch": "research/jobs/UFC/label-transport/fixed-P-shear-transport/candidate.patch",
-  "worktree_patch_sha256": "6422ede18d79321d815f68a5eb094ebf532f08414a0c6f0a1ec1e16cef94242b",
-  "result_sha256": "2ed87ec3b3123a8ff0a8065511996161fe7d13d355204989efcb678391b6377a",
+  "worktree_patch_sha256": "2b5c3d4ab07eab1775f705710685eb2f7f741958db75ba5b9c679fe3e0316e2a",
+  "result_sha256": "e29b4bb4188cd3586a17c8fa1833fc1e14a384e29c9bc428755307a333204230",
   "scope": "UFC_SIGN fixed-P-shear-transport capsule only",
-  "review": "not independently reviewed"
+  "review": "not independently reviewed",
+  "wave10_followup": {
+    "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+    "prior_packet_base": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+    "candidate_patch_path": "research/jobs/UFC/label-transport/fixed-P-shear-transport/candidate.patch",
+    "candidate_patch_sha256": "03cba55634033be67b17255a994ac7dc31d9a9b6ba79d42b2a603db418553f68",
+    "candidate_patch_scope": "zero-context binary diff from exact Wave 10 base, result.md only",
+    "result_sha256": "e29b4bb4188cd3586a17c8fa1833fc1e14a384e29c9bc428755307a333204230",
+    "review_status": "follow-up not independently reviewed",
+    "promotion": false
+  }
 }

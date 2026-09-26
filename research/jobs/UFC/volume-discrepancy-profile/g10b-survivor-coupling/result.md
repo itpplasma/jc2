@@ -152,3 +152,35 @@ On the equal-pole branch put \(U=x\), \(W=y-cx\), and \(F(U,W)=P(U,cU+W)\). This
 Moreover \(v_E(U)=-M\) and \(v_E(W)=-(M-\rho)\). Thus the positive common gradient order \(\delta\) is exactly a common infinitely-near zero of both ordinary partial derivatives of the polynomial \(F\), expressed in coordinates adapted to the closed center. The transformation gives no extra equation: the Keller determinant remains a nonzero constant under this linear change, while the center discrepancy excess is still \(e=M-\delta-\rho\). In particular, for the first strict profile \((3,1,1)\), this bookkeeping records a common derivative order one with weights \((3,2)\) and excess one, but does not force either derivative order to increase or contradict the determinant.
 
 This closes only the linear-coordinate version of the gradient-ideal route: using the two partial derivatives after aligning the center is algebraically the same ideal already present in G10b. Bézout still bounds its total projective intersection in terms of the unbounded source degrees and supplies no profile-only contradiction. I found no source-valid exclusion or realization. The next falsifier remains an actual Keller pair and its full G10b survivor data at \((M,\rho,\delta)=(3,1,1)\); the general missing input is a bound on the common infinitely-near derivative order that incorporates polynomial degree or the distinct strong dicritical. This is T1 only; T2 remains separate.
+
+## Actual-source test: affine-fibre exclusion does not reach the survivor
+
+The source-wide affine etale certificate gives a limited exclusion: if both
+(P_x=P_y=0) at an affine point, then
+\(P_xQ_y-P_yQ_x=0\), contradicting the nonzero Keller constant. Thus the
+G10b common derivative basepoint cannot be an affine point; it must be an
+infinity point of the projective closures, with its later infinitely-near
+centers on the boundary. This is consistent with the frozen profile and does
+not constrain its boundary valuation (E).
+
+The other available source-wide certificate says (Q) is unramified on each
+affine component of every finite fibre (P=p), and every affine point of
+(P=p,Q=q) has intersection multiplicity one. It cannot be applied to the
+G10b survivor: (E) is a boundary divisor on which (Q) has a pole, while
+the strongly non-equisingular common dicritical (D\ne E) is a separate
+boundary divisor. The frozen hypotheses identify no affine branch carrying
+either divisor's marked data. In particular, using the certificate on (D),
+merging (D) with (E), or transferring either branch label to an affine
+component would add an unsupported source hypothesis.
+
+Consequently this actual-source test excludes the affine-basepoint reading
+and direct affine-fibre transfers, but leaves the stipulated projective
+boundary basepoint, the common infinitely-near gradient order, and the
+separate strong dicritical compatible. It produces no realization or
+exclusion of the residual equal-pole triples. Exact missing bridge: a
+source-carried boundary-to-affine branch transfer (or an independent
+polynomial-extension theorem controlling the cancellation depth at (E))
+that retains (D\ne E\) and its strong restriction degrees. This remains T1
+only; T2 is untouched. Related source certificates are recorded in
+`research/jobs/UFC/nonlinear-branch-coupling/nonlinear-certificate/result.md`
+and `research/jobs/UFC/label-transport/g10b-profile-labels/result.md`.

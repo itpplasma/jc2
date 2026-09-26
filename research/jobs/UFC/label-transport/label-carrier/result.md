@@ -27,3 +27,15 @@ This is scoped to the fixed model and its complete incidence data. It does not a
 ## Provenance
 
 Dispatched base: `8f80d6be36f361b5f86190bea776a5c936a6eca6`. The assigned affine-component, two-fibre, finite-source-unit, and nonlinear-certificate packets and UFC_SIGN path sections A-B were read from this checkout. No shared graph, queue, plan, rule, or other capsule was changed. The exact uncommitted patch digest is recorded in `freeze.json`.
+
+## Cross-fibre carrier test: Stein factorization is too coarse
+
+There is a natural proper carrier on the fixed projective model: take the Stein factorization
+
+    X --h--> B --pi--> P1_P,
+
+where `B` is a normal projective curve, `pi` is finite, and `h` has connected fibres. The map `h o nu` transports each normalized `D0` branch to a connected-fibre label in `B`; over an unramified point of `pi` these labels continue locally, and monodromy only permutes the sheets. At a ramification value, the finite map `pi` records the specialization of those connected-fibre labels. This is a genuine cross-fibre carrier for connected components of complete fibres.
+
+It does not give the requested affine irreducible-component transport. A connected special fibre may be reducible, with distinct irreducible components joined at boundary points. Its single `B` label then groups those components, while the affine pieces can be disjoint after the boundary is removed. Conversely, `h o nu` records where a boundary branch lies in that connected fibre, not that the branch point belongs to the affine source. Thus Stein labels cannot distinguish affine components across a boundary split, and the extra incidence relation `I_p` remains necessary. No uniqueness or bijection from `B` labels to affine fibre components follows.
+
+**Disposition of the test:** the proper connected-fibre carrier exists, but is strictly coarser than a carrier of affine irreducible components and branch-to-affine-point assignments. Obtaining the latter requires additional source data controlling how each affine component closes in `X` and how the marked branch lands relative to the affine open source at every exceptional value. The current inputs do not supply that data. This is a precise block, not a counterexample to a stronger theorem about actual Keller pairs.

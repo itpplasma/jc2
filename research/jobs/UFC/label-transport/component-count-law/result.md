@@ -83,3 +83,29 @@ critical values, or state a narrower invariant that survives their splitting.
 Without it (CL-p) is an identity within each fibre, not cross-fibre transport.
 
 Package inputs read: `research/jobs/UFC/pointwise-gamma/component-selection/result.md`, `research/jobs/UFC/nonlinear-branch-coupling/two-fibre-comparison/result.md`, `research/jobs/UFC/nonlinear-branch-coupling/finite-source-units/result.md`, and `research/jobs/UFC/nonlinear-branch-coupling/nonlinear-certificate/result.md`. Supporting reviewed branchwise-contact and complete special-fibre identities were consulted for (CL). Also read `research/coord-20260926/proof-paths/ufc-sign-path.md`, sections A–B. No shared state or other capsule was edited.
+
+## Cross-critical source-transport test
+
+The polynomial-source hypothesis does not add a proved matching in the
+available identities. It gives `dP ∧ dQ ≠ 0`, hence every affine
+`P`-fibre is smooth and `Q` is unramified on each of its components; this
+is exactly the input used in (CL), and it is fibrewise. On a fixed proper
+model, Stein factorization labels connected components of complete fibres.
+At a branch value its special connected fibre may be reducible, so this label
+can contain several irreducible components; after removing the boundary those
+pieces may be distinct affine components. Normalized points of a fixed
+horizontal divisor persist, but their fibre-component incidence can be
+many-to-many, and finite target coordinates do not prove source-affine
+membership. Thus neither carrier identifies a component or its genus across
+the critical value.
+
+This is a precise block on the requested source transport, not an actual
+Keller counterexample: the polynomial submersion controls sometimes used to
+show that smooth fibres alone do not prevent component changes need not admit
+a polynomial `Q` with constant nonzero Jacobian. No such example is used
+here. To prove constancy for actual Keller pairs one still needs an additional
+source theorem showing that `Q` and the full polynomial source rule out
+splits/mergers and boundary genus changes (or a strictly narrower invariant
+that survives them). The recorded equations supply no such theorem. In
+particular, no cross-critical constancy of `r_p` or the multiset
+\(\{g_{p,i}\}\) is established.

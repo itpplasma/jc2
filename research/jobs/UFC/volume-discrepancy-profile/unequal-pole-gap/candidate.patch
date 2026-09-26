@@ -1,0 +1,48 @@
+diff --git a/research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/result.md b/research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/result.md
+index 727914014..027ff98ef 100644
+--- a/research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/result.md
++++ b/research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/result.md
+@@ -104,0 +105,43 @@ sign theorem to generic degree one, is untouched.
++
++## Source-wide restriction attempt: branch-resolved valuation excess
++
++Keep (0<\beta<M), (\rho=M-\beta), and write
++\[
++ e=A_E-(M+\rho),\qquad \delta=q-M=\beta-e.
++\]
++The remaining positive-gap branches are exactly
++\[
++ e=1,2,\ldots,\beta-1
++ \quad\Longleftrightarrow\quad
++ \delta=\beta-1,\beta-2,\ldots,1.
++\]
++For each such branch, the discrepancy excess is the excess over the two
++coordinate-axis valuations at the closed centre. In a point-blowup description
++it records the non-corner contributions in the valuation path; the surface
++inequality gives only (e\ge0), and the reviewed polynomiality argument
++excludes its zero case. Neither fact bounds or rules out any of the listed
++positive integers.
++
++The place where source polynomiality would have to act can be stated without
++suppressing branches. In the (c=0) chart every monomial of the source
++polynomial is
++\[
++ x^iy^j=u^{-(i+j)}\xi^j,
++\]
++and the valuation of a sum can rise above the minimum of the monomial values
++only through cancellation in the associated graded ring. At (e=0), the
++reviewed monomial-valuation argument forbids such cancellation. For (e>0),
++the available source-volume identity fixes only (A_E=2M-\delta); it gives
++no associated-graded relation between those cancellations and the second
++polynomial (Q) needed to enforce (dP\wedge dQ\in\mathbb C^*\). The
++finite-target coefficient signs and rational full-J controls do not supply
++that relation, so they cannot be used to discard any (e\)-branch.
++
++**Disposition of this next test: precise source-input block.** No new
++source-wide restriction on (1\le e\le\beta-1) follows from the reviewed
++valuation inequality, volume identity, or polynomiality-at-the-monomial-case
++argument while retaining every branch. This is not an impossibility result:
++it neither realizes a branch nor proves that one is excluded. The missing
++input is a theorem linking the positive-excess associated-graded cancellation
++of (P\) to the constant Jacobian with a whole-source polynomial pair. The
++strict endpoint result above is unchanged; no sign or graph status is inferred.
