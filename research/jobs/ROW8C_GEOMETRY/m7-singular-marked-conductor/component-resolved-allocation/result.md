@@ -9,6 +9,22 @@ singular marked point. In particular, the normalization correction is a
 length difference, not a signed component divisor that can be assigned from
 target \(Q\)-values.
 
+**Actual-source hypothesis.** All identities below are conditional on one
+original m=7 split-chart Keller pair with its full finite normalizer and a
+single common resolution of every actual prime over \(\Gamma_3\), both
+outputs, and all exceptional divisors. The dispatched evidence supplies the
+carrier and identities, but no such concrete source with evaluated local
+tables. The graph edge advanced is therefore only a narrowing of
+`NORMALIZER_DIVISOR_BRIDGE`: it isolates the exact local correction and the
+component data required to allocate it; the edge remains open.
+
+
+**Global path boundary.** No proof-graph edge is closed. The controller-paths
+map retains the actual-source joint-geometry backup, but this conditional
+allocation formula supplies neither the same-source marked-ring adapter nor a
+complete component and infinity ledger feeding the downstream intersection
+bound. `NORMALIZER_DIVISOR_BRIDGE` remains open.
+
 ## Fixed source identities
 
 Fix one actual m=7 split-chart Keller source, its full finite normalizer, the
@@ -134,12 +150,19 @@ capsule-specific verifier is registered or run, and this result has not had
 independent review. Cited identities have their stated prior scoped reviews;
 this packet is not a promotion.
 
-**Next falsifier:** on one admitted original Keller source, find a marked
-singular \(B,y\) and compute its common-resolution table and completed local
-ring. Check (1)--(4) branchwise, then compute both component-resolved
-\(T_{iB}\). A discrepancy falsifies the allocation identities or the chosen
-transform convention; a nonzero \(\kappa_y(J)\) disproves any proposed
-replacement of (4) by normalized branch length alone. If no such source
-adapter is supplied, the allocation remains blocked at source-specific
-incidence data. Scope is m=7 and NORMALIZER_DIVISOR_BRIDGE; no parent status
-or JC2 conclusion follows.
+**Hostile actual-source falsifier:** on one admitted original m=7 Keller
+source, find two distinct common-resolution labels through the same marked
+normalizer point with equal target Q-value. The labels, coefficients, and
+contacts in (1)--(3) must remain separate; merging them by target-value
+equality fails even if the aggregate target divisor agrees. Compute the full
+table and completed local ring there, check (1)--(4) branchwise, and evaluate
+both $T_{iB}$. A discrepancy falsifies the allocation identities or transform
+convention; a nonzero $\kappa_y(J)$ disproves replacement of (4) by normalized
+branch length alone.
+
+**First missing implication:** the general marked-ideal identity must be
+connected to source-derived point labels, branchwise local rings, and
+evaluated contacts on one actual carrier. Without that adapter, allocation
+remains blocked at source-specific incidence data.
+Scope is m=7 and NORMALIZER_DIVISOR_BRIDGE; no parent status or JC2 conclusion
+follows.
