@@ -71,14 +71,14 @@ u=s^M,\quad \xi=s^\rho(1+s^kt),\quad v=c+\xi,\quad
 x=u^{-1},\quad y=v/u,
 \]
 \[
-P=t,\qquad Q=-\frac{Mk}{q}s^{-q}.
+P=t,\qquad Q=-\frac{M}{q}s^{-q}.
 \]
 Then \(v_E(x)=v_E(y)=-M\), \(v_E(v-c)=\rho\), and \(P|_E=t\) is
 finite nonconstant. Direct calculation gives
 \[
-du\wedge d\xi=Mk s^{M+\rho+k-1}ds\wedge dt,
-\quad dx\wedge dy=-Mk s^{-q-1}ds\wedge dt,
-\quad dP\wedge dQ=-Mk s^{-q-1}ds\wedge dt.
+du\wedge d\xi=M s^{M+\rho+k-1}ds\wedge dt,
+\quad dx\wedge dy=-M s^{-q-1}ds\wedge dt,
+\quad dP\wedge dQ=-M s^{-q-1}ds\wedge dt.
 \]
 Thus the order-\((M+\rho-1)\) coefficient vanishes while the exact Keller
 two-form identity holds. For example \((M,\rho,k,q)=(3,1,1,4)\) gives
