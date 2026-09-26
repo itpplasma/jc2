@@ -1,0 +1,10 @@
+{
+  "task": "W16/uniform-chart-exact-j/source-restriction-injectivity: independent same-source collision-array continuation",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree": "/tmp/jc2-wave7-lead4-w6-clean-20260926",
+  "result": "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/continuation-w6-20260926/result.md",
+  "candidate_patch": "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/continuation-w6-20260926/candidate.patch",
+  "patch_digest_algorithm": "sha256",
+  "patch_digest_scope": "candidate.patch only; it adds result.md",
+  "patch_digest": "596f2734305c97a630564abf20f901b1682f303162ecbcfcc317f3ffcc92b255"
+}

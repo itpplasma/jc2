@@ -1,0 +1,16 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "status": "worker continuation; scoped no-go/block; independent review pending",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "output": "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/continuation-both-degree-ge2-20260926/result.md",
+  "outputs_sha256": {
+    "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/continuation-both-degree-ge2-20260926/result.md": "8f280f420724f356edc18262e2568c08b962cf029f3a89fa912ef918d53b30c1"
+  },
+  "worktree_patch": {
+    "sha256": "e42cbf8348031c5e32d442607a8c81250eb5cae1b2add882fbf4d2c766b50019",
+    "paths": [
+      "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/continuation-both-degree-ge2-20260926/result.md"
+    ],
+    "recipe": "git diff --no-index --no-ext-diff -- /dev/null PATH"
+  }
+}

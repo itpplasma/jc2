@@ -1,0 +1,18 @@
+{
+  "job": "W16_REFILL/boundary-prime-count/single-prime-chart-class",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "working_tree_patch_sha256": "b7c69ab30ba1562054f4b09dccdec60f739d81462e44f468c275ca78bc9c2b43",
+  "patch": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/continuation-q1-ege3-discriminator-block-codex-20260926/candidate.patch",
+  "patch_scope": [
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/continuation-q1-ege3-discriminator-block-codex-20260926/result.md"
+  ],
+  "result": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/continuation-q1-ege3-discriminator-block-codex-20260926/result.md",
+  "disposition": "precise block",
+  "inputs": [
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/continuation-single-prime-codex-luna-20260926/result.md",
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/astra-xhigh-20260926T013522Z/result.md",
+    "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/astra-xhigh-20260926T013522Z/review-astra-xhigh/review.md"
+  ],
+  "note": "Patch is uncommitted and frozen by the exact base commit and SHA-256 of git diff --no-index output. Does not rely on the superseded d=1 exclusion."
+}

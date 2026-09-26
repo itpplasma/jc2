@@ -1,0 +1,9 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "patch": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260926/beta-square-isolated-residue.patch",
+  "patch_sha256": "9482fe47cdab1b302117cbde45e06be08af283badf9339dc122bf163d5a90dfe",
+  "result": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260926/beta-square-isolated-residue.md",
+  "result_sha256": "4dfe97c4075a4baaf28879b0d82b49fc6188292e9d14f6f5db394f9c5f518e4b",
+  "scope": "Conditional Source AND r>=2; same complete P array and actual primes. For q_i>1 only, an isolated residue in the ell=p-2 row yields q_i*h*deg(rho)+2*deg(beta_i,s)<=n_i*p. No claim when q_i=1 or mixed residue contributions collide.",
+  "state": "narrowing; requires independent review"
+}

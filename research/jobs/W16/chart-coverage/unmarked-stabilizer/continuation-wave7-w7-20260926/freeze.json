@@ -1,0 +1,19 @@
+{
+  "task": "W16/chart-coverage/unmarked-stabilizer",
+  "continuation": "continuation-wave7-w7-20260926",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "claim_scope": "Selected q=1 admitted-chart source involution; derive exact consequences conditional on preserving the same actual literal R, and record the remaining pair-specific block.",
+  "disposition": "NARROWED; literal-R membership unresolved; no actual-pair control",
+  "result": "result.md",
+  "result_sha256": "81d31b49cbb6a3bac760e270adda7ae3916ba125da9c65c34d9b47ed095c3e66",
+  "patch": "result.patch",
+  "patch_sha256": "4d1fe13d0ba160cc88245f6a61511ec7580734614b73027473d78ef3bd98bbd4",
+  "patch_construction": "git diff --no-index --binary /dev/null research/jobs/W16/chart-coverage/unmarked-stabilizer/continuation-wave7-w7-20260926/result.md",
+  "inputs": {
+    "research/jobs/W16/chart-coverage/unmarked-stabilizer/result.md": "3c4c9a492b538798a2fc3c91fa43c0b7f33b37b511be174c1a965fc82aba97b6",
+    "research/jobs/W16/chart-coverage/unmarked-stabilizer/review-independent-luna/review.md": "1e59b0bd455dff193c4a55391d6de754bfc23cbf1322d8e578dbbe6cdc079cb7",
+    "research/jobs/W16/strategy-astra-max-20260925/children/pair-stabilizer/result.md": "e50fe7d04e16e496bcb479a75452a83c309d8349d29f91f731ead04e0bc2adef",
+    "research/coord-20260926/proof-paths/w16-assembly.md": "9830e9b197dcf5cbac48eb528e576ad84e85ef0c443e53da2156f7658e8a5d10"
+  },
+  "note": "No pair, R, source frame, or valuation was changed; no q>1 transfer. Shared tree contains unrelated uncommitted work."
+}

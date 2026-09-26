@@ -1,0 +1,9 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "artifact": "result.md",
+  "patch": "candidate.patch",
+  "patch_sha256": "228ef4dd735bc37dfd6d169059ed6ef6abbdd341ff1ee2fe04329c1d4357b4de",
+  "patch_construction": "git diff --no-index --binary /dev/null result.md; newly added file against stated base",
+  "scope": "W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1",
+  "outcome": "narrowing; endpoint first-jet necessary conditions only"
+}

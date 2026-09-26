@@ -1,0 +1,11 @@
+{
+  "task": "W16_REFILL/boundary-prime-count/hidden-two-prime-premises",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "result": "result.md",
+  "result_sha256": "eeb16e8e71210eb36aef8a7bf6421512a00951da84f974ba306d65d542241f01",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "8b359b989e4997306a67b616b6b5a923d7ad3159366a3bfc1b80b6f415c4f812",
+  "scope": "Singleton actual-source restriction: e>=2, Aut_K(L)=1, degree bound retaining actual primes; excludes admitted q=2,e=1 and lists residual necessary (q,e) cells. No chart admission or remaining-cell exclusion claimed.",
+  "review_status": "worker result; fresh independent review required before decisive promotion"
+}
