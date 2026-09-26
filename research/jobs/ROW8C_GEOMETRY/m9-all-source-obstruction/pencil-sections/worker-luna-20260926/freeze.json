@@ -1,0 +1,20 @@
+{
+  "status": "WORKER SOURCE-SCOPED NARROWING; not promoted",
+  "base_commit": "787e9a8cf043b12a1e2fedf00d590361be97f4c6",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections",
+  "claim": "For every actual irreducible factor h of the unchanged m=9 pullback, exact-J factor/cofactor identities force pointwise finite and infinity valuation profiles, including ord_p J(Q,h)-ord_p J(P,h)=-e_p at every source-infinity point; they neither force a line nor bound nonlinear-factor degree.",
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/worker-luna-20260926/result.md",
+    "sha256": "7c304f149465066d5bf6473245298259b991b9215d1c74dd6a86939a2ae18597"
+  },
+  "output_only_patch": {
+    "sha256": "e3b34865c4c8dcdf9cab648d003ed2a6f4adde1d56065e8555f815526216b32d",
+    "command": "git diff --no-index --no-ext-diff --no-color -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/worker-luna-20260926/result.md; hash stdout (exit 1 expected)"
+  },
+  "scope": [
+    "m=9 same-source actual factors only",
+    "all actual finite places and infinity branches retained",
+    "no m=7 or global route conclusion"
+  ]
+}

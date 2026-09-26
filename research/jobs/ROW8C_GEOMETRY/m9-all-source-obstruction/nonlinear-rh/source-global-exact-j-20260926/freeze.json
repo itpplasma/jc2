@@ -1,0 +1,31 @@
+{
+  "capsule": "ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh",
+  "base_commit": "787e9a8cf043b12a1e2fedf00d590361be97f4c6",
+  "candidate": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/source-global-exact-j-20260926/result.md",
+  "candidate_sha256": "37604c185798a2e89b7cc20dd7ab6826b55b8970e38878412a0fa41ba8f746e4",
+  "worktree_patch_sha256": "1ab132d152f301de271d7e8c2bbcef061109c3ec7d9946927c4f6c3c5170a6d4",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/luna-endpoint-intersection-20260926/result.md",
+      "sha256": "77d787486a664c1d13dab487147572459d78118ecd9038d68455c2e755dba3b1"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md",
+      "sha256": "ae42573acc610f467e7117c3a65eb21babbd74c779fd8b96ae7d18073c43bc42"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b"
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "6c376fe81112205abbd4c7d0403c20e7924290b92b8deb9dea447499c7a3c9b2"
+    }
+  ],
+  "result": "precise-block",
+  "scope": "No new source-global implication; fixed same-pair control only refutes generic source-cone/J/endpoint inference, and does not satisfy m=9 adapters."
+}

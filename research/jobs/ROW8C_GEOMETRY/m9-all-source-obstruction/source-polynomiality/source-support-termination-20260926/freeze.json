@@ -1,0 +1,21 @@
+{
+  "status": "WORKER BLOCK; not promoted",
+  "base_commit": "787e9a8cf043b12a1e2fedf00d590361be97f4c6",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality",
+  "claim": "Exact endpoint equations force E1(p,q)=lambda*H(p,q) for the complete finite-prime residual; conductor membership in C[p,q] is automatic, while filtered membership and a source-wide support bound remain unresolved.",
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/source-support-termination-20260926/result.md",
+    "sha256": "ebd68247e9ff5b6fb65b30770e799c646e76494f34a873f7223118f38b392259"
+  },
+  "output_only_worktree_patch": {
+    "sha256": "7006357fc6c27b42241119891cd154cd8895f40848062f4b59a693c0242f3241",
+    "reproduce": "git diff --no-index -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/source-support-termination-20260926/result.md; hash stdout (exit 1 expected)"
+  },
+  "scope": [
+    "m=9 unchanged source only",
+    "complete finite residual retained symbolically",
+    "target-infinity ledger is an explicit remaining requirement",
+    "no m=7 transfer"
+  ]
+}

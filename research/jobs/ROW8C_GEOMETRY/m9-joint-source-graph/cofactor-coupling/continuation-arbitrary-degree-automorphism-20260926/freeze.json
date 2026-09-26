@@ -1,0 +1,33 @@
+{
+  "status": "WORKER SCOPED MECHANISM NO-GO / HOSTILE CALIBRATION; fresh independent Luna review required; not promoted",
+  "base_commit": "8c391c12f9221bfdaf265e1c7f85dc0159f0a2a4",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling",
+  "claim": "The arbitrary-degree same-source automorphism calibration P=x,Q=y+x^n satisfies the direct mixed determinant as exact J and its full irreducible nodal pullback has cofactor 1; an exact degree-19 sparse coefficient oracle confirms the equations. This closes only the direct mixed determinant as a source of a new m9 cofactor divisor constraint.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-mixed-gradient-20260926/result.md",
+      "sha256": "6718ecea2a3b086a6fc1669ed1fa237ad2e82721071fae4f376234a039d988bd"
+    }
+  ],
+  "artifact": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-arbitrary-degree-automorphism-20260926/result.md",
+    "sha256": "ec7d6b7cd0007f961931ea35a07363a0e9994d500a933d740cbe0f35e1f53add"
+  },
+  "oracle": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-arbitrary-degree-automorphism-20260926/oracle.py",
+    "sha256": "543f03dcceec490facf513174f0e814e21834b509662d29f034542a1cf8d5152",
+    "command": "python3 research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-arbitrary-degree-automorphism-20260926/oracle.py",
+    "output": "PASS exact coefficient oracle n=19; same-graph mixed determinant=1; full nodal pullback has six nonzero coefficients and both gradient rows agree."
+  },
+  "output_only_worktree_patch": {
+    "sha256": "b8ef90391bc6a4952a800b9c964d40245766a314fddf323b973bcc117c1a7c75",
+    "reproduce": "git diff --no-index --no-ext-diff --no-color -- /dev/null research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/continuation-arbitrary-degree-automorphism-20260926/result.md | sha256sum; freeze.json and oracle.py excluded; this hashes only result.md."
+  },
+  "scope": [
+    "direct mixed-determinant mechanism only",
+    "m=9 chart admission not established by hostile automorphism control",
+    "no m7 claim",
+    "no parent promotion"
+  ]
+}

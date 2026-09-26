@@ -1,9 +1,9 @@
 {
-  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "base_commit": "c714c5d7db2b1e8a9273bdace1161e17993a9232",
   "worktree_patch": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/continuation-luna-20260926/candidate.patch",
-  "worktree_patch_sha256": "876d9bcd82beb97ead2ca87a5cc9cd7cdffee475214edc76efb16e3d99a10ebd",
+  "worktree_patch_sha256": "da2ce96e6f4f6c608baa8727b505cefc088b4b9f6621f4e7f69ce22060548a96",
   "result": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/mutated-cofactor-control/continuation-luna-20260926/result.md",
-  "result_sha256": "27e6a650301db4b8689a8ca8f4061f889350e09a258204365e84e8a75d1b974b",
+  "result_sha256": "a1e668a1416f63bf7c4f6c318d370011a5195ced5b25d37f1600f9dd2a7a1277",
   "inputs": [
     {
       "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-luna-20260926/result.md",
@@ -22,5 +22,5 @@
       "sha256": "19995686281ec3517c5d0c76d7c8a7b583becd9287537d7164056d74b76531eb"
     }
   ],
-  "status": "scoped logical block; no source-polynomial control claimed"
+  "status": "scoped logical block: job-1 is identical to required origin Jacobian coefficient; no control claimed"
 }

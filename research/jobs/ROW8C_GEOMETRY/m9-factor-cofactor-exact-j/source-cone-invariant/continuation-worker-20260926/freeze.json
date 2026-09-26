@@ -1,0 +1,22 @@
+{
+  "base_commit": "8c391c12f9221bfdaf265e1c7f85dc0159f0a2a4",
+  "scope": "ROW8C_GEOM_CONSUMPTION; same-source exact-J factor/cofactor bridge only",
+  "status": "narrowed; no new factor invariant or route promotion",
+  "files": {
+    "result.md": "5df81cd0502d1513185701b26e9bb1b2ff77193035df0bdeec768d2ae0a34ec1",
+    "verify_support.py": "ccf15a85c20091425f663e8537e426340c1e82d384d6b1e3d9f697748b79bf9c"
+  },
+  "oracle": "python3 research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-worker-20260926/verify_support.py",
+  "oracle_result": "PASS; 561 coefficient indices, 0<=i,j<=8",
+  "no_tests": true,
+  "fresh_independent_luna_review_required_before_promotion": true,
+  "add_only_patch": {
+    "path": "candidate.patch",
+    "sha256": "18193a71a01612c02e908367b37f64a6f583ae0087ce5c64bc57ea8ee965d12a",
+    "paths": [
+      "result.md",
+      "verify_support.py"
+    ],
+    "reproduce": "git diff --no-index -- /dev/null <file> (concatenate the two add-only diffs)"
+  }
+}

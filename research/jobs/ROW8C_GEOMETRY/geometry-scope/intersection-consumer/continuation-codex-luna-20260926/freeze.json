@@ -1,0 +1,20 @@
+{
+  "status": "WORKER RESULT; independent Luna review pending",
+  "base_commit": "787e9a8cf043b12a1e2fedf00d590361be97f4c6",
+  "head_at_freeze": "787e9a8cf043b12a1e2fedf00d590361be97f4c6",
+  "outputs": {
+    "result.md": "4c6752ec3b8d2b98a2021c48b73d973840876fdef294287e3080038e285f801c"
+  },
+  "owned_addition_patch": {
+    "sha256": "376495f99a2e0692194876c8c3dcbb95ee51d5121cdaced0e8853cf22e928a38",
+    "recipe": "SHA-256 of stdout from git diff --no-index --no-ext-diff --no-color -- /dev/null result.md; freeze excluded."
+  },
+  "oracle": {
+    "path": "research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/oracle.py",
+    "sha256": "ab410105697f65e9622ae2c285faadaeb8e650185dd8425864fd670b4b6b3516",
+    "command": "uv run --with sympy --python 3.12 python research/jobs/ROW8C_GEOMETRY/geometry-scope/intersection-consumer/astra-xhigh-20260926T013522Z/oracle.py",
+    "exit_code": 0,
+    "stdout_sha256": "81e4cf7fe4e6d80d0b117f86f54dd3dc083fa49e0447a55a360f18be61ccf753",
+    "claims": "Finite symbolic calibration only; it does not verify the universal divisor argument."
+  }
+}
