@@ -28,6 +28,8 @@ For a possibly singular curve local ring $A=\mathcal O_{B,y}$, its normalization
 \]
 The reviewed duality and cusp computation do not evaluate either term for any actual marked point. In particular, smoothness of $\widetilde B$ (a normalization) is not smoothness of $B$ at $y$, and does not imply $C=0$.
 
+The requested non-unit-conductor points are exactly the marked points lying in the nonnormal locus of $B$: for this curve local ring, $\mathfrak c_y=A$ iff $A=\bar A_y$ (equivalently, $B$ is regular at $y$), while $\mathfrak c_y\subsetneq A$ iff $C_y\ne0$. Thus the identities above locate the candidate points on every branch, but do not determine which candidates are singular. The required missing implication is a source-derived determination of the image ring $A\subset\bar A_y$ at each such point; normalized branch orders alone cannot supply it.
+
 ## Why the requested census does not follow
 
 The m=7 source packet fixes the carrier as an actual-source scope and records equations/identities valid for every admitted $B$, but it contains no selected concrete Keller pair, no source-coordinate formulas for all generic $B\mid\Gamma_3$, and no branch-by-branch solution of $\Delta_B=R(Q_B)=0$. The reviewed line-ideal and incidence results explicitly leave the branch labels, local orders, singular normalization defects, and complete incidence vector unevaluated.
