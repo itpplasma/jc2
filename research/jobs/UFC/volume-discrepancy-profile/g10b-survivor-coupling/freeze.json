@@ -1,0 +1,12 @@
+{
+  "job_id": "UFC/volume-discrepancy-profile/g10b-survivor-coupling",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "worktree_patch_sha256": "b3cedd92829ec1bc7634191de454e6416e60aef26996fab7a4b36fcbdd4ee863",
+  "artifact_path": "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/result.md",
+  "artifact_sha256": "8c3b49c109720adb768f3c34b899912c28cfcc550e78f0eeb6226068d42bf576",
+  "candidate_patch_path": "research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/candidate.patch",
+  "candidate_patch_sha256": "b3cedd92829ec1bc7634191de454e6416e60aef26996fab7a4b36fcbdd4ee863",
+  "candidate_patch_scope": "git diff --binary -- result.md; contains only this job result",
+  "scope": "Linear center-adapted gradient coordinate change gives no new source-profile exclusion; actual G10b strict-triangle realization/exclusion remains open.",
+  "review_status": "author result; fresh independent review pending"
+}

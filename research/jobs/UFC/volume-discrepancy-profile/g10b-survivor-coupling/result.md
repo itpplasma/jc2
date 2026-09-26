@@ -139,3 +139,16 @@ Inputs: reviewed
 and `review-luna/review.md`; exact identity and contact bound from
 `research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md`.
 Consumer: `UFC_SIGN`. No shared state or promotion is claimed.
+
+
+## Residual follow-up: linear gradient coordinates do not close the source gap
+
+On the equal-pole branch put \(U=x\), \(W=y-cx\), and \(F(U,W)=P(U,cU+W)\). This is an invertible affine linear change of source coordinates, and
+
+\[
+(F_U,F_W)=(P_x+cP_y,P_y)=(P_x,P_y).
+\]
+
+Moreover \(v_E(U)=-M\) and \(v_E(W)=-(M-\rho)\). Thus the positive common gradient order \(\delta\) is exactly a common infinitely-near zero of both ordinary partial derivatives of the polynomial \(F\), expressed in coordinates adapted to the closed center. The transformation gives no extra equation: the Keller determinant remains a nonzero constant under this linear change, while the center discrepancy excess is still \(e=M-\delta-\rho\). In particular, for the first strict profile \((3,1,1)\), this bookkeeping records a common derivative order one with weights \((3,2)\) and excess one, but does not force either derivative order to increase or contradict the determinant.
+
+This closes only the linear-coordinate version of the gradient-ideal route: using the two partial derivatives after aligning the center is algebraically the same ideal already present in G10b. Bézout still bounds its total projective intersection in terms of the unbounded source degrees and supplies no profile-only contradiction. I found no source-valid exclusion or realization. The next falsifier remains an actual Keller pair and its full G10b survivor data at \((M,\rho,\delta)=(3,1,1)\); the general missing input is a bound on the common infinitely-near derivative order that incorporates polynomial degree or the distinct strong dicritical. This is T1 only; T2 remains separate.

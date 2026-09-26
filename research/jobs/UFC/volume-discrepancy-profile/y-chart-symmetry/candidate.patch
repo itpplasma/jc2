@@ -1,0 +1,35 @@
+diff --git a/research/jobs/UFC/volume-discrepancy-profile/y-chart-symmetry/result.md b/research/jobs/UFC/volume-discrepancy-profile/y-chart-symmetry/result.md
+index c9f563e13..20bf08b98 100644
+--- a/research/jobs/UFC/volume-discrepancy-profile/y-chart-symmetry/result.md
++++ b/research/jobs/UFC/volume-discrepancy-profile/y-chart-symmetry/result.md
+@@ -87,3 +87,30 @@ all source-derived arguments.
+ Evidence status: this capsule addresses **T1** (universal divisorwise sign)
+ only, through the equal-pole subcase. It establishes neither T1 nor a source
+ counterexample to T1. **T2** (sign implies generic degree one) is untouched.
++
++## Source-valid obstruction to the `rho >= 2` test
++
++The stronger proposed next test, a source-uniform reason for `rho >= 2`, is
++false even for a polynomial Keller automorphism. Take
++`P=x+y`, `Q=y`, so `dP wedge dQ=dx wedge dy`. In the original `x`-chart at
++infinity, put `u=1/x`, `v=y/x`, and blow up the closed point
++`(u,v)=(0,-1)`. In the blowup chart `v+1=u*t`, the exceptional divisor is
++`E=(u=0)` and
++
++```
++P = x+y = t,       Q = y = t - 1/u.
++```
++
++Thus `P|E=t` is finite and nonconstant, `q=-v_E(Q)=1`, and
++`v_E(x)=v_E(y)=-1`, so `M=1`. The contact coordinate is
++`xi=v+1=u*t`, hence `rho=v_E(xi)=1`. This is an actual polynomial Keller
++source and a closed-center divisorial valuation satisfying the capsule's
++equal-pole hypotheses, but it has `rho=1`, not `rho>=2`. Its log discrepancy
++is `A_E=2`; accordingly `q=3M-A_E=M`, so it has no positive gradient gap.
++
++This rules out proving `rho>=2` uniformly on the stated source-valid
++equal-pole class. It does not falsify a stronger condition restricted to
++positive-gap profiles (`q>M`), and it supplies no such condition: by the
++existing inequality, those profiles have `rho<M`, while no additional
++source-derived lower bound on `rho` is established here. The positive-gap
++subcase remains open. T1 and T2 remain unchanged.

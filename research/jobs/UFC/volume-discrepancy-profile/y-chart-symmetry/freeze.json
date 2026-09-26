@@ -1,0 +1,19 @@
+{
+  "job_id": "UFC/volume-discrepancy-profile/y-chart-symmetry",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "worktree_patch_sha256": "4b30efcac486c9c243c30bd53576558d72e86374b928fc71fed0688d20208e04",
+  "artifact_path": "research/jobs/UFC/volume-discrepancy-profile/y-chart-symmetry/result.md",
+  "artifact_sha256": "e4048b2d323b290c3f7c775aef34c4ae7e2bcd5f235ccc3925e7f434b4744ed2",
+  "candidate_patch_path": "research/jobs/UFC/volume-discrepancy-profile/y-chart-symmetry/candidate.patch",
+  "candidate_patch_sha256": "4b30efcac486c9c243c30bd53576558d72e86374b928fc71fed0688d20208e04",
+  "candidate_patch_scope": "git diff --binary -- result.md; contains only this job result",
+  "scope": "Source-valid rho=1 control for the unrestricted equal-pole class; zero positive gap; not a T1 counterexample and not an exclusion of positive-gap profiles.",
+  "review_status": "author result; fresh independent review pending",
+  "source_evidence": {
+    "independent_review": {
+      "path": "research/jobs/UFC/volume-discrepancy-profile/y-chart-symmetry/review-independent-luna-20260926/review.md",
+      "sha256": "bdfa4d279a57c4e0950925d52b497295c3d7a97b67773caafb164dcdee9e67d0",
+      "verdict": "PASS WITH SCOPE; source-valid rho=1 control only, no positive gap or T1 failure"
+    }
+  }
+}
