@@ -1,0 +1,12 @@
+{
+  "lead": "luna-lead-1",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "reviewed_candidate_commit": "cc5fcbcb7a65b50cbbd8ca4016f63cc1037a729e",
+  "reviewed_candidate_sha256": "db87a85522ce90795c9643b8782fd63f9195733035c9d2db8f4dd133f30b6e1c",
+  "worker_audit_sha256": "03912a1d180a498e0636e26a319db80c92d8b8f5118d5b47ae0ea1051b87d9e2",
+  "independent_review_sha256": "2de7c600b270890af347a77853c6c6426c89047fc6a08a4d9bdab879bf4256cc",
+  "addendum_sha256": "629e67369e51985cf64c5f9e0a3152af44ebdd083a156408e86df3f543c8c587",
+  "verdict": "PASS WITH SCOPE",
+  "scope_boundary": "actual missing-prime selector and chart relation only; uniform ramified-sector exclusion remains open",
+  "promotion": "none"
+}
