@@ -71,3 +71,42 @@ exhibits a cycle. A further attempt needs either a new invariant that uses
 the simultaneous full H rows and backward R/J equations, or a same-array
 control satisfying at least the next cut. No all-d exclusion, chart
 admission result, or W16/JC2 conclusion follows.
+
+## Adaptive next-row repair check
+
+I tested whether the displayed d=4 control could be continued one more row by
+choosing its still-free coefficient `b_8(s)` to repair the first failing
+Jacobian row as well as the next power row. Keep exactly the arrays in the
+first-support-cut packet through `a_8=rho^2`, with
+`a_0=s`, `b_0=s+1`, `b_1=1`, `a_6=b_6=A`, `a_7=U`, and `b_7=V`. The
+coefficient of `t^7` in `J(P,Q)` and that of `t^8` in `Q^2-P^3` are then
+exactly
+
+```text
+J_7 = 8*b_8 + U' - 8*rho^2,
+W_8 = 2*(s+1)*b_8 + 2*V - 3*s^2*rho^2.
+```
+
+Thus `J_7=0` uniquely forces `b_8=rho^2-U'/8`. Substitution gives
+
+```text
+W_8 = (2*(s+1)-3*s^2)*rho^2 - (s+1)*U'/4 + 2*V.
+```
+
+Here `deg(rho^2)=16`, while the control has `deg(U)=11` and `deg(V)=12`.
+The displayed `-3*s^2*rho^2` term therefore has degree 18 and cannot cancel
+against any other term, whose degree is at most 17. So no choice of `b_8`
+continues this particular prefix through both `J_7=0` and `W_8=0`. This is a
+local obstruction to repairing that control; it is not a same-source-pair
+obstruction because the prefix was already only a finite control, and it says
+nothing uniform about other legal coefficients or parameters.
+
+This repair check still supplies no full-row bounded potential. The row index
+or number of remaining coefficient slots is bounded by `max(p,q)`, but it
+strictly changes merely because the recurrence is being processed; it does
+not force a nonzero correction at each step or rule out a legal terminal
+array. I found neither an admissible cycle nor an integer-valued potential
+whose strict change follows from simultaneous full `H`, backward `R`, and
+`J` equations. The unresolved edge remains the all-array implication that
+every nonzero correction must continue, or else yields a contradiction before
+finite truncation.
