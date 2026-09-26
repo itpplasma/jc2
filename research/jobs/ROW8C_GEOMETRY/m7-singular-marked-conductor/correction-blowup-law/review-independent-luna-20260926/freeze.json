@@ -1,0 +1,9 @@
+{
+  "review_status": "PASS WITH SCOPE",
+  "reviewed_commit": "e1dd6e20e7483fa2eca97900f1083b3fcf794690",
+  "reviewed_result": "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/correction-blowup-law/result.md",
+  "reviewed_result_sha256": "05ed8a0ea7118a8bfca4ee6e006231a6aeaf6275cdd604ffb9439c1bf0a2287b",
+  "review": "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/correction-blowup-law/review-independent-luna-20260926/review.md",
+  "reviewer": "fresh independent Luna; read-only detached worktree",
+  "scope": "Conditional local blowup identity only; no actual-source evaluation or proof-graph promotion."
+}
