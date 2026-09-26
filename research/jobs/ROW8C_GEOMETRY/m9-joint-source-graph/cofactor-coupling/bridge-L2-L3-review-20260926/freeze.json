@@ -1,0 +1,24 @@
+{
+  "status": "scoped independent review; no graph promotion",
+  "worktree_base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "review_inputs": [
+    {
+      "commit": "32cdf24a3618b300882305bae842f84dda471cbe",
+      "path": "research/coord-20260926/cross-lane-bridges/lemmas.md",
+      "sections": ["L2", "L3"],
+      "sha256": "05ebb977141f144c535d53f4ac140b2b9f35ef2eb9d95bd65fc2c47e71e5dc1d"
+    },
+    {
+      "commit": "9666eb140230b154f3437f1f521cd888a997f8de",
+      "path": "research/coord-20260926/proof-paths/geometry-path.md",
+      "sections": ["B. m9", "M9-INCIDENCE", "M9-AREA", "M9-ENDPOINT"],
+      "sha256": "9f441ca30fd595d222147ddc025176d76391da279173b5932a730a4f0d364287"
+    }
+  ],
+  "output": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-joint-source-graph/cofactor-coupling/bridge-L2-L3-review-20260926/review.md",
+    "sha256": "6546f8a31fcd9edf22ef802f3c9ef1e1c8050a343b26bb27166b636f50ee5ca4"
+  },
+  "output_patch_sha256": "6546f8a31fcd9edf22ef802f3c9ef1e1c8050a343b26bb27166b636f50ee5ca4",
+  "scope": "L2/L3 identities check; no source-admission, forbidden-edge, nonexactness, endpoint or coverage producer"
+}

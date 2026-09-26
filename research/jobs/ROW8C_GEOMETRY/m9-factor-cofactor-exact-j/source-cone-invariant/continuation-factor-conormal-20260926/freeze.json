@@ -1,0 +1,22 @@
+{
+  "status": "scoped narrowing; not independently reviewed or promoted",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "capsule": "ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant",
+  "claim": "The actual factor identity gives generic conormal nonvanishing on each factor, but no current comparison transports it to marked chart valuations or root groupings.",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-luna-20260926/result.md",
+      "sha256": "c55c0ab5878dfb716f02f7c68fbd9c653a6eaac25b79e4ae3e8595f4b4d1a564"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/corrigendum.md",
+      "sha256": "0615bcd823d1de96fba10700868eca7d3a9112d17ae2ca0d8556641fd418a999"
+    }
+  ],
+  "output": {
+    "path": "research/jobs/ROW8C_GEOMETRY/m9-factor-cofactor-exact-j/source-cone-invariant/continuation-factor-conormal-20260926/factor_identity_followup.md",
+    "sha256": "0b93aa9189e9f347df9ead2e65d98c6fef3949f89617192212c1321b3057bda3"
+  },
+  "output_patch_sha256": "0b93aa9189e9f347df9ead2e65d98c6fef3949f89617192212c1321b3057bda3",
+  "scope": "generic factor-local conormal statement only; no marked valuation transfer, root assignment, or m9 exclusion"
+}
