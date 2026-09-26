@@ -84,23 +84,23 @@ packages:
         fails, return only the affected stratum to two-cubic-weight-system.md; preserve the reviewed (2,5)
         case. The linear eliminant has positive REAL roots, so dropping rational weights is not a valid repair.
     selected-profile-exhaustion:
-      state: open
+      state: narrowed
+      result: "research/jobs/W16_BRIDGES/delta-one-closure-bridges/selected-profile-exhaustion/result.md"
       after:
       - W16_BRIDGES/delta-one-closure-bridges/local-unit-transfer-review
       - W16_BRIDGES/delta-one-closure-bridges/cubic-source-compression-review
       - W16_BRIDGES/delta-one-closure-bridges/cubic-equilibria-termination-review
       - W16_BRIDGES/delta-one-closure-bridges/two-cubic-all-weights
+      review_policy: Fresh independent scope/continuity audit of the ten-row assembly; do not re-prove already reviewed row theorems.
       task: >-
-        Audit every row of architecture-fallbacks.md section B against the reviewed ODE classification and
-        actual source degree/divisibility conditions. Verify all new review verdicts, the existing quintic,
-        constant/quartic/sextic receipts and the same finite pair throughout. Prove the conditional complete
-        selected q_chart=1,n=3,beta=s,delta=1 exclusion or list exact uncovered rows; DONE is not proof acceptance.
+        Review selected-profile-exhaustion/result.md as a finite same-source assembly. Verify that the reviewed
+        ODE classification is exhaustive at this carrier, every one of its ten rows lands in a passed exclusion
+        at the exact h,k,d and endpoint scope, and the repaired [3,3] coordinate scaling is used. Check that no
+        row silently imports another source pair or converts conditional chart admission into universal admission.
       next_test: >-
-        Mark only exact consumed scopes after controller review. Identify obsolete profile jobs without
-        overwriting running packets. Retain other q=1 parameters, higher delay and q>1 as separate open theorems.
-        Make the incoming two-cubic coordinate repair explicit: (s_old,t_old)=(m+ell*x,T/ell^2), new (x,T).
-        The new source-delay-one slope proof offers an optional reduction to [6] and [3,3] after its review;
-        do not gate the existing ten-row assembly on that alternative or infer acceptance from DONE.
+        On a pass, promote only the selected q_chart=1,n=3,beta=s,delta=1 exclusion. Retain other q=1 parameters,
+        higher delay, q>1 and the source-wide selector as separate open obligations.
+
 - id: global-constant-field-adapters
   consumer: W16_SCOPE_ASSEMBLY
   proof_path: research/coord-20260926/proof-paths/w16-assembly.md
@@ -161,18 +161,17 @@ packages:
         exponent divisibility or import a q=1 target shear.
       next_test: "Prove a legal I_2-preserving target shear raises the lowest or lowers the highest weight, or isolate the first nondividing extreme-power pair and impose its adjacent one-variable convolution equations."
     q3-mixed-beta-field-transfer:
-      state: blocked
-      result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/t0-same-array-next-discriminator-20260926.md"
+      state: narrowed
+      result: "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/wave8-worker7-mixed-support-20260926/result.md"
+      review_policy: Fresh independent reconstruction of the full literal intersection and constant-Jacobian obstruction; resolve the earlier sign disagreement explicitly.
       task: >-
-        Retain the actual q=3,e=1 beta support {2,3,5}, all required lower support and same-array equations.
-        Derive the complete polynomial chart field and its parameter strata. Test faithful finite-cover
-        reduction to delta+partial_T; compute all places of the ACTUAL dual differential. Use the exact
-        pole-bounded Riemann-Roch membership certificate, with every degeneration, when the Fermat model
-        fails. Return a proved subset or exact missing source hypothesis, never a q=1 recurrence import.
-        Separate original-source ell=2, conditionally excluded by the pending e>=2q barrier, from ell>=3.
-        At a simple leading-source-slope root test the explicit q_new=1 chart construction. Recompute
-        all partial degrees after exchanging source coordinates; selected chart entrance is not delay descent.
-      next_test: "Unblock after the packet supplies the same-source coefficient arrays and ordered lower rows for the q=3 test."
+        Review the claimed normalized q=3,e=1,t!=0 exclusion on the unchanged source. Verify
+        H=y^3+t^3*x-3*t*b*y+3*t^2*a is a polynomial coordinate with J(y,H)=-t^3, recompute the Laurent
+        expansion through the first nonzero terms, and prove the Gauss-valuation criterion
+        S intersect C[u,c]=C[H,yH,y^2H] without losing the c=a*b/t degeneration. Then check that every two
+        members have Jacobian vanishing on H=0. Do not infer the t=0 stratum, another q,e chart, or a source-wide selector.
+      next_test: "On a pass, register the exact q=3,e=1,t!=0 exclusion and isolate the t=0/missing-support residual; on failure retain only the verified intersection subclaim."
+
     all-prime-adapter-coverage:
       state: narrowed
       result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/worker4-source-wide-branch-application-20260926.md"
