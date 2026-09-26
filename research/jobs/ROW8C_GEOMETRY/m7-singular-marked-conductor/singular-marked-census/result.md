@@ -43,3 +43,7 @@ Accordingly no conductor value, sign of the two-output correction, or complete $
 Verifier status: proof_context.py job reports this capsule runnable. The cited inputs are recorded as INDEPENDENT-PASS-WITH-SCOPE; the finite-duality audit passes with scope. No verifier computes an actual marked-point census, and this packet has not received independent review.
 
 Next falsifier: provide one frozen original m=7 Keller pair and its common finite normalizer; for every generic prime $B\mid\Gamma_3$, compute $(v_B(x),v_B(y))$ and retain its signed $a_B$; then solve the common marked ideal on the same source, list every point and every normalized branch, compute $(A,\bar A,C,\mathfrak c)$ and both correction lengths there, and tabulate both cubic orders with all total-transform components. A single omitted prime, branch, sign sector, or nonzero conductor correction falsifies any claimed exhaustive census or smoothness transfer. Until those data are supplied, the result is a block at the source adapter, not a source-level no-go or an m=7 exclusion.
+
+## Proof-graph and global-path status
+
+No proof-graph edge is closed by this local result. `NORMALIZER_DIVISOR_BRIDGE` remains open, including the source-specific-intersection input to `ROW8C_GEOM_CONSUMPTION`. The controller path map keeps an actual-source joint-geometry bridge as a global backup; these results supply neither the same-source marked-ring adapter nor the complete component and infinity data needed by that route.

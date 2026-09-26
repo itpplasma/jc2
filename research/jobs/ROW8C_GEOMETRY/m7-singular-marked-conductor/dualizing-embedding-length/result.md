@@ -128,3 +128,7 @@ claimed universal Gorenstein classification defeats that claim. This test
 must retain all branches and the same source throughout; an abstract
 semigroup-ring mutation or target-only curve does not falsify or establish
 the actual-source statement.
+
+## Proof-graph and global-path status
+
+No proof-graph edge is closed by this local result. `NORMALIZER_DIVISOR_BRIDGE` remains open, including the source-specific-intersection input to `ROW8C_GEOM_CONSUMPTION`. The controller path map keeps an actual-source joint-geometry bridge as a global backup; these results supply neither the same-source marked-ring adapter nor the complete component and infinity data needed by that route.
