@@ -1,0 +1,22 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer",
+  "base_commit": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "scope": "Independent narrowing of t=0 residual strata only; no repeat of reviewed t!=0 proof",
+  "inputs": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/result.md",
+      "sha256": "f33f3a4b1696a65234c41febf552ba209a3e10666a7f5cd05d1cc3c4741d1bcb"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/astra-xhigh-20260926T013522Z/pivot-beta/pivot.md",
+      "sha256": "16cd7c80c651cc65f07177588bc84a27a7a6ecb40bf586e266323eb67ee2bef3"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "sha256": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf1c61dc173"
+    }
+  ],
+  "review_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q3-mixed-beta-field-transfer/review-t0-residual-20260926/review.md",
+  "review_sha256": "a0447ddbd35e25ef7f8d1857e0f03c4cc3057ade8566f221eb3194fb6b6fbc95",
+  "promotion": "none"
+}

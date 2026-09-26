@@ -1,0 +1,7 @@
+{
+  "base_commit": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "worktree_patch_sha256": "bdf0f8ff806bf3524157f9c9a3fb4c539609d8a19e23f8a614cc8b59e7968123",
+  "review_sha256": "bdf0f8ff806bf3524157f9c9a3fb4c539609d8a19e23f8a614cc8b59e7968123",
+  "reviewer": "independent Codex review",
+  "scope": "W16_SCOPE_ASSEMBLY / W16_BRIDGES/global-constant-field-adapters/higher-delay-simple-root-review"
+}

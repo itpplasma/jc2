@@ -1,0 +1,36 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage",
+  "child": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/conditional-split-audit-20260926",
+  "base_commit": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "inputs": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/result.md",
+      "sha256": "1b43d612b94a3806634c390ef06dacb4d02222dba0ab6cb569db958559d080e0"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/source-delay-one-slope-barrier.md",
+      "sha256": "19f8fa85d205468e40b18ee82b23f7064790aadc9a16ff81dc53e9a955a984ed"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/higher-delay-simple-root-chart.md",
+      "sha256": "b644762d60104b57ba0c57f7fb3843b3f054003d71139665a5c520581464ec75"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/source-slope-verification.json",
+      "sha256": "8ba91948594b687cbb1051921ca9af624150433e7520e85df0e4fd174b5b26c6"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260926/result.md",
+      "sha256": "3cef88f5bab05cc056b8a7cb6077f0972f5c963da18f7a6ab238c7c346ac96f0"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/delta-one-closure-bridges/two-cubic-all-weights/result.md",
+      "sha256": "07199de016c6349d727ea15ed5c5696097cad20df36310bd429e7ebd38a7b1e0"
+    }
+  ],
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/conditional-split-audit-20260926/result.md",
+  "result_sha256": "e19ece7f74218386c9f478e873a0367a761e3f8449a8865f20c8571e6833c0ee",
+  "result_addition_patch_sha256": "776d0d4ae12cf612801d5afc9562f56ff7f9d53b3dc7357f7200f45a92260321",
+  "review_status": "conditional source-split audit; adapter manuscripts still require independent review; no source-wide conclusion",
+  "promotion": "none"
+}

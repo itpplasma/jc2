@@ -1,0 +1,15 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/rational-slice-family-review",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "reviewer": "independent worker",
+  "disposition": "PASS WITH SCOPE; conditional field and curve lemmas only",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "worktree_patch_sha256": "3809f99ffbb42b374d4fdb3864d4c163eeb3cbd9d933112541a37f96ac6a40eb",
+  "review_sha256": "4835f3e00c70bbd6acdd6841418dbb44781f68ada7bbdcb267deb3f0fb647a5a",
+  "inputs": {
+    "research/coord-20260926/connector-global-bridges/proofs.md": "7f79b5109e504c8595a33b6c02d6de3ed37401623d0cdb5738871e4ed689ed96",
+    "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173"
+  },
+  "scope": "Rational-slice criterion, finite-extension constants, Fermat-Hamiltonian family, complete-curve exactness and trace descent; no actual-source adapter or W16 exclusion.",
+  "promotion": "none"
+}

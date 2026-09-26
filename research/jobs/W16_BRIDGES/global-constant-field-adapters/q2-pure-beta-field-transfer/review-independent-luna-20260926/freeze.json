@@ -1,0 +1,25 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "reviewer": "independent Luna worker",
+  "disposition": "PASS WITH SCOPE; conditional pure-beta e=1 necessary-field theorem",
+  "base_commit": "a4172383b8957681576c4d74977aae4b69ea4327",
+  "worktree_patch_sha256": "4d8c2438fb54e07cf9198708b291af402b3dfc3d897085220aab1607a5c45393",
+  "review_sha256": "8be82c8c74172daf37cd643e043200988e6495af67f9fb9243d56b2c712fead1",
+  "provenance_sha256": "8367abe88757768cf0ec30ae7b273a6afcb01d90ee1557bf51f83d89c048d585",
+  "inputs": {
+    "research/coord-20260926/connector-global-bridges/pure-beta-euler-frontier.md": "8d9e4e7be020cea1cb74d8921a1e4f1b75a899d8793f1bbb73c70d2dab8d15f6",
+    "research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md": "548ef2c49093916179d0a6ba06360fdfd9380c3a029446b7d72823e319c2660b",
+    "research/coord-20260926/connector-global-bridges/check_pure_beta_affine.py": "3f39effb65edbdbf487afa712d014edd56e3f639540eb29fc1fb550d29b68edf",
+    "docs/queue/w16-bridges.yaml": "23c8e2e1bee63c6cdbca0ffa303a35b7bfdce60cf828b8cc1c703843ff7c6ee8",
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/freeze.json": "7eb153b5fdad0ebd61ee7e955df0524636904f64f61cadc25e72369687b81446",
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/result.md": "b5966dccc36f9c3d7ea27f0bd6fab06dd4ed0c494d638be4bb7499d9a6223a64"
+  },
+  "checker": {
+    "command": "nix develop --command python3 research/coord-20260926/connector-global-bridges/check_pure_beta_affine.py",
+    "result": "PASS; SymPy 1.14.0; 163 named checks",
+    "interpretation": "Checker corroborates identities only; independent proof is in review.md."
+  },
+  "scope": "No arbitrary higher-potential exclusion, Fermat/stable-curve adapter, source-wide selector, or W16/JC2 claim.",
+  "promotion": "none"
+}

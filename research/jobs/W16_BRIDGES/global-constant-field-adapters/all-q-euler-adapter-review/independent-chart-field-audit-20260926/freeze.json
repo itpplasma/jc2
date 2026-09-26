@@ -1,0 +1,28 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review",
+  "child": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/independent-chart-field-audit-20260926",
+  "base_commit": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "inputs": [
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "sha256": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/proofs.md",
+      "sha256": "7f79b5109e504c8595a33b6c02d6de3ed37401623d0cdb5738871e4ed689ed96"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md",
+      "sha256": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/fallbacks-verification.json",
+      "sha256": "edaf6e5f2df271bf716ca6133126324ec670712c9cfe084703753d1339f3e06c"
+    }
+  ],
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/independent-chart-field-audit-20260926/result.md",
+  "result_sha256": "71e90fcca06ce11143c1af74ecefa29434edb22c8426c53575b712da7f8f607f",
+  "result_addition_patch_sha256": "7909f4bc19d6df0e14611ba6c636d2f49d5aabbd000d3a57d1640318a028bffe",
+  "review_status": "independent algebraic audit; adapter passes under stated hypotheses; no source obstruction or promotion",
+  "promotion": "none"
+}

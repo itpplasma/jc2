@@ -1,0 +1,24 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/source-delay-one-barrier-review",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "disposition": "PASS-WITH-SCOPE; independent Codex audit; not a fresh Luna review or promotion",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "worktree_patch_sha256": "ee720df122a544a37f7ea5bac7a71d6484e415e6084ed9f02fa1e487342d63df",
+  "review_sha256": "1fb40c8326f3b306a7b6e68ce911067fa1dd67f0f139b13eb6eb5fec89282b93",
+  "inputs": {
+    "source-delay-one-slope-barrier.md": "19f8fa85d205468e40b18ee82b23f7064790aadc9a16ff81dc53e9a955a984ed",
+    "check_source_slope_barrier.py": "0cebd25c4a7f336b308177509a99313775ab26ca5497e4221321270f373c8d39",
+    "selected-sextic-field-classification.md": "25d4eb6205969248618054db52b59e0fac3a8ae96b777a694b8c3713293316e1",
+    "normalized-eigenpair-review.md": "5b5b6286274bb8d59f5813ab76c7bb02e81957447ccf197ebcb6d9a93bb82b15",
+    "two-cubic-all-weights-review.md": "07199de016c6349d727ea15ed5c5696097cad20df36310bd429e7ebd38a7b1e0",
+    "two-cubic-all-weights-freeze.json": "78cf37667bddb7200d274d3959671ff88562c174e41a3351d9be87c7c961da67"
+  },
+  "checker": {
+    "command": "uv run --with sympy python research/coord-20260926/connector-global-bridges/check_source_slope_barrier.py",
+    "exit_code": 0,
+    "sympy": "1.14.0",
+    "named_checks_passed": 110,
+    "scope": "Identity and explicit-control checks only; not proof review."
+  },
+  "scope": "Original-source delay-one hypotheses only; equality consumer exclusions remain conditional on selected profile admission. No higher-delay, whole q=2/q=3, universal admission, W16 or JC2 claim."
+}
