@@ -251,7 +251,7 @@ L=a*b-a-b>=1. Moreover a<=L+1 and b<=L+2. Therefore
 The exact finite arithmetic terminal set is
 
     {(d*a,d*b): d>=1, 2<=a<b, gcd(a,b)=1,
-                  d*(a*b-a*b)<e}.
+                  d*(a*b-a-b)<e}.
 
 This controls the COMPLEMENT of the old coprime-pole theorem: noncoprime
 positive poles can no longer grow independently of e after the lawful
