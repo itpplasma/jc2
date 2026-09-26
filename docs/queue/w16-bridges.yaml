@@ -115,6 +115,8 @@ packages:
   - research/coord-20260926/connector-global-bridges/check_source_slope_barrier.py
   - research/coord-20260926/connector-global-bridges/pure-beta-euler-frontier.md
   - research/coord-20260926/connector-global-bridges/check_pure_beta_euler.py
+  - research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md
+  - research/coord-20260926/connector-global-bridges/check_pure_beta_affine.py
   target: Review the source-delay-one e>=2q barrier and actual higher-delay chart construction, then apply them or the exact field fallbacks at source-complete scope.
   falsifier: The source ratio is lost, the extension is not finite, a place is omitted, or a leading-form model replaces the complete derivation.
   jobs:
@@ -144,23 +146,25 @@ packages:
         full coefficient constraints, not an extrapolation of the affine-in-t equilibrium formulas.
     q2-pure-beta-field-transfer:
       state: narrowed
-      candidate: research/coord-20260926/connector-global-bridges/pure-beta-euler-frontier.md
-      review_policy: Fresh independent reconstruction of the actual source lift, complete membership strip and both equilibrium branches; author checks are not review.
+      candidate: research/coord-20260926/connector-global-bridges/pure-beta-affine-generator-exclusion.md
+      review_policy: Fresh independent reconstruction of source membership, polynomial eigenfunctions, all equilibrium strata and the separate n=2 calculation; author checks are not review.
       task: >-
-        Review the supplied actual-source Euler compression V=tau*D0+Hamiltonian(H), including H in the
-        literal two-chart intersection, and run check_pure_beta_euler.py. Check the all-q>=2 pure-beta,e=1
-        strip proof, both a=0 and a!=0 exclusions, complex coefficients, root simplicity and every division.
-        At the same common-leading-form source verify deg_y V(x)>=q_chart and ell>=q_chart+1. If accepted,
-        continue at the complete first remaining potential H=f(y)+(a0+a1*y)*G+(b0+b1*y)*Z, not another
-        affine-field prefix. Retain full polynomial P,Q eigenidentities and all original chart membership.
-        The concurrent e>=2q candidate also addresses ell=2; the new pure-beta cutoff additionally tests
-        ell=3,...,q_chart for q_chart>=3. For surviving ell>=3 with a simple source-slope root, retain the
-        higher-delay chart construction but recompute all degrees after its coordinate change.
+        Review pure-beta-affine-generator-exclusion.md and run check_pure_beta_affine.py. Reconstruct the
+        actual Euler-potential source bridge and complete membership strip from pure-beta-euler-frontier.md.
+        Audit the arbitrary-degree a(0)=0 exclusion using wt(x)=-n,wt(y)=1, including every weight-raising
+        perturbation and the polynomial gamma-eigenfunction obstruction. Independently verify the exact
+        equilibrium polynomial for affine a with arbitrary polynomial b,f, every root lost by division,
+        global squarefreeness/degree reduction and both n=2 strata. Check the squarefree-a extension only
+        when 3*deg(a)<=n. On the same original source consume deg_y V(x)>=q_chart+1 and ell>=q_chart+2,
+        not a guessed bound on P,Q. The old rational first integral remains valid and is NOT a polynomial pair.
+        Preserve the separately pending source-delay-one and higher-delay chart proofs and all running packets.
       next_test: >-
-        Section 7 gives a regular next-strip field with positive equilibrium and a nonconstant rational
-        first integral; it is not a Keller source. A universal no-slice claim for those necessary fields
-        fails this control. Test polynomial eigenfunction termination or a source-forced stricter subfamily.
-        No q=3 mixed-beta, e>1 or universal chart-selection transfer follows; preserve existing running packets.
+        If accepted, do not rediscover the affine-a band: the q=2 pure-beta residual starts at deg_y H>=4.
+        Within the quadratic-x representation, keep a(0)!=0 and deg(a)>=2. For squarefree a use the exact
+        F divisibility and deg(F)<=deg(a)+2 system; for repeated roots first account for automatic factors
+        that are not equilibria. At deg_y H>=2*q_chart include the additional intersection generators.
+        Repair only a failed review stratum; preserve the older lower-strip theorem. No mixed-beta, e>1
+        or universal chart-coverage conclusion follows, and no new full-family solver or priority is introduced.
     q3-mixed-beta-field-transfer:
       state: open
       task: >-
