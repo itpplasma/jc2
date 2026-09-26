@@ -1,0 +1,47 @@
+{
+  "session": "2026-09-26 W16 architecture and fallback continuation",
+  "initial_read_base": "3d641c57abd426759caa1b9f87088205f6c3f9c3",
+  "proof_checkpoint": "cbd06d9db1d80d1a25e4fdb33f130a301492fe6d",
+  "queue_checkpoint": "e2c128a6e7370dfe0974292bc7356a09eac642d0",
+  "architecture_scope_checkpoint": "9f62afdd0839832efb515b5b50d901084be018db",
+  "review_status": "AUTHOR PROOF CANDIDATES; independent mathematical review required",
+  "graph_promotions_by_this_pass": [],
+  "source_scope": "Selected q_chart=1,n=3,beta=s,delta=1 two-cubic profile at all coprime integer h,k>=2; not unrestricted W16 or JC2",
+  "checks": {
+    "command": "python research/coord-20260926/connector-global-bridges/check_two_cubic_all_weights.py",
+    "exit_code": 0,
+    "sympy_version": "1.14.0",
+    "named_checks_passed": 35,
+    "checker_sha256": "537f0dfca3a524ce79876aaf680ef264007c95f6d004df11c0a48d795be6cedf",
+    "checker_git_blob_sha": "aa670d43ff734b1c89dab98eac84c0d7f00fe3e0",
+    "readback_blob_match": true,
+    "proof_git_blob_sha": "f641ddfb2de246301dbcdf638b321924ce6761f2",
+    "arithmetic": "Exact rational symbolic coefficients; no floating point or P,Q degree census",
+    "scope": "Coefficient identities, all four field-degree strata, exact resultants/subresultants, mod-7 rational-weight obstruction, and deliberate mutations. Not an independent source-adapter review.",
+    "linear_mod7_values": [2,5,2,3,4,3,3],
+    "linear_leading_coefficient_mod7": 6
+  },
+  "queue_validation": {
+    "status": "PASS",
+    "file": "docs/queue/w16-bridges.yaml",
+    "git_blob_sha": "980706bd26daef77e36c115ddada19aa062e46f7",
+    "sha256": "e02dc730d1b28de6748ea98ca39bc9cc1948cfa9ae14a6e4b5971981659923b8",
+    "byte_exact_readback_match": true,
+    "jobs": 10,
+    "all_existing_job_ids_and_states_preserved": true,
+    "new_jobs": 0,
+    "checks": ["unique YAML keys", "required package fields", "valid states", "unique tasks and IDs", "task lengths", "no manual scoring fields", "after references resolve", "dependency graph acyclic", "selected-profile assembly waits for all-weight review"],
+    "scope": "Updated namespace only; full repository regression suite and dispatcher were not executed"
+  },
+  "architecture": {
+    "git_blob_sha": "fb301bdad9e3c1bf8d0e7b836ef3d6b96b1fdd08",
+    "new_conditional_lemmas": ["pole-bounded complete-curve exactness", "trace descent of rational primitives", "explicit full-source general-ell Euler compression"],
+    "assembly": "Ten-row selected-delta-one table remains conditional on actual review verdicts and source scopes",
+    "global_gap": "Deriving actual q>1 field adapters and proving source-quantified coverage remain new mathematical obligations"
+  },
+  "priority_changes": {},
+  "priority_reason": "Both W16 consumers already at maximum leverage 5; no extra priority system or lane quota added",
+  "runtime_observed": false,
+  "agents_launched": 0,
+  "preservation": "Contents-API additive commits and SHA-guarded updates on main; no force push, history rewrite, graph promotion, or modification of worker result packets"
+}
