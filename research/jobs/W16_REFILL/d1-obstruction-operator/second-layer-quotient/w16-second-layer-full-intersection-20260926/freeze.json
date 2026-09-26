@@ -1,0 +1,11 @@
+{
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "result": "research/jobs/W16_REFILL/d1-obstruction-operator/second-layer-quotient/w16-second-layer-full-intersection-20260926/result.md",
+  "result_sha256": "04c35ad5dc5bf6f9bda3f8c2eadd8f84b6d73b64a16bdffa7f66d8bfbe85f16e",
+  "scope": "Precise block for valid (h,k)=(2,3), d>=3 same-pair arrays; does not rely on the withdrawn d=1 profile exclusion.",
+  "inputs": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/result.md": "91648fc8bcb700fe10078fbd90c98c42ddc982bac6a80e422fd19fd051c3320d",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/review-independent-luna-final-20260926/review.md": "8689fcaa310d4929bc5c404ec2b41973b7c7ee6bfad017e78a25c0f060b81c98"
+  },
+  "verification": "Scope audit against full R/J/H and endpoints; d>=3 full-array decision remains open."
+}
