@@ -1,0 +1,28 @@
+{
+  "capsule": "W16_REFILL/d1-obstruction-operator/rank-drop-stratification",
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "status": "scoped narrowing; no fresh independent Luna review; no promotion",
+  "patch_scope": [
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/worker-rank-drop-full-system-20260926/result.md"
+  ],
+  "worktree_patch_sha256": "88fb12cc36f6882db944340624bb32c69794b49bb4c4f3d9209b17d7ed22b731",
+  "artifact_sha256": {
+    "result.md": "98aed0c2b2dd94d2ff53d4a9e22c2fe156e090433937d67b3fbe92fc490134d5"
+  },
+  "inputs": {
+    "uniform_rank_result.md": "5af70713a623765bc7520cb984c605b67efc1f6b6d2ad9055288e43c991a062a",
+    "fixed_profile_result.md": "8b91ae9ca79a6093f85a45d31a7835a1df3c72816ddb232f39af819d8495c11c",
+    "capsule_verifier.py": "b8ffbe6facfaebdd63eb487846df305c29900f9295183a2c545ceebeb6b53640"
+  },
+  "verification": {
+    "command": "timeout 120 /Users/ert/code/infra/.venv/bin/python verify.py",
+    "exit_code": 0,
+    "summary": [
+      "PASS symbolic raw-J coefficient identity",
+      "PASS square controls, including A1=0",
+      "PASS cubic controls",
+      "PASS quintic cancellation controls",
+      "LIMIT: finite controls do not test later power/J/H rows or endpoints"
+    ]
+  }
+}

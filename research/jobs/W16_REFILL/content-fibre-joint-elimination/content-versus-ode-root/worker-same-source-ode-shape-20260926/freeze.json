@@ -1,0 +1,13 @@
+{
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "scope": "W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926",
+  "result_sha256": "8ed2ad90d34f4ccf8fc2ef19c32ec68ffa6bd7bce35e58d67594d26e2b021093",
+  "candidate_patch_sha256": "1cdef79247677bd5bb4f18c09f2d6167650fc3ce374a68d023b312ba6bbdda44",
+  "evidence": [
+    "research/jobs/W16/equality-strictness/vertical-content/result.md",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md"
+  ],
+  "verification": "Symbolic order and multiplicity intersection only; no standalone verifier applies. No parent state edited."
+}

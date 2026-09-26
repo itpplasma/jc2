@@ -1,0 +1,16 @@
+{
+  "status": "SCOPED-NO-GO; finite-image shortcut not established",
+  "consumer": "W16_INTEGRALITY",
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "result_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-finite-image-audit-20260926/result.md",
+  "result_sha256": "24423fad86320e41ad1a0da73d06ad0687db63922a89dd776a7b11ec8c4ebd54",
+  "worktree_patch_sha256": "0733cbfa1c7528d1f6dba89cf85f5df0aed7701a2c0c2396d662f03b1c3441d8",
+  "patch_scope": "Additive worker result only; unrelated worktree changes excluded",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-w16-rootwise-20260926/full-array-cut.md": "c3753ae002ec0f3c4f996fe583242faf516474270b28b34c92e34b013783610a",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/astra-xhigh-20260926T013522Z/result.md": "22321cac951b30b5b826b121b7eaa58641eb0224c4268e44648f24aa8b7872f4",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/astra-xhigh-20260926T013522Z/check.py": "58a05d0600d1df02bb07763821212bf953ca38ed84db75f42b92e69f034dd821"
+  },
+  "verification_command": "timeout 120s python3 -u research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/astra-xhigh-20260926T013522Z/check.py",
+  "verification_status": "PASS; exited 0"
+}
