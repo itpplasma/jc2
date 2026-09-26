@@ -1,13 +1,13 @@
 {
   "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
   "scope": "W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926",
-  "result_sha256": "9bc84be71dc425144c8690094850a3a32ed9ebe886afc38790f2536042d903a3",
-  "candidate_patch_sha256": "da78d8119747f3a768e1b4a2515aef40ddfbb60b22f5b777a9607904e603f589",
+  "result_sha256": "7cfc4805d1067bceb32e4237b2661625fedad4101ac7d6c2b6f7530975b062ff",
+  "candidate_patch_sha256": "16a008f252067d87bdf878101c51b2faab3a27f78f216ef01c35bba121fa1015",
   "evidence": [
     "research/jobs/W16/equality-strictness/vertical-content/result.md",
     "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md",
     "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md",
     "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md"
   ],
-  "verification": "Exact root-multiplicity intersection and same-array first correction order check; complete power, Jacobian, and membership systems retained but not eliminated. No standalone verifier applies."
+  "verification": "Full-fibre valuation/Jacobian separator for both one-output-zero cases; complete power and Jacobian identities retained, membership rows remain imposed. No prefix falsifier."
 }

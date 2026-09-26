@@ -1,18 +1,126 @@
 diff --git a/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926/result.md b/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926/result.md
-new file mode 100644
---- /dev/null
+index 7440f40e4..c89b0b139 100644
+--- a/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926/result.md
 +++ b/research/jobs/W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root/worker-same-source-ode-shape-20260926/result.md
-@@ -0,0 +1,130 @@
-+# Content roots among the delta-one ODE roots
+@@ -1,109 +1,96 @@
+-# Same-source content roots against the delta-one ODE shapes
+-
+-26 September 2026. **Scoped narrowing only.** This couples the content-fibre
+-orders and the reviewed ODE roots on one unchanged source pair in the q=1,
+-selected-carrier, strict delta-one branch, retaining the source condition
+-\(\mathfrak g=\gcd(d,M)\ge3\), where \(M=\deg_s r\). It gives the exact
+-intersection of the source root divisibilities with the ODE shape list and
+-checks both content-fibre endpoints. It does not solve or exclude the full
+-nonzero-J polynomial system.
+-
+-## One-array setup and root correspondence
+-
+-Assume the same \(P,Q\in I\) have \(J(P,Q)=\kappa\ne0\),
+-\(p=dh, q=dk\), \(h,k\ge2\), \(\gcd(h,k)=1\), and the strict delta-one
+-power identity, all its coefficient rows, the complete Jacobian identity,
+-and every literal membership row. Let \(r\) be the common leading source
+-polynomial, \(M=\deg r\le3d\), and let \(S\) be the nonzero polynomial in
+-the reviewed forced ODE
+-\[
+-2S Z'+S'Z=\eta,\qquad \eta\ne0.
+-\]
+-The reviewed order-zero identity fixes the root support of \(S\) to that of
+-\(r\). At each shared root \(a_i\), write
+-\[
+-m_i=\operatorname{ord}_{a_i}(r),\qquad
+-\nu_i=\operatorname{ord}_{a_i}(S).
+-\]
+-The selected-carrier source calculation imposes, root by root,
+-\[
+-d\nu_i=2m_i.
+-\]
+-Thus \(N=\deg S=\sum_i\nu_i=2M/d\). These are multiplicities of the
+-same pair's leading arrays, not independently chosen profile controls.
+-
+-The exact strict-delta-one ODE classification permits no root of multiplicity
+-2. Its positive-degree possibilities are \([1]\) in degree 1 and, in degrees
+-3 through 6, \([3]\), \([4]\) or \([3,1]\), \([5]\), and
+-\([6]\), \([5,1]\), \([3,3]\), or \([4,1,1]\). The last shape has its two
+-simple roots symmetric about the multiplicity-four root. Degree 2 has no
+-rational solution; degree 0 has no roots.
+-
+-Combining these shapes with \(\mathfrak g=\gcd(d,M)\ge3\) gives:
+-
+-| parity of \(d\) | source/shape restriction on the same \(S\) |
+-|---|---|
+-| odd | \(M=dN/2\) integral forces \(N\) even, and each \(\nu_i\) is even. Hence the only nonconstant ODE shapes are \([4]\) and \([6]\), with a single root. Here \(\mathfrak g=d\), so the source restriction requires \(d\ge3\). |
+-| even | \(\mathfrak g=d\) when \(N\) is even and \(d/2\) when \(N\) is odd. Therefore \(d\ge4\) for even \(N\), and \(d\ge6\) for odd \(N\). All listed ODE shapes of degrees 1 and 3–6 remain arithmetically possible at those thresholds, subject to their shared root-position conditions. |
+-
+-The constant \(S\) case has no root and hence no content root. In the odd-d
+-case, any content root must be the unique root of \(S\). In the even-d
+-case, it must be one of the roots in that one listed shape; the \([4,1,1]\)
+-position relation remains in force.
+-
+-## Both content-fibre endpoints on the same coefficients
+-
+-Let \(a_i\) be a root that is actually a content root. The squarefree-content
+-calculation says exactly one output vanishes on that fibre. It also gives
+-\(d\mid2m_i\) and \(2m_i/d\ge2\), which are precisely
+-\(d\nu_i=2m_i\) and \(\nu_i\ge2\). The latter adds no new ODE shape
+-exclusion: the ODE list already has no multiplicity-two root.
+-
+-For a P-zero fibre, the full-array specialization is
+-\(A(a_i,z)=0\), \(A_s(a_i,z)=(\kappa/c)z^p\),
+-\(\Xi(a_i,z)=0\), and \(\Xi_s(a_i,z)=h\kappa z\), where
+-\(Q(a_i,t)=ct+e\), \(c\ne0\). The same-array Wronskian coefficient
+-identity gives, at a regular ODE root \(\nu_i=1\),
+-\[
+-\operatorname{ord}_{a_i} A_1=\operatorname{ord}_{a_i} A_0
+-   =hm_i=p/2.
+-\]
+-At a multiple ODE root (the allowed multiplicities are at least 3), it gives
+-\[
+-\operatorname{ord}_{a_i} A_1
+- =\nu_i(p/2-1)+1. \tag{*}
+-\]
+-The fibre derivative requires this order to be at least 2. In the present
+-\(\mathfrak g\ge3\) stratum, \(d\ge3\) and hence \(p=dh\ge6\).
+-For a regular root, \(d\) is even and \(p/2\ge3\); for a multiple root,
+-(*) is at least 2. Therefore this local condition is compatible at every
+-ODE-allowed root that could be a P-zero content fibre.
+-
+-For a Q-zero fibre the exact symmetric specialization is
+-\(B(a_i,z)=0\), \(B_s(a_i,z)=-(\kappa/c)z^q\),
+-\(\Xi(a_i,z)=0\), and \(\Xi_s(a_i,z)=k\kappa z\), where
+-\(P(a_i,t)=ct+e\), \(c\ne0\). It yields
+-\[
+-\operatorname{ord}_{a_i} B_1=qm_i=q/2\quad(\nu_i=1),\qquad
+-\operatorname{ord}_{a_i} B_1=\nu_i(q/2-1)+1\quad(\nu_i>1).
+-\]
+-Since \(q=dk\ge6\), these orders also meet the required lower bound 2.
+-Both endpoints have therefore been tested against the same ODE roots and
+-source multiplicities; neither supplies a further local contradiction here.
+-
+-## Exact boundary and next falsifier
+-
+-This calculation retains one \(P,Q\), its exact nonzero Jacobian, the full
+-power and Jacobian coefficient systems, and every \(I\)-membership row. The
+-membership conditions still constrain the global polynomials \(A_1,B_1\)
+-and all later coefficients; matching the displayed local orders does not
+-satisfy those rows by itself. In particular, the order check must not be read
+-as combining a content-fibre control with an unrelated ODE survivor.
+-
+-The next discriminator is the full same-array system at an allowed root shape
+-and marked content root: either prove that the complete power, all Jacobian,
+-and all literal membership rows cannot coexist with the relevant endpoint
+-specialization, or exhibit a full polynomial pair satisfying them with
+-\(\kappa\ne0\), \(\mathfrak g\ge3\), and a content root. A finite coefficient
+-prefix is only a control and is not a witness pair. No source admission,
+-chart transfer, literal target integrality, W16, or JC2 conclusion follows.
++# Marked ODE roots cannot be content roots
 +
-+26 September 2026. **Scoped narrowing.** In the selected `q_chart=1,
-+n=3,beta_chart=s`, strict delta-one carrier, a marked content root must be a
-+multiple root of the forced ODE polynomial `S`. This removes every simple ODE
-+root as a candidate content fibre, including the simple roots in `[1]`,
-+`[3,1]`, `[5,1]` and `[4,1,1]`. At the remaining multiple roots, the P-zero
-+and Q-zero endpoint orders satisfy their local Jacobian derivative bounds;
-+they do not contradict the full same-pair system by themselves. The complete
-+power, Jacobian and literal-membership rows remain an open elimination problem.
++26 September 2026. **Full-system scoped exclusion.** In the selected strict
++delta-one carrier, no marked ODE root can be a content root: specializing
++the complete power identity and constant-Jacobian identity to the same fibre
++already contradicts either one-output-zero case. This keeps `kappa!=0` and
++uses the full polynomial identities, not a finite prefix. The forced
++correction `Z` and ODE root-shape restrictions are compatible necessary
++conditions but are not needed for this stronger fibre separator.
 +
 +## Same-array setup and arithmetic intersection
 +
@@ -47,89 +155,56 @@ new file mode 100644
 +`N`, so the thresholds are `d>=4` and `d>=6`, respectively. These
 +restrictions all refer to this same `r,S` pair.
 +
-+## Content-root restriction and both endpoints
++## Full same-array fibre separator
 +
-+For strict delta one, the vertical-content result gives, at any content root
-+`a_i`,
-+
-+```text
-+ord_(a_i)(xi_0) = 2*m_i/d >= 2,
-+```
-+
-+where `xi_0=Xi(s,0)` is the leading coefficient of the same pair's reduced
-+Wronskian factor. Since `d*nu_i=2*m_i`, this is exactly `nu_i>=2`. Thus a
-+content root cannot be a simple ODE root. The exclusion applies whether the
-+shape is `[1]`, `[3,1]`, `[5,1]`, or `[4,1,1]`; for `[4,1,1]`
-+only its fourfold root can be a content root. The shape `[3,3]` permits either
-+root, subject to its shared position constraint. In odd `d`, only the unique
-+root of `[4]` or `[6]` remains eligible. A constant `S` has no content root.
-+
-+Suppose first that the marked fibre is P-zero. The exact specialization is
-+`A(a_i,z)=0`, `A_s(a_i,z)=(kappa/c)z^p`, `Xi(a_i,z)=0`,
-+`Xi_s(a_i,z)=h*kappa*z`, with `Q(a_i,t)=c*t+e`, `c!=0`. The same-array
-+Wronskian coefficient identity gives, for `nu_i>=3` (multiplicity two is
-+absent from the ODE list),
++Assume the unchanged `P,Q` satisfy all coefficient rows of the exact
++same-pair system, in particular
 +
 +```text
-+ord_(a_i)(A_1) = nu_i*(p/2-1)+1.
++Q^h-lambda*P^k = t^w G,       J_(s,t)(P,Q)=kappa in C*,
 +```
 +
-+At a simple ODE root it would instead give `ord(A_1)=p/2`, but such a root
-+has just been ruled out as a content root. The first common-power coefficient
-+row also requires `B_1/B_0=(k/h)*(A_1/A_0)`. Since
-+`ord(A_0)=p*nu_i/2` and `ord(B_0)=q*nu_i/2`, it forces
++with `lambda!=0` and strict delta-one `w=d(hk-h-k)+2`. The source filter
++already retained above gives `d>=3`; for coprime `h,k>=2`,
++`L=hk-h-k>=1`, hence `w=dL+2>=5`. In particular `w>h` and `w>k`.
++
++At a marked content root `s=a`, precisely one output vanishes as a polynomial
++in `t`. If `P(a,t)=0`, then the specialized Jacobian is
 +
 +```text
-+ord_(a_i)(B_1) = nu_i*(q/2-1)+1.
++P_s(a,t)*Q_t(a,t)=kappa.
 +```
 +
-+Thus the two correction orders are coupled on the same coefficient arrays.
-+The fibre derivative requires `ord(A_1)>=2`; this is satisfied because the
-+source filter gives `d>=3`, hence `p=dh>=6`, and `nu_i>=3`.
++Both factors lie in `C[t]`, whose units are nonzero constants, so `Q_t(a,t)`
++is a nonzero constant and `Q(a,t)=ct+e` with `c!=0`. The full power
++identity specializes to `Q(a,t)^h=t^wG(a,t)`. Its right side is divisible
++by `t^w`; since `w>=5>h`, this forces `Q(a,t)` to vanish to order at least
++`ceil(w/h)>=2` at `t=0`, contradicting its nonzero constant derivative.
 +
-+At a Q-zero fibre, the exact symmetric specialization is
-+`B(a_i,z)=0`, `B_s(a_i,z)=-(kappa/c)z^q`, `Xi(a_i,z)=0`,
-+`Xi_s(a_i,z)=k*kappa*z`, with `P(a_i,t)=c*t+e`, `c!=0`. The same
-+calculation and first common-power row give
++If `Q(a,t)=0`, the specialized Jacobian instead gives
++`-lambda*P_t(a,t)*Q_s(a,t)=kappa`, hence `P_t(a,t)` is a nonzero constant.
++But the full power identity gives `-lambda*P(a,t)^k=t^wG(a,t)`. Since
++`w>k`, it forces `P(a,t)` to vanish to order at least two at `t=0`, again
++contradicting the derivative. Thus neither endpoint is possible, regardless
++of whether `a` is a simple or multiple root of `S`.
 +
-+```text
-+ord_(a_i)(B_1) = nu_i*(q/2-1)+1,
-+ord_(a_i)(A_1) = nu_i*(p/2-1)+1.
-+```
++This argument uses the complete power and Jacobian identities for the same
++`P,Q`; all higher power/Jacobian rows and every literal membership row are
++still imposed, so the exclusion applies a fortiori to the full system. The
++membership rows need not be specialized further. In particular no exact
++prefix with a marked content root can exist. `Z=eta/s^2` (for the displayed
++`S=s^3(s-1)` control profile) or the general forced ODE cannot restore the
++excluded fibre. The no-content boundary `Pi=1` is unaffected. No source
++admission, universal coverage, reciprocal-integrality suffix, W16 or JC2
++conclusion follows.
 +
-+The fibre derivative requires `ord(B_1)>=2`; it too is met since `q=dk>=6`.
-+So neither endpoint gives a further local contradiction.
 +
-+## Full-system boundary and falsifier
++## Scope boundary
 +
-+These orders are necessary conditions on one pair, not a splice of an ODE
-+control with a different content-fibre example. All higher convolution rows
-+of `B^h-lambda*A^k=z^D G`, every coefficient row of the exact Jacobian, and
-+every membership row
-+
-+```text
-+H^P_j(u)=sum_(ell=j)^p (-1)^(ell-j)*binom(ell,j)
-+           *u^(2*ell+j)*a_ell(1/u) in C[u],
-+H^Q_j(u)=sum_(ell=j)^q (-1)^(ell-j)*binom(ell,j)
-+           *u^(2*ell+j)*b_ell(1/u) in C[u]
-+```
-+
-+still constrain these same `A_1,B_1` and all later coefficients. Explicitly,
-+with `A=sum_i A_i z^i`, `G=sum_j G_j z^j`, the Jacobian rows retained are
-+
-+```text
-+sum_(i+j=m) ((w-j)*A_i'*G_j-(p-i)*A_i*G_j')
-+    = h*kappa*[z^(m-1)] B^(h-1)       for every m>=0.
-+```
-+
-+The complete convolution identity and every such `J_m` use the same `A,B,G`
-+as the marked-root expansions above. In ordinary-t notation,
-+`A_1=a_(p-1)` and `B_1=b_(q-1)`, so every displayed `H^P_j,H^Q_j` constrains
-+these same correction coefficients and all the others. The displayed local orders neither establish
-+those rows nor violate them, and no
-+full-array solution or exclusion is obtained. The next falsifier is a full
-+same-pair array with a marked root of multiplicity at least three satisfying
-+all power, Jacobian and membership rows. If `Pi=1`, there is no content root
-+to mark and the endpoint argument is vacuous; that boundary remains separate.
++The forced correction and ODE root shapes remain necessary conditions on the
++same arrays, and the complete power, Jacobian, and literal membership systems
++remain imposed. The two specialized full identities already rule out the
++marked content fibre, so there is no exact prefix falsifier with such a root.
++If `Pi=1`, no content root exists to mark; that boundary remains separate.
 +No source admission, universal coverage, reciprocal-integrality suffix, W16
 +or JC2 conclusion follows.
