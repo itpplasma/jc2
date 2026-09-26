@@ -1,0 +1,17 @@
+{
+  "lead": "luna-lead-1",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "patch_sha256": "b1ce5fee4faac6154e7a57370917187cd1710f90e08ffc998de65526e7799e8e",
+  "patch_scope": "Seven assigned wave7 result artifacts before this freeze file; each is a new-file git diff against /dev/null, concatenated in path order and SHA-256 hashed.",
+  "artifacts": {
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/worker4-source-wide-branch-application-20260926.md": "8ddfd43cddcac7d3af7fd50b74aeb52878832c39577613d9b367731398604a0c",
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-q-euler-adapter-review/result-ell3-membership-wave7.md": "46697aa8d916d71beace1c9d5ad01354fb3ed9162d78c8afc7efe065230c3656",
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/higher-delay-simple-root-review/full-entrance-selector-test.md": "f59367380d5083718bace24ab75af7dc6f41385861c1ad73580799bd106a46c8",
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/result-next.md": "2341b5e2121d61cc728a1abc201b6474daab0d6cb2caeab7cb00be1282a97841",
+    "research/jobs/W16_REFILL/general-q-source-intersection/distinct-q-common-array/worker7-joint-actual-pair-block-20260926.md": "af0e0f4a70abf7a67d0b11b398ee46fd16b73d56423d42d92425e93a999dee33",
+    "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/worker6-lower-row-test-20260926.md": "c14ba592ba8ff51905d3b028236d287764dbca20b6f2a1b527af9da0971473b6",
+    "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/full-system-branch-audit-20260926.md": "544e52b066f7a18971315348a56932ac67fd6b1b08eca3c8676fc41a50d87991"
+  },
+  "promotion": "none; fresh independent Luna review remains required before any decisive mathematical promotion"
+}
