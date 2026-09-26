@@ -1,0 +1,9 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "patch_sha256": "ab5bc7b5829dbfa970482cac1c3a6e8d024d0bfe09335590ed3b2de7bdb5c515",
+  "files": {
+    "result.md": "98da930f020be96bf5a128d477875d1ef7850a4b9ab6593942fe8ae7a66f76f0"
+  },
+  "scope": "W16_REFILL/content-fibre-joint-elimination/content-membership-rows/continuation-lead7-20260926",
+  "oracle": "direct coefficient extraction of z^1 in the exact power and Jacobian identities"
+}

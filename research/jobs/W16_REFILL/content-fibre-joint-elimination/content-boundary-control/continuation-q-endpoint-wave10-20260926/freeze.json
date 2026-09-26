@@ -1,0 +1,9 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "worktree_patch_sha256": "02b169be87ab91148cc68b8d06b04510dbc46edfce17f54710f685b0750c1311",
+  "files": {
+    "result.md": "005cb8d40211b5a50e2967c04fc467ed11871c5b491702567c2ea7125bbf1024"
+  },
+  "scope": "W16_INTEGRALITY content-boundary-control; fixed-profile Q-content endpoint at s=1 exclusion",
+  "status": "uncommitted; no push or promotion"
+}

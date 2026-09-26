@@ -1,0 +1,14 @@
+{
+  "review": "independent review of opposite-orientation Taylor cut",
+  "candidate_base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "candidate_path": "research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/continuation-wave10-20260926",
+  "review_sha256": "c66bfef8b8e0c195e6e3d0d761749e5ec33f61bcafc4a10cb316c5d8ba84229f",
+  "inputs_sha256": {
+    "result.md": "a68ebb4fe898815c9397d69a4a11f26a7e0923010482e488ad81731680582e65",
+    "candidate.patch": "6059b770fc4cfbab46e886b1b81b54c0805131389ca4f4a91ecdf274a64a6858",
+    "freeze.json": "15c125e2971e07fb12b95deca666bccd0a6741e869891a88cced88a727eddb87",
+    "prior_vertical_taylor_result.md": "c9047ae20403bf754dac2b235a28157256b4be25943365094e59e2bea6534293"
+  },
+  "method": "Independent coefficient derivation from ordered swap and exact-J recurrence; no CAS.",
+  "patch_check": "git apply --check not applicable in-place: candidate result.md already exists; patch hash matches frozen candidate patch."
+}

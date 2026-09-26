@@ -1,0 +1,14 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "candidate_patch_sha256": "02b169be87ab91148cc68b8d06b04510dbc46edfce17f54710f685b0750c1311",
+  "candidate_file_sha256": "005cb8d40211b5a50e2967c04fc467ed11871c5b491702567c2ea7125bbf1024",
+  "review_sha256": "333029cbb77c1bbd283d6560541723defc21ca73e568fe132aea4514c13447c9",
+  "inputs": {
+    "candidate_freeze.json": "e8d5facc756d1693c93e4e7e44f2cb224b1ee537c13e0baf276e1abc55487b19",
+    "content-versus-ode-root/result.md": "c5a83dbcd0d65efc1520668eea7fc4ab2814f5c5351aaf1690833d93c29f22e8",
+    "continuation-worker-20260926/result.md": "a979aa4866898f55b43ff11dfbaa3c0c2615d80bf9604764c99156776538d272",
+    "continuation-l4w5-20260926/result.md": "bfbf4a2968c279c06b50d70ab8f050c20e768e3f2c14062f64193a4ae7831d74"
+  },
+  "disposition": "accepted scoped Q-content exclusion; conditional on fixed-profile E1 reduction",
+  "status": "independent review saved; no commit or push"
+}

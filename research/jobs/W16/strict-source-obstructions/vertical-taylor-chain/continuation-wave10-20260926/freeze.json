@@ -1,0 +1,12 @@
+{
+  "job": "W16/strict-source-obstructions/vertical-taylor-chain",
+  "artifact": "continuation-wave10-20260926",
+  "status": "scoped exact-J narrowing; no promotion",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "result": "result.md",
+  "result_sha256": "a68ebb4fe898815c9397d69a4a11f26a7e0923010482e488ad81731680582e65",
+  "patch": "candidate.patch",
+  "worktree_patch_sha256": "6059b770fc4cfbab46e886b1b81b54c0805131389ca4f4a91ecdf274a64a6858",
+  "patch_replay_command": "git apply --check research/jobs/W16/strict-source-obstructions/vertical-taylor-chain/continuation-wave10-20260926/candidate.patch",
+  "verification": "Coefficient derivation from the reviewed exact Taylor recurrence; no source-pair existence claim."
+}

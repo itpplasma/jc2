@@ -1,0 +1,19 @@
+{
+  "task": "W16/global-mechanism-literature/polynomial-eigenfunction-theorems",
+  "continuation": "20260926-primary-source",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "status": "precise literature block; no W16 promotion",
+  "result_sha256": "f72df8010888598e9a0ae62c1089a6dcda3b63c5791dacc494ad976daeb5d2f1",
+  "worktree_patch_sha256": "4198a72834bd43ca6d575ecdff97208d58a3c346a68f364cc32f00ba997d73c7",
+  "patch_replay_command": "git diff --no-index --binary -- /dev/null research/jobs/W16/global-mechanism-literature/polynomial-eigenfunction-theorems/continuation-20260926-primary-source/result.md",
+  "primary_source": {
+    "authors": "R. Baltazar and I. Pan",
+    "title": "On the Automorphism Group of a Polynomial Differential Ring in Two Variables",
+    "version": "arXiv:1910.05278v2, 25 October 2019",
+    "theorem": "Theorem 3.7, printed p. 14",
+    "url": "https://arxiv.org/abs/1910.05278",
+    "downloaded_pdf_sha256": "59f68f28029a528077e6f9f2406ad2359c2ce0732f17e4eb7ffccb8069be454"
+  },
+  "adapter_disposition": "The theorem classifies Aut(D) under finite nonzero eigen-curve-class hypotheses; neither its premise nor conclusion yields an obstruction for the actual same-pair eigenvectors with two literal chart memberships and exact nonzero constant Jacobian.",
+  "verification": "Inspected the primary v2 PDF and theorem text locally. No candidate-specific computation or verifier was run."
+}

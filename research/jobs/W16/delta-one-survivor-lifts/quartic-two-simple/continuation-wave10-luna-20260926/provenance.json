@@ -1,0 +1,20 @@
+{
+  "job_id": "W16/delta-one-survivor-lifts/quartic-two-simple",
+  "worker": "Luna",
+  "date": "2026-09-26",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "worktree": "/tmp/jc2-wave10-lead7-20260926",
+  "result": "result.md",
+  "scope": "Conditional full-array exclusion of the fixed d=4,h=2,k=5 [4,1,1] source profile via independently reviewed simple-root Newton-support theorem; corrected epsilon R2 retained; no numerical endpoint elimination.",
+  "evidence": [
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/lead-wave7-20260926/erratum-epsilon-r2.md",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/result.md",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/result.md",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/review.md"
+  ],
+  "limitations": [
+    "Does not solve a fixed sample's corrected J2 and A8/B20 coefficients jointly.",
+    "No chart admission or transfer from source to cover.",
+    "No conclusion beyond the selected [4,1,1] profile."
+  ]
+}

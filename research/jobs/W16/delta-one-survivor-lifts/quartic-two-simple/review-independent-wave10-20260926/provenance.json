@@ -1,0 +1,36 @@
+{
+  "job_id": "W16/delta-one-survivor-lifts/quartic-two-simple",
+  "reviewer": "gpt-6-luna",
+  "date": "2026-09-26",
+  "worktree": "/tmp/jc2-wave10-lead7-20260926",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "frozen_candidate_patch": {
+    "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/review-independent-wave10-20260926/frozen-inputs.patch",
+    "sha256": "259842bbf1a3478716b6f38846eb3efa9fcd0b67a512912174bb94f410a6fbe0",
+    "scope": [
+      "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-wave10-luna-20260926/result.md",
+      "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-wave10-luna-20260926/provenance.json"
+    ]
+  },
+  "inputs_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-wave10-luna-20260926/result.md": "30302a1099b6da7dd343536b52e93877abf8481ad6500280211e7c0d7c035000",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-wave10-luna-20260926/provenance.json": "965228cb10d42b2485ba231b96ac77f1bf655d194f55e20750d8ad883adcb078",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/lead-wave7-20260926/erratum-epsilon-r2.md": "fb2a9aaf0dbb478d318a31f96f01086006c323fa187902eb7ee81682ca70031b",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave7-luna-20260926/result.md": "e506e18dc9e2e85c07eaa13b40e41122ea77e27931a094328857425cba88e46f",
+    "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md": "9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/result.md": "37dea18f2f2c9019d4ee47e672ab0eb52a6c69f5782cd3af2a9ec3217606c7d7",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/review.md": "603f9fc6d7827559f55b524b434297681920a50b1028acf93ac631faede2a392",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+  },
+  "review": "review.md",
+  "verifiers": {
+    "run": false,
+    "reason": "Manual independent coefficient and theorem-scope audit; no numerical elimination or candidate verifier required for this claim."
+  },
+  "disposition": "PASS WITH SCOPE",
+  "limits": [
+    "Conditional on unchanged source pair, actual membership, fixed [4,1,1] profile, and full same-array system/endpoints.",
+    "No fixed-prefix J2 failure, numerical solve, chart admission, or unrestricted W16 conclusion claimed."
+  ]
+}

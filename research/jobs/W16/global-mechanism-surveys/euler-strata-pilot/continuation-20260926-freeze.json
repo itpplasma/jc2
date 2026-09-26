@@ -1,0 +1,8 @@
+{
+  "status": "precise-block",
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "result_path": "research/jobs/W16/global-mechanism-surveys/euler-strata-pilot/continuation-20260926-block.md",
+  "result_sha256": "7fdb130cbb77490f8959a8c140234bd003e3e43ca63e86f7c5b2cd802db3fa4d",
+  "patch_sha256": "0230a5269e6a8ab39cee8f282e7422c50fcb75ed2b1d3adec39f9c85daa57e3b",
+  "patch_digest_method": "SHA-256 of UTF-8 stdout from `git diff --no-index -- /dev/null <absolute-result-path>` run with cwd `/tmp/jc2-wave10-lead7-20260926`; exit 1 means differences are present."
+}

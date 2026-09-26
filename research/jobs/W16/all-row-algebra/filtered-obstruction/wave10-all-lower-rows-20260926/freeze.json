@@ -1,0 +1,8 @@
+{
+  "base_commit": "ed9230009c89fd517192009ba057ac9b87f4ecdd",
+  "result": "result.md",
+  "result_sha256": "90599f0b4a053fadd775fa084bd86b4f36d66d55feea01b07fcb1fe0c9b449d2",
+  "patch_sha256": "fa9d3a75c41419e5cdc8de59075b0c5c1de238af62fb367fcfdf0c1c75f558",
+  "patch_digest_method": "SHA-256 of `git diff --no-index -- /dev/null result.md` output from the assigned worktree (untracked artifact diff).",
+  "status": "precise-block/no-new-criterion"
+}
