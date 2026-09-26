@@ -30,6 +30,22 @@ Optimize for uniform mechanisms, not deeper finite prefixes. These hints guide
 work inside the dispatched capsule and consumer; they do not override dispatch,
 change priors, or authorize duplicate workers. Use current graph/evidence scopes.
 
+For EVERY lane, use `research/coord-20260926/proof-paths/controller-paths.md`
+to find the one architecture relevant to the dispatched consumer; pass only
+that section to the worker. It records the precise source-to-JC2 path, missing
+producer, recipient AND siblings and fallbacks. A supporting sector is not an
+independent inverse route. Row8c distinct-image, full literal, and historical
+central-gate scopes remain separate. Derive universal statements on an arbitrary
+hypothetical source; do not demand a numerical Keller counterexample as an input.
+
+The six `CROSS_LANE_BRIDGES` jobs review the supplied L1-L5 claims in
+`research/coord-20260926/cross-lane-bridges/lemmas.md`. Existing m7, m9,
+topology, UFC, B0 and G14 owners retain application and synthesis; no duplicate
+full-family solvers are authorized. The local normalization sign is not a
+complete m7 incidence bound, and a conditional orbit or rank-one consumer does
+not supply its source budget or support. Preserve running frozen packets and
+apply only independently accepted claims at their exact hypotheses.
+
 Current W16 handoff: `research/coord-20260926/connector-global-bridges/`.
 Before extending [3,1], [4,1,1], or cubic-root prefixes, read the exact
 pending-review adapters and cubic proof in `delta-one-and-chart-adapters.md`.
