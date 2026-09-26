@@ -10,6 +10,8 @@ boundary: >-
   requires every input. Existing profile owners retain full-family synthesis; do not launch duplicate row solvers.
   Preserve running frozen packets. New assignments use the architecture-fallbacks handoff. Completion of a review
   job is not acceptance of its claim; assembly must read the verdict and every scope condition explicitly.
+  New source-slope and higher-delay candidates require their own independent reviews; neither retires a whole
+  q>1 job. Compute ell in the ORIGINAL source coordinates before consuming a source-delay-one exclusion.
 packages:
 - id: delta-one-closure-bridges
   consumer: W16_INTEGRALITY
@@ -96,6 +98,9 @@ packages:
       next_test: >-
         Mark only exact consumed scopes after controller review. Identify obsolete profile jobs without
         overwriting running packets. Retain other q=1 parameters, higher delay and q>1 as separate open theorems.
+        Make the incoming two-cubic coordinate repair explicit: (s_old,t_old)=(m+ell*x,T/ell^2), new (x,T).
+        The new source-delay-one slope proof offers an optional reduction to [6] and [3,3] after its review;
+        do not gate the existing ten-row assembly on that alternative or infer acceptance from DONE.
 - id: global-constant-field-adapters
   consumer: W16_SCOPE_ASSEMBLY
   proof_path: research/coord-20260926/proof-paths/w16-assembly.md
@@ -105,7 +110,10 @@ packages:
   - research/coord-20260926/connector-global-bridges/proofs.md
   - research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md
   - research/coord-20260926/connector-global-bridges/architecture-fallbacks.md
-  target: Derive actual q>1 field obstructions with exact curve-exactness fallbacks and source-quantified coverage, beyond the completed sextic field.
+  - research/coord-20260926/connector-global-bridges/source-delay-one-slope-barrier.md
+  - research/coord-20260926/connector-global-bridges/higher-delay-simple-root-chart.md
+  - research/coord-20260926/connector-global-bridges/check_source_slope_barrier.py
+  target: Review the source-delay-one e>=2q barrier and actual higher-delay chart construction, then apply them or the exact field fallbacks at source-complete scope.
   falsifier: The source ratio is lost, the extension is not finite, a place is omitted, or a leading-form model replaces the complete derivation.
   jobs:
     rational-slice-family-review:
@@ -140,6 +148,9 @@ packages:
         an actual stable curve field K and T with D(T)=1, compute every pole of its dual differential,
         and use the proved d L(D_omega) test. Return an exact adapter, primitive countercontrol or first
         unforced source coefficient. Keep B2, source and Kummer fields distinct throughout.
+        First compute original-source ell. On ell=2, inspect the pending e>=2q proof instead of fitting
+        another field model. On ell>=3 with a simple leading-source-slope root, use the pending finite
+        chart construction; otherwise retain the repeated-root/full-array and curve-exactness alternatives.
       next_test: >-
         Follow architecture-fallbacks.md E: one failed adapter plus a substantive repair ends that adapter.
         Without a forced stable curve field, hand the exact missing equation to the existing general-q
@@ -152,6 +163,9 @@ packages:
         reduction to delta+partial_T; compute all places of the ACTUAL dual differential. Use the exact
         pole-bounded Riemann-Roch membership certificate, with every degeneration, when the Fermat model
         fails. Return a proved subset or exact missing source hypothesis, never a q=1 recurrence import.
+        Separate original-source ell=2, conditionally excluded by the pending e>=2q barrier, from ell>=3.
+        At a simple leading-source-slope root test the explicit q_new=1 chart construction. Recompute
+        all partial degrees after exchanging source coordinates; selected chart entrance is not delay descent.
       next_test: >-
         Record every uncovered beta stratum for the singleton/general-q owners. An exact primitive refutes
         this no-slice adapter only; preserve field identities and switch to the complete source-array route.
@@ -167,3 +181,34 @@ packages:
         universal prime-count theorem. Reuse the exact same-source beta-bearing coupling. Do not require
         reciprocal integrality after a direct source-complete exclusion, and do not infer a global degree
         upper bound from its incompatible proposed lower bound.
+        Test the new exact split only after its reviews: ell=2 needs e>=2q, equality has an explicit
+        source-field descent, and ell>=3 simple roots construct actual q_new=1 primes. No theorem here
+        guarantees a simple root, bounds ell, or makes successive chart changes terminate.
+    source-delay-one-barrier-review:
+      state: narrowed
+      candidate: research/coord-20260926/connector-global-bridges/source-delay-one-slope-barrier.md
+      review_policy: Fresh independent reconstruction of the original-source theorem and every equality-stratum transfer; exact checks are not review.
+      task: >-
+        Reconstruct the source Euler compression and rational ODE, then audit every degree<=5 exclusion,
+        especially the no-equilibrium cases and quintic ratio 31/16. Verify the local simple-root adapter,
+        q*deg(a)<=2(q+e), and the beta-independent e>=2q conclusion on original-source ell=2. Check the
+        equality residue-class argument, invariant-field descent, source shear and preserved W degree.
+        Run check_source_slope_barrier.py and inspect both degree-six source consumers before claiming e>2q.
+      next_test: >-
+        Return independently reviewed scopes or the first failed implication. A failed low-degree step
+        leaves the elementary chart coefficient bound intact. An equality-consumer failure leaves e>=2q
+        conditional on its accepted inputs. Do not exclude any higher-delay or whole q2/q3 family.
+    higher-delay-simple-root-review:
+      state: narrowed
+      candidate: research/coord-20260926/connector-global-bridges/higher-delay-simple-root-chart.md
+      review_policy: Fresh independent reconstruction, including finite Newton termination and the actual-normalizer map.
+      task: >-
+        Audit arbitrary ell>=2, all local units and complete arrays: the decreasing exceptional slopes
+        1/n allow at most ell-1 shifts, boundary restrictions have exact nonzero leading degrees,
+        and residue kills only b1. Verify quasi-finiteness, the normalizer open immersion, finite
+        boundary image and e_new=ell-1. Check the ell=3 selected-chart map and explicitly refuse
+        to transport partial degrees or infer iterative delay descent without a separate proof.
+      next_test: >-
+        Return the precise chart-entrance theorem and its missing universal simple-root selector.
+        If actual-prime transfer fails, retain the proved polynomial extension and nonconstant boundary.
+        Hand changed-source degree recomputation to existing source/coverage owners, not a duplicate solver.
