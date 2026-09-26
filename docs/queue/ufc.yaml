@@ -680,6 +680,7 @@ packages:
       state: open
       falsifier: every branch of the profile is boundary-only, leaving no affine test.
 - id: sign-to-mu-one
+  proof_path: research/coord-20260926/proof-paths/ufc-sign-path.md
   target: >-
     Test every named route from the divisorwise sign conditions q_E<=M_E, p_E<=M_E to mu=1, the exact
     missing theorem of consumer-adversary.
@@ -720,10 +721,13 @@ packages:
       falsifier: an RH-P-consistent assignment with mu>1.
     both-pencil-sign:
       task: >-
-        Combine the P-pencil and Q-pencil sign inequalities on primes polar for both outputs and derive
-        the joint constraint.
-      state: open
-      falsifier: no both-polar prime exists in the survivor profile.
+        Derive an actual-source incidence or vertical-divisor adapter connecting both horizontal sign
+        systems to a both-polar prime. Such a prime is vertical for both pencils and belongs to neither
+        H_P nor H_Q; directly applying the two horizontal gradient identities there is invalid.
+        Preserve the complete boundary and test any transport against the G08 crossing control.
+      state: narrowed
+      falsifier: The proposed adapter applies a horizontal identity to a vertical prime, or holds on the
+        crossing control without using any additional source condition.
     sign-saturation:
       task: >-
         Determine what equality q_E=M_E forces through q=3M-A_E, namely A_E=2M, on the P^2 centre chain
@@ -732,10 +736,12 @@ packages:
       falsifier: A_E=2M is realizable for every M.
     survivor-E-under-sign:
       task: >-
-        Test whether q_E<=M_E on every Q-polar P-dicritical forces the G10b survivor E over the common
-        derivative basepoint to be absent, using v_E((P_x,P_y))=q_E-M_E.
-      state: open
-      falsifier: E survives with q_E=M_E.
+        Test the missing existence theorem: does every non-automorphic original polynomial source force
+        an admitted E with positive gradient-ideal order? Universal sign already excludes such E by
+        v_E((P_x,P_y))=q_E-M_E; restating that exclusion supplies no degree-one conclusion.
+        Retain the possible equality q_E=M_E and every other boundary component.
+      state: narrowed
+      falsifier: The argument assumes the positive-gradient E it must produce, or discards the equality case.
     residual-7-under-sign:
       task: >-
         On a component C with D0.C>0 test whether both sign hypotheses plus the infinity coefficient
@@ -743,6 +749,7 @@ packages:
       state: open
       falsifier: (7) remains unbounded under both sign hypotheses.
 - id: paired-section-admission
+  proof_path: research/coord-20260926/proof-paths/ufc-sign-path.md
   consumer: UFC_SIGN
   inputs:
   - UFC_SIGN

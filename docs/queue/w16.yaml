@@ -532,6 +532,7 @@ packages:
       reason: The source-side producer versus chart-normalization distinction is now explicit in W16_ALL_CHARTS_NORMALIZATION_IDENTITY
         and W16_SCOPE_ASSEMBLY. Reopen only for an actual new producer whose implication scope needs auditing.
 - id: delta-one-survivor-lifts
+  proof_path: research/coord-20260926/proof-paths/w16-mechanism.md
   target: Test complete nonzero-J lifts of disjoint surviving ODE root profiles; the existing strict-membership
     job owns the [3,1] family.
   consumer: W16_INTEGRALITY
@@ -1499,6 +1500,7 @@ packages:
         give no verdict.
 
 - id: sextic-global-euler
+  proof_path: research/coord-20260926/proof-paths/w16-mechanism.md
   consumer: W16_INTEGRALITY
   inputs:
   - W16_INTEGRALITY

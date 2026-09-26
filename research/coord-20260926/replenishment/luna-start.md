@@ -1,5 +1,7 @@
 # Luna handoff after the Astra strategy wave
 
+The current global connection map is [controller-paths.md](../proof-paths/controller-paths.md).
+Its consumer audits distinguish review, repair, assembly and new-theorem gaps.
 The target remains unrestricted JC2 in `docs/target.md`. There is no complete
 proof certificate. The latest concrete progress is an all-degree exclusion
 candidate for one explicitly normalized sextic Euler field, with its source

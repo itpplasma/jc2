@@ -9,8 +9,10 @@ metadata:
     path: docs/proof-graph.yaml
   rule: Candidate route expressions support scheduling, not mathematical certification.
   relation_model: candidate-goals-with-typed-relevance-v1
-  relation_rule: Routes targeting the same goal are candidate OR branches; requires owns AND/OR. Research links, evidence and start gates are not proof implications.
-  history_rule: Absent live IDs and removed files resolve at the immutable archive commit; never silently use another revision.
+  relation_rule: Routes targeting the same goal are candidate OR branches; requires owns AND/OR. Research links, evidence and start
+    gates are not proof implications.
+  history_rule: Live records take precedence; absent IDs resolve through the listed recent immutable graph archives, then the canonical
+    archive. Missing files use exact file-archive mappings before the canonical fallback.
   sharpness_rule: Formulation specificity only; not difficulty, distance, success probability, or proof of equivalence.
   keep_prefixes:
   - AGENTS.md
@@ -39,72 +41,122 @@ metadata:
     base: 7f33c7e49ee6cd4c26e654bc26026f80abb61a89
     integration_base: 974d848a2fde971e46de76d8751b771d2bc20409
     date: '2026-09-25'
-    evidence_scope: The unconsumed 25 September worker packets and reviews in UFC, COVERING_GLOBAL, SOURCE_AUTOMORPHISM, ROW8C_GEOMETRY and W16 (66 job results,
-      61 result and review files plus lane-depth continuations), the two W16 strategy memos and the row-8c theorem shortlist. Not a re-review of historical
-      theorems.
-    execution: Controller integration with four parallel read-only digest agents, one per lane group, returning per-job dispositions and package proposals;
-      the controller adopted, edited or rejected each proposal and recorded reviewed versus author-level status per job. No independent mathematical review
-      is claimed by this session.
-    decisions: >-
-      Consumed every listed result into the queue: 86 job entries changed (done 26, narrowed 20, blocked 9, retired 31), of which nine retirements
-      are open jobs covered by sibling results and three narrowed entries only gate row-8c syntheses behind their new discriminators. Also added
-      nine packages of seven jobs for six consumers, and reassessed the priors once: W16_SCOPE_ASSEMBLY 5->4, UFC_CONSUMPTION 2->1,
-      COVERING_SOURCE_COVERAGE 3->2, COVERING_R4_RESIDUAL 3->4; all others retained. Proposals that apply an unreviewed sibling theorem
-      (orbit-invariant contact budget, joint D-E profile) were not admitted.
-    new_packages: [UFC/volume-discrepancy-profile (UFC_SIGN), UFC/label-transport (UFC_SIGN), UFC/sign-to-mu-one (UFC_CONSUMPTION), COVERING_GLOBAL/r4-carrier-inertia
-        (COVERING_R4_RESIDUAL), COVERING_GLOBAL/covering-admission-audit (COVERING_CASE_ASSEMBLY), ROW8C_GEOMETRY/m9-factor-cofactor-exact-j (ROW8C_GEOM_CONSUMPTION),
-      ROW8C_GEOMETRY/m7-singular-marked-conductor (NORMALIZER_DIVISOR_BRIDGE), W16_REFILL/content-fibre-joint-elimination (W16_INTEGRALITY), W16_REFILL/boundary-prime-count
-        (W16_SCOPE_ASSEMBLY)]
-    concurrency_note: Luna leads committed W16 delta-one-survivor-lifts packets to main during this integration (37614621 through 974d848a). Their newest
-      packets (cubic lower-H boundary jet, quartic r28 fibre obstruction, quintic e2 leading valuation, simple-root e4 coupling and higher Taylor narrowing)
-      are not digested here; they remain author-level under their jobs and the recorded next tasks.
+    evidence_scope: The unconsumed 25 September worker packets and reviews in UFC, COVERING_GLOBAL, SOURCE_AUTOMORPHISM, ROW8C_GEOMETRY
+      and W16 (66 job results, 61 result and review files plus lane-depth continuations), the two W16 strategy memos and the row-8c
+      theorem shortlist. Not a re-review of historical theorems.
+    decisions: 'Consumed every listed result into the queue: 86 job entries changed (done 26, narrowed 20, blocked 9, retired 31), of
+      which nine retirements are open jobs covered by sibling results and three narrowed entries only gate row-8c syntheses behind their
+      new discriminators. Also added nine packages of seven jobs for six consumers, and reassessed the priors once: W16_SCOPE_ASSEMBLY
+      5->4, UFC_CONSUMPTION 2->1, COVERING_SOURCE_COVERAGE 3->2, COVERING_R4_RESIDUAL 3->4; all others retained. Proposals that apply
+      an unreviewed sibling theorem (orbit-invariant contact budget, joint D-E profile) were not admitted.'
     screened_mechanisms:
-    - ['rational linear branch sums, left-kernel eliminations and modular fibre stacking', retired, 'UFC_SIGN; pointwise-sum, intersection-lattice, residue-products,
-        two-fibre-comparison scoped no-gos']
-    - [affine Jacobian/Fitting length for the pointwise residual, retired, 'UFC_SIGN; residual-ideal and fitting-ideal: affine ideals are units or free']
-    - [rank-two log lattice and residue extension, retired, UFC_SIGN; log-lattice determinant equals the Jacobian divisor identity]
-    - ['relative Picard, monodromy, compact-part and line-bundle classes', retired, UFC_SIGN; four scoped no-gos plus the Kummer countercontrol]
-    - [volume-form discrepancy identity q=3M-A_E, admitted, UFC_SIGN; volume-discrepancy-profile; volume-poles needs fresh independent review]
-    - [source-valid label transport across critical values, admitted, UFC_SIGN; label-transport releases component-selection and nonlinear-certificate]
-    - [divisorwise sign implies mu=1, admitted conditional, UFC_CONSUMPTION; sign-to-mu-one is conditional on a sign theorem]
-    - [orbit-invariant contact budget and joint D-E profile, deferred, UFC; would apply the unreviewed minimal-output theorem; revisit after review]
-    - [degree-eleven carrier Hurwitz and inertia tests, admitted, COVERING_R4_RESIDUAL; r4-carrier-inertia from the reviewed S_11 monodromy continuation]
-    - [source-admission clause audit, admitted, COVERING_CASE_ASSEMBLY; covering-admission-audit at the first gap of the terminal synthesis]
-    - [coprime residue-one trace import at f_E=2, retired, COVERING; import-countermodel; stein-trace and multi-prime-handles blocked at admission]
-    - [relabelled Euler ledgers beyond the two-output ledger, retired, COVERING; source-euler-plus]
-    - [shear-based termination and finite-jet stabilizers, retired at shear-subgroup scope, SOURCE_AUTOMORPHISM; long-cycle narrowed to the shortest affine-containing
-        word]
-    - [conductor saturation and finite duality, retired, NORMALIZER_DIVISOR_BRIDGE; local rings and conductors move to m7-singular-marked-conductor]
-    - [natural relative Picard class, blocked, NORMALIZER_DIVISOR_BRIDGE; waits for a retained genus/residue-map vector]
-    - [m9 factor/cofactor exact-J coupling, admitted, ROW8C_GEOM_CONSUMPTION; m9-factor-cofactor-exact-j gates factorwise-valuation-control and root-support]
-    - [all-layer Laurent scalar projection, retired, 'ROW8C_GEOM_CONSUMPTION; shortlist-08 collapses to J(0,0)=1']
-    - [E-row-only and first-layer/top-cap obstructions on delta-one profiles, retired, 'W16_INTEGRALITY; witnesses on quintic, cubic, quintic-simple, quartic
-        and two-cubic']
-    - [first-loss/first-forcing coupling, retired, W16_INTEGRALITY; equals the reviewed Kummer exactness filter]
-    - [reduced Bezout cofactor denominator clearing, retired, W16_INTEGRALITY; two reviewed versions specialize to 0=0]
-    - [fixed d=2 CAS certificates and nilpotence row blocks, retired, W16; covered by Moskowicz 2.6/2.7; no-verdict runs must not reopen them]
-    - [integrality of 1/s for an existing pair, retired, W16_INTEGRALITY; reviewed all-tail nonintegrality theorem]
-    - ['scalar norm, discriminant, different and trace-dual contradictions', retired, W16_SCOPE_ASSEMBLY; hostile two-prime ledger and intrinsic tame different]
-    - [finiteness-only quotient-germ obstruction, retired, 'W16_SCOPE_ASSEMBLY; finite invariant germ at g=2, e=3k']
-    - [beta-free lower-row subtraction, retired, W16_SCOPE_ASSEMBLY; shared-rho lower row]
-    - [content-fibre joint divisibility system, admitted, W16_INTEGRALITY; content-fibre-joint-elimination]
-    - [missing-prime count premise r>=2, admitted, 'W16_SCOPE_ASSEMBLY; boundary-prime-count; two-prime-coefficient-coupling was blocked at replenishment; 26 September scope correction releases its conditional r>=2 branch while singleton assembly stays open']
-    probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full Keller-source realizations.
+    - - rational linear branch sums, left-kernel eliminations and modular fibre stacking
+      - retired
+      - UFC_SIGN; pointwise-sum, intersection-lattice, residue-products, two-fibre-comparison scoped no-gos
+    - - affine Jacobian/Fitting length for the pointwise residual
+      - retired
+      - 'UFC_SIGN; residual-ideal and fitting-ideal: affine ideals are units or free'
+    - - rank-two log lattice and residue extension
+      - retired
+      - UFC_SIGN; log-lattice determinant equals the Jacobian divisor identity
+    - - relative Picard, monodromy, compact-part and line-bundle classes
+      - retired
+      - UFC_SIGN; four scoped no-gos plus the Kummer countercontrol
+    - - volume-form discrepancy identity q=3M-A_E
+      - admitted
+      - UFC_SIGN; volume-discrepancy-profile; volume-poles needs fresh independent review
+    - - source-valid label transport across critical values
+      - admitted
+      - UFC_SIGN; label-transport releases component-selection and nonlinear-certificate
+    - - divisorwise sign implies mu=1
+      - admitted conditional
+      - UFC_CONSUMPTION; sign-to-mu-one is conditional on a sign theorem
+    - - orbit-invariant contact budget and joint D-E profile
+      - deferred
+      - UFC; would apply the unreviewed minimal-output theorem; revisit after review
+    - - degree-eleven carrier Hurwitz and inertia tests
+      - admitted
+      - COVERING_R4_RESIDUAL; r4-carrier-inertia from the reviewed S_11 monodromy continuation
+    - - source-admission clause audit
+      - admitted
+      - COVERING_CASE_ASSEMBLY; covering-admission-audit at the first gap of the terminal synthesis
+    - - coprime residue-one trace import at f_E=2
+      - retired
+      - COVERING; import-countermodel; stein-trace and multi-prime-handles blocked at admission
+    - - relabelled Euler ledgers beyond the two-output ledger
+      - retired
+      - COVERING; source-euler-plus
+    - - shear-based termination and finite-jet stabilizers
+      - retired at shear-subgroup scope
+      - SOURCE_AUTOMORPHISM; long-cycle narrowed to the shortest affine-containing word
+    - - conductor saturation and finite duality
+      - retired
+      - NORMALIZER_DIVISOR_BRIDGE; local rings and conductors move to m7-singular-marked-conductor
+    - - natural relative Picard class
+      - blocked
+      - NORMALIZER_DIVISOR_BRIDGE; waits for a retained genus/residue-map vector
+    - - m9 factor/cofactor exact-J coupling
+      - admitted
+      - ROW8C_GEOM_CONSUMPTION; m9-factor-cofactor-exact-j gates factorwise-valuation-control and root-support
+    - - all-layer Laurent scalar projection
+      - retired
+      - ROW8C_GEOM_CONSUMPTION; shortlist-08 collapses to J(0,0)=1
+    - - E-row-only and first-layer/top-cap obstructions on delta-one profiles
+      - retired
+      - W16_INTEGRALITY; witnesses on quintic, cubic, quintic-simple, quartic and two-cubic
+    - - first-loss/first-forcing coupling
+      - retired
+      - W16_INTEGRALITY; equals the reviewed Kummer exactness filter
+    - - reduced Bezout cofactor denominator clearing
+      - retired
+      - W16_INTEGRALITY; two reviewed versions specialize to 0=0
+    - - fixed d=2 CAS certificates and nilpotence row blocks
+      - retired
+      - W16; covered by Moskowicz 2.6/2.7; no-verdict runs must not reopen them
+    - - integrality of 1/s for an existing pair
+      - retired
+      - W16_INTEGRALITY; reviewed all-tail nonintegrality theorem
+    - - scalar norm, discriminant, different and trace-dual contradictions
+      - retired
+      - W16_SCOPE_ASSEMBLY; hostile two-prime ledger and intrinsic tame different
+    - - finiteness-only quotient-germ obstruction
+      - retired
+      - W16_SCOPE_ASSEMBLY; finite invariant germ at g=2, e=3k
+    - - beta-free lower-row subtraction
+      - retired
+      - W16_SCOPE_ASSEMBLY; shared-rho lower row
+    - - content-fibre joint divisibility system
+      - admitted
+      - W16_INTEGRALITY; content-fibre-joint-elimination
+    - - missing-prime count premise r>=2
+      - admitted
+      - W16_SCOPE_ASSEMBLY; boundary-prime-count; two-prime-coefficient-coupling was blocked at replenishment; 26 September scope correction
+        releases its conditional r>=2 branch while singleton assembly stays open
+    probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full
+      Keller-source realizations.
   last_strategy_round:
     date: '2026-09-26'
     base: ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3
-    path: research/coord-20260926/replenishment/controller-strategy.md
-    method: Astra Ultra strategy and author wave; controller consumes exact independently reviewed scopes. Existing dispatch selects highest
-      current consumer leverage; priors retained.
+    path: research/coord-20260926/proof-paths/controller-paths.md
+    method: Astra Ultra strategy and author wave; controller consumes exact independently reviewed scopes. Existing dispatch selects
+      highest current consumer leverage; priors retained.
     outcome: Reviewed bottom and boundary gates retire both Poisson proposal families. Imported affine-positive-profile exclusion registered.
-      B0 and normalized-curve/central-action consumers still lack a global source producer. Raw idea-bank entries are hypotheses, not admitted
-      routes.
-    admission: A live tactic must name its exact terminal consumer, actual polynomial-source hypotheses, every relevant prime/branch, global
-      support or termination requirement, first missing implication and hostile falsifier. Local compatibility, a JC2-equivalent restatement,
-      or an idea count supplies no proof progress.
+      B0 and normalized-curve/central-action consumers still lack a global source producer. Raw idea-bank entries are hypotheses, not
+      admitted routes.
+    admission: A live tactic must name its exact terminal consumer, actual polynomial-source hypotheses, every relevant prime/branch,
+      global support or termination requirement, first missing implication and hostile falsifier. Local compatibility, a JC2-equivalent
+      restatement, or an idea count supplies no proof progress.
     next: Consume incoming high-priority results and fresh review obligations before normal highest-priority dispatch. Seek a source-derived
       all-order obstruction on the complete unchanged Keller pair; do not refill retired mechanisms to occupy capacity.
     proof_status: JC2_RESOLUTION remains OPEN. Scoped no-gos do not promote a parent theorem.
+    path_audit: Seven bounded Astra audits; exact review/repair/assembly/new-theorem obligations mapped; no near-complete unrestricted
+      route found and no promotion.
+  recent_archives:
+  - commit: b775757ade3146f55419d91afece47b21883e3cf
+    path: docs/proof-graph.yaml
+  file_archive:
+    commit: b775757ade3146f55419d91afece47b21883e3cf
+    manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
 - id: POISSON_BOUNDARY_LINEAR_NO_MATE
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -384,20 +436,6 @@ nodes:
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/freeze.json
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review.md
   - research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review-inputs.json
-- id: ROW8C_SOURCE_LIFTED_PATH_CLASS
-  status: INDEPENDENT-PASS-WITH-SCOPE
-  statement: From one retained sheet in an affordable fixed core, construct a same-endpoint source-lifted connector path class and a full-complement disk factorization under the literal split first-free G18 hypotheses.
-  result: For a selected active meridian gamma_j moving s with marked cycle length e_j, the path tau_j=gamma_j^(-e_j)alpha_j ends at alpha_j's circle point, lifts from b_s to the same q_s, and c_j=alpha_j tau_j^(-1)=gamma_j^(e_j) in the fixed based frame. A disk in the original A2 gives retained full-complement meridian factors, each fixing the inverse-transported singleton s along its own whisker.
-  boundary: The theorem is conditional on an actual Keller source satisfying the frozen carrier and affordability hypotheses. It does not identify tau_j with the independently prescribed component-tube class or its source lift, supply a complete marked P-braid word, show fixedness of all A_*, or charge orbit-joining support/index; this path construction alone cannot make the action transitive.
-  next_test: Specify and lift the actual component-tube class in the same frame, compare its marked disk word with tau_j, and prove a separate full-core support/index consumer for any orbit-joining conclusion.
-  review: research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review.md
-  evidence_refs: [ROW8C_FULL_J_WORD_NO_GO]
-  files:
-  - research/coord-20260924/queue/connector/source-certified-producer/result.md
-  - research/coord-20260924/queue/connector/source-certified-producer/candidate.patch
-  - research/coord-20260924/queue/connector/source-certified-producer/freeze.json
-  - research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review.md
-  - research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review-freeze.json
 - id: ROW8C_CONTACT
   status: OPEN
   sharpness: L3
@@ -741,22 +779,6 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/freeze-20260925.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/review-luna-independent-20260925/review.md
-- id: ROW8C_M7_M9_FULL_SOURCE_CANCELLATION
-  status: INDEPENDENT-PASS-WITH-SCOPE
-  statement: Substitute the generic source-plane Bezout identity into the complete same-source m=7 and m=9 normalizer/contact ledgers.
-  result: >-
-    For m=9 the all-prime contact sum is C_i=4μ=4d_Pd_Q−4ι∞. For m=7 the complete missing-contact sum, retained-prime rank terms, and missing-prime ramification excess reconstruct d_iμ=d_i(d_Pd_Q−ι∞). The signed full-J balance Σ_Z(ρ_Z−a_Z)f_Z≥0 remains intact, but the positive-sector CAP supplies no bound on the full contact residual or source-degree term. These are exact source-valid cancellations, not a uniform degree ceiling.
-  boundary: >-
-    Same hypothetical Keller source and registered distinct-image m=7/m=9 carriers only. All source-infinity, target-infinity, signed valuation, retained, missing, exceptional, and conductor terms remain distinct. No independent μ bound, unbounded source family, carrier exclusion, row-8c closure, or JC2 conclusion follows from the pinned inputs.
-  next_test: >-
-    Find an independent same-source relation that bounds or cancels the degree-dependent source-infinity/contact residual. For m=7 it must also constrain the complete signed normal balance, including nonpositive a_Z terms; for m=9 it must control retained and exceptional contacts. Do not repackage μ as a contact sum or import target-infinity data as source infinity.
-  consumer: NORMALIZER_DIVISOR_BRIDGE
-  review: research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/review.md
-  evidence_refs: [ROW8C_M9_BEZOUT_CONTACT_CAPACITY, ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY]
-  files:
-  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/result.md
-  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/freeze.json
-  - research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/source-capacity/continuation-20260925/full-source-cancellation/review.md
 - id: G14_ADMISSION
   status: OPEN
   sharpness: L2
@@ -812,32 +834,13 @@ nodes:
   sharpness: L3
   wall: unknown
   statement: Exclude or realize positive gradient-ideal order on a target-polar divisor of an actual Keller source.
-  boundary: >-
-    The reviewed relative-canonical identity on the full resolved surface
-    retains every horizontal term and vertical coefficient c_V; its
-    generic-fiber Picard identity refines RH-P but its degrees recover RH-P.
-    The conditional special-fibre accounting packet gives component equations,
-    branchwise contact, and RH-p, but its weighted sum cancels all vertical
-    corrections and recovers RH-P. The reviewed left-kernel calculation shows
-    rational linear elimination of c_V adds no source-uniform bound from
-    (VS), (5), and RH-p alone. The fixed-selector adapter gives the exact
-    branchwise contact-to-ramification identity with every term retained. A
-    new full-normalizer adapter caps k_D0 by mu-1 and gives a signed complete
-    boundary aggregate on every affine component, but no pointwise Gamma_A
-    sign. Its total-contact cap scales with d0, and target-point vertical
-    divisors with exceptional residuals remain open. The new reviewed
-    target-point coefficient theorem gives c_V=m+n-1+epsilon at finite
-    target points and c_V=m-n-1+epsilon over target infinity. The finite
-    formula signs only the complete residual; the infinity formula has no
-    fixed sign. The reviewed polar-gap packet gives the complete same-source
-    RH-P and special-fibre contact identities, but their weighted sum cancels
-    vertical terms. A boundary-only blowup at target infinity raises both the
-    local excess and complete neighbouring residual while preserving the
-    original source and marked G10b data, so those quantities have no
-    source-invariant upper bound across arbitrary allowed resolutions. The
-    rational full-J family has a strong common divisor of degrees (4,3),
-    polar gap one, and unbounded k_D0 while failing polynomial extension
-    across A2. No actual-source sign restriction follows.
+  boundary: Reviewed complete relative-canonical, Picard, RH and special-fibre identities retain all horizontal and vertical terms, but
+    weighted sums and rational linear elimination add no source-uniform marked Gamma_A sign. The fixed-selector adapter retains branchwise
+    contact; full-normalizer bounds k_D0<=mu-1 and signed component aggregates do not give the pointwise sign, and total-contact bounds
+    scale with d0. At finite target points c_V=m+n-1+epsilon signs only the complete residual; at target infinity c_V=m-n-1+epsilon has
+    no fixed sign. Allowed boundary blowups make infinity excess and neighbouring residual unbounded while preserving the source and marked
+    G10b data. The rational full-J (4,3) family has polar gap one and unbounded k_D0 but fails polynomial extension across A2. An actual-source
+    sign restriction remains missing.
   next_test: Control the infinity excess together with its complete neighbouring residual on a specified invariant model, or prove a branch-labelled transfer from the finite-point complete-residual sign to the marked G10b polar gap. Keep every horizontal divisor, pole, vertical coefficient, affine component, and fibre incidence; the scalar identities do not give a marked branchwise sign by themselves.
   output: research/coord-20260924/queue/ufc
   files:
@@ -1228,7 +1231,15 @@ nodes:
   sharpness: L2
   wall: unknown
   statement: Test a coefficient-sensitive global two-chart algebra mechanism for actually admitted W16 charts; seek literal-ring integrality or a lawful descent, not finite-jet agreement.
-  boundary: Reviewed all-degree q=1 results give the exact same-field source/chart intersection and reduce the selected n=3,beta=s exact-J case to a coprime nondividing key form. The fixed-pair u-integrality shortcut and approximate-root descent are ruled out in that carrier. The delta=1 ODE split and exact R/J/H system are reviewed, but full same-pair elimination remains open; the zero-J control has no nonzero-J first-order perturbation, without excluding higher-order or unrelated pairs. For delta>=2, the global Kummer exactness test excludes additional profiles beyond rootwise residue checks, but exactness passes on other profiles; same-array membership compatibility remains open. Zero-J controls satisfy the full power identity and membership rows across multiple strict-delay profiles, so no stronger D/delta law follows from those rows alone; they do not address kappa!=0. When A0 is a pth power, a reviewed result classifies the homogeneous resonant constants; a full power-and-membership control realizes arbitrary resonance with zero Jacobian, leaving compatibility with nonzero forcing open. The strict Wronskian content is squarefree, with roots exactly the one-output-zero vertical fibres; both-zero and both-nonzero fibres are excluded but one-zero fibres remain. A reviewed Xi calculation shows its differentiated power identity and combined Jacobian row add no condition beyond the existing full system. New reviewed work extends the q=1 exact-J leading-form/shear reduction to arbitrary n,beta, factors the strict Wronskian as z^(D-1)*Xi while showing Xi zeros alone are not critical points, and proves intrinsic presentation syzygies add no cross-tail equation beyond full J. The corrected Xi transport makes its affine and fiber-infinity poles explicit, so Xi cannot be treated as an intrinsic regular section. The all-row resultant packet derives the full recurrences, but its control defeats every fixed finite prefix; an all-order/global constraint remains open. A fresh exact delta=1 calculation on d=2,h=2,k=3,r=s^3(s-1) verifies the complete zero-J power and membership control plus a nonzero-kappa solution only through the first rows; it gives no full-system verdict. For delta=3 on the same leading profile, quotient elimination reduces 296 variables to 51 and a reviewed coordinate-nilpotence argument gives a conditional exponent-11 transfer for the desired power membership; all bounded membership runs timed out without a verdict. Actual chart entrance, q>1 universal coverage, source-side production of literal-ring integrality, and W16 remain open.
+  boundary: Reviewed q=1 same-field intersection and exact-J leading-form/shear reductions reach the full same-pair R/J/H systems; their
+    nonzero-J elimination remains open. Fixed-pair reciprocal integrality and approximate-root shortcuts fail. Global Kummer exactness
+    excludes some profiles but passes others. Zero-J power/membership and arbitrary-resonance controls do not establish nonzero forcing;
+    the first-order perturbation obstruction excludes neither higher-order nor unrelated pairs. Strict Wronskian content is squarefree
+    on exactly the one-output-zero vertical fibres. Xi zeros are not critical points; differentiated power identities, combined Jacobian
+    rows and intrinsic syzygies add no condition beyond the full system. Corrected Xi transport has affine and fibre-infinity poles. Every
+    fixed finite recurrence prefix has a control; bounded calculations and conditional coordinate-nilpotence transfer give no full-system
+    verdict. Per-prime actual chart admission is reviewed. Selected-profile exhaustion, q>1 full-source exclusion, literal-ring integrality
+    production and W16 remain open.
   evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_STRICT_DELTA_ONE_31_ONE_BOTTOM_ZERO_ARRAY, W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING, W16_DELTA_ONE_SQUARE_RESONANCE_FIRST_LAYER_NOGO, W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION, W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL, W16_DELTA_ONE_C2_BOTTOM_RECURRENCE_FIRST_SUPPORT_CUT, W16_DELTA_ONE_C2_FIRST_SUPPORT_ROW_CONTROL, W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL, W16_Q2_BETA_W4_INTERSECTION_EXCLUSION, W16_Q2_E1_ALL_EVEN_BETA_TAILS_EXCLUSION]
   next_test: Use b_e=0 to focus chart work on proving q=1,e=2 entrance or a consumer uniform over residual q,e; eliminate the full strict coefficient arrays on the same pair, retaining c2!=0 and other unresolved profiles. The selected [3,1], delta=1 one-bottom-zero branch is excluded by W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION. Preserve the q>1 source/cover field distinction and the literal-ring integrality gap. The nonresonant simple-root delta=1 branch is excluded by W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION; the resonant line cannot be injective, and the first off-line compatibility package W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL has an exact finite prefix that passes initial constraints but fails later global power/J rows. Continue with higher same-pair coefficients, seeking a uniform obstruction or a fully compatible array. For actually admitted q=2,e=1,beta=w^2 charts, terminal profiles R>d and R=d odd are excluded; the all-even-tail intersection theorem additionally excludes every admitted beta=w^2*a(w^2) with deg(a)>=1. The pure beta=w^2 orbit and actual chart admission remain open. The nonzero-c2 [3,1] continuation passes its first zero-support row in a finite control but fails later; the full same-array system remains open. Actual chart admission and the source-side literal-ring integrality producer remain open.
   output: research/coord-20260924/queue/w16
@@ -1609,19 +1620,15 @@ nodes:
 - id: W16_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct universal source coverage and the retained-reciprocal/inverse composition at precisely the proposed W16 theorem scope.
-  boundary: >-
-    The reviewed coverage partition supplies a separate admitted chart for each actual missing prime across smooth and singular partial normalizers, with arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring, a contradiction. BGV Corollary 11.4 identifies the common open of distinct actual per-prime opens as exactly X, with source local rings. A fresh reviewed theorem now chooses one linear source frame for all actual primes and realizes the charts, including q>1 and quotient-point maps, in one normalization of the common Kummer field. This is a new source re-expression, not an automorphism preserving literal R; arbitrary preselected frame coefficients and the target stabilizer remain open. The reviewed all-chart gluing identity gives exactly the integral closure A of literal R in K_source, not S; membership of P,Q is automatic, while x fails chart membership because x=t_i^(-L) has a pole at each missing boundary t_i=0. Separately, 1/x has a pole along the retained divisor x=0, so its nonintegrality over the normal source ring is a distinct reviewed consumer. The literal reciprocal-integrality conclusion remains a contradiction consumer, not a consequence of chart regularity alone.
-    A reviewed exact-J primitive gives one polynomial H and zero normal residues on the complete resolved boundary; each admitted chart forces b_e=0, and q=1,e=2 normalizes to beta=w conditional on those q,e values. Reviewed Fitting and norm/divisor ledgers add compatible boundary-class data but no numerical relation among all source profiles.
-    A reviewed source-degree adapter now applies to any nonempty set of actual admitted charts, including a
-    singleton q_i>1 chart: lawful target shears reach h,k>=2 and the source-only Moskowicz invariant G>=3. It
-    does not transfer q=1 lower-row consumers to q>1. The q>1 beta profile now also excludes its interior index
-    e and imposes gcd/stabilizer restrictions, but these are necessary chart profiles, not actual Keller
-    realizations. Weighted exact-J primitives add no rows beyond the full source Jacobian and polynomial exactness;
-    the repaired trace-dual calculation adds no cross-prime restriction beyond the ordinary different ledger.
-    A separate reviewed principal-part criterion shows that on a complete SNC resolution with rational quotient
-    singularities, regular dx wedge dy and vanishing normal residues imply a global polynomial primitive for x dy.
-    For an actual Keller pair this adds no consequence: the known P dQ-kappa*x dy identity already supplies that
-    primitive.
+  boundary: Reviewed per-prime charts cover the actual smooth and singular partial normalizers with arbitrary q,e,beta, in one source
+    frame and one common Kummer normalization. This is source re-expression, not an automorphism preserving literal R; arbitrary preselected
+    coefficients and target stabilizer remain open. The common open is exactly X with source local rings; the all-chart intersection is
+    the integral closure of R in K_source, not S. Membership of P,Q is automatic; x has missing-boundary poles, while 1/x has a retained
+    x=0 pole. Literal u-integrality in K_cover would force 1/x=u^q integral over normal S and contradict this pole; chart regularity does
+    not produce it. Exact-J primitives force b_e=0 and conditionally normalize q=1,e=2 to beta=w. Lawful target shears give h,k>=2 and
+    source invariant G>=3 even for a singleton q>1 chart, without transferring q=1 coefficient consumers. The beta/gcd/stabilizer restrictions
+    are necessary profiles, not actual realizations. Fitting, norm, different, trace-dual, weighted primitive and rational-quotient principal-part
+    ledgers add no new cross-prime restriction beyond the full source identities.
   next_test: For an actual q_i>1 chart, combine the terminal source profile G>=3 with every exact membership row and the source Jacobian to prove incompatibility or produce a full compatible array. For q=1, eliminate the remaining nonzero-J R/J/H systems. Conditional multi-prime coefficient exclusion may assume r>=2 and use the reviewed same-source adapter; it needs no universal prime-count theorem, while singleton assembly remains open. Independently, seek a source-side all-order producer of literal reciprocal integrality or an impossible condition on the complete boundary data. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
   evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY]
 - id: RNS_SCOPE_ASSEMBLY
@@ -1766,19 +1773,6 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/candidate.patch
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/review-luna-low/review.md
-- id: ROW8C_M7_NORMALIZED_LINE_ROOT_INCIDENCE
-  status: INDEPENDENT-PASS-WITH-SCOPE
-  statement: Derive the pointwise common-resolution incidence on every normalized line point of each actual missing m=7 prime B and the paired residual overlap for both marked cubics.
-  result: On the reviewed actual m=7 carrier, the complete B/V/E and cubic supports give a root/nonroot trichotomy on each actual missing B. The common line scheme is entirely root-valued; there the line order is carried by the exceptional support, no strict fibre label or marked M_i passes through the point, and min(tau_0,tau_1)=ell. Coefficientwise, T_0,B wedge T_1,B=G_B, so each full residual degree is at least L_B and their sum at least 2L_B. Vertical-missing, exceptional, signed, conductor, and infinity terms are not discarded.
-  boundary: This is conditional on the reviewed m=7 split-chart source and common embedded resolution, for actual missing primes B only. It does not cover retained B, evaluate the actual B/V/E incidence vector, bound root-point exceptional cubic orders or off-line residuals, provide a uniform T_iB upper bound, admit arbitrary row-8c sources, or exclude m=7 or JC2.
-  next_test: Evaluate the source-specific B/V/E branch placements and both cubic orders at every line point of each actual missing B; bound the root-point exceptional and off-line residuals with all singular-normalization, conductor, and infinity corrections retained. Treat retained primes separately.
-  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/review-luna-independent/review.md
-  evidence_refs: [ROW8C_M7_ACTUAL_PRIME_LINE_IDEAL, ROW8C_M7_SOURCE_FIBRE_LEDGER, ROW8C_M7_BRANCH_CORRESPONDENCE_RELATION]
-  files:
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/result.md
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/candidate.patch
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/freeze.json
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/normalized-fibre/continuation-20260925/review-luna-independent/review.md
 - id: ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Derive the codimension-one two-output Jacobian/Wronskian identity and complete signed normalizer capacities on actual m=7 primes over Gamma3.
@@ -2635,35 +2629,6 @@ nodes:
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/freeze.json
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/review-independent-luna-20260925/review.md
   - research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/repair-20260925/review-independent-luna-20260925/freeze.json
-- id: ROW8C_M7_FIRST_COEFFICIENT_BOUND_NOGO
-  status: INDEPENDENT-PASS-WITH-SCOPE
-  statement: Test whether the full-normalizer different, dualizing base change, relative Picard, Riemann-Hurwitz, and whole-source capacity ledger bound the first nonzero transverse Wronskian coefficient on each actual m=7 prime B.
-  result: The exact signed generic Wronskian order and finite-point resolution formula hold, but the cited global identities leave componentwise different, singular/conductor, complete incidence, and infinity terms uncontrolled; they give no source-level upper bound for the coefficient or complete T_iB.
-  boundary: This retires only those upper-bound deductions from the displayed data. It constructs no actual-source countermodel and does not rule out a stronger theorem using additional original-plane information; no m=7, row-8c, or JC2 exclusion follows.
-  next_test: Derive a source-specific componentwise bound for the restricted different with every bad, conductor, exceptional, and infinity correction, and evaluate the complete cubic incidence.
-  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
-  evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
-  files:
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/result.md
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/candidate.patch
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/freeze.json
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/first-coefficient-source-bound/review-luna-independent/review.md
-- id: ROW8C_M7_COMPONENTWISE_SOURCE_CAPACITY
-  status: INDEPENDENT-PASS-WITH-SCOPE
-  statement: Derive source-valid componentwise Wronskian and cubic-residual capacities for every actual prime over Gamma3 in the m=7 carrier.
-  result: For every actual prime Z, r_Z=rho_Z-a_Z is nonnegative and at most floor(mu/delta_Z-a_Z). For every missing B, 0<=T_iB<=min(d_i delta_B,(6n-1)delta_B-3I_iB) and rho_B T_iB<=d_i mu. Summing retained and missing primes gives the exact all-prime residual balance; CAP remains restricted to missing B with a_B>0.
-  boundary: The estimates depend on the unknown mu, signed a_Z, and delta_Z. They do not bound the full different or assign every cubic zero to a source component. The tested polar and dualizing routes leave conductor/bad-locus, incidence, and infinity terms open; no m=7, row-8c, or JC2 exclusion follows.
-  next_test: Improve the mu-dependent capacity by a same-source componentwise different/incidence estimate and allocate every on-line and off-line cubic zero among M_i, retained primes, other missing primes, and exceptionals.
-  review: research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md
-  evidence_refs: [ROW8C_M7_TWO_OUTPUT_WRONSKIAN_CAPACITY, ROW8C_M7_SOURCE_NORMALIZER_BUDGET, ROW8C_M7_SOURCE_FIBRE_LEDGER]
-  files:
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/candidate.patch
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/freeze.json
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/dualizing/result.md
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/polar/result.md
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/adversarial/result.md
-  - research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md
 - id: ROW8C_M7_ACTUAL_INCIDENCE_KUMMER_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Audit the exact m=7 branch-incidence identities and test whether they determine the actual B-line table and complete cubic residual.

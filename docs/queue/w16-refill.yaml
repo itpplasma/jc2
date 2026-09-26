@@ -588,6 +588,7 @@ packages:
       state: open
       falsifier: A fixed d or h,k computation is advertised as uniform.
 - id: general-q-source-intersection
+  proof_path: research/coord-20260926/proof-paths/w16-assembly.md
   target: Extract uniform intersection and lower-row mechanisms beyond the already treated q=2,e=1 charts, without copying q=1 Jacobian formulas into cover coordinates.
   consumer: W16_SCOPE_ASSEMBLY
   inputs:
@@ -849,6 +850,7 @@ packages:
       state: open
       falsifier: a control passing all of them with kappa!=0.
 - id: boundary-prime-count
+  proof_path: research/coord-20260926/proof-paths/w16-assembly.md
   target: >-
     Decide what the reviewed source theorems give when a hypothetical source has exactly one actual
     missing prime, and prove or refute that a W16 source must have at least two.

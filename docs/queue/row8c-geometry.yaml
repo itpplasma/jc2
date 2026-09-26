@@ -18,6 +18,7 @@ evidence_policy: The proof graph owns exact result/review paths. Queue evidence_
   keeps its original inputs until handoff.
 packages:
 - id: m9-all-source-obstruction
+  proof_path: research/coord-20260926/proof-paths/geometry-path.md
   target: Couple exact J, source factors and complete retained maps; these are the highest-value remaining
     geometry producers.
   consumer: ROW8C_GEOM_CONSUMPTION

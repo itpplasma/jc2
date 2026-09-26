@@ -66,6 +66,7 @@ packages:
     volume-falsifier: Construct a rational constant-Jacobian control for the proposed recurrence and identify precisely
       where whole-A2 polynomiality enters.
 - id: degree-growth-coupling
+  proof_path: research/coord-20260926/proof-paths/dynamics-path.md
   target: Relate degree growth to the nonproper source without identifying distinct notions of degree.
   consumer: VALUATIVE_DYNAMICS
   falsifier: A bound on the degree of an iterate is asserted to bound mu without a valid inequality.
@@ -232,6 +233,7 @@ packages:
         and test G=(x,xy^2+y), the exact-J torus control, and the Henon calibration at their separate failed hypotheses;
         do not request unbounded iteration or a generic collision theorem.
 - id: separation-budget-literature
+  proof_path: research/coord-20260926/proof-paths/dynamics-path.md
   consumer: VALUATIVE_DYNAMICS
   inputs:
   - VALUATIVE_DYNAMICS

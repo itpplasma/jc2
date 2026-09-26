@@ -5,7 +5,9 @@ claim. Current mathematical status and executable work remain in the proof
 graph and lane queue.
 
 - 877 compact historical files were committed at their original paths.
-- 139 larger payloads are stored losslessly in `../historical-payloads/`.
+- 139 larger payloads were stored losslessly in `../historical-payloads/` on
+  archived main `b775757ade3146f55419d91afece47b21883e3cf`; the clean main
+  contains their manifests, without the bulk data.
   `payload-manifest.json` records original paths, byte counts and SHA-256 hashes,
   together with the hashes of their gzip snapshots. The snapshots preserve
   1,969,719,616 original bytes in 915,597,569 compressed bytes.
@@ -23,7 +25,8 @@ python3 research/coord-20260926/historical-cleanup/restore.py \
   --destination /tmp/jc2-historical-replay
 ```
 
-The helper verifies compressed and restored hashes, refuses overwrites, and
+The helper retrieves only the explicitly requested archived payload into a
+temporary directory. It verifies compressed and restored hashes, refuses overwrites, and
 requires a replay directory outside the shared checkout. It does not execute
 historical scripts or contact a host. Some computational replays also need the
 complete source package at archive commit

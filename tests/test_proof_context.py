@@ -1,5 +1,6 @@
 """Regression tests use real temporary Git history, not network or model calls."""
 import importlib.util
+import json
 import subprocess
 import tempfile
 import unittest
@@ -54,6 +55,50 @@ class QueryTests(unittest.TestCase):
     def test_removed_evidence_resolves(self):
         text, ref = self.st.read('old.md')
         self.assertEqual((text,ref),('immutable evidence\n',self.base))
+
+    def make_recent_archive(self):
+        recent = {'nodes': [{'id': 'OLD', 'status': 'OPEN',
+                             'statement': 'Newer archived statement'},
+                            {'id': 'RECENT', 'status': 'OPEN'}]}
+        (self.root/'docs/proof-graph.yaml').write_text(yaml.safe_dump(recent))
+        (self.root/'old.md').write_text('newer evidence\n')
+        self.run_git('add', 'docs/proof-graph.yaml', 'old.md')
+        self.run_git('commit', '-qm', 'recent archive')
+        commit = self.run_git('rev-parse', 'HEAD')
+        (self.root/'old.md').unlink()
+        self.data['metadata']['recent_archives'] = [
+            {'commit': commit, 'path': 'docs/proof-graph.yaml'}]
+        return commit
+
+    def test_recent_archive_preserves_newer_node_and_old_fallback(self):
+        commit = self.make_recent_archive()
+        self.save()
+        self.assertEqual(self.st.get('OLD')['statement'], 'Newer archived statement')
+        self.assertEqual(self.st.origins['OLD'], commit)
+        self.assertEqual(self.st.get('RECENT')['status'], 'OPEN')
+        # File provenance remains canonical unless an exact file mapping changes it.
+        self.assertEqual(self.st.read('old.md'), ('immutable evidence\n', self.base))
+
+    def test_exact_file_archive_and_explicit_revision(self):
+        commit = self.make_recent_archive()
+        (self.root/'files.json').write_text(json.dumps({
+            'archive_commit': commit, 'records': [{'path': 'old.md'}]}))
+        self.data['metadata']['file_archive'] = {'commit': commit, 'manifest': 'files.json'}
+        self.data['nodes'][0]['files'] = ['old.md']
+        self.save()
+        self.assertEqual(self.st.read('old.md'), ('newer evidence\n', commit))
+        self.assertEqual(self.st.read('old.md', self.base), ('immutable evidence\n', self.base))
+        self.assertIn(commit + ':old.md', self.st.working_set()['git_evidence'])
+        (self.root/'old.md').write_text('working evidence\n')
+        self.assertEqual(self.st.read('old.md'), ('working evidence\n', 'working-tree'))
+
+    def test_file_archive_manifest_revision_must_match(self):
+        commit = self.make_recent_archive()
+        (self.root/'files.json').write_text(json.dumps({
+            'archive_commit': self.base, 'records': [{'path': 'old.md'}]}))
+        self.data['metadata']['file_archive'] = {'commit': commit, 'manifest': 'files.json'}
+        with self.assertRaisesRegex(ValueError, 'commits disagree'):
+            self.save()
     def test_and_or_minimal_sets(self):
         self.assertEqual(self.st.route('R')['minimal_open_sets'],[['A']])
     def test_or_does_not_require_all(self):

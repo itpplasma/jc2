@@ -126,6 +126,15 @@ class State:
         self.origins = {k: None for k in self.nodes}
         self.archived = False
         self.archive = self.data.get('metadata', {}).get('archive')
+        metadata = self.data.get('metadata', {})
+        self.recent_archives = metadata.get('recent_archives', [])
+        self.file_archive = metadata.get('file_archive')
+        self.archived_files = set()
+        if self.file_archive:
+            manifest = json.loads(read_at(self.repo, self.file_archive['manifest']))
+            if manifest['archive_commit'] != self.file_archive['commit']:
+                raise ValueError('File archive and manifest commits disagree')
+            self.archived_files = {safe_path(row['path']) for row in manifest['records']}
         self.routes = self.data.get('routes', {})
         text = (self.repo / 'PLAN.md').read_text(encoding='utf-8')
         if not text.startswith('---\n'):
@@ -136,15 +145,16 @@ class State:
     def history(self):
         if self.archived:
             return
-        if not self.archive:
+        archives = list(self.recent_archives) + ([self.archive] if self.archive else [])
+        if not archives:
             raise ValueError('No archive locator in graph metadata')
-        a = self.archive
-        raw = read_at(self.repo, a['path'], a['commit'])
-        old = yaml.load(raw, Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
-        for key, n in index_nodes(old).items():
-            if key not in self.live:
-                self.nodes[key] = n
-                self.origins[key] = a['commit']
+        for a in archives:
+            raw = read_at(self.repo, a['path'], a['commit'])
+            old = yaml.load(raw, Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
+            for key, n in index_nodes(old).items():
+                if key not in self.nodes:
+                    self.nodes[key] = n
+                    self.origins[key] = a['commit']
         self.archived = True
 
     def get(self, key):
@@ -154,15 +164,20 @@ class State:
             raise ValueError(f'Unknown node: {key}; not proof-closed')
         return self.nodes[key]
 
+    def file_ref(self, path):
+        if safe_path(path) in self.archived_files:
+            return self.file_archive['commit']
+        return self.archive['commit'] if self.archive else None
+
     def read(self, path, ref=None):
         if ref:
             return read_at(self.repo, path, ref), ref
         try:
             return read_at(self.repo, path), 'working-tree'
         except FileNotFoundError:
-            if not self.archive:
+            ref = self.file_ref(path)
+            if not ref:
                 raise
-            ref = self.archive['commit']
             return read_at(self.repo, path, ref), ref
 
     def closure(self, roots, depth=-1):
@@ -397,8 +412,8 @@ class State:
                     historical.add(self.origins[key] + ':' + p)
                 elif (self.repo / p).exists():
                     paths.add(p)
-                elif self.archive:
-                    historical.add(self.archive['commit'] + ':' + p)
+                elif ref := self.file_ref(p):
+                    historical.add(ref + ':' + p)
         return {'current_evidence': sorted(paths), 'git_evidence': sorted(historical),
                 'keep_prefixes': self.data.get('metadata', {}).get('keep_prefixes', []),
                 'warning': 'Declared evidence closure only; imports and untracked/concurrent work require separate checks.'}

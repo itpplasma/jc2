@@ -624,6 +624,7 @@ packages:
         block for the end-level route on this carrier, not a source realization; killing every
         representation narrows one D' only.
 - id: covering-admission-audit
+  proof_path: research/coord-20260926/proof-paths/covering-assembly.md
   target: >-
     State the source-admission implication that the terminal synthesis identifies as the first gap and
     test it clause by clause on the G0 object, the frozen degree-eleven carrier and the controller
@@ -708,6 +709,7 @@ packages:
         a seed passes every clause, contradicting the synthesis that cluster records are not Keller
         carriers.
 - id: global-source-action
+  proof_path: research/coord-20260926/proof-paths/covering-assembly.md
   consumer: COVERING_ROW8C_GATE
   inputs:
   - COVERING_ROW8C_GATE
@@ -756,6 +758,7 @@ packages:
         an import. A regular action on another birational surface is insufficient; preserve the original C[x,y]
         and every affine prime.
 - id: disjoint-boundary-retention
+  proof_path: research/coord-20260926/proof-paths/covering-assembly.md
   consumer: COVERING_CASE_ASSEMBLY
   inputs:
   - W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP
