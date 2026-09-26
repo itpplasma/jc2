@@ -164,3 +164,50 @@ packages:
       or dimension change.
     target-negative: Assemble a self-contained characteristic-zero plane counterexample dossier with exact coefficients
       and independently replayable identities.
+- id: completed-square-defect
+  consumer: POISSON_CANDIDATE_ADMISSION
+  inputs:
+  - ASTRA_POISSON_PIVOT_PROPOSAL_20260926
+  target: Test the independent zero-row defect family in section 4A of the frozen Astra proposal before any bounded mate
+    search.
+  falsifier: The family has an unavoidable native critical point or a formal approximate-root obstruction; no critical-free
+    or native mate claim is presumed.
+  jobs:
+    critical-strata: For the exact section 4A completed-square family, eliminate both critical equations saturated by
+      q and retain every parameter and leading-coefficient stratum; prove emptiness or exhibit an exact critical-free
+      parameter.
+    root-residues: For arbitrary odd leading mate weight in the section 4A family, derive the first noncancellable principal
+      parts of the formal square root at w=v, retaining the independent C(w) row.
+    bottom-coupling: Couple the exact negative Laurent recurrence of section 4A to native divisibility at both roots
+      of T=w(w-1), preserving C(w), and test a uniform termination obstruction.
+    fiber-differential: On the normalized generic fiber of the exact section 4A family, compute the time differential
+      and its residues or rational exactness obstruction; residue-free does not mean exact.
+    orbit-control: Determine by exact forward and inverse recorded shears whether the section 4A zero-row defect is absorbed
+      into an already-excluded native class; retain every Laurent row.
+    support-bound: Prove or falsify a uniform mate-support bound after subtracting F powers for the section 4A odd residue
+      class; give a surviving formal chain if the proposed bound fails.
+    square-resonance-review: Independently audit sections 1 and 2 of the frozen Astra Poisson proposal, especially formal
+      q-zero coefficient extraction and all exceptional parameter strata, without treating author claims as accepted.
+- id: cubic-residue-defects
+  consumer: POISSON_CANDIDATE_ADMISSION
+  inputs:
+  - ASTRA_POISSON_PIVOT_PROPOSAL_20260926
+  target: Test the section 4B cubic-resonant family using its two fractional-root residue classes and literal native
+    membership.
+  falsifier: Both residue classes collapse, the critical-free locus is empty, or the profile is a previously excluded
+    polynomial in one positive generator.
+  jobs:
+    critical-elimination: Derive and saturate both critical equations of section 4B across all boundary-regular parameter
+      strata, retaining degree drops and exceptional roots in elimination.
+    residue-module: Construct simultaneous normal forms for the section 4B mate classes one and two modulo three under
+      subtraction of C[F], and find the exact obstruction module at w=v.
+    bottom-source-coupling: Couple both cubic residue classes from section 4B to divisibility by T to the ceiling of
+      minus j over two for every negative Laurent coefficient and test finite termination.
+    depressed-form: Complete the formal cube in section 4B, compute both defect polynomials, and prove or refute that
+      mate existence forces the excluded one-generator form without assuming the rational shift is a native automorphism.
+    fiber-infinity: Normalize the generic section 4B fiber at all infinity branches and compute residues of its time
+      differential with ramification index three and exceptional parameter loci.
+    orbit-membership: Test exact native membership and recorded shear equivalence of the section 4B family against reviewed
+      exclusions, exhibiting complete forward and inverse maps for any claimed equivalence.
+    semigroup-termination: Seek a uniform recurrence or valuation-semigroup obstruction coupling top weight three and
+      bottom weight minus two in section 4B; explicitly distinguish a nonterminating formal chain from a native mate.

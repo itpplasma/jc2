@@ -1,0 +1,9 @@
+{
+  "base": "fee96b67c543684cac7a329bba8dca8c3d714fb7",
+  "files": {
+    "research/coord-20260926/replenishment/poisson-proposal.md": "d209784b7d5745dd93eeb301cbf77397416de316ace4f27ed58a77b820cf9eab",
+    "research/coord-20260926/replenishment/normalized-curves-proposal.md": "4b039cc4ae0f7f52e331ba9b447234ddb59ffa3fc3f20861ce8382ded0c6ed89"
+  },
+  "patch_sha256": "f6af0c714dd2673f01166e0f3bbdf4237e91af7d841215320c51da7ef191079e",
+  "scope": "Astra author proposals only; independent review required. No accepted mathematics implied."
+}

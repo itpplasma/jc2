@@ -1,0 +1,9 @@
+# Valuative dynamics unreviewed hypothesis bank
+
+F=(P,Q) is one polynomial Keller endomorphism of A², κ=JF≠0, μ its field degree, d_n=deg(F^n), λ=lim d_n^(1/n). D is its actual reduced nonproper-value curve; D_n denotes the actual nonproper-value set of F^n, whereas E_n=(F^n)^−1(D)_red. These are distinct objects. Every normalized curve carries all punctures, finite singular branches, residue maps and original source-coordinate valuations. A graph resolution is not assumed to be a finite self-map of a compactification. F_*v means unnormalized pushforward; normalize only when its normalization denominator is nonzero. U_n removes all supports needed to make the specified iterate a finite étale covering.
+
+Reviewed archived facts μ≤λ, A(ν*)=0, λ integer, and divisorial ν*⇒λ=μ are not new candidates. The zero-discrepancy germ normal form and scalar iteration estimates already met hostile controls. The fresh question is an actual polynomial-source restriction involving escaping branches and all iterates, not another proof of those identities. Polynomial degree is never identified with μ.
+
+Evidence: docs/queue/valuative-dynamics.yaml; docs/agent/rules.md#lead-synthesis; research/coord-20260925/strategy-round/synthesis.md and docs/proof-graph.yaml metadata.last_strategy_round. Immutable archive c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7: research/keller-iteration-discrepancy-20260909.md. B0 source-transfer warning: research/jobs/B0/rns-new-input-comparison/valuation-compare/low-first-20260926/result.md.
+
+Calibration controls include H5 simply connected non-plane source, H6 (x^10/y,y²/x^9), H7 (y^5,(y^10−x−1/y)/(5y^4)), H8 logarithmic-volume germ (u²w,2w), triangular automorphisms and Hénon automorphisms. Controls are never Keller counterexamples. Every record is an unreviewed executable hypothesis; dependencies are prerequisites, not proof citations. Positive findings require independent review and a literal consumer adapter before promotion.

@@ -1903,6 +1903,20 @@ nodes:
 - id: NEWTON_SOURCE_MARKS
   status: OPEN
   statement: The complete nonproper support and both actual source zero-fibre links have been produced in one common frame.
+- id: ASTRA_POISSON_PIVOT_PROPOSAL_20260926
+  status: OPEN
+  statement: Audit three Astra author Poisson obstructions and test the two explicitly unadmitted resonant defect families.
+  boundary: Author proposals only; no new theorem or candidate admission is accepted by this record.
+  files:
+  - research/coord-20260926/replenishment/poisson-proposal.md
+  - research/coord-20260926/replenishment/freeze.json
+- id: ASTRA_NORMALIZED_CURVE_PROPOSAL_20260926
+  status: OPEN
+  statement: Audit Astra normalization and conductor author lemmas and test actual-source collision forcing on forward curve orbits.
+  boundary: A normalization isomorphism does not imply injectivity of the singular curve; no periodicity, collision, or degree bound is assumed.
+  files:
+  - research/coord-20260926/replenishment/normalized-curves-proposal.md
+  - research/coord-20260926/replenishment/freeze.json
 - id: POISSON_CANDIDATE_ADMISSION
   status: OPEN
   statement: One finite exact genuinely mixed native ansatz survives the recorded exclusions and has an explicit polynomial decoder/checker.

@@ -1,0 +1,8 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "sha256": {
+    "research/jobs/POISSON/native-bracket-structure/bracket-invariant/low-first-20260926/result.md": "db52aaff5df7903c585efcf146d6806e7f76e6b2fd7ed6df0e25027ec9efb836",
+    "research/lane-depth/POISSON/native-candidate-admission/three-way-mixing/result.md": "d64513e2d1924ac4d82db9a113d723f48f37c43f656abc6b6485c2b77fb2ae7e",
+    "research/jobs/POISSON/native-candidate-admission/chart-asymmetric/low-first-20260926/result.md": "7f013de1659f61a926e85f29a8a270c019c1305baa1cba5c2a2f01e0f7d81c21"
+  }
+}

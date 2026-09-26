@@ -140,3 +140,26 @@ packages:
       every model change.
     dynamics-wall: Identify the exact residual if all tested eigenvaluation mechanisms remain compatible with the
       source and record a non-repetitive reopening condition.
+- id: normalized-curve-collision
+  consumer: VALUATIVE_DYNAMICS
+  inputs:
+  - ASTRA_NORMALIZED_CURVE_PROPOSAL_20260926
+  target: Audit normalization rigidity for actual affine-line-normalized curves and test the complete finite branch-identification
+    cocycle on their Keller-map orbits.
+  falsifier: Normalization base change fails, a branch/contact term is lost, or the actual source supplies no collision
+    forcing beyond the existing degree ledger.
+  jobs:
+    normalization-basechange-proof: Independently prove or refute author lemma A for singular curves and reducible full
+      pullbacks, retaining every finite branch and verifying finite normalization maps and component selection.
+    rational-control-adapter: Compute exactly the removed finite parameters of the H7 and torus controls preventing lemma
+      A, and test a nonconstant-J polynomial map whose induced normalization has degree greater than one.
+    conductor-cocycle-proof: Independently derive the section B affine conductor increment from complete normalization
+      algebras, including cusp, node and multibranch contacts, and reject derivative-gcd-only substitutions.
+    periodic-source-curve: Prove the conditional periodic-curve conclusion from audited normalization and conductor statements,
+      including singular-curve isomorphy and the zero-or-one singular parameter cases; never assume periodicity.
+    escaping-orbit-collision-producer: For an actual nonproper-value component, prove or refute that field degree greater
+      than one forces its forward orbit to meet the off-diagonal fiber product; affine dimension counts alone are insufficient.
+    infinity-compensation-control: Derive exact finite and infinity delta recurrences for a cuspidal curve under a Henon
+      automorphism and test alleged conductor bounds without a numerical cutoff.
+    same-source-consumer: Combine only independently verified normalized-curve results and identify the weakest actual-source
+      collision or boundedness producer still needed; compare the archived normalization-degree product bound.
