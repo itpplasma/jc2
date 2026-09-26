@@ -1,0 +1,31 @@
+{
+  "read_base": "1938f76183e39f8499d387f1bad51f1110506095",
+  "universal_target": "U2",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "status": "AUTHOR-DERIVATIONS-PENDING-INDEPENDENT-REVIEW",
+  "boundary": "No JC2 or W16 closure; nonnegative point budget requires the complete smooth-disjoint-A1 boundary hypothesis. Amplification compensation is proved only for the displayed quantities.",
+  "artifacts": {
+    "amplification-point-defect-20260926.md": {
+      "sha256": "3782b84529c2794e31133006280de4fc5b203c1f765e5678492f84894988f553",
+      "git_blob": "3df45e35b97cd954672cadc08cfa6ba9b37e6c46",
+      "bytes": 17694
+    },
+    "check_amplification_defect.py": {
+      "sha256": "cc1ed8a571a6023a50474d66e9ff56ea40815d8a901727b410d15c63493820ca",
+      "git_blob": "0065e164590936cd677fb9d3b667aa63e19df396",
+      "bytes": 8138
+    },
+    "check_amplification_defect.checks.json": {
+      "sha256": "85b803adc652e58188f0e205ef10562e2bc971500ece1284ee1b44e3e1c8a3f6",
+      "git_blob": "94f129c4d7f836748d9065839d3127592c60c7c1",
+      "bytes": 4307
+    }
+  },
+  "verification": {
+    "command": "python3 check_amplification_defect.py",
+    "status": "PASS",
+    "checks_passed": 113,
+    "sympy": "1.14.0",
+    "scope": "Exact polynomial identities and declared controls, not independent geometric review."
+  }
+}
