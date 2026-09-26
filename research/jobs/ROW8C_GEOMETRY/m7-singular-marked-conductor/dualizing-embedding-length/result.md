@@ -90,3 +90,41 @@ singular marked \((B,y)\) for which one computes the completed local subring
 \(K_J\) and \(C/JC\) for its actual \(J=(\Delta,R(Q_B))\). Until that
 source adapter is supplied, the abstract cusp yields no actual-source
 constraint. **Consumer:** `NORMALIZER_DIVISOR_BRIDGE`; local m=7 scope only.
+
+## Source hypothesis and first missing implication
+
+The source hypothesis required here is: one frozen literal distinct-image
+m=7 Keller pair \((P,Q)\), its original split-chart/common-resolution map,
+an actual prime \(B\mid\Gamma_3\), and a singular marked point \(y\in B\)
+with the full set of normalization branches over \(y\). The registered
+actual-prime identity supplies \(J=(\Delta,R(Q_B))\) on each such actual
+\(B\), conditional on that carrier. The edge that is established is
+therefore
+\[
+\text{actual carrier and }B\quad\Longrightarrow\quad
+J\bar A=(\Delta_B,R(Q_B))\bar A.
+\]
+The first missing implication is from the original source chart to the
+completed image subring
+\[
+\widehat{\mathcal O}_{B,y}\hookrightarrow
+\prod_{b\mapsto y}\mathbb C[[t_b]];
+\]
+none of the dispatched files supplies a selected \((P,Q,B,y)\), the
+branchwise coordinate expansions, or even an actual singular marked point.
+Consequently the later steps—determining module type/Gorensteinness, locating
+\(\omega_{\bar A}\subset\omega_A\) as fractional ideals, and evaluating
+\(K_J\) and \(C/JC\)—cannot be made source-specific. The generic finite
+duality sequence proves only \(\ell(\omega_A/\omega_{\bar A})=\ell(C)\)
+after \(A\) is known; it does not bridge this missing chart-to-ring step.
+
+**Hostile falsifier:** produce one frozen literal m=7 Keller pair with its
+common finite normalizer and an actual singular marked \((B,y)\). From the
+original chart, compute every branch expansion and the completed image ring;
+then independently determine its canonical fractional ideal and both
+two-output correction terms. A discrepancy with the resulting exact length
+identity, an omitted branch, or a source-derived module type contrary to any
+claimed universal Gorenstein classification defeats that claim. This test
+must retain all branches and the same source throughout; an abstract
+semigroup-ring mutation or target-only curve does not falsify or establish
+the actual-source statement.
