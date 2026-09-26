@@ -1,0 +1,34 @@
+{
+  "reviewer_model": "gpt-6-luna",
+  "review_type": "fresh independent mathematical audit",
+  "disposition": "PASS WITH SCOPE",
+  "reviewed_base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "reviewed_candidate": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z",
+  "frozen_sha256": {
+    "freeze.json": "ac92a071c04bc23adb241a8dd98a361b46460046dbacab13928d7a4857d7918f",
+    "result.md": "901f4e0ac981eb10915c1a5b56ba741f82939ddd83089ce43afd4aa2461a7119",
+    "verify.py": "40590260ff3af09ba6de9ccc51f6ae8689ee98136ce5b68cbaf736ba1e321e5c",
+    "equilibrium-certificate.sing": "7ac437a3a920faa2ca7e9f2983528353af488d3c6ca46c05215599ba01046c9f"
+  },
+  "commands": [
+    {
+      "command": "timeout 120 python3 research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z/verify.py",
+      "working_directory": "/Users/ert/proj/jc2",
+      "result": "PASS; all printed symbolic identity, transport, conjugacy, determinant, and certificate checks passed"
+    },
+    {
+      "command": "timeout 120 Singular -q research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z/equilibrium-certificate.sing",
+      "working_directory": "/Users/ert/proj/jc2",
+      "result": "PASS; all four original-generator multiplier identities passed"
+    },
+    {
+      "command": "timeout 120 python3 verify.py",
+      "working_directory": "/Users/ert/proj/jc2/research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/astra-xhigh-20260926T013522Z",
+      "result": "ENVIRONMENT FAILURE: ModuleNotFoundError for sympy; the repository-root invocation above passed"
+    }
+  ],
+  "limitations": [
+    "conditional on the exact h=2,k=5, d=2n>=4 profile and literal same-chart membership",
+    "does not prove chart admission or cover other profiles, q>1, W16 globally, or JC2"
+  ]
+}

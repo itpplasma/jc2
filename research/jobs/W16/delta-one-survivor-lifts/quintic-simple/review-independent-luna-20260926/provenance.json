@@ -1,0 +1,24 @@
+{
+  "status": "PASS WITH SCOPE",
+  "reviewer_model": "gpt-6-luna",
+  "candidate_base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "checkout_head_at_review": "c5e923916b4526c5d4e5aa29deb877031c98c9c6",
+  "candidate_patch_sha256": "00e7347c99b5e32a84b8c8be1ab9ee49f5f8e85863feb609a4a5c93c2f2882d5",
+  "candidate_result_sha256": "621add23b20d38de1ed82fad8e160680e26e37c8f2b0a096e5e634af514d99b4",
+  "candidate_verifier_sha256": "777822d16fc46e12e2f48add372400152adc0b79a9ead38f1e6d094f837bee2b",
+  "candidate_freeze_sha256": "5ac7079d7ec410f93cf5bc559f1189b8d9c72afce0a565daeb0217124915aca9",
+  "candidate_input_hashes_checked": 22,
+  "candidate_input_hashes_match": true,
+  "review_sha256": "85ee56e1b0a37dca868e8f8040ed5c7ab30c7f941d86507a0c092f6bef442add",
+  "command": "python3 research/jobs/W16/delta-one-survivor-lifts/quintic-simple/astra-xhigh-20260926T013522Z/verify.py",
+  "command_result": [
+    "PASS: cubic eliminant belongs to exact saturated ideal",
+    "PASS: quadratic eliminant belongs to exact saturated ideal",
+    "PASS: linear eliminant belongs to exact saturated ideal",
+    "PASS: constant eliminant belongs to exact saturated ideal",
+    "PASS: positive Keller control, determinant mutation, corrected R6, prefix falsifier",
+    "PASS: eliminants exclude 0 < hk/(h+k)^2 <= 1/4; AUTHOR-LEVEL source reduction"
+  ],
+  "primary_source": "https://arxiv.org/html/alg-geom/9305008v1",
+  "controller_promotion": "not performed by reviewer"
+}

@@ -1,0 +1,26 @@
+{
+  "reviewer_model": "GPT-6 (exact serving variant unavailable to this worker)",
+  "reviewer_role": "independent manual audit",
+  "reviewed_capsule": "W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "candidate_result": "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/result.md",
+  "candidate_result_sha256": "01b84f1cc2058183d18c6292ba2a3e9447c97b49896b5549364a80fbacfa7e14",
+  "freeze_file": "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/freeze.json",
+  "freeze_file_sha256": "4adf3ad5c17044d595d18744e5d1ab9b89b3e974f21f7bfba355e5501b3fc2ee",
+  "frozen_worktree_patch_sha256": "86f8b0b299475a4a91aee7fec157f456fa300498cd6ea34804ed34e1ebf6e931",
+  "review_file": "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/independent-audit/review.md",
+  "review_file_sha256_at_recording": "2bc09b32d9ed12bef0db333cb16bdda9a5c7257ee744fb5e333d0f38f769fa53",
+  "commands_and_checks": {
+    "context": "python3 scripts/proof_context.py job W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching",
+    "read_inputs": [
+      "frozen freeze.json and result.md",
+      "referenced simple-root result.md",
+      "referenced resonant-line-nogo result.md",
+      "referenced resonant-offline-compat result.md",
+      "candidate verify_obstruction.py and verification.json (read only; not run as audit evidence)"
+    ],
+    "independent_method": "Manual algebraic reconstruction; no independent script or computational check run."
+  },
+  "verdict": "PASS within reviewed simple-root same-source affine-Wronskian scope",
+  "scope_boundary": "Repeated-root slopes, actual source-chart admission, other source fields, W16 closure, and JC2 remain open."
+}

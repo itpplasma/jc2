@@ -1,0 +1,38 @@
+{
+  "reviewer_model": "gpt-6-luna",
+  "reviewer_role": "independent spawned reviewer",
+  "review_file": "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/review.md",
+  "review_sha256": "603f9fc6d7827559f55b524b434297681920a50b1028acf93ac631faede2a392",
+  "verdict": "PASS with scope",
+  "frozen_base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "candidate": "research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md",
+  "candidate_sha256": "9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977",
+  "candidate_patch_sha256": "7685fb11f028b54131eaec6fbc40fecc423b54843b0b8c03972f262b157b13ac",
+  "exact_system_source": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+  "exact_system_source_sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+  "commands": [
+    {
+      "command": "python3 scripts/proof_context.py job W16/delta-one-survivor-lifts/simple-root",
+      "outcome": "completed; job state narrowed; returned candidate and evidence paths"
+    },
+    {
+      "command": "sha256sum research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md research/jobs/W16/strict-delta-one/strict-membership/result.md research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/candidate.patch",
+      "outcome": "hashes matched the frozen outputs: candidate 9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977; source 7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39; patch 7685fb11f028b54131eaec6fbc40fecc423b54843b0b8c03972f262b157b13ac"
+    }
+  ],
+  "candidate_verifier": {
+    "run": false,
+    "reason": "manual mathematical audit; no symbolic verifier claim"
+  },
+  "prior_review_hash_discrepancy": {
+    "prior_astra_recorded_candidate_sha256": "37f87684d0fd629396da7876f4379ef0ba160d11947938f2f2317bb2e70e2470",
+    "frozen_candidate_sha256": "9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977",
+    "assessment": "This review directly audited the frozen candidate bytes identified by freeze.json; the recorded prior review hash differs."
+  },
+  "scope_limitations": [
+    "conditional local same-array simple-root theorem only",
+    "no source/chart admission",
+    "no transfer to multiple-only roots, delta>=2, or q>1",
+    "no promotion, commit, or push"
+  ]
+}
