@@ -54,3 +54,32 @@ and impose the exact source Jacobian (equivalently, each chart's full
 complete compatible pair has been derived from that full system. The
 q>1 source/cover field distinction and actual-chart hypotheses remain
 essential.
+
+## Coefficientwise diagonal test
+
+Write `rho(x)^h=sum_a r_a*x^a` and `beta_i(t)=sum_k b_(i,k)*t^k`, and set
+
+```text
+S_i(a) = [t_i^(n_i+q_i*a)] beta_i(t_i)*rho(t_i^q_i)^h
+        = sum_(k congruent n_i mod q_i) b_(i,k)
+            r_((n_i+q_i*a-k)/q_i).
+```
+
+The coefficient of `f_(p-1)(x)` at `x^a` appears in chart i's projected
+left-hand side exactly when `a > T_i := n_i*(p-1)/q_i`; there its coefficient
+is one. Therefore the stacked row is equivalent to these coefficient
+conditions:
+
+* if `a>T_i` for at least one i, then `f_(p-1),a = p*alpha*S_i(a)` for
+  every such i;
+* for every integer `a > max(T_1,T_2)`, `S_1(a)=S_2(a)` is necessary;
+* if `a<=T_i`, chart i imposes no condition on that coefficient in this row.
+
+This is a concrete first joint image discriminator, with coincident target
+images already aggregated inside each `S_i(a)`. It is only a necessary
+compatibility for the first lower row. Unless actual admitted beta profiles
+force unequal `S_1(a),S_2(a)` at a shared active index, it gives no
+contradiction; the package has not proved such a forcing statement. Equality
+at every shared active index only constructs the needed coefficients of
+`f_(p-1)` for this row, not a full source pair. The next falsifier remains the
+same-source full H-array plus exact-J tower on the actual two charts.

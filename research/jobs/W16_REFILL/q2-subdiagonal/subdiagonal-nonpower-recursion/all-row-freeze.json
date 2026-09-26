@@ -1,0 +1,14 @@
+{
+  "base_commit": "90750cb369d9e131233f9229550251d90884e213",
+  "result": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/all-row-normalized-recurrence.md",
+  "result_sha256": "42642f4adce8c3e151b5f55a323ec668ccc76d01496916f9ad6c875783e34852",
+  "worktree_patch_sha256": "cc9da0a0efc6263679ca2a26d1b6118b8b3ee8af3cde362309e838e32611810f",
+  "inputs": {
+    "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/result.md": "2c9ca794276936d86610f1cef7ffd667ad1ddccc0a6d3ab02956b00185b6cc6b",
+    "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/continuation.md": "a61c97471eacdd197840fdda79813733266d8e9fca64ebcfce0c3ad72617374e",
+    "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/exceptional-homogeneous-membership-control-20260926.md": "6e06414fa21c7171a49f7339db5509df5e669c664bdac7c7f1b2b48a9940561b",
+    "research/jobs/W16/strategy-astra-max-20260925/refresh-117ed607/q2-intersection-b2-bridge/result.md": "f5bf8843deff263d4340a1e14c6504541821844fb4ed1117db9b177c1526c490"
+  },
+  "method": "Exact coefficient expansion; no CAS, finite-prefix claim, or independent review.",
+  "status": "AUTHOR-DERIVATION / SCOPED NARROWING"
+}

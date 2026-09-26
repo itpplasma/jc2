@@ -129,6 +129,21 @@ order `e+1` and factor `q` in (G_q) make explicit why even this first test is
 not the selected q=1, e=1 recurrence unless those parameters and its other
 hypotheses are separately established.
 
+Explicitly, the first two normalized chart coefficients are
+
+```text
+U_0(w) = sum_(j=0)^p f_j(w^q) (-beta(w))^j w^(-n*j),
+U_1(w) = sum_(j=1)^p j f_j(w^q) (-beta(w))^(j-1) w^(-n*j),
+```
+
+with the analogous formulas for `V_0,V_1` from Q and degree `s`. Hence (G_q)
+contains derivatives of every source y-row: terms with `j>=2` enter both
+coefficients, with different beta powers and weights `w^(-n*j)`. The source
+row (L_source), by contrast, couples the top two source coefficients near
+the top y-degree. It cannot be renamed as this chart lower-row relation or
+discard the intervening source rows. These are the exact extra terms a
+compressed q=1 recurrence would have to control.
+
 This refines the next test, but does not yet solve it: no contradiction from
 the full system (G_q), higher rows, H bounds, and source Jacobian has been
 derived for arbitrary admitted q,e,beta. Accordingly the exact conclusion
