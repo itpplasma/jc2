@@ -1,0 +1,14 @@
+{
+  "verdict": "PASS",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "result_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/result.md",
+  "result_sha256": "91648fc8bcb700fe10078fbd90c98c42ddc982bac6a80e422fd19fd051c3320d",
+  "original_freeze_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/freeze.json",
+  "original_freeze_sha256": "9072d817e1119531d875911783ef247d51fefeed53facd21ba67d88c471a8f71",
+  "review_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/review-independent-luna-final-20260926/review.md",
+  "review_sha256": "8689fcaa310d4929bc5c404ec2b41973b7c7ee6bfad017e78a25c0f060b81c98",
+  "review_provenance_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/review-independent-luna-final-20260926/provenance.json",
+  "review_provenance_sha256": "4a38911688e03ee2702f408d87ad3e2b7d3f33fbb1ed0d24cfc898caeff2c2f0",
+  "scoped_patch_sha256": "cfe8ba67d77ccbbfb1326af92970f01c11d517bca98ea869c2546ca182eec8fa",
+  "note": "Post-review receipt. The frozen candidate and freeze were not modified after review."
+}
