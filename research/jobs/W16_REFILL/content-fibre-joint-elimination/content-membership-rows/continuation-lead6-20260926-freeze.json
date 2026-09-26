@@ -1,0 +1,9 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "patch_sha256": "dc43f7373522db696c5249d41c8fe68b4bf1e18151163771c6cd286317f7ffc0",
+  "files": {
+    "continuation-lead6-20260926-result.md": "4675dac7d4e90e87bf03bd6566d6b376d61bc778b2f58b29cfeb02eea53d7db4"
+  },
+  "scope": "W16_REFILL/content-fibre-joint-elimination/content-membership-rows only",
+  "oracle": "direct coefficient extraction from B^h-lambda*A^k=z^D G; no computation claims a full-array verdict"
+}

@@ -1,0 +1,24 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "observed_head": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "capsule": "W16_REFILL/resonant-line-thickenings/collision-full-support-control",
+  "scope": "Exact fixed-coefficient-matrix observation and residual parameter-locus statement for the bounded twelve-parameter lower-jet ansatz; no full-array exclusion.",
+  "artifact": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/order-six-stratification-20260926/result.md",
+  "artifact_sha256": "e319ac1420d3894756d0bf1076b23f45f67b5163c5409c4b1da276ced6eb78c4",
+  "candidate_patch": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/order-six-stratification-20260926/candidate.patch",
+  "worktree_patch_sha256": "dbf9f3d1fae625e4fa72bb46f11833254b7501461f30a1aac248685d2773beb3",
+  "patch_scope": "One new result.md; freeze.json and candidate.patch excluded from patch digest.",
+  "inputs": {
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/result.md": "105675fba85dba316cb47610b6ab8a9bb1a573be689825fbc0c9c8166295916d",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_repair.py": "b7b90f4f95552ec8cd584e15c371149b13a90e2001276de6ef06ef6db4c56288",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_lower_jet_variants.py": "c38c1e3dc16324bba0b8bd3f1b037225b68021ef0092b647df7714ed38a846cd",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/result.md": "d7bb6ec90583e51dc42b968ce59d6f65579ebec4f17251e3b52df6fa80a56dfb",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/all-lower-jets-audit-20260926/result.md": "12841b5ffb1d86de21f168cb7825f612f05acec186ab30154315f807b354aa22"
+  },
+  "verification": {
+    "command": "python research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_repair.py",
+    "result": "PASS; exact baseline ranks (27,28), local Python 3.14 / SymPy 1.14.0"
+  },
+  "limitations": "verify_lower_jet_variants.py locally output fourteen rank checks before interruption during final expansion; no all-parameter symbolic calculation or endpoint-stratum calculation was completed.",
+  "disposition": "Scoped narrowing only; no promotion, commit, or push."
+}

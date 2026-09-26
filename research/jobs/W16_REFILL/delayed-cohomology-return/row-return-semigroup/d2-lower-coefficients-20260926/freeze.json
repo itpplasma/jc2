@@ -1,0 +1,11 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "head_at_freeze": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "status": "author-level narrowing; no independent review claimed",
+  "scope": "Only the new result.md in this capsule subtree; patch is git diff --no-index --binary against /dev/null.",
+  "outputs_sha256": {
+    "research/jobs/W16_REFILL/delayed-cohomology-return/row-return-semigroup/d2-lower-coefficients-20260926/result.md": "0291516969e3ecfc2cfe7aeb240d27ebf6378e6d7e4c919ba190fba8531d2fe8"
+  },
+  "patch_sha256": "aacdff0dc21fcdda55579803cbadcc8bb46c74401913db9a651d138faf9ca7b6",
+  "patch_bytes": 3541
+}

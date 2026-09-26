@@ -1,0 +1,12 @@
+{
+  "status": "AUTHOR-LEVEL; precise block; no independent review",
+  "job": "W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "observed_head": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "output": "research/jobs/W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus/worker8-endpoint-specializations-20260926.md",
+  "output_sha256": "e6bde742a45cf6ca654e33e0bb8fa010da65c4ab1981516265aee840d00b8a1f",
+  "patch_sha256": "6fef804274112bbe57cd738a7d83f2e3d580ce8cff3782eac489089cb6512598",
+  "patch_scope": "single new result artifact under the assigned capsule; unrelated working-tree edits excluded",
+  "oracle": null,
+  "patch_bytes": 4021
+}

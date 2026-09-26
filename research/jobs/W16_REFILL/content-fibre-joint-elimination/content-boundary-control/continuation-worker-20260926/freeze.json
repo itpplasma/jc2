@@ -1,0 +1,9 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree_patch_sha256": "0b4ea4ab56751b5d13e684e0e44cae9ed210052d5ac03ef0fc55e0e2fa6c942c",
+  "files": {
+    "result.md": "a979aa4866898f55b43ff11dfbaa3c0c2615d80bf9604764c99156776538d272"
+  },
+  "scope": "W16_INTEGRALITY content-boundary-control continuation; single result file",
+  "status": "uncommitted; no push or promotion"
+}

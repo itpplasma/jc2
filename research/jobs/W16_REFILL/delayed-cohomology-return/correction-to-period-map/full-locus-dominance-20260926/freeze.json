@@ -1,0 +1,15 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "result": "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/full-locus-dominance-20260926/result.md",
+  "result_sha256": "f4e6b7084746e70df02364c1242d5c51124a8d86793a95acd4d8656654595b33",
+  "scoped_patch_sha256": "f4e6b7084746e70df02364c1242d5c51124a8d86793a95acd4d8656654595b33",
+  "patch_scope": "New result.md only; freeze excluded from the digest.",
+  "scope": "For fixed three-root R and degree profile, the full kappa!=0 scalar image is finite or cofinite; componentwise constancy decides which, but the full-locus component structure remains unresolved.",
+  "inputs": {
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/constructible-scalar-image-20260926/result.md": "15b0be1e101da00f564cb7aa1ecf8f616f0767ec6d76b0516cd3569f006a9015",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/endpoint-uniform-restriction-20260926/result.md": "d35de83269f84b765f23f71e5427a893d0baf60e74d20dbc3d5d020e8fdfe800",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/full-power-image-20260926/result.md": "8527917c89a682ff5af18ae33a1f07096cc46ef29ce582a4af3bb729faa135b5",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/full-nonzero-j-image-20260926/result.md": "37f57cc602264ad89b759a157a07cea7529fe9234df533aa3048dc125b185e0d"
+  },
+  "review_status": "scoped narrowing; no resolution on the three-root nonzero-J image"
+}

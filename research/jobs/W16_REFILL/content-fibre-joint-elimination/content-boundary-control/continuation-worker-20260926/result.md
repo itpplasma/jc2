@@ -32,6 +32,28 @@ polynomial parameters `g,A_2` before E2, and its endpoint zero conditions
 are automatically compatible with a P endpoint at zero or a Q endpoint at
 one.
 
+## First literal H rows on the full R2 family
+
+The first nontrivial top rows of literal membership impose a coupled global
+constraint on `f`, even before choosing `A_2`. With `A_0=r^2`, `B_0=r^3`,
+`A_1=f`, and `B_1=3rf/2`, the rows `H^P_3,H^Q_5` are equivalent to
+
+```text
+U=s^2*f-4*r^2,       deg(U)<=11,
+(3/2)*r*U=s^2*B_1-6*r^3,   deg((3/2)*r*U)<=13.
+```
+
+Since `deg(r)=4`, the second bound sharpens the first to `deg(U)<=9` (or
+`U=0`). Conversely these two top rows are exactly satisfied when that bound
+holds; the lower H rows remain additional equations involving `A_2,B_2` and
+later coefficients. The R2 divisibility `f=s^2(s-1)g` remains in force.
+
+At a P endpoint `s=0`, the fibre requires `f(0)=f'(0)=0`; at a Q endpoint
+`s=1`, it requires `f(1)=0`. These conditions are compatible with the
+membership/R2 family: for instance `f=4r^2/s^2` gives `U=0` and vanishes to
+order four at zero and order two at one. Thus the first literal rows sharpen
+the free first layer, but do not eliminate either endpoint.
+
 ## Exact E2 criterion for this family
 
 For any such lift, the exact next Jacobian row is

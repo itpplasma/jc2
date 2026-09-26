@@ -1,0 +1,7 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "result": "result.md",
+  "result_sha256": "52ce7d7cab2a6ab40285f3eab60561bcc3a4dffb3700d4cb9875c35a9772fd01",
+  "scoped_patch_sha256": "3264bed5f7c772a3c2d85adc9e0c04081c78ad946a1f47d19e14c43b5c15b31d",
+  "scope": "new result.md diff against /dev/null only"
+}
