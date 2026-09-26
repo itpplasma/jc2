@@ -1,0 +1,2239 @@
+{
+  "status": "PASS",
+  "audit": "Independent read-only streaming verification; no research, repository mutations or Git writes",
+  "maximum_local_threads": 3,
+  "manifest_path": "/tmp/jc2-low-first-20260926/history-compressed.json",
+  "manifest_sha256": "0b4602dc27ecfc48357e356ef2cb1c1b3d1569fa122a261b77cc7b5461c2a771",
+  "triage_manifest_path": "/tmp/jc2-low-first-20260926/large-input-triage.json",
+  "records_verified": 139,
+  "selection_matches_CX_KEEP_over_1000000_bytes": true,
+  "stored_gzip_files": 139,
+  "maximum_stored_file_bytes": 61376713,
+  "stored_file_limit_bytes": 100000000,
+  "original_raw_files_over_limit": 6,
+  "limit_scope": "Stored gzip files intended for GitHub;139 raw originals include6 known oversized files awaiting controller cleanup after verification",
+  "quarantine_receipt_path": "/Users/ert/proj/jc2-history-quarantine-20260926/quarantine-manifest.json",
+  "quarantine_receipt_sha256": "21ed944603914c3eb05f8a0c3fed9cba773fcabd53a8f2a11dc2fcfb9a569a4a",
+  "quarantine_records_verified": 91,
+  "quarantine_check_scope": "Exact receipt/source set, source path absence, target regular/nonsymlink existence and byte counts; quarantine payload rehash not requested",
+  "seconds": 1.419442892074585,
+  "errors": [],
+  "compressed_records": [
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/planes/runs/line-control.json",
+      "errors": [],
+      "original_current_sha256": "c60c2c392e5c004f840f4e56fce967a4e8c8f3130d39bb3943cb37d9cdc5a23e",
+      "original_current_bytes": 1722878,
+      "storage_path": "research/coord-20260926/historical-payloads/9f375ad62f47278a8e85d7cc41875a7f502193b61d6181c15c16e7aca0a4563d.gz",
+      "gzip_sha256": "2bc105a01f7cf21373715d77bda997437e93817e2b4f2fabfbf9ba906ae5f4c8",
+      "gzip_bytes": 822577,
+      "decompressed_sha256": "c60c2c392e5c004f840f4e56fce967a4e8c8f3130d39bb3943cb37d9cdc5a23e",
+      "decompressed_bytes": 1722878,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j2-v-1.json",
+      "errors": [],
+      "original_current_sha256": "05d870d1dd068eaef8f8dc50cdb5cacec57e146b2482907932b828c7673d6b35",
+      "original_current_bytes": 7270580,
+      "storage_path": "research/coord-20260926/historical-payloads/f15810c1f4583683ef9ad628b6169fe172de90d26ad25fc2453e0b1197508e1e.gz",
+      "gzip_sha256": "6b2866647e4e0c4a87acf9ae4fbebd9eeeaa08de67d924d233cd9444e4cf5e07",
+      "gzip_bytes": 3565822,
+      "decompressed_sha256": "05d870d1dd068eaef8f8dc50cdb5cacec57e146b2482907932b828c7673d6b35",
+      "decompressed_bytes": 7270580,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j2-v1.json",
+      "errors": [],
+      "original_current_sha256": "d1d0a508d39191a4379f07a4702f7a5b08bfcf4af743a898f9939a4a57a6fefc",
+      "original_current_bytes": 7270583,
+      "storage_path": "research/coord-20260926/historical-payloads/9f04c773aeef66df064fed01d1a32660d1ab73a5dcb2f4a06b5cc279f202524c.gz",
+      "gzip_sha256": "7262fe24cc83bc08a68595ca566152d035f06c006317d935d76090bd40116322",
+      "gzip_bytes": 3566294,
+      "decompressed_sha256": "d1d0a508d39191a4379f07a4702f7a5b08bfcf4af743a898f9939a4a57a6fefc",
+      "decompressed_bytes": 7270583,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j3-v-1.json",
+      "errors": [],
+      "original_current_sha256": "fcb58e059bcf690c300f21117da0013813a2adeab3872cf21f321e4d3389e989",
+      "original_current_bytes": 7306032,
+      "storage_path": "research/coord-20260926/historical-payloads/29ff5dfb8daf5ff944a276b9f67628a174a84ec5c712f98e86d3fc26e42fb88c.gz",
+      "gzip_sha256": "0b0c08c2c59cc6e7872a7c9e6c5a87fcb29f5c215c1fbdd2e77d35d739976713",
+      "gzip_bytes": 3583098,
+      "decompressed_sha256": "fcb58e059bcf690c300f21117da0013813a2adeab3872cf21f321e4d3389e989",
+      "decompressed_bytes": 7306032,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j3-v1.json",
+      "errors": [],
+      "original_current_sha256": "ae1496e5387a214bc04c1aa1de5e5ae3be2b8ecf7a96214c68b512bf7e68a587",
+      "original_current_bytes": 7306117,
+      "storage_path": "research/coord-20260926/historical-payloads/d4a6a78343c679b530479a96e40235abaa1594841534135024194f1dbd48e2ba.gz",
+      "gzip_sha256": "5efac8481661d6bca9ca50fa9d777a9b2b9c2274d57c9ee1ea65f4ea1602c956",
+      "gzip_bytes": 3583022,
+      "decompressed_sha256": "ae1496e5387a214bc04c1aa1de5e5ae3be2b8ecf7a96214c68b512bf7e68a587",
+      "decompressed_bytes": 7306117,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j4-v-1.json",
+      "errors": [],
+      "original_current_sha256": "9042ab6a0c2e915858cf8e8d39f7c44cebda932d438166fc016a96112b110599",
+      "original_current_bytes": 7420716,
+      "storage_path": "research/coord-20260926/historical-payloads/1ecda4af23932c2da5fa7b6b9acaeb45f9e3e968907d99406aaed47f82892bbb.gz",
+      "gzip_sha256": "fe3dab3220c8a79c8e2c1dfa78eb7acec8ffa615deb6e2888e970e4dfc6e5391",
+      "gzip_bytes": 3640352,
+      "decompressed_sha256": "9042ab6a0c2e915858cf8e8d39f7c44cebda932d438166fc016a96112b110599",
+      "decompressed_bytes": 7420716,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j4-v1.json",
+      "errors": [],
+      "original_current_sha256": "80caf044aadae246b42b78b06c2b89ec2230d66ab2b61eb3f951d2c1bf65651e",
+      "original_current_bytes": 7420722,
+      "storage_path": "research/coord-20260926/historical-payloads/dea05a0845d4aa5cca9a0546de08221f2b4cbd7ed8ec83ecc08f9a264973da69.gz",
+      "gzip_sha256": "7dd9fe884e7be4834b435504841992823f53b128674481e2660ced5f0273a6f2",
+      "gzip_bytes": 3640303,
+      "decompressed_sha256": "80caf044aadae246b42b78b06c2b89ec2230d66ab2b61eb3f951d2c1bf65651e",
+      "decompressed_bytes": 7420722,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j5-v-1.json",
+      "errors": [],
+      "original_current_sha256": "0c9769f448888c7d52e477ec6d34f300858c4e3e46fc92962d6c36314edc4f67",
+      "original_current_bytes": 7376110,
+      "storage_path": "research/coord-20260926/historical-payloads/db77a028c6b6d28975c3cce5757fbc037011bcfb73921939b1b04b1391386444.gz",
+      "gzip_sha256": "e08f2d4ffed3f5f3d7d724d4fe8efef305b92e5d48dda59270b5bdded1495c85",
+      "gzip_bytes": 3617962,
+      "decompressed_sha256": "0c9769f448888c7d52e477ec6d34f300858c4e3e46fc92962d6c36314edc4f67",
+      "decompressed_bytes": 7376110,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j5-v1.json",
+      "errors": [],
+      "original_current_sha256": "d91cf8567e7706db5d32dd4050d627ff73a55a7c58447fcaae869be62dff58ba",
+      "original_current_bytes": 7376181,
+      "storage_path": "research/coord-20260926/historical-payloads/b543a75c9a33df3ab1c4c64966a256be06be9e6b823867b6b8033ccc2853a6a7.gz",
+      "gzip_sha256": "d64c793554d9d54bd4d0cd0ad9462bfa5061711fb6c3818a47701e8a54606942",
+      "gzip_bytes": 3618030,
+      "decompressed_sha256": "d91cf8567e7706db5d32dd4050d627ff73a55a7c58447fcaae869be62dff58ba",
+      "decompressed_bytes": 7376181,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j9-v-1.json",
+      "errors": [],
+      "original_current_sha256": "3efc3d93c8adf278fe56b4cbf9b113f9dcaf7e2b6c471eacebf14696ee768c0e",
+      "original_current_bytes": 7456605,
+      "storage_path": "research/coord-20260926/historical-payloads/eb911b720766582b66b4167afb436219c181fbaadf748e32a9d4ceb2da9e4430.gz",
+      "gzip_sha256": "34739b5195263dea0bc4ed49a6a2c557eac37a4c2e2969b61d5ee0db74f2915a",
+      "gzip_bytes": 3656942,
+      "decompressed_sha256": "3efc3d93c8adf278fe56b4cbf9b113f9dcaf7e2b6c471eacebf14696ee768c0e",
+      "decompressed_bytes": 7456605,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b11-j9-v1.json",
+      "errors": [],
+      "original_current_sha256": "bc24aee271f7cc139a45e49085d9e457b2c3c1837ff27a95567f9393bbdda762",
+      "original_current_bytes": 7456449,
+      "storage_path": "research/coord-20260926/historical-payloads/91110475851c3a4da9d84c9e9d90fdf49a1cac2dd9c09e8df636192aad40a5d3.gz",
+      "gzip_sha256": "da0fe29a6c8cd44ab7d9728eb5717e724df180de338b4116b95056a1e01194e6",
+      "gzip_bytes": 3657011,
+      "decompressed_sha256": "bc24aee271f7cc139a45e49085d9e457b2c3c1837ff27a95567f9393bbdda762",
+      "decompressed_bytes": 7456449,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j2-v-1.json",
+      "errors": [],
+      "original_current_sha256": "a5fbdd074147c5a43315fc7d65c97231d7c3a726dabc608124761b1aaf4b26d3",
+      "original_current_bytes": 4640504,
+      "storage_path": "research/coord-20260926/historical-payloads/1b1e9bb4fabd181a57108f920eca36cc36bf9f24cbc6ef4c28d23b6195af6485.gz",
+      "gzip_sha256": "512babf22ae9795380dc6d142d8d39918267027661a7ae923d1a7285a085849e",
+      "gzip_bytes": 2194329,
+      "decompressed_sha256": "a5fbdd074147c5a43315fc7d65c97231d7c3a726dabc608124761b1aaf4b26d3",
+      "decompressed_bytes": 4640504,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j2-v1.json",
+      "errors": [],
+      "original_current_sha256": "9ca08c4c6d63b9ee65a8ca051d00ff05feca268d1f5bceca3f8d7aef63050163",
+      "original_current_bytes": 4640567,
+      "storage_path": "research/coord-20260926/historical-payloads/9726868114a536feb06486177cb5b2eda34276ba3d4705aff48a2b41f7680c88.gz",
+      "gzip_sha256": "febe020c82e5daa17e90bfe5637df8bf08957163659826d7a3cd72612ec5e884",
+      "gzip_bytes": 2194627,
+      "decompressed_sha256": "9ca08c4c6d63b9ee65a8ca051d00ff05feca268d1f5bceca3f8d7aef63050163",
+      "decompressed_bytes": 4640567,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j3-v-1.json",
+      "errors": [],
+      "original_current_sha256": "825cdda70474652b41d294105bcd1521a90c451012f8e1becd33a1cb5ae7de92",
+      "original_current_bytes": 4640969,
+      "storage_path": "research/coord-20260926/historical-payloads/d1a2c8d8c59a393b25195c1e82dcc7e687e9e0fa1f52fffe11816551b9e95df0.gz",
+      "gzip_sha256": "e6098cc4807b2a3f4d785da281bda873ea305e27b71aeb263b44841ae1d40916",
+      "gzip_bytes": 2192223,
+      "decompressed_sha256": "825cdda70474652b41d294105bcd1521a90c451012f8e1becd33a1cb5ae7de92",
+      "decompressed_bytes": 4640969,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j3-v1.json",
+      "errors": [],
+      "original_current_sha256": "3bb28ac96bcc0447fa351c1b61cb14a9aa95e157cda95ee58dcdaddc41a85c46",
+      "original_current_bytes": 4641070,
+      "storage_path": "research/coord-20260926/historical-payloads/d8d93a38376b7d53b691395b325f9972e6b1e290cf1c09c80d1aa412bd70cdf9.gz",
+      "gzip_sha256": "a83007dd87fc0eb5e9eb4c1bf86d60ba748d70b5b1e56ae5eb6429c01eb2e524",
+      "gzip_bytes": 2190915,
+      "decompressed_sha256": "3bb28ac96bcc0447fa351c1b61cb14a9aa95e157cda95ee58dcdaddc41a85c46",
+      "decompressed_bytes": 4641070,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j4-v-1.json",
+      "errors": [],
+      "original_current_sha256": "a2938a31c253c2492623a5920060cbaf3b10e226ebf1a5bc26e80ee8ddaf2974",
+      "original_current_bytes": 4606160,
+      "storage_path": "research/coord-20260926/historical-payloads/d7b6add4ea1365351403dc6085efa8748021a8c931a2c7003a1e1b3cb7fa9f81.gz",
+      "gzip_sha256": "062f9b874991f735bf6944743f605e9badd8bc2f9d72872d2a9e3e42ae6d04da",
+      "gzip_bytes": 2177162,
+      "decompressed_sha256": "a2938a31c253c2492623a5920060cbaf3b10e226ebf1a5bc26e80ee8ddaf2974",
+      "decompressed_bytes": 4606160,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j4-v1.json",
+      "errors": [],
+      "original_current_sha256": "d02ecf911552d5780d3d2fb2d11d30a0e8c078b2fcb1ec6761a285cd0de266be",
+      "original_current_bytes": 4606275,
+      "storage_path": "research/coord-20260926/historical-payloads/f79257b531a76ee1a36bab5e9ebd3c0038ec8c2e47e195244711ef2fff370266.gz",
+      "gzip_sha256": "a98dda714a7641aaa1f7258239f7e5a76e2ecf30ce394b4bbbcf8fba64d7da37",
+      "gzip_bytes": 2176860,
+      "decompressed_sha256": "d02ecf911552d5780d3d2fb2d11d30a0e8c078b2fcb1ec6761a285cd0de266be",
+      "decompressed_bytes": 4606275,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j8-v-1.json",
+      "errors": [],
+      "original_current_sha256": "96ef7ba90f885cf5ea0b53b1bd6e2275ba4cf8a9917494c41dafa99344d9b560",
+      "original_current_bytes": 4646795,
+      "storage_path": "research/coord-20260926/historical-payloads/aa0d30d3d7b7f1469b056b1c52d4cdd1799ef8fc03048bec7971ae242d9eed85.gz",
+      "gzip_sha256": "8613e8d2d54cec3edb68b2d4f4c394963cfeb73cdb4bb408274813258743c734",
+      "gzip_bytes": 2191328,
+      "decompressed_sha256": "96ef7ba90f885cf5ea0b53b1bd6e2275ba4cf8a9917494c41dafa99344d9b560",
+      "decompressed_bytes": 4646795,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j8-v1.json",
+      "errors": [],
+      "original_current_sha256": "8f1db0dee7ab43836d253997211da23fbe223d1c85350e9ed3e74ac776de070a",
+      "original_current_bytes": 4647042,
+      "storage_path": "research/coord-20260926/historical-payloads/e6e5d489bd82bbec77bfc855b73690317e55878bf9ca18b35744d2f202b41310.gz",
+      "gzip_sha256": "a0d3f2fc101a36e954cab19a3f2cdd9b6a8354d143b1c9cd133e24c0f2a8365c",
+      "gzip_bytes": 2193809,
+      "decompressed_sha256": "8f1db0dee7ab43836d253997211da23fbe223d1c85350e9ed3e74ac776de070a",
+      "decompressed_bytes": 4647042,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j9-v-1.json",
+      "errors": [],
+      "original_current_sha256": "12a3fb3788612c503227bbaf0397588527cbc154d7e334c6b1e8c2555c78ab78",
+      "original_current_bytes": 4606295,
+      "storage_path": "research/coord-20260926/historical-payloads/1c0437e03102242f5023f90515ef0f217cbd4c3a8be0c35b286c3ddd2e94b401.gz",
+      "gzip_sha256": "afd894db069b6c9e20872001cf7d1e52d2b6846a369c078f88b603d13384ea55",
+      "gzip_bytes": 2176615,
+      "decompressed_sha256": "12a3fb3788612c503227bbaf0397588527cbc154d7e334c6b1e8c2555c78ab78",
+      "decompressed_bytes": 4606295,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a5b9-j9-v1.json",
+      "errors": [],
+      "original_current_sha256": "28aedbe34a65bc094590be8fa5b1d63d751126642e000275cda07e8d2fa14c0a",
+      "original_current_bytes": 4606254,
+      "storage_path": "research/coord-20260926/historical-payloads/f8934ece8031315be9fd4a88c6507f3478f542df6aa6f3157bddc9df835e55b6.gz",
+      "gzip_sha256": "b92a249e309b8e4676a6ed5b387f2ef146c5914e4c1ca570fe590d8a74e4c604",
+      "gzip_bytes": 2176600,
+      "decompressed_sha256": "28aedbe34a65bc094590be8fa5b1d63d751126642e000275cda07e8d2fa14c0a",
+      "decompressed_bytes": 4606254,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j2-v-1.json",
+      "errors": [],
+      "original_current_sha256": "0faefbc56a386a0f37a20c2f16016d455e9cc41ddcaf0e1043b974111fb4d20a",
+      "original_current_bytes": 1855451,
+      "storage_path": "research/coord-20260926/historical-payloads/77eb666dbb53c2f3bf20b5f8fb303c66077bd5fd64212c3d4db4a91c7f23d97c.gz",
+      "gzip_sha256": "3230e0b8a9b899344818130ec0dcf7870ae2fa8e7a022db33b41a54407ac608f",
+      "gzip_bytes": 917000,
+      "decompressed_sha256": "0faefbc56a386a0f37a20c2f16016d455e9cc41ddcaf0e1043b974111fb4d20a",
+      "decompressed_bytes": 1855451,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j2-v1.json",
+      "errors": [],
+      "original_current_sha256": "43a839340ef173b2425a848164496fc2bd6c5675a7ec9deab15c09814045e007",
+      "original_current_bytes": 1855473,
+      "storage_path": "research/coord-20260926/historical-payloads/bc2c8a13fc013a621ccad14b34708e2a971fecc14e0e0c4416af2a2eb86063d6.gz",
+      "gzip_sha256": "6d2e29997d3cc6417679ad0be63cecf2f45627d58704050592503272c0faac6d",
+      "gzip_bytes": 916417,
+      "decompressed_sha256": "43a839340ef173b2425a848164496fc2bd6c5675a7ec9deab15c09814045e007",
+      "decompressed_bytes": 1855473,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j3-v-1.json",
+      "errors": [],
+      "original_current_sha256": "3f36875a4c2a66fa4e7a2bfd3bf629c246bdfdb991d0e9a1c9f398da80ae173d",
+      "original_current_bytes": 1856124,
+      "storage_path": "research/coord-20260926/historical-payloads/86cfc0bfcc0b4c94625ba3d8c9444cf66d41b75bff83d59746762735b3d98e13.gz",
+      "gzip_sha256": "6ac1bdda0fd5b79494a9c2c7aa6fa2b29056ac36e4fb82ac9bac090a67fa63c9",
+      "gzip_bytes": 917131,
+      "decompressed_sha256": "3f36875a4c2a66fa4e7a2bfd3bf629c246bdfdb991d0e9a1c9f398da80ae173d",
+      "decompressed_bytes": 1856124,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j3-v1.json",
+      "errors": [],
+      "original_current_sha256": "4c5aab1c4a7c8c871a4ac3dbb459652da2f1a746f6c1d0e016c4a5c2834f8843",
+      "original_current_bytes": 1856189,
+      "storage_path": "research/coord-20260926/historical-payloads/8e3fd06ab350b0d22c697522d315b3f6a969105abeeef87ba3efefaf0f9565fd.gz",
+      "gzip_sha256": "da4ec6168e154b8f5f899b0bebe32e67de8d695cd03af8ed1607447cf8f107a0",
+      "gzip_bytes": 916910,
+      "decompressed_sha256": "4c5aab1c4a7c8c871a4ac3dbb459652da2f1a746f6c1d0e016c4a5c2834f8843",
+      "decompressed_bytes": 1856189,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j4-v-1.json",
+      "errors": [],
+      "original_current_sha256": "147b41b6633f255e158e584da528cc5dcb1d540ccf5ea1731284563d8645b9af",
+      "original_current_bytes": 1845363,
+      "storage_path": "research/coord-20260926/historical-payloads/081ad5341be3b7dd4e88f7dc4a33f9f90f273cdb4292d375ec647598048e88b2.gz",
+      "gzip_sha256": "1d267d35ea7860dd5124bc74d0ac95d0a5f4d4a7317774f2c46d85e4a2da18e7",
+      "gzip_bytes": 912386,
+      "decompressed_sha256": "147b41b6633f255e158e584da528cc5dcb1d540ccf5ea1731284563d8645b9af",
+      "decompressed_bytes": 1845363,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j4-v1.json",
+      "errors": [],
+      "original_current_sha256": "c3b811e0b99f06f184744637dd5694a2ed36387beb9993f8f1c13f2b48601c5a",
+      "original_current_bytes": 1845347,
+      "storage_path": "research/coord-20260926/historical-payloads/5ea18fd76c32ce287dca633547eaa64c0a0eaa98a9b37c9c04375258c495cd03.gz",
+      "gzip_sha256": "378863819500d037e11a1605d32082af1fdf2d6a2d07499237dff9d7d5e8211b",
+      "gzip_bytes": 911581,
+      "decompressed_sha256": "c3b811e0b99f06f184744637dd5694a2ed36387beb9993f8f1c13f2b48601c5a",
+      "decompressed_bytes": 1845347,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j5-v-1.json",
+      "errors": [],
+      "original_current_sha256": "2e1c310ddd39923b2bca0afd3aa8f27324fcd0adf06c0edee01a5fd13e4d537f",
+      "original_current_bytes": 1866678,
+      "storage_path": "research/coord-20260926/historical-payloads/124c3a9b7f17cbc2d4ac05d22f8c1bfb236cfc7d93d6df548fbbb9a2548a4824.gz",
+      "gzip_sha256": "3e274d26220190b28734e1b972bc95384c31cddf916d1d617cef4515c4ed12f3",
+      "gzip_bytes": 922462,
+      "decompressed_sha256": "2e1c310ddd39923b2bca0afd3aa8f27324fcd0adf06c0edee01a5fd13e4d537f",
+      "decompressed_bytes": 1866678,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j5-v1.json",
+      "errors": [],
+      "original_current_sha256": "946a647fbf5078c1dea2427309328fc9c8981e1a6b8920ee21177922b54052ac",
+      "original_current_bytes": 1866614,
+      "storage_path": "research/coord-20260926/historical-payloads/2779cd962fe89b64f476dc93611dbabd67898333d7921e0210d830633b1ea0a7.gz",
+      "gzip_sha256": "71cc9383b5cf8609a686265b0a760ada41171d5dee88b8d4d9b93b2f4e7f8f37",
+      "gzip_bytes": 922668,
+      "decompressed_sha256": "946a647fbf5078c1dea2427309328fc9c8981e1a6b8920ee21177922b54052ac",
+      "decompressed_bytes": 1866614,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j9-v-1.json",
+      "errors": [],
+      "original_current_sha256": "bb45226d63cec2e5f8f6184f991080c34770de706104c51e9cc3606053ab2723",
+      "original_current_bytes": 1875855,
+      "storage_path": "research/coord-20260926/historical-payloads/fbfbb07dcbfb78ea585da3d3726fadc91806c5e794faa5fb766714d3ec92aed6.gz",
+      "gzip_sha256": "bac25c588eed0fcc523da46268b48ebd1cfc87308c9f94e394eb4aa64af213a6",
+      "gzip_bytes": 925072,
+      "decompressed_sha256": "bb45226d63cec2e5f8f6184f991080c34770de706104c51e9cc3606053ab2723",
+      "decompressed_bytes": 1875855,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b11-j9-v1.json",
+      "errors": [],
+      "original_current_sha256": "e13ee4271013136d6d150b7d9a7aa0e9ab31e191f2ca07d72b8e1824702d1c39",
+      "original_current_bytes": 1875910,
+      "storage_path": "research/coord-20260926/historical-payloads/b244467f2a35103c3b60edd33e77bd981c2db9890bd6cdda4b931cf8fae96810.gz",
+      "gzip_sha256": "0ccf395de99f9c8f9fa0cd93e8e3e031a44b7f959d569a50b962e25c13cc2f37",
+      "gzip_bytes": 925444,
+      "decompressed_sha256": "e13ee4271013136d6d150b7d9a7aa0e9ab31e191f2ca07d72b8e1824702d1c39",
+      "decompressed_bytes": 1875910,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j2-v-1.json",
+      "errors": [],
+      "original_current_sha256": "ca6baec579dcb23e3f5b1e91644eb23c450b828c6da99f04bf643d16ae39fdb1",
+      "original_current_bytes": 5116669,
+      "storage_path": "research/coord-20260926/historical-payloads/089f672611d900f1f93721b7930ad0f8a4c69e297e48e2369077507b9fef3273.gz",
+      "gzip_sha256": "cdf237f711b5020a7be75d192e55b19b8b75448d5c702b5bdfd4171e8b476bee",
+      "gzip_bytes": 2405524,
+      "decompressed_sha256": "ca6baec579dcb23e3f5b1e91644eb23c450b828c6da99f04bf643d16ae39fdb1",
+      "decompressed_bytes": 5116669,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j2-v1.json",
+      "errors": [],
+      "original_current_sha256": "0ab5e144af36339998efaf19f7b7670dfba03dfcea7502ef77249c942aa7a1fd",
+      "original_current_bytes": 5116395,
+      "storage_path": "research/coord-20260926/historical-payloads/8496dab798bda01ee165df1a0992bb025913d47680d52a6d15bc5beea6ca6805.gz",
+      "gzip_sha256": "dc88db18f6d1645ba0162d1feb214741991c0f0ef196d1e2fb21a433ae5de187",
+      "gzip_bytes": 2406227,
+      "decompressed_sha256": "0ab5e144af36339998efaf19f7b7670dfba03dfcea7502ef77249c942aa7a1fd",
+      "decompressed_bytes": 5116395,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j3-v-1.json",
+      "errors": [],
+      "original_current_sha256": "6c7791e9a03437b9c21403df8d7850e17c059b3224b1925fa4e92e032c4d7b34",
+      "original_current_bytes": 5200700,
+      "storage_path": "research/coord-20260926/historical-payloads/5fea06e4c851cceaac0bd7d998f2eb69760557ad74f51ac2a480d64618a07a60.gz",
+      "gzip_sha256": "1f79bcb411d0f3482f68e8aebd5604a327052d115cdcc4c976ec5c75e00ea89f",
+      "gzip_bytes": 2446299,
+      "decompressed_sha256": "6c7791e9a03437b9c21403df8d7850e17c059b3224b1925fa4e92e032c4d7b34",
+      "decompressed_bytes": 5200700,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j3-v1.json",
+      "errors": [],
+      "original_current_sha256": "cfcc687f203326c7e4ee0bdeb8763cc30da1daa41219515b0961d09d62b0d921",
+      "original_current_bytes": 5200550,
+      "storage_path": "research/coord-20260926/historical-payloads/d639e0a68fbc16974c3d912e33a80afb8a93ddecaa696593acbe8892a40ea5d6.gz",
+      "gzip_sha256": "4a514b1cfb61fe16d117823d49ebaa744415e76c8a1f7762f3462e05b3414cee",
+      "gzip_bytes": 2442412,
+      "decompressed_sha256": "cfcc687f203326c7e4ee0bdeb8763cc30da1daa41219515b0961d09d62b0d921",
+      "decompressed_bytes": 5200550,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j4-v-1.json",
+      "errors": [],
+      "original_current_sha256": "276f461d61ece2e501760bcd67a9ccc9f971b0512d1e91f6d4e37b829ce784de",
+      "original_current_bytes": 5151669,
+      "storage_path": "research/coord-20260926/historical-payloads/8260e892f69a741e9b51659e477c9b9fd8fa68bf9684713a07d8588d8614f4e8.gz",
+      "gzip_sha256": "2d6f087652e367aec63cee95e8d817462563fb136f3e18e46f89b8b5e9e9f337",
+      "gzip_bytes": 2416631,
+      "decompressed_sha256": "276f461d61ece2e501760bcd67a9ccc9f971b0512d1e91f6d4e37b829ce784de",
+      "decompressed_bytes": 5151669,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j4-v1.json",
+      "errors": [],
+      "original_current_sha256": "b618147252ef7f7a6afb9559716359ac538cc949594c67670a57fe825b9a5c7a",
+      "original_current_bytes": 5151690,
+      "storage_path": "research/coord-20260926/historical-payloads/035f122a45ee48d817423fcc04a7d1bbfcfd5823f4ad00d1ae6c64fbafae3483.gz",
+      "gzip_sha256": "f777794b7943cf4cfa58dd1b19bfd1c6abe637ebf3a15b01dd095ec08256f4f3",
+      "gzip_bytes": 2418941,
+      "decompressed_sha256": "b618147252ef7f7a6afb9559716359ac538cc949594c67670a57fe825b9a5c7a",
+      "decompressed_bytes": 5151690,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j8-v-1.json",
+      "errors": [],
+      "original_current_sha256": "98c80b4c361f98f1b27f69099feabfe4c122f967494bb842fcfea93c9c093838",
+      "original_current_bytes": 5113827,
+      "storage_path": "research/coord-20260926/historical-payloads/899b0e4bfd44eefe49549da30cc4e0c79bcb98b4647e827c348c5918f7998fef.gz",
+      "gzip_sha256": "c643428dca3d161a5aa1d8d98bc04bd7dbf684f4edfb276b3637c9a8b1f1b4b9",
+      "gzip_bytes": 2396348,
+      "decompressed_sha256": "98c80b4c361f98f1b27f69099feabfe4c122f967494bb842fcfea93c9c093838",
+      "decompressed_bytes": 5113827,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j8-v1.json",
+      "errors": [],
+      "original_current_sha256": "2af715f5b5da9538b503c6c7eff3e9631cb52da5df8f53eb636e787403dfd7d8",
+      "original_current_bytes": 5113567,
+      "storage_path": "research/coord-20260926/historical-payloads/de3ffcf5abba7a0baf37632ef7c0e75dff24a7bbea3f784f4db22fdf3376ac19.gz",
+      "gzip_sha256": "193accfdbeb6b9b8fd3554f19e33e53c7b61dc2fc8f844a43b955326b7a643ce",
+      "gzip_bytes": 2398336,
+      "decompressed_sha256": "2af715f5b5da9538b503c6c7eff3e9631cb52da5df8f53eb636e787403dfd7d8",
+      "decompressed_bytes": 5113567,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j9-v-1.json",
+      "errors": [],
+      "original_current_sha256": "814d08b6201d566be4ba4ba1fb46129a37f5b13cfd13104df3519982886780d9",
+      "original_current_bytes": 5137544,
+      "storage_path": "research/coord-20260926/historical-payloads/6e2c24e5a1cb1fb1becb03052ad1fc260b31ea9456800ea5712cc3f96aa2589d.gz",
+      "gzip_sha256": "583a124d34a02b486d18c363d9d4e1cb44599f816c19979247c182aba324da73",
+      "gzip_bytes": 2415932,
+      "decompressed_sha256": "814d08b6201d566be4ba4ba1fb46129a37f5b13cfd13104df3519982886780d9",
+      "decompressed_bytes": 5137544,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open/p6q9-a7b9-j9-v1.json",
+      "errors": [],
+      "original_current_sha256": "0a58f5c728dfef0dc33d4e4c446719064ff0f0d49c0c54ea753c062fd0a125dd",
+      "original_current_bytes": 5137662,
+      "storage_path": "research/coord-20260926/historical-payloads/6b90e5d55868993ff3424ed73b4ddddb1d6bc5a0f6537b600746106d24b1c03b.gz",
+      "gzip_sha256": "86edd2b74817c151817b4907ff596f279385abe209630755c9b44798af800e67",
+      "gzip_bytes": 2411059,
+      "decompressed_sha256": "0a58f5c728dfef0dc33d4e4c446719064ff0f0d49c0c54ea753c062fd0a125dd",
+      "decompressed_bytes": 5137662,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open8/p8q12-a9b13-j9-v-1.json",
+      "errors": [],
+      "original_current_sha256": "b635424df5955ecd604ed596453f84473d156cc728421b5c5557b93e80ad0f68",
+      "original_current_bytes": 127790478,
+      "storage_path": "research/coord-20260926/historical-payloads/8fc7bd6ac6e8cdd8f731757cf71826704affcebde53f42ed69d185e6c109497b.gz",
+      "gzip_sha256": "eb87774a2405bcfd216d11d87864023d8d712f1ef4bdea99e88501c38a5005b3",
+      "gzip_bytes": 61376713,
+      "decompressed_sha256": "b635424df5955ecd604ed596453f84473d156cc728421b5c5557b93e80ad0f68",
+      "decompressed_bytes": 127790478,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/open8/p8q12-a9b13-j9-v1.json",
+      "errors": [],
+      "original_current_sha256": "a563fa111e56e573f7fe85d3dbaaa5d69be36e338e1841866c910ee5a7d62728",
+      "original_current_bytes": 127790468,
+      "storage_path": "research/coord-20260926/historical-payloads/27216ad8567aedc1e6867b3a05144f9fdc78237218268899dca176466f8502ce.gz",
+      "gzip_sha256": "1f1d5162ab167ea04fd1bf5b5a7cd4a592802b4937a9462b0b923b95b4b0f31b",
+      "gzip_bytes": 61375546,
+      "decompressed_sha256": "a563fa111e56e573f7fe85d3dbaaa5d69be36e338e1841866c910ee5a7d62728",
+      "decompressed_bytes": 127790468,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-0.json",
+      "errors": [],
+      "original_current_sha256": "8f1c1d169d70a6aad83df80d19a556d9cd25149b58c92a524a97d855dee04e4e",
+      "original_current_bytes": 2513999,
+      "storage_path": "research/coord-20260926/historical-payloads/e3bd338b6fd4f0a9287f264c73bc332ad640e8c1b429e650b41e48e26fa97896.gz",
+      "gzip_sha256": "bc27d1e1c8ebbed4ceb3a5dec2bd5e1c59e7a9a9478f6451ccdbc6c9c310bff6",
+      "gzip_bytes": 523486,
+      "decompressed_sha256": "8f1c1d169d70a6aad83df80d19a556d9cd25149b58c92a524a97d855dee04e4e",
+      "decompressed_bytes": 2513999,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-1.json",
+      "errors": [],
+      "original_current_sha256": "e749ef81938be22382855cdac610721c01176739b148d52c1c26d364fc48eca4",
+      "original_current_bytes": 2646032,
+      "storage_path": "research/coord-20260926/historical-payloads/5c5a57a143dbe409d0a4333701136112ce4bfcc037a71efb50376a1fc5d5553a.gz",
+      "gzip_sha256": "3da2c29f2871de9ca36a2bfae19e021a65deabac0fb12a3f5e55ec1ba7413aab",
+      "gzip_bytes": 550701,
+      "decompressed_sha256": "e749ef81938be22382855cdac610721c01176739b148d52c1c26d364fc48eca4",
+      "decompressed_bytes": 2646032,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-10.json",
+      "errors": [],
+      "original_current_sha256": "78c37ff4c754336a79019af93289d97e2af888e1a173c1768537e9d3a1a635de",
+      "original_current_bytes": 2772378,
+      "storage_path": "research/coord-20260926/historical-payloads/5f611ed5f9abf87d34d46241683268b1c183adb43c5dc51578222dbe8b654e27.gz",
+      "gzip_sha256": "4bf8d9cca46cafa2a15c444a614b85ec99bfb35570a492b2397aae172fe079a0",
+      "gzip_bytes": 576785,
+      "decompressed_sha256": "78c37ff4c754336a79019af93289d97e2af888e1a173c1768537e9d3a1a635de",
+      "decompressed_bytes": 2772378,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-11.json",
+      "errors": [],
+      "original_current_sha256": "d4aab2ade89e3218baa450b5c2166500d859f573bb170bb5866966fba8a1858d",
+      "original_current_bytes": 2929108,
+      "storage_path": "research/coord-20260926/historical-payloads/5f00dd67bde80f8824162d192434ec747a7174467fb182a503a3fc18b771de5b.gz",
+      "gzip_sha256": "1934bc8d3caa8d96ae40c05b77333148a2ca87c39fc608c0fc0f5ea75cb601ce",
+      "gzip_bytes": 609044,
+      "decompressed_sha256": "d4aab2ade89e3218baa450b5c2166500d859f573bb170bb5866966fba8a1858d",
+      "decompressed_bytes": 2929108,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-12.json",
+      "errors": [],
+      "original_current_sha256": "c60b4a02d5bc5f0cb6742275cfd3b8e6533dac8c784ea66f82346cf7ca166f81",
+      "original_current_bytes": 2610707,
+      "storage_path": "research/coord-20260926/historical-payloads/c42a85f99daa886b4087714846618ea66e4a2932df297271dce9d41819c1fc2d.gz",
+      "gzip_sha256": "5ea7ea78a287dd71b1b962d50742f374a97b21363726ff8ed0f1292c27221979",
+      "gzip_bytes": 543509,
+      "decompressed_sha256": "c60b4a02d5bc5f0cb6742275cfd3b8e6533dac8c784ea66f82346cf7ca166f81",
+      "decompressed_bytes": 2610707,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-13.json",
+      "errors": [],
+      "original_current_sha256": "977645fb5d2b43f3b2c9ba90199b634cd25e9e8c0262a19a72757013323ab89b",
+      "original_current_bytes": 2934176,
+      "storage_path": "research/coord-20260926/historical-payloads/7d0051643d4f64a35bad499fe987d7d28b3e22b2e414e57be58c6c4d1f3dc6a4.gz",
+      "gzip_sha256": "14fc34206afdee9e8f869fa6d3db09ac8cb04ed64ee7dc85bd79bd7c3af54129",
+      "gzip_bytes": 610122,
+      "decompressed_sha256": "977645fb5d2b43f3b2c9ba90199b634cd25e9e8c0262a19a72757013323ab89b",
+      "decompressed_bytes": 2934176,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-14.json",
+      "errors": [],
+      "original_current_sha256": "9bd7ebebb62e17f02f5176f8c83e18aee8f7cfcde825bcbde237df0d97daa6ea",
+      "original_current_bytes": 2452293,
+      "storage_path": "research/coord-20260926/historical-payloads/b8bba1f1dfee2fc0c72e07ba8da1aeea208ff0ba215bff9d5288bf4556d519ff.gz",
+      "gzip_sha256": "f31be24100bdf2d9f3e3654f592c4ac7a46c96536818667fdcc0b5d8031b02f3",
+      "gzip_bytes": 510950,
+      "decompressed_sha256": "9bd7ebebb62e17f02f5176f8c83e18aee8f7cfcde825bcbde237df0d97daa6ea",
+      "decompressed_bytes": 2452293,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-15.json",
+      "errors": [],
+      "original_current_sha256": "445d4ac9909045f785c2483a2a75acd719a679e7d0be450732d54e03a85ebd8e",
+      "original_current_bytes": 2774069,
+      "storage_path": "research/coord-20260926/historical-payloads/a6e7fd8facf3c5dad006e9936cdbc717967212466caac442dbc6c9e1ddf438c3.gz",
+      "gzip_sha256": "d5e76036d4b7f521aefee4919359156288c8069d2606c2d403905660a71b4b56",
+      "gzip_bytes": 577138,
+      "decompressed_sha256": "445d4ac9909045f785c2483a2a75acd719a679e7d0be450732d54e03a85ebd8e",
+      "decompressed_bytes": 2774069,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-2.json",
+      "errors": [],
+      "original_current_sha256": "4f0e36abdb11a8cd8ddbc5693aa99af91bebe1b6df776752a504a50bac27e1e0",
+      "original_current_bytes": 2778203,
+      "storage_path": "research/coord-20260926/historical-payloads/58b71b45cdba99db0f7bd39a07d5f568847925e47a0e794c46038f192f7627be.gz",
+      "gzip_sha256": "8057585cfa07ddf32abbb3fa801036132d7b25785f3e10e6dd8aa0685bdc1127",
+      "gzip_bytes": 578026,
+      "decompressed_sha256": "4f0e36abdb11a8cd8ddbc5693aa99af91bebe1b6df776752a504a50bac27e1e0",
+      "decompressed_bytes": 2778203,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-3.json",
+      "errors": [],
+      "original_current_sha256": "0fe629a174577ca51c1edebf6118aad26dafec349d40178e159ae7f541b53c06",
+      "original_current_bytes": 2645958,
+      "storage_path": "research/coord-20260926/historical-payloads/49dfc18421a0cb4e8fc51f9f3128e5191e7c3ff74a9a406296756f22a30d5e41.gz",
+      "gzip_sha256": "8eb220cab4271a9ebfd52ac1fcc442ec4c2dda716611d42ccbe70b51a255f815",
+      "gzip_bytes": 550627,
+      "decompressed_sha256": "0fe629a174577ca51c1edebf6118aad26dafec349d40178e159ae7f541b53c06",
+      "decompressed_bytes": 2645958,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-4.json",
+      "errors": [],
+      "original_current_sha256": "9310a3e9f4d2875989d0e5d7d0fe6c74eb85f6a5130f182115f2019dd327823b",
+      "original_current_bytes": 2778253,
+      "storage_path": "research/coord-20260926/historical-payloads/3eb52e7365d94830f49d4f06b3fe12fff96e0a57d9473c5f968e5711db5db454.gz",
+      "gzip_sha256": "5811d5245f491994261ef6c9c634a593a2e7b93e17bd56dbd92a263e887d6b4f",
+      "gzip_bytes": 577994,
+      "decompressed_sha256": "9310a3e9f4d2875989d0e5d7d0fe6c74eb85f6a5130f182115f2019dd327823b",
+      "decompressed_bytes": 2778253,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-5.json",
+      "errors": [],
+      "original_current_sha256": "07ed3eb44ed79c2d47a2e2048bef4771605dd3fc30775ea44e591b2c3c962bd6",
+      "original_current_bytes": 2909769,
+      "storage_path": "research/coord-20260926/historical-payloads/96b442758d291d267011fb7a8f351c23073e1a7257ca6e3b813c02c1349285f4.gz",
+      "gzip_sha256": "d30164f5ecfe7c2ef83a052982cd5f37b26e8cf7a31c05e5abe348f00f19cad8",
+      "gzip_bytes": 605114,
+      "decompressed_sha256": "07ed3eb44ed79c2d47a2e2048bef4771605dd3fc30775ea44e591b2c3c962bd6",
+      "decompressed_bytes": 2909769,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-6.json",
+      "errors": [],
+      "original_current_sha256": "859a1827d95b053b365d45231f6d76b382dd6ce92f02928c02db0b7a98a86bdb",
+      "original_current_bytes": 2778037,
+      "storage_path": "research/coord-20260926/historical-payloads/0c4f4a3f49df5e75398d90713f55cbcd479d922bee0a3315ff21e162c0856e7d.gz",
+      "gzip_sha256": "174ad099ef83cf848b96847fc3d6aa433b7210930e01ec76db9a8ee79ebf276d",
+      "gzip_bytes": 577844,
+      "decompressed_sha256": "859a1827d95b053b365d45231f6d76b382dd6ce92f02928c02db0b7a98a86bdb",
+      "decompressed_bytes": 2778037,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-7.json",
+      "errors": [],
+      "original_current_sha256": "5a8aae3e4b237c90073cffc3722221da49f2ae1c08e2683f687a92a1dd78ea87",
+      "original_current_bytes": 2909800,
+      "storage_path": "research/coord-20260926/historical-payloads/fcc26151e3b5dcc68a3ef9b3b494c2bfb62439cf39af6858383eb8a1889081ee.gz",
+      "gzip_sha256": "f811bd3e404babd4dcda421a88f291f98b847c14ca4d5941266022853eb11c68",
+      "gzip_bytes": 605141,
+      "decompressed_sha256": "5a8aae3e4b237c90073cffc3722221da49f2ae1c08e2683f687a92a1dd78ea87",
+      "decompressed_bytes": 2909800,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-8.json",
+      "errors": [],
+      "original_current_sha256": "68cedd609b9b1da3af608e11b13d81b816030bfd837cb77700e7a9d59a7b6193",
+      "original_current_bytes": 2934175,
+      "storage_path": "research/coord-20260926/historical-payloads/7e01d66a5654741bdaa14ae6684a6ae3e0ded8b1147f53ea6d87cdc539c3ad6f.gz",
+      "gzip_sha256": "61b2bd63a5bab0abdb81d1086bf9636afedfd39395e1b88463a0bc396fb220fb",
+      "gzip_bytes": 609975,
+      "decompressed_sha256": "68cedd609b9b1da3af608e11b13d81b816030bfd837cb77700e7a9d59a7b6193",
+      "decompressed_bytes": 2934175,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/miner-9.json",
+      "errors": [],
+      "original_current_sha256": "ca4ad5915de8c918e58e9d8bfe9f8a7c581bb44105e28d8ed4e3b9aeee815cb8",
+      "original_current_bytes": 2772594,
+      "storage_path": "research/coord-20260926/historical-payloads/89171e2b69df8d6036f9e80b8ae7eca3d6db2e85ed3dafbabb4be7f87721bfd7.gz",
+      "gzip_sha256": "2b798231c8f8e4f9ea16b056365344c14c0a45107d6e0c3d4852a821c8dee13e",
+      "gzip_bytes": 576684,
+      "decompressed_sha256": "ca4ad5915de8c918e58e9d8bfe9f8a7c581bb44105e28d8ed4e3b9aeee815cb8",
+      "decompressed_bytes": 2772594,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-00.json",
+      "errors": [],
+      "original_current_sha256": "016b11c2ed8aa36d2f0cb9321b0da1df0f38135050541d213dd75ecc41ef3eba",
+      "original_current_bytes": 12760840,
+      "storage_path": "research/coord-20260926/historical-payloads/d3a24b3a56a121eaf7b3ed4afd3833d6cee4264d7ed065867b18ae06d1f95b6e.gz",
+      "gzip_sha256": "7ea762e9b67bebdaf98767ce6c4d3dc06c28582e69b74054c375157d0fbe7327",
+      "gzip_bytes": 5918529,
+      "decompressed_sha256": "016b11c2ed8aa36d2f0cb9321b0da1df0f38135050541d213dd75ecc41ef3eba",
+      "decompressed_bytes": 12760840,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-01.json",
+      "errors": [],
+      "original_current_sha256": "20b8d4c8f25315fd99b7ca4b3705a3cf01d9af1f5e7245fe442592f639b8d956",
+      "original_current_bytes": 4014047,
+      "storage_path": "research/coord-20260926/historical-payloads/bd150d641c66b5a35cdef4d3c6562949a5696e1224c15524fa3476fc914d2f12.gz",
+      "gzip_sha256": "81174ba678cdad229b312ec8e1049543585cdc44e8c70b701231266c8059ee67",
+      "gzip_bytes": 1842420,
+      "decompressed_sha256": "20b8d4c8f25315fd99b7ca4b3705a3cf01d9af1f5e7245fe442592f639b8d956",
+      "decompressed_bytes": 4014047,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-02.json",
+      "errors": [],
+      "original_current_sha256": "e1771be5005dbcae2ad38b82450e7d485c63e389e024b4a2ca3354bef93a09cb",
+      "original_current_bytes": 2874535,
+      "storage_path": "research/coord-20260926/historical-payloads/9077a515cf8be862f3bd2032afdbe43f05bb3aaae78fef7e04181323a68498b4.gz",
+      "gzip_sha256": "6b64959979022f517310eafa0390585ab1946488f19591899456f69ec828c912",
+      "gzip_bytes": 1328070,
+      "decompressed_sha256": "e1771be5005dbcae2ad38b82450e7d485c63e389e024b4a2ca3354bef93a09cb",
+      "decompressed_bytes": 2874535,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-03.json",
+      "errors": [],
+      "original_current_sha256": "be83c48d99d3d5e6dcd05e9f61370cd7419dd358ed5572d1de9a10857d22149f",
+      "original_current_bytes": 10529965,
+      "storage_path": "research/coord-20260926/historical-payloads/f1e35b4a8fc74f1df18dae347cd497c75e7bfacca46afd9b8a013d3a3b4d1d22.gz",
+      "gzip_sha256": "2392d6be130ea73f4d3255d16a3a5a8db2f4f7fe0c269e13e69c26c108a41374",
+      "gzip_bytes": 5177847,
+      "decompressed_sha256": "be83c48d99d3d5e6dcd05e9f61370cd7419dd358ed5572d1de9a10857d22149f",
+      "decompressed_bytes": 10529965,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-04.json",
+      "errors": [],
+      "original_current_sha256": "00fdcabccf84bf41412aa8cdefb3ec53918e7995c01c4084b110bb479a10ab0a",
+      "original_current_bytes": 5160273,
+      "storage_path": "research/coord-20260926/historical-payloads/8544c90e07bfe6886cb7ead341ac66ca401e152948a78a2f27488da515649f50.gz",
+      "gzip_sha256": "3501e3b7cd36e509112633eb72b27ebaafbe15145483071851f3556fec84f9d9",
+      "gzip_bytes": 2507141,
+      "decompressed_sha256": "00fdcabccf84bf41412aa8cdefb3ec53918e7995c01c4084b110bb479a10ab0a",
+      "decompressed_bytes": 5160273,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-05.json",
+      "errors": [],
+      "original_current_sha256": "de15700cdc6696650358b3bea72f3ea64834cf88972660b057b3736dc364647e",
+      "original_current_bytes": 1722679,
+      "storage_path": "research/coord-20260926/historical-payloads/b11aa0356fd221c2bc220f6f7494bbc9d706e37fa1444b8105b388088d592247.gz",
+      "gzip_sha256": "60742802e0f439b0d87b774b3fad8a930378b2e7c5ec2850b1e5c84e2923c2f0",
+      "gzip_bytes": 822490,
+      "decompressed_sha256": "de15700cdc6696650358b3bea72f3ea64834cf88972660b057b3736dc364647e",
+      "decompressed_bytes": 1722679,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-06.json",
+      "errors": [],
+      "original_current_sha256": "42cc3043855e372f9ae45386bc26b9c5f026845c30983675406bca8f3e34e5db",
+      "original_current_bytes": 12759553,
+      "storage_path": "research/coord-20260926/historical-payloads/4a03e00f686346d27e37c0399c221c0d73d8aa803cf8148a67962e7e38000349.gz",
+      "gzip_sha256": "ccca4514c45886c5df1d2b557791aa0d0e97f97ecdf022436929ba816f7002f4",
+      "gzip_bytes": 5911971,
+      "decompressed_sha256": "42cc3043855e372f9ae45386bc26b9c5f026845c30983675406bca8f3e34e5db",
+      "decompressed_bytes": 12759553,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-07.json",
+      "errors": [],
+      "original_current_sha256": "5a53d49ecf0e5d9ff387c7ace695edf9ebcb6f21a7136af27affe1c70420ff88",
+      "original_current_bytes": 4010986,
+      "storage_path": "research/coord-20260926/historical-payloads/091cb9dd353878f5116f6db61567104b8ad54fbfc2fd875b8bfda4206ae97afc.gz",
+      "gzip_sha256": "fa8bcb7ea2712c63a8973d48f5dda01f112d14bdc560ad065ed58641b1fc7d95",
+      "gzip_bytes": 1842383,
+      "decompressed_sha256": "5a53d49ecf0e5d9ff387c7ace695edf9ebcb6f21a7136af27affe1c70420ff88",
+      "decompressed_bytes": 4010986,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-08.json",
+      "errors": [],
+      "original_current_sha256": "11e015e54be92532a2ddf69c56ebe9a9d0dfd11852935074f2fb4f4fee613bd4",
+      "original_current_bytes": 2871971,
+      "storage_path": "research/coord-20260926/historical-payloads/7b39bc6fbc74c3e41a3f53334483571c5f1e7ce2c01db4385c276d6e89ee60d3.gz",
+      "gzip_sha256": "e892929519d92a90647fe71b11f420ef4b7860c1aa123fdd8a65833a7296f379",
+      "gzip_bytes": 1320662,
+      "decompressed_sha256": "11e015e54be92532a2ddf69c56ebe9a9d0dfd11852935074f2fb4f4fee613bd4",
+      "decompressed_bytes": 2871971,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-09.json",
+      "errors": [],
+      "original_current_sha256": "efbd19b798a8fcb9f236469d98e397eab084ea472455ffce6c729c2d7a942916",
+      "original_current_bytes": 10527518,
+      "storage_path": "research/coord-20260926/historical-payloads/fbcb7765667e265762bb83b4249ed9245abdb7e7d36aa7c22a15484432682d65.gz",
+      "gzip_sha256": "15be1b8641c3d617ac8da6113ff883cfe6ca74dd80203844f738a2aa72745412",
+      "gzip_bytes": 5176109,
+      "decompressed_sha256": "efbd19b798a8fcb9f236469d98e397eab084ea472455ffce6c729c2d7a942916",
+      "decompressed_bytes": 10527518,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-10.json",
+      "errors": [],
+      "original_current_sha256": "d06659811f159e73146c2968bdab0855a55b372d5702a097f368fce97d37760d",
+      "original_current_bytes": 5160522,
+      "storage_path": "research/coord-20260926/historical-payloads/cd482dcf6026542035e6e6a0d21b916879d19b725b310d895e9c54955dd0194d.gz",
+      "gzip_sha256": "97e29892486a1c538006a5a1b9d7c49407680e3bc47a8764b23d39192dffd11b",
+      "gzip_bytes": 2504698,
+      "decompressed_sha256": "d06659811f159e73146c2968bdab0855a55b372d5702a097f368fce97d37760d",
+      "decompressed_bytes": 5160522,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-11.json",
+      "errors": [],
+      "original_current_sha256": "79b53b93475ef262e6beb5347b32ab4189ea65ad38c19e6b574c657d43af8b40",
+      "original_current_bytes": 1723501,
+      "storage_path": "research/coord-20260926/historical-payloads/39c6e0548c91ee1354fd7456a49dc8ae3b6164bf99417093d2bc13e809fdacfb.gz",
+      "gzip_sha256": "85a51657448be05f612eeea02c54438a3964b2b6fe7b139a50fd6d9166777a3d",
+      "gzip_bytes": 822992,
+      "decompressed_sha256": "79b53b93475ef262e6beb5347b32ab4189ea65ad38c19e6b574c657d43af8b40",
+      "decompressed_bytes": 1723501,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-12.json",
+      "errors": [],
+      "original_current_sha256": "0cc790701562db2eafa178c97ce248c38c0c78741130c1110925c19eb268dc08",
+      "original_current_bytes": 12759529,
+      "storage_path": "research/coord-20260926/historical-payloads/272c3288746c3fb687c15ce849a92d0d83f912d4af0a75c50d0f22a4aa7846aa.gz",
+      "gzip_sha256": "d7ea863bc4837f5a06e90464f899fa23428b859c604b79d69c4843432db3ed2e",
+      "gzip_bytes": 5911952,
+      "decompressed_sha256": "0cc790701562db2eafa178c97ce248c38c0c78741130c1110925c19eb268dc08",
+      "decompressed_bytes": 12759529,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-13.json",
+      "errors": [],
+      "original_current_sha256": "1a6b978a7b4896fbf8c208a7ced2eb49b3228e456f57388ae0f813f23ec01db0",
+      "original_current_bytes": 4011040,
+      "storage_path": "research/coord-20260926/historical-payloads/15f4a636c61d7485389fb181c83da447b640cc8fe5fd0d749a8d23d50c2a2a6c.gz",
+      "gzip_sha256": "7faa3e884c3b8c1ba504d24bfca5e9525482175e5eb4248110e5aca1aa0b6021",
+      "gzip_bytes": 1842514,
+      "decompressed_sha256": "1a6b978a7b4896fbf8c208a7ced2eb49b3228e456f57388ae0f813f23ec01db0",
+      "decompressed_bytes": 4011040,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-14.json",
+      "errors": [],
+      "original_current_sha256": "9a1a13074db92ad8c2b2f5e6480475e5fa4259bb3dce81903aeaea3f642c0364",
+      "original_current_bytes": 2871921,
+      "storage_path": "research/coord-20260926/historical-payloads/e81e1dc9c985067bbb22707bb3171bc8d34f3413f296043576d885c0abab825e.gz",
+      "gzip_sha256": "74165bf62252b87fd68ddce45ddff1bd294384834079fb91c7d5d68a1163683f",
+      "gzip_bytes": 1320641,
+      "decompressed_sha256": "9a1a13074db92ad8c2b2f5e6480475e5fa4259bb3dce81903aeaea3f642c0364",
+      "decompressed_bytes": 2871921,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-15.json",
+      "errors": [],
+      "original_current_sha256": "38251c33d4bdf48ba9d48bf4630db35d0e0a472189acf2aa9dd7fe4c420484a7",
+      "original_current_bytes": 10526834,
+      "storage_path": "research/coord-20260926/historical-payloads/8c67e9734e1a441ebb9e9d67da857280a28ef6842c94e3f75192cab8f2bd8fdd.gz",
+      "gzip_sha256": "21c651dd620ce673131d22fe1e21946c48baf1389345e41704af91f804cfc976",
+      "gzip_bytes": 5175119,
+      "decompressed_sha256": "38251c33d4bdf48ba9d48bf4630db35d0e0a472189acf2aa9dd7fe4c420484a7",
+      "decompressed_bytes": 10526834,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-16.json",
+      "errors": [],
+      "original_current_sha256": "22abaea42f867eeec4f6d71719f83e843d0200f7e6e58b6dbac91cc78b2079cd",
+      "original_current_bytes": 5160514,
+      "storage_path": "research/coord-20260926/historical-payloads/82a65066009c2a5b0149667c4320baed20df810b3151889e60ddc964ec71fb08.gz",
+      "gzip_sha256": "6b01f9c0ecc0814aed24bed6fa13240997f5d4f861e51e252c1ddb689a751bdb",
+      "gzip_bytes": 2504712,
+      "decompressed_sha256": "22abaea42f867eeec4f6d71719f83e843d0200f7e6e58b6dbac91cc78b2079cd",
+      "decompressed_bytes": 5160514,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-17.json",
+      "errors": [],
+      "original_current_sha256": "1877c2fed742c425d780718c7dcbc9db3dc28b678066c8b75a007c989ce74ebb",
+      "original_current_bytes": 1723542,
+      "storage_path": "research/coord-20260926/historical-payloads/7b41b2cf7f72b0b97ce716c21e98b503f6367422f457dad4d046a6201a90df1b.gz",
+      "gzip_sha256": "210b2141d78f8da4d65a9cedb4638a1ac0fbe40b05eda177e17a57924c7806eb",
+      "gzip_bytes": 822890,
+      "decompressed_sha256": "1877c2fed742c425d780718c7dcbc9db3dc28b678066c8b75a007c989ce74ebb",
+      "decompressed_bytes": 1723542,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-18.json",
+      "errors": [],
+      "original_current_sha256": "e73486749c1459a2102e0bcc9970d1a34398800923832c0718846f10f284a227",
+      "original_current_bytes": 12760842,
+      "storage_path": "research/coord-20260926/historical-payloads/c7cb8606817cbab35f1c14ff71fb68206c89843f4b30c76d1617c5039bd8ec7c.gz",
+      "gzip_sha256": "314d135127025d15a039595f92277892168f96db6332d5798f49b9ff3a4d92ee",
+      "gzip_bytes": 5918538,
+      "decompressed_sha256": "e73486749c1459a2102e0bcc9970d1a34398800923832c0718846f10f284a227",
+      "decompressed_bytes": 12760842,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-19.json",
+      "errors": [],
+      "original_current_sha256": "ef3fa075c1b397de92fa0cc4fd3bc5be67b6def2a4a2d8affef56f89f2c1e13a",
+      "original_current_bytes": 4014130,
+      "storage_path": "research/coord-20260926/historical-payloads/2f63e6485c08b38eae333b56e3d4d4364a344ec622f989227a8924d3e72a62c7.gz",
+      "gzip_sha256": "766725d48e4691f379caef7cb298c58a0a7f6517b6e0e694faa49bec2abb69e3",
+      "gzip_bytes": 1842797,
+      "decompressed_sha256": "ef3fa075c1b397de92fa0cc4fd3bc5be67b6def2a4a2d8affef56f89f2c1e13a",
+      "decompressed_bytes": 4014130,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-20.json",
+      "errors": [],
+      "original_current_sha256": "349b4a20c91166616a6cdf180a30451f5752dfe2f991d946bbbab3bf5f8ac47d",
+      "original_current_bytes": 2874528,
+      "storage_path": "research/coord-20260926/historical-payloads/4d2c61a36bbe95ef8a82997e1c46ee462898541626ad62532c1aecac5aee02cf.gz",
+      "gzip_sha256": "dc5d41b35c0d7e2daa98e81328010f229859614ac14cd86449d7f30da3e24b12",
+      "gzip_bytes": 1328092,
+      "decompressed_sha256": "349b4a20c91166616a6cdf180a30451f5752dfe2f991d946bbbab3bf5f8ac47d",
+      "decompressed_bytes": 2874528,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-21.json",
+      "errors": [],
+      "original_current_sha256": "cd0c9e4d631f1b350363c9073377099079fae910a7c0ae446569c904f6029141",
+      "original_current_bytes": 10529771,
+      "storage_path": "research/coord-20260926/historical-payloads/96f2d2fbc49162421d643d0e472c237d62eec9753973378c5ffdbab1d0318996.gz",
+      "gzip_sha256": "e1415b779db505e58d18ee2e5cbe96921a52ac96d5a04eae4adc25622dafeb76",
+      "gzip_bytes": 5179122,
+      "decompressed_sha256": "cd0c9e4d631f1b350363c9073377099079fae910a7c0ae446569c904f6029141",
+      "decompressed_bytes": 10529771,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-22.json",
+      "errors": [],
+      "original_current_sha256": "daf2cf49ef8da3f14526f9f5996431f6499b8b7da09432f1fad4de17d91e6784",
+      "original_current_bytes": 5160259,
+      "storage_path": "research/coord-20260926/historical-payloads/9c8eb643f5b81a50c9c900d8da30763dd153f376c77c58cdf8ab19248e0ef291.gz",
+      "gzip_sha256": "3de2bc0a0e875d92f690797b6f6e00b19209deb60d45e592b05a723c5a3439f6",
+      "gzip_bytes": 2507104,
+      "decompressed_sha256": "daf2cf49ef8da3f14526f9f5996431f6499b8b7da09432f1fad4de17d91e6784",
+      "decompressed_bytes": 5160259,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-23.json",
+      "errors": [],
+      "original_current_sha256": "84a9e4641e7f7571c21c4b0980bd2d225f38942c6401ca2ad9542df3a80ebeab",
+      "original_current_bytes": 1722716,
+      "storage_path": "research/coord-20260926/historical-payloads/6fafa77315f82af60f32ca7194c217c9cbd73bc9f8efe995c6eafad06409a512.gz",
+      "gzip_sha256": "3e2b6123e35cfa714b51fdd22240b76e7ad552fdf04a7e2abf0b15e013c14c79",
+      "gzip_bytes": 822485,
+      "decompressed_sha256": "84a9e4641e7f7571c21c4b0980bd2d225f38942c6401ca2ad9542df3a80ebeab",
+      "decompressed_bytes": 1722716,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-25.json",
+      "errors": [],
+      "original_current_sha256": "8e92ba09c6448bfe94992db7eca8045ccc31ad0235990f61bfff12947cdc7619",
+      "original_current_bytes": 128772569,
+      "storage_path": "research/coord-20260926/historical-payloads/11df1fa7191e532aaace8ce578a44576380fb92f4374a4ee535cf90f0219a0be.gz",
+      "gzip_sha256": "913202b2771c5f4c2c6baada8d62a4a27b37879d3b6e497062860fd00afb9648",
+      "gzip_bytes": 59683741,
+      "decompressed_sha256": "8e92ba09c6448bfe94992db7eca8045ccc31ad0235990f61bfff12947cdc7619",
+      "decompressed_bytes": 128772569,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-26.json",
+      "errors": [],
+      "original_current_sha256": "1c7274f76b5c904fecae3f98c67fb5ff453b010a5f385e1617d60c34306add4e",
+      "original_current_bytes": 71494592,
+      "storage_path": "research/coord-20260926/historical-payloads/d84874a934784089afdc1377c5b1b55952445220b86c139ce482b39792473bb3.gz",
+      "gzip_sha256": "90792ef4bbe8144a4da676a6715b4ca7c979b34972d9729c9e2da75b8bfe1fa5",
+      "gzip_bytes": 33217530,
+      "decompressed_sha256": "1c7274f76b5c904fecae3f98c67fb5ff453b010a5f385e1617d60c34306add4e",
+      "decompressed_bytes": 71494592,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-27.json",
+      "errors": [],
+      "original_current_sha256": "71f40fe77324aaab03cec5032a628ab21c659f0f563a5146bf646989cd91ca61",
+      "original_current_bytes": 43464544,
+      "storage_path": "research/coord-20260926/historical-payloads/5f0e43defe78ebca922406f133b2046948a1fee5a134f76f871d814e86d0cfc2.gz",
+      "gzip_sha256": "dc71bc2039c2e3976f9084e4749b460afe98b7c3b902b45288bcd211933dd810",
+      "gzip_bytes": 20367607,
+      "decompressed_sha256": "71f40fe77324aaab03cec5032a628ab21c659f0f563a5146bf646989cd91ca61",
+      "decompressed_bytes": 43464544,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-28.json",
+      "errors": [],
+      "original_current_sha256": "d2c48b45d1072a88a79c95aac1ab209e30c94aec4f5d250243c4bbeb7d538cc8",
+      "original_current_bytes": 28760364,
+      "storage_path": "research/coord-20260926/historical-payloads/73a1bc4006a525678a4a6df8efe9de49a1d578576e5b176053b4941bc3c1c651.gz",
+      "gzip_sha256": "4d8bdb19738904f422427ae9d01a4244e87341987d597cacecf8d0ffdcaa4c0d",
+      "gzip_bytes": 13277868,
+      "decompressed_sha256": "d2c48b45d1072a88a79c95aac1ab209e30c94aec4f5d250243c4bbeb7d538cc8",
+      "decompressed_bytes": 28760364,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-29.json",
+      "errors": [],
+      "original_current_sha256": "cc3bcb150860a0a60a600a93c7c9cbf43c09329f90f2e705cb71ecdb11d17aba",
+      "original_current_bytes": 21375272,
+      "storage_path": "research/coord-20260926/historical-payloads/6dce2fd73cbfda87e3aa53bd7d78aa8932ee95d3c0aef1e73a4e9314d09c4b73.gz",
+      "gzip_sha256": "adb52fbf81a44c2f7f82b910c071f8f2b1a8a02adce4ddebed008d7c30d27aa4",
+      "gzip_bytes": 10117951,
+      "decompressed_sha256": "cc3bcb150860a0a60a600a93c7c9cbf43c09329f90f2e705cb71ecdb11d17aba",
+      "decompressed_bytes": 21375272,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-31.json",
+      "errors": [],
+      "original_current_sha256": "013f8df6f6fc5f42dfbd2cb3522d33959a1e66ad2afbde8efd8accf5209a4460",
+      "original_current_bytes": 128755093,
+      "storage_path": "research/coord-20260926/historical-payloads/baf636a42daf2dcdf3781e95187f7267593a029ef42314dff4e019780cfb03f2.gz",
+      "gzip_sha256": "8dc4624c19641fb290472aa6a7171bc8b59d0236e4b33b2eb9a0b56417ea8470",
+      "gzip_bytes": 59700579,
+      "decompressed_sha256": "013f8df6f6fc5f42dfbd2cb3522d33959a1e66ad2afbde8efd8accf5209a4460",
+      "decompressed_bytes": 128755093,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-32.json",
+      "errors": [],
+      "original_current_sha256": "b905c9ba0b4db81c6d20c251bbe76a16f6eca4059e0265fd13289cbbd21db055",
+      "original_current_bytes": 71414938,
+      "storage_path": "research/coord-20260926/historical-payloads/c45240b8a4f9c9d320c9bb23c403efdce004444ec990b2df8ac36b21755e9b1f.gz",
+      "gzip_sha256": "b1291455b489950f8a3ef81acf62ce527a6015b005ed5a1b064df6fef0019caa",
+      "gzip_bytes": 33223213,
+      "decompressed_sha256": "b905c9ba0b4db81c6d20c251bbe76a16f6eca4059e0265fd13289cbbd21db055",
+      "decompressed_bytes": 71414938,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-33.json",
+      "errors": [],
+      "original_current_sha256": "df3a48748a292e7bbb482e9cb85bd507761c49c67a9cfec53641f290f4c6a508",
+      "original_current_bytes": 43385259,
+      "storage_path": "research/coord-20260926/historical-payloads/1b3af5b9bcc50e6499232b4d586f026480725c6d6e2a96c80452e145e7eb2b95.gz",
+      "gzip_sha256": "345ed8fd44f1f6235a79995d3c52461aa1bb547de929136cb35789f3ffa173fe",
+      "gzip_bytes": 20351916,
+      "decompressed_sha256": "df3a48748a292e7bbb482e9cb85bd507761c49c67a9cfec53641f290f4c6a508",
+      "decompressed_bytes": 43385259,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-34.json",
+      "errors": [],
+      "original_current_sha256": "9bda242cef6aedbb2f94cc4e3200f5da06da859be1024ee40f602e961224be5a",
+      "original_current_bytes": 28760730,
+      "storage_path": "research/coord-20260926/historical-payloads/1981bf238245467c58c9dd3b712d675c41913b20e5441f1372c5193601119ac3.gz",
+      "gzip_sha256": "30b872c56f19c9bb50bfe807dd786451bd925ae6d3f8d25fce8372d7a009d5f4",
+      "gzip_bytes": 13257510,
+      "decompressed_sha256": "9bda242cef6aedbb2f94cc4e3200f5da06da859be1024ee40f602e961224be5a",
+      "decompressed_bytes": 28760730,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-35.json",
+      "errors": [],
+      "original_current_sha256": "9b1f34e603be7cdd3713a0ca9b317d9ddf5aa2bf21d45f8ab8ea3e2879978e4f",
+      "original_current_bytes": 21384208,
+      "storage_path": "research/coord-20260926/historical-payloads/a18432af55e4149fca9ad47214a2dcd292cd937b8f5872e1bd65d03fb58306e2.gz",
+      "gzip_sha256": "fc0d70c95480bb79b1a97fe9e16d96747d936242ee499798c8ef943285989f60",
+      "gzip_bytes": 10124561,
+      "decompressed_sha256": "9b1f34e603be7cdd3713a0ca9b317d9ddf5aa2bf21d45f8ab8ea3e2879978e4f",
+      "decompressed_bytes": 21384208,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-37.json",
+      "errors": [],
+      "original_current_sha256": "a1c2acac838d1c0d5780f89123197c41e1e6ec07d29ea063f376930cc5a12a61",
+      "original_current_bytes": 128754977,
+      "storage_path": "research/coord-20260926/historical-payloads/d887c64c8905cf4355b673799cb8795c72d5cf528fe4b752580a557954c16b5a.gz",
+      "gzip_sha256": "7caf0ee3e5ad16727331c568e120d1cbe08ca923dfa3d69c85ccbd8fc14687a9",
+      "gzip_bytes": 59701195,
+      "decompressed_sha256": "a1c2acac838d1c0d5780f89123197c41e1e6ec07d29ea063f376930cc5a12a61",
+      "decompressed_bytes": 128754977,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-38.json",
+      "errors": [],
+      "original_current_sha256": "ef1cd2af51915dbafa76e219098bc9c69c8313bc99cf43d72eddef29a2dbf53b",
+      "original_current_bytes": 71415066,
+      "storage_path": "research/coord-20260926/historical-payloads/370cbd8938abbc5046faff0dd7a2a96110538d98412215fb0afea7ca65855a5c.gz",
+      "gzip_sha256": "46e8ce0013be9573b54d87400f6ab9aa119e0e1fac883547ce3019145f8bed68",
+      "gzip_bytes": 33223214,
+      "decompressed_sha256": "ef1cd2af51915dbafa76e219098bc9c69c8313bc99cf43d72eddef29a2dbf53b",
+      "decompressed_bytes": 71415066,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-39.json",
+      "errors": [],
+      "original_current_sha256": "b87923821418c57405229c810781d873e09c67cbdf1774d4ae3001e8a1691e3f",
+      "original_current_bytes": 43382989,
+      "storage_path": "research/coord-20260926/historical-payloads/2ea3cc7367db334a7648d4a41b6d75cddb52475570cf7655c786d8c2c96550ba.gz",
+      "gzip_sha256": "563bfb3eeebd514fdbaed6924d338ad210cf85f8200105c054dae4dea758c659",
+      "gzip_bytes": 20330710,
+      "decompressed_sha256": "b87923821418c57405229c810781d873e09c67cbdf1774d4ae3001e8a1691e3f",
+      "decompressed_bytes": 43382989,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-40.json",
+      "errors": [],
+      "original_current_sha256": "8d856d1108b8d0d06da701b5acf7cfe4d3909849f68f5f2388513928fe433fdc",
+      "original_current_bytes": 28760744,
+      "storage_path": "research/coord-20260926/historical-payloads/228435cadcdf0f1ffe7b42e65370a168e62d028c40ab7e8525558ac69bc9786a.gz",
+      "gzip_sha256": "a0ec0f31bca4f86343209d20888ef3fc04596a4942bfc1fad5faded047ec0439",
+      "gzip_bytes": 13257358,
+      "decompressed_sha256": "8d856d1108b8d0d06da701b5acf7cfe4d3909849f68f5f2388513928fe433fdc",
+      "decompressed_bytes": 28760744,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-41.json",
+      "errors": [],
+      "original_current_sha256": "48f431e39b9690f809a8d6ccb0b79f2287ab8f86ce8f85d9d7d16729eafbd909",
+      "original_current_bytes": 21384461,
+      "storage_path": "research/coord-20260926/historical-payloads/e0cf9817075518f467ad9f6206353f46cd6ec080186bf41412df06050c261011.gz",
+      "gzip_sha256": "e951e37e17ab3a97cad160e302c51328b430bace40d85dcd7bd20d34abcc9ad2",
+      "gzip_bytes": 10127069,
+      "decompressed_sha256": "48f431e39b9690f809a8d6ccb0b79f2287ab8f86ce8f85d9d7d16729eafbd909",
+      "decompressed_bytes": 21384461,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-43.json",
+      "errors": [],
+      "original_current_sha256": "dc344364368bc207e5385238bd3a68bcdeeaed33dcd1cd48983f986f8a9750bb",
+      "original_current_bytes": 128772513,
+      "storage_path": "research/coord-20260926/historical-payloads/2dc6fd9893fc9d3a9caba8117f186f9898ee17e1b9d6dd15fce737fb9aa7bc87.gz",
+      "gzip_sha256": "3ec9cea24f77276a528ee015dcdbcbd22577e90171cbf7f0c60614604aa7c73a",
+      "gzip_bytes": 59690080,
+      "decompressed_sha256": "dc344364368bc207e5385238bd3a68bcdeeaed33dcd1cd48983f986f8a9750bb",
+      "decompressed_bytes": 128772513,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-44.json",
+      "errors": [],
+      "original_current_sha256": "ff4dbaf94b91df4d25a44302751aeaaec38c9fdde43b6a63f7da781516ff939d",
+      "original_current_bytes": 71494640,
+      "storage_path": "research/coord-20260926/historical-payloads/b493b08fa168be034c77f55929d9bfc1929901f0f34e4cdc50fac66b1f234fe9.gz",
+      "gzip_sha256": "8af699387e6d03356ccbb7621545d43166f7ad50a3b3a3c78937c6cdd11f043d",
+      "gzip_bytes": 33217581,
+      "decompressed_sha256": "ff4dbaf94b91df4d25a44302751aeaaec38c9fdde43b6a63f7da781516ff939d",
+      "decompressed_bytes": 71494640,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-45.json",
+      "errors": [],
+      "original_current_sha256": "dfc1b7c8c21ab0916c7845eb6277cfa35ab4288f90699843d862ca75ef711e6d",
+      "original_current_bytes": 43463153,
+      "storage_path": "research/coord-20260926/historical-payloads/6f415d3601b2d987de30ba6821bc57ae9959c7eb0c77e72322dbf8c0553e99b4.gz",
+      "gzip_sha256": "ac3505370f7ae129af2721b716fd115a977a185533770a276c938651ed4ce9f0",
+      "gzip_bytes": 20386910,
+      "decompressed_sha256": "dfc1b7c8c21ab0916c7845eb6277cfa35ab4288f90699843d862ca75ef711e6d",
+      "decompressed_bytes": 43463153,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-46.json",
+      "errors": [],
+      "original_current_sha256": "759cb4154e384848f90b6c264871fd226d90e1dda2587cc5288052eaebfb4b0f",
+      "original_current_bytes": 28760514,
+      "storage_path": "research/coord-20260926/historical-payloads/c525e5eb1c900b203ec506c16f2382b273999b18c15807442543c525c4770f5c.gz",
+      "gzip_sha256": "9af1748b0f9b49d556979c88af1231d5865f2a277192f621cb90afd7e90154ba",
+      "gzip_bytes": 13278344,
+      "decompressed_sha256": "759cb4154e384848f90b6c264871fd226d90e1dda2587cc5288052eaebfb4b0f",
+      "decompressed_bytes": 28760514,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-47.json",
+      "errors": [],
+      "original_current_sha256": "e6f45d667413a94734c0d27263177ae233600959488e9d0ce1f574635843ab69",
+      "original_current_bytes": 21375166,
+      "storage_path": "research/coord-20260926/historical-payloads/08877a4f47a8f2ef4449f3d5b6120b4ab0fe91eb2579a6f9841ad45a30ec7467.gz",
+      "gzip_sha256": "7734fc3b14c668263ea1a1e1e75c9c0301b6fbd5decf88cc4898caef61585376",
+      "gzip_bytes": 10117071,
+      "decompressed_sha256": "e6f45d667413a94734c0d27263177ae233600959488e9d0ce1f574635843ab69",
+      "decompressed_bytes": 21375166,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-51.json",
+      "errors": [],
+      "original_current_sha256": "e119e240ac03738083e801afbe09fa105d31162edfe0b77163164041cbc2b7d4",
+      "original_current_bytes": 4002910,
+      "storage_path": "research/coord-20260926/historical-payloads/72c9b9f4d7cbf70c57a1903ac6d162916e0b4c3647e2939f658b7edf8ee5741c.gz",
+      "gzip_sha256": "47ef22fdb2a4b154c12254db8c24bace5632eb1cefff0330b081e7758ab8d737",
+      "gzip_bytes": 1898535,
+      "decompressed_sha256": "e119e240ac03738083e801afbe09fa105d31162edfe0b77163164041cbc2b7d4",
+      "decompressed_bytes": 4002910,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-52.json",
+      "errors": [],
+      "original_current_sha256": "bf278baf6eb5d179a8c5e1d4217235b428910781aba895a8e14573bbb9f8f593",
+      "original_current_bytes": 2286405,
+      "storage_path": "research/coord-20260926/historical-payloads/b9c024d97dde502e7e4550de60923becd2ea458647b2d01ae29a082797adfbdb.gz",
+      "gzip_sha256": "d29fda3cae6e241199745e43eeeeb63fd0954e3bb391975aaaa5e0bc3565369b",
+      "gzip_bytes": 1106193,
+      "decompressed_sha256": "bf278baf6eb5d179a8c5e1d4217235b428910781aba895a8e14573bbb9f8f593",
+      "decompressed_bytes": 2286405,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-53.json",
+      "errors": [],
+      "original_current_sha256": "c9f7d5758b1d39e066aeb9cf25015f618e117130399eee07457a63f8a961d7d3",
+      "original_current_bytes": 2666185,
+      "storage_path": "research/coord-20260926/historical-payloads/30264b6dcef1fa6940dd04a0a026ee73b2712895488b10b98093a49f1020b953.gz",
+      "gzip_sha256": "df7d4bb8cf2c0c7a1d4397ccf9ededb89dce2c8e824c2a99f3a661942d489efb",
+      "gzip_bytes": 1292918,
+      "decompressed_sha256": "c9f7d5758b1d39e066aeb9cf25015f618e117130399eee07457a63f8a961d7d3",
+      "decompressed_bytes": 2666185,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-57.json",
+      "errors": [],
+      "original_current_sha256": "191ef80d6f8603cd4f35f5a3307ee055e385a748da4a59462f84299d64f95297",
+      "original_current_bytes": 4001516,
+      "storage_path": "research/coord-20260926/historical-payloads/e03fe0c962daa489e13df157dc6a192044cc2dc56236803d0823cc5401c14135.gz",
+      "gzip_sha256": "349e1a0909f9eb0ebb3e09b643dc1a4361c464f73336c5210d840a5952055a08",
+      "gzip_bytes": 1897109,
+      "decompressed_sha256": "191ef80d6f8603cd4f35f5a3307ee055e385a748da4a59462f84299d64f95297",
+      "decompressed_bytes": 4001516,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-58.json",
+      "errors": [],
+      "original_current_sha256": "8c7d78a007efb073e1438759739aec1cbe04bbfa0099ecbe7fb4d2f76a6f2be6",
+      "original_current_bytes": 2285273,
+      "storage_path": "research/coord-20260926/historical-payloads/da8afa2761bf5b29866676ed852faed5b4361c612fce0e4218f9cf48859b82cd.gz",
+      "gzip_sha256": "8316570c2a78d750ce60f34683200516745cc74a76c3d752750b3ba54a61e16a",
+      "gzip_bytes": 1103443,
+      "decompressed_sha256": "8c7d78a007efb073e1438759739aec1cbe04bbfa0099ecbe7fb4d2f76a6f2be6",
+      "decompressed_bytes": 2285273,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-59.json",
+      "errors": [],
+      "original_current_sha256": "ef85e2e95a32e8dcad6eb6f956f998bd05ce0ecd1d3b19aaabbe07279ce3a53c",
+      "original_current_bytes": 2665540,
+      "storage_path": "research/coord-20260926/historical-payloads/0e338cd736c19857297d60b7fa4795d70329a998cc78734ebf9dbef645d45ed7.gz",
+      "gzip_sha256": "f580d4d528cf4386039dc1fd3a56fad7112de37499445bd10a74641af2de81c7",
+      "gzip_bytes": 1287434,
+      "decompressed_sha256": "ef85e2e95a32e8dcad6eb6f956f998bd05ce0ecd1d3b19aaabbe07279ce3a53c",
+      "decompressed_bytes": 2665540,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-63.json",
+      "errors": [],
+      "original_current_sha256": "a37d078c8477bc9bd0b69aaafeeec250928695b2154d660349fb580d499f0962",
+      "original_current_bytes": 4001472,
+      "storage_path": "research/coord-20260926/historical-payloads/68615a2322ddf5a63c7a088f1ba82a311425eae31334985e77a8d30009e919d0.gz",
+      "gzip_sha256": "f3ab10ad7d0164cb6fa9a9339cd3cd7b6d7f0f4b90130efa6ed8e89832446e8c",
+      "gzip_bytes": 1897019,
+      "decompressed_sha256": "a37d078c8477bc9bd0b69aaafeeec250928695b2154d660349fb580d499f0962",
+      "decompressed_bytes": 4001472,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-64.json",
+      "errors": [],
+      "original_current_sha256": "c058e61ed9aa587c3b71ac590d6c2a98c08fb4fb0d837234232279b3f73a141b",
+      "original_current_bytes": 2285297,
+      "storage_path": "research/coord-20260926/historical-payloads/704a8046d4683dfa0f27610d7fe4bd3421bcaf1515bdfc72b78438fabd7b576c.gz",
+      "gzip_sha256": "5d9fcf457cd2e0a92c6426180baebf1ec06f3d7f836f58e9c1696d0497d77c0c",
+      "gzip_bytes": 1103451,
+      "decompressed_sha256": "c058e61ed9aa587c3b71ac590d6c2a98c08fb4fb0d837234232279b3f73a141b",
+      "decompressed_bytes": 2285297,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-65.json",
+      "errors": [],
+      "original_current_sha256": "91c9283992e57e8f85b32f982d3bde0c36d06708071286cc9b680475d16bd46b",
+      "original_current_bytes": 2665087,
+      "storage_path": "research/coord-20260926/historical-payloads/8d1bf5086e50ddd586a6fc5c92cebd0afc6b8545e54d9324c933afb8fe63c100.gz",
+      "gzip_sha256": "bc6581e5984c89ba31cb3e1e55ae99e9a23e801c904e93766742f87823bf95df",
+      "gzip_bytes": 1286623,
+      "decompressed_sha256": "91c9283992e57e8f85b32f982d3bde0c36d06708071286cc9b680475d16bd46b",
+      "decompressed_bytes": 2665087,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-69.json",
+      "errors": [],
+      "original_current_sha256": "ac5c6b178678553b3b1b65904f00f0fcc5adbe268d632ee92f66e25de21365c4",
+      "original_current_bytes": 4002871,
+      "storage_path": "research/coord-20260926/historical-payloads/cddf1bed0676371dac327bbd756b363268ab8545d191a8dc022e1bfcb6c7f1a5.gz",
+      "gzip_sha256": "7ebafedeeba43c3f5f8322e667d8d7763684974201546969663f2ec449af4ffd",
+      "gzip_bytes": 1898634,
+      "decompressed_sha256": "ac5c6b178678553b3b1b65904f00f0fcc5adbe268d632ee92f66e25de21365c4",
+      "decompressed_bytes": 4002871,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-70.json",
+      "errors": [],
+      "original_current_sha256": "9f64983211d5d2213238f09d83ec5ee1c5cf067ed0c27fb474ee404b3b61cdb7",
+      "original_current_bytes": 2286397,
+      "storage_path": "research/coord-20260926/historical-payloads/bc57392e3efde43b3d0bc104ad216a8f59db002fd32491ecbc00692786908bfa.gz",
+      "gzip_sha256": "feb276f9254573104063ec54d4c34436524fe7b0a29e0ba154597b98f4b5d2f5",
+      "gzip_bytes": 1106168,
+      "decompressed_sha256": "9f64983211d5d2213238f09d83ec5ee1c5cf067ed0c27fb474ee404b3b61cdb7",
+      "decompressed_bytes": 2286397,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/proof-miner/sources/line-71.json",
+      "errors": [],
+      "original_current_sha256": "94451312fc868af8e144c60e6f814bd0e1611d8da96ce8c13e7389145258a987",
+      "original_current_bytes": 2666538,
+      "storage_path": "research/coord-20260926/historical-payloads/6d7fcd5e626bb72d3fab9675206eb7bb5e75db61335889ddd21cf57d390ad833.gz",
+      "gzip_sha256": "f64ddc26baa61458a1101e5ea0e3a5de0a9764f46c33a7ab3049db8f2345006f",
+      "gzip_bytes": 1293702,
+      "decompressed_sha256": "94451312fc868af8e144c60e6f814bd0e1611d8da96ce8c13e7389145258a987",
+      "decompressed_bytes": 2666538,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b11-j6-v-1.json",
+      "errors": [],
+      "original_current_sha256": "a4f0d352061826d66b8d0af3bbef7e6ac6cc77c1529a4ed0d8ab9bb746c6e9f2",
+      "original_current_bytes": 7271688,
+      "storage_path": "research/coord-20260926/historical-payloads/1959410b3fa0ce926df6ff61e882450916dcb5029c86bfae17cf9831d1124351.gz",
+      "gzip_sha256": "0d83452449951a5c9ac3eea16cda0721b71878a914492605fd32e66b90589f43",
+      "gzip_bytes": 3565247,
+      "decompressed_sha256": "a4f0d352061826d66b8d0af3bbef7e6ac6cc77c1529a4ed0d8ab9bb746c6e9f2",
+      "decompressed_bytes": 7271688,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b11-j6-v1.json",
+      "errors": [],
+      "original_current_sha256": "5d1f7d29e2edf9fcab7fff033785be6b3a9ec980affcfe4295d00aa21e5b59a0",
+      "original_current_bytes": 7271665,
+      "storage_path": "research/coord-20260926/historical-payloads/eee9577c2f535a087884d7982ae39d49900f535b1a1a74ac3fee168495372def.gz",
+      "gzip_sha256": "15bf6cd5d5ad85ebd0ca0f77aac3158e805ee2f7fa5f73934277d8f95f50705f",
+      "gzip_bytes": 3566044,
+      "decompressed_sha256": "5d1f7d29e2edf9fcab7fff033785be6b3a9ec980affcfe4295d00aa21e5b59a0",
+      "decompressed_bytes": 7271665,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b11-j7-v-1.json",
+      "errors": [],
+      "original_current_sha256": "97bb07ce0c83c5904db3cae43ef3c67be66c4c6c658bc1a0702dbe71bb171c96",
+      "original_current_bytes": 7341087,
+      "storage_path": "research/coord-20260926/historical-payloads/81bb2072fc46a74ee6c1e8027a898ed76aa5112810b20690a57ed918ad351ac6.gz",
+      "gzip_sha256": "1e621df9411b15422913567ca959fc1d098216e6aae3a422f2823c89af0fca60",
+      "gzip_bytes": 3600505,
+      "decompressed_sha256": "97bb07ce0c83c5904db3cae43ef3c67be66c4c6c658bc1a0702dbe71bb171c96",
+      "decompressed_bytes": 7341087,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b11-j7-v1.json",
+      "errors": [],
+      "original_current_sha256": "cd946d1dbd8a53a441cac8d72fc938a3df6e9e13ceaeb765dc963857de9feb00",
+      "original_current_bytes": 7341168,
+      "storage_path": "research/coord-20260926/historical-payloads/c11f396679d5a4d6f24fded3adf8b97fe5c908281598020b13f88d067f4feee7.gz",
+      "gzip_sha256": "ab27899fc889a308ad373cf9d3d7eea33b515ac1554c84fdecaf9c1464ea5e9a",
+      "gzip_bytes": 3600661,
+      "decompressed_sha256": "cd946d1dbd8a53a441cac8d72fc938a3df6e9e13ceaeb765dc963857de9feb00",
+      "decompressed_bytes": 7341168,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b11-j8-v-1.json",
+      "errors": [],
+      "original_current_sha256": "3642cd782d9a9c1f0e31062e6f93961534f36f70d3f7f019d2198d9637abe089",
+      "original_current_bytes": 7375747,
+      "storage_path": "research/coord-20260926/historical-payloads/3a4c103abe1433fceb5dc070ae796c3e0e1a06b7fe06d20ed42a0e8c83404b3f.gz",
+      "gzip_sha256": "56c5df2dc83ed98c5899013e3d82cd4c11fd7fb4ba110b8764a5dc81a3690aaa",
+      "gzip_bytes": 3618488,
+      "decompressed_sha256": "3642cd782d9a9c1f0e31062e6f93961534f36f70d3f7f019d2198d9637abe089",
+      "decompressed_bytes": 7375747,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b11-j8-v1.json",
+      "errors": [],
+      "original_current_sha256": "8609433250560875764e8df1742ca97d55cdc7133abe6cfe34729009b25f017b",
+      "original_current_bytes": 7375637,
+      "storage_path": "research/coord-20260926/historical-payloads/f0330aacbaa455e14fd30da22a353967e24eb32ba81f4ed5975d2281ee5ebe96.gz",
+      "gzip_sha256": "2cddba50e65d064929846c5c77eb8654eea4b824f8bf7d17750b93171f2ee331",
+      "gzip_bytes": 3618612,
+      "decompressed_sha256": "8609433250560875764e8df1742ca97d55cdc7133abe6cfe34729009b25f017b",
+      "decompressed_bytes": 7375637,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b9-j5-v-1.json",
+      "errors": [],
+      "original_current_sha256": "57d363a9aee056a6773cb2b3f9ad5d36435ff5bcc0bdbba7304da62e78f7944c",
+      "original_current_bytes": 4571612,
+      "storage_path": "research/coord-20260926/historical-payloads/d19de933f01bc9c214032304ebc1cc9c1595102859a9b22c5a2119c24e8b2934.gz",
+      "gzip_sha256": "05ae335894a596d9441bb2a201a1e7ceaf3155bcfb43367a5ef7299b8540b7f1",
+      "gzip_bytes": 2160267,
+      "decompressed_sha256": "57d363a9aee056a6773cb2b3f9ad5d36435ff5bcc0bdbba7304da62e78f7944c",
+      "decompressed_bytes": 4571612,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b9-j5-v1.json",
+      "errors": [],
+      "original_current_sha256": "3486acc0f0cb5a4494fbeb83ea372e87e0e04d5b8f7a2f86bb7fbcbfe553cc0a",
+      "original_current_bytes": 4571774,
+      "storage_path": "research/coord-20260926/historical-payloads/63a9bdb33ee0a4dad9f83ff26bba34cad2c40840f778bf9a69d79e1f07834360.gz",
+      "gzip_sha256": "c11698cd526129b74a823035918f9a8af403f67ff2490dd1659c6ced8d6dc72d",
+      "gzip_bytes": 2158891,
+      "decompressed_sha256": "3486acc0f0cb5a4494fbeb83ea372e87e0e04d5b8f7a2f86bb7fbcbfe553cc0a",
+      "decompressed_bytes": 4571774,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b9-j6-v-1.json",
+      "errors": [],
+      "original_current_sha256": "e01b11ecff4272e1bc9ffeb13b6521238c5d1543263ee118815bbd3e8c27d756",
+      "original_current_bytes": 4571710,
+      "storage_path": "research/coord-20260926/historical-payloads/a11dff4e25469ca40db9d105039c8a0614e0fa4d4c72353e0caa242448495fff.gz",
+      "gzip_sha256": "cf66b04ce1c587caa50d17390721ed2dbcc0b98fdc5a470f1a89533f74c2703d",
+      "gzip_bytes": 2157305,
+      "decompressed_sha256": "e01b11ecff4272e1bc9ffeb13b6521238c5d1543263ee118815bbd3e8c27d756",
+      "decompressed_bytes": 4571710,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b9-j6-v1.json",
+      "errors": [],
+      "original_current_sha256": "f6d444bdd37827ebb5414de7c6ed3c28185b0d2d0bf9e0df11d5e855316b62e2",
+      "original_current_bytes": 4571565,
+      "storage_path": "research/coord-20260926/historical-payloads/7ee3282be07cd0c7156ae280c606e23ee7c9ebb44a38d88839ec7da01980678c.gz",
+      "gzip_sha256": "beed8eb4e29f1d61cd6b3a8cce849ee05c43273567276726dfb12804c7677705",
+      "gzip_bytes": 2157905,
+      "decompressed_sha256": "f6d444bdd37827ebb5414de7c6ed3c28185b0d2d0bf9e0df11d5e855316b62e2",
+      "decompressed_bytes": 4571565,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b9-j7-v-1.json",
+      "errors": [],
+      "original_current_sha256": "3e71f124cca8de20fbf6c757636f282745bffe9948304407b256c77da95b182a",
+      "original_current_bytes": 4641645,
+      "storage_path": "research/coord-20260926/historical-payloads/14a5f8daae6a298515564c1bbaec41956725c5b7e0bbc45b3768414e0c7b1de9.gz",
+      "gzip_sha256": "07a6f0b4e34c52d80e765b21920491adb54b7407d4653cea95a79bbe5839877d",
+      "gzip_bytes": 2194669,
+      "decompressed_sha256": "3e71f124cca8de20fbf6c757636f282745bffe9948304407b256c77da95b182a",
+      "decompressed_bytes": 4641645,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a5b9-j7-v1.json",
+      "errors": [],
+      "original_current_sha256": "94af79202bfdb18e457bc9bbdc820ef6018fc377d04883a871937e1f411f250a",
+      "original_current_bytes": 4641542,
+      "storage_path": "research/coord-20260926/historical-payloads/ac1659d49094526a1392d3cb83af9ad390206b57121cb4a7430302bbb8e1d43c.gz",
+      "gzip_sha256": "4a7497d67ce00e340e3aff5a05f86dc7543db88d3506fb871f4f849b685f602f",
+      "gzip_bytes": 2193543,
+      "decompressed_sha256": "94af79202bfdb18e457bc9bbdc820ef6018fc377d04883a871937e1f411f250a",
+      "decompressed_bytes": 4641542,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b11-j6-v-1.json",
+      "errors": [],
+      "original_current_sha256": "443f25e7db52d58898e98ea678558071081f1d99df75d97353b9b4dd9597282b",
+      "original_current_bytes": 1876234,
+      "storage_path": "research/coord-20260926/historical-payloads/c68a29ac411131278b316ff3b2f68c2b09ae4ce336dd2cc61c42b750973fc002.gz",
+      "gzip_sha256": "a72077b4ddbae66bf396f796da5e72ab904880a2b77906f51592dfe9e14ab1e7",
+      "gzip_bytes": 922568,
+      "decompressed_sha256": "443f25e7db52d58898e98ea678558071081f1d99df75d97353b9b4dd9597282b",
+      "decompressed_bytes": 1876234,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b11-j6-v1.json",
+      "errors": [],
+      "original_current_sha256": "3b21fc8a067681001b59c46e7d14ac4031c07752213863fd9c9539692de405a6",
+      "original_current_bytes": 1876196,
+      "storage_path": "research/coord-20260926/historical-payloads/1e1ecae91d53c84e79a17ec20f427bfb7c7e7063bad14de97304523de721da20.gz",
+      "gzip_sha256": "ec8ce98361070121f37f8aa2d85f3a78b084c648e09b6227610086e7bd96bb75",
+      "gzip_bytes": 923411,
+      "decompressed_sha256": "3b21fc8a067681001b59c46e7d14ac4031c07752213863fd9c9539692de405a6",
+      "decompressed_bytes": 1876196,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b11-j7-v-1.json",
+      "errors": [],
+      "original_current_sha256": "273f4bd018e95ac365f98624b009424e03eda749d4941e00282354e4b8459e88",
+      "original_current_bytes": 4563422,
+      "storage_path": "research/coord-20260926/historical-payloads/bc3715551d100755c861543274167d357a28ebaa421c75879a533d3e48e4287a.gz",
+      "gzip_sha256": "0a8e228cfab563c13b89f0c2737e3b7c202821eb843a15c647da46bb28cf7b0f",
+      "gzip_bytes": 2259660,
+      "decompressed_sha256": "273f4bd018e95ac365f98624b009424e03eda749d4941e00282354e4b8459e88",
+      "decompressed_bytes": 4563422,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b11-j7-v1.json",
+      "errors": [],
+      "original_current_sha256": "87a3403b594cfc15c18d10033b4648fc8782acf47ce569ddc17441fcc7bf320e",
+      "original_current_bytes": 4563192,
+      "storage_path": "research/coord-20260926/historical-payloads/b0f24594daabb0f8f25facf20a880e06995a6d4f39bf43213721dcdf9dfe9163.gz",
+      "gzip_sha256": "621524adac022a30ccbb116ba0c32bf12065039fbbe41b7b91bafb368caa86d4",
+      "gzip_bytes": 2260296,
+      "decompressed_sha256": "87a3403b594cfc15c18d10033b4648fc8782acf47ce569ddc17441fcc7bf320e",
+      "decompressed_bytes": 4563192,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b11-j8-v-1.json",
+      "errors": [],
+      "original_current_sha256": "e712fcc5369b4a52475bc85e08d743492b1335f85295a7642d74d99015279d6a",
+      "original_current_bytes": 1847593,
+      "storage_path": "research/coord-20260926/historical-payloads/e377d7668becbb8754616c488bae3166dfa2b6bbbd209d7311e20fd136f5eec3.gz",
+      "gzip_sha256": "c25dd89b0aaf44bab9b0aef771efad16f6b023b37fd2ea59ac59f23252ae8b93",
+      "gzip_bytes": 912999,
+      "decompressed_sha256": "e712fcc5369b4a52475bc85e08d743492b1335f85295a7642d74d99015279d6a",
+      "decompressed_bytes": 1847593,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b11-j8-v1.json",
+      "errors": [],
+      "original_current_sha256": "13ba3d7751bf278482392e30b164edb15ae8f30dfb175e9a4408bd28d784e2e8",
+      "original_current_bytes": 1847539,
+      "storage_path": "research/coord-20260926/historical-payloads/20ade1239668941255073c179eed98fc5eb3d22d524f0646304d99ae5b797605.gz",
+      "gzip_sha256": "f873875946c9ea105262366520ff283b4a5e0eb006995dc9ff292341136e4f71",
+      "gzip_bytes": 912630,
+      "decompressed_sha256": "13ba3d7751bf278482392e30b164edb15ae8f30dfb175e9a4408bd28d784e2e8",
+      "decompressed_bytes": 1847539,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b9-j5-v-1.json",
+      "errors": [],
+      "original_current_sha256": "a21780d6be1140480e315c3d7fd262bcef6a8ba3feb43ecfa1a9bfe17cdcd939",
+      "original_current_bytes": 5187244,
+      "storage_path": "research/coord-20260926/historical-payloads/e97e4a95d9ec1a920d65f3d9366247aa47c75a8c03239a6058dccd502be3a53a.gz",
+      "gzip_sha256": "913fe1d003ccfed7bbee38a8039e7f6ac426592d7588212c9daeab3622dafbaf",
+      "gzip_bytes": 2429561,
+      "decompressed_sha256": "a21780d6be1140480e315c3d7fd262bcef6a8ba3feb43ecfa1a9bfe17cdcd939",
+      "decompressed_bytes": 5187244,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b9-j5-v1.json",
+      "errors": [],
+      "original_current_sha256": "b3e6c4b14d63514d29ff9335f79fc2487b5bf28ec5b2d06ae98e2066d45fa308",
+      "original_current_bytes": 5187386,
+      "storage_path": "research/coord-20260926/historical-payloads/7eeaf0737a37e3f786832a160a83c93762d458cfd936b73e376a65443017a037.gz",
+      "gzip_sha256": "7966bc9e7644b08200db0a127df3f4eba33c594b47430e1b823727c6f920858c",
+      "gzip_bytes": 2435745,
+      "decompressed_sha256": "b3e6c4b14d63514d29ff9335f79fc2487b5bf28ec5b2d06ae98e2066d45fa308",
+      "decompressed_bytes": 5187386,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b9-j6-v-1.json",
+      "errors": [],
+      "original_current_sha256": "b9b38d375db7836ce5537415ea441c14401625c7290fbf2a3491feca93fb49a8",
+      "original_current_bytes": 5182219,
+      "storage_path": "research/coord-20260926/historical-payloads/c6278b68dc99e2757058e5e231264689797b2e3f592dd1bcd362d573ec4964c7.gz",
+      "gzip_sha256": "d4ec69ce3880680da64affbcb05b07674ccc70bc28bd893dfaa8a1f8f3f03634",
+      "gzip_bytes": 2434881,
+      "decompressed_sha256": "b9b38d375db7836ce5537415ea441c14401625c7290fbf2a3491feca93fb49a8",
+      "decompressed_bytes": 5182219,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b9-j6-v1.json",
+      "errors": [],
+      "original_current_sha256": "1039c9bd87883489d47465f281cdf929d8c9c9530ceaece8e988808a6591337a",
+      "original_current_bytes": 5182351,
+      "storage_path": "research/coord-20260926/historical-payloads/2ed00376e1c4cf0c31c4e9bd577de7698309f2561c598bc68654eb3ff9e22a23.gz",
+      "gzip_sha256": "a0b3045961e1b2e772d8e3ef22065c1f9d860257f9935d23a7d22c7e694a7fcf",
+      "gzip_bytes": 2435200,
+      "decompressed_sha256": "1039c9bd87883489d47465f281cdf929d8c9c9530ceaece8e988808a6591337a",
+      "decompressed_bytes": 5182351,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b9-j7-v-1.json",
+      "errors": [],
+      "original_current_sha256": "9cb182fa73400da2d8e7eaa322e0a31e1f0192aa530da0c9c04eb1b1bb87b2df",
+      "original_current_bytes": 5127690,
+      "storage_path": "research/coord-20260926/historical-payloads/c03ea2e7f8fa26fd46a696fa01734f8f3e36aaeabd15b9437ece24e7bd479c33.gz",
+      "gzip_sha256": "98481d467493ba453cfbe7ab80ad5d678b8fdd2551e2a2fbf5a50e01feefd72d",
+      "gzip_bytes": 2402883,
+      "decompressed_sha256": "9cb182fa73400da2d8e7eaa322e0a31e1f0192aa530da0c9c04eb1b1bb87b2df",
+      "decompressed_bytes": 5127690,
+      "status": "PASS"
+    },
+    {
+      "original_path": "research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/runs/p6q9-a7b9-j7-v1.json",
+      "errors": [],
+      "original_current_sha256": "aee84042e9500f13943e10f2b128aa8ebe19f0de1f4e6dc62fc264bb170e06c5",
+      "original_current_bytes": 5127733,
+      "storage_path": "research/coord-20260926/historical-payloads/10acb27700ac449ee5d60c90df92339f0362f2b52307e52aa7a77c244355fc55.gz",
+      "gzip_sha256": "f54302cb980c34683c8904a8aaad61acb3cfdd9793d53299b3cb425297941071",
+      "gzip_bytes": 2405023,
+      "decompressed_sha256": "aee84042e9500f13943e10f2b128aa8ebe19f0de1f4e6dc62fc264bb170e06c5",
+      "decompressed_bytes": 5127733,
+      "status": "PASS"
+    }
+  ],
+  "quarantined_records": [
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-25.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-25.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-29.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-29.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-53.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave2/proof-miner/inputs/line-53.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600000.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600001.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600002.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600003.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600004.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600005.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600006.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600007.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600008.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600009.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600010.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600011.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600012.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600013.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600014.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007600015.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800000.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800001.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800002.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800003.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800004.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800005.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800006.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800007.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800008.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800009.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800010.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800011.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800012.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800013.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800014.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-007800015.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800000.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800001.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800002.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800003.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800004.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800005.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800006.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-008800007.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000012.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000013.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000014.projection.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.json",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "source": "/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.projection.json",
+      "target": "/Users/ert/proj/jc2-history-quarantine-20260926/Users/ert/proj/jc2/research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/wave4/inputs/line-final/line-070000015.projection.json",
+      "status": "PASS",
+      "errors": []
+    }
+  ]
+}
