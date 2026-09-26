@@ -1,0 +1,9 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "evidence_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/source-selector-and-branch-retest-20260926.md",
+  "evidence_sha256": "099c29eae5f9fc9c99c1376b2c0ba39808487c590a2342488eed44a1f8b18963",
+  "untracked_patch_sha256": "542a5a2540e876f3b686fd2f3d827c96abdc1b4908b1d0fecbff54072ac806ad",
+  "scope": "Conditional adapter audit and singleton/multiple-prime retest on one unchanged source; no promotion",
+  "promotion": "none"
+}

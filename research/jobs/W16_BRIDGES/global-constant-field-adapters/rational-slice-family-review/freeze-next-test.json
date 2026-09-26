@@ -1,0 +1,9 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/rational-slice-family-review",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "scope": "Named next test only: admitted same-source chart search for actual stable-field identities and complete pole-bounded exactness certificate",
+  "result_path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/rational-slice-family-review/actual-chart-next-test.md",
+  "result_sha256": "1911eed6f7a525fb4536a1e2a9b50acf14142ef27eae78565bdb4fd323edc63c",
+  "untracked_patch_sha256": "16093932b5403606758a49a2836f9801a2f4a6a3b2ba274d538222207be48712",
+  "promotion": "none"
+}
