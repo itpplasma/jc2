@@ -1,0 +1,15 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "observed_head": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "worktree_patch_sha256": "bb6d5211f551c95c79d1188d4db4a5cd6130f46ad2c3ecfd4fafa3cbe224c3d9",
+  "patch_file": "candidate.patch",
+  "result_file": "result.md",
+  "result_sha256": "474cc21a63a4a84363d910477703059991dd1ae4011a6f898944d009c829e405",
+  "status": "SCOPED-PRECISE-BLOCK",
+  "scope": "W16_INTEGRALITY; saturated linear-C endpoint rows on one same finite pair",
+  "verification": {
+    "command": "timeout 120s python3 research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/astra-xhigh-20260926T013522Z/verify_endpoint.py",
+    "status": "NOT-RERUN: ModuleNotFoundError: No module named sympy",
+    "note": "Prior exact verifier evidence is cited but not represented as reproduced here."
+  }
+}

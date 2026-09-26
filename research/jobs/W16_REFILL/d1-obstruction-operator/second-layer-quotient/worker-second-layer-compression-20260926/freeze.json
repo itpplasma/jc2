@@ -1,0 +1,11 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "observed_head": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "result_file": "result.md",
+  "result_sha256": "f42d7dbc41a268cf3d1355abca077b952b690dc88ffcf52b94cfc50c12b2c95e",
+  "patch_file": "candidate.patch",
+  "worktree_patch_sha256": "e5e00b72bf772b3c4cbafc87c57819a7855604e6169198bf368c25f588641a57",
+  "patch_scope": "Only this new capsule result directory; no shared-state edits.",
+  "status": "SCOPED-UNRESOLVED-BLOCK",
+  "scope": "Exact R/J compression for W16_REFILL/d1-obstruction-operator/second-layer-quotient, (h,k)=(2,3), d>=3; retains residue, every membership row, endpoints, and kappa!=0."
+}

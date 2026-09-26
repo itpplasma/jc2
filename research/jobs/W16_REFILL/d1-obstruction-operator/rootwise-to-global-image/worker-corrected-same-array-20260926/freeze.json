@@ -1,0 +1,15 @@
+{
+  "status": "PRECISE BLOCK; corrected same-array residual undecided",
+  "consumer": "W16_INTEGRALITY",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "result_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-corrected-same-array-20260926/result.md",
+  "result_sha256": "15dfb53138693f08006f2bb911036eef9cf293c936fb0bbe16c98ac38fa2abd9",
+  "worktree_patch_sha256": "0ac88e5596d6b3ae009e3264fc1a0c25638be0d5f14a7b9799b925079cce463e",
+  "patch_scope": "Additive assigned-capsule result patch; digest is the binary git diff for result.md against /dev/null and excludes this freeze file",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-corrected-global-image-20260926/result.md": "489716cb645b080bb3d96884cc085f1e590753607a06a38c3bcb3a7a1ae89f7f",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/review-independent-luna-final-20260926/review.md": "8689fcaa310d4929bc5c404ec2b41973b7c7ee6bfad017e78a25c0f060b81c98",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/review-receipt.json": "56986d62a6baa088eb1fff1b423ca7407450c30e3889813570a8e2de83717f14"
+  },
+  "verification_status": "Exact algebraic reductions stated in result.md; no full-array solver or exclusion established"
+}

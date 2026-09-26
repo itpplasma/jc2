@@ -1,0 +1,26 @@
+{
+  "date": "2026-09-26",
+  "task": "W16_REFILL/resonant-line-thickenings/collision-scheme-motion",
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "evidence_status": "SCOPED-BLOCK",
+  "scope": "Moving-fiber D=0 elimination for the selected resonant-line branch; retains the diagonal-saturated collision ideal and flags the missing joint elimination with full same-pair arrays.",
+  "result": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/moving-dzero-array-elimination-block-20260926.md",
+  "result_sha256": "8877ad2a532d256f2c88b87846f177fc466294f72b988851e8de05b579a3eb5f",
+  "candidate_patch": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/candidate-moving-dzero-array-elimination-block-20260926.patch",
+  "candidate_patch_sha256": "48e271b26f6adf9329c820a09ca87c3e0b5c82f98028687feca99cb95bbb38ad",
+  "inputs": [
+    {
+      "path": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/fixed-line-dzero-narrowing-20260926.md",
+      "sha256": "116f63a209ea7a95d124da554f0945334b846267fab231fb9fd13b734ef7e91a"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/dzero-full-array-block-20260926.md",
+      "sha256": "dafe345a4e290b8e6f153dc05f49424472f12d8dab169ff719d1767e52135868"
+    }
+  ],
+  "verification": {
+    "type": "algebraic scope audit",
+    "executable_verifier": null,
+    "reason": "No moving-fiber elimination was found. The result records the exact saturated-ideal target and the specialization gap; no full-array emptiness is claimed."
+  }
+}

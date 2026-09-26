@@ -1,0 +1,14 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "a55a073ad0f7257a5ea309d73fef594fbd17fd90b0c2126a2963d6dffbe8860c",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-uniform-class-boundary-20260926/result.md": "7a00e31c8ccb151769e5da71ce2f3532ab75424b624855e4a53226e0169454ca",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/lead-synthesis-20260926.md": "326cd9e78696c1b2f612c6cf2c390a729177e0bb735d802f9f20a098443b2cfd",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-principal-part-boundary-20260926/result.md": "d84028e89f849af29c78377bf90b70a0196709edc918e09a20f4768c5a783f41"
+  },
+  "output_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-variable-class-q2-identity-20260926/result.md": "fdf9b3f5da0016a3cb6abaea6a614cf24ea65aae211126a3cf029efff539f909"
+  },
+  "scope": "W16_INTEGRALITY; variable P in the d=3,h=2,k=3 common-root principal-part class; exact first q2 termination identity; no full-system solution or exclusion"
+}

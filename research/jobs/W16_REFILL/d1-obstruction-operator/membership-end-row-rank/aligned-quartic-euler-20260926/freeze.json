@@ -1,0 +1,31 @@
+{
+  "base_commit": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "head_at_freeze": "8f80d6be36f361b5f86190bea776a5c936a6eca6",
+  "status": "SCOPED EXACT NO-GO; fresh independent Luna review required before promotion",
+  "consumer": "W16_INTEGRALITY",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/result.md": "628a14513f291a570fd2a8df3c5d18d00f9e5a4632b984689843b18b4e8f793a",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra.md": "9f06f2efa40d16b2c4b91ac4c847a27df5e720737a95eb7252ef8f2c30c0c336",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/quartic-refill/result.md": "bc996596043862b8258c56081bb45eefb441ac805882f9fd4b6edfc925c0eaab",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+  },
+  "inputs_different_from_base": [],
+  "input_worktree_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "artifact_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/result.md": "a9d0d037542c94975999a40e201484b35c528a43c5902ad8437f20d7d51c025d"
+  },
+  "worktree_patch_sha256": "d0bba107ee8c0fd3f3d0475646cb5999fefa20e631da3367dbcf989c3064987f",
+  "patch_reconstruction": "git diff --no-index -- /dev/null research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/result.md stdout",
+  "coefficient_field": "C",
+  "profile": "d=3,h=2,k=3; p=6,q=9,w=5; r=s^6; A0=s^12; B0=s^18; lambda=1; G0=gamma*s^10 with gamma!=0",
+  "localization": "No source fibre is removed: s!=0 is used only for equilibrium calculations, and s=0 is treated separately in the b0=0 case. No pivot minor is selected.",
+  "verification": {
+    "method": "Exact symbolic proof by coefficient identities, equilibrium/root counting, and an explicit formal coordinate change. No finite-prefix extrapolation or computational verifier."
+  },
+  "nonclaims": [
+    "No chart admission",
+    "No transfer to another source or q_chart>1",
+    "No literal target-ring integrality producer",
+    "No universal W16 or JC2 closure"
+  ]
+}
