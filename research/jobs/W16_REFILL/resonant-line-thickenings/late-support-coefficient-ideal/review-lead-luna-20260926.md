@@ -1,0 +1,9 @@
+# Independent lead review: support ideal and residue result
+
+**Verdict: pass with scope, conditional on the reviewed endpoint adapter.** I checked the argument against `support-maximum-audit.md`. With (r=\max(0,(e-v)/i)), all monomials lie on or above their endpoint weight, and terms with (v>e) lie strictly above the minimum face. For (r>1/2), a maximizing support term gives a nonmonomial initial form; the full power and Jacobian identities then give the stated initial-form relations. The coprimality assumptions imply the three initial forms are powers of a common linear form (T=x+bz); since the form is weighted homogeneous with both (x) and (z) present, (r=1). Shearing (x=y-bz) preserves the full power and Jacobian identities, while the recomputed face argument forces the sheared minimum forms to be pure powers of (y). In the (r\le1/2) branch the original support inequality already suffices. In either case the substitution (y=Yz^2, t=1/z) makes the unchanged (P,Q) polynomial in ((Y,z)).
+
+On (Y=0), the pullback of (P,dQ-\kappa s,dt) is exact with polynomial primitive (the form is closed because (J(P,Q)=\kappa)); its residue is zero. Since (s=a-bz) and (t=1/z), the residue of (s,dt) is (b), so \(\kappa b=0\). This contradicts (b\ne0) in the high-support branch. In the low-support branch (b=0); there (P(a,1/z)) and (Q(a,1/z)) are simultaneously polynomials in (z) and (z^{-1}), hence constants, contradicting the same nonzero Jacobian.
+
+I found the residue and boundary argument coherent. The proof retains the original source pair and uses membership only to know (P,Q\in\mathbb C[s,t]); it does not claim translated membership. The conclusion is only the conditional support/power/Jacobian exclusion for endpoint-admissible arrays. It does not prove actual chart admission, cover other profiles, or close W16. No graph promotion is made.
+
+Review base: `cad573c12911ab688aa21afc9cea734e9539237a`.

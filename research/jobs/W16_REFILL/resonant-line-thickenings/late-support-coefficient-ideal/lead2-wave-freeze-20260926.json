@@ -1,0 +1,28 @@
+{
+  "date": "2026-09-26",
+  "lead": "W16_INTEGRALITY lead 2",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "evidence_patch_sha256": "20dc670c579bfd04c6a6eb7bfaaeb53b04bb860cdaac139e1084188921a2e7f8",
+  "digest_scope": "git diff --cached --binary BASE across the 16 explicitly staged lead2 capsule evidence paths; this freeze file is excluded",
+  "scope": "Seven dispatched W16_REFILL capsules only. Conditional results are not parent promotion.",
+  "worker_count": 7,
+  "max_active_workers": 2,
+  "paths": [
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/repeated-root-full-array-20260926/result.md",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/review-lead-luna-20260926.md",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/late-support-coefficient-ideal/worker2-support-ideal-residue-check.md",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/late-support-coefficient-ideal/review-lead-luna-20260926.md",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/fixed-line-dzero-narrowing-20260926.md",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/verify_fixed_line_dzero.py",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/fixed-line-dzero-freeze-20260926.json",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-scheme-motion/lead-review-fixed-line-dzero-20260926.md",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/result.md",
+    "research/jobs/W16_REFILL/resonant-line-thickenings/collision-full-support-control/verify_lower_jet_variants.py",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/result-worker5-20260926.md",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/lead-review-worker5-20260926.md",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/row-return-semigroup/fixed-p-monomial-band-20260926/result-worker6-20260926.md",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/row-return-semigroup/lead-review-worker6-20260926.md",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus/worker7-nonzero-resultant-endpoint-block-20260926.md",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus/lead-review-worker7-20260926.md"
+  ]
+}

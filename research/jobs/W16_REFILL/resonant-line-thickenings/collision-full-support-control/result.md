@@ -112,3 +112,25 @@ bounds from actual chart admission (or solve the uncapped polynomial system),
 then stratify all lower collision jets while imposing each exact Jacobian,
 power-support, and membership row. A full compatible array or a uniform
 obstruction remains open.
+
+## Twelve-parameter lower-jet probe
+
+The exact lower-stage systems in `verify_repair.py` each have three free
+coefficients: `v5,v6,v7` for the second jet, `b5,b6,b7` for the third,
+`h5,h6,h7` for the fourth, and `f5,f6,f7` for the fifth. I added
+`verify_lower_jet_variants.py`, which assigns these parameters before proceeding
+sequentially through the same exact Jacobian and all forbidden power-support
+rows. Each resulting prefix is represented in the same literal ring `I` by
+the verifier's unchanged construction, and retains the same endpoints, line
+pair, and `kappa=1`.
+
+The base point, each of the twelve coordinate directions at value `1`, and two
+mixed integer points were checked. All 15 prefixes satisfy the full displayed
+rows and have order-six repair ranks `(27,28)` in the unrestricted degree-
+compatible repair ansatz. This verifies the defect along those points and
+directions of the 12-parameter affine lower-jet family. It does not prove the
+rank defect on every parameter stratum: rank can drop on special loci, and the
+two mixed points do not classify them. The remaining bridge is an exact
+stratification or a parameter-independent compatibility certificate for the
+order-six system over the whole family, while preserving literal membership.
+No uniform resonant-branch exclusion follows from these probes.
