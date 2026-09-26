@@ -1,0 +1,6 @@
+beta1=6: c7=3/2; unique cancellation solution for n=7,9,11;
+         n13=51(4b-1)^2(18b+5)/(1024(6b+5))
+         b=-5/18 gives n15=157757/1105920
+beta1=10: n11=(6b+5)/2; b=-5/6 gives n13=85/24
+coefficient matrix determinant = -(6b+5)/2; singular case ranks 2<3
+seven exact degree-(9,6), globally degree-one parametrizations: verified

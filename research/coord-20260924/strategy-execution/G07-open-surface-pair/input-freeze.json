@@ -1,0 +1,21 @@
+{
+  "task": "G07-open-surface-pair",
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/G07-open-surface-pair/result.md",
+  "candidate_sha256": "f8efc0ac675f9684f49f044104e8982f49077f2ce085079240389cbbac0b27ca",
+  "candidate_worktree_patch_sha256": "3ed451247e06fb8bc6afa9c712cd2acb46e1f97e144b545ac40fd73c70f915c6",
+  "proof_context_command": "python3 scripts/proof_context.py --frontier --tree",
+  "proof_context_stdout_sha256": "245f74174f5b37df4118ef8fd28b3b44901e60fac055ecdce92ef502c172d1d7",
+  "inputs_sha256": {
+    "docs/frontier-index.md": "e4fce935d314717cf9c60becd08b7fb67db00fb6663d954a6e333649ae74ffba",
+    "PLAN.md": "51e83c9d5d0de3858b4244ae1526b96eb6c46569b680d8aac6395a3ab971f98d",
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "docs/literature.md": "6a12f50bce018eeac97912186a95f3ed7ddcfd355ec05175626c935f92b1426f",
+    "research/autonomous-20260922/literature-surfaces-topology/audit.md": "030849ec7a93e6df99b00774e934b1ae0fe60de3317eff1f2c7aad1235cab140",
+    "research/frontier-parallel-20260920/D0/21-terminal-pseudoplane-equivalence-and-handoff.md": "e4a3ddc7336e0e36615813405cb3bf9869de5b80444310f7cc35af560f918526",
+    "research/frontier-parallel-20260920/D0/21-terminal-pseudoplane-equivalence-and-handoff-luna-review.md": "efcd87ca996ec00fca90ac6ba5d44539688632fd89bd73a1f013565961286848"
+  },
+  "computation_inputs": [],
+  "literature_source": "Dubouloz–Palka, arXiv:1701.01425v2; exact cited statements reused from repository literature audit; no PDF imported.",
+  "review_status": "not independently reviewed in this packet"
+}

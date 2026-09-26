@@ -1,0 +1,115 @@
+{
+  "status": "AUTHOR-LEVEL; fresh independent Astra review required; not promoted",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "consumer": "ROW8C_GEOM_CONSUMPTION",
+  "capsule": "ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality",
+  "claim": "Primitive y-eliminant effective finite-prime coefficient formula and actual m9 horizontal-degree budget d >= d0+18. No exclusion.",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/review-luna/review.md",
+      "sha256": "12592ab0f2eea378dda86015bbd1acf12527c9358f9a307f4ddebdff99b51d09",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/result.md",
+      "sha256": "2645fd3375256c8caebdfaccae86f309d7877274a8624397b318b62fd8c3cd6b",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-common-ring-20260925/review-independent/audit.md",
+      "sha256": "6900d8e01c63dca4089cd3ad27bb3afd686a82d6ab033bcb9bb55a0510ca6cd8",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/result.md",
+      "sha256": "ae42573acc610f467e7117c3a65eb21babbd74c779fd8b96ae7d18073c43bc42",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/continuation-source-intersection-20260925/review-independent-luna-low/review.md",
+      "sha256": "83e4f3f2f635338915fb42a9c9014700620d210ca6abfc13851193aee9456384",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/result.md",
+      "sha256": "bf2755472e13235d3fc0faec014eee797a7c9657c38305ce6addd8fa9d71417e",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/all-layer-lift-test-20260925/review-independent-luna-low/review.md",
+      "sha256": "385188ef0909c84f5cead976141ffbb768930c7214761205e85562ada649ab35",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/corrected-result.md",
+      "sha256": "1075bfb0487b3a900f1a758ea3e923b76109b82d58540ad7d82fd069c61b778c",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/source-polynomial-jets/repair-20260925/review-fresh-luna-low/review.md",
+      "sha256": "f33a7a14923f56929e7afd57ea52107519a8d9af77a9b2d447fa68df38264341",
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-08-all-layer-jacobian/corrigendum.md",
+      "sha256": "0615bcd823d1de96fba10700868eca7d3a9112d17ae2ca0d8556641fd418a999",
+      "matches_frozen_base": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "f6f783c3c98d737cf9edc64431eb85cc038b5a2957cccf775b87da43b64a1893"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/astra-xhigh-20260926T013522Z/oracle.py",
+      "sha256": "f5a065dcae3725c5d8aed73d1ad27174b4df18337acb07123ac2cfda5eb5b4bd"
+    }
+  ],
+  "output_only_worktree_patch": {
+    "sha256": "635f4252008e507b7dd8767663403df781a1301156212c9c4bb591917c2e81f2",
+    "scratch_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-6/worker-1-scratch/candidate.patch",
+    "reproduce": "Concatenate stdout of git diff --no-index -- /dev/null PATH for result.md then oracle.py, using repository-relative artifact paths and repository cwd. Both commands return 1."
+  },
+  "capsule_export": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-6/worker-1-scratch/capsule.yaml",
+    "sha256": "081f8567efb38629e9c1f915816bb883851d7961174776f15267605873ce7636",
+    "command": "python3 scripts/proof_context.py job ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality"
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/astra-xhigh-20260926T013522Z/oracle.py",
+    "result": "PASS: exact identities and hostile controls; last run under one second; finite checks are calibration only."
+  },
+  "review_scopes": [
+    "Horizontal primitivity and target-degree identity",
+    "Primitive coefficient positive/negative valuation formulas including all finite primes",
+    "m9 adapter and effectivity budget; no m7 transfer",
+    "Scope and sharp hostile family; missing source-support upper bound"
+  ]
+}

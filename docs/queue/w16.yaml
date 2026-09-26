@@ -1432,11 +1432,14 @@ packages:
       result: research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/result.md
       review: research/jobs/W16/uniform-chart-exact-j/deck-trace-pole-cancellation/review-independent-luna-low-20260925/review.md
     two-prime-coefficient-coupling:
-      task: The exact-J leading row gives one common leading factor rho, and every actual prime gives top-row and
-        beta-residue degree bounds on that same rho. Stack all remaining membership rows and exact-J coefficient
-        equations on the same arrays; prove a contradiction for a source-admissible profile or exhibit a compatible
-        full-array control. Do not assign independent coefficients to different primes.
-      state: blocked
+      task: >-
+        Conditional on one actual Keller source with at least two missing primes in the reviewed common frame,
+        eliminate the shared next source coefficients from the beta-bearing n_i mod q_i membership rows and
+        the full exact-J equations. Determine whether the resulting compatibility adds a condition beyond
+        the common leading-factor bounds and retired beta-free subtraction. Retain each actual q_i,e_i,beta_i,
+        all finite endpoints and the same polynomial arrays. Prove a contradiction at the stated conditional
+        profile scope or give a full-array control; no universal r>=2 theorem is needed for this branch.
+      state: narrowed
       result: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/result.md
       review: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/review-independent-luna-low-20260925/review.md
       continuation: >-
@@ -1449,15 +1452,18 @@ packages:
         research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md
       lower_row_control_freeze: >-
         research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/freeze.json
+      branch_logic_audit: >-
+        research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/branch-logic.md
+      branch_logic_review: >-
+        research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/controller-review.md
       note: >-
-        Precise block: "The requested all-row cross-prime discriminator has no eligible source stratum
-        in the reviewed inputs"; none of the coverage, common-frame or overlap theorems supplies the
-        r>=2 premise for a hypothetical W16 source, and W16_MULTIPRIME_COMMON_LEADING_FORM_BOUNDS
-        assumes two primes. Release: a source theorem proving at least two actual missing primes
-        conditional on a hypothetical W16 source, or an all-row theorem not requiring r>=2. The
-        shared-rho child adds a scoped no-go: the beta-free quotient of the two first-lower rows equals
+        Controller scope correction, 26 September: the former prime-count-only block confused universal
+        assembly with a conditional exclusion. The reviewed chart/common-frame adapter applies under
+        Source AND r>=2; inconsistency of its necessary equations needs no source realization or theorem
+        Source implies r>=2. The singleton branch and all other actual-profile admission gates remain open.
+        The shared-rho child retains its scoped no-go: the beta-free quotient of the two first-lower rows equals
         w_i^n_i phi(w_i^m_i) with rho phi^g constant, and its degree inequality is already implied by
-        the top rows; the beta-bearing n_i mod m_i rows remain open.
+        the top rows. The new discriminator is the beta-bearing row coupling, not a repeat of that subtraction.
     source-restriction-injectivity:
       task: Restrict the unchanged polynomial Keller pair to the retained coordinate line of the common frame
         and derive its exact divided-difference collision equations from the admitted charts. Test whether

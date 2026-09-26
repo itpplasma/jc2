@@ -1,0 +1,79 @@
+{
+  "schema": "advisory-strategy-freeze-v1",
+  "created_utc": "2026-09-25T15:14:10.717276+00:00",
+  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "head_at_freeze": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
+  "scope": "W16 advisory strategy after the five reviewed bb3bd1a3 packets; no mathematical promotion",
+  "stale_snapshot": {
+    "commit": "770d870f66b58c6869f3ddec12554760425113af",
+    "role": "controller-reported Sol snapshot; ancestor of base; contents not used"
+  },
+  "input_manifest": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/input-records.json",
+    "sha256": "c54382aba67cb9f7ca62053fc38bfc4c33efb106fb2838806e451b5ead82a211",
+    "inputs": 45,
+    "base_matching": 40,
+    "worktree_supplemental": 5
+  },
+  "worktree_input_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/worktree-inputs.patch",
+    "sha256": "7c1b85621badd4097783d90c4c8753c1c8d1e10e4faba3ec0cae01b1766f6089",
+    "semantics": "Exact contextual worktree changes relative to base; no unrelated worktree edits included"
+  },
+  "refreshed_contextual_input": [
+    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md"
+  ],
+  "refresh_note": "The author trace addendum changed during freezing. Its revised text was reread and these exact bytes were captured; it remains unpromoted.",
+  "memo_outputs": [
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/strategy-memo.md",
+      "sha256": "2a6b6f4d995a9765394167c3561ca2f99f4c897eaf72e229c49890beb7abafed"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/task-context.md",
+      "sha256": "aded7730f4d2371ef8c0fb4673c606ed4ce8a38f080450d99fbb61d0c8bdeed4"
+    }
+  ],
+  "candidate_patch": {
+    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/candidate.patch",
+    "sha256": "812d08fda9399e0cf327c8e794f197dac1b7feee18f936fedf3d3a18061e46f2",
+    "semantics": "Exact new memo and controller-context bytes; freeze and input manifest excluded to avoid a circular digest"
+  },
+  "advisory_tasks": [
+    {
+      "id": "uniform-source-terminal-adapter",
+      "consumer": "W16_SCOPE_ASSEMBLY",
+      "ownership": "controller assigned to completed two-prime author"
+    },
+    {
+      "id": "unweighted-primitive-sufficiency",
+      "consumer": "W16_SCOPE_ASSEMBLY",
+      "ownership": "reserve; reconcile with active weighted-residue author before another assignment"
+    },
+    {
+      "id": "full-array-31-endpoint-lifts",
+      "consumer": "W16_INTEGRALITY",
+      "ownership": "two existing c2 authors; existing synthesis owner"
+    }
+  ],
+  "trace_review": {
+    "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-independent-luna/review.md",
+    "present_at_freeze": false,
+    "status": "unpromoted; challenge received from controller; local author result and addendum are contextual only"
+  },
+  "verification": {
+    "kind": "artifact integrity and prose checks only",
+    "input_hashes_rechecked": true,
+    "primary_inputs_equal_base": true,
+    "patch_reconstruction": "All five supplemental worktree inputs and both memo outputs reconstructed byte-for-byte in a temporary directory; all 40 pinned inputs match the base and current source bytes.",
+    "prose_check": "check-headings.py PASS",
+    "mathematical_re_review": false,
+    "authoritative_files_edited": false,
+    "committed_or_pushed": false
+  },
+  "latest_author_packet": {
+    "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md",
+    "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
+    "status": "unreviewed profile-level evidence only"
+  }
+}

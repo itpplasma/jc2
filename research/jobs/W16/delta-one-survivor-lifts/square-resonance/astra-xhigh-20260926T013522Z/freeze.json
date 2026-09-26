@@ -1,0 +1,51 @@
+{
+  "status": "AUTHOR-LEVEL; independent review required",
+  "consumer": "W16_INTEGRALITY",
+  "capsule": "W16/delta-one-survivor-lifts/square-resonance",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "current_head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "scope": "All retained constant ODE profiles: d>=3; h,k>=2 coprime; every resonance constant. Quartic/sextic unresolved.",
+  "coefficient_field": "C; verifier uses exact rational arithmetic in SymPy",
+  "coordinate_transport": "Only v=a*t+b(s), a in C*, and invertible affine transformations on the same polynomial source.",
+  "exceptional_cases": "Constant potential, including zero, handled explicitly; nonunit Wronskian slope excluded from the lemma.",
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/children/constant-profile/result.md": "e3e98a36df911e4b859820768dd8ebded73616f4c3d488643e340112de446d3a",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md": "352799ad3140c3868e95c5698e3579bdd44722070ae95365dfe19cb871eb2f6a",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md": "ff11d498f57a23f8f483c932d43e6a27368a26c5f6a608d8d9d2a444806eb9b0",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-endpoint-chain-20260925/result.md": "3bb4bfcedfd16521252fcf88c2cf0d0a7da0889e76a8c2938ea8b2e0479b6b5b",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-endpoint-chain-20260925/review-independent-luna-low-20260925/review.md": "cebb8566015c59b9f8abbf9a8aa9f145dd59de33acd52185087fce240c4b5b96",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-low-endpoint-jets-20260925/result.md": "ce456d7b13d505ba5a17b525ba86e9490bce2d51f5e6b6d3eebd5d3f4557174e",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-low-endpoint-jets-20260925/review-independent-luna-low-20260925/review.md": "5c3acb9043a5ee617e5ab35208ae4de9cb2c414af6f7b473bd70093056b19923",
+    "research/jobs/W16/strict-delta-one/loss-comparison/result.md": "d9620739953bbc7a74fd9f60ce1defce915c4c7a800e9ce723e6fd585f95472a",
+    "research/jobs/W16/strict-delta-one/loss-comparison/review-independent-luna/review.md": "109b506945e5d49a8fb780f81d1ff332326d0b12dd051dfbb4a8ef021f00efad",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/result.md": "7b5bbff9cf4804d2187ebf53b0682c2ed0df0ff601984f36a1d854ed87594fa4",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/common-root-gap/review-independent-luna-low/review.md": "a8e5b04933a96704c1e4e8d103cd82e945f638753441c780da721160e7fd7007",
+    "research/jobs/W16/strict-delta-one/strict-one-certificate/result.md": "e54d70021b11e748cf8d13aa0a6dc36b7c04b742b19308856a9b975df34be0fd",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-control/audit.md": "0c56d83ead763f6867f120f25c6076f5dc15274f3178667415deeb87c9982cc7"
+  },
+  "scoped_input_worktree_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "candidate_patch_sha256": "900ef6ffb9f17e5cb2484141d53d703e38a51a909f3e573ba814df658dc761af",
+  "results_sha256": {
+    "result.md": "619454e92f1aeeba8f6e44128c7d3f6ab066b32810afe11eae528938b847508f",
+    "verify.py": "e84a0763b44c4ae57d633cd5042fdd0afd143cd16add629bedd7aeeb753f8c82"
+  },
+  "verification": {
+    "command": "timeout 120s python3 verify.py",
+    "exit_code": 0,
+    "runtime_seconds": 0.88,
+    "scope": "Positive Keller control; exact mutation and hostile controls; polynomial eigenfunctions through total degree 8; finite checks do not prove the theorem."
+  },
+  "review_scopes": [
+    "Full power-to-unit-slope Wronskian degree calculation",
+    "Equilibrium similarity without assuming target surjectivity",
+    "Rootwise derivative condition forces an affine potential",
+    "No-equilibrium cases and nonresonant polynomial eigenspaces",
+    "Same-source unit coordinate change; no extension to nonunit slopes"
+  ]
+}

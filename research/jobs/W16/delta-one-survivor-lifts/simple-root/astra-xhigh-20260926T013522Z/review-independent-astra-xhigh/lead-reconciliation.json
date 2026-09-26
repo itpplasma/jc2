@@ -1,0 +1,8 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "reviewed_candidate": "research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/review-independent-astra-xhigh/candidate-reviewed.md",
+  "reviewed_sha256": "37f87684d0fd629396da7876f4379ef0ba160d11947938f2f2317bb2e70e2470",
+  "final_result": "research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md",
+  "final_sha256": "9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977",
+  "relation": "final result retains reviewed theorem/proof verbatim and appends controls/handoff; theorem/proof covered by PASS, appended material outside frozen review"
+}

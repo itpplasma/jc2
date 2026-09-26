@@ -1,0 +1,201 @@
+{
+  "base": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "candidate": "/home/ert/proj/jc2/research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/astra-xhigh-20260926T013522Z/lead-composition-candidate.md",
+  "candidate_sha256": "198de2148bde4e62cbcc4c146b79a7c68531cba6cdbef752f49f751af803bda9",
+  "inputs": {
+    "docs/audits/cubic-ramification-luna-20260923.md": {
+      "sha256": "fab03e23aafc0840d3d5a5d1900107b432b8980cc2264dc28f03751ed4b82818",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "docs/cubic-ramification-and-residue-cover-bound.md": {
+      "sha256": "d7616765a3d04898937e57951cf221e0422f19831f5d84874dc8a4344a7c6eba",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/autonomous-20260922/three-contracted-fibres/max-proof.md": {
+      "sha256": "9f949cfe3428345144fe932e3c027c9767d559f116747542e916c861233da150",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/autonomous-20260922/three-contracted-fibres/review-astra/review.md": {
+      "sha256": "e040498df367404645ba37d1e2c8a2131af830dca290f0a29866534a2d6df440",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/autonomous-20260922/two-polar-source-sections/proof.md": {
+      "sha256": "fe535bb6f1f41070a07826738f65cda8a76a47e4cf0c508297fb73c24a30d837",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/autonomous-20260922/two-polar-source-sections/rational-residue-triad-max.md": {
+      "sha256": "d17f755d65be4d4fa225700989a7aaffc0dcd36b5dc1aeebd1177cb846ce04fc",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/autonomous-20260922/two-polar-source-sections/review-astra/review.md": {
+      "sha256": "01c2c65055768bc8b3a7de6364c6a03c190f0e2e957bcd2e4eedb08315d92350",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/autonomous-20260922/two-polar-source-sections/review-triad-astra/review.md": {
+      "sha256": "aebb6f23a8e150cfbd54a30150d765ef2f1c66c03dc03135dbb365cef0859c07",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/proof.md": {
+      "sha256": "460919031de5eb526dda907eab7ccbe39d45076e4eccb2e5b75db6d94f122a06",
+      "commit": "77291e665180ccd32f81d5e533704990a0483823"
+    },
+    "research/autonomous-20260923/astra-triad-all-noncoordinate/r4-five-horizontal/review-luna/review.md": {
+      "sha256": "ba29e05c10395a95249ae09e266e95e28464bde231c93be8b5cc9d37e0367aa2",
+      "commit": "77291e665180ccd32f81d5e533704990a0483823"
+    },
+    "research/autonomous-20260923/campaign-r4-f2-highr/proof.md": {
+      "sha256": "fc0182c40f934bf03e576ed0b545891a61e7c98616877762b52e2272a1178564",
+      "commit": "77291e665180ccd32f81d5e533704990a0483823"
+    },
+    "research/autonomous-20260923/campaign-r4-f2-highr/review-luna/review.md": {
+      "sha256": "7d4ca13a27137185de627f5411ef10c72e0d8f2f0d41994e0b95f0251bae3c88",
+      "commit": "77291e665180ccd32f81d5e533704990a0483823"
+    },
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md": {
+      "sha256": "3a728e01923758c4388c21cb2f2780fea219f4d05feff0b605f5ac1157173c62",
+      "commit": "a19d156b2ac0f52adc58464000acc5d1de225e81"
+    },
+    "research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md": {
+      "sha256": "682a4c755bc84979519606284b4b710658f530e06bfc1834f8651b4f91ab5fa5",
+      "commit": "a19d156b2ac0f52adc58464000acc5d1de225e81"
+    },
+    "research/connector-20260923/torus-cusp-residue/review-luna/review.md": {
+      "sha256": "a3e0039df6cf3e0a4287ab156226e6207a4a95366e92dba45c8a38144583d662",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/connector-20260923/torus-cusp-residue/source-applications.md": {
+      "sha256": "07fbb8d75eac2816b42af7f009e0863caba98fef6aca5b23020c8a7a24aa4f7a",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-carrier-closure/review-luna-low.md": {
+      "sha256": "cf1a84886486b7535c78f19a60a6ef8c27050c98ecab407b3bd92e261d583972",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-four-double/check-output.json": {
+      "sha256": "61ea350e1f86bf0b36188d078333edc045aaa65906ad3d762ea4fb2165ac69bc",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-four-double/check.py": {
+      "sha256": "1b851051f99950d2d742c30bed6ccd5cad4b9cdeffed364d2196a8de37c988a4",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-four-double/freeze.json": {
+      "sha256": "4c8dd111ba2a125c6c5a8bc4b2e00b8bc3ac27d919f9b24a58c9c70f6ac16b33",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-four-double/proof.md": {
+      "sha256": "f7dfd1d27ad46f647dba1606209863a847383023574e98dc9f5339b264277692",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-four-double/review-luna-low/review.md": {
+      "sha256": "c9f972decab3b76e16f00eb53a86849a47fa8ed72cc05ba0b4db7c8f61ad6c7b",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-four-double/scalar-survivors.json": {
+      "sha256": "a14659fc2445ddea558c1838852bd1073b172e8b2fd9d0907e1e35db77882f1e",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-four-double/validation.log": {
+      "sha256": "6effac3fa2a8968b28a9b011ed1c80e1060d4f52f8c4da9190b0f1b0c1c5f039",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-global-mate/proof.md": {
+      "sha256": "f68d1009cb0776d602f640ce074e450c6be7b530e35409f9e3d78b9a977d5929",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-global-mate/review-luna-low/review.md": {
+      "sha256": "f40a1f233d885f3fc12b3a2c10e70d4114aea1639edc5d5d890e436f80e29580",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-joint-global-mate/proof-v2.md": {
+      "sha256": "2a9cfd1c439b06c67c656b6190f9574baf72ce97c1eff9b3dff04daba9e97b82",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-joint-global-mate/review-v2-luna-low/review.md": {
+      "sha256": "5f00578b39686dd549ce904686831d6aa47214f2f6eea09ff62f0837f99bc191",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-joint-triad-incidence/check.json": {
+      "sha256": "48403e6d0904e6b170d9f8dd7f4e5442ecdc1a7bc6f301ad776fd0af2696f19c",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-joint-triad-incidence/check.py": {
+      "sha256": "762c7969be3cd5735dfca58615f2d24b4ac6f6ed56718437bb6ba51fef5698a4",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-joint-triad-incidence/freeze.json": {
+      "sha256": "dca57a8be1ee2f14136035d2a8f3bc5fc15a33cdc7b45e119ae037226a376d0c",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-joint-triad-incidence/proof.md": {
+      "sha256": "3076c64944dabcbe2c680e8dcf4e8fb4f7a60d0ef57bd5e3c009836cbda6bbf4",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-joint-triad-incidence/review-luna-low/review.md": {
+      "sha256": "ceebda2e31e52867eab27a4abf22f9dfd74e3632dd7755bfc5420a74f28e1ecb",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-last-two-passports/check-output.json": {
+      "sha256": "b74b69f553012d4b095d0561145dfa2015b6523c0d42fd085cdf322e556e892f",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-last-two-passports/check.py": {
+      "sha256": "613f432d39345850ddbe081af605003f3fc97a4c8858ea9b54cb2d8a58a17249",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-last-two-passports/freeze.json": {
+      "sha256": "469fb71130df1ac50f62278cc34f774b9ce169f6664c25804bf0a6b76cc481da",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-last-two-passports/proof.md": {
+      "sha256": "7e2f65811949e1d6671b1aabcf9d414f771d6b6e67be2c225c7f2dac5fdc0e40",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-last-two-passports/review-luna-low.md": {
+      "sha256": "40fa9442ca412d510fc20bd50f5715ce82632047404b47c0e2b4a496bd5b4c3e",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-last-two-passports/validation.log": {
+      "sha256": "0a0dbe83d9d67585dbb27b15cd1c118e4f62fdbfc8a9d5dc641223d29f5dafcd",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-node-only-mate/freeze.json": {
+      "sha256": "692b4ecdd3356263bea07b6f266a49d64b46968685b6ddecf8c0628cb6e68834",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-node-only-mate/proof.md": {
+      "sha256": "f201afd10efd0281344a04e3530f5f67475d595d827cb6d04c8fc3173325b921",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/coord-20260924/r4-node-only-mate/review-luna-low/review.md": {
+      "sha256": "2bf1039b8538d8f0f3891df1e43b80e76e4874b38cf7d92c7939aa42443d4dee",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/jobs/COVERING_GLOBAL/r4-residue/c3-author-review-20260925/review.md": {
+      "sha256": "5c79a538e9cb31a4e9ef194b6d4091aa9e07645cffa111102418df056bfb3482",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/result.md": {
+      "sha256": "25db3646ca6a3e244c1e90dc0cb4ca5adb6f3534a5aea1f103d019f3edbf207d",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/jobs/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md": {
+      "sha256": "de5c257cc890f40e1225c68e8169eec83db5d1ebd8b13893d384836f700f00cb",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    },
+    "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md": {
+      "sha256": "f4ba20f5f0f68e700287fe03190139662f70f0cb41ed51fdacc702d14478e78f",
+      "commit": "8d79d4c75b1371c08145689836c485408e20c8ab"
+    }
+  },
+  "historical_hash_differences": [
+    {
+      "path": "docs/cubic-ramification-and-residue-cover-bound.md",
+      "current_hash": "d7616765a3d04898937e57951cf221e0422f19831f5d84874dc8a4344a7c6eba",
+      "expected": [
+        "a35f88a044655dc693d8e5127b4dcdc28bef2e54f95b7fc598ac81756fc28a7f"
+      ]
+    }
+  ],
+  "missing": []
+}

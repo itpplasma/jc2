@@ -1,0 +1,5 @@
+triangular Keller control: J=1, norm=P+Q-P^2, E=F=1, m=2; equality PASS
+affine endpoint: d=mu=m=E=F=1; proposed +F bound correctly fails
+square-map mutation: J=4XY, norm=(P-Q)^2, mu=4, E=F=2, m=1; Keller step fails
+reviewed rank-six ledger: infinity order +7; cannot be the enlarged generic frame
+All exact controls passed; no finite computation is asserted to prove the theorem.

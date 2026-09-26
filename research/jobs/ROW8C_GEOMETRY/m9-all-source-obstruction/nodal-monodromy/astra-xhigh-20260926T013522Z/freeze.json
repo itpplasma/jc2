@@ -1,0 +1,43 @@
+{
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review required before promotion",
+  "assignment_base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "scope": "Same-source generic-pencil transitivity and retained-divisor filling; exact rejection of specified target actions only",
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md": "4254e1c395fb90ef678beaff8e9b2e9e6e4bd1a0169b0b3b6fbef72255aca327",
+    "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/review-independent-luna/review.md": "c628933a4ad8895fd2a42184551288a03f5b8ff90baca9a2ac159c2bc6d97917",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/result.md": "82219811e372ed3aa1ec27d3869f52f02fa24ff63f8f7e95c3a70196bc66fab2",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/result.md": "cad81a9bcaf37763576e807245740cde7e53b3b7395dc1918a76a76a01200ffe",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/review-independent-luna-low/review.md": "ef789e7406c9dc60cf28292b2ea151f47f7f303c40f3e34a2470d0cca271face",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925/verify_action.py": "29a716bac7344c332a835e06aafd898b64c821bea686c117107eb6619837e15e",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/continuation-20260925-source-factorization/result.md": "2c5d734bcf6f83a50f31a5e591c0e8f07b6049131d3b1dadbffa6820614c42e8",
+    "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66",
+    "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8"
+  },
+  "artifacts": {
+    "result.md": "20d08fdba2420be145b4becbfb3955bf05192f914ed034f39965fedcfd384d86",
+    "verify_fibre_orbits.py": "761c8bce5f9d939b9127bf88f3c101149a83c3daf997ddb15884ca5848e46cde",
+    "candidate.patch": "44e808491949f886fefd12689e646395d5ff86b0a18c24e52891e166e4a6f915"
+  },
+  "patch_scope": "Add-only result and certificate in exclusive worker output directory; all input files frozen by byte hash",
+  "external_premise": {
+    "url": "https://stacks.math.columbia.edu/tag/03H0",
+    "theorem": "37.53.4",
+    "read_on": "2026-09-26",
+    "read_depth": "Statement and proof; source adapter in result.md"
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nodal-monodromy/astra-xhigh-20260926T013522Z/verify_fibre_orbits.py",
+    "result": "PASS: exact 216,36,27 actions, root cycles including infinity; integral character survives all 108 relators and 18 fills, has period 1; mutation rejected",
+    "scratch_output_sha256": "eb56b03a3fd9078dff0955cbace952d1da1ba54197de221d3b0a1d54cd75c9cf"
+  },
+  "nonclaims": [
+    "No source factorization or nonfactorization proved without a specified candidate action",
+    "No actual prime grouping, m=9 exclusion, m=7 exclusion, or JC2 conclusion",
+    "No independent review or graph promotion performed"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "AUTHOR RESULT / scoped compatible one-fibre datum; independent review pending",
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "patch_sha256": "3b7ab847255fe3cabe26ff82a2ea50ab1aaf938dec8200eb54a5f9383766f503",
+  "patch_format": "Concatenated git diff --no-index /dev/null FILE in the listed order; excludes this freeze file.",
+  "files": {
+    "research/coord-20260924/strategy-execution/G12-elliptic-source-lift/result.md": "7f07fe0dd201adb1238d36a5fa93246e98a1a466c1cbb5588085067ba993f415",
+    "research/coord-20260924/strategy-execution/G12-elliptic-source-lift/check.py": "428d59bddba12c85182c2f918eb5c31833e40b3368c5fded3332d6076728b896",
+    "research/coord-20260924/strategy-execution/G12-elliptic-source-lift/check-output.txt": "03f1b8cacad5979d9e4d20f1a9a8ac60fb78ed188ca95babdb7109c37c0936a6"
+  },
+  "scope": "Exact one-fibre matching of the T02 elliptic rational-tail pattern with both complete S12 residue maps; no family, original-plane source, or JC2 claim."
+}

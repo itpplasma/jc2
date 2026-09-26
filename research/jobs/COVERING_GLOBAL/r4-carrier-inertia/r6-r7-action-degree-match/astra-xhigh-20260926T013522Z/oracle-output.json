@@ -1,0 +1,28 @@
+{
+  "status": "PASS finite controls; universal proof is in result.md",
+  "enumerated_permutations": {
+    "2": 35696,
+    "3": 142011
+  },
+  "centralizer_sizes_by_prime_cycle_count": {
+    "2": [
+      725760,
+      40320,
+      5760,
+      2304,
+      3840
+    ],
+    "3": [
+      120960,
+      2160,
+      324
+    ]
+  },
+  "controls": [
+    "natural 11",
+    "sign 2",
+    "nonfactoring 9",
+    "padding rejected",
+    "inertia mutation rejected"
+  ]
+}

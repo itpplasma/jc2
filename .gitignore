@@ -1,3 +1,6 @@
+## Local tool runtime state (not repo content):
+.pi-glla/
+
 ## Core latex/pdflatex auxiliary files:
 *.aux
 *.lof

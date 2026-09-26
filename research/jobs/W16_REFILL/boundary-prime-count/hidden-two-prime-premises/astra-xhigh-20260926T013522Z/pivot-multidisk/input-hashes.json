@@ -1,0 +1,22 @@
+{
+  "base": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "verification.json": "fa60fc7fdb58a261716b7e0cd0ef912173b9e77389976079732f2354e7ae5845",
+    "/home/ert/.codex/skills/math-frontier/SKILL.md": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6",
+    "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/review-beta/candidate.md": "fccea71a7898064cd9dd37d90b4e857296a8d47e6783653b6082abe60d27f584",
+    "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/branch-logic.md": "a3e8042c8afbd7acf483cee134fec24e9dc56257a69d108ddfe321db51d8fe11",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/chart-coverage/actual-overlap/result.md": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6",
+    "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/verify_control.py": "b2d81dcaa7cf5723de1f2bb00f05fdeeeb524d9c727251ab9a4c3f1bf283d789",
+    "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/pivot-multidisk/job-input.yaml": "41e4f81896cbcbc8c9c77a8cf9252d137879412af6af5fb43bdddbeb2b98b68d",
+    "research/jobs/W16_REFILL/boundary-prime-count/hidden-two-prime-premises/astra-xhigh-20260926T013522Z/pivot-multidisk/status-input.yaml": "8c59f22b110b28a9b5a1e029cecb4431508e7310184f7e5d3cc40a7d5d3d249e",
+    "scripts/proof_context.py": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b"
+  },
+  "status": "AUTHOR-LEVEL; fresh independent review required before promotion",
+  "scope": "Only pivot-multidisk artifacts; no source realization or universal prime-count inference"
+}

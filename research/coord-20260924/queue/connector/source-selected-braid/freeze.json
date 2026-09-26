@@ -1,0 +1,92 @@
+{
+  "package": "ROW8C_CONNECTOR source-selected tube and marked braid checkpoint",
+  "base_commit": "608cbe36ec7d0fa6b5958ff065f3b2368058a3eb",
+  "status": "AUTHOR-PROOF; scoped interface obstruction",
+  "claim_scope": "The current G18 endpoint and finite-source-lift data do not determine the full-complement relative tube class. The missing source relation is sigma_j=[tau_tube tau_prod^{-1}] in pi_1(U,b); identifying the path requires sigma_j=1. Kernel powers of the selected active meridian retain nonzero component winding while acting trivially on every source sheet. No altered path is asserted to be a geometric tube.",
+  "owned_output": "research/coord-20260924/queue/connector/source-selected-braid/",
+  "outputs": {
+    "result": {
+      "path": "research/coord-20260924/queue/connector/source-selected-braid/result.md",
+      "sha256": "7cb00940cc1e0e5f211503dc10af95ed2b148af6ea775bbd531b747a43aa2599"
+    },
+    "candidate_patch": {
+      "path": "research/coord-20260924/queue/connector/source-selected-braid/candidate.patch",
+      "sha256": "11b521a081fda9c63aedd4ad251c43e4c99b36b3187af0106b48ebe3c8dbdd27",
+      "recipe": "git diff --no-index -- /dev/null research/coord-20260924/queue/connector/source-selected-braid/result.md"
+    }
+  },
+  "input_sha256": [
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/result.md",
+      "sha256": "884c550906c41d8bf4e43714bb81ef985469257588cf395498756dbe548e500f",
+      "role": "Complete based full-complement meridian and vertical-lasso frame; conditional tube comparison."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-fiber-budget-no-go/review-luna/review.md",
+      "sha256": "c075928f68240e2dd0b4f5a2437881b3fcea4f4db48885c0724e3c3075889fca",
+      "role": "Independent scoped review of the G18 full-frame result."
+    },
+    {
+      "path": "research/coord-20260924/queue/connector/source-certified-producer/result.md",
+      "sha256": "860e952d9b868a2ac6fdbcffe6ea1c8ee7d944e1b5ef4092546269219070aa1f",
+      "role": "Endpoint-matched producer path, selected-sheet lift, and complete-source-plane disk factorization."
+    },
+    {
+      "path": "research/coord-20260924/queue/connector/source-certified-producer/review-luna-max/review.md",
+      "sha256": "8c28c36086b81e9e8f7f1d8be09687f78c2b67c4d0e3f67e0a070c10089c07a2",
+      "role": "Independent Luna Max review; producer path is not identified with the separate tube."
+    },
+    {
+      "path": "research/coord-20260924/queue/connector/tube-class/result.md",
+      "sha256": "83ed0cd312053bf7058969eb31b1af69a64496035ddbd2b320fd2a5ad78a2c14",
+      "role": "G18 tube-class interface audit and torsor comparison."
+    },
+    {
+      "path": "research/coord-20260924/queue/connector/tube-class/review-luna-low/review.md",
+      "sha256": "3f4240da010b868b353e4a2da266dbea741f80efdfdd37b5424132c92dbc42a6",
+      "role": "Independent scoped review of the missing tube-class interface."
+    },
+    {
+      "path": "research/coord-20260924/queue/row8c/actual-tube-class-producer/result.md",
+      "sha256": "aecfa45ae1987ff4151ad8b67b19e88a65c1bbf6ce8e317300b370cf6f77112c",
+      "role": "Actual-source-compatible kernel/winding ambiguity for lifts on every sheet."
+    },
+    {
+      "path": "research/coord-20260924/queue/row8c/actual-tube-class-producer/review-luna/review.md",
+      "sha256": "889a537263110e541545b62780d7e6db79edd95bed0041218b66d361c27749be",
+      "role": "Independent scoped review; altered paths are not claimed tube-admissible."
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/full-j-active-word/lead/result.md",
+      "sha256": "9ae9d651f3dc14095f90848ef4592e7574d7cab3720a830b76b69a1edceab9c4",
+      "role": "No-go for an unmarked active connector word or generic module/path-groupoid consumer."
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/full-j-active-word/review-luna-max/review.md",
+      "sha256": "676c2b0f7249c4dcac6f8d981440716d403e3c5f6b29af8edc2827754b23c7e5",
+      "role": "Independent scoped review of the full-J consumer no-go."
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/result.md",
+      "sha256": "8ef64d8bee9b2b9ec186486f3842e65e6c9eaf05d9c3422b9c8b9649e409f23f",
+      "role": "Projection-base-lasso subgroup acts trivially; active fibre words remain open."
+    },
+    {
+      "path": "research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/review-luna-low/review.md",
+      "sha256": "72b36df62dd86493e7a80029b7a2aaf26cd572916c9ded57367a45bd5ec546f0",
+      "role": "Independent scoped review of the projection-lasso result."
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G18-row8c-subset-continuation/braid-audit.md",
+      "sha256": "2e45f7483726d33532dd56c8e1e44a29ab19efed4766bf43ceaf13e4ef6913f5",
+      "role": "Context only: records the missing complete marked P-braid and transported-cluster checks."
+    }
+  ],
+  "nonclaims": [
+    "No actual Keller source or component tube is exhibited.",
+    "No endpoint-relative isotopy or marked braid identity is proved.",
+    "No row-8c exclusion, orbit join, seven-sheet census change, Q54 identification, or JC2 conclusion follows.",
+    "No PLAN or proof-graph edit, commit, push, or promotion was made."
+  ],
+  "review_status": "No new independent review requested or available in this checkpoint; the exact underlying interface and kernel/winding claims reuse the listed scoped reviews."
+}

@@ -1,0 +1,10 @@
+{
+  "base": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "worker": 5,
+  "scope": "Exact textual repair already supplied in independent review; mathematical statements unchanged",
+  "reviewed_result_sha256": "a78c1a2f1e69d3d49131532806496a1872302b890d0462f07d3943edcb047401",
+  "repaired_result_sha256": "20116e60cdffca725f0f78b6ff268b2b61e93d6c0cd23ea9984e6c06c0628b23",
+  "review_sha256": "220122a2031d1799584982bb98db6ab59991d7de85042268ccbbcada96eeb25c",
+  "repair_patch_sha256": "692af456a591418c64468c738d565bb9b76f4d03b503f3f11a7aa6ad01b725f7",
+  "result_path": "/home/ert/proj/jc2/research/jobs/W16_REFILL/delayed-cohomology-return/infinity-forced-principal-part/astra-xhigh-20260926T013522Z/result.md"
+}

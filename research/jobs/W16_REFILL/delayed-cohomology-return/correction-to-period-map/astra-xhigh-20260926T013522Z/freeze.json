@@ -1,0 +1,44 @@
+{
+  "status": "AUTHOR-LEVEL; independent review required",
+  "consumer": "W16_INTEGRALITY",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/w16/strict-residual/result.md": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/review-luna-max/result.md": "bb80ad66cf62d8a486df0c81463d511808dd3257432bfe430a28759d733a9196",
+    "research/jobs/W16/strict-delayed/common-root-network/result.md": "ef71071760133d0ecb0517e8a8a8a91ffd6420959cdf7d718438dae540194a4a",
+    "research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md": "ca0607aaa0424adce8d90959b1fda023c680c681928112454d7c20c4fbb1fdd4",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/result.md": "c95725b85c47b1b4f42b1b0b519159e7a825a0b0189d86341b3e82ea5cf93a4a",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/review-independent-luna-low/review.md": "9316db75d236e674a28967ceacb6c86c90c51f7a15dde8bc3ef5aea454889a67",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md": "afc135d253daa7055f8e25253e005d6ce95e3224b70133537100bd99113a0375",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md": "7f7ba1fa0a334159660acf2f67977dd0ae2387e8221151cfcdd0285dfab3ea07"
+  },
+  "concurrent_author_level_context_sha256": {
+    "research/jobs/W16_REFILL/delayed-cohomology-return/next-class-mod-exacts/astra-xhigh-20260926T013522Z/result.md": "911ef81813b35e81f7d0e71ce618825204f4ebe9152327a209933c51cb9524ff",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/delta-plus-two-exceptional-locus/astra-xhigh-20260926T013522Z/result.md": "a10c11a01ecc4a9431674542d87df135b00680736dd64dbf32c194d0a50d9af5",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/infinity-forced-principal-part/astra-xhigh-20260926T013522Z/result.md": "a78c1a2f1e69d3d49131532806496a1872302b890d0462f07d3943edcb047401",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/two-chart-primitive-compatibility/astra-xhigh-20260926T013522Z/result.md": "5388547668bfe62e87354ed0d537798a1aaa09a4e5876a15b74cceaeea9327d7"
+  },
+  "capsule": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-4/worker-7-scratch/capsule.yaml",
+    "sha256": "db945542e15692ffcb568e2a9ca132e7c2de54bc6f0053db9ac1924406d31562"
+  },
+  "outputs_sha256": {
+    "result.md": "aab948249c49b2a56899acc05cb5f447c86fdd366fd14363bc6a4ed131d1461b",
+    "verify.py": "0198d3ed4710389d6c165b24a6196bf5f122f02744f126870c4cf47224a6ba5b"
+  },
+  "payload_patch_sha256": "eae0ef2d3883cac32639548e4f0196d08019de062531c51ff5c9bc9dfaac1812",
+  "payload_patch_recipe": "Concatenate git diff --no-index -- /dev/null PATH for repository-relative result.md then verify.py, in this output directory. No trailing bytes added. freeze.json excluded to avoid self-reference.",
+  "verification": {
+    "command": "timeout 120s python3 research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/astra-xhigh-20260926T013522Z/verify.py",
+    "exit_code": 0,
+    "observed_duration_seconds": 0.6327,
+    "scope": "Exact sampled oracles; universal statements depend on the written proof. No full-source compatibility verdict."
+  },
+  "first_gap": "Image of the actual simultaneous finite power/nonzero-J compatibility restrictions inside the computed correction quotient."
+}

@@ -1,0 +1,53 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/G15-multiactive-defect/result.md",
+  "candidate_sha256": "8c925dd5a42d85963c1da0c7d8fc1fb98a01330edd92e0e769a448fa680bfca1",
+  "mode": "ADMISSION AUDIT / CONDITIONAL IDENTITY",
+  "inputs": [
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/proof.md",
+      "sha256": "b73bff236fad6c62a93b28368d78ee54ba7eb2a7c21c1582d0e7aed609e7a87e"
+    },
+    {
+      "path": "research/coord-20260924/row8c-actual-adapter/review-luna-low/review.md",
+      "sha256": "0fc210037311da43f2505cc3accc870965087ab8567ccb7cb41fc56d0be538aa"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/proof.md",
+      "sha256": "a69d636543c0633466ed9b95d8bd51c69d27df39edcfd27027b5bdd24766f313"
+    },
+    {
+      "path": "research/connector-20260923/multi-active-saturation/review-luna/review.md",
+      "sha256": "164bac83509d7e11aefca123b0bb129ab2603732942ae4e69e8e794132cebe49"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-correction-word/result.md",
+      "sha256": "3ed472f8689f9fa7626e36aee95dd7c432c9044d87e56772d5ffc8e62ba22f78"
+    },
+    {
+      "path": "research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md",
+      "sha256": "ea520f698e33ed9518f2a666857f5aca2613ba851fba207ba679f9c681b906cd"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G03-source-qualified-ff/result.md",
+      "sha256": "e76f441f01dd94c9eef254dee55cdd6954fb117aa9c5283d2d7f069e583250b3"
+    },
+    {
+      "path": "research/coord-20260924/strategy-execution/G03-source-qualified-ff/review-luna-low/review.md",
+      "sha256": "ab3cdb08242aee2bd5b2bbd4149fb4a3edb66d715b83fab308fe64031047f71e"
+    }
+  ],
+  "replays": [
+    "hc-cycle-joint independent_oracle.py, using frozen receipt.json",
+    "hc-cycle-joint check_controls.py",
+    "hc-carrier independent_oracle.py",
+    "hc-coupled-word independent_oracle.py",
+    "independent six-sheet correction-word permutation replay"
+  ],
+  "nonclaims": [
+    "No new multi-active defect inequality",
+    "No row-8c or JC2 exclusion",
+    "No source-compatible counteraction",
+    "No actual Keller source construction"
+  ]
+}

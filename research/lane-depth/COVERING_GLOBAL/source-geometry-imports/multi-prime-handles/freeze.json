@@ -1,0 +1,17 @@
+{
+  "base_commit": "89c38626386f21f571971dd9279c9006487d414e",
+  "result": "result.md",
+  "result_sha256": "309677a67e0ab5b62e7ce3cb5d58584235476dbc4bff107f1295144d8d3fa34d",
+  "conditional_evidence": {
+    "path": "research/coord-20260922/bp1-r6-multi-prime-cap/proof.md",
+    "sha256": "5833c6bd37e0da6fb83d1d2135f0fabdffeb4af4e92470ac4e48d28884883622",
+    "in_base": false
+  },
+  "independent_review": {
+    "path": "research/coord-20260922/bp1-r6-multi-prime-cap/review-luna-low/review.md",
+    "sha256": "2a2de2db2673739813f4b8f2ee0c055be465a3a9d64371b9e17b2514213f1c90",
+    "in_base": false,
+    "verdict": "PASS under full simultaneous contract"
+  },
+  "scope": "Conditional same-source two-prime peripheral/edge calculation; no actual-source admission or Stein relative handlebody/inequality established."
+}

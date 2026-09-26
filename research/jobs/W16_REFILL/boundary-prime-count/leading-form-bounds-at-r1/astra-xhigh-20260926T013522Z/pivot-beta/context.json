@@ -1,0 +1,100 @@
+{
+  "job": {
+    "task": "Rederive the common-leading-form top-row and beta-residue bounds on rho with one prime and name the bound that needs the second prime.",
+    "state": "open",
+    "falsifier": "a bound proved without the second prime that the two-prime packet marks as two-prime.",
+    "id": "W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1",
+    "lane": "W16_REFILL",
+    "package": "boundary-prime-count",
+    "output": "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1"
+  },
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "lane_scope": "Continuation work namespace for the existing W16 consumers; not a new proof route or a per-lane quota. Conditional chart conclusions remain separate from universal source coverage.",
+  "package": {
+    "id": "boundary-prime-count",
+    "target": "Decide what the reviewed source theorems give when a hypothetical source has exactly one actual missing prime, and prove or refute that a W16 source must have at least two.",
+    "consumer": "W16_SCOPE_ASSEMBLY",
+    "inputs": [
+      "W16_SOURCE_CHART_COVERAGE_PARTITION",
+      "W16_ALL_CHARTS_NORMALIZATION_IDENTITY",
+      "W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION",
+      "W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP",
+      "W16_MULTIPRIME_COMMON_LEADING_FORM_BOUNDS",
+      "W16_SOURCE_OPEN_IDEAL_COMMON_DENOMINATOR",
+      "W16_COORDINATE_NORM_DISCRIMINANT_LEDGER"
+    ],
+    "files": [
+      "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md",
+      "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md"
+    ],
+    "ownership": "the count r of actual missing height-one primes and the r=1 case; the two-prime stack stays with two-prime-coefficient-coupling and refill.",
+    "falsifier": "r>=2 is assumed from chart parameters or a permutation action, or an r=1 conclusion is transferred to r>=2 sources."
+  },
+  "readiness": {
+    "id": "W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1",
+    "lane": "W16_REFILL",
+    "package": "boundary-prime-count",
+    "consumer": "W16_SCOPE_ASSEMBLY",
+    "runnable": true,
+    "blocked_by": [],
+    "state": "open",
+    "output": "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1"
+  },
+  "current_graph_context": [
+    {
+      "id": "W16_SCOPE_ASSEMBLY",
+      "status": "OPEN",
+      "statement": "Reconstruct universal source coverage and the retained-reciprocal/inverse composition at precisely the proposed W16 theorem scope.",
+      "boundary": "The reviewed coverage partition supplies a separate admitted chart for each actual missing prime across smooth and singular partial normalizers, with arbitrary q,e,beta. It already gives a uniform conditional consumer: if u is integral over the literal C[A,B] in K_cover, then u^q=1/x is integral over the normal source ring, a contradiction. BGV Corollary 11.4 identifies the common open of distinct actual per-prime opens as exactly X, with source local rings. A fresh reviewed theorem now chooses one linear source frame for all actual primes and realizes the charts, including q>1 and quotient-point maps, in one normalization of the common Kummer field. This is a new source re-expression, not an automorphism preserving literal R; arbitrary preselected frame coefficients and the target stabilizer remain open. The reviewed all-chart gluing identity gives exactly the integral closure A of literal R in K_source, not S; membership of P,Q is automatic, while x fails chart membership because x=t_i^(-L) has a pole at each missing boundary t_i=0. Separately, 1/x has a pole along the retained divisor x=0, so its nonintegrality over the normal source ring is a distinct reviewed consumer. The literal reciprocal-integrality conclusion remains a contradiction consumer, not a consequence of chart regularity alone. A reviewed exact-J primitive gives one polynomial H and zero normal residues on the complete resolved boundary; each admitted chart forces b_e=0, and q=1,e=2 normalizes to beta=w conditional on those q,e values. Reviewed Fitting and norm/divisor ledgers add compatible boundary-class data but no numerical relation among all source profiles. A reviewed source-degree adapter now applies to any nonempty set of actual admitted charts, including a singleton q_i>1 chart: lawful target shears reach h,k>=2 and the source-only Moskowicz invariant G>=3. It does not transfer q=1 lower-row consumers to q>1. The q>1 beta profile now also excludes its interior index e and imposes gcd/stabilizer restrictions, but these are necessary chart profiles, not actual Keller realizations. Weighted exact-J primitives add no rows beyond the full source Jacobian and polynomial exactness; the repaired trace-dual calculation adds no cross-prime restriction beyond the ordinary different ledger. A separate reviewed principal-part criterion shows that on a complete SNC resolution with rational quotient singularities, regular dx wedge dy and vanishing normal residues imply a global polynomial primitive for x dy. For an actual Keller pair this adds no consequence: the known P dQ-kappa*x dy identity already supplies that primitive.",
+      "next_test": "For an actual q_i>1 chart, combine the terminal source profile G>=3 with every exact membership row and the source Jacobian to prove incompatibility or produce a full compatible array. For q=1, eliminate the remaining nonzero-J R/J/H systems. Conditional multi-prime coefficient exclusion may assume r>=2 and use the reviewed same-source adapter; it needs no universal prime-count theorem, while singleton assembly remains open. Independently, seek a source-side all-order producer of literal reciprocal integrality or an impossible condition on the complete boundary data. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.",
+      "evidence_refs": [
+        "W16_SOURCE_CHART_COVERAGE_PARTITION",
+        "W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS",
+        "W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP",
+        "W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION",
+        "W16_TWO_FRAME_KUMMER_FIBER_PRODUCT",
+        "W16_PAIR_STABILIZER_FAITHFUL_DESCENT",
+        "W16_RETAINED_POLE_DERIVATION_MODULE_NOGO",
+        "W16_MARKED_BETA_ORBIT",
+        "W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION",
+        "W16_GENERAL_N_EXACT_J_REDUCTION",
+        "W16_MOSKOWICZ_SOURCE_DEGREE_FILTER",
+        "W16_Q1_SELECTED_CHART_ADMISSION_SCOPE",
+        "W16_Q_GREATER_ONE_INTERSECTION",
+        "W16_CHART_OVERLAP_Q1_SOURCE_OPEN",
+        "W16_ALL_CHARTS_NORMALIZATION_IDENTITY",
+        "W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS",
+        "W16_EXACT_J_BETA_RESIDUE_RESTRICTION",
+        "W16_RAMIFICATION_FITTING_BOUNDARY_CLASS",
+        "W16_COORDINATE_NORM_DISCRIMINANT_LEDGER",
+        "W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER",
+        "W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION",
+        "W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO",
+        "W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION",
+        "W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY"
+      ],
+      "source_ref": "working-tree"
+    },
+    {
+      "id": "W16_SOURCE_CHART_COVERAGE_PARTITION",
+      "status": "INDEPENDENT-PASS-WITH-SCOPE",
+      "statement": "Partition the reviewed source-to-chart witnesses for every actual missing prime, including smooth and singular partial normalizers and q>1 field extensions.",
+      "result": "Each actual missing prime receives a separate admitted chart with q>=1, e>=1, n=q+e and arbitrary beta subject to an interior coefficient. The singular adapter permits quotient stabilizer g>=2; g is distinct from residue degree f. For q>1 only u^q=1/x is in the source field, so the q=1 intersection consumer does not transfer. No theorem selects an actual prime and legal frame with q=1,e=2,beta=w.",
+      "boundary": "A reviewed per-prime coverage partition only. It proves neither a universal selected-cell selector nor a consumer uniform in q,e,beta, and the selected terminal key form itself remains open. It constructs no counterexample and gives no W16 or JC2 exclusion.",
+      "next_test": "Prove the selected-cell selector for an arbitrary hypothetical source, or supply a reviewed consumer uniform over all admitted q,e,beta while preserving every prime and K_source versus K_cover.",
+      "evidence_refs": [
+        "A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE",
+        "W16_Q1_TWO_CHART_INTERSECTION",
+        "W16_Q_GREATER_ONE_INTERSECTION",
+        "W16_EXACT_J_KEYFORM_REDUCTION"
+      ],
+      "review": "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md",
+      "files": [
+        "research/jobs/W16/chart-coverage/coverage-alternatives/result.md",
+        "research/jobs/W16/chart-coverage/coverage-alternatives/freeze.json",
+        "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md"
+      ],
+      "source_ref": "working-tree"
+    }
+  ]
+}

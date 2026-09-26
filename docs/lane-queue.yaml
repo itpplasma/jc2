@@ -4,8 +4,9 @@ output_prefix: research/jobs
 # Only manual scheduling input. Reassess at strategy review / replenishment.
 # 0 = park unless capacity would otherwise go unused; 5 = highest current JC2 leverage.
 # Reassessed 2026-09-25 (replenishment after the 25 September batches; see proof-graph metadata.last_replenishment):
-#   W16_SCOPE_ASSEMBLY 5->4: only compatibility ledgers and scoped no-gos arrived, no producer; next inputs
-#     depend on the unproved missing-prime count premise now owned by W16_REFILL/boundary-prime-count.
+#   W16_SCOPE_ASSEMBLY 5->4: only compatibility ledgers and scoped no-gos arrived, no producer.
+#     Correction 2026-09-26: conditional multi-prime exclusion needs no universal r>=2 theorem;
+#     the singleton branch remains open under W16_REFILL/boundary-prime-count. Prior unchanged.
 #   UFC_CONSUMPTION 2->1: all six consumer jobs are done at scope and reduce to one missing theorem
 #     (divisorwise sign implies mu=1); the new sign-to-mu-one package is conditional on a sign theorem.
 #   COVERING_SOURCE_COVERAGE 3->2: the exhaustive-cover audits are done at scope; the residual work is one

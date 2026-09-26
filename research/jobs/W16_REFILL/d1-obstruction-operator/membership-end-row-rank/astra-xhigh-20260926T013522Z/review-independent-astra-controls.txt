@@ -1,0 +1,28 @@
+Observed output: independent audit controls
+Command: timeout 120s python3 research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra-controls.py
+Exit code: 0. Tool wall time: 0.932957246 seconds.
+
+literal membership N=0: kernel and basis dimension 1
+literal membership N=1: kernel and basis dimension 5
+literal membership N=2: kernel and basis dimension 12
+literal membership N=3: kernel and basis dimension 22
+literal membership N=4: kernel and basis dimension 35
+swapped h/k with alpha=2,beta=3: rank 22/24; tau=-36,kappa=0; mutation rejected
+p=3 proper powers: pivots [0, 2, 4, 6, 7, 11, 15] / [1, 2, 4, 6, 7, 11, 15], determinants -486 / -486*a
+shifted/repeated leading roots retain rank; p=2 constant direction lies in kernel
+endpoint t-row and nonconstant leading-ratio mutations detected
+PASS: exact bounded controls only; universal conclusions use the written proof
+
+Observed output: frozen candidate verifier
+Command: timeout 120s python3 research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/verify.py
+Exit code: 0. Tool wall time: 0.883164136 seconds.
+
+theta=0: all power/membership identities; rank 51; kappa=0
+theta=1: all power/membership identities; rank 51; kappa=0
+theta=2: all power/membership identities; rank 51; kappa=0
+All 70 basis elements independently pass literal chart membership
+Mutation Q+1: membership/J unchanged; full power-support test rejects
+Endpoint oracle outside I: exact power support but nonzero t-J row detected
+Nonconstant leading-ratio mutation: U alone is insufficient; hypothesis retained
+p=2 exception retained: constant variation has no high Wronskian coefficient
+PASS exact finite oracles; no universal exclusion or nonzero-J carrier claimed

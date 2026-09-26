@@ -1,0 +1,142 @@
+{
+  "status": "AUTHOR-LEVEL; independent review pending",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "consumer": "COVERING_R4_RESIDUAL",
+  "capsule": "COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match",
+  "capsule_extraction": {
+    "command": "python3 scripts/proof_context.py job COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match",
+    "sha256": "1eaa811d7b205d20d65de2b5459ffd5f7a86b938e356cc6d19425c4a1e61aefd",
+    "role": "dispatch provenance; mathematical inputs are individually pinned below"
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/result.md",
+      "sha256": "25db3646ca6a3e244c1e90dc0cb4ca5adb6f3534a5aea1f103d019f3edbf207d",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/continuation-20260925/review-independent-luna-low/review.md",
+      "sha256": "3b73449bbc185d095d351981e8463fdc4fb9ea9bcd41c9ae2e5bc54e65fd0790",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md",
+      "sha256": "de5c257cc890f40e1225c68e8169eec83db5d1ebd8b13893d384836f700f00cb",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna-direct/review.md",
+      "sha256": "f4ba20f5f0f68e700287fe03190139662f70f0cb41ed51fdacc702d14478e78f",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/r4-r6-adapter/result.md",
+      "sha256": "622696cb58dec830644e947579dc1e7e22c976c9f1f9f40e7a6e1c3d936d7a64",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/r4-r7-adapter/result.md",
+      "sha256": "3bcbbc7a8865649b8a7114a36ee56f4026fcfe395f25a92c1933bfd5399a440b",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r4-residue/review-independent-luna-max/review.md",
+      "sha256": "4120f65adb535d60b19f85f4c1fee766cdaa880154b1a0eda7a92f89552da9a5",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/result.md",
+      "sha256": "3936c9b09e027e4f87798e8c421236aa321f070bd5714e6d17a124e7f798a584",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/r7-support/sole-active-marks/review-independent-luna-low/review.md",
+      "sha256": "1175eebc0ba6ff4f571e469cfb6123ac6561772b054ddb03fef660812e8ac0ff",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/result.md",
+      "sha256": "8f2f4a2fdf91d8bd81648942d86ee87d45e369ae2982941231dcf1844e7bcba4",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/multi-prime-handles/review-independent-luna-low/review.md",
+      "sha256": "eb342229cef0a00c6d5c3faa29ab3a0b4e6015cb650efdec8d8089a811f5a3e4",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/coord-20260922/bp1-r6-multi-prime-cap/proof.md",
+      "sha256": "5833c6bd37e0da6fb83d1d2135f0fabdffeb4af4e92470ac4e48d28884883622",
+      "matches_base_bytes": false
+    },
+    {
+      "path": "research/coord-20260922/bp1-r6-multi-prime-cap/review-luna-low/review.md",
+      "sha256": "2a2de2db2673739813f4b8f2ee0c055be465a3a9d64371b9e17b2514213f1c90",
+      "matches_base_bytes": false
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/normalizer-fibration/result.md",
+      "sha256": "a2bb747b940943b69e415d44ebdc54192c98c5201fdcd6eecb618c34fdf24f37",
+      "matches_base_bytes": true
+    },
+    {
+      "path": "research/jobs/COVERING_GLOBAL/source-geometry-imports/source-euler-plus/result.md",
+      "sha256": "42e21c131fd17cf72c8e32463ffc892ba2788f9bdb1ecc7ec3889d6a9bb67afd",
+      "matches_base_bytes": true
+    }
+  ],
+  "outputs": {
+    "result.md": "a200a1774d4805056fb9c071b7790f2c6cea2a019736580c7abc6b33c9a37704",
+    "oracle.py": "ffb1204ff2f767dc44eb31bba3438607247c013c97390fc5020717b6489a745a",
+    "oracle-output.json": "af76bd6820a8542406848b46e0b71b0700fdf05f8b8c243244f8776c2327f479"
+  },
+  "scoped_worktree_patch": {
+    "file": "candidate.patch",
+    "sha256": "8e76314a9592ba03561e2f146dca9c3748a8b57defc5a8d7c1e589eb9e46056b",
+    "recipe": "Concatenate stdout of git -c core.quotePath=false diff --no-index --binary -- /dev/null PATH, from repository root, for each output in listed insertion order. Exit 1 is expected.",
+    "paths": [
+      "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/astra-xhigh-20260926T013522Z/result.md",
+      "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/astra-xhigh-20260926T013522Z/oracle.py",
+      "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/astra-xhigh-20260926T013522Z/oracle-output.json"
+    ],
+    "excludes": "freeze.json and all unrelated shared-worktree changes"
+  },
+  "oracle": {
+    "command": "timeout 120s python3 research/jobs/COVERING_GLOBAL/r4-carrier-inertia/r6-r7-action-degree-match/astra-xhigh-20260926T013522Z/oracle.py",
+    "exit_code": 0,
+    "coefficient_domain": "exact integer permutations on finite sets",
+    "finite_scope": "35,696 order-dividing-2 permutations and 142,011 order-dividing-3 permutations in S11; explicitly listed controls",
+    "non_claim": "Enumeration does not establish the universal theorem; result.md supplies its proof."
+  },
+  "uncommitted_input_patch": {
+    "file": "input.patch",
+    "sha256": "4a8a31880e705f3bc772358e72e6da87f123d31b6517048c78d6e38b258ad90b",
+    "paths": [
+      "research/coord-20260922/bp1-r6-multi-prime-cap/proof.md",
+      "research/coord-20260922/bp1-r6-multi-prime-cap/review-luna-low/review.md"
+    ],
+    "recipe": "Concatenate git -c core.quotePath=false diff --no-index --binary -- /dev/null PATH stdout in the listed order; these two inputs are absent from the base commit.",
+    "role": "Exact supplementary Q4 proof/review input bytes; no edits to the originals."
+  }
+}

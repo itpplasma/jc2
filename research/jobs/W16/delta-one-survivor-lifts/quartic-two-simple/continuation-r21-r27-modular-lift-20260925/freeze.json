@@ -1,0 +1,74 @@
+{
+  "base_commit": "076d0bf1797653416cadda9ff5985bb9656c5cfa",
+  "scope": "W16_INTEGRALITY; normalized quartic d=4,h=2,k=5, lambda=1, kappa=-2; x=s-a=2, separately a=0 and a=2",
+  "claim_under_test": "Whether the variable second-layer fiber system R21-R27 has a solution after allowing f2,...,f8, setting g2 by R2 and recursively setting g3,...,g20 by R3-R20; theta first enters R28 and is excluded.",
+  "frozen_inputs": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/result.md",
+      "sha256": "c62579155e0f249ce7cab1498f00120d06b069f640bb26766c81b48dd252f0e7"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/review-independent-luna-20260925/review.md",
+      "sha256": "34418c8bd4eaf89385b6f77833a9b8d6e6bca2f60b04aaf60b401228a3ec1c5e"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/verify_adjustable_family.py",
+      "sha256": "9c1ca3573a652f94cb48415667218f9e451be154b797352ae2857832ed39a3e1"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-adjustable-family-20260925/freeze.json",
+      "sha256": "29788dcd7d1dd02846c091e78012767c980e0a525cd9808e9a0ae81cb048f510"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/verify_r28_fiber.py",
+      "sha256": "3fc98930e7ae81c38430465d5c0d4e99796527015630cd204aaadc76b42576aa"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r28-fiber-obstruction-20260925/result.md",
+      "sha256": "78eb5077b12c5e0a27bd38cc8c11a68d2a70d218cb1c5b6004fe0e2e511f878d"
+    }
+  ],
+  "planned_method": "Modular Groebner/ideal computation for discovery; modular unit output alone is not a characteristic-zero exclusion. Any exclusion requires a rational certificate verified exactly against the Q-polynomials.",
+  "limits": [
+    "Only the normalized fiber x=2, equivalent at the two marked positions a=0 and a=2.",
+    "R21-R27 only; no full array, source admission, W16 or JC2 conclusion.",
+    "No modular Groebner basis was returned and no characteristic-zero certificate was found.",
+    "Timeouts and any future modular unit output alone are not mathematical verdicts."
+  ],
+  "artifacts": [
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r21-r27-modular-lift-20260925/result.md",
+      "sha256": "d50302499ed8f6dd7e6caa2d52f7803cae0ec0b0df178f063da5c330abdbbc49"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r21-r27-modular-lift-20260925/modular_probe.py",
+      "sha256": "a0e6893be7b3d3bca28acdbcad68e855e410f1a06ba1a6ede3fe3936c31d58f5"
+    }
+  ],
+  "worktree_patch_sha256": "eaca8d4cbfc8a32aa9e86772e39e071e143f50d7d30a6c23ba0ce518e8499f2b",
+  "patch_bytes": 9170,
+  "patch_contents": "Sorted new-file diffs for modular_probe.py and result.md only; freeze.json is metadata and excluded.",
+  "computation": [
+    {
+      "prime": 101,
+      "routine": "slimgb",
+      "timeout_seconds": 80,
+      "outcome": "timeout; no basis returned"
+    },
+    {
+      "prime": 103,
+      "routine": "std",
+      "timeout_seconds": 80,
+      "outcome": "timeout; no basis returned"
+    },
+    {
+      "prime": 7,
+      "routine": "slimgb",
+      "timeout_seconds": 60,
+      "outcome": "timeout; no basis returned"
+    }
+  ],
+  "verification": "python3 modular_probe.py 101 --check-only; exact specialization f2=7/4 matches the reviewed fixed-prefix R21-R27 equations.",
+  "review_status": "No theorem or certificate claim; no independent proof review requested.",
+  "first_gap": "Find an exact rational characteristic-zero unit-ideal certificate, or determine the ideal is proper; current bounded modular runs all timed out."
+}

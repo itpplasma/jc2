@@ -1,0 +1,17 @@
+{
+  "base_commit": "1bf19dc05989d338dc28c557f72a7259b8966e86",
+  "result_sha256": "499edafb07bb2549326915302b351817c4583ad15956aa743b8ed1a12a90c114",
+  "worktree_patch": "research/coord-20260924/row8c-connector-frame/full-j-active-word/luna-module/candidate.patch",
+  "worktree_patch_sha256": "fb9a928440677736c235e42e5208353f4edb56ca1d114287dd91b68a0d8887f2",
+  "inputs": {
+    "research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/result.md": "8ef64d8bee9b2b9ec186486f3842e65e6c9eaf05d9c3422b9c8b9649e409f23f",
+    "research/coord-20260924/row8c-connector-frame/projection-lasso-no-go/review-luna-low/review.md": "72b36df62dd86493e7a80029b7a2aaf26cd572916c9ded57367a45bd5ec546f0",
+    "research/coord-20260924/row8c-connector-frame/result.md": "f976de35b473b77d77813db63590fecd8747df9ac8a6006ab4bea9adc6d63a6a",
+    "research/coord-20260924/row8c-connector-frame/review-luna/review.md": "55fe09faac827f03055f76e3d0f059d1ac21a4e715a9617dc2216f720bc36520",
+    "research/connector-20260923/multi-active-fixed-core/proof.md": "8ba3f7a3886b516b8e0c0d2cccd83a49e3a56f2a301ce30fc42fb086dc9c8e43",
+    "research/connector-20260923/multi-active-fixed-core/review-luna/review.md": "67a852638944fcf45a865466c1aaff0e5134d67de3fc864288aeabbbbfd0dfb8",
+    "research/coord-20260922/bp1-row8c-correction-word/result.md": "3ed472f8689f9fa7626e36aee95dd7c432c9044d87e56772d5ffc8e62ba22f78",
+    "research/coord-20260922/bp1-row8c-correction-word/review-luna-low/review.md": "ea520f698e33ed9518f2a666857f5aca2613ba851fba207ba679f9c681b906cd"
+  },
+  "scope": "ROW8C_CONNECTOR relative-module / transported-set / connector-cost consumer only"
+}

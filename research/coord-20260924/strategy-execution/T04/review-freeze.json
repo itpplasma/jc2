@@ -1,0 +1,25 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/T04/result.md",
+  "files": {
+    "research/coord-20260924/strategy-execution/T04/braid.log": "7f2783b16e46de0432733a86b757975c93b68d03df4b927aaf81d3a8bc9cf170",
+    "research/coord-20260924/strategy-execution/T04/braid_pair.sage": "69c9b9c63db8f841122620aab2be3da840d28ee6703a6a4592e38da6100de2d6",
+    "research/coord-20260924/strategy-execution/T04/braids.sobj": "b010ff619cd4057c9007ae9837c5f14dd9817092c43b5b8e903a322ad831f641",
+    "research/coord-20260924/strategy-execution/T04/cross-certificate.log": "42265b07292885a9e4983871ed901e30c692f8d49135e44a7a59a38035ecfbf3",
+    "research/coord-20260924/strategy-execution/T04/cross_certificate.sage": "0447f824b8da275ef860b61baaab40f8caba78e1c61c1b2f345a3f5b0e617c2b",
+    "research/coord-20260924/strategy-execution/T04/factor-braids.log": "828bc2d831bde148570ccfb58f3f4a3353fedeacf2bb9bfc438500f59e5b2ff2",
+    "research/coord-20260924/strategy-execution/T04/factor_braids.sage": "95d3b02df684e7d4fe0f5d9aa895454d6b951903c4fb4a06bb7e22a612e791d2",
+    "research/coord-20260924/strategy-execution/T04/gap-output.txt": "b3252b6053f342835de72e53d0e0d95787abc30e76f710b59b4d5cfb6ff9e906",
+    "research/coord-20260924/strategy-execution/T04/gap-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "research/coord-20260924/strategy-execution/T04/gap_reconstruct.g": "7e8f15878e266fc2cf188ea6c68263ebf84ba21f3028923f6055afa6469efa5f",
+    "research/coord-20260924/strategy-execution/T04/group.sobj": "8ae61000dfc138d0423ab89e5b1756e1ae7296b408e1acf01eb64de265581c3e",
+    "research/coord-20260924/strategy-execution/T04/inspect-braid.log": "632713ec3cfdfae8b5a2d5938645b9f9dfd11a82e2f7ddc51a6967998796df5b",
+    "research/coord-20260924/strategy-execution/T04/inspect_braid.sage": "c76a5a3a75484a3037a22920810a45f4b0a557f9680f99c8dbabecd441bf19c3",
+    "research/coord-20260924/strategy-execution/T04/result.md": "62f3090ad12367877af1b2fc7df7538f19081e86432d2d3083f32e371cfe4953"
+  },
+  "purpose": "Independent Luna proof-audit freeze; non-authoritative.",
+  "source_freeze_files": {
+    "research/coord-20260924/strategy-round/source-manifest.json": "4dc0481659243b42be24e014fc32730c12d6a975ca9cfa3d75deab9df1c371f8"
+  },
+  "worktree_patch_digest": "6e467c501b23c69283febb77575ed18b5a09af5194ec72336af9dc39995581f1"
+}

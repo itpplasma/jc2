@@ -1,0 +1,6 @@
+PASS identity-source control: critical values 0 and 4*lambda^2*rho^3/27
+PASS infinity chart: E_w=1, w/u^3 tends lambda^2; volume is -du dt/E_w
+PASS polynomial-curve negative control: extra critical value -9/8 retained
+PASS rational-only mutation: finite target-infinity limit 2*a
+PASS non-Keller mutation: J=2*y permits extra affine critical values 1, 31/27
+All controls exact over Q(lambda,rho,a); no finite search or source realization.

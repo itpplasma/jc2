@@ -1,0 +1,17 @@
+{
+  "kind": "Exact-byte provenance supplement; no new mathematical review",
+  "candidate_sha256": "198de2148bde4e62cbcc4c146b79a7c68531cba6cdbef752f49f751af803bda9",
+  "candidate_patch_sha256": "9b5ed4c67f1e0a12fb58ce8bf915d019de0e4825475fccd5842485cf2a49ba1d",
+  "original_freeze_sha256": "0fbb4cfb644d410fcc4e0b376f45306357bc9ad31ab39f85f102d3525b9c8bf1",
+  "expanded_freeze_sha256": "2062b96129c86c2a1ca38dea5b1d3b1b65546aeb74f31adc6657da0fd78198d6",
+  "review_path": "research/jobs/COVERING_GLOBAL/r4-carrier-inertia/van-kampen-incidence-audit/astra-xhigh-20260926T013522Z/fresh-astra-composition-review.md",
+  "review_sha256": "49deb39967d2d281e8b37234aaf06edc54c2de35f922e676ec605abfc2f7b62c",
+  "review_verdict": "PASS WITH SCOPE",
+  "reviewer": {
+    "model": "gpt-6-astra",
+    "reasoning": "xhigh",
+    "runtime_pid": 2060779,
+    "terminal_exit_code": 0
+  },
+  "identity_check": "Candidate SHA256 equals original freeze and the exact SHA256 explicitly audited in the independent review. New patch represents precisely these unchanged bytes. All 46 premise locators retain explicit immutable git commits and repository paths; no /tmp-only premise is required."
+}

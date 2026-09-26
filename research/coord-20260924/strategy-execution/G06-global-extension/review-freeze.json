@@ -1,0 +1,10 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "origin_main_at_freeze": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/G06-global-extension/result.md",
+  "candidate_sha256": "de9c7dafc9f61143d28c765d70a52646dd48f0cc84ccd1ca3aac3f4d1418f65a",
+  "candidate_new_file_patch_sha256": "f6c8222a15325ea3eaf831ca461d4fac4d4f048b435daddce7a852cc308439fc",
+  "patch_hash_method": "sha256sum of `git diff --no-index --binary /dev/null research/coord-20260924/strategy-execution/G06-global-extension/result.md` output",
+  "scope": "Author synthesis of normality intersection, actual-source coordinate containment, reviewed full-normalization P1 ruling, and exact S04/S20 control scopes. No independent review or promotion.",
+  "unrelated_worktree_state": "Pre-existing untracked research was preserved; no tracked changes were present at freeze."
+}

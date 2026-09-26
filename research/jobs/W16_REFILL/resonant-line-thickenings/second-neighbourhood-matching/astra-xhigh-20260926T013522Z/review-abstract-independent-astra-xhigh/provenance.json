@@ -1,0 +1,165 @@
+{
+  "requested_model": "gpt-6-astra",
+  "requested_reasoning_effort": "xhigh",
+  "user_override": "Explicit Astra xhigh review; no subagents; only review.md and provenance.json in the named output directory.",
+  "runtime_identity_note": "Executed by the current independent Codex session; no separately exposed runtime model attestation is available.",
+  "started_at_utc": "2026-09-26T01:46:26Z",
+  "time_budget_seconds": 1200,
+  "verdicts": [
+    {
+      "scope": "simple-root affine weighted Wronskian",
+      "verdict": "PASS",
+      "first_bad_bridge": null,
+      "source_adapter": "PASS under the same-pair full delta-one polynomial hypotheses"
+    },
+    {
+      "scope": "nonzero constant Wronskian slope",
+      "verdict": "PASS",
+      "first_bad_bridge": null,
+      "source_adapter": "PASS for the exact constant-leading-coefficient residual-degree hypothesis"
+    }
+  ],
+  "independence": {
+    "subagents": 0,
+    "other_review_files_read": [],
+    "author_verifiers_read": true,
+    "author_verifiers_executed": false,
+    "historical_metadata": "proof_context job output and author freezes contain historical review labels and hashes; no conclusion relies on them.",
+    "method": "Reconstructed every load-bearing implication and both full-pair adapters; separate exact arithmetic for named identities and hostile controls."
+  },
+  "input_hashes": {
+    "author_freezes": [
+      {
+        "candidate_patch_sha256": "86f8b0b299475a4a91aee7fec157f456fa300498cd6ea34804ed34e1ebf6e931",
+        "directory": "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z",
+        "freeze_sha256": "4adf3ad5c17044d595d18744e5d1ab9b89b3e974f21f7bfba355e5501b3fc2ee",
+        "patch_matches_freeze": true
+      },
+      {
+        "candidate_patch_sha256": "900ef6ffb9f17e5cb2484141d53d703e38a51a909f3e573ba814df658dc761af",
+        "directory": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z",
+        "freeze_sha256": "27a52c23191f1a6388b05551f0a62526b376ac474cc53fc498b39b8dbcdd1f9b",
+        "patch_matches_freeze": true
+      }
+    ],
+    "files": {
+      "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "docs/agent/repo-safety.md": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0",
+      "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md": "e6895ed331f8c95e5515156f1248159d16a255f841ab4c13177bbc8603fa6fb6",
+      "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "bb1d9c221c7e6ddb7da25e76da73f9488287fb39ee136fc807bc7bfe3ed8b00f",
+      "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/verify.py": "e84a0763b44c4ae57d633cd5042fdd0afd143cd16add629bedd7aeeb753f8c82",
+      "research/jobs/W16/delta-one-survivor-lifts/square-resonance/result.md": "5ab559b475f32e88b3527ca7358498d050ee0eee04a4a856de6e505b0f70fc60",
+      "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+      "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+      "research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/verify_obstruction.py": "ea31e9b4ea217ce93d7c174cb73a9e69a97fec36e11b8325a2c88c3bd180f494",
+      "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md": "169155d82882f7b069f45585166cc37ba524f7493d90d5c3cc1cdb6a0e3436dc"
+    }
+  },
+  "independent_computation": {
+    "language": "Python 3 with SymPy",
+    "source": "import sympy as S, json, hashlib\nx,t,z,s,v=S.symbols('x t z s v')\nf,g,f2,g1,H,ell=S.symbols('f g f2 g1 H ell', nonzero=True)\nrho=2*g/f\nZ=x*t*t+rho*t\ndelta=lambda R:S.expand((f*x*t+g)*S.diff(R,x)-f*t*t*S.diff(R,t)/2)\nD0=lambda R:S.expand((f2*x*x*t+g1*x)*S.diff(R,x)+(-f2*x*t*t+(H-g1)*t)*S.diff(R,t))\nloc=lambda R:S.expand(R.subs(x,(z-rho*t)/t**2))\nassert delta(Z)==0\nassert S.cancel(loc(D0(Z))-((2*H-g1+f2*rho)*z-H*rho*t-f2*z*z/t))==0\nmissing=[]\nfor m in [1,2,4,7]:\n    c=S.expand(loc(ell*Z**m-D0(Z**m))).coeff(t,1)\n    assert S.cancel(c-m*H*rho*z**(m-1))==0\n    missing.append(m)\nfor j in range(-5,6):\n    assert S.expand(-f*t*t*S.diff(z**3*t**j,t)/2).coeff(t,1)==0\nassert delta(Z)==0\ngzero=lambda R:S.expand(f*x*t*S.diff(R,x)+(-f*t*t/2+H*t)*S.diff(R,t))\nassert S.expand(gzero(x*t*t)-2*H*x*t*t)==0\nJ=lambda P,Q:S.expand(S.diff(P,s)*S.diff(Q,t)-S.diff(P,t)*S.diff(Q,s))\nU=lambda P,Q,h=2,k=3:S.expand(h*P*S.diff(Q,t)-k*Q*S.diff(P,t))\nV=lambda P,Q,h=2,k=3:S.expand(h*P*S.diff(Q,s)-k*Q*S.diff(P,s))\nP=s+t+s*s\nQ=2*s+3*t+3*s*s\nassert J(P,Q)==1\nu, vv=U(P,Q),V(P,Q)\na=S.diff(u,t); b=u.subs(t,0)\nassert a==-3\npush=S.expand((u*S.diff(u,s)-vv*S.diff(u,t)).subs(t,(v-b)/a))\nassert push==5*v-6*s\nPb=S.expand(P.subs(t,(v-b)/a)); Qb=S.expand(Q.subs(t,(v-b)/a))\nassert S.expand(S.diff(Pb,s)*S.diff(Qb,v)-S.diff(Pb,v)*S.diff(Qb,s))==1/a\nassert S.Poly(Pb,s,v).total_degree()==S.Poly(Qb,s,v).total_degree()==1\nQm=Q+s**3\nassert S.diff(U(P,Qm),t)==-3\nassert J(P,Qm)==1-3*s*s\nassert S.expand(S.diff(U(P,Qm),s)-S.diff(V(P,Qm),t))==5*(1-3*s*s)\nPc=s+t; Qc=t+Pc**2\nassert J(Pc,Qc)==1\nassert U(Pc,Qc,2,4)==2*s-2*t\nassert S.degree(Qc,t)==2\nX=s*t*t\nP0=X**2+1; Q0=X**3+S.Rational(3,2)*X\nW0=S.expand(Q0**2-P0**3)\nassert W0==-S.Rational(3,4)*s*s*t**4-1\nassert J(P0,Q0)==0 and U(P0,Q0)==6*s*t\nassert S.expand(Q0*(U(P0,Q0))-(P0*S.diff(W0,t)-3*W0*S.diff(P0,t)))==0\nA=S.expand((z**4*P0.subs(t,1/z)))\nB=S.expand((z**6*Q0.subs(t,1/z)))\nOmega=S.expand(3*S.diff(A,z)*B-2*A*S.diff(B,z))\nassert Omega==6*s*z**7\nassert S.expand(-t**8*Omega.subs(z,1/t)+U(P0,Q0))==0\neta,c,beta=S.symbols('eta c beta', nonzero=True)\nprofiles=[\n(c*x,eta/c),\n(c*x**3*(x-beta),eta/(c*beta*x*x)),\n(c*x**5*(x-beta),eta*(2*x+beta)/(3*c*beta**2*x**4)),\n(c*x**4*(x*x-beta*beta),eta/(2*c*beta*beta*x**3))]\nfor poly,rat in profiles:\n    assert S.cancel(2*poly*S.diff(rat,x)+S.diff(poly,x)*rat-eta)==0\ntau,kap,h,k,cc,aa=S.symbols('tau kap h k cc aa',nonzero=True)\nbs=S.Function('b')(s); cs=S.Function('c')(s)\nus=aa*t+bs; vs=(S.diff(bs,s)-tau)*t+cs\nassert S.simplify((us*S.diff(us,s)-vs*S.diff(us,t)).subs(t,(v-bs)/aa)-(tau*v+bs*S.diff(bs,s)-tau*bs-aa*cs))==0\nmu=h*k*kap**2\ntau0=(h+k)*kap\nfield=lambda R:S.expand(v*S.diff(R,s)+(tau0*v-mu*s)*S.diff(R,v))\nassert S.expand(field(v-k*kap*s)-h*kap*(v-k*kap*s))==0\nassert S.expand(field(v-h*kap*s)-k*kap*(v-h*kap*s))==0\nprint(json.dumps({\n'status':'PASS','arithmetic':'exact SymPy over rational functions; no floating point',\n'simple_root_checks':['delta(Z)=0','D0(Z) under exact localization','missing t coefficient at M='+str(missing),'Laurent image modes -5..5','H=0 and g=0 boundary eigenfunctions'],\n'constant_slope_checks':['nonlinear source shear Keller pair, degrees one','Jacobian kappa/a','exact polynomial pushforward','symbolic linear eigenforms'],\n'hostile_checks':['unit slope plus nonconstant J','dividing weights give degree-two countercontrol','simple-root slope plus full power identity with J=0'],\n'adapter_checks':['d=2,h=2,k=3 power differentiation and z/t signs on hostile control','four rational ODE simple-root shapes'],\n'limit':'Named identities and boundary controls only. Universal conclusions use the separate handwritten proof.'\n},sort_keys=True))",
+    "command": "python3 - <<'PY'\\n<source>\\nPY",
+    "exit_code": 0,
+    "stdout": "{\"adapter_checks\": [\"d=2,h=2,k=3 power differentiation and z/t signs on hostile control\", \"four rational ODE simple-root shapes\"], \"arithmetic\": \"exact SymPy over rational functions; no floating point\", \"constant_slope_checks\": [\"nonlinear source shear Keller pair, degrees one\", \"Jacobian kappa/a\", \"exact polynomial pushforward\", \"symbolic linear eigenforms\"], \"hostile_checks\": [\"unit slope plus nonconstant J\", \"dividing weights give degree-two countercontrol\", \"simple-root slope plus full power identity with J=0\"], \"limit\": \"Named identities and boundary controls only. Universal conclusions use the separate handwritten proof.\", \"simple_root_checks\": [\"delta(Z)=0\", \"D0(Z) under exact localization\", \"missing t coefficient at M=[1, 2, 4, 7]\", \"Laurent image modes -5..5\", \"H=0 and g=0 boundary eigenfunctions\"], \"status\": \"PASS\"}\n",
+    "result": {
+      "adapter_checks": [
+        "d=2,h=2,k=3 power differentiation and z/t signs on hostile control",
+        "four rational ODE simple-root shapes"
+      ],
+      "arithmetic": "exact SymPy over rational functions; no floating point",
+      "constant_slope_checks": [
+        "nonlinear source shear Keller pair, degrees one",
+        "Jacobian kappa/a",
+        "exact polynomial pushforward",
+        "symbolic linear eigenforms"
+      ],
+      "hostile_checks": [
+        "unit slope plus nonconstant J",
+        "dividing weights give degree-two countercontrol",
+        "simple-root slope plus full power identity with J=0"
+      ],
+      "limit": "Named identities and boundary controls only. Universal conclusions use the separate handwritten proof.",
+      "simple_root_checks": [
+        "delta(Z)=0",
+        "D0(Z) under exact localization",
+        "missing t coefficient at M=[1, 2, 4, 7]",
+        "Laurent image modes -5..5",
+        "H=0 and g=0 boundary eigenfunctions"
+      ],
+      "status": "PASS"
+    },
+    "wall_time_seconds": 0.448565915,
+    "writes": "none",
+    "coefficient_field": "Rational functions over Q in symbolic parameters; mathematical proofs over C.",
+    "variable_conventions": "Source coordinates s,t. Simple-root local coordinate x=s-a; localized invariant renamed z in the computation. v is the polynomial unit-slope coordinate.",
+    "localization": "C[x,t,t^-1]=C[Z,t,t^-1], with rho=2g/f; f is a nonzero scalar. Constant-slope coordinates divide only by a and tau, both nonzero scalars. Source vector field divides only by kappa.",
+    "universal_claim_basis": "Handwritten finite-weight and equilibrium proofs in review.md, not the finite checks.",
+    "source_sha256": "ef866e1add6069a78263bba2bc40cdd4c728548b7fc155048df736daac75edad",
+    "stdout_sha256": "e194ebe736ed43ff965e80255396876af0502fdf2379cdca99711856aafded9e"
+  },
+  "source_reads": {
+    "simple-root-frozen.md": "entire file, 212 lines",
+    "constant-slope-frozen.md": "entire file, 188 lines",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "entire file; exact R/J/H carrier and S_ode notation",
+    "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md": "entire file; explicit shape enumeration and solutions, classification theorem not independently re-audited",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md": "lines 1-215; independently reconstructed full-pair adapter",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/result.md": "lines 1-31; branch hypotheses",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/result.md": "lines 1-31; distinguish a quintic root from a quintic-plus-simple profile",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/result.md": "lines 1-31; constant and repeated square-profile hypotheses",
+    "AGENTS.md": "entire file",
+    "research/AGENTS.md": "entire file",
+    "docs/agent/rules.md": "entire file",
+    "docs/agent/mathematical-contract.md": "entire file; source-transfer and exact-computation sections applied",
+    "docs/agent/repo-safety.md": "entire file",
+    "/home/ert/.codex/skills/proof-audit/SKILL.md": "entire file"
+  },
+  "write_scope": "Only review.md and provenance.json in the user-specified review directory.",
+  "actions": {
+    "shared_files_edited": false,
+    "author_files_edited": false,
+    "commits": 0,
+    "pushes": 0,
+    "protected_hosts_accessed": [],
+    "network_requests": 0,
+    "mathematical_promotion": false
+  },
+  "non_claims": [
+    "actual source admission",
+    "closure of W16 or JC2",
+    "all repeated-root profiles",
+    "delta>=2 affine compression",
+    "q_chart>1 source/cover transfer",
+    "exhaustive re-audit of the ODE classification"
+  ],
+  "first_external_gap": "Actual admission of the unchanged source into the full reviewed polynomial hypotheses; no source-wide coverage is supplied.",
+  "frozen_packet": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-1/review-abstract/freeze.json",
+    "sha256": "f001fd0a8b6b38492a793f30801e5b690e7132dc642c3247139186ebe3954e7f",
+    "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+    "files": [
+      {
+        "source": "/home/ert/proj/jc2/research/jobs/W16_REFILL/resonant-line-thickenings/second-neighbourhood-matching/astra-xhigh-20260926T013522Z/result.md",
+        "frozen": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-1/review-abstract/simple-root-frozen.md",
+        "sha256": "01b84f1cc2058183d18c6292ba2a3e9447c97b49896b5549364a80fbacfa7e14",
+        "hash_reverified": true
+      },
+      {
+        "source": "/home/ert/proj/jc2/research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/result.md",
+        "frozen": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-1/review-abstract/constant-slope-frozen.md",
+        "sha256": "619454e92f1aeeba8f6e44128c7d3f6ab066b32810afe11eae528938b847508f",
+        "hash_reverified": true
+      }
+    ]
+  },
+  "skill": {
+    "path": "/home/ert/.codex/skills/proof-audit/SKILL.md",
+    "sha256": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d"
+  },
+  "head_at_final_check": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "review_sha256": "7a333141a976b49513938d5d4fea4db17763cdcaa6ca3d501f666a74ff3df4db",
+  "completed_at_utc": "2026-09-26T01:53:12.811612+00:00",
+  "elapsed_seconds": 406.811623
+}

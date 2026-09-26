@@ -1,0 +1,23 @@
+{
+  "status": "AUTHOR-DERIVATION; independent review pending",
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/G11-r4-global-valuations/result.md",
+  "candidate_sha256": "d764be751443009ce8d3b7a7c0831e71be6c1ce9351689097117cf6f09852fe9",
+  "patch_sha256": "1ee99ffd9366be68847c9a56e1ff415019413293d0a5716a0e28d4b2eb00a1f5",
+  "patch_format": "SHA-256 of git diff --no-index -- /dev/null research/coord-20260924/strategy-execution/G11-r4-global-valuations/result.md; this manifest is excluded.",
+  "scope": "S12 rational (g,k)=(0,4), mu=11, r=5 carrier; degree-two cross-ratio with local degree one at base infinity. Derives exact lambda/node incidence and local marked-fibre ledger, verifies one node/cross-ratio compatibility control, records conditional Euler consistency, and identifies missing common source-model valuation adapter. No same-mate solution or source exclusion.",
+  "sources": {
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/review-luna-low.md": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+    "research/coord-20260924/r4-r5-coverage/dependencies.md": "0c0af46bcac96608865c6d105512f4fc976a09a35228c89c4aad202fc6b3d28f",
+    "research/coord-20260924/r4-r5-coverage/freeze.json": "392735e1032c04787a55f13c771cead8316bfbd89b5c9851e1b51d21c74decd9",
+    "research/coord-20260924/strategy-execution/T01/result.md": "6d43d4c5a6720c7cf584cc3edea7ccaf1655350d00921f7b174e3989f678b51b",
+    "research/coord-20260924/strategy-execution/T01/review-luna-low/review.md": "39e4ca6416aa2e30a72db3bd16eceb123a24a433045809d52dae1a263b1760b3",
+    "research/coord-20260924/strategy-execution/T01/review-freeze.json": "24a9a5490f88b7c14481d0c00d2a549d67867507a8c3a9acca97676765d0f63f",
+    "research/coord-20260924/strategy-execution/global-contact-pilot/result.md": "b3d35636be806391c05f7a76da34982e50c46e98ac114da9268771cc7fc5a0b9",
+    "research/coord-20260924/strategy-execution/global-contact-pilot/review-luna-low/review.md": "7b0eab8081493c04bf9b30f436919b40f1ff5fb7487606c36e032fed766ec243",
+    "research/coord-20260924/strategy-execution/global-contact-pilot/review-freeze.json": "20557b5ad06ebe3c438785305f20c8f960290c9075c040644ab4816c1c029f0c"
+  },
+  "first_gap": "Construct one source-admissible ruled model with the same polar-normalized t, birational on both actual missing primes, and a complete finite/infinitely-near/infinity center ledger preserving the original A2 and the same mate."
+}

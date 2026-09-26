@@ -1,0 +1,681 @@
+diff --git a/research/jobs/W16/unweighted-residue-primitive-20260925/result.md b/research/jobs/W16/unweighted-residue-primitive-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/unweighted-residue-primitive-20260925/result.md
+@@ -0,0 +1,115 @@
++# Unweighted residue primitive: local test and global gluing
++
++**Disposition:** the principal-part criterion is necessary and sufficient. In
++the regular-volume subclass specified by the Astra memo, residue vanishing is
++sufficient on the complete SNC resolution of `Y` over `X = A^2`. Residues alone,
++without regularity of `dx wedge dy`, do not imply even local solvability. This
++is not a W16 contradiction and does not use the Keller primitive identity.
++
++## Frozen claim and scope
++
++Let `X = Spec C[x,y]` be the open source in a normal affine finite
++normalization `Y`, and resolve it by `mu: Ytilde -> Y`, an isomorphism over
++`X`, so the full complement `E=Ytilde\\X` is SNC. Include strict boundary
++curves and every exceptional curve over quotient points in `E`. Put
++`omega = x dy`. Test existence of one `H in C[x,y]` for which
++`omega + dH` is regular along `E`.
++
++The exact Astra memo's test includes the additional hypothesis that
++`dx wedge dy = d omega` extends regularly to the resolved boundary. The
++result below establishes sufficiency with that hypothesis. If the question is
++read as assuming only normal residues vanish, that weaker assertion has an
++unresolved (and potentially nonzero) local obstruction described below.
++
++## Necessary-and-sufficient criterion
++
++Let `mu: Ytilde -> Y` be the stated resolution, an isomorphism over `X`,
++and let `E = Ytilde \ X` be its full SNC boundary, including exceptional
++curves over every quotient point. Write
++`PP^1_E = Omega^1_Ytilde(*E) / Omega^1_Ytilde` and
++`PP^0_E = O_Ytilde(*E) / O_Ytilde`.
++Differentiation induces
++`d: PP^0_E -> PP^1_E`. Let `p(omega)` denote the full polar class, including
++all negative powers and crossing data.
++
++There is an `H in C[x,y]` with `omega+dH` regular iff:
++
++1. At every point of `E`, the polar germ of `omega` is in the image of `d`
++   on the local meromorphic-function principal parts. These local primitives
++   define a compatible global section `sigma in H^0(Ytilde, PP^0_E)` with
++   `d sigma = -p(omega)`.
++2. The connecting class `delta(sigma)` vanishes in `H^1(Ytilde,O_Ytilde)` for
++   `0 -> O_Ytilde -> O_Ytilde(*E) -> PP^0_E -> 0`.
++
++The second condition is precisely the global gluing obstruction: if it
++vanishes, `sigma` lifts to a meromorphic function with poles only on `E`,
++which is regular on `X`; since `X=A^2`, that function is a polynomial. Its
++differential has the prescribed polar part. Conversely, any polynomial `H`
++provides such a lift and local primitives.
++
++At a smooth boundary point with parameter `u=0`, local solvability requires
++the full polar form to be a derivative. Necessarily `d omega` has no polar
++part and the coefficient of `u^-1 du` (the normal residue) vanishes. For an
++SNC crossing `uv=0`, these conditions are imposed for both components. In
++characteristic zero they are also sufficient: termwise Laurent integration
++of a closed polar form leaves only the logarithmic classes `du/u` and
++`dv/v`, exactly the two normal residues. Thus the exceptional curves and
++quotient points create no omitted local terms after resolution; they must,
++however, be included among the tested components and crossings.
++
++## Global sufficiency in the regular-volume carrier
++
++Assume `d omega = dx wedge dy` is regular along the complete resolved
++boundary and every normal residue vanishes on every component of `E`. The
++local Laurent criterion above gives local polar primitives. On overlaps
++their differences have no polar part, so their classes glue to one
++`sigma in H^0(Ytilde, PP^0_E)`.
++
++The global obstruction vanishes in this carrier. A complex quotient
++singularity is rational, so for the resolution `mu`,
++`R^1 mu_* O_Ytilde = 0` and `mu_* O_Ytilde = O_Y`. Since `Y` is affine,
++`H^1(Y,O_Y)=0`; Leray gives `H^1(Ytilde,O_Ytilde)=0`. Thus the connecting
++class vanishes, and the exact sequence lifts `sigma` to a global meromorphic
++function with poles supported on `E`. It is regular on `X`, so it is a single
++polynomial `H in C[x,y]`; then `x dy+dH` is regular on all of `E`.
++
++This proof uses no source identity `P dQ-kappa*x dy=dH`. It uses only the
++regularity of `d(x dy)`, the complete residue vanishing, quotient
++rationality, affineness of `Y`, and the SNC boundary. Every exceptional
++curve is retained in the principal-part sheaf and in the resolution argument.
++
++## Relation to actual Keller pairs
++
++For an actual Keller pair with `dP wedge dQ=kappa dx wedge dy`, the known
++polynomial exactness of `P dQ-kappa x dy` already supplies one polynomial
++primitive `H`; pulling that identity to the resolution makes
++`x dy+dH = kappa^-1 P dQ` regular. It also gives all-component residue
++vanishing. Thus this geometric sufficiency theorem adds no new existence
++consequence for an actual Keller source and does not strengthen the existing
++primitive result. Its content is the abstract converse in the weaker carrier:
++independent regular-volume and complete-residue hypotheses alone suffice,
++with global gluing justified by quotient rationality and affineness.
++
++## Why residues alone are not the local criterion
++
++In formal coordinates `(u,v)`, let `x=u^-1` and `y=v`. Then
++`omega = u^-1 dv` has zero normal residue along `u=0`, but
++`d omega = -u^-2 du wedge dv` has a pole. No meromorphic `h` can make
++`omega+dh` regular, since `d(omega+dh)=d omega` still has that pole. This is
++an exact local obstruction, not a counterexample in the full finite
++normalization carrier. It identifies the missing hypothesis if the task is
++read without the memo's regular-volume condition.
++
++Therefore the milestone is positive for the memo's stated regular-volume
++subclass. The broader residue-only implication is not justified by residues;
++it is equivalent to adding the local polar-exactness condition, and in this
++source it is enough to assume `dx wedge dy` regular. No W16 exclusion,
++nontrivial source, or Keller pair is produced.
++
++## Frozen inputs
++
++Exact source revision and contextual input hashes are recorded in
++`freeze.json`. The memo scope is from
++`research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/strategy-memo.md`,
++section 2. The prior volume-boundary packet is used only to identify the
++stronger Keller-identity route that is explicitly excluded here.
+diff --git a/research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-codex-20260925/review.md b/research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-codex-20260925/review.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-codex-20260925/review.md
+@@ -0,0 +1,28 @@
++# Independent review: unweighted residue primitive
++
++**Disposition: PASS WITH SCOPE.** Reviewed the current frozen result and patch, not the earlier snapshot. The local-to-global argument is valid for the Astra memo's carrier: an affine normal surface whose singularities are all quotient (more generally, rational), resolved isomorphically over `X=A^2`, with complete SNC boundary `E`, regular extension of `dx wedge dy`, and vanishing normal residues on every component. This is an abstract conditional sufficiency result. It gives no new existence consequence or contradiction for actual Keller pairs.
++
++## Freeze and provenance
++
++The current bytes match `freeze.json`:
++
++- `result.md`: `66d9cae2172c08861dacf705c32e044a29a101638874970b408e356a70957be7`
++- `candidate.patch`: `3607d2d1d02578ecc92cf75bb4ba583d115cd8c5bba6af141be12ccacef18835`
++
++The candidate patch is exactly the 115-line addition of the current result. The frozen Astra memo and volume-boundary input hashes also match. The current worktree versions of `docs/proof-graph.yaml` and `docs/queue/w16.yaml` differ from their freeze hashes; their contents at the pinned base commit `bb3bd1a3ab9a2deb78917c37715110999ae7828f` match the recorded hashes. Those current shared-state edits were not used in the mathematical review.
++
++## Mathematical checks
++
++1. **Direct-resolution `H^1` argument.** For a resolution of a rational surface singularity, `R^1 mu_*O=0` and `mu_*O=O_Y`. Since `Y` is affine, Leray yields `H^1(Ytilde,O)=0`. This avoids the invalid smooth-projective-compactification shortcut. The hypothesis must mean that every singularity of `Y` is quotient/rational; the result refers to quotient points and the memo specifies complete quotient singularities, which is the scope used here. Without rational singularities this vanishing is not established.
++
++2. **Local polar primitive criterion.** With `d omega` regular, the polar part is closed. In smooth coordinates at a smooth component or an SNC crossing, Laurent integration removes all non-logarithmic polar terms in characteristic zero. The remaining obstructions are the normal logarithmic residues for each component. Conversely, a local meromorphic primitive is necessary. Including exceptional curves in `E` ensures quotient-resolution components are tested too.
++
++3. **Global section and lift.** Compatible local primitives define a section of `PP^0_E`; on overlaps their differences have regular differential and hence cannot have a pole in characteristic zero, so their principal-part classes agree. The connecting class lies in `H^1(O)` and vanishes by the preceding resolution argument. The lift is regular on `X`; because `X=Spec C[x,y]`, it is a polynomial. Its differential cancels the full polar class, including crossing data.
++
++4. **Actual Keller pairs.** The stated identity `P dQ-kappa*x dy=dH` already gives the polynomial primitive; after scaling, `x dy+d(H/kappa)=kappa^{-1}P dQ` is regular on the resolution. The packet correctly treats its abstract theorem as adding no existence consequence for actual Keller sources and claims no W16 exclusion.
++
++The local example `x=u^-1, y=v` is a valid control: the normal residue vanishes, but `d omega` has a pole, which `dh` cannot alter. It is correctly not claimed to arise from the full finite-normalization carrier.
++
++## Scope note
++
++For citation, retain the rational/quotient-singularity hypothesis explicitly: affine normality alone does not imply `H^1(Ytilde,O)=0`. Under the memo's stated complete-quotient-singularity carrier, this is a scope clarification and not a gap in the sufficiency proof. No graph, queue, PLAN, or theorem status was changed.
+diff --git a/research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md b/research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md
+@@ -0,0 +1,180 @@
++# Nonzero-c2 branch: bottom rows of the same full arrays
++
++25 September 2026. This continuation couples the reviewed endpoint identities
++to the ordinary coefficient arrays of the same pair. It extracts a divisibility
++recurrence from every bottom power/Jacobian row and checks the first two levels.
++The first levels do not force a contradiction. No full compatible pair or
++all-d exclusion is claimed.
++
++## Scope and exact system
++
++Keep the reviewed selected carrier and one unchanged pair in
++`I=C[t,st,s^2*t,s^3*t+s]`, with `J_(s,t)(P,Q)=kappa!=0`, even `d>=4`,
++coprime `h,k>=2`, and
++
++```text
++p=dh, q=dk, L=hk-h-k, w=dL+2, D=p+q-2,
++S=sigma*(s-a)^3*(s-b), a!=b,
++rho=gamma*S^(d/2),
++in_t(P)=rho^h*t^p, in_t(Q)=rho^k*t^q.
++```
++
++Use the reviewed scalar normalization and write the same arrays in ordinary
++`t` and reversed `z=t^(-1)` form:
++
++```text
++P=sum_(n=0)^p a_n(s)t^n = t^p A(s,z),   A_i=a_(p-i),
++Q=sum_(n=0)^q b_n(s)t^n = t^q B(s,z),   B_i=b_(q-i),
++W=Q^h-P^k=sum_(n=0)^w g_n(s)t^n = t^w G(s,z), G_i=g_(w-i).
++```
++
++The exact full power and Jacobian identities are
++
++```text
++B^h-A^k = z^D G,                                      (R)
++A_s*(w*G-z*G_z) - (p*A-z*A_z)*G_s
++                                      = h*kappa*z*B^(h-1).   (J)
++```
++
++Since `D+w=dhk`, the ordinary bottom coefficient `g_n` is the coefficient
++of `z^(dhk-n)` in (R); this is the far-end row of the same full identity,
++not an independent endpoint array. The exact literal membership rows for
++each `F=sum_(n=0)^N f_n(s)t^n` are
++
++```text
++H_j^F(u)=sum_(n=j)^N (-1)^(n-j)*binom(n,j)
++                    *u^(2*n+j)*f_n(1/u) in C[u], 0<=j<=N.
++```
++
++Impose every row for `P` and `Q`; `W` is in `I` because `I` is a ring, and
++its target rows use its actual degree `w`. The degree projections used below
++are only consequences of these complete rows: `deg(f_n)<=N+2n`, and, for
++the reviewed top coefficient of degree `2N`, `deg(f_0)<=N-1`.
++
++Let `a_0,b_0` be the bottom coefficients. The reviewed endpoint result gives
++
++```text
++r=b_0^h-a_0^k=g_0,            deg(r)<=w-1,
++c2=h*a_0*b_0' - k*b_0*a_0',
++b_0^(h-1)*c2 = a_0*r' - k*r*a_0',
++a_0^(k-1)*c2 = b_0*r' - h*r*b_0'.
++```
++
++This packet assumes `c2!=0`, so `a_0,b_0` are nonzero. Also `r'!=0`:
++if `deg(r)=0`, the reviewed endpoint degree split either forces both bottom
++coefficients constant (then `c2=0`) or gives `deg(r)>=m*L+1>0` in its
++high-degree branch. Here `L>=1` because `h,k` are coprime and at least two.
++
++## Exact bottom-row recurrence
++
++For each `n>=1`, define quantities from the same lower coefficients:
++
++```text
++ell_n = [t^n](sum_(i<n)b_i*t^i)^h - [t^n](sum_(i<n)a_i*t^i)^k,
++R_n   = g_n-ell_n,
++j_n   = sum_(i=1)^(n-1) ((n-i)*a_i'*b_(n-i)-i*a_i*b_(n-i)'),
++tau_n = kappa*[n=1]-j_n.
++```
++
++The coefficient of `t^n` in the full power relation and the coefficient of
++`t^(n-1)` in `J(P,Q)=kappa` are exactly
++
++```text
++R_n = h*b_0^(h-1)*b_n - k*a_0^(k-1)*a_n,
++n*(a_0'*b_n-a_n*b_0') = tau_n.
++```
++
++Eliminating the shared `a_n,b_n` gives, for every such row,
++
++```text
++r'*a_n = a_0'*R_n - (h/n)*b_0^(h-1)*tau_n,
++r'*b_n = b_0'*R_n - (k/n)*a_0^(k-1)*tau_n.       (B_n)
++```
++
++Thus both right sides must be divisible by the same nonzero `r'`; their
++quotients must be the actual array entries satisfying all `H` rows. For
++`n>w`, `g_n=0`; for `n>p` or `n>q`, the corresponding `a_n` or `b_n` is
++zero. These tail conditions remain part of (B_n), not new free variables.
++
++At the first two levels this reads
++
++```text
++n=1:  g_1=h*b_0^(h-1)*b_1-k*a_0^(k-1)*a_1,
++      kappa=a_0'*b_1-a_1*b_0',
++      r'*a_1=a_0'*g_1-h*kappa*b_0^(h-1),
++      r'*b_1=b_0'*g_1-k*kappa*a_0^(k-1).
++
++n=2:  ell_2=binom(h,2)*b_0^(h-2)*b_1^2
++              -binom(k,2)*a_0^(k-2)*a_1^2,
++      j_2=a_1'*b_1-a_1*b_1',   tau_2=-j_2,
++      R_2=g_2-ell_2,
++      r'*a_2=a_0'*R_2+(h/2)*b_0^(h-1)*j_2,
++      r'*b_2=b_0'*R_2+(k/2)*a_0^(k-1)*j_2.
++```
++
++The `n=1` Jacobian row also forces `gcd(a_0',b_0')=1`, since a common
++nonconstant divisor would divide `kappa`. Neither this coprimality nor the
++displayed `r'` divisibilities alone yield an incompatible degree bound here.
++The next exact obstruction is simultaneous solvability of all `(B_n)`, the
++full reversed `R` support rows, the full `J` rows, and every `H` row on these
++same arrays.
++
++## First-row control, not a full pair
++
++The following exact control shows compatibility of the endpoint equations and
++the first two bottom power/Jacobian coefficients, including literal
++membership of `P,Q`, for one allowed parameter choice. It is not a full-array
++control: its power difference has the wrong degree.
++
++Take `d=4,h=2,k=3,a=0,b=1,sigma=gamma=1`, so
++`S=s^3*(s-1)`, `rho=S^2`, `p=8,q=12,w=6`. Set `chi=s+s^3*t`, the ring
++generator, and define
++
++```text
++P=chi-t*chi^3+t^8*rho^2,
++Q=chi+1+t*(1-chi^3)+t^12*rho^3.
++```
++
++Both polynomials are in `I`. The pure top terms are in `I` because their
++coefficient degrees are `16=2p` and `24=2q`, so every displayed `H` row is
++polynomial; the lower terms are expressions in `t,chi`. Their prescribed
++leading `t` coefficients are `rho^2` and `rho^3`. The first bottom
++coefficients are
++
++```text
++a_0=s, a_1=0, a_2=-3*s^5,
++b_0=s+1, b_1=1, b_2=-3*s^5.
++```
++
++Consequently
++
++```text
++r=-s^3+s^2+2*s+1,  deg(r)=3<=w-1,
++c2=-s-3 != 0,
++g_1=2*(s+1),
++g_2=9*s^7-6*s^6-6*s^5+1,
++J(P,Q)|_(t^0)=1,  [t^1]J(P,Q)=0.
++```
++
++Direct substitution verifies both reviewed endpoint divisibilities. Also
++`deg(a_0),deg(a_1),deg(a_2)`, `deg(b_0),deg(b_1),deg(b_2)`, and
++`deg(g_0),deg(g_1),deg(g_2)` satisfy the corresponding coarse degree
++projections of the full membership rows. Since `I` is a ring, `W` has literal
++membership too. But the coefficient of `t^24` in `Q^2-P^3` cancels while
++the coefficient of `t^20` is `3*rho^4*s^9!=0`; hence `deg_t(W)=20`, not
++`w=6`. This control checks only the listed bottom `R/J` rows and does not
++solve the delayed full power or Jacobian rows.
++
++## Result and open bridge
++
++The endpoint divisibilities coupled to the first bottom rows give the exact
++same-array recurrence `(B_n)` and the derivative-coprimality condition. A
++finite low-row control shows no contradiction at the first two bottom levels,
++even with `P,Q` in `I` and their required top coefficients. Its failure at
++the full `W` degree is explicit. I do not infer feasibility or exclusion from
++this finite control.
++
++The remaining task is to solve or contradict `(B_n)` together with the
++`z^m` rows of `B^h-A^k=z^D G`, every row of (J), and every `H_j^P,H_j^Q`
++for the same finite arrays. No uniform-in-`d` contradiction, narrowed
++all-array theorem, or W16/JC2 conclusion follows here.
+diff --git a/research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md b/research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md
+@@ -0,0 +1,61 @@
++# Injective-line closure of the selected W16 one-bottom-zero branch
++
++25 September 2026. Conditional source-theorem adapter; independent review
++pending. This closes one coefficient stratum only if the cited actual-source
++and chart hypotheses are retained.
++
++## Hypotheses retained from the reviewed packet
++
++Use the exact selected `q_chart=1, n=3, beta(s)=s` source/chart carrier:
++
++```text
++X=Spec S,  S=C[s,t],
++T=C[u,c],  u=1/s,  c=s^3*t+s,
++I=S intersect T=C[t,st,s^2*t,c].
++```
++
++Take the same polynomial outputs `P,Q in I`, with
++`J_(s,t)(P,Q)=kappa in C*`, and the one-bottom-zero orientation in the
++reviewed `[3,1]`, `delta=1` profile packet. Its exact constant row gives
++
++```text
++a_0(s)=0,  a_1=alpha in C*,
++b_0(s)=beta*s+gamma_0,  beta in C*,
++```
++
++where `P=sum_i a_i(s)t^i` and `Q=sum_j b_j(s)t^j`. In particular, on the
++actual affine source line `L={t=0} subset X`,
++
++```text
++P(s,0)=0,
++Q(s,0)=beta*s+gamma_0.
++```
++
++The map `L -> C^2`, `s -> (0,beta*s+gamma_0)`, is injective because
++`beta != 0`.
++
++## Apply the primary theorem
++
++Gwoździewicz, *Injectivity on one line*, arXiv:alg-geom/9305008v1,
++Theorem 1.1 (printed p. 1; proof pp. 1–2), states: over an algebraically
++closed field of characteristic zero, a polynomial map `H:C^2 -> C^2` with
++constant nonzero Jacobian whose restriction to one actual affine source line
++is injective is a polynomial automorphism. Its hypotheses hold for `(P,Q)`
++on `X=Spec C[s,t]`; hence `C[P,Q]=S`.
++
++But `P,Q in I subset T` imply `C[P,Q] subset T`. Automorphy would therefore
++put `s` in `T`, while `s=u^{-1}` is not a polynomial in `T=C[u,c]`. This is
++a contradiction. Thus no pair satisfies the selected actual-chart and
++one-bottom-zero hypotheses.
++
++## Scope and evidence boundary
++
++This is a conditional exclusion of the one-bottom-zero stratum of the
++reviewed selected carrier. It bypasses the unresolved higher coefficient
++arrays for this stratum. It does not close the `c2 != 0` branch, other
++`[h,k]` profiles, other chart classes, q>1, W16 as a whole, or JC2. The
++line is the source line in `X=Spec S`; the hyperbola `uc=1` appearing in the
++second chart is its image under the birational chart transition, not the
++line used in Gwoździewicz's theorem.
++
++Primary-source file checked locally: `literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf`.
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/strategy-memo.md b/research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/strategy-memo.md
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/strategy-memo.md
+@@ -0,0 +1,188 @@
++# W16 strategy after the reviewed boundary restrictions
++
++25 September 2026. Advisory memo for the JC2 controller, pinned to
++`bb3bd1a3ab9a2deb78917c37715110999ae7828f`. No theorem promotion, proof,
++queue change, or scheduling input is supplied. The Sol snapshot at
++`770d870f66b58c6869f3ddec12554760425113af` is an ancestor and is stale
++relative to this assessment. The exact inputs and supplemental worktree
++bytes are recorded in `freeze.json`.
++
++The controller has assigned the terminal reduction in the original source
++coordinates to the completed two-prime author. This is the first task below;
++it must apply to every admitted chart. Keep the existing authors on the two
++remaining `[3,1]` coefficient branches. A
++separate test of whether zero residues already suffice for global primitive
++regularization can settle the remaining unweighted principal-part mechanism;
++coordinate that test with the active weighted-residue author before dispatch.
++
++## The source implications still missing
++
++Write `R=C[P,Q]`, `S=C[x,y]`, `K=Frac(R)`, `L=Frac(S)`, and let `A` be the
++finite normalization of `R` in `L`. All primes below belong to the same
++hypothetical source. Its complete nonempty boundary is
++`D=Spec(A)\Spec(S)=union_i M_i`. An auxiliary Kummer field never replaces
++`L`.
++
++| Reviewed input at the base | Consequence and remaining gap |
++|---|---|
++| Beta residue | Every actual chart has `b_e=0`. The admitted `q=1,e=1` class is impossible; every admitted `q=1,e=2` class reaches `beta=w`. No prime with those latter indices is selected for an arbitrary source. |
++| Volume and principal parts | One polynomial `H` regularizes `kappa*x dy` simultaneously on the resolved boundary. The proof constructs `H` from the source identity; it supplies no incompatibility. |
++| Coordinate norm | `div Norm(x)=[Gamma_0]-sum_i q_i f_i[Gamma_i]`, with retained degree `f_0=1`. The signed norm/discriminant divisor is unrestricted by principality in the factorial target ring. |
++| Ramification Fitting ideal | Its reflexive hull has the nonzero, nonprincipal boundary class `-sum_i(e_i-1)[M_i]`. Nothing reviewed forces that class to vanish. Quotient-point minors remain dependent on the actual pair. |
++| `[3,1]` continuation | All membership rows constrain `c2`. The zero-`c2` case with two nonzero bottom coefficients is excluded. Nonzero `c2` and exactly one zero bottom coefficient remain. |
++
++The later **unreviewed** `qgreater-beta-residue-20260925` packet combines
++`b_e=0` with nonempty interior support and the stabilizer gcd conditions. It
++reports compatible profile witnesses for every `q>1,e>=1`: `beta=w` for
++`e>1`, and `beta=w^2` for `e=1`. These witnesses construct neither polynomial
++outputs nor an actual source. This is profile-level narrowing only: the
++named residue/support conditions do not remove all profiles at any of those
++indices. Its exact worktree bytes are supplemental frozen inputs; the
++reviewed base remains `bb3bd1a3`.
++
++There are two distinct unresolved implications: an applicable obstruction for
++all actual chart profiles, and elimination of the full finite coefficient
++arrays even in the selected profile. Normalization gluing already computes
++`A`, so it cannot be reused as an unproved route to `A=S`. A selected-cell
++proof would still leave other `q,e` and other coefficient profiles open.
++
++A theorem conditional on two actual boundary primes does not require an
++explicit noninvertible witness, or a preliminary theorem that every source
++has two primes. Its application is conditional on `r>=2`; universal assembly
++must also handle `r=1`. The unreviewed two-prime continuation overstates this
++coverage obligation as a block on doing any conditional two-prime work.
++
++## 1. Terminal source equations for every admitted chart
++
++**Consumer and ownership:** `W16_SCOPE_ASSEMBLY`; now assigned as a follow-up
++to the completed two-prime author. It is distinct from the active `q>1`
++beta-support task. No additional author is requested.
++
++**Exact implication to prove:** every hypothetical source with `D!=empty`,
++in the reviewed common source frame, admits a finite sequence of polynomial
++target shears preserving literal `R`, the source Jacobian, and every actual
++chart membership, ending at
++
++```text
++p=deg_y(P)=d*h, qout=deg_y(Q)=d*k,
++h,k>=2, gcd(h,k)=1,
++lc_y(P)=alpha*rho(x)^h, lc_y(Q)=gamma*rho(x)^k,
++G=gcd(d,deg_x(rho))>=3, with gcd(d,0)=d.
++```
++
++Carry every original-source membership row and every chart's `b_e=0` through
++the reduction, for arbitrary `q_i,e_i,beta_i` and also `r=1`. The conclusion
++is a universal terminal carrier, not its exclusion.
++
++**Why uncovered:** the common-leading-form packet supplies the initial
++source coefficient relation and bounds. The reviewed terminating shear and
++Moskowicz adapter are explicitly formulated for the `q=1` terminal carrier.
++Reconstruct their combination in `S`; transferring chart degrees is not a
++substitute. The active residue worker restricts chart support, not this
++source-degree reduction.
++
++**Closest hostile control:** the `q>1` deck-character calculation is fully
++compatible with exact Jacobian, and the all-chart intersection is `A`, not
++`S`. Neither is an obstruction to this adapter or a proof of exclusion.
++
++**First decisive checkpoint:** prove one divisible-degree target shear
++strictly lowers the sum of the two positive source `y`-degrees while
++preserving all source-image membership rows, including at quotient points.
++Then check the exact hypotheses of the already reviewed degree theorem on
++those source degrees. A use of `deg_c` as `deg_y` without its substitution
++proof, loss of a source-invariance row, or a source change that alters the
++frozen chart data falsifies the proposed adapter.
++
++**Worker split:** yes, into shear termination and the literal source-degree
++adapter. One lead owns their same-pair composition; no new coefficient search
++or chart selector belongs to this task.
++
++## 2. Sufficiency of complete residue vanishing
++
++**Consumer and ownership:** `W16_SCOPE_ASSEMBLY`; reserve mechanism test.
++The controller should give this exact statement to the active weighted-residue
++author first. A second author is justified only if that author does not own
++the gluing question.
++
++**Exact implication to prove or refute:** for an affine normal BGV extension
++`X=A2 open in Y`, with its complete quotient singularities and an SNC
++resolution `Ytilde` whose full boundary is `E`, suppose `dx wedge dy` extends
++regularly and every normal residue of `x dy` on `E` vanishes. Does there exist
++one `H in C[x,y]` such that `x dy+dH` is regular on `Ytilde`? Use this weaker
++geometric category; assuming the global Keller primitive identity would make
++the requested conclusion an existing theorem.
++
++**Why uncovered:** the volume packet proves necessity and constructs `H`
++from `P,Q`. It does not prove that the geometric residue conditions suffice.
++A positive result would retire further unweighted principal-part searches
++after complete residue vanishing. A negative result must identify a global
++gluing obstruction in this same category. Neither result alone excludes a
++source. Weighted forms can still have additional residue conditions.
++
++**Closest hostile control:** `x=t^-1, y=t+z*t^2` has regular volume but
++`Res(x dy)=1`; it defeats a volume-order-only argument and fails the new
++hypothesis. Individual Laurent antiderivatives do not establish simultaneous
++polynomial regularization.
++
++**First decisive checkpoint:** obtain the exact local polar-primitive
++sequence at smooth boundary points and crossings, and identify the resulting
++global gluing class, including exceptional curves above quotient points.
++Check whether affineness and the actual singularity hypotheses annihilate
++that class. A surviving class in this category refutes sufficiency; a proof
++using only the individual chart residues while omitting exceptional curves
++does not reach the stated checkpoint.
++
++**Worker split:** yes, local pole removal and global gluing, with the same
++resolution and complete boundary fixed. Do not split into new trace, norm,
++Fitting, and determinant reformulations.
++
++## 3. Completion of the two remaining [3,1] branches
++
++**Consumer and ownership:** `W16_INTEGRALITY`; retain the two active authors
++under the existing `strict-membership` synthesis owner. Launch no duplicate.
++
++**Exact implication to prove:** in the selected carrier, for every even
++`d>=4` and coprime `h,k>=2`, the reviewed `[3,1]` profile together with all
++power, Jacobian, and literal membership rows implies `kappa=0`. The remaining
++cases are `c2!=0`, and `c2=0` with exactly one of `a_0,b_0` zero. The latter
++forces the other bottom coefficient to be linear. Both cases must be settled
++for this profile theorem; neither settles universal W16 coverage.
++
++**Why uncovered:** the reviewed endpoint divisibilities and degree bounds
++are necessary conditions. They neither propagate through all intermediate
++rows nor exclude the one-bottom-zero stratum. They also show that treating
++`c2` as a freely assignable coefficient is invalid.
++
++**Closest hostile controls:** complete zero-J power/membership arrays and
++the compatible nonzero-J first rows. They test methods, not source
++realization. The source-covered `d=2` calculations are not fresh source
++targets; retain `d>=4` throughout this theorem.
++
++**First decisive checkpoint:** each author must name and prove the first
++new propagation lemma joining its constrained bottom coefficients to the
++same intermediate arrays and fixed top coefficients. For the zero branch,
++retain the forced linear endpoint; for the nonzero branch, retain both
++Wronskian divisibilities, including the low-degree endpoint case. A fixed
++prefix, a bounded-degree run, or a lift along only one zero-J component
++cannot establish the all-degree theorem. A complete compatible array would
++refute the exclusion; a shorter surviving array only refutes the claimed
++propagation lemma at its stated scope.
++
++**Worker split:** yes, exactly the two existing strata, or a named
++propagation sublemma within one stratum. The owner must integrate their
++exhaustiveness and identical R/J/H conventions.
++
++## Work not replenished
++
++Do not create another task to recompute the norm divisor, prove that the
++Fitting class is nonprincipal, or repeat `b_e=0` in the reviewed `q=1`
++cases. A source-derived infinity bound or a theorem forcing the actual
++Fitting class to vanish would be new, but no such premise is supplied by
++this refresh. These are not ready contradiction arguments.
++
++The trace-dual result remains unpromoted. The controller reports a fresh
++challenge to the trace-membership bridge and an author repair in progress;
++the named review file was absent when this memo was frozen. The consulted
++author addendum is supplemental evidence, not a passed review. Do not
++duplicate that repair or use its claimed equality as an established premise.
++Every decisive new theorem still requires fresh independent Luna review.
+diff --git a/research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/freeze.json b/research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/freeze.json
+new file mode 100644
+--- /dev/null
++++ b/research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/freeze.json
+@@ -0,0 +1,79 @@
++{
++  "schema": "advisory-strategy-freeze-v1",
++  "created_utc": "2026-09-25T15:14:10.717276+00:00",
++  "base_commit": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
++  "head_at_freeze": "bb3bd1a3ab9a2deb78917c37715110999ae7828f",
++  "scope": "W16 advisory strategy after the five reviewed bb3bd1a3 packets; no mathematical promotion",
++  "stale_snapshot": {
++    "commit": "770d870f66b58c6869f3ddec12554760425113af",
++    "role": "controller-reported Sol snapshot; ancestor of base; contents not used"
++  },
++  "input_manifest": {
++    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/input-records.json",
++    "sha256": "c54382aba67cb9f7ca62053fc38bfc4c33efb106fb2838806e451b5ead82a211",
++    "inputs": 45,
++    "base_matching": 40,
++    "worktree_supplemental": 5
++  },
++  "worktree_input_patch": {
++    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/worktree-inputs.patch",
++    "sha256": "7c1b85621badd4097783d90c4c8753c1c8d1e10e4faba3ec0cae01b1766f6089",
++    "semantics": "Exact contextual worktree changes relative to base; no unrelated worktree edits included"
++  },
++  "refreshed_contextual_input": [
++    "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md"
++  ],
++  "refresh_note": "The author trace addendum changed during freezing. Its revised text was reread and these exact bytes were captured; it remains unpromoted.",
++  "memo_outputs": [
++    {
++      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/strategy-memo.md",
++      "sha256": "2a6b6f4d995a9765394167c3561ca2f99f4c897eaf72e229c49890beb7abafed"
++    },
++    {
++      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/task-context.md",
++      "sha256": "aded7730f4d2371ef8c0fb4673c606ed4ce8a38f080450d99fbb61d0c8bdeed4"
++    }
++  ],
++  "candidate_patch": {
++    "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-bb3bd1a3/candidate.patch",
++    "sha256": "812d08fda9399e0cf327c8e794f197dac1b7feee18f936fedf3d3a18061e46f2",
++    "semantics": "Exact new memo and controller-context bytes; freeze and input manifest excluded to avoid a circular digest"
++  },
++  "advisory_tasks": [
++    {
++      "id": "uniform-source-terminal-adapter",
++      "consumer": "W16_SCOPE_ASSEMBLY",
++      "ownership": "controller assigned to completed two-prime author"
++    },
++    {
++      "id": "unweighted-primitive-sufficiency",
++      "consumer": "W16_SCOPE_ASSEMBLY",
++      "ownership": "reserve; reconcile with active weighted-residue author before another assignment"
++    },
++    {
++      "id": "full-array-31-endpoint-lifts",
++      "consumer": "W16_INTEGRALITY",
++      "ownership": "two existing c2 authors; existing synthesis owner"
++    }
++  ],
++  "trace_review": {
++    "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-independent-luna/review.md",
++    "present_at_freeze": false,
++    "status": "unpromoted; challenge received from controller; local author result and addendum are contextual only"
++  },
++  "verification": {
++    "kind": "artifact integrity and prose checks only",
++    "input_hashes_rechecked": true,
++    "primary_inputs_equal_base": true,
++    "patch_reconstruction": "All five supplemental worktree inputs and both memo outputs reconstructed byte-for-byte in a temporary directory; all 40 pinned inputs match the base and current source bytes.",
++    "prose_check": "check-headings.py PASS",
++    "mathematical_re_review": false,
++    "authoritative_files_edited": false,
++    "committed_or_pushed": false
++  },
++  "latest_author_packet": {
++    "path": "research/jobs/W16/uniform-chart-exact-j/qgreater-beta-residue-20260925/result.md",
++    "sha256": "5a1f467175789610979514f8461d4af417ad6e51d147c0a9d96d8ef01e0e4556",
++    "status": "unreviewed profile-level evidence only"
++  }
++}

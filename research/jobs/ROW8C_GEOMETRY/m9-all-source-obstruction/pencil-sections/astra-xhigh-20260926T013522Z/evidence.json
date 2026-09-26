@@ -1,0 +1,33 @@
+{
+  "scope": "Exact local-model and scalar-source control only; no Keller pair",
+  "intersection_orders": {
+    "simple_same_chart": 12,
+    "simple_other_chart": 11,
+    "cusp_same_chart": 24,
+    "cusp_other_chart": 22,
+    "mutated_coincident_cusp_direction": 27
+  },
+  "forced_conductors": [
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    170
+  ],
+  "forced_delta": 337,
+  "control_degree": 46,
+  "squarefree_gcd": "1",
+  "boundary_restrictions": [
+    "-7*w**2*(8*w**2 + 1)/16",
+    "-(56*w**4 + 119*w**2 + 64)/16"
+  ],
+  "cusp_equation": "(1+t^2*w)^3*w^2-t^3",
+  "control_terms": 154,
+  "vertical_line_cofactor_degree": 16,
+  "positive_on_line_J": "1",
+  "positive_on_line_cofactor": "x^2+1",
+  "mutated_on_line_J": "1+2*x",
+  "mutated_cofactor_degree": 3
+}

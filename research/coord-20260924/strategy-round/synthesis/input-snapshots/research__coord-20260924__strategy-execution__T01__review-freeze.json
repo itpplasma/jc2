@@ -1,0 +1,14 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/T01/result.md",
+  "files": {
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "research/coord-20260924/r4-r5-coverage/dependencies.md": "0c0af46bcac96608865c6d105512f4fc976a09a35228c89c4aad202fc6b3d28f",
+    "research/coord-20260924/r4-r5-coverage/freeze.json": "392735e1032c04787a55f13c771cead8316bfbd89b5c9851e1b51d21c74decd9",
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/review-luna-low.md": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+    "research/coord-20260924/strategy-execution/T01/result.md": "6d43d4c5a6720c7cf584cc3edea7ccaf1655350d00921f7b174e3989f678b51b"
+  },
+  "purpose": "Fresh independent Luna review freeze; non-authoritative.",
+  "worktree_patch_digest": "b5dd1789c66bf3158f88a46c5e359b5b8da3272c5e156019c5325ac14c66e8e4"
+}

@@ -1,0 +1,18 @@
+{
+  "base_commit": "5279953d1c9be48579ffd6098ef8a9e6c5ee6d49",
+  "claim": "For q>=3, the source bracket induced by {X,Y}=1 on A=C[Y,Z,B]/(Y^qB-Z(Z-(-1)^q)) has generator brackets (2), a smooth everywhere nondegenerate Poisson tensor, and Hamiltonian derivations (4). Arbitrary bracket-one pairs remain a restricted Keller problem.",
+  "scope": "Conditional exact Poisson calculus on the reviewed pure-beta intersection presentation; no chart admission or bracket-one exclusion.",
+  "candidate_patch": "research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-poisson/candidate.patch",
+  "candidate_patch_sha256": "f943ee5e4b32ae284c8bc78b1afeaac1a7b49e4345cd8bc311b197741be7a01c",
+  "result": "research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-poisson/result.md",
+  "result_sha256": "9f13235f23bac6d2339ef08c6474eb744ba5284e5d4f873edc46eb473c8b79ee",
+  "inputs": {
+    "research/jobs/W16_REFILL/general-q-source-intersection/e1-pure-beta-ring/result.md": "002b528d9f4aae3bcb4f51235881e76633f4171ad5f443bf7e6e0c39113807a3",
+    "research/jobs/W16_REFILL/q2-even-diagonal/b2-class-entry-diagonal/result.md": "509eb368fcf150846b02e48d0c5b5136dd14bad7c2110d207850e3a7f5a9deba"
+  },
+  "nonclaims": [
+    "No actual chart admission",
+    "No bracket-one exclusion for arbitrary polynomials",
+    "No W16 or JC2 conclusion"
+  ]
+}

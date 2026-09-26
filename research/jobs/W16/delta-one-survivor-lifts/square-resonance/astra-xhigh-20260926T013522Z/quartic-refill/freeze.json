@@ -1,0 +1,28 @@
+{
+  "status": "AUTHOR-LEVEL; pending fresh independent Luna review",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "scope": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/quartic-refill",
+  "patch_sha256": "41664e8aefa8868896a786c40f541cacb2a2ab5c2bcb51b45b8ab4350e51aa2c",
+  "patch_files": [
+    "result.md",
+    "verify.py",
+    "proposed-refill.md",
+    "input-provenance.json",
+    "verification.json"
+  ],
+  "files_sha256": {
+    "result.md": "bc996596043862b8258c56081bb45eefb441ac805882f9fd4b6edfc925c0eaab",
+    "verify.py": "a51a8844c30c1ac3fa80821210733c0de0eebc8d653cadbf84b5c0bbc0ff302b",
+    "proposed-refill.md": "c04358a9ab37fc45708674cb218adadaa59a1ab8d88ed6592a7012ea9a62968c",
+    "input-provenance.json": "7c3d0d0f753e75ec4410a840c40b255830a41014034a280b71e3cee94af40a1d",
+    "verification.json": "2cd33c7de2a9903ec8c32670ab0058190950b57a39c50eccd84210121bfeee1e"
+  },
+  "patch_replay": "PASS: git apply --check, scratch apply, and byte-identical hashes",
+  "mathematical_verifier": "PASS; see verification.json",
+  "review_required": [
+    "same-source chart membership",
+    "all equilibrium degeneracies",
+    "formal-to-polynomial eigenfunction transfer"
+  ],
+  "no_commits_or_promotion": true
+}

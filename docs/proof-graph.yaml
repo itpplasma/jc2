@@ -88,7 +88,7 @@ metadata:
     - [finiteness-only quotient-germ obstruction, retired, 'W16_SCOPE_ASSEMBLY; finite invariant germ at g=2, e=3k']
     - [beta-free lower-row subtraction, retired, W16_SCOPE_ASSEMBLY; shared-rho lower row]
     - [content-fibre joint divisibility system, admitted, W16_INTEGRALITY; content-fibre-joint-elimination]
-    - [missing-prime count premise r>=2, admitted, W16_SCOPE_ASSEMBLY; boundary-prime-count; two-prime-coefficient-coupling blocked on it]
+    - [missing-prime count premise r>=2, admitted, 'W16_SCOPE_ASSEMBLY; boundary-prime-count; two-prime-coefficient-coupling was blocked at replenishment; 26 September scope correction releases its conditional r>=2 branch while singleton assembly stays open']
     probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full Keller-source realizations.
   last_strategy_round:
     date: '2026-09-25'
@@ -1581,7 +1581,7 @@ nodes:
     singularities, regular dx wedge dy and vanishing normal residues imply a global polynomial primitive for x dy.
     For an actual Keller pair this adds no consequence: the known P dQ-kappa*x dy identity already supplies that
     primitive.
-  next_test: For an actual q_i>1 chart, combine the terminal source profile G>=3 with every exact membership row and the source Jacobian to prove incompatibility or produce a full compatible array. For q=1, eliminate the remaining nonzero-J R/J/H systems. Independently, seek a source-side all-order producer of literal reciprocal integrality or an impossible condition on the complete boundary data. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
+  next_test: For an actual q_i>1 chart, combine the terminal source profile G>=3 with every exact membership row and the source Jacobian to prove incompatibility or produce a full compatible array. For q=1, eliminate the remaining nonzero-J R/J/H systems. Conditional multi-prime coefficient exclusion may assume r>=2 and use the reviewed same-source adapter; it needs no universal prime-count theorem, while singleton assembly remains open. Independently, seek a source-side all-order producer of literal reciprocal integrality or an impossible condition on the complete boundary data. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
   evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN

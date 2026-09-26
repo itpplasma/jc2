@@ -1,0 +1,127 @@
+{
+  "status": "AUTHOR-LEVEL; independent review required",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "job": "W16_REFILL/boundary-prime-count/single-prime-chart-class",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "literature/borisov-gabber-vasiu-2026-endomorphisms.pdf",
+      "sha256": "814c3f2572f660a47778663384077d6357e9947f1585c1e16372f6cdbe138425",
+      "provenance": "existing untracked primary PDF or reproducible extraction; pinned by SHA-256"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/sources/bgv-local.txt",
+      "sha256": "5c6289400332d114d8adfade5535ffc71d677026ba85b28610545428071c8dfa",
+      "provenance": "existing untracked primary PDF or reproducible extraction; pinned by SHA-256"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/result.md",
+      "sha256": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md",
+      "sha256": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md",
+      "sha256": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md",
+      "sha256": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md",
+      "sha256": "8c3c0aeec1950ccc8657d1e1a79a4faab0e3349fa19d4f57ece6f7420aaf38f8",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/review-independent-luna-low-20260925/review.md",
+      "sha256": "5bc7b92d2c71a5dd3bf75692bb2204fd387baefcfa3dd5e7c230014bada75751",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/result.md",
+      "sha256": "4b1d2150e8c25db92a7ba0aae66902ead2136a1439361820871818addcb2fbf3",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/beta-residue-adapter/review-independent-luna-low-20260925/review.md",
+      "sha256": "4e3d49355f43208f17811228674afcba20854929b5084cd9a0cb1e118489e7e2",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/review-independent-codex-20260925/review.md",
+      "sha256": "f4ab8ed997b7f5b706b93d62a14d171e133cff8aa9a21f3d1b4926b77e53c634",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md",
+      "sha256": "0d3fcf1da2d8466f23eed0aabcf990acea3063451be2d26d5b0190418a2cc3d4",
+      "provenance": "exact base blob"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md",
+      "sha256": "15d45e4f31eb15199ab4baa5611fbfa4bbd325a320d1e05ee31b31aa5d68d361",
+      "provenance": "exact base blob"
+    }
+  ],
+  "primary_source": {
+    "version": "arXiv:2609.05746v1, 4 September 2026",
+    "url": "https://arxiv.org/abs/2609.05746v1",
+    "extraction": "pdftotext -layout literature/borisov-gabber-vasiu-2026-endomorphisms.pdf OUTPUT.txt",
+    "extraction_reproduction": "byte-for-byte equal"
+  },
+  "capsule": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/worker-4-scratch/capsule.yaml",
+    "sha256": "f9986da00a5de9d175bef27f535feee7e486d6ed06864fc3a0b80018cf5dc1a6"
+  },
+  "outputs": [
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "98378920ac3468d9f8292aea1b5dbf597e9cd412b5afdb54ef4c28a357facdee"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/astra-xhigh-20260926T013522Z/oracle.py",
+      "sha256": "de41e03a9e64796cbac6fd9db9d9cfd7cc59622ff1a0890b1d81cbe3969705fe"
+    }
+  ],
+  "worktree_patch": {
+    "path": "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/astra-xhigh-20260926T013522Z/candidate.patch",
+    "sha256": "a74948a8e67577e62cab60e53ecab6c739c88eca930445c9c2f94bce55beda4e",
+    "scope": "Exact uncommitted result.md and oracle.py. Tracked input files match base; pre-existing external PDF and text are separately hash-pinned."
+  },
+  "oracle": {
+    "command": "timeout 120s python3 oracle.py",
+    "working_directory": "/home/ert/proj/jc2/research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/astra-xhigh-20260926T013522Z",
+    "status": "PASS",
+    "range": "2 <= n <= 6; no universal inference from bounded computation",
+    "stdout_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/worker-4-scratch/oracle-output.json",
+    "stdout_sha256": "529ddf58ca19f39c8efbaecd2427e2608b8f6e4dc8be87773c6bf0086c0dc150"
+  }
+}

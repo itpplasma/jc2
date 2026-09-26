@@ -71,17 +71,16 @@ Control/stop: candidate 03 and archived B0 finite-jet adjunction-sign controls.
 Stop if the sum is RH or if cofactor poles have no independent bound. Output:
 one signed inequality with every correction, or its first exact obstruction.
 
-### 05 — Double-root cusp and source-plane adjunction — READY
+### 05 — Double-root cusp and source-plane adjunction — NARROWED
 
-Claim to test: the forced `(I,e)=(2,3)` branch gives a genus/proximity
-constraint beyond the known degree floor, when put on the same source factor
-as specified simple-root branches.
-Consumer: the blockwise partition/genus/residue-degree coupling.
-First checkpoint: compute its actual infinitely-near multiplicity sequence
-and canonical contribution; retain all later source blowups and other places.
-Control/stop: `m9_source` already proves one cusp and `sum d_B>=16`.
-Stop if only that floor is reproduced or if arithmetic genus is equated to
-normalization genus without subtracting all singularity corrections.
+The local normalizer-chart cusp is correctly `(2,1,1)` with delta 1, but its
+image in the degree-`d_B` source plane has multiplicity 4 and delta 17. The
+corrected RH/adjunction identity is conditional on the marked roots belonging
+to one actual source factor. Existing degree floors imply its coarse numerical
+condition for `r>=3`, but not for `r=1,2`; no factor grouping or partition
+exclusion follows. The original source-plane delta-1 formula is withdrawn.
+See `children/shortlist-05-double-root-cusp/corrigendum-20260925.md` and its
+independent audit in `review-second-independent/review.md`.
 
 ### 06 — Retained punctures versus seven marked branches — READY
 
@@ -106,17 +105,16 @@ Control/stop: the archived `unbounded_support` family has a critical point
 on x=0 for every mate but is only one ansatz. Stop if the alleged invariant
 depends on a bounded tail cutoff or that chosen family.
 
-### 08 — All-layer Laurent Jacobian compatibility — READY
+### 08 — All-layer Laurent Jacobian compatibility — CLOSED / SCOPED NO-GO
 
-Claim to test: the exact coefficient system in `t,D`, subject to the source
-cone, has a degree-independent conservation identity coupling positive and
-negative layers of both outputs.
-Consumer: global source restriction beyond chart jets.
-First checkpoint: start from the archived exact coefficient equation K,
-transport it to both actual chart centers, and derive one relation involving
-an otherwise invisible positive layer. Control: `unbounded_support` and
-the source-jet candidate. Stop if only a finite jet or the already known
-coefficient tower is recovered. Output: a new all-layer identity or no-go.
+The proposed coefficient projection does not give an all-layer restriction.
+After imposing all four inequalities of the source cone, only `(k,m)=(-2,1)`
+and `(3,-1)` have nonzero weight; the scalar is exactly `J(P,Q)(0,0)=1`.
+The full Laurent equation and both chart transports remain valid, but this
+projection adds no constraint beyond the given Jacobian equation and cannot
+gate finite-support elimination. See
+`children/shortlist-08-all-layer-jacobian/corrigendum.md` and its independent
+review in `review-independent/review.md`.
 
 ### 09 — Embedded-source finite jets, repair and fresh review — COMPLETE
 
@@ -233,7 +231,9 @@ Stop if the answer has exactly the same unknown omitted-place sum.
 
 ### 19 — Finite support gate before elimination — GATED
 
-Gate: new source-boundary or all-layer bound from 01, 07 or 08.
+Gate: a reviewed source-specific support/boundary bound from 01 or 07, or a
+genuinely new exact-J invariant. The task-08 scalar projection is retired: it
+equals `J(P,Q)(0,0)=1` and supplies no support bound.
 Claim: that bound gives a finite original polynomial support specification
 containing every source in the declared m9 subcase.
 Consumer: a justified exact coefficient elimination.

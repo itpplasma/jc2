@@ -1,0 +1,170 @@
+{
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review required",
+  "worker": "3.5",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "job": "W16_REFILL/interior-cancellation-obstruction/principal-cover-gluing-class",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "frozen_at_utc": "2026-09-26T01:45:27.147810+00:00",
+  "capsule_command": "python3 scripts/proof_context.py job W16_REFILL/interior-cancellation-obstruction/principal-cover-gluing-class",
+  "scratch_capsule_sha256": "0f316dc96fbef977c1b7910dfac639e6b6bd303417eb4e6e5fae0821c820b2f3",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "matches_base": true
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "matches_base": true
+    },
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "matches_base": true
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "matches_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_base": true
+    },
+    {
+      "path": "scripts/proof_context.py",
+      "sha256": "6cb9aab123c69d2b0497e1e29d06b4d7ff64e11412f41abbab439d91ce3d9f9b",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md",
+      "sha256": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/correction-addendum-20260925.json",
+      "sha256": "126242ddd435a22ca3a8c47ba8c49fd29e9545c8bc33fe0b53840a8cef364ccd",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md",
+      "sha256": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/result.md",
+      "sha256": "deb8e45113cf30944376bb6ba41c7932e7ed2a463224fc0421ced6a9c9936cb9",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/review-independent-luna-low/review.md",
+      "sha256": "21004557661e6ffc47fcd15b0d8e27347203976399a446a570beaa930a6ee7a9",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md",
+      "sha256": "1049853fb4941e486af7fda0b81120e060ecdf11f8782b2b25b35cd5661c718a",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/review-independent-luna-low/review.md",
+      "sha256": "bbc4a03cc6aee16f7d6189d28f41b411cbd3957d257ddcccf2f17e8965e5bf80",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/addendum.md",
+      "sha256": "121aa85747cd97fe5f22b6a3730c988b9252338370b55d4d2b03a7b5219a72ab",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/integral-generator-derivative-continuation-20260925/review-independent-luna-low/review.md",
+      "sha256": "116f82f01dc3780654feac735fbfd47192056ada7bb98556233cd0d5802ace67",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/result.md",
+      "sha256": "7b1b4d6d7bdd34eea9846674c64c5b3effa6d26fa30ae3453a19f7230a5822d6",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/addendum-trace-localization-20260925.md",
+      "sha256": "53e87f1cfa53865126741c093532df65f55cfdee8ec34f02a0b48e9a10affe6e",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/trace-dual-defect/review-addendum-independent-luna-low/review.md",
+      "sha256": "d18aad952101367df731147dbd0a93245d5ee228ac2a4b908bcea35b7a6520f5",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/result.md",
+      "sha256": "8c3c0aeec1950ccc8657d1e1a79a4faab0e3349fa19d4f57ece6f7420aaf38f8",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/children/uniform-quotient-fitt-20260925/result.md",
+      "sha256": "35b5244bfb2730c8e7a25931a11b3b2233749bd8059ae86b000c3672a98b387c",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/ramification-fitting-ideal/children/uniform-quotient-fitt-20260925/review-independent-luna-low/review.md",
+      "sha256": "6bf87b7b850547e8165ea7d6d29c4832e3c8aee047248a38ff43ea4798554454",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/result.md",
+      "sha256": "be9977830bce77c808379002de4e56d9c7366afbcce6ae01a742f3f8193770a6",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator/children/hostile-valuation-ledger/result.md",
+      "sha256": "e5f1ed3ef00c06268cde7e182c5853dd3f6f17201f9cc39693972127d7d45b05",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/finite-quotient-germ/result.md",
+      "sha256": "234a5854eabfbad2c5e3cbc48be8c61a33e226f6883e7ce64f01cc7a977ab459",
+      "matches_base": true
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/result.md",
+      "sha256": "aa9767393d24b479d12c5f17616314b92a010c59f9d92a3b59ae10ab7c1a163e",
+      "matches_base": true
+    }
+  ],
+  "selected_input_worktree_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "outputs": [
+    {
+      "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/principal-cover-gluing-class/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "2b62f3b2a383ef8642e9d21f2c7e3a498a64863b2910a48e61e8e0a0c5ce6150"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/principal-cover-gluing-class/astra-xhigh-20260926T013522Z/verify.py",
+      "sha256": "8ad8073505bde97eeff847c35514ec4f97fe8083cfc51fcc4c007b23a9079ed3"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/principal-cover-gluing-class/astra-xhigh-20260926T013522Z/verification.json",
+      "sha256": "7eb4509cb20336f7a6fc1a2b33b66907fc8e87812badd7bd01fe08753254ee33"
+    }
+  ],
+  "output_patch_sha256": "cea03a8d5979a76051fdc95e8f540bd00afc936c7075b820c04c78192ffa4704",
+  "output_patch_method": "Concatenate stdout of git diff --no-index --binary -- /dev/null PATH for outputs in the listed order; paths are repository-relative. Patch digest covers exact new files, not unrelated concurrent edits.",
+  "verification": {
+    "command": "timeout 120 python3 research/jobs/W16_REFILL/interior-cancellation-obstruction/principal-cover-gluing-class/astra-xhigh-20260926T013522Z/verify.py",
+    "coefficient_field": "QQ",
+    "result": "PASS",
+    "universal_claim_basis": "written proof; finite exact computations are hostile controls only"
+  },
+  "shared_state_writes": false,
+  "commits_or_pushes": false,
+  "review_scopes": [
+    "completed codifferent adapter including quotient chart/source distinction",
+    "continuous derivative image under completion",
+    "Hilbert basis coefficient extraction and exact generator count",
+    "saturation and normal-domain gluing criterion",
+    "finite-germ sharpness control and non-realization caveat"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "command": "python3 research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/quartic-refill/verify.py",
+  "exit_code": 0,
+  "status": "PASS",
+  "verifier_sha256": "a51a8844c30c1ac3fa80821210733c0de0eebc8d653cadbf84b5c0bbc0ff302b",
+  "oracles": [
+    "chart transport",
+    "raw equilibrium determinant",
+    "exceptional degrees",
+    "rational coordinate identities",
+    "Keller / nonconstant-J / zero-J / mutation controls"
+  ],
+  "finite_spectrum": [
+    {
+      "weights": [
+        2,
+        3
+      ],
+      "degree_cap": 9,
+      "dimensions": {
+        "2": 0,
+        "3": 1
+      }
+    },
+    {
+      "weights": [
+        3,
+        2
+      ],
+      "degree_cap": 9,
+      "dimensions": {
+        "3": 0,
+        "2": 1
+      }
+    }
+  ],
+  "limit": "This records the successful local run; the finite spectrum check is not a universal proof."
+}

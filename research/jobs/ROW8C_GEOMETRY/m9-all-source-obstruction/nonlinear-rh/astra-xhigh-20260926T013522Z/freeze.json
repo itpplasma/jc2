@@ -1,0 +1,67 @@
+{
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review pending",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "inputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/result.md",
+      "sha256": "d5f0b0e5ac97ee301e0567b0b1158d3e2408c3916bc1519e53c5c58c099ee5e8",
+      "matches_base_blob": true
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-repair-luna/review.md",
+      "sha256": "db64c9c22da325b3bc9c96f0ffb59b66360fbdcfdf67761d5e8cefe04d6380cb",
+      "matches_base_blob": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/continuation-20260925/result.md",
+      "sha256": "2cd6cdf4456c95b04854f4ac6fcf17a9494873049d8aa1628dd9567d3b403e71",
+      "matches_base_blob": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-independent-luna-20260925/review.md",
+      "sha256": "2df7d61e2dd93ade2444849ca52214f77f52b3db6f6a83bb1ae3cce745e1cedc",
+      "matches_base_blob": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/result.md",
+      "sha256": "39daebf147889f1d8d3ac5893af6e1662fcce168928540c3ed4e7b5d108febac",
+      "matches_base_blob": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/source-polynomiality/review-luna-low/review.md",
+      "sha256": "cfc00fc048df4374e7e249a90feb11d8efe4c3073296cecb7d26eebb1055006d",
+      "matches_base_blob": true
+    },
+    {
+      "path": "research/jobs/W16/unweighted-residue-primitive-20260925/result.md",
+      "sha256": "66d9cae2172c08861dacf705c32e044a29a101638874970b408e356a70957be7",
+      "matches_base_blob": true
+    },
+    {
+      "path": "research/jobs/W16/unweighted-residue-primitive-20260925/review-independent-luna-max/review.md",
+      "sha256": "a1ad085bf238f65dfae258f4e19a19174b206a0e54742509efceadceec7c798e",
+      "matches_base_blob": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "4d57cf94e9de764767c25160c888debe712d9b3f9291d32d27dcfb39901e679d"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/verification.txt",
+      "sha256": "f320ca29de73b1cf6373c7d110dafa0cddd81db0f04ec22a8106056e7fd92cf8"
+    },
+    {
+      "path": "research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/verify.py",
+      "sha256": "0dc55a7c93118516c3b6e8a2bd7ed64a9e4cefada030a5679f4577dc33fea084"
+    }
+  ],
+  "worktree_patch": {
+    "sha256": "ed8257841f448ce2ce75e537e6a5555de0868e825609da4320455035b9b3ba10",
+    "recipe": "Concatenate stdout of git diff --no-index -- /dev/null PATH for the outputs in lexicographic path order; freeze.json is excluded. All outputs are new files relative to the base."
+  },
+  "oracle": "python3 research/jobs/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/astra-xhigh-20260926T013522Z/verify.py",
+  "oracle_scope": "Exact control identities over Q and Q(i); universal proofs are in result.md."
+}

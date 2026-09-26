@@ -1,0 +1,138 @@
+{
+  "status": "AUTHOR-LEVEL; independent review pending",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "job": "W16_REFILL/boundary-prime-count/prime-count-from-extension-degree",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+      "bytes": 1950,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+      "bytes": 583,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+      "bytes": 4758,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "bytes": 4381,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260925/result.md",
+      "sha256": "0d3fcf1da2d8466f23eed0aabcf990acea3063451be2d26d5b0190418a2cc3d4",
+      "bytes": 4752,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/continuation-c1feaf2/children/shared-rho-lower-row/result.md",
+      "sha256": "15d45e4f31eb15199ab4baa5611fbfa4bbd325a320d1e05ee31b31aa5d68d361",
+      "bytes": 7860,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/result.md",
+      "sha256": "26aa10559aa72c2f80293e6b3f2a0f34d4e178b1fdd706588cab59659208ef41",
+      "bytes": 8978,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/review-independent-luna-low-20260925/review.md",
+      "sha256": "25270d888f313ea9d1db53d49f239183a34335ad25e0bec8eca2b48f469ec354",
+      "bytes": 1276,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/result.md",
+      "sha256": "be9977830bce77c808379002de4e56d9c7366afbcce6ae01a742f3f8193770a6",
+      "bytes": 6574,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "d5fbf531ed10f377201aa4ea53f9534593d1f4047196d308206d5d1b6ba1cffc",
+      "bytes": 2754,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-20260925/result.md",
+      "sha256": "9ad886583838061aadc7cbec9faf10a8571ac667d34c33301f0ebd6d62688391",
+      "bytes": 10583,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/source-open-ideal-review-20260925/review.md",
+      "sha256": "bef4da61dff98366bd610204598d80ff901032b0005eea1a2feda702367a3647",
+      "bytes": 7232,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/actual-overlap/result.md",
+      "sha256": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6",
+      "bytes": 6980,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/actual-overlap/review-independent-luna/review.md",
+      "sha256": "1afdb5c24ab505c7c89c99cbab5ed4ac937893f5de69c41e8e96df8ff3cdb12c",
+      "bytes": 5997,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "research/autonomous-20260922/singular-chart/review-luna/review.md",
+      "sha256": "47f7cad698f8624ea6aaac36a771c5a85c89bab709a188e052a8819d88516a27",
+      "bytes": 15531,
+      "matches_frozen_base": true
+    },
+    {
+      "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/worker-5-scratch/capsule.yaml",
+      "sha256": "96a480e1e44fe6065126e773044dccaba84112a7cf52d0c33ee491a888e7c886",
+      "bytes": 36157
+    },
+    {
+      "path": "/home/ert/.codex/skills/math-frontier/SKILL.md",
+      "sha256": "9c005138a2048f4abec734e03d4d4dab0dccc80ec44a927c82efaa2d08e734e6",
+      "bytes": 5828
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/prime-count-from-extension-degree/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "bf897018de487841cb378f513abcafb027f6500b4a7484ab800096bced4d8bfe",
+      "bytes": 11822
+    },
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/prime-count-from-extension-degree/astra-xhigh-20260926T013522Z/certificate.py",
+      "sha256": "b71b5ab16e16502f2a2c768dc883105b547735c8b97249d6590606212ca5d098",
+      "bytes": 2413
+    },
+    {
+      "path": "research/jobs/W16_REFILL/boundary-prime-count/prime-count-from-extension-degree/astra-xhigh-20260926T013522Z/certificate.json",
+      "sha256": "1d853bab91a8c6fa9348fb2e536aec9e975e5ee0d7f932bd8dd1651e73132118",
+      "bytes": 2207
+    }
+  ],
+  "worktree_patch": {
+    "scope": "Only the three output files listed above; unrelated edits excluded.",
+    "sha256": "42d65f0fcbf0d8a716f7841e3198e34353cbbd830a2a213105d08481fee107e9",
+    "bytes": 18227,
+    "scratch_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-5/worker-5-scratch/candidate.patch",
+    "recipe": "Concatenate git diff --no-index -- /dev/null PATH for the three outputs in listed order, from repository root. Freeze manifest excluded to avoid self-reference."
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/W16_REFILL/boundary-prime-count/prime-count-from-extension-degree/astra-xhigh-20260926T013522Z/certificate.py",
+    "exit_code": 0,
+    "domain": "Exact QQ and QQ(tau), degrees 2,3,4,5,7,11; no universal inference from finite checks."
+  }
+}

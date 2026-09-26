@@ -1,0 +1,53 @@
+{
+  "job": "W16_REFILL/delayed-cohomology-return/resonant-kernel-membership",
+  "worker": "4.3",
+  "model_requested": "Astra xhigh",
+  "consumer": "W16_INTEGRALITY",
+  "status": "AUTHOR-LEVEL: GENUINE NARROWING",
+  "review": "PENDING independent Astra xhigh; no agent spawned",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "head_at_freeze": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260924/queue/w16/strict-residual/result.md": "22bc4a8f53e8527ce1f03e51f457ff024066246e6080b2a30bfb592742f4fd8f",
+    "research/coord-20260924/queue/w16/two-chart-algebra-pilot/result.md": "2cbb9272dfadf3ca7923d70f2f5c51206fcdc5785a76df0e3ec120949d24d4b2",
+    "research/jobs/W16/strict-delayed/common-root-network/result.md": "ef71071760133d0ecb0517e8a8a8a91ffd6420959cdf7d718438dae540194a4a",
+    "research/jobs/W16/strict-delayed/common-root-network/review-independent-luna/review.md": "ca0607aaa0424adce8d90959b1fda023c680c681928112454d7c20c4fbb1fdd4",
+    "research/jobs/W16/strict-delayed/homogeneous-chain/result.md": "41ce6d7af1332bf3fdd748e08316459531ba67c1390cc66e188462d64718f740",
+    "research/jobs/W16/strict-delayed/resonant-constants/result.md": "6a8d7df0b395e4d349c4ddaad5c1b42148ee6c59561d7f6421c54a58ca8411b1",
+    "research/jobs/W16/strict-delayed/resonant-constants/review-independent-luna/review.md": "3a6b03dc4b23d65bb52c982c550c28921a02af1fbfd4a0046002a87f370f3674",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/result.md": "c95725b85c47b1b4f42b1b0b519159e7a825a0b0189d86341b3e82ea5cf93a4a",
+    "research/jobs/W16/strict-source-obstructions/next-kummer-forcing/review-independent-luna-low/review.md": "9316db75d236e674a28967ceacb6c86c90c51f7a15dde8bc3ef5aea454889a67",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/result.md": "afc135d253daa7055f8e25253e005d6ce95e3224b70133537100bd99113a0375",
+    "research/jobs/W16/strict-delayed/first-forcing/continuation-20260925/review-independent-luna/review.md": "7f7ba1fa0a334159660acf2f67977dd0ae2387e8221151cfcdd0285dfab3ea07",
+    "research/jobs/W16/strict-delayed/delay-bound/result.md": "2df76ca910baf2919a53ce34ad75fa02ba56067e8f2c401c878b80e391666094",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/resonant-kernel-membership/astra-xhigh-20260926T013522Z/inputs/moskowicz-centralizer-1802.04685v2.pdf": "a2434d9f15d964cec85a7b046ec322b2aeb1c51e3633c100607f3cdc5bbe8c67"
+  },
+  "outputs": {
+    "result.md": "96bb58a9c9fbf74ecbcff75a3146ba6178d64997944c92d15bf3a931ec77f22a",
+    "verify_kernel.py": "57710011f340d08eb11e1c729ddd32ff67e5c13478978873dca57dd1e7ce2db0",
+    "candidate.patch": "78a2b66f17ba8a24ff6397f772901c8f6e9ce954d4a076541b714d08da9dfec8"
+  },
+  "patch_scope": "Diff of read project inputs from exact base, followed by new result.md and verify_kernel.py. Binary primary-source PDF is frozen separately by its input SHA256. No unrelated working tree changes included.",
+  "context_capsule": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-4/worker-3-scratch/capsule.yaml",
+    "sha256": "8249a75cf1ca3e46876b1d8713fb70d87f9cd4fe7d66e191224092d01cb2ea00",
+    "read_method": "python3 scripts/proof_context.py job W16_REFILL/delayed-cohomology-return/resonant-kernel-membership; full output redirected to scratch"
+  },
+  "primary_source": {
+    "url": "https://arxiv.org/pdf/1802.04685v2",
+    "version": "v2, 2018-02-20",
+    "read_depth": "Page 2: Proposition 2.1, Theorem 2.2, Theorem 2.3 and proof; characteristic-zero convention on page 1",
+    "adapter": "Original C[s,t] Keller pair, nonzero constant Jacobian; F a polynomial commuting with P. No chart-field or source substitution.",
+    "archive_exception": "User confines durable writes to exclusive output directory; PDF retained there rather than shared literature."
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/W16_REFILL/delayed-cohomology-return/resonant-kernel-membership/astra-xhigh-20260926T013522Z/verify_kernel.py",
+    "result": "PASS, exact SymPy arithmetic, elapsed under one second",
+    "scope": "Bounded positive centralizer check, hostile zero-J/full-membership control, five degree profiles, equality boundary, exact generating identity and endpoint ranks; not proof by finite sampling"
+  },
+  "first_gap": "Nonemptiness of the classified fibre and uniform image compatibility as the full P-array varies."
+}

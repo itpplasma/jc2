@@ -1,0 +1,155 @@
+{
+  "job_id": "COVERING_GLOBAL/source-geometry-imports/two-output-geometry",
+  "base_commit": "2d0ce5d8f44ce857cd9f03560cc8c70da59b5ca5",
+  "checkout_tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "refill_evidence_pin": "608cbe36ec7d0fa6b5958ff065f3b2368058a3eb",
+  "artifact_path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md",
+  "artifact_sha256": "cb28d677a67e43b0474cb0c002d7dc1d53b9e222f66fbb1c8b7432e25fbe6a89",
+  "candidate_patch_path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/candidate.patch",
+  "candidate_patch_sha256": "8aa371eeeea655d0dbeb20ddb84986a8416c4299778f2040ed87da0110b0d1b4",
+  "candidate_patch_scope": "git diff --no-index /dev/null result.md; contains only this job result",
+  "inputs": [
+    {
+      "path": "research/final-assembly-20260921/12-coverage-refresh-20260923e.md",
+      "source_ref": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "c872e4171e6db5baac0700d90bc935123fa0c810f203b5311ae2fb83abf978e4"
+    },
+    {
+      "path": "research/coord-20260922/w7r3-r6a-cap-si-scope-audit/review-opus/review.md",
+      "source_ref": "git:c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "sha256": "ee2e16bf1d34170fdc77fa40db70aab8332e613871c57ee273d9f8a163091e68"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "source_ref": "working-tree",
+      "sha256": "dc2ec2109f45447eb73ffb8a6fd96b9879d9c5ea0461faad9ce527e763d0e453"
+    },
+    {
+      "path": "docs/queue/covering-global.yaml",
+      "source_ref": "working-tree",
+      "sha256": "7e377ffa75d4dff60358928515d8dcd5aa3dfd63771e72a794313cac1a153618"
+    },
+    {
+      "path": "docs/queue/row8c-geometry.yaml",
+      "source_ref": "working-tree",
+      "sha256": "a698e26a80b1664f807002de6f6810c4b5123b99104daf25bcd4d8635c09c446"
+    },
+    {
+      "path": "docs/target-coordinate-minimum.md",
+      "source_ref": "working-tree",
+      "sha256": "ed4f1e0af049f84f765e68798c118f61aa104af2d6e686426c2a56221b9284ac"
+    },
+    {
+      "path": "research/coord-20260924/r4-joint-triad-incidence/proof.md",
+      "source_ref": "working-tree",
+      "sha256": "3076c64944dabcbe2c680e8dcf4e8fb4f7a60d0ef57bd5e3c009836cbda6bbf4"
+    },
+    {
+      "path": "research/coord-20260924/r4-joint-triad-incidence/review-luna-low/review.md",
+      "source_ref": "working-tree",
+      "sha256": "ceebda2e31e52867eab27a4abf22f9dfd74e3632dd7755bfc5420a74f28e1ecb"
+    },
+    {
+      "path": "research/coord-20260924/r4-joint-triad-incidence/freeze.json",
+      "source_ref": "working-tree",
+      "sha256": "dca57a8be1ee2f14136035d2a8f3bc5fc15a33cdc7b45e119ae037226a376d0c"
+    },
+    {
+      "path": "research/coord-20260924/r4-joint-global-mate/proof-v2.md",
+      "source_ref": "working-tree",
+      "sha256": "2a9cfd1c439b06c67c656b6190f9574baf72ce97c1eff9b3dff04daba9e97b82"
+    },
+    {
+      "path": "research/coord-20260924/r4-joint-global-mate/review-v2-luna-low/review.md",
+      "source_ref": "working-tree",
+      "sha256": "5f00578b39686dd549ce904686831d6aa47214f2f6eea09ff62f0837f99bc191"
+    },
+    {
+      "path": "research/coord-20260924/r4-joint-global-mate/freeze-v2.json",
+      "source_ref": "working-tree",
+      "sha256": "0c73bc8de8e8d572e8817cdedd75c179e726b628edacc949a1a088fe4aebad03"
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/proof.md",
+      "source_ref": "working-tree",
+      "sha256": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f"
+    },
+    {
+      "path": "research/coord-20260924/r4-r5-coverage/review-luna-low.md",
+      "source_ref": "working-tree",
+      "sha256": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51"
+    },
+    {
+      "path": "research/coord-20260924/r6-noneven-k0/result.md",
+      "source_ref": "working-tree",
+      "sha256": "f804d6b8ec0b8908e7d647ae4fcfe8a46fa8edf559de7deb1028a7515eae4647"
+    },
+    {
+      "path": "research/coord-20260924/r6-noneven-k0/review-luna-low/review.md",
+      "source_ref": "working-tree",
+      "sha256": "b6d6c3650e2936f908c98b25326605e9eed23e4e21d00ee9f01dbf83b77c9e93"
+    },
+    {
+      "path": "research/coord-20260924/r7-nodal-quotient-gate/proof.md",
+      "source_ref": "working-tree",
+      "sha256": "d1ada349b903a29f4111b323d74453bdce589ec247346c59b9472db91675bb78"
+    },
+    {
+      "path": "research/coord-20260924/r7-nodal-quotient-gate/review-luna-algebra/review.md",
+      "source_ref": "working-tree",
+      "sha256": "c0653e1f2c780acca434fa8f47203f4a1535b14157f3e850343dcc5c967701ff"
+    },
+    {
+      "path": "research/coord-20260924/r7-nodal-quotient-gate/review-luna-topology/review.md",
+      "source_ref": "working-tree",
+      "sha256": "1da004f9a5a05a3b7b34fb284a607e0a8064d65d33222f5ed407e44574c6db0d"
+    },
+    {
+      "path": "research/coord-20260924/r7-quartic-hermite-deformation/proof.md",
+      "source_ref": "working-tree",
+      "sha256": "3993d7a9c0fa7e3bc869d7f52ff1632c97aa1090dd02160a7064900fdeba2241"
+    },
+    {
+      "path": "research/coord-20260924/r7-quartic-hermite-deformation/review-luna-low/review.md",
+      "source_ref": "working-tree",
+      "sha256": "7843bcdc762fdc6067dc944484596df5bf4c177f1890f14bbd6eb64803a8ed82"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/result.md",
+      "source_ref": "working-tree",
+      "sha256": "3020b0f7a1da512c8d8ba3c0b60d40ba56cd42096dd2be1f2c60a5a6c90659dd"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/two-output-coupling/continuation-20260925/review-luna-independent/review.md",
+      "source_ref": "working-tree",
+      "sha256": "f386219903cf448fb99f0f6448cac6a39543350617c3e915fc848313fc09017b"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/paired-scope-audit-luna/report.md",
+      "source_ref": "working-tree",
+      "sha256": "5c27a69920bfb804520e775de4697a192383f5e5f4d13f5bd8ebc6d3466078f0"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/result.md",
+      "source_ref": "working-tree",
+      "sha256": "cca653a0b181ac425d0dc982d6c994bb8a59551654a3b6ec8197172c532e8e4d"
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/review-luna/review.md",
+      "source_ref": "working-tree",
+      "sha256": "2a2135eab0b0a505976534f48ca236a8605c263dfbdf8045b1c70382a710fb1f"
+    }
+  ],
+  "review_attempt": {
+    "model": "openai/gpt-5.6-luna",
+    "status": "unavailable: provider.no-route, Model unavailable; no mathematical verdict returned",
+    "prompt_path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-prompt.md",
+    "prompt_sha256": "2b84ecc0d30a0231c9d61fafecd88a7cfc50d0018a414645bdbb19ef5fd2e368",
+    "event_log_path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna.log",
+    "event_log_sha256": "f24a24cd003b6204c7c5f3d878a826d35bfbcf64e441d086e2bf3bb6e0951559",
+    "stderr_path": "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/review-luna.log.stderr",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status_record_sha256": "69d339dd89b4d18d25fb5580492b22cb5ea1981091cd4a3b410ed07cc166dc8a",
+    "head_at_review": "2d0ce5d8f44ce857cd9f03560cc8c70da59b5ca5"
+  }
+}

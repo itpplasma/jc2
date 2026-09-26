@@ -1,0 +1,13 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "inputs": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md": "ff11d498f57a23f8f483c932d43e6a27368a26c5f6a608d8d9d2a444806eb9b0",
+    "research/jobs/W16/delta-one-survivor-lifts/square-resonance/astra-xhigh-20260926T013522Z/result.md": "619454e92f1aeeba8f6e44128c7d3f6ab066b32810afe11eae528938b847508f",
+    "research/jobs/W16/delta-one-survivor-lifts/quintic-root/astra-xhigh-20260926T013522Z/result.md": "a9895fe3fdaf4e8692174b7936958248fa5e4f5d8ece2c61f3fccf333a9a61d3"
+  },
+  "scope": "Only exact-system definitions are a logical external dependency; all new mathematics is proved in result.md. Wave results provide context and are not promoted."
+}

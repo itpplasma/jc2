@@ -1,0 +1,11 @@
+--- reviewed/result.md
++++ repaired/result.md
+@@ -181,7 +181,7 @@
+ Direct differentiation gives `J(P,Qrat)=kappa`. The rational residual has
+ leading term `R^2 t^(2d)` and its first forced term is
+ `-kappa*R*s(s-1)*t^(d+1)`, the reviewed `delta=d-1` coefficient. With
+-`T^d=R`, `v=T/(s(s-1))` gives `ds/T=d dv`; the inverse t expansion has only
++`T^d=R`, `v=s(s-1)/T` gives `ds/T=d dv`; the inverse t expansion has only
+ its `xi^-1` term, so all later inverse-coefficient exactness tests vanish.
+ Nevertheless Qrat has an unavoidable pole at `t=0`. It is a rational
+ control, not a full source pair: it drops polynomial termination and literal

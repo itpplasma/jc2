@@ -1,0 +1,7 @@
+{
+  "mode": "bounded exact rational slice search; every found candidate is checked in Q against all 177 rows",
+  "trials": 320,
+  "max_independent_unknowns": 9,
+  "elapsed_seconds": 8.685727978940122,
+  "candidate_found": false
+}

@@ -1,0 +1,5 @@
+# Frozen local packet; base commit 7c1b7343e39c3637c1c32b4f28975fa543085701
+8ef34c6e5f5c4d33326a2f91db5e2a00991de170acf279eb577b390c17b74fff  research/jobs/W16_REFILL/general-q-source-intersection/e1-nonzero-tail-family/result.md
+d01465cb7c8179699c7bfa77e4d178c7069a53ac0f0c1450cc7fa6caf3e69dcb  research/jobs/W16_REFILL/general-q-source-intersection/e1-nonzero-tail-family/verify_nonzero_tail.py
+14e51bbb06ffea2e1bcd8533fd437ca0d877179233f9eb529ba161db093972ba  research/jobs/W16_REFILL/general-q-source-intersection/e1-nonzero-tail-family/candidate.patch
+e21b4a7037522db97b2a3405134d469641235a0263c4d488b77b37d971dab892  research/jobs/W16_REFILL/general-q-source-intersection/e1-nonzero-tail-family/freeze.json

@@ -1,0 +1,19 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/global-contact-pilot/result.md",
+  "external_primary_source": "https://arxiv.org/pdf/1208.0913v1 (Garc\u00eda Barroso\u2013P\u0142oski, Theorem 2.2, pp. 9\u201311)",
+  "files": {
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "research/coord-20260924/r4-carrier-closure/review-luna-low.md": "cf1a84886486b7535c78f19a60a6ef8c27050c98ecab407b3bd92e261d583972",
+    "research/coord-20260924/r4-four-double/freeze.json": "4c8dd111ba2a125c6c5a8bc4b2e00b8bc3ac27d919f9b24a58c9c70f6ac16b33",
+    "research/coord-20260924/r4-four-double/proof.md": "f7dfd1d27ad46f647dba1606209863a847383023574e98dc9f5339b264277692",
+    "research/coord-20260924/r4-four-double/review-luna-low/review.md": "c9f972decab3b76e16f00eb53a86849a47fa8ed72cc05ba0b4db7c8f61ad6c7b",
+    "research/coord-20260924/r4-r5-coverage/dependencies.md": "0c0af46bcac96608865c6d105512f4fc976a09a35228c89c4aad202fc6b3d28f",
+    "research/coord-20260924/r4-r5-coverage/freeze.json": "392735e1032c04787a55f13c771cead8316bfbd89b5c9851e1b51d21c74decd9",
+    "research/coord-20260924/r4-r5-coverage/proof.md": "d7e14fd700f3387cf66d9796106a050fecde51fa06594f78e0b1c062d33a698f",
+    "research/coord-20260924/r4-r5-coverage/review-luna-low.md": "35aefc72084b94dfa827e06d5e22fc6b029595fc2744f65764c589d5ac406d51",
+    "research/coord-20260924/strategy-execution/global-contact-pilot/result.md": "b3d35636be806391c05f7a76da34982e50c46e98ac114da9268771cc7fc5a0b9"
+  },
+  "purpose": "Independent Luna proof-audit freeze; non-authoritative.",
+  "worktree_patch_digest": "bcc41392aff64bbd238b9657d55f3e3681ef6dd64474ff5581a98b469c37afe6"
+}

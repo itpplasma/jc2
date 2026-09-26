@@ -1,0 +1,6 @@
+origin_constant_rows 0
+linear_constraints 99 jacobian_rank 31 tangent_dimension 18
+tangent_free_variables b2_4,b3_4,b3_5,b3_6,b3_7,b4_3,b4_4,b4_5,b4_6,b4_7,b4_8,b4_9,b5_11,b5_5,b5_6,b5_7,b5_8,b5_9
+active_tangent_free b3_7,b4_9,b5_11
+kappa_on_basis_nonzero 0 of 18
+kappa_on_basis_all_zero=true

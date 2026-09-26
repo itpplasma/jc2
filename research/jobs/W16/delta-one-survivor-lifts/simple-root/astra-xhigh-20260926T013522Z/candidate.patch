@@ -1,0 +1,390 @@
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md b/research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md
+new file mode 100644
+index 00000000..aa1d2819
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md
+@@ -0,0 +1,233 @@
++# Simple-root exclusion by Newton support and a residue
++
++26 September 2026. **AUTHOR-LEVEL: exact proof candidate; independent review
++required.** Worker 1.4, consumer `W16_INTEGRALITY`. Base commit:
++`8d79d4c75b1371c08145689836c485408e20c8ab`.
++
++## Delta and exact scope
++
++The entire assigned simple-root delta-one profile is excluded, conditional
++on the reviewed source-to-array hypotheses. This includes every coprime
++`h,k>=2`, every even `d=2m>=6`, every marked `a`, both fibre alternatives,
++and all previously surviving `A1` valuations, including `A1=0`.
++The proof uses the full polynomial identities and both polynomial endpoints;
++it does not extend a finite row prefix. No chart admission or W16 closure is
++claimed. The queued R3/E4 task is dominated by the reviewed continuations,
++including the correction leaving `m=6, ord(A1)=8` open to those rows.
++
++Here is the slightly stronger, local formulation actually proved. Let
++`P,Q in C[s,t]`, `J(P,Q)=kappa!=0`, `x=s-a`, and set
++
++```text
++h,k>=2 coprime, m>=1, L=hk-h-k,
++nu=mh, mu=mk, rho=mL+1,
++p=2nu, q=2mu, w=2rho, D=2m(h+k)-2.
++P=t^p A(x,z), Q=t^q B(x,z), W=Q^h-lambda P^k=t^w G(x,z), z=1/t.
++```
++
++Assume these are the actual finite polynomial arrays of the same `P,Q,W`,
++with `deg_t P=p`, `deg_t Q=q`, `deg_t W=w`, and
++
++```text
++A(x,0)=alpha*x^nu + O(x^(nu+1)),
++B(x,0)=beta*x^mu + O(x^(mu+1)),
++G(x,0)=gamma*x^rho + O(x^(rho+1)),
++alpha*beta*gamma!=0, lambda=beta^h/alpha^k.
++```
++
++Then no such pair exists. In the assigned capsule the O-terms vanish.
++For the original selected carrier we retain `P,Q in I=C[t,st,s^2*t,c]`,
++`c=s^3*t+s`, all literal H rows in the original `s`, and `m>=3`.
++The stronger statement needs only their consequence `P,Q in C[s,t]`.
++
++## 1. The full identities, with their endpoints
++
++The reviewed same-array identities are
++
++```text
++B^h-lambda*A^k = z^D G,                                  (R)
++A_x*(wG-zG_z) - (pA-zA_z)*G_x = h*kappa*z*B^(h-1).       (E)
++```
++
++They follow directly from `W=Q^h-lambda P^k` and
++`J(P,W)=h*kappa*Q^(h-1)`. Initially `A,B,G` have z-degrees at most
++`p,q,w`. All coefficients and all rows are retained. Below we make exact
++substitutions in `C[x,z]` and `C[Y,z,z^(-1)]`; no substituted pair is
++declared a new source, and no H row is translated or discarded.
++
++## 2. A uniform Newton-support lemma
++
++Consider every monomial `x^v z^i`, `i>0`, in each of `A,B,G`. Assign it
++the number `(e-v)/i`, with `e=nu,mu,rho` respectively, and let `r` be
++their maximum together with zero. Finiteness makes this a maximum.
++Suppose `r>1/2`. For weights `wt(x)=1, wt(z)=r`, the three minimum-weight
++forms `F,V,H` have weights `nu,mu,rho`; they contain respectively
++`alpha*x^nu,beta*x^mu,gamma*x^rho`. At least one has another monomial.
++
++Since
++
++```text
++D*r+rho - h*mu = D*(r-1/2)>0,
++nu+rho-1 = (h-1)*mu,
++```
++
++the lowest-weight parts of the *full* R and E identities give
++
++```text
++V^h=lambda*F^k,
++F_x*(wH-zH_z)-(pF-zF_z)*H_x=0.
++```
++
++The forcing in E has weight `(h-1)*mu+r`, strictly higher than its
++possible left-hand weight `nu+rho-1`. Weighted Euler identities reduce
++the second equation to
++
++```text
++(2-1/r)*(rho*F_x*H-nu*F*H_x)=0.
++```
++
++Thus `F^rho/H^nu` is independent of `x`. Its limit as `x` tends to
++infinity over `C(z)` is `alpha^rho/gamma^nu`, because the displayed
++x-monomials are its leading x-terms. Consequently
++
++```text
++(F/alpha)^rho = (H/gamma)^nu,
++(V/beta)^h = (F/alpha)^k.
++```
++
++Unique factorization in `C[x,z]` and `gcd(h,k)=1` first give
++`F/alpha=M^h`, `V/beta=M^k`, with M monic in x of x-degree m.
++The other equality gives `M^rho=(H/gamma)^m`; here cancellation of
++hth powers has no root-of-unity ambiguity because both sides are monic.
++Since `gcd(m,rho)=gcd(m,mL+1)=1`, unique factorization now gives
++
++```text
++F=alpha*T^nu, V=beta*T^mu, H=gamma*T^rho,
++T monic in x, deg_x T=1.
++```
++
++In particular `T=x+f(z)`. The weighted homogeneity of `F` forces
++`f(z)=b*z^n`, `n*r=1`, unless f is zero: use the coefficient
++`nu*f(z)` of `x^(nu-1)` in `T^nu`. Zero f would make all three forms
++single monomials, contrary to the definition of r. Thus `b!=0` and
++`n>=1`. Since `r>1/2`, necessarily `n=1` and `r=1`.
++
++Make the single substitution `x=y-bz`. It preserves R and E exactly:
++the extra `-b` terms in the z-derivatives of A and G cancel in E.
++The least ordinary total-degree forms become `alpha*y^nu`,
++`beta*y^mu`, `gamma*y^rho`. All other terms have strictly larger total
++degree, including terms coming from the O-terms at z=0. Hence the new
++maximum r is strictly less than 1. If it were still greater than 1/2,
++the same argument would force it to equal 1, a contradiction.
++
++If the original maximum was at most 1/2, take `b=0`. In either case,
++every monomial `y^v z^i` in the translated arrays satisfies
++
++```text
++2v+i >= 2nu for A,  >= 2mu for B,  >= 2rho for G.          (S)
++```
++
++This is an all-support conclusion after at most one translation, with
++no inductive row cutoff and no degree-dependent exceptional case.
++
++## 3. Lawful transport and the obstruction
++
++Substitute `y=Yz^2` into S and divide by the original powers of z.
++It follows that the unchanged functions extend as polynomials
++
++```text
++Ptilde(Y,z)=P(a-bz+Yz^2,1/z) in C[Y,z],
++Qtilde(Y,z)=Q(a-bz+Yz^2,1/z) in C[Y,z].                    (T)
++```
++
++This is a birational identity on `z!=0`, with inverse
++`z=1/t`, `Y=(s-a)t^2+b*t`. Its Jacobian satisfies
++`ds wedge dt=-dY wedge dz`. This is an explicit extension of the same
++pair to a second chart, not an assumption of integrality or admission.
++
++**Elementary extension obstruction.** No constant nonzero-J polynomial
++pair admits T, for any `a,b in C`. Indeed the polynomial one-form
++
++```text
++theta=P*dQ-kappa*s*dt
++```
++
++is closed, because `dP wedge dQ=kappa*ds wedge dt`. A closed polynomial
++one-form on `C^2` has a polynomial primitive K: integrate its ds
++coefficient in s, then integrate the remaining t-only coefficient in t.
++Thus `theta=dK`.
++
++Pull this identity back by T and restrict to `Y=0`. The term
++`Ptilde(0,z)*dQtilde(0,z)` is a polynomial differential, with zero
++`z^(-1)dz` coefficient. Meanwhile
++
++```text
++s*dt = (a-bz)*d(1/z) = -a*z^(-2)dz+b*z^(-1)dz.
++```
++
++The derivative of `K(a-bz,1/z)`, a finite Laurent polynomial, also has
++zero `z^(-1)dz` coefficient. Comparing residues gives `-kappa*b=0`,
++hence `b=0`. Now T at `Y=0` says both `P(a,1/z)` and `Q(a,1/z)`
++are polynomials in z. They already belong to `C[z^(-1)]`, since the
++original P,Q are polynomials in t. Thus both are constants. Both
++`P_t(a,t)` and `Q_t(a,t)` vanish, contradicting `J(P,Q)=kappa!=0`.
++This proves the stated exclusion.
++
++## Controls, first gap, and handoff
++
++`verify.py` is a bounded exact SymPy oracle over rational function fields.
++It reconstructs E from derivatives in the original source, checks the
++translation identity and weighted Euler calculation (including the singular
++weight 1/2), and checks the residue sign on an explicit Jacobian-one pair
++`P=s+t^2, Q=t+P^2` with an explicit polynomial primitive. A sign mutation
++fails closedness. These finite checks support the algebra; they are not the
++universal proof above. Run `timeout 120 python3 <this-directory>/verify.py`.
++
++The hostile controls are respected:
++
++- The full-membership off-line prefix is reproduced exactly. It still has
++  `deg_t(Q^2-P^3)=33>8`, nonconstant full J, and poles of orders 4 and 6
++  in the unshifted proposed chart. Thus it fails the full identities needed
++  by the Newton lemma, even though its initial rows pass.
++- With `X=(s-a)t^2+b*t`, the exact zero-J pair `P=X^2+1`,
++  `Q=X^3+(3/2)X` has `W=-(3/4)X^2-1` and extends under T for every b.
++  This m=1 control belongs to I; it is allowed by the proof because the
++  residue condition is `kappa*b=0` and the final contradiction uses
++  `kappa!=0`. Adding s to Q gives an extending pair with nonconstant J.
++- The known `[3,1]` zero-J control with `X=s^3(s-1)t^2` extends at its
++  simple root `s=1`; the local units in the stronger theorem cause no
++  exception. It still has zero J. The reviewed arbitrary-jet control has
++  nonconstant full determinant and cannot supply the closed form theta.
++- The reviewed `m=3, ord(A1)=4` Taylor compatibility is preserved. Its
++  normalized candidate first face `F=(x^2+bz)^3`, `H=(x^2+bz)^2`,
++  `b!=0`, would require `V^2=(x^2+bz)^9` from full R, impossible in
++  `C[x,z]`. Finite row compatibility did not impose this full face.
++
++**First gap:** no unproved mathematical implication is claimed inside the
++stated polynomial theorem. The outstanding gate is fresh independent
++Astra xhigh review, especially (i) selecting one maximum over all three
++finite supports, (ii) the UFD exponent argument and one-step termination,
++and (iii) the residue obstruction with the unchanged source endpoints.
++Actual source/chart admission and the other W16 profiles remain external
++gaps. No shared state is promoted by this packet.
++
++**Surviving conditional suffix:** all reviewed local row formulas and their
++compatible prefixes retain their stated scopes, including the corrected
++m=6 boundary. If the Newton bridge is challenged, the elementary extension
++obstruction remains a separate exact consumer: producing T for the same
++pair suffices for contradiction. Membership is unchanged throughout.
++
++**Strongest next discriminator / changed action:** independently attack the
++uniform support lemma and residue proof instead of extending R/E prefixes.
++If passed, retire the assigned simple-root full-array search.
++For cross-profile transfer, check a *simple root of S_ode* in the same
++delta-one arrays: `ord_a(r)=d/2=m` gives orders
++`mh,mk,mL+1`, with arbitrary local units, exactly the theorem above.
++This suggests the quartic/quintic profiles having a simple ODE root and
++the `[3,1]` profile. It is not a transfer to square resonance, multiple-only
++ODE roots, delta>=2, or q>1. The controller must verify each adapter.
++
++`freeze.json` records the exact input/output hashes, frozen base, and the
++digest of the additive `candidate.patch`; the short oracle output is in
++`oracle.txt`. No commit, push, shared-file edit, or independent review was
++performed by this worker.
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/verify.py b/research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/verify.py
+new file mode 100644
+index 00000000..59c5443f
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/verify.py
+@@ -0,0 +1,131 @@
++"""Bounded exact algebra/hostile-control oracle, not a universal proof.
++
++Run from the repository root: timeout 120 python3 <this file>.
++All arithmetic is over QQ and rational function fields of named symbols;
++no modular reduction, saturation, numerical tolerances, or search cutoffs.
++"""
++import contextlib
++import io
++import runpy
++from pathlib import Path
++
++import sympy as S
++
++x, y, z, s, t, Y, a, b = S.symbols('x y z s t Y a b')
++
++
++def eq(left, right=0):
++    assert S.cancel(S.expand(left - right)) == 0
++
++
++def jac(P, Q, v1=s, v2=t):
++    return S.expand(S.diff(P, v1)*S.diff(Q, v2)
++                    - S.diff(P, v2)*S.diff(Q, v1))
++
++
++def operator(A, G, p, w, variable=x):
++    return S.expand(S.diff(A, variable)*(w*G-z*S.diff(G, z))
++                    - (p*A-z*S.diff(A, z))*S.diff(G, variable))
++
++
++def min_z(expr):
++    return min(term.as_powers_dict().get(z, 0)
++               for term in S.Add.make_args(S.expand(expr)))
++
++
++# Independent source-coordinate differentiation checks the array operator.
++A = x**2 + x*z + z**2 + x**3*z**3
++G = x**2 + 2*x*z + 3*z**3
++p = w = 4
++P = S.expand(t**p*A.subs({x: s, z: 1/t}))
++W = S.expand(t**w*G.subs({x: s, z: 1/t}))
++direct = (z**(p+w-1)*jac(P, W)).subs({s: x, t: 1/z})
++eq(direct, operator(A, G, p, w))
++At, Gt = [S.expand(f.subs(x, y-b*z)) for f in (A, G)]
++eq(operator(At, Gt, p, w, y), operator(A, G, p, w).subs(x, y-b*z))
++print('PASS: array Jacobian from source derivatives; exact shear invariance.')
++
++# Verify the Euler reduction on complete weighted forms, including the
++# critical weight 1/2 where the argument must NOT divide by its zero factor.
++for m, h, k in [(1, 2, 3), (3, 2, 3), (3, 3, 4), (4, 2, 5)]:
++    nu, mu, rho = m*h, m*k, m*(h*k-h-k)+1
++    D = 2*m*(h+k)-2
++    assert S.gcd(S.gcd(nu, mu), rho) == 1
++    for r in [S.Rational(2), S.Rational(1), S.Rational(2, 3), S.Rational(1, 2)]:
++        def form(e):
++            return sum((i+1)*x**int(e-r*i)*z**i
++                       for i in range(int(e/r)+1) if (e-r*i).q == 1)
++        F, H = form(nu), form(rho)
++        reduced = (2-1/r)*(rho*S.diff(F, x)*H-nu*F*S.diff(H, x))
++        eq(operator(F, H, 2*nu, 2*rho), reduced)
++        assert D*r+rho-h*mu == D*(r-S.Rational(1, 2))
++        assert nu+rho-1 == (h-1)*mu
++print('PASS: weighted identities, gcd condition, and critical-weight exception.')
++
++# The reviewed m=3 local prefix has F=(x^2+c*z)^3, H=(x^2+c*z)^2
++# after normalization. Full R would require V^2=(x^2+c*z)^9.
++# The irreducible factor has odd exponent, so no polynomial V exists.
++fac = S.factor_list((x**2+z)**9, x, z)[1]
++assert len(fac) == 1 and fac[0][1] == 9
++assert S.degree(fac[0][0], z) == 1
++print('PASS: m=3 prefix face fails the independent polynomial-square oracle.')
++
++# A genuine Jacobian-one pair tests the residue sign. Its pullback is not
++# regular. The exact primitive is computed independently from this pair.
++P = s+t**2
++Q = t+P**2
++K = t**3/S.Integer(3)+S.Rational(2, 3)*P**3
++eq(jac(P, Q), 1)
++eq(S.diff(K, s), P*S.diff(Q, s))
++eq(S.diff(K, t), P*S.diff(Q, t)-s)
++pull = {s: a-b*z+Y*z**2, t: 1/z}
++Pt, Qt = [S.expand(f.subs(pull, simultaneous=True)) for f in (P, Q)]
++eq(jac(Pt, Qt, Y, z), -1)
++residue = S.expand(Pt.subs(Y, 0)*S.diff(Qt.subs(Y, 0), z)).coeff(z, -1)
++eq(residue, b)
++assert min_z(Pt) < 0 and min_z(Qt) < 0
++eq(S.diff(P*S.diff(Q, t)+s, s)-S.diff(P*S.diff(Q, s), t), 2)
++print('PASS: nonzero-J positive control, primitive, residue sign, sign mutation.')
++
++# Zero-J control in the literal ring I: X=(st)*t-a*t^2+b*t.
++# All arrays and the m=1 simple-root leading profile are exact; T extends
++# for arbitrary b. This checks that extension alone is not an exclusion.
++X = (s-a)*t**2+b*t
++P0, Q0 = X**2+1, X**3+S.Rational(3, 2)*X
++W0 = S.expand(Q0**2-P0**3)
++eq(W0, -S.Rational(3, 4)*X**2-1)
++eq(jac(P0, Q0))
++eq(P0.subs(pull, simultaneous=True), Y**2+1)
++eq(Q0.subs(pull, simultaneous=True), Y**3+S.Rational(3, 2)*Y)
++assert S.degree(W0, t) == 4
++eq(S.Poly(W0, t).LC(), -S.Rational(3, 4)*(s-a)**2)
++assert jac(P0, Q0+s) != 0 and S.degree(jac(P0, Q0+s), t) > 0
++print('PASS: exact zero-J simple-root control; nonconstant-J mutation survives extension.')
++
++# The existing [3,1] common-variable zero-J control checks a simple root
++# with nonconstant local units, which is the proposed cross-profile scope.
++X31 = s**3*(s-1)*t**2
++P31, Q31 = X31**2+1, X31**3+S.Rational(3, 2)*X31
++X31t = S.expand(X31.subs({s: 1+Y*z**2, t: 1/z}, simultaneous=True))
++eq(X31t, Y*(1+Y*z**2)**3)
++eq(jac(P31, Q31))
++assert min_z(X31t) == 0
++print('PASS: [3,1] zero-J control and simple-root local-unit extension.')
++
++# Reproduce the capsule's hostile full-membership finite-prefix witness,
++# then independently check the poles exposed by the proposed chart.
++root = Path(__file__).resolve().parents[6]
++control = root / ('research/jobs/W16/delta-one-survivor-lifts/simple-root/'
++                  'resonant-offline-compat-20260925/verify_prefix.py')
++with contextlib.redirect_stdout(io.StringIO()):
++    ns = runpy.run_path(str(control))
++Ps, Qs = ns['P'], ns['Q']
++actual_W = S.Poly(S.expand(Qs**2-Ps**3), t)
++actual_J = jac(Ps, Qs)
++assert actual_W.degree() == 33
++assert S.Poly(actual_J-1, s, t).coeff_monomial(s**2) == -S.Rational(70424856, 6974881)
++pole_orders = [min_z(f.subs({s: Y*z**2, t: 1/z}, simultaneous=True))
++               for f in (Ps, Qs)]
++assert all(v < 0 for v in pole_orders)
++print('PASS: hostile prefix still fails global R/J; transformed minimum z exponents', pole_orders)
++print('ALL CHECKS PASS. These finite exact oracles do not replace the uniform proof.')
+diff --git a/research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/oracle.txt b/research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/oracle.txt
+new file mode 100644
+index 00000000..4e37e824
+--- /dev/null
++++ b/research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/oracle.txt
+@@ -0,0 +1,8 @@
++PASS: array Jacobian from source derivatives; exact shear invariance.
++PASS: weighted identities, gcd condition, and critical-weight exception.
++PASS: m=3 prefix face fails the independent polynomial-square oracle.
++PASS: nonzero-J positive control, primitive, residue sign, sign mutation.
++PASS: exact zero-J simple-root control; nonconstant-J mutation survives extension.
++PASS: [3,1] zero-J control and simple-root local-unit extension.
++PASS: hostile prefix still fails global R/J; transformed minimum z exponents [-4, -6]
++ALL CHECKS PASS. These finite exact oracles do not replace the uniform proof.

@@ -1,0 +1,20 @@
+{
+  "field": "QQ, hence characteristic-zero identity over CC",
+  "finite_map": [
+    "u",
+    "t**3 + t*u"
+  ],
+  "monic_equation": "T**3 + T*u - v",
+  "jacobian": "3*t**2 + u",
+  "boundary_parameterization": [
+    "-3*t**2",
+    "-2*t**3"
+  ],
+  "branch_equation": "4*u**3 + 27*v**2",
+  "discriminant": "-4*u**3 - 27*v**2",
+  "branch_squarefree": true,
+  "boundary_tangent_zero_at_origin": true,
+  "retained_open_ring": "CC[u,t,1/(u+3*t**2)]",
+  "missing_Keller_hypothesis": "retained open is not A2: u+3*t**2 is a nonconstant unit",
+  "scope": "exact finite-map control; not a Keller map or a universal proof"
+}

@@ -1,0 +1,238 @@
+{
+  "review": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/review-independent-luna-low/review.md",
+    "sha256": "069e18f207d830a6db456da491410d303e010eeca3a4aa56baabde432f861f17"
+  },
+  "author_freeze_sha256": "9e3adfb854a50efa0de7dfbddf6c7b722dfdbfb2faaba3edc71530eb0b365b88",
+  "candidate": {
+    "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/continuation-20260925/result.md",
+    "live_sha256": "352dfac12aa0e7539c26f8a26e4fe09356105117344ef2fc15cffd2764ae97df",
+    "expected_sha256": "352dfac12aa0e7539c26f8a26e4fe09356105117344ef2fc15cffd2764ae97df",
+    "matches": true
+  },
+  "sections": [
+    {
+      "id": "KUMMER_FINITE_NORMALIZER_GLUE",
+      "start_marker": "## Claim and exact scope",
+      "end_marker_exclusive": "## Separate rational-map control for the boundary RH budget",
+      "sha256": "93be6bd522bd16d388dd83236137db3204bc5893750a082c84706b451d0b8080",
+      "expected_sha256": "93be6bd522bd16d388dd83236137db3204bc5893750a082c84706b451d0b8080",
+      "matches": true
+    },
+    {
+      "id": "RATIONAL_HURWITZ_CURVE_CONTROL",
+      "start_marker": "## Separate rational-map control for the boundary RH budget",
+      "end_marker_exclusive": "## First gap, falsifier, and scope wall",
+      "sha256": "4b5a0106ee321f4394b550f8c62faefd455ae7faf85609e6ffb502a5c73f94df",
+      "expected_sha256": "4b5a0106ee321f4394b550f8c62faefd455ae7faf85609e6ffb502a5c73f94df",
+      "matches": true
+    }
+  ],
+  "pinned_inputs": [
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/result.md",
+      "expected_sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66",
+      "live_sha256": "125db6cc2ec6e621db9bf10560aa71fdf3f0d719bf1d6554f444ecd30b9e4f66",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-freeze.json",
+      "expected_sha256": "9f228753fed2118f25f3c1e64ca502fe7e58796ddb079e24aee07a8b048ded02",
+      "live_sha256": "9f228753fed2118f25f3c1e64ca502fe7e58796ddb079e24aee07a8b048ded02",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/subclaim-pencil/review-luna-low/review.md",
+      "expected_sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8",
+      "live_sha256": "62c8c6a198ae2c2e3c0a063fa1db82c8207956b8211f6db71ac70f7a4823b9e8",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/result.md",
+      "expected_sha256": "4a9b274894533a679e08755a7fe2496b4937ee4b0116fffab2f1267187e83dcc",
+      "live_sha256": "4a9b274894533a679e08755a7fe2496b4937ee4b0116fffab2f1267187e83dcc",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/freeze.json",
+      "expected_sha256": "bfcfd801add585b74473c5eadc38dc5f96280414c19abf52b9401c5418d6a2e9",
+      "live_sha256": "bfcfd801add585b74473c5eadc38dc5f96280414c19abf52b9401c5418d6a2e9",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/pencil-sections/review-luna-independent/review.md",
+      "expected_sha256": "3eddaf37f7569cadbb980125a61a2fff0b1a7a4fdbdc44a01a3910b045656dd1",
+      "live_sha256": "3eddaf37f7569cadbb980125a61a2fff0b1a7a4fdbdc44a01a3910b045656dd1",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/result.md",
+      "expected_sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "live_sha256": "114d91760fa98b0dd04fc3da5788311eb78e9fa1e3bd976ef56986918e08b702",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/freeze.json",
+      "expected_sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd",
+      "live_sha256": "e5d6002132e417140be9eadbce65797839cc21e33462d77872b40eac837cb3cd",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-boundary-rh/review-luna-max/review.md",
+      "expected_sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "live_sha256": "5c4ce4cac65ced94c84464f8fb25174b6ad2bd364c8b19d4ab0bb5da74058097",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-retained-classification-20260924.md",
+      "expected_sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+      "live_sha256": "78a65a399702ef25b98bb8c6026a161e746a906bbb774d398543be605c025915",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-retained-classification-20260924.json",
+      "expected_sha256": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e",
+      "live_sha256": "f2f9dd235b075edd2e90a12e6f7a00e20fe9082fe3da4ea69b70563aea172e2e",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-retained-classification/review.md",
+      "expected_sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7",
+      "live_sha256": "0ba193d924746817f2263ebfabf9400c6339010f272ef2657403e306af4e6ac7",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/result-etale-branching-20260924.md",
+      "expected_sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1",
+      "live_sha256": "91dacb80d0eee900eb1289e8e1c29ce7359cb013f6a7dc732aa60a76e65363a1",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/freeze-etale-branching-20260924.json",
+      "expected_sha256": "329e5f4028c5d3c27b1a501e8d2339e0448114c0903c56812bef4efe2b5d4de0",
+      "live_sha256": "329e5f4028c5d3c27b1a501e8d2339e0448114c0903c56812bef4efe2b5d4de0",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-incidence/residue-extensions/review-luna-low/review.md",
+      "expected_sha256": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808",
+      "live_sha256": "17b086edede150cd602aabdc0c2c6187e60023cf9d73f7cd3e383ee6b088c808",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/result.md",
+      "expected_sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+      "live_sha256": "42c63c38772c2eba543552940bdeabd7f820e3035e38d76a2bbe8ace962a31f1",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/freeze.json",
+      "expected_sha256": "e52892cb9b7d168798250638fc890a9ebc3d57bc194146fae1a86e9145f1224f",
+      "live_sha256": "e52892cb9b7d168798250638fc890a9ebc3d57bc194146fae1a86e9145f1224f",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review.md",
+      "expected_sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+      "live_sha256": "0fd2cf590bd9cac6f9cbed979f16f4772248e960f88833be4b35f9f9f2373bf1",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/normalizer-residue-budget/all-root-incidence/review-luna-max/review-freeze.json",
+      "expected_sha256": "3b25c30ba96ab64029ad22f82daa1bd2107daa33a1cecc6a1b762db58e458c4c",
+      "live_sha256": "3b25c30ba96ab64029ad22f82daa1bd2107daa33a1cecc6a1b762db58e458c4c",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/result.md",
+      "expected_sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "live_sha256": "fc3ffa1175f7363766e75290e23c48878352dddd2791330b0450094351c2de8f",
+      "matches": true
+    },
+    {
+      "path": "research/coord-20260924/row8c-m9-endpoint/source-divisor/freeze.json",
+      "expected_sha256": "09bc1987e5584bbe2cbb87281b3781c036be308513a9ffe87dd61baeb44ca8fd",
+      "live_sha256": "09bc1987e5584bbe2cbb87281b3781c036be308513a9ffe87dd61baeb44ca8fd",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/result.md",
+      "expected_sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c",
+      "live_sha256": "716060d2300b1ec2e8556ee5c3a6facd7949fd8a8d67b6ec6df02a9e64bd093c",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/freeze.json",
+      "expected_sha256": "c80f77aeec013a0bbb2247a97091650d77bd25df757bc8ba8d180862bc468d28",
+      "live_sha256": "c80f77aeec013a0bbb2247a97091650d77bd25df757bc8ba8d180862bc468d28",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/sheet-budget/review-luna-low/review.md",
+      "expected_sha256": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568",
+      "live_sha256": "65fe7bb206bf90d31af15e5104c56a3be2ba3869c0d720d50841d60ebde89568",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/result.md",
+      "expected_sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+      "live_sha256": "46909cf122436491fcd7717b83d3225fa974494bf41645dc767dcd7948d4e877",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/freeze.json",
+      "expected_sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33",
+      "live_sha256": "76ca4d22940eb6e51fc806e5f130ad89ed661f1479805135b40eb71735693e33",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-prime-admission-astra/review-luna-low/review.md",
+      "expected_sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d",
+      "live_sha256": "e479ddfd1925d47665c942505c5060b53f8104e9c06bafbd98680897f2dbb73d",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/result.md",
+      "expected_sha256": "8fd9085d726e5b144368933e65916969594779ea54eace9bdeea623a0ac37670",
+      "live_sha256": "8fd9085d726e5b144368933e65916969594779ea54eace9bdeea623a0ac37670",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/freeze.json",
+      "expected_sha256": "ec38c5cf738e92a5f9321283a5a27b8b956e6abb1e6bc180c0a14eb56d8e3de0",
+      "live_sha256": "ec38c5cf738e92a5f9321283a5a27b8b956e6abb1e6bc180c0a14eb56d8e3de0",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/nonlinear-rh/review-luna/review.md",
+      "expected_sha256": "58b06da9ecacb5bbafc11e4ccbee86b693036afb9797e945b749b76c053c885f",
+      "live_sha256": "58b06da9ecacb5bbafc11e4ccbee86b693036afb9797e945b749b76c053c885f",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/result.md",
+      "expected_sha256": "cca653a0b181ac425d0dc982d6c994bb8a59551654a3b6ec8197172c532e8e4d",
+      "live_sha256": "cca653a0b181ac425d0dc982d6c994bb8a59551654a3b6ec8197172c532e8e4d",
+      "matches": true
+    },
+    {
+      "path": "research/lane-depth/ROW8C_GEOMETRY/m9-all-source-obstruction/profile-exhaustion/review-final-174a/review.md",
+      "expected_sha256": "27e751e6e18230f4c4247a2447899c2ff3f77f2ae1d911007f9dd6df6bf40042",
+      "live_sha256": "27e751e6e18230f4c4247a2447899c2ff3f77f2ae1d911007f9dd6df6bf40042",
+      "matches": true
+    }
+  ],
+  "commit_input": {
+    "path": "docs/proof-graph.yaml",
+    "expected_at_base_commit": "93eb4cf1fda78d9e043e5766bacb8d18e13803e000379b9cad06cfad5c46944c",
+    "current_live_sha256": "1337b69aea578d7ca7f3f7063ac30d022b29d1964376faa94e2460dd8b61b770",
+    "matches_live": false,
+    "origin_verification": "not performed; this task forbids Git operations; author freeze notes later worktree graph edit"
+  },
+  "origin_verification_note": "Input content hashes match live bytes. Historical commit blobs were not fetched or checked because Git operations were explicitly prohibited.",
+  "disposition": {
+    "KUMMER_FINITE_NORMALIZER_GLUE": "PASS-WITH-SCOPE",
+    "RATIONAL_HURWITZ_CURVE_CONTROL": "PASS-WITH-SCOPE"
+  },
+  "no_splicing": true
+}

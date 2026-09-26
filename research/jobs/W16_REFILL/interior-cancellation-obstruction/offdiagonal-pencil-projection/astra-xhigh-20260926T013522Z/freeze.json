@@ -1,0 +1,40 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "status": "AUTHOR-LEVEL; independent review pending",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "inputs_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-3/worker-6-scratch/capsule.yaml": "7b0339f860b5efa4cfeab4c5055a44849630341a0b5d4bb20b7417739e44471c",
+    "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/result.md": "d001003d4ca3258869f59341ad5f6ef9207269e9a0493f7ce1a087f3c6da63fc",
+    "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/review-independent-luna-low/review.md": "bd488fd3531a75645fde630520ce415909b043744330fed2dc00d5e474c82e67",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/result.md": "73135a13b38a50f5bae600988a2b10b49471af5f4dba7ca65f53fcb2818a2108",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-line-nogo-20260925/review-independent-luna-low/review.md": "b5918cad086883da3409b53df5651e3bc59f103ebcf42f4e061c4dd9ad5413d3",
+    "research/autonomous-20260922/secant-canonical-residue-max/proof.md": "bb5a75b9c442af422bd356364b8158361a91a3e584e8fcb17d25dfd81ed0487c",
+    "research/autonomous-20260922/secant-canonical-residue-max/review-astra/review.md": "a10d0221f3917a6864eb0867606d4d600977bfc1f939b244837743a475d8bca0",
+    "research/jobs/W16/normalization-exact-j-defect/cross-prime-denominator-20260925/result.md": "deb8e45113cf30944376bb6ba41c7932e7ed2a463224fc0421ced6a9c9936cb9",
+    "research/jobs/W16/normalization-exact-j-defect/coordinate-norm-divisor/children/target-infinity-ledger-20260925/result.md": "be9977830bce77c808379002de4e56d9c7366afbcce6ae01a742f3f8193770a6"
+  },
+  "outputs_sha256": {
+    "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/result.md": "0767136097e25434f00168acdca7ac02ca8a6ba3b714423e7b25cd5a78f1b66b",
+    "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/verify.py": "80eed329357d43dee694c9ec5676eb5759a6dbae92092299b0e3fb71ee966bb4",
+    "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/evidence.json": "074d45cc37dbcc602c291ce23f32de76355765352d474b3765fe8b1baf291caf"
+  },
+  "worktree_patch": {
+    "path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-3/worker-6-scratch/candidate.patch",
+    "sha256": "684793045840fea0940f117448fc870a6aafba19384e0437492a3d473e28d2a1",
+    "paths": [
+      "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/result.md",
+      "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/verify.py",
+      "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/evidence.json"
+    ],
+    "recipe": "Concatenate git diff --no-index --no-ext-diff -- /dev/null PATH for paths in listed order."
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/astra-xhigh-20260926T013522Z/verify.py",
+    "exit_code": 0,
+    "scope": "Exact symbolic controls only; the universal result is proved in result.md."
+  }
+}

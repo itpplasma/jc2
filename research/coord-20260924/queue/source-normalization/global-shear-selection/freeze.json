@@ -1,0 +1,46 @@
+{
+  "base_commit": "608cbe36ec7d0fa6b5958ff065f3b2368058a3eb",
+  "candidate": "result.md",
+  "candidate_sha256": "500d05eb4f938d85055cf8c6b4ab71d997048070600791f40fd364a04d12cfb8",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "3ff4545755605e6a979547e0ace59e49fa23a14f4f97378e29f6bd1211c977f0",
+  "worktree_patch_sha256": "3ff4545755605e6a979547e0ace59e49fa23a14f4f97378e29f6bd1211c977f0",
+  "patch_files": [
+    "result.md"
+  ],
+  "worktree_input_paths": [
+    "research/coord-20260924/row8c-shear-width-control/proof.md",
+    "research/coord-20260924/row8c-shear-width-control/review-luna-low.md"
+  ],
+  "worktree_input_patch_sha256": "bc6dbd4ef176eac7cffad25fd422e88edd70cb895ec3dfc57eea99aac2c1a7a6",
+  "input_sha256": {
+    "AGENTS.md": "8fbe9cac3fb4699ab3bbe15bdb517503c95c22c1ee0b0b3a8cb12e5998b00140",
+    "research/AGENTS.md": "1330ff78c699c7c44eb22091efef9fd9074392179f0f6062ab408fb8c8fc41cd",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/repo-safety.md": "72c2edd49416b76f4e9ac477b2a8d3c17596ff11ed6be208abea59fe9b4e4d3e",
+    "docs/agent/queue-lifecycle.md": "8532bcd31eb7908cfcb87ef3fcc57677a410c56c11b0657d444de516dc2dc911",
+    "docs/proof-graph.yaml": "a2d335202b97e1010a2e91ee60b6c5ab97e284f1282a0c0659b533940cc29396",
+    "research/connector-20260924/marked-shear-normal-form/proof.md": "604d7458464c9153faccfdf975bd80f1d80b74c9e517991b41db908f552224ec",
+    "research/coord-20260924/marked-shear-normal-form/review-luna-max/review.md": "00e08ab6b93cdd909a36fa4bd0aceb7356c26408370666c1dc5a2aaccb7fb919",
+    "research/coord-20260924/queue/source-normalization/full-marked-short-survivors/result.md": "f75e9e3cd2379ab22519bd8092433aee2e50f93a42e74c82fc7ea1921dc84f82",
+    "research/coord-20260924/queue/source-normalization/full-marked-short-survivors/review-luna-low/review.md": "9fa2af1ad010428c24636aa5bdc8b5a83437db2054f009e310ba880be7272309",
+    "research/coord-20260924/queue/source-normalization/short-words/result.md": "9455f3cfd22595623308d884231443a1d6449b779e09208d24d8a13511ce7c35",
+    "research/coord-20260924/queue/source-normalization/short-words/review-luna/review.md": "99c974f8eb289c4ef23309f8f7878ff86e8da57e8bf9bd0bde79569199da8383",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/result.md": "ac306cac8cce0ed42561b0f8872183b5eb4edb4abd3916cce271fbab21eb838d",
+    "research/coord-20260924/queue/source-normalization/one-affine-factor/review-luna/review.md": "014fb73431d7d84d581c8eacab0b83e5c2eebc10e1b5cd6ce6443ee8ccdcb4a9",
+    "research/coord-20260924/queue/source-normalization/aff-tri-aff/result.md": "d9d5dbf409674976bf7d594ee1887cc097dfb0cf7757cc432c4816d1d8ce4a81",
+    "research/coord-20260924/queue/source-normalization/aff-tri-aff/review-luna/review.md": "40de4614379b27a133d54c37586c885437b2c3017a94a1fce78f03dc318b1d09",
+    "research/coord-20260924/queue/source-normalization/longer-words/result.md": "8f9298d8dd4c47271bc703b7662910195ccbdbd5117d326690eaafed257b9374",
+    "research/coord-20260924/queue/source-normalization/longer-words/review-luna-low-rerun/review.md": "7676576e5c2c733cc280577401d6d88c9d1c8cb7e2cb8bfa5c74d8a8063fa130",
+    "research/coord-20260924/row8c-shear-width-control/proof.md": "ce02e79f8cbcd2ad43083d25ac640d625bf162036217aa4e8dea75780b926812",
+    "research/coord-20260924/row8c-shear-width-control/review-luna-low.md": "962d2756c26f18b706e40e2f870f1e095175d50fc98dc47d9505c7295d4f87bb",
+    "research/coord-20260924/strategy-round2/S02-shear-scope/audit.md": "70f53fb4db674ce1283c2b7b5a474d5443b52b5fcbe258dda9337402a0cfae46"
+  },
+  "scope": "Residual upper-shear selection after the named D0/E/M residue stabilizer; exact quotient-coset normal form and countercontrol to strict total-degree descent under H_1.",
+  "status": "AUTHOR-PROOF; no authoritative state edits; independent review pending",
+  "nonclaims": [
+    "No legality theorem for unspecified coordinate-bound global marks.",
+    "No strict D descent claim for H_N with N>=2.",
+    "No constructive all-orbit normalization, source existence, or JC2 conclusion."
+  ]
+}

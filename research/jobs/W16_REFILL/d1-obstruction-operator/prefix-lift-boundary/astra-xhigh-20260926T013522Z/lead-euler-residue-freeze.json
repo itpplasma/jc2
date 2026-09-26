@@ -1,0 +1,9 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "files": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/astra-xhigh-20260926T013522Z/lead-euler-residue.md": "0079f764770ca5f4d63e8820d22ef0852b758d394a805622c69dd2ffdc06248f",
+    "research/jobs/W16/equality-strictness/strict-wronskian-divisor/result.md": "2caf6abb2c80c10d03f3036569c69c250dd722bf327afd3ec80fdee4a7029be2",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+  },
+  "patch_sha256": "0f5b65363858f3e9cec696ce495e5b7ab4d575268bfeb1db9d425e352818da9a"
+}

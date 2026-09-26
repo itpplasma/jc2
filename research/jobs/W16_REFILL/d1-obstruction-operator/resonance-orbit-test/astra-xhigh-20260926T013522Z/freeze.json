@@ -1,0 +1,120 @@
+{
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "worker": "7.4",
+  "consumer": "W16_INTEGRALITY",
+  "status": "AUTHOR-LEVEL; pending independent Astra review",
+  "claim": "All nondividing-degree target presentations retain the original sorted degrees; exact strict-profile target stabilizer fixes Z/resonance for p,q>2, with degree-two exception explicit. No finite-termination exclusion.",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440"
+    },
+    {
+      "path": "research/AGENTS.md",
+      "sha256": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-degree-descent/result.md",
+      "sha256": "af64bfcfb254d0830fa620ef813615089f77070b89467812704e188e9a9f3f2b"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-degree-descent/review-independent-audit/review.md",
+      "sha256": "7b7812a7683eae25e5310e1ae0ff0c39781d1955eb3b39b7c8ab40fcee021995"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-one-certificate/result.md",
+      "sha256": "e54d70021b11e748cf8d13aa0a6dc36b7c04b742b19308856a9b975df34be0fd"
+    },
+    {
+      "path": "research/jobs/W16/strict-delayed/resonant-constants/result.md",
+      "sha256": "6a8d7df0b395e4d349c4ddaad5c1b42148ee6c59561d7f6421c54a58ca8411b1"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-full-array-20260925/result.md",
+      "sha256": "a89a27918ef6b9e576b020a7e1eba6ab4353903bb1853aadde8a426132b3e2cd"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/result.md",
+      "sha256": "352799ad3140c3868e95c5698e3579bdd44722070ae95365dfe19cb871eb2f6a"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-j2-aligned-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "ff11d498f57a23f8f483c932d43e6a27368a26c5f6a608d8d9d2a444806eb9b0"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-endpoint-chain-20260925/result.md",
+      "sha256": "3bb4bfcedfd16521252fcf88c2cf0d0a7da0889e76a8c2938ea8b2e0479b6b5b"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-endpoint-chain-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "cebb8566015c59b9f8abbf9a8aa9f145dd59de33acd52185087fce240c4b5b96"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-low-endpoint-jets-20260925/result.md",
+      "sha256": "ce456d7b13d505ba5a17b525ba86e9490bce2d51f5e6b6d3eebd5d3f4557174e"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/square-resonance/continuation-low-endpoint-jets-20260925/review-independent-luna-low-20260925/review.md",
+      "sha256": "5c3acb9043a5ee617e5ab35208ae4de9cb2c414af6f7b473bd70093056b19923"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-family-j2-transfer-20260925/result.md",
+      "sha256": "840a15d38a73c10db5743746fbfa923568bd231172461536ef0a06d1e9c49cec"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/review-family-j2-transfer-independent-luna-low-20260925/review.md",
+      "sha256": "6cda16d71d59059667ff0c159dfc4a61c5a3878c350da3679ad1f0494e55a11f"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-uniform-r4-obstruction-20260925/result.md",
+      "sha256": "4bc5fca4adc4299bf6b37a412b9c9746c0e6de7a031d1b7e679d4d63aa9b4256"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/result.md",
+      "sha256": "b197e5ac9b07b7c139c235dcfc5edceb810f8766dc2fa0c0b890e89b73fcaf7c"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/two-cubic-roots/continuation-r5-residual-family-20260925/review-independent-luna-r5-refresh/update.md",
+      "sha256": "7e1a63e5036f89ceff2a7138b1ec96a5416151ad61865073d7182c1146fa2f1e"
+    }
+  ],
+  "historical_input": {
+    "git_object": "4101a003b05439a75cbe456d4a66ee21128dd6df:research/autonomous-20260923/target-degree-nondividing-review-luna/review.md",
+    "sha256": "e305446238f8e60cc54047e3675b2a885d836da891d40b741abe47a30a5688d9"
+  },
+  "capsule": {
+    "scratch_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-7/worker-4-scratch/capsule.yaml",
+    "sha256": "67818c7ec6bf692cbaf9b375be9544ebee2b8ee65f04508ce99321d928b2c6aa"
+  },
+  "artifacts": [
+    {
+      "path": "research/jobs/W16_REFILL/d1-obstruction-operator/resonance-orbit-test/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "e4c794b26cd8e7f7c26cc562fa938064beebb9a26b3829085a2cbaa2111b8ac1"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/d1-obstruction-operator/resonance-orbit-test/astra-xhigh-20260926T013522Z/verify_orbit.py",
+      "sha256": "a8a71d0aaa9daf995481a8d478aa833847f7600ed920fde5472b1c2a292eac2a"
+    }
+  ],
+  "worktree_patch_sha256": "033ffb356b9b03188ea3701fcf1a8b2bf6216ead9101682fe57a3f081967adab",
+  "patch_recipe": "Concatenate git -c core.quotePath=false -c color.ui=false diff --no-index --no-ext-diff --no-textconv --src-prefix=a/ --dst-prefix=b/ -- /dev/null PATH, in artifacts order, cwd repository root. Freeze is excluded to avoid self-reference.",
+  "oracle": {
+    "command": "python3 research/jobs/W16_REFILL/d1-obstruction-operator/resonance-orbit-test/astra-xhigh-20260926T013522Z/verify_orbit.py",
+    "result": "PASS",
+    "elapsed_seconds_upper_bound": 1,
+    "scope": "Exact rational controls only; universal proof is in result.md."
+  }
+}

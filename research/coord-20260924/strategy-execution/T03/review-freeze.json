@@ -1,0 +1,19 @@
+{
+  "base_commit": "de4c2a107186eeec260021c83740fa3a409a2290",
+  "candidate": "research/coord-20260924/strategy-execution/T03/result.md",
+  "files": {
+    "docs/agent/mathematical-contract.md": "45efb4961604999e598643a489f5a5a3975209776f2b0badb5ae7e84cf2482fe",
+    "research/coord-20260924/higher-projection-cusp-frame/freeze.json": "2772ea8fe617c4b9b921934fa17aa7997e174921a35c407424503f7af886f513",
+    "research/coord-20260924/higher-projection-cusp-frame/proof.md": "64609102d8865b746fae33116b4fdd14eb2b739f1a2f7b5692c765878d8f6c6d",
+    "research/coord-20260924/higher-projection-cusp-frame/review-luna-low.md": "143a2a22c6d483d38e57fd862ffeb844206d811f14a60756b70a136979b9f394",
+    "research/coord-20260924/higher-r-folds/freeze.json": "760d509a4a9ad87c26b9b07b9612e3b66b1219bc81574b6335108c3c2962ee89",
+    "research/coord-20260924/higher-r-folds/proof.md": "e075d5f233cd74d3d8e5f5ed7bd6fb1025f9a68fc71920e357a8411c12f9bb22",
+    "research/coord-20260924/higher-r-folds/review-luna-low.md": "767de4b9d9c533d9f9227e66dcbd1845eea1276052f3d84cbb437bbbe5d38511",
+    "research/coord-20260924/mixed-common-r/freeze.json": "c76ba5309c844df586484dac873119766c9d04b3edeace790c60c26ff417d593",
+    "research/coord-20260924/mixed-common-r/proof.md": "37012be8aac1e9a784cc537e80b6a4306224def139c3f4884866d355876e1b56",
+    "research/coord-20260924/mixed-common-r/review-luna-low.md": "7f3f41ea43d2576176457d0961179e484af7a72ff1b6b0058dd3d01f905d99fc",
+    "research/coord-20260924/strategy-execution/T03/result.md": "48c230a321571d9a2985a15ee964013586695c5f3df7509c98c6b2690ec74fd3"
+  },
+  "purpose": "Fresh independent Luna review freeze; non-authoritative.",
+  "worktree_patch_digest": "4701e7b7d7206eb478e15e91866ae766f7d77cc42939c347eb457c4f24209b39"
+}

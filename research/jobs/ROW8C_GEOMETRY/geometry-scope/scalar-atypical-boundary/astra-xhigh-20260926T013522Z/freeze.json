@@ -1,0 +1,45 @@
+{
+  "status": "AUTHOR-LEVEL; independent Astra xhigh review pending",
+  "base_commit": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "observed_head": "8d79d4c75b1371c08145689836c485408e20c8ab",
+  "capsule": {
+    "id": "ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary",
+    "command": "python3 scripts/proof_context.py job ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary",
+    "scratch_path": "/tmp/jc2-astra-xhigh-20260926T013522Z-_xuc4uq9/lead-6/worker-5-scratch/capsule.yaml",
+    "sha256": "38d10449a73889eeddbe3c426456a2aec516d6c9503aac0780914327b135a05e"
+  },
+  "input_files_sha256": {
+    "AGENTS.md": "97ce23e8f4016960777d2682b1fc53f4d463be27bb1b314d3c2ab28fc13aa440",
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/rules.md": "812e3234086823cfa84d1fa51ab69cf58f2d1e06e36894da446d0f8ca6eebeee",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/result.md": "cdb060b5520d35eac71003939aa3adce1cdfa2d9a9c68b0703f968d74c1425c8",
+    "research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/review-independent-luna/review.md": "557536e645f68b36b338a16bd87e308b7204e8e8c159cf8b7e10b4ac4232c4ba",
+    "research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/review-repair-luna/review.md": "4bf0bab4f9aee9b61b768dae35a7b086085eac1290bf042e1444b8992f765391",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/result.md": "1d3382c086432f9b6b5d3efbfa86332c732b940bb4bedc9ef3713da8c0724318",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/shortlist-15-infinity-atypical/review-luna-low/review.md": "163083ca27d244ca623778c112c8e15eef753dbdd45e2b32c9987634f49c3bb3",
+    "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/critical-level-fibration/result.md": "d468814a6534df398060ef4600ff5154a13ee56e7c6c7e7e880ce17e62c7aa1b",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/continuation-20260925.md": "e3227d99d6f91746aa1924290a9d84b5afb1c7aa8f5b6d4a180d26e92744c1d3",
+    "research/lane-depth/ROW8C_GEOMETRY/m9-degree-ceiling/end-degree/review-luna-low/review-20260925.md": "db23cf02ecfc2f674a1db4ba6e309221ffdaa03bf8eac8c0f35c6263df0f617f",
+    "literature/chau-2004.pdf": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+    "literature/jelonek-1993-nonproper.pdf": "30b497466c1c27923a918db1c7277e90485667647fb3f2d6505f3f2c26ef420e"
+  },
+  "tracked_input_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "outputs_sha256": {
+    "result.md": "a8424ca96934feceaa22b5cdcb366c34590c3bda55b365accc686e367f936030",
+    "oracle.py": "fb231f43197edbe24e8c8404348c18a6348ae26aeec03e4dcff66a09c43609f0",
+    "oracle-output.txt": "8a2229ff794bf575d07c835580e4e7be5db181c19e76beffeabf506f898aba22"
+  },
+  "candidate_patch": {
+    "path": "candidate.patch",
+    "sha256": "2df7ff0f94bcd099b8ec6eb27d3f5af9c5e30d9c60e87612e485d078cc419245",
+    "scope": "Exact add-file patch for result.md, oracle.py and oracle-output.txt; freeze is not self-hashed."
+  },
+  "oracle": {
+    "command": "timeout 120 python3 research/jobs/ROW8C_GEOMETRY/geometry-scope/scalar-atypical-boundary/astra-xhigh-20260926T013522Z/oracle.py",
+    "exit_status": 0,
+    "python": "3.14.7",
+    "interpretation": "Exact symbolic controls only; universal normalizer/covering argument is a written author-level proof."
+  },
+  "changes": "Only files in the exclusive output directory; no commits, pushes, shared-state changes, or promotion."
+}

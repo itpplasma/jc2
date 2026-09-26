@@ -1,0 +1,111 @@
+{
+  "mode": "Advisory strategy refresh; new controls and endpoint leads are unreviewed",
+  "base_commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+  "supplemental_commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "inputs": [
+    {
+      "path": "docs/target.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "PLAN.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "c73931279dcfea5ce453ebf468292d75b05a04072a421ee3ead54fa31b51a0cf"
+    },
+    {
+      "path": "docs/frontier-index.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "e5e08eaa546d77349229c92ae2997e2f1c861da64fc2315f17e12eb8e8fb62b9"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "36c8b8df21436eb2eeee6538f2458c8df252fd32c7fd67dbdb139f74893f66fa"
+    },
+    {
+      "path": "docs/queue/w16.yaml",
+      "commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+      "sha256": "8bb1d55a94c1f570bcf3a86bda9d7c5a14fe3451a2abb6f6739021e4bc36955d"
+    },
+    {
+      "path": "docs/queue/w16-refill.yaml",
+      "commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+      "sha256": "cb04059e157d63fc2525db3ddcd1e6a5ce63a3052f7979048cce0f92ea39c156"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/constant-rho-unbounded/result.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "b63ced2042b7c3ff5525a700201df33f89c14049a53c3aac8e6aac2076ed725d"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/rho-root-incidence/result.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "62919fe037a9aef4fabad2e6361c31c3bf78bc58a49d2bbe5b45b75d723c57ce"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/result.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "2c9ca794276936d86610f1cef7ffd667ad1ddccc0a6d3ab02956b00185b6cc6b"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/review-independent-luna-low-corrected/review.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "a2ad7724e028fdbb5d3669e09b7253583021128252fd1b1ef92cb8a44c9bbf0f"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r4-r5-divisibility-20260926/result.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "b6d8a13b826aaba4563c57a9fa918c944b16fc0423a786a76ee4ae47d99c3f44"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/quintic-simple/continuation-r4-r5-divisibility-20260926/review-independent-luna-low/review.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "fd06d53395c0061bcd72a3dac91d4298811806335ba29e3099c7f10b1f978418"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/result.md",
+      "commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+      "sha256": "4c6b76d6fae9763f260b4ea577df3c6aae0725f9b6619a87bb0742db58892692"
+    },
+    {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/cubic-root/continuation-C2zero-full-array-20260925/review-independent-luna-low-corrected-20260926/review.md",
+      "commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+      "sha256": "003c9a7a662239082f00ec70b8a18a0e0a351ed83782d464ebf316bec92c1a17"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/result.md",
+      "commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+      "sha256": "dccebf41f9b616a6d5025e7e09d18b7f53550bc585ad83147088c0010c10b40c"
+    },
+    {
+      "path": "research/jobs/W16_REFILL/q2-subdiagonal/positive-weight-gap/review-independent-luna-low/review.md",
+      "commit": "740781e372c26e529bc2d2b5d2f4901af1741228",
+      "sha256": "ac3ed82ef6476223559fadc0ac2ccc55a7bd9520122c5422f939d0e72b62344b"
+    },
+    {
+      "path": "research/jobs/W16/q2-general-beta-jacobian-20260925/result.md",
+      "commit": "5bdfe9ac7c8e3f99640d00bf01c27d1aab1b2e58",
+      "sha256": "d27f3a85eb606df234b47e026b444805c9e58662ffd4e9eefedba9a87252a599"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-5bdfe9ac/strategy.md",
+      "sha256": "5dc752e9298cc87fd5b779eb2aef51b5c477bb838c592032b883072307413c2b"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/refresh-5bdfe9ac/check_strategy_controls.py",
+      "sha256": "9c00ef747ec0a3da430eb37a2b16c090af62478af678fd894c38d8fe458c375a"
+    }
+  ],
+  "candidate_patch": "research/jobs/W16/strategy-astra-max-20260925/refresh-5bdfe9ac/candidate.patch",
+  "candidate_patch_sha256": "5af0fb76348e52ac63b80e2e26a2debd4b018a0e5817646e277d3441b9a52646",
+  "verification": "python3 research/jobs/W16/strategy-astra-max-20260925/refresh-5bdfe9ac/check_strategy_controls.py; exit 0",
+  "nonclaims": [
+    "No theorem promotion",
+    "No full q2 pair",
+    "No universal W16 or JC2 conclusion"
+  ]
+}

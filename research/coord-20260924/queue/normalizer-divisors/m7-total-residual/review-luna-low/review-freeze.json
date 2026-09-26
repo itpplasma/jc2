@@ -1,0 +1,36 @@
+{
+  "task": "m7-total-residual independent review",
+  "base_commit": "608cbe36ec7d0fa6b5958ff065f3b2368058a3eb",
+  "branch": "main",
+  "current_head_at_review": "f14f99ab85a1c1383682b31bad8339ac1097c6eb",
+  "candidate_freeze": "research/coord-20260924/queue/normalizer-divisors/m7-total-residual/freeze.json",
+  "candidate_freeze_sha256": "559d1b9d87ddce0196cd76a51692821ef0292a8561cea779f92d84117c56c32c",
+  "candidate": {
+    "path": "research/coord-20260924/queue/normalizer-divisors/m7-total-residual/result.md",
+    "sha256": "3e207a4bddecfd70ef0db0477a2f0eedd1c23b17a07dcd55edf39503f6751ad4",
+    "patch_path": "research/coord-20260924/queue/normalizer-divisors/m7-total-residual/candidate.patch",
+    "patch_sha256": "95161c31e98bb88a43e86063874beeded9366db58e7785332a70cd036364321e"
+  },
+  "inputs": {
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/result.md": "e1584a71b116edeabd78c442ea251848586264b6ec9a25d0de954122ecd67eaa",
+    "research/coord-20260924/queue/normalizer-divisors/m7-source-bound/review-luna/review.md": "fad4da5c070e662b27a6bbbbea53c3434e69b2eff7878af7a0e0f51ec32a1373",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/result.md": "51f81866729c58f72f66f98ecd2091b82e1c1a7f479324f72ba77383822a836e",
+    "research/coord-20260924/queue/contact/m7-full-source-incidence/review-luna/review.md": "bd6225ede0689836ecf0f55963829772e67ccb5b5b652e643b0551e29ecbd0ab",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/result.md": "ac239d75d62931a13a5415f6f39247cb1420dfe18d57e1dfb1acdd9a71b4625a",
+    "research/coord-20260924/queue/contact/m7-line-cubic-source-incidence/review-luna-max/review.md": "4e1008030b6d8d9809c52655eb7f641fef62b57c87a8993487e6be29102a6e6d",
+    "research/coord-20260924/row8c-global-active-support/proof.md": "bcb9030b1224b74fe15eba36dddd088c57130e551f1dfe08b4ff390ef1c3d152",
+    "research/coord-20260924/row8c-global-active-support/review-luna-low/review.md": "4f71c5efa9e8efe53e2d8a8b914f57585e0486cd95b5005907eedf8b58e20134"
+  },
+  "review": {
+    "path": "research/coord-20260924/queue/normalizer-divisors/m7-total-residual/review-luna-low/review.md",
+    "sha256": "5ad8cec3c9836e30eb34a697b0ca6906b7c60d22532a23a0b71a06dc64ccd629",
+    "verdict": "PASS WITH SCOPE",
+    "reviewer_route": "fresh direct gpt-6-luna agent, reasoning effort max, independent of the packet author"
+  },
+  "scope": "Exact aggregate and signed bounds in the frozen m=7 actual-source carrier; no uniform per-prime bound or global source conclusion.",
+  "notes": [
+    "The review file contains the detailed reconstruction of the ledger sum, generic residue-degree formula, two-form inequality, CAP bound, and scope limits.",
+    "No graph, PLAN, or source packet was edited; no promotion was made.",
+    "This review manifest does not self-hash."
+  ]
+}

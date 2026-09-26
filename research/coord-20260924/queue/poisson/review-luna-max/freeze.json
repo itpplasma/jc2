@@ -1,0 +1,56 @@
+{
+  "reviewer": "independent Luna Max proof audit",
+  "package": "research/coord-20260924/queue/poisson",
+  "declared_package_base_commit": "c059980ccebd4c56385a883ba0ee5628e7b0a032",
+  "review_checkout_head_observed": "4b1bdcf1f5c95e14fe54e33b8bdc119e0ba376c6",
+  "review_head_descends_from_package_base": true,
+  "tracked_input_diff_from_package_base_to_review_head": false,
+  "uncommitted_packet_inputs": [
+    {
+      "path": "research/coord-20260924/queue/poisson/affine-positive-profile.md",
+      "sha256": "f0ecd696dd57e563f9dd6623969a6fac9945f2490e966898bce6bff5ba7b77f4"
+    },
+    {
+      "path": "research/coord-20260924/queue/poisson/check_affine_profile.py",
+      "sha256": "f28c86574823777d04febd7f10e8d8b52c4c12a97df5506605a5b8ea8eddb194"
+    }
+  ],
+  "crosswalk": {
+    "path": "research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md",
+    "sha256": "70e31b39ff2777e0eff3986e67c4b04b942d90bbfe204dfd0c857092a9a71db4",
+    "hash_matches_declared_package_base": true,
+    "crosswalk_review_base_commit": "5fb673206e91347fda3b56266829a8f804c22e86"
+  },
+  "immutable_controls": [
+    {
+      "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "paths": [
+        "research/frontier-parallel-20260920/D0/01-two-layer-critical-algebra.md",
+        "research/frontier-parallel-20260920/D0/02-two-layer-critical-algebra-luna-review.md",
+        "research/frontier-parallel-20260920/D0/02-balanced-three-layer-no-mate.md",
+        "research/frontier-parallel-20260920/D0/02-balanced-three-layer-no-mate-luna-review.md",
+        "research/general-pq-carry-20260911/r15/c0-terminal-duel/01-review-x1-fixed-q.md",
+        "research/general-pq-carry-20260911/r15/c0-terminal-duel/03-review-x1-halfspaces-and-jets.md",
+        "research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md",
+        "research/general-pq-carry-20260911/r15/x1-poisson-counterexample/05-unbounded-theorem-or-counterexample.md",
+        "research/general-pq-carry-20260911/r15/x1-poisson-counterexample/10-separated-potential-obstruction.md",
+        "research/general-pq-carry-20260911/r14/c0-terminal-contract/review-late-constructors.md",
+        "research/general-pq-carry-20260911/r14/x2-plane-construction/STATUS.md",
+        "research/general-pq-carry-20260911/r15/u1-gordian-synthesis/10-cubic-native-fibre-obstruction.md",
+        "research/general-pq-carry-20260911/r15/u1-gordian-synthesis/03-special-fibre-and-LND.md",
+        "research/general-pq-carry-20260911/r16/x3-minimal-poisson-counterexample/independent-bottom23/prime-negative-extrema.md"
+      ]
+    },
+    {
+      "commit": "b6a8918111e1bd817024faa4726883a5824b54a2",
+      "paths": [
+        "research/r17/constructive-counterexample/02-poisson-construction.md"
+      ]
+    }
+  ],
+  "checker_run": {
+    "command": "python3 research/coord-20260924/queue/poisson/check_affine_profile.py",
+    "exit_code": 0,
+    "result_scope": "symbolic identity replay and one concrete specialization; not the universal root-existence proof"
+  }
+}

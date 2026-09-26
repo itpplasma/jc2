@@ -1,0 +1,17 @@
+--- reviewed/result.md
++++ repaired/result.md
+@@ -186,9 +186,11 @@
+ 
+ Strongest next discriminator: impose the two linear trace residues before
+ any later forcing elimination, and ask whether the single finite H in I with
+-`dH=t ds-Q dP/kappa` can satisfy the full support constraints. A formal
+-coefficientwise primitive is insufficient; the rational-mate control above
+-is the named falsifier. Transfer (5) to other source profiles without moving
++`dH=t ds-Q dP/kappa` can satisfy the full support constraints. Every differentiated inverse-coefficient test can pass while the omitted
++constant coefficient fails rational exactness and no polynomial Keller mate
++exists, as the rational-mate control above proves. That control does not have
++a full coefficientwise primitive and does not test sufficiency of that
++stronger premise. Transfer (5) to other source profiles without moving
+ their sources, rather than extending a finite L_j prefix.
+ 
+ `verify.py` checks actual chart substitution, the full generic power identity,
