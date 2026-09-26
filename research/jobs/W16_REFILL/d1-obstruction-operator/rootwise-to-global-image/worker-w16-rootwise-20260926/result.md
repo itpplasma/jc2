@@ -53,10 +53,13 @@ a0'*g1-a1*g0'
 where the two terms containing `lambda*k*a0^(k-1)*a0'*a1` cancel. Thus
 `a0'*b1-a1*b0'=kappa` is precisely the low ordinary-t coefficient of the
 full Jacobian identity, once the full R identity is imposed. This is an exact
-coupling, but not an additional obstruction beyond R and J. It also shows why
-checking the J2 layer cannot by itself certify the low endpoint: the latter
-is a bottom coefficient of the same finite arrays, while J2 governs the
-second correction from the top.
+coupling, but not an additional obstruction beyond R and J. Usually the
+endpoint uses lower ordinary coefficients distinct from `A2,B2`. There is an
+important overlap when `p=2`: then `A2=a0`, and if also `q=3`, `B2=b1`, so
+the low Jacobian row directly cuts the J2 affine fiber. The exact
+specialization and scalar discriminator are recorded in
+`endpoint-overlap.md`. Thus the endpoint cannot be treated as disjoint from
+J2 in that minimal stratum.
 
 The other low endpoint identity is also just coefficient extraction from R,
 namely `g0=b0^h-lambda*a0^k`. The chain identity stated in the source packet
@@ -65,19 +68,23 @@ without the intervening full rows.
 
 ## Precise unresolved bridge
 
-For this stratum the J2 local congruences, including infinity, yield the
-nonempty affine fiber above whenever their finite saturated tests pass. The
-available equations then still permit neither a proof of polynomial
-termination at the exact array lengths `(p,q,w)` nor a contradiction with the
-low endpoint. In particular, the displayed affine parameters cannot be
-selected by an endpoint-only argument: the low row is already one full-system
-coefficient identity, and no derived relation from R2/J2 transports it across
-the intervening coefficients. Establishing such a relation requires eliminating
-or solving the remaining full R/J rows together with every literal membership
-row on the same P,Q arrays.
+For general `(p,q,w)` the J2 local congruences, including infinity, yield the
+nonempty affine fiber above whenever their finite saturated tests pass. They
+do not prove polynomial termination at the exact array lengths `(p,q,w)`.
+The endpoint is one full-system coefficient identity and usually involves
+coefficients outside the J2 fiber. In the overlapping `p=2,q=3` case it
+couples the scalar fiber parameter to the remaining lower coefficient `B3`;
+conditional on fixing that coefficient it selects at most one scalar, as
+detailed in `endpoint-overlap.md`. Whether any such choice extends through all
+remaining R/J/H rows is unresolved. Establishing a termination restriction requires
+eliminating or solving the remaining full rows together with every literal
+membership row on the same P,Q arrays.
 
 **Block:** no full-power/termination restriction on the degree-3d affine
-fibers coupled to the low endpoint has been established. A purported
+fibers has been established. In the exceptional `p=2,q=3` stratum the exact
+low-endpoint coupling to `B3` is known but its compatibility with later rows
+is unresolved.
+A purported
 rootwise/global or J2-residue obstruction in this stratum would be false; the
 next valid discriminator must use actual finite-array termination and the
 full system. No q-chart or source-to-cover transfer is made.
