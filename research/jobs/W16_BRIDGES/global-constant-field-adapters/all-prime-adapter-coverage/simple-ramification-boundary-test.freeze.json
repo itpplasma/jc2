@@ -1,0 +1,37 @@
+{
+  "base_commit": "642ba3118c6ba10bbc194e7ab5e478d411f5968a",
+  "status": "AUTHOR-PROOF-AND-SCOPED-COUNTERCONTROL-PENDING-INDEPENDENT-REVIEW",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "artifacts": {
+    "simple-ramification-boundary-test-20260926.md": {
+      "sha256": "09b98f980f205632e86d55819ee2d40a6ede4107f09c00225043199a6d60dc2e",
+      "git_blob": "4e505650c48001ced6ac6bc512a84f616f10143d",
+      "bytes": 10642
+    },
+    "check_simple_ramification_boundary.py": {
+      "sha256": "7d43ba62dabbaed3925b954b24c748f7a049d5939d79050c44fb64e36965b353",
+      "git_blob": "e1ec0d72533a4481da551900ca466c4e2020cb96",
+      "bytes": 4637
+    },
+    "check_simple_ramification_boundary.checks.json": {
+      "sha256": "86d16198afced3f4015b965b9a866414d97732c936c834de1db8804c76ac8f06",
+      "git_blob": "62767d2b651bf78dafc2a9d3d7745248a8b7bfd7",
+      "bytes": 1821
+    }
+  },
+  "verification": {
+    "command": "python check_simple_ramification_boundary.py",
+    "status": "PASS",
+    "assertions": 43,
+    "sympy": "1.14.0",
+    "note": "The first run caught a resultant-orientation sign in the test expectation. The expectation was corrected from res+R/8 to res-R/8; all 43 tests then passed. No proof identity changed."
+  },
+  "boundary": "No arbitrary-ramification residue-degree-one theorem, no source-wide ramified exclusion, no W16/JC2 resolution.",
+  "publication": {
+    "proof_commit": "9159145343389d1b5f988d157a94eefe96b553bb",
+    "checker_commit": "270c0fb8b0ec9d69fb2e246ac160dbfa508c772d",
+    "checks_commit": "55743fc0b6062d39ccf187c223501feb8cf868d0",
+    "published_blob_match": true,
+    "changes": "Only three new evidence files so far; no shared state modified."
+  }
+}
