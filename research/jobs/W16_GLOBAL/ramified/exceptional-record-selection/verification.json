@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "assertions": 29,
+  "sympy": "1.14.0",
+  "checks": [
+    "keller-composition-jacobian",
+    "automorphism-left-inverse",
+    "automorphism-right-inverse",
+    "general-composition-chain-rule",
+    "cover-2-3-derivative",
+    "cover-2-3-new-value",
+    "cover-2-3-new-index",
+    "cover-2-3-old-index",
+    "cover-2-3-branch-resultant",
+    "cover-2-3-field-degree",
+    "cover-3-2-derivative",
+    "cover-3-2-new-value",
+    "cover-3-2-new-index",
+    "cover-3-2-old-index",
+    "cover-3-2-branch-resultant",
+    "cover-3-2-field-degree",
+    "cover-2-2-derivative",
+    "cover-2-2-new-value",
+    "cover-2-2-new-index",
+    "cover-2-2-old-index",
+    "cover-2-2-branch-resultant",
+    "cover-2-2-field-degree",
+    "untwisted-iteration-single-branch",
+    "bad-translation-collision",
+    "translation-good-open-nonzero",
+    "translation-witness-outside-old-curve",
+    "translated-image-is-a-curve",
+    "quasi-finiteness-is-essential",
+    "non-keller-input-stays-non-keller"
+  ],
+  "finite_cover_controls": [
+    {
+      "m": 2,
+      "n": 3,
+      "branch_factors": "T**4*(T - t**3)",
+      "resultant_constant": "-46656"
+    },
+    {
+      "m": 3,
+      "n": 2,
+      "branch_factors": "T**3*(T - t**2)**2",
+      "resultant_constant": "-46656"
+    },
+    {
+      "m": 2,
+      "n": 2,
+      "branch_factors": "T**2*(T - t**2)",
+      "resultant_constant": "-256"
+    }
+  ],
+  "interpretation": "Finite exact corroborations and hypothesis tests only.",
+  "independent_review": false,
+  "universal_proof_certified_by_tests": false,
+  "keller_counterexample_constructed": false,
+  "W16_closed": false
+}

@@ -1,0 +1,32 @@
+{
+  "read_base": "05b94a30aef87475a8cbce28f4cf482cd09de05f",
+  "job": "W16_GLOBAL/ramified/exceptional-record-selection",
+  "target": "U1",
+  "status": "AUTHOR-PROOF-PENDING-INDEPENDENT-REVIEW",
+  "quantifiers": "Every hypothetical nonautomorphic complex plane Keller map; every fixed finite boundary-count threshold",
+  "claim": "Composition superadditivity of ramified missing-prime count, and translation amplification of distinct ramified target-image curves",
+  "scope_boundary": "New source constructed; no W16/JC2 closure, no fixed-source r>=2 assertion, no degree-independent upper bound",
+  "files": {
+    "result.md": {
+      "bytes": 12622,
+      "sha256": "be8e1b27eeba4390db99f4e184dce9f05160bd66785293d02d9f791bb4fc77ab",
+      "git_blob_sha1": "2e1003ed5526caf6d73f3d981e462e4f354e586e"
+    },
+    "verify.py": {
+      "bytes": 5499,
+      "sha256": "7f9d0db615268c9154335245f56868b18e103875853b15371b03dab5e97db6d4",
+      "git_blob_sha1": "abb53319b5026026741c46dbec2111aa1d947f52"
+    },
+    "verification.json": {
+      "bytes": 1632,
+      "sha256": "ee0bb06a1d126806ed3835ac1380db9f56b83cdd85bd855df7cf1a19b65f42ce",
+      "git_blob_sha1": "2fec1331df4e04fda1165654632a12f3876311d3"
+    }
+  },
+  "checks": 29,
+  "py_compile": "PASS",
+  "full_repository_CI": false,
+  "independent_review": false,
+  "agents_launched": 0,
+  "authoritative_status_changed": false
+}
