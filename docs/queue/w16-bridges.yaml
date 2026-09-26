@@ -262,3 +262,21 @@ packages:
         boundary image and e_new=ell-1. Check the ell=3 selected-chart map and explicitly refuse
         to transport partial degrees or infer iterative delay descent without a separate proof.
       next_test: "From the complete same-source lower coefficient, Jacobian and power rows, prove A is nonconstant with a simple zero, or build a selector uniform over root-free and repeated-root branches while retaining every actual prime and the source/cover distinction."
+    mixed-beta-source-reductions-review:
+      state: open
+      candidate: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-source-reductions-20260926.md
+      freeze: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-source-reductions-20260926.freeze.json
+      review_policy: Fresh independent Luna reconstruction; the 406 exact checks are corroboration, not acceptance.
+      task: >-
+        Review Theorem A's simple-pole source-coordinate construction, affine residue and equality of WHOLE
+        source intersections. Check a1=q*beta_e, the actual e=2 selected-chart transfer and its zero-branch
+        exclusion without assuming delay preservation. Independently reconstruct the one-key-polynomial
+        Gauss lemma and the single-residue high-tail exclusion m*(d-1)>=h, including nonprimitive slopes,
+        all lower beta coefficients, sigma positive/zero/negative, and the symbolic q=3,e=2 mixed family.
+        Run check_mixed_beta_source_reductions_20260926.py. Read the supplied full proof before launching
+        another source-degree or beta-degree census. Return exact accepted scopes or the first failed bridge.
+      next_test: >-
+        On acceptance send the same-source q=1 transfer to the existing e2 mixed-support and selected-profile
+        owners, recomputing source degrees and delay. Apply the tail exclusion only on its actual residue
+        predicate. Keep higher poles outside the certificate, interacting beta residue classes, other e,
+        higher delay and terminal nondividing forms open. This review is not a duplicate full-family solver.
