@@ -56,12 +56,14 @@ packages:
         nonzero Jacobian, all literal source membership/endpoints and actual missing primes; no q=1-to-q>1 or
         source-to-cover transfer without its exact adapter.
       falsifier: Separate local solvability is silently taken as existence of one global polynomial.
-      freeze: "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-corrected-same-array-20260926/freeze.json"
-      evidence_scope: Fresh independent Luna review corrects H^Q_2 for d=1,p=2,q=3,deg(r)=3. Its leading u^-1 terms
-        cancel; the complete same-array residual remains undecided. No full-array exclusion or source transfer follows.
-      state: narrowed
-      result: "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-corrected-same-array-20260926/result.md"
-      next_test: "Eliminate the remaining R/J rows, scalar endpoint and all lower memberships on the same arrays."
+      freeze: "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-root-multiplicity-endpoint-20260926/freeze.json"
+      evidence_scope: Independent Luna PASS WITH SCOPE excludes the complete same-array profile d=1,p=2,q=3,deg(r)=3
+        from R0-R2 and the retained nonzero endpoint. No other degree/profile or source transfer follows.
+      review: research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-root-multiplicity-endpoint-20260926/review-independent-luna-wave8-20260926/review.md
+      review_freeze: research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-root-multiplicity-endpoint-20260926/review-independent-luna-wave8-20260926/freeze.json
+      state: done
+      result: "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-root-multiplicity-endpoint-20260926/result.md"
+      next_test: "Continue only with different d,p,q or deg(r) profiles, retaining complete arrays, both endpoints, literal memberships and kappa!=0."
     rank-drop-stratification:
       task: Insert the actual shifted power coefficient for G2, eliminate the single scalar C, and retain saturated
         compatibility, all membership rows, high endpoint and a0_prime*b1-a1*b0_prime=kappa. The target is a nonzero
@@ -113,17 +115,18 @@ packages:
         Jacobian, all literal source membership/endpoints and actual missing primes; no q=1-to-q>1 or source-to-cover
         transfer without its exact adapter.
       falsifier: A degree ceiling replaces the actual membership cancellations or a bounded rank calculation is universalized.
-      review: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra.md
+      source_review: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/review-independent-astra.md
       freeze: "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/freeze.json"
-      evidence_scope: All-support Q membership reduces to an injective linear problem; rank itself is no longer the
-        discriminator. Imported author/Astra evidence; not fresh Luna certification.
+      evidence_scope: Independent Luna PASS WITH SCOPE excludes the exact aligned d=3,h=2,k=3 repeated-root quartic
+        profile on every maximal-minor patch. No other profile or source transfer follows.
       candidate: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/astra-xhigh-20260926T013522Z/result.md
-      review_policy: Fresh independent Luna reconstruction of this exact frozen scope before controller promotion; do
-        not repeat the superseded finite-prefix task.
+      review_policy: Independent Luna PASS WITH SCOPE; the initial formal-coordinate objection was corrected and retained in the review history.
       strategy: research/coord-20260926/replenishment/idea-selection-w16.md
-      state: narrowed
+      review: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/review-independent-luna-wave8-20260926/review.md
+      review_freeze: research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/review-independent-luna-wave8-20260926/freeze.json
+      state: done
       result: "research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/aligned-quartic-euler-20260926/result.md"
-      next_test: "Eliminate the aligned repeated-root stratum on every maximal-minor patch while retaining all memberships and endpoints."
+      next_test: "Test non-aligned quartic and other q=1 profiles with complete same-pair rows, actual membership and both endpoints."
     prefix-lift-boundary:
       task: Impose the proved first-face divisibility locus, then test the explicit common-root principal-part class
         including its boundary component against the complete pair. Do not choose constants independently at roots.

@@ -161,16 +161,19 @@ packages:
         exponent divisibility or import a q=1 target shear.
       next_test: "Prove a legal I_2-preserving target shear raises the lowest or lowers the highest weight, or isolate the first nondividing extreme-power pair and impose its adjacent one-variable convolution equations."
     q3-mixed-beta-field-transfer:
-      state: narrowed
+      state: done
+      freeze: "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/wave8-worker7-mixed-support-20260926/provenance.json"
       result: "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/wave8-worker7-mixed-support-20260926/result.md"
-      review_policy: Fresh independent reconstruction of the full literal intersection and constant-Jacobian obstruction; resolve the earlier sign disagreement explicitly.
+      review: research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/wave8-worker7-mixed-support-20260926/review-independent-luna-wave8-20260926/review.md
+      review_freeze: research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/wave8-worker7-mixed-support-20260926/review-independent-luna-wave8-20260926/freeze.json
+      review_policy: Independent Luna PASS WITH SCOPE; exact normalized q=3,e=1,t!=0 chart only.
       task: >-
         Review the claimed normalized q=3,e=1,t!=0 exclusion on the unchanged source. Verify
         H=y^3+t^3*x-3*t*b*y+3*t^2*a is a polynomial coordinate with J(y,H)=-t^3, recompute the Laurent
         expansion through the first nonzero terms, and prove the Gauss-valuation criterion
         S intersect C[u,c]=C[H,yH,y^2H] without losing the c=a*b/t degeneration. Then check that every two
         members have Jacobian vanishing on H=0. Do not infer the t=0 stratum, another q,e chart, or a source-wide selector.
-      next_test: "On a pass, register the exact q=3,e=1,t!=0 exclusion and isolate the t=0/missing-support residual; on failure retain only the verified intersection subclaim."
+      next_test: "Isolate t=0 and missing-support q=3,e=1 residuals; do not infer another q,e chart or a source-wide selector."
 
     all-prime-adapter-coverage:
       state: narrowed
