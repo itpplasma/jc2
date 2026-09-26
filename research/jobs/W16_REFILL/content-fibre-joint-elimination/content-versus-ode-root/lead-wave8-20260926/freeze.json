@@ -1,0 +1,16 @@
+{
+  "consumer": "W16_INTEGRALITY",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "worktree_patch_sha256": "bbaa30fef79dc5540d84d2fd10d04870522940b68c33d94ce21c19b4cfbbcfc1",
+  "patch_scope": "All seven assigned capsule artifacts and this lead synthesis; freeze metadata excluded from aggregate digest.",
+  "workers": {
+    "W16_REFILL/delayed-cohomology-return/correction-to-period-map": "/root/wave8_lead4_integrality/l4w1",
+    "W16/delta-one-survivor-lifts/quartic-two-simple": "/root/wave8_lead4_integrality/l4w2",
+    "W16_REFILL/content-fibre-joint-elimination/content-versus-ode-root": "/root/wave8_lead4_integrality/l4w3",
+    "W16_REFILL/content-fibre-joint-elimination/content-membership-rows": "/root/wave7_lead3_integrality/wave7_content_boundary",
+    "W16_REFILL/content-fibre-joint-elimination/content-boundary-control": "/root/wave8_lead4_integrality/l4w5",
+    "W16_BRIDGES/delta-one-closure-bridges/selected-profile-exhaustion": "/root/wave8_lead4_integrality/l4w6",
+    "W16/global-mechanism-surveys/euler-strata-pilot": "/root/wave8_lead4_integrality/l4w7"
+  },
+  "review_status": "No fresh independent Luna review of this wave's decisive mathematics; no theorem promotion."
+}

@@ -1,0 +1,23 @@
+{
+  "job": "W16/delta-one-survivor-lifts/quartic-two-simple",
+  "consumer": "W16_INTEGRALITY",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "disposition": "PRECISE BLOCK; NO FULL-ARRAY VERDICT",
+  "scope": "Corrected epsilon=1 sample d=4,h=2,k=5,a=0; identify complete G2 support coupling and actual A8,B20 endpoints.",
+  "inputs_sha256": {
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-r2-j2-20260926/result.md": "de8bbc02a526e9038cd281f5470d44b4c570f59db37952f6a164af28374d5caa",
+    "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/verify_sample.py": "5f9a28b0299b79c600cc4d8b77b2f3fed4056a468d82b55017c8bb400ecdb61d"
+  },
+  "result_sha256": "67db84ee84eb244c80fcd716f5ba60dadfbcf3046c9268729a8f3eadc060522a",
+  "worktree_patch": {
+    "path_scope": "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave8-support-endpoints",
+    "sha256": "16b14e62e5821b78bf66f9b6a6632fd0fe85bef090c3ebad7d387e88a5cc46a1",
+    "reproduction": "git diff --no-index --binary /dev/null research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/worker-wave8-support-endpoints/result.md | shasum -a 256 (freeze.json is excluded)"
+  },
+  "verification": "Formula audited against finite coefficient support: [z^28]B(z)^2 uses B8..B20 and [z^28]A(z)^5 uses all 5-tuples in {0,...,8} summing to 28. No coupled elimination was performed.",
+  "nonclaims": [
+    "No solution or exclusion for the full coupled system.",
+    "No source admission, integrality, W16, or JC2 conclusion.",
+    "No queue, graph, or promotion change."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "job": "W16_BRIDGES/delta-one-closure-bridges/selected-profile-exhaustion",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "result_sha256": "ed4629c24cec5bc93caeb3e3cbfe85c435649d36555fb69193b5bf0c26df41e2",
+  "worktree_patch_sha256": "d47127e0e089e01ad6a16131950429e1b5021d2961240c8228f64c0a27dfba54",
+  "patch_scope": "git diff --no-index --binary /dev/null result.md; freeze.json excluded to avoid self-reference",
+  "commit_or_push": false
+}

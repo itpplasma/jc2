@@ -1,0 +1,14 @@
+{
+  "task": "W16/global-mechanism-surveys/euler-strata-pilot",
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "head_at_freeze": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "status": "scoped exact replay; no promotion",
+  "patch_digest_scheme": "SHA256 over ordered relative path, NUL, file bytes, NUL for each listed capsule output",
+  "patch_digest": "20bbbd5c3532b45095508c6ba976c3e590e2822548c02f9c44169c4df17da02e",
+  "files": {
+    "oracle.py": "ac9e15805d5f7b10a36f4ab0012a2459ffe603974448989ded03a40d16a33c70",
+    "oracle.json": "2b0462414c756c68fcf4e6c01c4def7ecb49676ae30046392319ddc34c772232",
+    "result.md": "f478e4bd5479a08ae57031a64effd55a9bb0124f1ac5631c3e52f94b235c3c16"
+  },
+  "exact_checks": 45
+}

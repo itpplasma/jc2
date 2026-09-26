@@ -1,0 +1,14 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "worktree_patch_sha256": "a214a4bd24aece3a65671547272d1a2c3a0a0c84eef7f8fb50b13d4cf5e19598",
+  "files": {
+    "result.md": "bfbf4a2968c279c06b50d70ab8f050c20e768e3f2c14062f64193a4ae7831d74",
+    "verify_two_endpoint_prefix.py": "d604760e0edeb3f439c664cd20bba6899ac2905df74e50591ac60d093e53124c"
+  },
+  "oracle": {
+    "command": "python3 research/jobs/W16_REFILL/content-fibre-joint-elimination/content-boundary-control/continuation-l4w5-20260926/verify_two_endpoint_prefix.py",
+    "outcome": "two-endpoint R1/R2 prefix and top H rows: exact checks PASS"
+  },
+  "scope": "W16_INTEGRALITY content-boundary-control; two-endpoint finite prefix",
+  "status": "uncommitted; no push or promotion"
+}

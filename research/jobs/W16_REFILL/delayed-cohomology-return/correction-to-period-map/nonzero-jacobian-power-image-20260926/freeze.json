@@ -1,0 +1,9 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "result": "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/nonzero-jacobian-power-image-20260926/result.md",
+  "result_sha256": "c8d8c114ad23bad4e2f9a694da9094ad09fce3ce318312f3104472a512a36dc0",
+  "scoped_patch_sha256": "4f405feabe91e39f148671eb843eab84f2ce6721d17af7ce6e2f3e334a7a6442",
+  "patch_scope": "New result.md only; freeze excluded from the digest.",
+  "scope": "For fixed three-root M=3d data, the known onto full-power-plus-membership family has zero Jacobian; the scalar image and nonemptiness of the complete kappa!=0 locus remain undetermined. The two-root quotient is zero.",
+  "review_status": "precise scoped block; no three-root exclusion or existence claim"
+}

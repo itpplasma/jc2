@@ -1,0 +1,8 @@
+{
+  "base_commit": "da0d187541b33bd1bb76cbef7d55369e29ca22f3",
+  "worktree_patch_sha256": "1e0c84c177262a71efc787b2854fa9d1af48865527e4d6841271567a518bdc45",
+  "files": {
+    "result.md": "192fe3ece599a56a53c995adf04164a4bfe8ad406d3dbff7869596910c1d32d2"
+  },
+  "status": "uncommitted; no commit, push, or promotion"
+}
