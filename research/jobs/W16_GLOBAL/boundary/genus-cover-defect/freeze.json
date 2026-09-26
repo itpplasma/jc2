@@ -1,0 +1,49 @@
+{
+  "read_base": "91b938751a052672cebf5c0bf1478ed816e536a6",
+  "job": "W16_GLOBAL/boundary/genus-cover-defect",
+  "universal_target": "U2",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "disposition": "Author proof of an aggregation-only no-go; independent review pending",
+  "quantifiers": "All generic complete pencils of one complex polynomial Keller source, every normalized branch, all genera and all component counts",
+  "mechanism_closed": "Obtaining an independent scalar defect by summing local conductor identities and adding plane adjunction plus Riemann-Hurwitz",
+  "not_closed": [
+    "W16",
+    "JC2",
+    "U2 contact geometry",
+    "U1 terminal nondividing systems",
+    "source-degree upper bound",
+    "U3 algebra producer"
+  ],
+  "files": [
+    {
+      "path": "result.md",
+      "sha256": "45a7980a67f052e9c289a8eb7f2cd7d80baf91674cf8cec53e08dc076036115b",
+      "git_blob_sha1": "bbd86efc390c2b074f1f7c0ae533628cf33bfa3f",
+      "bytes": 13767
+    },
+    {
+      "path": "verify.py",
+      "sha256": "224401d3f6917268771eba6cf63ce04e75a15234fbf571de0cc3e6d291fd08dd",
+      "git_blob_sha1": "94b7b2be7b0dfb9e75a97e631e24a0f91e8188b8",
+      "bytes": 6007
+    },
+    {
+      "path": "verification.json",
+      "sha256": "eb0e0d4fbb41c2554e80562b8e461454472793cf1d57839398b430a5f4bc5a9d",
+      "git_blob_sha1": "f04b99d5daf1aa2ef51a6a8f0b04e780a3e7a82a",
+      "bytes": 3438
+    }
+  ],
+  "execution": {
+    "command": "python verify.py --output verification.json",
+    "status": "PASS",
+    "checks_passed": 86,
+    "sympy": "1.14.0",
+    "py_compile": "PASS",
+    "full_repository_CI": false,
+    "independent_review": false,
+    "agents_launched": 0
+  },
+  "source_realization_warning": "The unbounded numerical compatibility family is not a plane curve, finite normalization or Keller pair.",
+  "authority_change": "none; no proof-graph or queue state changed"
+}

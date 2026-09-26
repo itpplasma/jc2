@@ -1,0 +1,303 @@
+# Complete-pencil conductor / Riemann--Hurwitz dependency
+
+26 September 2026. AUTHOR PROOF AND MECHANISM CLOSURE; independent review pending.
+Consumer: `W16_SCOPE_ASSEMBLY`. Universal target: U2.
+Existing job: `W16_GLOBAL/boundary/genus-cover-defect`.
+Read base: `91b938751a052672cebf5c0bf1478ed816e536a6`.
+
+## Verdict and exact scope
+
+The aggregation-only proposal is settled: on a complete generic pencil of
+one actual Keller source, summing the local conductor/Jacobian identities
+and applying plane-curve adjunction gives **exactly Riemann--Hurwitz**. It
+supplies no second, independent scalar constraint. An explicit polynomial
+syzygy below proves this uniformly, not just on a finite list of profiles.
+
+This is a no-go for obtaining a NEW defect by combining those equalities.
+It is NOT a no-go for U2 as a whole. Actual pairwise contacts, characteristic
+sequences, monodromy, special fibres, or an independently proved source-degree
+inequality may provide additional information. None is eliminated here.
+No Keller source is excluded by this result, and no W16/JC2 status is promoted.
+The formulas are classical curve theory applied to the exact current producer;
+no claim of a new general algebraic-geometry theorem or priority is made.
+
+## 1. One source, the complete curve, and intrinsic orders
+
+Let `F=(P,Q)` be a polynomial map over C with `J(P,Q)=kappa in C*`.
+Keep `S=C[x,y]`, the literal `R=C[P,Q]`, `L=Frac(S)`, `K=Frac(R)`,
+and `mu=[L:K]`. No properness or degree-one assumption is made.
+Choose independent affine-linear target coordinates `g,tau` and a generic
+value `a`, and put `C={g(P,Q)=a}`. Below `g` and `tau` also denote their
+source pullbacks. Their source Jacobian is a nonzero constant `kappa0`.
+
+The affine curve C is smooth: the gradient of g cannot vanish when
+`J(g,tau)=kappa0`. Write `D=deg(g-a)`. Let `Cbar` be its reduced projective
+plane closure and `nu:Ctilde -> Cbar` its normalization. Allow `Ctilde` to
+have `b` components, with total genus `G`; no irreducibility or genus-zero
+assumption is needed. Every component maps nonconstantly under tau, since
+`d tau` is nowhere zero on C. Thus tau extends to finite maps from its smooth
+projective components to P1. For a generic line their total degree is mu:
+a generic point of that line lies in the finite degree-mu locus of F.
+
+Partition ALL points of `Ctilde\C` into
+
+* `M`: points at which tau has a finite value;
+* `W`: poles of tau, with `w=|W|`.
+
+For `p in M`, let `e_p` be the ramification index of tau. For `p in W`,
+write `E_p=-ord_p(tau)>0`. These are orders on the ORIGINAL normalized
+curve, not on a Kummer cover. Set
+
+    B = sum_(p in M) (e_p-1),        sum_(p in W) E_p = mu.       (1)
+
+On a generic line avoiding the singular/special images of the finite
+normalizer boundary, the usual grouping is
+
+    B = sum_i (e_Mi-1) f_i deg(Gamma_i).
+
+The pointwise definition (1) is sufficient and avoids imposing any chart
+classification. It includes unramified missing points with contribution zero.
+It never substitutes `e_chart` for `e_M` or counts cover representatives
+as distinct points.
+
+Choose one generic linear source coordinate x that has a pole of maximal
+order at every point of the finite set `Ctilde\C`. Such a coordinate exists:
+at each omitted point at least one original affine coordinate has a pole,
+and only one possible ratio of coefficients can cancel a leading pole.
+If both were regular, the normalization point would map to the affine C
+and would not be omitted. Define
+
+    m_p = -ord_p(x) > 0.
+
+The line-at-infinity divisor pulls back with these multiplicities, hence
+
+    sum_(p in M union W) m_p = D.                              (2)
+
+Let `c_p` be the exponent of the conductor of the WHOLE projective curve
+in its normalization at p. It includes intersections with the other local
+branches. It is not merely the conductor of the individual branch.
+
+## 2. The local polar / conductor identity, with all branches
+
+At an infinity point use `v=1/x`, `z=y/x`. The local equation is
+
+    Phi(v,z) = v^D (g(1/v,z/v)-a).
+
+Translate z by its limiting value when necessary. By the choice of x,
+projection to v is finite on each germ. Up to a unit, Weierstrass preparation
+replaces Phi by a monic reduced polynomial in z over `T=C[[v]]`.
+Let `O=T[z]/(Phi)` denote that completed reduced plane-curve algebra and
+`Obar=direct_sum C[[s_p]]` its normalization. Work in its total quotient
+algebra. Characteristic zero makes the generic T-algebra separable.
+
+The trace-dual lattices are
+
+    O* = Phi_z^(-1) O,
+    Obar* = direct_sum (dv/ds_p)^(-1) C[[s_p]].                 (3)
+
+For the monic algebra the first formula follows from the coefficient-of-
+the-top-power trace pairing, or Lagrange interpolation at the distinct
+roots. For each normalized DVR the second follows after formally taking
+an m_p-th root of the unit in `v=s_p^m_p * unit`; the basis
+`1,s_p,...,s_p^(m_p-1)` has different generated by `dv/ds_p`.
+Multiplication of the equation by a unit changes neither order in (3).
+
+For `a0 in Obar`, trace duality gives
+
+    a0*Obar subset O  iff  a0*O* subset Obar*.
+
+Since `1 in O` and Obar* is an Obar-module, this is equivalent to
+`a0/Phi_z in Obar*`. Thus on the p-th branch the conductor exponent is
+
+    c_p = ord_p(Phi_z) - ord_p(dv/ds_p)
+        = ord_p(Phi_z) - (m_p-1).                            (4)
+
+This argument uses the whole equation: replacing Phi by one branch factor
+would remove its contact with every other branch and change c_p.
+
+On the smooth affine curve `dg=0`, so
+
+    d tau = -kappa0 * dx/g_y
+          =  kappa0 * v^(D-3) dv/Phi_z.
+
+Here `g_y=v^(1-D) Phi_z`; the calculation is an identity of rational
+differentials and remains valid at zeros of an individual denominator.
+Combining it with (4) yields
+
+    ord_p(d tau) = (D-3)m_p - c_p.                           (5)
+
+At a finite-value end, `ord_p(d tau)=e_p-1`. At a pole,
+`ord_p(d tau)=-E_p-1`. Therefore ALL infinity branches satisfy
+
+    p in M: c_p = (D-3)m_p - (e_p-1),
+    p in W: c_p = (D-3)m_p + E_p + 1.                        (6)
+
+No q/e/beta profile, bound on the source degree, or bound on the number of
+blow-ups occurs in this proof.
+
+## 3. Global conductor degree, including a reducible curve
+
+For completeness the local conductor--delta equality also follows from
+(3). Put `delta=length_T(Obar/O)`. A lattice inclusion of index delta
+multiplies the determinant of its trace Gram matrix by an element of
+T-order `2 delta`. The monic discriminant formula gives trace discriminant
+order `sum_p ord_p(Phi_z)` for O. The normalized DVR product has order
+`sum_p(m_p-1)`. Subtraction and (4) give
+
+    sum_(branches at this point) c_p = 2 delta.               (7)
+
+This includes every cross-contact twice, once at each branch; it does not
+assume a unibranch or reduced-conductor singularity.
+
+The projective plane exact sequence
+`0 -> O_P2(-D) -> O_P2 -> O_Cbar -> 0` gives
+`chi(O_Cbar)=-D(D-3)/2`. The normalization has
+`chi(O_Ctilde)=b-G`. The quotient in the normalization exact sequence has
+length `sum delta`; C is smooth affine, so its support is entirely at
+infinity. Consequently
+
+    sum_p c_p = D(D-3) + 2b - 2G.                            (8)
+
+This is adjunction/conductor--genus written without silently setting b=1.
+
+## 4. The exact dependency and the closed mechanism
+
+Sum (6), and use (1)-(2):
+
+    sum_p c_p = D(D-3) - B + mu + w.                         (9)
+
+Comparing (8) and (9) gives
+
+    B = mu + w + 2G - 2b.                                 (10)
+
+But Riemann--Hurwitz for the SAME complete maps gives
+
+    2G-2b = -2mu + B + sum_W(E_p-1)
+           = -mu + B - w,
+
+which is precisely (10), not an independent relation.
+
+The following identity makes the dependency exact even before imposing any
+of the equalities. Write `m=sum_p m_p`, `H=sum_p c_p` and define residuals
+
+    E_degree = D-m,
+    E_local  = H-(D-3)m+B-mu-w,
+    E_adj    = H-D(D-3)+2G-2b,
+    E_RH     = B-mu-w-2G+2b.
+
+Then in the polynomial ring over Q in these symbols,
+
+    E_local = E_adj + (D-3) E_degree + E_RH.                 (11)
+
+In particular after degree and local identities are imposed,
+`E_adj=-E_RH`. A claimed new sign obtained solely by subtracting these
+total ledgers is zero. Repeating the calculation at a different genus,
+ramification index, beta support, or boundary cardinality cannot change
+(11). This settles the equality-combination mechanism at its full domain.
+
+Positivity, a specified contact matrix, and source realizability are NOT
+asserted equivalent to these aggregate equalities. Equation (11) does not
+rule out new constraints using those additional data. It specifically
+prevents treating two expressions for the degree of the same differential
+as two independent inputs.
+
+## 5. Compatibility control: not a constructed source
+
+There is an unbounded numerical control with nonempty missing boundary and
+positive genus. For any integer `mu>=11`, put
+
+    N=mu+1,  b=G=w=1,  D=4N.
+
+Use one FORMAL missing prime of residue degree one and image degree N,
+giving N actual-point slots. Give each slot `m_p=1,e_p=2`.
+Use one W-slot with `E=mu,m_W=3N`. Then
+
+    B=N=mu+1,
+    c_M=D-4=4(N-1)  at each missing slot,
+    c_W=(D-3)*3N+mu+1=12N^2-8N.
+
+Equations (1),(2),(8),(9),(10) hold, and the assigned conductors are
+nonnegative. The same-prime q=1,e=2 contact data can even be included:
+self-conductor zero, pairwise contact 4, and other-prime/W contact zero
+at the missing point give `c_M=(N-1)*4` and `D*1-N*4=0`.
+Thus the already computed same-prime contact equality does not make this
+scalar test contradictory.
+
+THIS IS ONLY A CONTROL FOR THE LISTED NUMERICAL EQUATIONS. There is no
+claimed W-branch with these prescribed data, no global plane curve, no
+finite normalization and no polynomial Keller pair. The omitted W-branch
+realizability and common-source constraints are exactly possible sources
+of new information; they are not proved absent. This control cannot refute
+JC2 or any theorem imposing those stronger hypotheses.
+
+For this ledger `sum_M m_p=N` while `D=4N>mu+N`. Hence the proposed upper
+bound `D<=mu+sum_M m_p` is not a consequence of the listed scalar identities.
+It still needs its own actual-source proof. This is not a counterexample
+to that bound under the FULL Keller-source hypotheses.
+
+## 6. Checks and mutation controls
+
+`verify.py` checks (11) symbolically, and independently checks local
+conductor calculations on monomial cusps and on reducible germs using
+polynomial derivatives and parametrizations. The mixed cusp/smooth germ
+checks that cross-contact is present on BOTH branches.
+
+An actual positive control is `(P,Q)=(x,y+x^d)`: its graph fibre has degree
+d, one pole of source order d, target pole order one, and conductor
+`(d-1)(d-2)`. The full projective equation verifies (5), including d=1,2.
+
+The deliberately non-Keller control `(P,Q)=(x,y^d)` has affine ramification
+d-1. The generalized Riemann--Hurwitz identity includes that term. Deleting
+it produces an error of d-1; it is not a Keller counterexample. Other
+mutations omit a W contribution, double-count cover lifts, or count a
+cross-contact only once. Each is rejected by an exact residual.
+
+Checks corroborate the derivation and detect its named failures. They are
+not a proof of JC2, an independent mathematical review, a formalization,
+or a full-repository CI run.
+
+## 7. Literature, repository crosswalk, and disposition
+
+Primary HTML statements read on 26 September 2026:
+
+* Stacks Project, Section 53.12, tag 0C1B, characteristic-zero
+  Riemann--Hurwitz and the local e-1 order:
+  https://stacks.math.columbia.edu/tag/0C1B
+* Stacks Project, Section 53.9, tag 0BYA, the plane-curve exact sequence
+  and arithmetic genus:
+  https://stacks.math.columbia.edu/tag/0BYA
+* Stacks Project, Section 53.18, tag 0CE0, sum of geometric genera on
+  normalization:
+  https://stacks.math.columbia.edu/tag/0CE0
+
+The local trace-dual/conductor argument needed here is reconstructed in
+sections 2-3 rather than importing a new unreviewed surface theorem.
+The older COVERING_GLOBAL/source-geometry-imports/source-euler-plus record
+already warns against duplicating its two-output Euler ledger. This result
+does not claim that ledger anew: it proves that the newly proposed W16
+conductor-plus-adjunction addition collapses to that type of ledger too.
+
+Inputs read at the base above:
+
+* docs/queue/w16-global.yaml, genus-cover-defect contract;
+* docs/agent/mathematical-contract.md;
+* docs/queue/covering-global.yaml, source-euler-plus / two-output-geometry;
+* research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/primitive-residue-exact-contact-20260926.md;
+* research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-coprime-poles-20260926.md;
+* research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/outer-face-scalar-synchronization-20260926.md.
+
+The theorem above does NOT rely on acceptance of the three author packets.
+The actual-curve derivation is independent of their Kummer/source adapters.
+They were read to delimit consumption and avoid re-opening their scopes.
+
+On independent acceptance, close only the genus/adjunction/RH equality-
+combination mechanism; preserve the other U2 tasks. A useful continuation
+must identify an extra source-specific constraint on the complete contact
+matrix or W-branch realization and demonstrate that it is not (11).
+No new genus-indexed or chart-indexed child jobs are proposed.
+
+The U1 nondividing remainder remains genuinely open: the read scalar packet
+has `J(P,Q^h-lambda P^k)=h*kappa*Q^(h-1)`, so replacing Q by that remainder
+is not a lawful Keller descent when h>1. Nothing in this U2 calculation
+repairs that issue. No source-global contradiction or decisive W16 closure
+has been obtained in this packet.
