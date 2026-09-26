@@ -114,3 +114,32 @@ Inputs: the continuation source-volume computation at
 `research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md`,
 and G08 at
 `research/coord-20260924/strategy-execution/G08-ufc-divisor-dictionary/result.md`.
+
+## Source-falsifier audit (T1 only)
+
+The falsifier search remains open at the polynomial-source realization step.
+The identities above reduce a putative violation to an actual polynomial
+Keller pair and valuation with
+\[
+ p=M+\delta,\quad \delta\ge1,\quad A_E=2M-\delta<2M,
+ \quad \delta+\rho\le M.
+\]
+For the unequal source-pole branch \(0<\beta<M\), one has
+\(\rho=M-\beta\), so this necessary range is \(\delta\le\beta\); for
+\(\beta=M\), it is \(\delta+\rho\le M\) with \(\rho\ge1\). The
+closed-center inequality alone therefore leaves numerical profiles. It does
+not realize any of them by polynomials, and the local differential-germ or
+rational full-J controls do not meet the original-plane polynomial-source
+hypothesis.
+
+No source theorem in the inspected H_Q, chart, center-chain, or G08 inputs
+implies \(A_E\ge2M\) on this residual range. The first missing implication
+for exclusion is precisely that whole-affine-plane polynomial extension and
+the Keller condition force \(A_E\ge2M\) for every such H_Q valuation (or a
+stronger source restriction eliminating these residual profiles). The
+alternative falsifier is one actual polynomial Keller source realizing a
+residual profile with finite nonconstant \(Q|_E\), with the center closed on
+the original line at infinity. No common-pole divisor is admitted, and no
+H_P identity or pole order is transferred to this H_Q divisor. This is a
+T1-only disposition; T2's conditional sign-to-\(\mu=1\) consumer is separate
+and untouched.

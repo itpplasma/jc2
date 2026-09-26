@@ -97,3 +97,38 @@ Inputs: the volume identity and G10b bounds in
 `research/jobs/UFC/volume-discrepancy-profile/g10b-survivor-coupling/result.md`;
 the equal-pole chart setup in `y-chart-symmetry/result.md`. Consumer:
 `UFC_SIGN`. No shared state or graph status is changed.
+
+## Whole-plane extension test: source-side status
+
+The strict equal-pole triangle has
+\[
+ e:=A_E-(M+\rho)=M-\delta-\rho\ge1,
+ \qquad q=M+\delta.
+\]
+The polynomial-coordinate form of the closed chart is
+\(z=y-cx=x(v-c)\), so \(v_E(z)=-(M-\rho)<0\), while
+\(v_E(x)=-M\). Thus every nonconstant monomial in \(x,z\) has negative value. A
+polynomial \(P(x,y)=P(x,z+cx)\) can nevertheless have finite nonconstant
+restriction through cancellation between its leading terms: the residue
+relation \(v-c=0\) cancels the top homogeneous part, and higher valuation
+coefficients can cancel further terms. Polynomiality alone therefore does
+not give the monomial-valuation conclusion used at the unequal-pole endpoint.
+That conclusion required discrepancy equality, which here would mean
+\(e=0\), outside the strict triangle. The formal germ above confirms local
+compatibility only; it supplies no polynomial Keller pair.
+
+No source-specific implication was found that turns whole-plane polynomial
+extension, (J(P,Q)\in\mathbb C^*\), and nonconstant finite \(P|_E\) into
+\(e=0\), or otherwise rules out (e\ge1\). Conversely, no actual polynomial
+Keller source realizes any strict-triangle profile. The first missing bridge
+is a source theorem controlling the successive cancellations of \(P(x,z+cx)\)
+and \(Q(x,z+cx)\) along this nonmonomial valuation, beyond their local
+leading coefficients and exact wedge order.
+
+Next falsifier: an actual source-valid example with the smallest residual
+profile \((M,\rho,\delta)=(3,1,1)\) (so \(q=4,A_E=5,e=1\)) would falsify
+any proposed exclusion of the strict triangle; a proof that source polynomial
+extension and the Keller identity force an impossible cancellation pattern
+would exclude it. This remains **T1 only** (the source-side sign question).
+**T2**, whether a sign conclusion forces generic degree one, is separate and
+untouched. No UFC_SIGN exclusion or realization is claimed.

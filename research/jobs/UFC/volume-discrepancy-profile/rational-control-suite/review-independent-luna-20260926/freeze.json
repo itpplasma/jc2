@@ -1,0 +1,15 @@
+{
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "worktree_patch_sha256": "476361b4cac0d8868252015fce6268647b32a4273530513f27aabcda914646cb",
+  "scope": [
+    "research/jobs/UFC/volume-discrepancy-profile/rational-control-suite/result.md"
+  ],
+  "candidate_sha256": "49defd6d17411d3899959418abc67c3c74b67d9ef9629ad4c1bb0b50bafae723",
+  "input_sha256": {
+    "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/result.md": "d7e58c7bfc95958757c1c9a54a15bce3fd15d5e1cc2b6bcc484d300b34c14e5b",
+    "research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md": "46ed08fb12b13576e461a0d5cd2770ae23660fe1a8821a246ec543f074c1294f",
+    "research/jobs/UFC/pointwise-gamma/affine-poles/result.md": "aa3a2dc9db530ed09aec2f98556af83108edd6076eaf4757928772d2398a1445"
+  },
+  "claim_scope": "Audit only the source-polynomiality exclusion of the named Kummer unequal-pole endpoint pattern and the distinction between the control's rational shear and legal polynomial target shears. Do not review or promote UFC_SIGN globally.",
+  "review_status": "pass_with_scope"
+}

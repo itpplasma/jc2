@@ -86,6 +86,54 @@ initial arithmetic ledger. Accordingly, “no remaining triple is excluded” in
 the preceding summary should be read as “no residual equal-pole triple is
 excluded”; the unequal endpoint $\delta=\beta$ is excluded.
 
+## Residual source question and falsifier
+
+The remaining source question is on the **equal-pole** branch
+$\alpha=\beta=M$, with closed center $c\ne0$. A putative source must
+simultaneously realize an actual polynomial Keller pair on the original
+$\mathbb A^2_{x,y}$ and a valuation $E$ satisfying
+\[
+v_E(x)=v_E(y)=-M,\quad v_E(v-c)=\rho>0,\quad
+v_E(Q)=-q=-(M+\delta),\quad v_E((P_x,P_y))=\delta,
+\]
+where $v=y/x$, $P|_E$ is finite and nonconstant, and
+$1\le\delta,\rho$, $\delta+\rho\le M$. It must also retain the
+reviewed G10b hypotheses: $E$ is a one-component, noncritical
+$(P)$-dicritical carrying the $Q$-pole, its center is over a proper common
+zero of the two derivative curves (with their finite Bézout intersection
+budget), and a distinct strongly non-equisingular common dicritical exists
+with both restriction degrees at least two. The latter condition is a
+separate Le–Weber survivor requirement; the local chart does not realize it.
+
+The unequal-pole exclusion does not transfer here. In that branch the endpoint
+$\delta=\beta$ forces $A_E=M+\rho$ and a monomial valuation, which makes
+every nonconstant source polynomial have negative value. In the equal-pole
+strict triangle, $A_E=2M-\delta>M+\rho$; the extra discrepancy allows
+successive cancellations in $P(x,z+cx)$, where $z=y-cx$. Thus the same
+monomial argument has no force. At the boundary $\delta+\rho=M$, the chart's
+leading coefficient is nonzero; inside the strict triangle it must vanish.
+Neither case conflicts with $dP\wedge dQ=dx\wedge dy$, whose exact order is
+already accounted for by $q=3M-A_E$ and nonconstant $P|_E$.
+
+The derivative-curve intersection budget only bounds the total proper
+intersection multiplicity by $\deg(P_x)\deg(P_y)$; no source identity found
+here bounds that product against $\delta$ or rules out the required
+infinitely-near basepoint. The Le–Weber conditions constrain the distinct
+strong divisor, but permit the non-strong one-component divisor $E$. Formal
+germs and rational full-J controls remain controls, not original-source
+realizations. Therefore no source-valid exclusion or construction is obtained.
+
+The smallest strict-triangle falsifier to try is an actual source with
+$(M,\rho,\delta)=(3,1,1)$, hence $(q,A_E)=(4,5)$ and positive discrepancy
+excess $A_E-M-\rho=1$, satisfying all the simultaneous conditions above.
+A proof excluding that first profile alone would not exclude larger strict
+profiles; the general missing input is a source theorem controlling the
+successive polynomial cancellations (or the infinitely-near gradient
+intersection) for all equal-pole residual profiles, while retaining the
+distinct strong common dicritical. This is **T1 only**: it addresses at most
+the actual-source sign/exclusion question. **T2**, the conditional step from
+a sign result to $\mu=1$ / `UFC_CONSUMPTION`, remains separate and untouched.
+
 Inputs: reviewed
 `research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md`
 and `review-luna/review.md`; exact identity and contact bound from

@@ -119,3 +119,38 @@ family for (n\ge3) uses a closed center and saturates the discrepancy bound,
 but its affine poles invalidate the polynomiality argument that rules out
 that endpoint for actual sources. No bound or sign for an actual polynomial
 Keller source is proved here.
+
+## Source-valid exclusion of the Kummer endpoint pattern (T1)
+
+The Kummer endpoint is excluded for an actual polynomial source with the same
+original-coordinate valuation data, even though it is realized by this
+rational control. For \(n\ge3\), those data are
+\[
+M=n-1,\quad \beta=-v_E(y)=1,\quad \rho=v_E(y/x)=n-2,
+\quad q=n,\quad q-M=\beta,
+\]
+and \(A_E=M+\rho=2M-\beta\). In the original source chart
+\((u,\xi)=(1/x,y/x)\), this is precisely equality in
+\(A_E\ge v_E(u)+v_E(\xi)\). The equality case makes \(E\) monomial in
+these parameters. Every nonconstant polynomial \(P(x,y)\) then has negative
+valuation: its distinct monomials \(x^i y^j=u^{-(i+j)}\xi^j\) have distinct
+initial forms at a fixed weight, so the least-weight terms cannot cancel.
+This contradicts finite nonconstant \(P|_E\), which requires \(v_E(P)=0\).
+Thus an actual polynomial Keller source cannot realize this endpoint
+valuation pattern. This is the source-polynomiality obstruction; the rational
+control evades it because \(P=t=(xy-1)/y^n\) has an affine pole along
+\(y=0\).
+
+The control's \(P^*=P+1/Q\) is also not a legal polynomial target shear.
+For a polynomial-source Keller pair, a legal shear is \(P\mapsto P+H(Q)\)
+with \(H\in\mathbb C[Q]\). When \(Q\) is polar and \(P|_E\) finite,
+nonconstant \(H\) has negative valuation and cannot preserve finite
+restriction; only a constant \(H\) does. The exclusion above uses the
+original \(x,y\) coordinates and actual polynomial \(P\), not the
+rationally sheared control.
+
+This is T1 evidence only: it excludes the named unequal-pole endpoint
+mechanism under the stated source assumptions. It proves no universal
+divisorwise Gamma_A sign and does not exclude the remaining strict unequal
+profiles or equal-pole profiles. Those residual profiles still require a
+source-side restriction; no UFC_SIGN exclusion follows.

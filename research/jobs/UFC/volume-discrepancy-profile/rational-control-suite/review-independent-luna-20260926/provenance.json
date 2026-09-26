@@ -1,0 +1,24 @@
+{
+  "reviewer": "independent Luna",
+  "disposition": "PASS WITH SCOPE",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "verified_before_candidate_read": true,
+  "scope": [
+    "research/jobs/UFC/volume-discrepancy-profile/rational-control-suite/result.md"
+  ],
+  "candidate_sha256": "49defd6d17411d3899959418abc67c3c74b67d9ef9629ad4c1bb0b50bafae723",
+  "scoped_worktree_patch_sha256": "476361b4cac0d8868252015fce6268647b32a4273530513f27aabcda914646cb",
+  "verified_input_sha256": {
+    "research/jobs/UFC/volume-discrepancy-profile/unequal-pole-gap/result.md": "d7e58c7bfc95958757c1c9a54a15bce3fd15d5e1cc2b6bcc484d300b34c14e5b",
+    "research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md": "46ed08fb12b13576e461a0d5cd2770ae23660fe1a8821a246ec543f074c1294f",
+    "research/jobs/UFC/pointwise-gamma/affine-poles/result.md": "aa3a2dc9db530ed09aec2f98556af83108edd6076eaf4757928772d2398a1445"
+  },
+  "read": [
+    "docs/agent/mathematical-contract.md",
+    "research/jobs/UFC/volume-discrepancy-profile/rational-control-suite/result.md"
+  ],
+  "mathematical_contract_sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+  "review_sha256": "45cf36037c6aecc0a38bb33731b5d1312b5624df4ca8c159e911f3c4c036e9a7",
+  "review_status": "pass_with_scope",
+  "limitations": "Scoped to the named Kummer unequal-pole endpoint for n>=3 and legal polynomial shears; no UFC_SIGN promotion."
+}

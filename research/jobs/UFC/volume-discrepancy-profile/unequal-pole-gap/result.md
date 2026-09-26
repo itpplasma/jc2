@@ -73,3 +73,32 @@ exception flagged by that review.
 Inputs: `research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md`,
 `research/jobs/UFC/pointwise-gamma/affine-poles/result.md`, and the exact
 volume identity recorded there. Consumer: `UFC_SIGN`.
+
+## Remaining-gap investigation: precise source-side block
+
+Write \(\delta=q-M\) and \(e=A_E-(M+\rho)\). The source-volume identity and
+\(\rho=M-\beta\) give the exact bookkeeping
+\[
+\delta=\beta-e.
+\]
+The reviewed endpoint argument proves only \(e\ge1\), so for a positive
+remaining gap it leaves precisely \(1\le e\le\beta-1\), equivalently
+\(1\le\delta\le\beta-1\). The general smooth-surface discrepancy inequality
+\(A_E\ge M+\rho\) supplies no further restriction on this excess. It contains
+no information about the relation of the residue of \(P\) to the higher
+coefficients of the valuation, which is where polynomial cancellation can
+occur once equality (the monomial case) is left.
+
+No uniform source argument was found that excludes these excesses, and no
+actual polynomial Keller pair and divisor realizing one was constructed. The
+previous finite-prefix explorations and rational/Kummer controls do not answer
+the source question: they do not provide a whole-source polynomial Keller
+example or a theorem for every such source. The precise missing input is a
+source-uniform restriction on the positive discrepancy excess \(e\) under
+\(J(P,Q)\in\mathbb C^*\), \(P|_E\) finite nonconstant, and \(Q\) polar.
+Without such a theorem (or an actual source construction), the remaining
+positive gaps are unresolved. This is a scoped block on the requested
+source question, not evidence that a gap is attainable or that none is.
+This capsule addresses **T1** only and proves neither the universal divisorwise
+sign nor a counterexample to it. **T2**, the conditional implication from a
+sign theorem to generic degree one, is untouched.

@@ -71,3 +71,19 @@ polynomial Keller sources.
 Inputs: `research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md`
 and `research/jobs/UFC/pointwise-gamma/affine-poles/result.md`. Consumer:
 `UFC_SIGN`. No shared state or graph status is changed.
+
+## This capsule's next-test disposition
+
+The source-valid equal-pole hypothesis gives only that the common chart
+coordinate $v=y/x$ is a unit with residue $c\ne0$. Under the $y$-chart change,
+$z-c^{-1}=-(v-c)/(cv)$, so its contact valuation is exactly the same
+$r$, with no added vanishing forced by polynomial extension. The discrepancy
+and volume identities also remain invariant under this regular coordinate
+change. Thus combining the two charts cannot force $r\ge2$ or improve the
+bound. No independent source theorem forcing $r\ge2$ is obtained here; this
+is a scoped no-go for the proposed chart-symmetry mechanism, not a no-go for
+all source-derived arguments.
+
+Evidence status: this capsule addresses **T1** (universal divisorwise sign)
+only, through the equal-pole subcase. It establishes neither T1 nor a source
+counterexample to T1. **T2** (sign implies generic degree one) is untouched.

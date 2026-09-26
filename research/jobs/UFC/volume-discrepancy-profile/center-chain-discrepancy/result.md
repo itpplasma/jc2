@@ -76,8 +76,26 @@ and their transforms, the valuation is monomial in $(u,\xi)$, and
 $A_N=M+\rho$. A free center on a single exceptional component, away from the strict transforms of the coordinate axes, raises the excess
 $A_N-M-\rho$; subsequent corner blowups add the boundary values and discrepancies together and preserve that excess. Thus the chain
 can refine the known bound only if it supplies a source-specific restriction
-on this excess or on the allowable centers. The recurrence alone supplies
-no such restriction and does not decide whether $A_E\ge2M$.
+on this excess or on the allowable centers. Writing
+\[
+ e_E=A_E-M-\rho\ge0,\qquad \delta=q-M,
+\]
+the source-volume identity gives the exact bookkeeping relation
+\[
+ \delta=M-\rho-e_E.
+\]
+A positive-gradient candidate therefore requires $e_E<M-\rho$; exclusion
+would require a source theorem forcing $e_E\ge M-\rho$ on every
+source-valid candidate. The center recurrence itself gives only $e_E\ge0$.
+In particular, the relevant missing implication is not a bound for arbitrary
+point-blowup chains: it is that polynomial extension together with
+$dP\wedge dQ=\kappa\,dx\wedge dy$, finite nonconstant $P|_E$, and
+$-v_E(Q)>0$ forces this stronger lower bound. No such implication follows
+from the recurrences or the weighted valuation inequality. The next falsifier is
+an explicit polynomial Keller pair and target-polar divisor satisfying these
+source hypotheses with a computed blowup chain and $e_E<M-\rho$ (equivalently
+$q>M$); a formal or toric chain with that inequality is only valuation control
+and does not falsify a source restriction.
 
 ## Recurrence check (valuation control only)
 
@@ -102,4 +120,7 @@ an actual source-valid valuation with $A_E<2M$, or close UFC_SIGN.
 
 Input for the exact identity and chart conventions:
 `research/jobs/UFC/global-differentials/volume-poles/continuation-20260925/result.md`.
-Consumer: `UFC_SIGN`. No shared state or promotion is claimed.
+Consumer: `UFC_SIGN`. This is **T1** work only; it obtains no universal
+divisorwise sign. **T2** (sign implying generic degree one) and the conditional
+`UFC_CONSUMPTION` terminal remain separate and untouched. No shared state or
+promotion is claimed.
