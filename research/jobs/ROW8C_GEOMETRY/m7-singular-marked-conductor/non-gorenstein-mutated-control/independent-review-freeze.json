@@ -1,0 +1,16 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-singular-marked-conductor/non-gorenstein-mutated-control",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "scope": "Independent capsule audit; no actual-source transfer or promotion",
+  "result": "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/non-gorenstein-mutated-control/independent-review.md",
+  "result_sha256": "0063557681650b4f19ada5d9e4a7c710dd58ab5e5bc7e750e74330735e040cbb",
+  "patch_digest_definition": "SHA-256 of git diff --no-index --binary /dev/null result.md (uncommitted result file)",
+  "result_patch_sha256": "82dc61db4cd9d9a4c7fe70d2409866c017b95748f44a851bdb360845d8379035",
+  "input_sha256": {
+    "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/non-gorenstein-mutated-control/result.md": "5d27459cf3098c0ca7d2e118e7e0cfd20baa5148060b772f19cd965fea11f840",
+    "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/actual-normalized-local-ring/result.md": "33c6c0953ac2f1ed848449e5effc08c2e224b3d48e8636d113b43c586985cc01",
+    "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/singular-marked-census/result.md": "0e3cecc8e46d83ae4da910d25c1cf3ae96800da93992d025a586a3b42b2fd136"
+  },
+  "status": "Scoped abstract control/identity retained; exact actual-source adapter remains missing",
+  "no_tests": true
+}

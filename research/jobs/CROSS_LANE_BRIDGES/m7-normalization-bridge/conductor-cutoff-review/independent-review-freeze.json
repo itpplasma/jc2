@@ -1,0 +1,16 @@
+{
+  "task": "CROSS_LANE_BRIDGES/m7-normalization-bridge/conductor-cutoff-review",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "scope": "Independent audit of the conductor cutoff and missing source-family adapter",
+  "result": "research/jobs/CROSS_LANE_BRIDGES/m7-normalization-bridge/conductor-cutoff-review/independent-review.md",
+  "result_sha256": "783878e084b593d216b3dcc9ee76362d662a0200148462ba3c95309a086a8c8f",
+  "patch_digest_definition": "SHA-256 of git diff --no-index --binary /dev/null result.md (uncommitted result file)",
+  "result_patch_sha256": "418fec9952c159a7d698d07aa0978bc18f2cf3c9091befd163418c403470b930",
+  "input_sha256": {
+    "research/jobs/CROSS_LANE_BRIDGES/m7-normalization-bridge/conductor-cutoff-review/result.md": "1da022a08d2dd5901a1e82a2c3c6218c2eedaf5ae157bb849187cb1ab863ed3a",
+    "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/actual-normalized-local-ring/result.md": "33c6c0953ac2f1ed848449e5effc08c2e224b3d48e8636d113b43c586985cc01",
+    "research/coord-20260926/cross-lane-bridges/lemmas.md": "05ebb977141f144c535d53f4ac140b2b9f35ef2eb9d95bd65fc2c47e71e5dc1d"
+  },
+  "status": "Conditional finite cutoff confirmed; no actual-source local computation",
+  "no_tests": true
+}

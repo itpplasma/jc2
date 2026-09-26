@@ -1,0 +1,16 @@
+{
+  "task": "ROW8C_GEOMETRY/m7-singular-marked-conductor/singular-marked-census",
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "scope": "Independent check of the actual-source marked-point census and exact source-data block",
+  "result": "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/singular-marked-census/independent-review.md",
+  "result_sha256": "3c6a605a87887790f884a08f54c05e8ca5e9b016060ea8a62e8c12c70fbda37e",
+  "patch_digest_definition": "SHA-256 of git diff --no-index --binary /dev/null result.md (uncommitted result file)",
+  "result_patch_sha256": "8491574b8debcd0f6509af655689498bb6ddb029d54259742d690d53957595c7",
+  "input_sha256": {
+    "research/jobs/ROW8C_GEOMETRY/m7-singular-marked-conductor/singular-marked-census/result.md": "0e3cecc8e46d83ae4da910d25c1cf3ae96800da93992d025a586a3b42b2fd136",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/source-ideal/result.md": "3cfe647a632c3b96c4262b54c82df355b5edcbbbf33f0bb20c4bf569e9286bdf",
+    "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/actual-incidence-audit/result.md": "65324ee5fd32e5014bc2481264f85788e6078d603b387bba94a7a21d744ecf1b"
+  },
+  "status": "Precise source-data block; normalized-support narrowing retained; no global claim",
+  "no_tests": true
+}
