@@ -1,0 +1,117 @@
+id: CROSS_LANE_BRIDGES
+state: available
+goal: JC2_RESOLUTION
+parents: [NORMALIZER_DIVISOR_BRIDGE, ROW8C_GEOM_CONSUMPTION, ROW8C_TOPO_SCOPE, UFC_SIGN]
+scope: Review supplied non-W16 helper proofs under existing consumers; this namespace is not a new proof route.
+baseline: '4d967f008699ed1548b17e5db8da5bc41682c136; new author lemmas committed at 32cdf24a3618b300882305bae842f84dda471cbe; no graph promotion.'
+boundary: >-
+  Keep the original source, complete branch data and all recipient AND gates. These jobs review new
+  supplied lemmas, not duplicate full-family discovery. Existing lane owners retain synthesis and application.
+  A done review job is not acceptance; read the actual verdict. No finite test promotes a universal theorem.
+packages:
+- id: m7-normalization-bridge
+  consumer: NORMALIZER_DIVISOR_BRIDGE
+  proof_path: research/coord-20260926/proof-paths/geometry-path.md
+  inputs: [NORMALIZER_DIVISOR_BRIDGE]
+  target: Review the exact sign and finite computation of the singular marked-ideal normalization correction.
+  falsifier: A branch is omitted, a finite-colength or reduced-ring hypothesis fails, or the local correction is mistaken for the full m7 residual.
+  files:
+  - research/coord-20260926/cross-lane-bridges/lemmas.md
+  - research/coord-20260926/cross-lane-bridges/check_lemmas.py
+  jobs:
+    correction-sign-review:
+      state: narrowed
+      candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
+      review_policy: Fresh independent proof reconstruction, not replay of the author's controls.
+      task: >-
+        Audit L1 for an arbitrary reduced pure one-dimensional complex curve ring with finite normalization
+        and a finite-colength ideal. Prove existence of one generic generator h attaining all branch minima,
+        the snake-sequence length equality and the injection I/hO into normalization modulo O. Verify
+        -delta <= kappa(I) <= 0 without a Gorenstein assumption. Match the actual m7 marked ideal hypotheses.
+      next_test: >-
+        On a pass, hand this bound to the existing singular-marked-conductor owner. It does not allocate
+        either output divisor or bound the complete T_iB. On failure retain the exact valid ring scope.
+    conductor-cutoff-review:
+      state: narrowed
+      candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
+      review_policy: Independently verify the derived cutoff and exact finite-algebra calculation.
+      task: >-
+        Review L1's inclusion direct_sum t_b^(m_b+c_b) B_b into the actual marked ideal. Reconstruct O/T
+        as the inverse image of O/conductor and compute the ideal image using its complete multiplication
+        table. Check cusp, node and non-Gorenstein controls. Explain how every conductor and leading-order
+        jump is retained in a symbolic source family; no guessed jet order is permitted.
+      next_test: >-
+        Return a source-scoped finite certificate recipe or the first missing normalization datum. Lack of
+        an explicit numerical hypothetical Keller counterexample is not a reason to stop a universal derivation.
+- id: m9-whole-curve-bridge
+  consumer: ROW8C_GEOM_CONSUMPTION
+  proof_path: research/coord-20260926/proof-paths/geometry-path.md
+  inputs: [ROW8C_GEOM_CONSUMPTION, ROW8C_CONTACT]
+  target: Review complete affine nodal incidence and source area exactness before their existing m9 applications.
+  falsifier: Self-nodes are charged as intersections of different global factors, finite-target omitted ends are dropped, or generic retained degree is identified with mu.
+  files:
+  - research/coord-20260926/cross-lane-bridges/lemmas.md
+  - research/coord-20260926/cross-lane-bridges/check_lemmas.py
+  jobs:
+    node-cofactor-review:
+      state: narrowed
+      candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
+      review_policy: Fresh source and algebraic-geometric reconstruction, including normalization base change.
+      task: >-
+        Audit L2 for G=Q^2-P(P+1)^2 on one polynomial Keller source. Verify reducedness, all affine nodes,
+        normalization and etale branch maps, complete row and column counts N_ij, omitted-place ramification
+        weights, self-node versus inter-component cofactor orders and the rational differential identity.
+        Check the identity-map self-node control and all boundary places. Do not claim an m9 exclusion.
+      next_test: >-
+        Pass the exact record to the existing cofactor-coupling owner. A source-derived forbidden edge or
+        incompatible complete budget remains a new theorem; disjoint missing primes do not forbid retained crossings.
+    area-exactness-review:
+      state: narrowed
+      candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
+      review_policy: Independently reconstruct the same-source primitive and complete-curve consumer.
+      task: >-
+        Review L3 from the closed polynomial form P dQ-kappa x dy and the actual nodal normalization
+        P=z^2,Q=z(z^2+1). Verify exactness on each normalized source component and the complete-pole
+        d L(D_omega) test, retaining every finite and infinity place. A nonexact curve control is not
+        an actual source. Separate this necessary exactness theorem from the missing source-forced nonexactness.
+      next_test: >-
+        Existing nonlinear-rh and source-polynomiality owners test exact profiles. A found primitive defeats
+        only this no-exactness mechanism; preserve the node/cofactor and full-source endpoint alternatives.
+- id: full-sheet-charge
+  consumer: ROW8C_TOPO_SCOPE
+  proof_path: research/coord-20260926/proof-paths/geometry-path.md
+  inputs: [ROW8C_CONNECTOR, ROW8C_TOPO_SCOPE]
+  target: Review the explicit orbit-joining cost consumer without supplying unproved source tubes or budgets.
+  falsifier: A noninvariant protected set is treated as a permutation domain, or monodromy endpoints are mistaken for geometric path equality.
+  jobs:
+    orbit-index-review:
+      state: narrowed
+      candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
+      review_policy: Independently prove L4 and audit its exact full-sheet scope.
+      task: >-
+        Reconstruct the inequality r-r_final <= sum ind(sigma_j) for the full actual sheet set and an
+        initial subgroup with r orbits. Check the transposition decomposition and overlapping supports.
+        State the exact source generation and upper-budget hypotheses required for a contradiction below r-1.
+        Retain kernel winding and inactive punctures; a restricted core requires proven invariance.
+      next_test: >-
+        Hand the consumer to full-core-charge and unequal-fold owners only at their own admitted action
+        scopes. The prescribed tube construction, budget and historical gate transfer remain open inputs.
+- id: decomposable-section-system
+  consumer: UFC_SIGN
+  proof_path: research/coord-20260926/proof-paths/ufc-sign-path.md
+  inputs: [UFC_SIGN]
+  target: Review an exact nonlinear fallback for complete source-section Jacobian feasibility.
+  falsifier: A linear-image point is substituted for a decomposable pair or an unjustified finite support bound is universalized.
+  jobs:
+    rank-one-certificate-review:
+      state: narrowed
+      candidate: research/coord-20260926/cross-lane-bridges/lemmas.md
+      review_policy: Fresh independent algebraic reconstruction with all affine offsets and saturation factors.
+      task: >-
+        Prove L5's equivalence between the complete bilinear coefficient problem and the lifted linear
+        Jacobian equations plus all rank-one minors with z00=1. Retain every original source equation
+        and justified nonzero factor. Check the rank-two linear-image control. Specify the source-derived
+        support and parameter-coverage premises needed before using an exact unit-ideal certificate globally.
+      next_test: >-
+        Existing UFC paired-section, B0 coefficient-coupling and G14 whole-pair owners may reuse the proved
+        algebraic lemma, but must supply their own source spaces. Do not release blocked applications or infer sign-to-degree-one.
