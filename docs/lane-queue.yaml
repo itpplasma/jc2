@@ -22,6 +22,8 @@ output_prefix: research/jobs
 # source bridges. COVERING_R4_RESIDUAL 4->3 relative to these stronger new mechanisms;
 # this is a leverage reassessment, not a theorem downgrade or success probability.
 # Existing runtime owners and all other priors are preserved. See the bridge handoff.
+# Cross-lane path continuation: six reviews of supplied L1-L5 helper proofs reuse
+# existing consumers. No priority change or new independent proof lane is implied.
 leverage_prior:
   W16_INTEGRALITY: 5
   W16_SCOPE_ASSEMBLY: 5
@@ -55,6 +57,7 @@ lanes:
   W16: docs/queue/w16.yaml
   W16_REFILL: docs/queue/w16-refill.yaml
   W16_BRIDGES: docs/queue/w16-bridges.yaml
+  CROSS_LANE_BRIDGES: docs/queue/cross-lane-bridges.yaml
   SOURCE_AUTOMORPHISM: docs/queue/source-automorphism.yaml
   UFC: docs/queue/ufc.yaml
   ROW8C_TOPOLOGY: docs/queue/row8c-topology.yaml
