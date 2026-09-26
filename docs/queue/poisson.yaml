@@ -28,8 +28,13 @@ packages:
       next_test: The full nonzero-profile locus is excluded by a decoded critical point. Continue only with a genuinely different nonlinear cross-coupled native family, not coefficient variants or larger support boxes of this ansatz.
     nonlinear-cross: Test a nonlinear cross-coupled native ansatz against the known critical-locus exclusions and
       isolate a surviving finite family.
-    chart-asymmetric: Construct a chart-asymmetric ansatz whose asymmetry survives legal native automorphisms and
-      is not an omitted affine pole.
+    chart-asymmetric:
+      task: Construct a chart-asymmetric ansatz whose asymmetry survives legal native automorphisms and is not an omitted affine pole.
+      state: done
+      result: research/jobs/POISSON/native-candidate-admission/chart-asymmetric/low-first-20260926/result.md
+      review: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/review.md
+      evidence_refs: [POISSON_CUBIC_TOP_QUADRATIC_NO_MATE]
+      next_test: The displayed asymmetric q-cubed family has no finite native mate. Reopen only with a changed top-root resonance or another mechanism escaping this exact obstruction; sparse-orbit asymmetry alone is not admission.
     parameter-admission: Derive a finite parameter admission system for one new family, including the nondegeneracy
       conditions distinguishing it from excluded cases.
     decoder-precheck: Write an explicit symbolic polynomial decoder and membership test for each shortlisted native
@@ -47,7 +52,14 @@ packages:
       cancellation extends to lower orders.
     syzygy-bracket: Compute exact syzygies among native bracket coefficients and identify structurally forced obstructions
       for the admitted family.
-    normal-form-bracket: Reduce the full bracket equation in a certified normal form for the native coordinate ring.
+    normal-form-bracket:
+      task: Reduce the full bracket equation in a certified normal form for the native coordinate ring.
+      state: done
+      result: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/bracket-one-no-go.md
+      freeze: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/freeze.json
+      review: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/review.md
+      evidence_refs: [POISSON_CUBIC_TOP_QUADRATIC_NO_MATE]
+      next_test: Seek a new resonant top class; do not extend finite Laurent support in the excluded q-cubed quadratic-top family.
     parameter-strata: Split the exact coefficient solution set by nondegeneracy strata so that denominator divisions
       do not lose candidate branches.
     bracket-invariant: Seek an all-degree structural invariant for a genuinely new mixed class, retaining the decoder

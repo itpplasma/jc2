@@ -1906,6 +1906,17 @@ nodes:
 - id: POISSON_CANDIDATE_ADMISSION
   status: OPEN
   statement: One finite exact genuinely mixed native ansatz survives the recorded exclusions and has an explicit polynomial decoder/checker.
+- id: POISSON_CUBIC_TOP_QUADRATIC_NO_MATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Exclude finite native B2 mates with nonzero constant bracket for F=q^(-2)H+qK+q^3L, H=lambda*w^3*(w-1), K quadratic and L=c*(w-v)^2+d, with lambda*c nonzero.
+  result: The highest Laurent row forces every positive mate exponent to be a multiple of three. Subtracting powers of F gives a finite descent. Negative highest exponents, including the exceptional constant row at minus four, and the final lower rows contradict a nonzero constant bracket by polynomial degree.
+  boundary: This is an all-mate-degree exclusion of the displayed native B2 family. It does not exclude arbitrary plane mates outside B2, prove a universal no-pair theorem, or settle JC2. The proposed asymmetric family is rejected, not admitted.
+  next_test: Test genuinely resonant top root multiplicities and the corresponding approximate-root residue classes, with whole-plane membership and critical-point controls retained.
+  review: research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/review.md
+  files:
+  - research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/bracket-one-no-go.md
+  - research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/freeze.json
+  - research/jobs/POISSON/native-bracket-structure/normal-form-bracket/low-first-20260926/review-luna-top-no-go/review.md
 - id: POISSON_THREE_WAY_MIXING_CRITICAL_POINT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: Test the displayed three-weight B2 family for a regular Poisson mate, retaining the full Laurent coefficient system and the whole-plane decoder.
