@@ -1,0 +1,21 @@
+{
+  "task": "Independent audit of COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter",
+  "reviewer": "/root/wave9_lead4_covering/pred_table",
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "base_was_HEAD_at_review_start": true,
+  "base_worktree_state": "clean before this review's files",
+  "inputs": {
+    "research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/result.md": "7d3aae7248122162b3c6e691331c38a6c6eb89a183c6a5e68d8f405c7f1784f9",
+    "research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/freeze.json": "7a57e4b32ce1b719e10b24f16b7dd711c9e9082e73bc7ab25bf39d3363ee6090",
+    "research/jobs/W16/chart-coverage/actual-overlap/result.md": "2206c1f30a976eb6a20ac639f8e3ad677e2dc37639d621603bf549d5f771b6c6",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23"
+  },
+  "scope": "Conditional same-carrier adapter only; audit records the missing shared-linear-frame dependency in the packet's original freeze. No R6/R7 transfer or closure.",
+  "verdict": "PASS WITH SCOPE; missing-input note",
+  "output": "research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/review-independent-luna-wave9/review.md",
+  "output_sha256": "4bb8417af9b048a1a78652ad2418109027d57d9b313de7c98f9afff520092f6d",
+  "candidate_patch": "research/jobs/COVERING_GLOBAL/disjoint-boundary-retention/same-normalizer-adapter/review-independent-luna-wave9/candidate.patch",
+  "candidate_patch_sha256": "5a9fef0a4c989bb39042e0ec58cd80bf0e29d7852732e2049a4025ef7f35bf8e",
+  "candidate_patch_scope": "Single-file addition of review.md at base_commit; no other files changed"
+}
