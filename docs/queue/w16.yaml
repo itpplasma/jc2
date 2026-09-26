@@ -874,9 +874,8 @@ packages:
       evidence_scope: The old A1/A0=p/(s-a)^2 branch cannot terminate. Imported author/Astra evidence; not fresh Luna
         certification.
       state: narrowed
-      result: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/refresh-synthesis-20260926/result.md
-      next_test: >-
-        Eliminate the corrected C2 family against G2 and the actual A_p,B_q endpoints in one fixed epsilon != 0 profile.
+      result: "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/result.md"
+      next_test: "Impose full G2 support and actual A8,B20 endpoints on one fixed nonzero-epsilon profile."
     square-resonance:
       task: Fresh Luna review of the imported constant-slope theorem AND the nested quartic-refill all-degree exclusion,
         including polynomial chart membership, degree-two/no-equilibrium exceptions and the monomial termination obstruction.
