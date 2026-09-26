@@ -1,0 +1,9 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "scope": "W16_REFILL/d1-obstruction-operator/rootwise-to-global-image; corrected same-array residual, d=1,p=2,q=3,deg(r)=3",
+  "correction_receipt": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-global-image-correction-20260926/review-receipt.json",
+  "result_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-corrected-global-image-20260926/result.md",
+  "result_sha256": "489716cb645b080bb3d96884cc085f1e590753607a06a38c3bcb3a7a1ae89f7f",
+  "patch_path": "research/jobs/W16_REFILL/d1-obstruction-operator/rootwise-to-global-image/worker-corrected-global-image-20260926/candidate.patch",
+  "patch_sha256": "6e0c55119b461eda6fd0b9cd2125518c53577eee1682406fab313466dc918c6c"
+}

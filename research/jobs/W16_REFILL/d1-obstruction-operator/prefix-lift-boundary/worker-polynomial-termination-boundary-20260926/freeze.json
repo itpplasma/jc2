@@ -1,0 +1,12 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "5cc509d517d5ad837847606713748a94277d30971912e49bdbd1f7b4bc41780d",
+  "scope": "one fixed complete P with a nonzero allowed boundary principal part; integration of existing exact complete-array certificates",
+  "claim": "fixed-P polynomial termination fails at the t^11 power row",
+  "nonclaims": [
+    "uniform exclusion of all principal-part class members",
+    "admissible Keller source or W16 profile exclusion",
+    "new computational verification"
+  ]
+}

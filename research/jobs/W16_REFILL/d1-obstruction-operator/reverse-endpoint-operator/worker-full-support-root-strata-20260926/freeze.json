@@ -1,0 +1,9 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "worktree_patch_sha256": "267ab35c97fda960c3d9b8e932d5d5bb774d3817dbce743526cae18fcf9cbf5b",
+  "patch_file": "candidate.patch",
+  "result_file": "result.md",
+  "result_sha256": "0ad93ce85eac27d61b5406f40fa95f25ee4c840080878449566af5ecba327e0a",
+  "status": "SCOPED-UNRESOLVED-BLOCK",
+  "scope": "W16_INTEGRALITY assigned capsule; result.md only"
+}

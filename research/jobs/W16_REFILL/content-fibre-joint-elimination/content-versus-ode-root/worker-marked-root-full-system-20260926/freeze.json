@@ -1,0 +1,9 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "result": "result.md",
+  "result_sha256": "4ed96d70da89718c6cb88681bc50b46d4d473273f6d36c8d7a10dc5ffd21ec67",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "f8e99981e5ec363eae08647ee5726a1c77654ea646a8a114d6fe2a87fac8fcf6",
+  "outcome": "precise unresolved block",
+  "scope": "marked ODE content-root full-array compatibility"
+}

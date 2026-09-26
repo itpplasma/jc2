@@ -1,0 +1,9 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "worktree_patch_sha256": "7e2c4d14fcfdda9119d2de9f337c60fba4232adf0120f606be75497c49682b23",
+  "patch_file": "candidate.patch",
+  "result_file": "result.md",
+  "result_sha256": "15b0be1e101da00f564cb7aa1ecf8f616f0767ec6d76b0516cd3569f006a9015",
+  "status": "SCOPED-NARROWING",
+  "scope": "W16_INTEGRALITY assigned capsule; result.md only"
+}

@@ -1,0 +1,17 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "current_head": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "status": "scoped block; no promotion",
+  "capsule": "W16_REFILL/d1-obstruction-operator/rank-drop-stratification",
+  "patch_scope": [
+    "worker-repeated-root-rank-stratification-20260926/result.md"
+  ],
+  "artifact_sha256": "caf3f2f0c157522765e4ac24c83668efc6bd8f7941faf82785f5a45d78699c14",
+  "worktree_patch_sha256": "2bea6dc49c0d1a97c53aa23d8c051090293c5ce1c3c2c927499d73d88f170f52",
+  "verification": null,
+  "nonclaims": [
+    "No unit-ideal certificate for the complete saturation",
+    "No admissible kappa-nonzero point",
+    "No W16 or JC2 conclusion"
+  ]
+}

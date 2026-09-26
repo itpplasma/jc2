@@ -1,0 +1,8 @@
+{
+  "base_commit": "cad573c12911ab688aa21afc9cea734e9539237a",
+  "worktree_patch_sha256": "6a3be38ab5195062730ae4a7890d06e3c1d244ba27587020f22dfe29020314f0",
+  "patch_file": "candidate.patch",
+  "result_file": "result.md",
+  "status": "SCOPED-UNRESOLVED-BLOCK",
+  "scope": "Only this capsule's new result directory; no shared state edits."
+}
