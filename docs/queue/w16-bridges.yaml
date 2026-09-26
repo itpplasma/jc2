@@ -12,8 +12,9 @@ boundary: >-
   job is not acceptance of its claim; assembly must read the verdict and every scope condition explicitly.
   New source-slope and higher-delay candidates require their own independent reviews; neither retires a whole
   q>1 job. Compute ell in the ORIGINAL source coordinates before consuming a source-delay-one exclusion.
-  The new ramified-prime selector, descent and conductor packets are AUTHOR proofs pending independent review.
-  Once its scope passes, the existential route may select an actual ramified missing prime e_M>=2;
+  The ramified selector and e=1 base descent have independent scope passes; the ramified extension and
+  new scalar/primitive/contact proofs still require their own reviews. The existential route may select
+  an actual ramified missing prime e_M>=2;
   it need not exclude all e_chart=1 companions. Keep e_chart=s*e_M and the source/cover distinction explicit.
   A unit matrix block is not an algebra character. Differentiated identities alone are not new source constraints.
 packages:
@@ -132,6 +133,9 @@ packages:
   - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/multiplicative-factor-obstruction-20260926.md
   - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/check_frontier_unblocking_20260926.py
   - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/frontier-unblocking-20260926.freeze.json
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/outer-face-scalar-synchronization-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/primitive-residue-exact-contact-20260926.md
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/followthrough-20260926.freeze.json
   target: Review the source-wide ramified-prime selector and exact ramified pure-beta descent; then attack the nondividing and mixed-beta ramified residuals or a genuine singleton multiplicative/conductor obstruction.
   falsifier: The source ratio is lost, the extension is not finite, a place is omitted, or a leading-form model replaces the complete derivation.
   jobs:
@@ -168,7 +172,10 @@ packages:
       prior_result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/weight-convolution-20260926.md"
       candidate: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/ramified-pure-beta-descent-20260926.md"
       review: "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-affine-generator-exclusion.md"
-      review_scope: The linked old review accepts only the earlier affine-generator barrier; none of the new descent or selector results has independent acceptance yet.
+      base_descent_review: research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-two-ended-descent-20260926/review.md
+      scalar_input: research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/outer-face-scalar-synchronization-20260926.md
+      followthrough_freeze: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/followthrough-20260926.freeze.json
+      review_scope: The old review covers the affine-generator barrier; base_descent_review covers the e=1 two-ended proof. The ramified extension and new scalar synchronization still require independent review.
       review_policy: >-
         Independently reconstruct the supplied two-ended proof and its coprime q,e ramified source-ring adapter.
         Check the exact all-row normal form, both signs, positivity on e*r+q*s>0, continuous common degree ratio,
@@ -176,17 +183,19 @@ packages:
         Keep the possibly negative bracket shift q-e and recompute the actual source degrees after every shear.
         Run the frozen 452-check script as corroboration only. Review each implication, not the number of checks.
       task: >-
-        First review the supplied uniform descent, not another finite prefix or divisible-edge survey. On acceptance,
-        use its terminal SAME-pair form with coprime h,k>=2 at both weight ends in an actual ramified pure-beta
-        chart. Couple both roots H_plus,H_minus and both power-cancellation constants through the complete
-        Jacobian, power and membership equations. Seek a nondividing obstruction or a valid mixed-beta
-        ramified extension; neither fractional target powers nor an assumed equality of the two constants is lawful.
+        Review the ramified descent input and the new scalar synchronization across the CONNECTED outer
+        Newton chain; do not repeat the independently passed e=1 base review or an isolated-end calculation.
+        On acceptance use ONE lambda and T=Q^h-lambda*P^k, with every outer leading form canceled,
+        {P,T}=h*kappa*Q^(h-1), {Q,T}=lambda*k*kappa*P^(k-1), and both exact remainder bounds.
+        Exclude this SAME-pair nondividing system with coprime h,k>=2, or derive a lawful further reduction.
+        The roots at the two ends need not agree. Replacing Q by T is not a constant-J target shear.
         The e=1 Danielewski class is not a mandatory child of the existential ramified-prime route; retain its
         results as inputs to this proven transfer rather than continuing it solely for case accumulation.
       next_test: >-
-        Exclude the terminal nondividing h,k>=2 system with every endpoint, or prove a source-faithful
-        mixed-beta outer-face/normal-form adapter. A failed review reopens only its exact gap; do not promote
-        a source-wide exclusion or infer a pure-beta selector from the ramified-prime theorem.
+        Decide the synchronized NONDIVIDING system, retaining the complete membership equations and
+        the possibly negative shift q-e. Do not spend another job treating the two cancellation scalars
+        as independent after the new proof passes. A mixed-beta application still needs its outer-face
+        hypotheses proved; the primitive contact adapter alone does not supply them.
     q3-mixed-beta-field-transfer:
       state: done
       freeze: "research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/wave8-worker7-mixed-support-20260926/provenance.json"
@@ -209,22 +218,29 @@ packages:
       matrix_input: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/singleton-boundary-matrix-factorization-20260926.md"
       multiplicative_input: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/multiplicative-factor-obstruction-20260926.md"
       conductor_input: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/chart-conductor-contact-20260926.md"
+      selector_review: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/review-ramified-selector-20260926/review.md
+      primitive_contact_input: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/primitive-residue-exact-contact-20260926.md
+      followthrough_freeze: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/followthrough-20260926.freeze.json
       literature_audit: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/global-source-low-multiplicity-orevkov-audit-20260926.md"
       singleton_image_narrowing: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/singleton-singular-image-20260926.md"
       prior_result: "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/worker4-source-wide-branch-application-20260926.md"
       review_policy: >-
-        Independently verify purity gives an actual ramified missing prime for every hypothetical noninverse,
-        with e_chart=s*e_M rather than an unproved equality. Audit the full source algebra split, singleton
+        Consume the existing ramified-selector scope pass. Independently review the explicit decomposition
+        and inertia groups, the u^s primitive quotient preserving ALL memberships, the actual residue t=c^g,
+        and exact contacts for distinct generic places; do not confuse cover lifts with source branches.
+        Retain maximal-pole and transverse-pencil hypotheses. Audit the full source algebra split, singleton
         Aut_K(L)=1 and the distinction between a module unit and a multiplicative character. Audit the exact
         conductor and contact formulas on primitive maximal-pole chart records, including all cross-branches
         and the exceptional gcd/tail strata. Earlier finite-free, low-multiplicity and singular-image inputs
         retain their separate review obligations; author proofs and checker PASS do not promote any graph node.
       task: >-
-        After scope review select a RAMIFIED actual record e_M>=2 on the unchanged original source.
-        Use the supplied two-ended descent on its coprime pure-beta subfamily; derive the missing source-ring
-        and outer-face adapter for mixed beta instead of assuming all charts are pure beta. In the conductor
-        route use the actual identity D*q-N*I_chart=E_p+T_p with same-pencil contacts and every W-place;
-        derive new source restrictions on those terms, not another freely satisfiable numerical ledger.
+        Select a RAMIFIED actual record on the unchanged original source. After the primitive quotient
+        proof passes, use e_primitive=e_M>=2 and preserve the mixed-beta support exactly. Apply pure-beta
+        descent only with its own hypotheses; consume the concurrent mixed-beta source reductions only
+        after their separate review. On the generic maximal-pole conductor branch the new proof gives
+        exact same-prime contacts and E_p=0: use D*q-N*I_chart=T_p, with T_p equal across all N actual
+        places on that prime. Force a contradiction using the remaining OTHER-prime and W-branch contacts,
+        not by choosing free nonnegative integers or reintroducing artificial same-prime excess.
         For r=1 retain the singular rational image and f=1 versus f>1 split, but force or obstruct the FULL
         multiplication-tensor character equations, not a second unimodular row. The two differentiated
         matrix identities alone are automatic and do not supply a regular connection or second algebra factor.
