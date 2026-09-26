@@ -1,0 +1,13 @@
+{
+  "task": "W16_REFILL/c2-tail-intersection/two-end-sylvester-system",
+  "base_commit": "4956bfd918f7565bf63722da54b19695798e7f87",
+  "worktree_patch": "candidate.patch",
+  "worktree_patch_sha256": "af41402ece4fcc00a90001ef353150144b775ee42d5006c052e6c5f3196e7111",
+  "result_sha256": "40112d28585255ac7e2d357bb5722b883890b14fdc9dbddf565ab2320995f069",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/c2-nonzero-full-array-20260925/result.md": "d1f278476e73824f15987b382853577a054cab2d42b236c86b53a682afd57c45",
+    "research/jobs/W16/strict-delta-one/strict-membership/residual-31-dge4/support-cut-continuation-20260925/result.md": "ff0333df9b561e35cf704a0f49020162ae0229ac1da4db7982736f011352cf2d",
+    "research/jobs/W16/strict-delta-one/loss-comparison/result.md": "d9620739953bbc7a74fd9f60ce1defce915c4c7a800e9ce723e6fd585f95472a"
+  },
+  "scope": "Same-array necessary coefficient condition only; no full-array existence or exclusion, source admission, chart transfer, W16, or JC2 claim."
+}

@@ -125,3 +125,52 @@ critical points from Xi zeros or mix q>1 source and cover fields.
 No controller status, proof-graph claim, queue input, or parent conclusion is
 changed by this packet. A decisive mathematical exclusion still requires a
 fresh independent Luna review before controller promotion.
+
+## Fresh seven-capsule continuation (2026-09-26)
+
+The new exact tests sharpen several fixed cases without closing any full
+same-pair system:
+
+1. `content-versus-ode-root/result.md` links the first strict Wronskian
+   coefficient to the forced ODE value and obtains
+   `ord_a(A_1)=nu*(p/2-1)+1`, with the symmetric Q formula. This excludes a
+   P-content endpoint at `p=2` and a Q-content endpoint at `q=2`; regular roots
+   and degrees at least three remain compatible pending all H rows.
+2. `content-membership-rows/result.md` writes every factored low-u H-row
+   equation after the joint content divisibilities. The equations are genuine
+   extra constraints, but no rank/valuation elimination with all power/J rows
+   or full array at the maximal root budget is known. `Pi=1` gives an empty
+   system.
+3. `content-boundary-control/result.md` imposes R2/E2 on one fixed first-layer
+   representative. R2 has a lift satisfying its displayed P/Q membership
+   rows; E2 then forces polynomial G2 to vanish at both candidate roots,
+   conflicting with either nonempty content endpoint. This excludes that
+   representative only; the full first-layer family and `Pi=1` remain open.
+4. `../resonant-line-thickenings/collision-full-support-control/result.md`
+   constructs corrected same-source jets for one colliding resonant line
+   through power rows `s^0..s^5` and Jacobian rows `s^0..s^4`, with exact
+   membership. At order six, the exact repair system combining J5 and every
+   forbidden W6 row has coefficient/augmented ranks 27/28. This excludes
+   repairs of that fixed prefix, not other resonant jets.
+5. `../resonant-line-thickenings/collision-conductor-cost/result.md` computes
+   the line image as a birational rational sextic with five affine nodes and
+   an infinity branch of type `(2,11)`, total delta 10, and conductor degree
+   20. The line's transverse normal jet still has `rq'-p'v=1`; the curve
+   invariants supply no source-wide adapter to the off-line arrays. The packet
+   records the exact no-triple-fibre check. It also corrects an earlier
+   off-line prefix claim: those displayed second jets leave the `s^2*t^9` and
+   `s^2*t^10` power rows nonzero.
+6. `../c2-tail-intersection/uniform-tail-descent-test/result.md` shows the
+   projected H-degree slacks do not give strict descent: the reviewed d=4
+   control passes the first zero-support row with increasing slacks, then
+   fails at n=8 and J[t^7]. No full-H invariant or tail cycle is obtained.
+7. `../c2-tail-intersection/two-end-sylvester-system/result.md` forms the
+   same-array ordinary coefficient matrix against the reversed zero-support
+   row. Its Smith factors are `1,n*r'`; the Cramer conditions reproduce B_n
+   exactly, so the proposed two-end matrix adds no new separator. Degree drops
+   and prescribed leading coefficients remain explicit.
+
+The bundle therefore returns scoped narrowings and mechanism-specific blocks.
+It constructs no full nonzero-J polynomial pair and gives no uniform
+exclusion. Actual chart admission, the literal-ring integrality gap, and W16
+remain open; no shared status was promoted.
