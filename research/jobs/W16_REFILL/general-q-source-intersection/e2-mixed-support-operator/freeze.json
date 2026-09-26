@@ -1,0 +1,9 @@
+{
+  "job": "W16_REFILL/general-q-source-intersection/e2-mixed-support-operator",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "result_path": "research/jobs/W16_REFILL/general-q-source-intersection/e2-mixed-support-operator/continuation-codex-luna-mixed-residue-20260926.md",
+  "result_sha256": "cc2b35a76fe2c649bc865abe52c69cce04fef5464d4cbe1b091d9a7b114afc24",
+  "worktree_patch": {"path": "candidate.patch", "sha256": "22b0b40fb285d5dafe262618c6152a00095dddbeaf348b12b12aaecef2610f9c"},
+  "status": "WORKER EVIDENCE; scoped no-go; no independent review or promotion"
+}

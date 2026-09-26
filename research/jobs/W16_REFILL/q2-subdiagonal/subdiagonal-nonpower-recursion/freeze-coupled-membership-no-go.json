@@ -1,0 +1,11 @@
+{
+  "job": "W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "source_path": "/Users/ert/proj/jc2/research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/coupled-membership-no-go-20260926.md",
+  "source_sha256": "98af16306f6f6b4cb522e2ca5dc9f8cc3474a7c80929a57a6ee15c29c80014a9",
+  "result_path": "research/jobs/W16_REFILL/q2-subdiagonal/subdiagonal-nonpower-recursion/coupled-membership-no-go-20260926.md",
+  "result_sha256": "98af16306f6f6b4cb522e2ca5dc9f8cc3474a7c80929a57a6ee15c29c80014a9",
+  "worktree_patch": {"path": "candidate.patch", "sha256": "ba0c40d5d5be1d01a7e8c85c379d2cb0a5fff0c2f481bf6559c280b953e931f1"},
+  "status": "WORKER EVIDENCE; scoped membership no-go; no independent review or promotion"
+}

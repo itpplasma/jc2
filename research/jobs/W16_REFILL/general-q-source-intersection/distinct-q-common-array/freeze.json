@@ -1,0 +1,11 @@
+{
+  "job": "W16_REFILL/general-q-source-intersection/distinct-q-common-array",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "source_path": "/Users/ert/proj/jc2/research/jobs/W16_REFILL/general-q-source-intersection/distinct-q-common-array/continuation-codex-luna-jacobian-coupling-20260926/result.md",
+  "source_sha256": "f8655bb1062de68939a395a63a0ec91049340c0153c837edc87ca90c93e333cc",
+  "result_path": "research/jobs/W16_REFILL/general-q-source-intersection/distinct-q-common-array/continuation-codex-luna-jacobian-coupling-20260926.md",
+  "result_sha256": "f8655bb1062de68939a395a63a0ec91049340c0153c837edc87ca90c93e333cc",
+  "worktree_patch": {"path": "candidate.patch", "sha256": "9e5567ecea0b2eae65c700caabded0e0752c5509dc00165cd86c11b03572590a"},
+  "status": "WORKER EVIDENCE; scoped narrowing; no independent review or promotion"
+}

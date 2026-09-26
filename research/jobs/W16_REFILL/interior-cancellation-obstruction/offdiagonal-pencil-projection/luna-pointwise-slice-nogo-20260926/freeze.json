@@ -1,0 +1,9 @@
+{
+  "job": "W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "result_path": "research/jobs/W16_REFILL/interior-cancellation-obstruction/offdiagonal-pencil-projection/luna-pointwise-slice-nogo-20260926/result.md",
+  "result_sha256": "8e8472b4c3f0e78e91a3858f22c4b25d51c3efa4898a49a17eb1edb44f0cccf8",
+  "worktree_patch": {"path": "candidate.patch", "sha256": "6f9389c4d846b1a1880495f8cb5e4562e534fb99ef44a0144b3ed90dddb76942"},
+  "status": "WORKER METHOD CONTROL only; not a Keller pair or full-array result; no promotion"
+}

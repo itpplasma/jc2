@@ -1,0 +1,15 @@
+{
+  "job": "W16_REFILL/boundary-prime-count/single-prime-chart-class",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "head_at_freeze": "ea10db79a05c6e966d3e18a352542f3403fc4101",
+  "outputs": {
+    "result.md": "665701ed4013f7ad0e995cc5cef81dd127d547af7c268aae71e9fa530f3ac71d"
+  },
+  "worktree_patch": {
+    "path": "candidate.patch",
+    "sha256": "01fa06c378b10946acbec1997026c0d4fbba0700f98d46a91d48e9d5a7f3980f",
+    "scope": "New result.md only; no shared or unrelated files changed."
+  },
+  "status": "WORKER EVIDENCE; scoped no-go; independent review required"
+}

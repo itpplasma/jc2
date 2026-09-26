@@ -1,0 +1,9 @@
+{
+  "job": "W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "result_path": "research/jobs/W16_REFILL/general-q-source-intersection/generic-q-lower-jacobian/lower-row-reconciliation-20260926.md",
+  "result_sha256": "3c676a085ddbfc2fe2187f5e39ec637c8f69a3203a4643b48d3fa9737194b4b5",
+  "worktree_patch": {"path": "candidate.patch", "sha256": "b4560408fffbfc5032a0ce89c632f7c9b8ac1b83eb94d58486cb5ae609be223f"},
+  "status": "WORKER EVIDENCE; scoped narrowing; no independent review or promotion"
+}
