@@ -1,0 +1,9 @@
+{
+  "reviewer": "/root/wave3_lead6_ufc_sign/audit_equal_center (fresh task)",
+  "review_date": "2026-09-26",
+  "base_commit": "075839cf83adaedef6a47540453b9ad72e1af460",
+  "input": "research/coord-20260926/cross-lane-bridges/lemmas.md",
+  "input_sha256": "05ebb977141f144c535d53f4ac140b2b9f35ef2eb9d95bd65fc2c47e71e5dc1d",
+  "input_worktree_patch": "clean at base_commit",
+  "verdict": "PASS WITH SCOPE"
+}
