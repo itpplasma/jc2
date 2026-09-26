@@ -1,0 +1,42 @@
+{
+  "read_base": "05b94a30aef87475a8cbce28f4cf482cd09de05f",
+  "target": "U1",
+  "consumer": "W16_INTEGRALITY",
+  "job": "W16_GLOBAL/ramified/mixed-residue-normal-form",
+  "status": "AUTHOR-PROOF-PENDING-INDEPENDENT-REVIEW",
+  "artifacts": {
+    "source-end-pole-removal-20260926.md": {
+      "sha256": "93b32c8456dd58b0340fc2acf3b9c88aa707a53a768b408317999bfa89fdd5b0",
+      "git_blob": "7827594d8b2f33cd4665c7126390bcf44ba278de",
+      "bytes": 18251
+    },
+    "check_source_end_pole_removal.py": {
+      "sha256": "571a259696de1d489b0dc63f801890c6f5fe58a668e994367e71da9e5b280ac5",
+      "git_blob": "9b190016092cf5c29c132a3da743d5d125c50af1",
+      "bytes": 6022
+    },
+    "check_source_end_pole_removal.checks.json": {
+      "sha256": "52816b0b3c2ac9e7b3b1fc5c1476eb495fd2ea28e62aa63c194051c77c98be74",
+      "git_blob": "4c422715c4e708a3fb8043a13e4a0dfc8d84faa9",
+      "bytes": 3626
+    }
+  },
+  "verification": {
+    "status": "PASS",
+    "checks_passed": 103,
+    "sympy": "1.14.0",
+    "command": "python3 check_source_end_pole_removal.py",
+    "scope": "Exact displayed identities and hostile controls; no general curve-normalization/Riemann-Roch implementation or independent review."
+  },
+  "quantified_claim": "For every polynomial plane submersion Q, every rational Jacobian primitive admits a polynomial correction if and only if the complete constant-coefficient principal parts match on all components of each polar source fibre. The final polynomial mate preserves the target ring of any existing mate. Generic target-linear Q is horizontal on all actual missing primes.",
+  "gain": "Complete and constructive all-degree rational-to-polynomial extension criterion, composed with the existing finite generic-curve exactness test for each fixed Q.",
+  "boundary": "The domain of Q is unbounded. No universal failed-test theorem, strict degree descent, W16 closure, or JC2 conclusion is proved.",
+  "required_review": [
+    "Kernel D = C(Q) and generic geometric integrality",
+    "All source poles vertical, fibres reduced, Q-c a uniformizer",
+    "Keep zero principal-part entries on nonpolar components",
+    "Horizontal boundary regularity and actual-source generic linear selector",
+    "Final target-ring preservation versus rational intermediate maps",
+    "Finite fixed-Q test does not certify all Q"
+  ]
+}
