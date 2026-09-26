@@ -1,0 +1,15 @@
+{
+  "base_commit": "0896895e1956fd81cdb4206e4428080a49043a72",
+  "result": "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-prefix-boundary-20260926/result.md",
+  "result_sha256": "07e12db78cc761bdab4292a703cb8642a7a8da1034f8d389138bdc86a7413a13",
+  "scoped_patch_sha256": "637ea4318d573e9dfd6be5a0b7782bce0d1951c42d48dd03e29d52dd74334338",
+  "patch_scope": "New result.md only; freeze excluded from digest.",
+  "scope": "Precise block: fixed controls test the common-root principal-part class but do not quantify over all seven class coordinates or prove termination.",
+  "inputs": {
+    "docs/queue/w16-refill.yaml": "e43a5fb577dd81728407ac488bf1105da12a0b091ccb9bd24581c7b1086f7059",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/astra-xhigh-20260926T013522Z/result.md": "63008d288b3aecd7faea433c01ad9ed1dc108168fd860f565f0700cfeaebda77",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-principal-part-boundary-20260926/result.md": "d84028e89f849af29c78377bf90b70a0196709edc918e09a20f4768c5a783f41"
+  },
+  "review_status": "not independently reviewed; precise block only, no promotion"
+}

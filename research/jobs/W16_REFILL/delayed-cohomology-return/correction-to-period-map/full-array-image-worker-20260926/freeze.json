@@ -1,0 +1,16 @@
+{
+  "base_commit": "0896895e1956fd81cdb4206e4428080a49043a72",
+  "result": "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/full-array-image-worker-20260926/result.md",
+  "result_sha256": "c1c7af9337915fd0c7b0bd6f118b3edf715757c4acfeb5ad5b30671c482590ea",
+  "scoped_patch_sha256": "f9b6da62a295a1ae7978ad3bd0e578abe5e5119308844b30d033954365625ecf",
+  "patch_scope": "New result.md only; freeze excluded from the digest.",
+  "scope": "Two-root correction return supplies no obstruction; three-root image on complete nonzero-kappa arrays remains unknown.",
+  "inputs": {
+    "docs/queue/w16-refill.yaml": "e43a5fb577dd81728407ac488bf1105da12a0b091ccb9bd24581c7b1086f7059",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/astra-xhigh-20260926T013522Z/result.md": "aab948249c49b2a56899acc05cb5f447c86fdd366fd14363bc6a4ed131d1461b",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/full-power-image-20260926/result.md": "8527917c89a682ff5af18ae33a1f07096cc46ef29ce582a4af3bb729faa135b5",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/full-nonzero-j-image-20260926/result.md": "37f57cc602264ad89b759a157a07cea7529fe9234df533aa3048dc125b185e0d"
+  },
+  "review_status": "precise block; not a decisive exclusion or completion"
+}

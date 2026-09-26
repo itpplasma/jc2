@@ -1,0 +1,15 @@
+{
+  "base_commit": "0896895e1956fd81cdb4206e4428080a49043a72",
+  "result": "research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/worker-repeated-root-full-array-check-20260926/result.md",
+  "result_sha256": "4c2abdd533b7f1f88824aa5d13b67e55a01eb24589b303eff094edcd8db3ae02",
+  "scoped_patch_sha256": "9e004321eb6437874dca5d71277dee94643b228cfe0bf06cb27617282effd8cb",
+  "patch_scope": "New result.md only; freeze is excluded from the patch digest.",
+  "scope": "Precise block on the repeated-root full-array saturation; no unit certificate or admissible nonzero-kappa point.",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/astra-xhigh-20260926T013522Z/result.md": "5af70713a623765bc7520cb984c605b67efc1f6b6d2ad9055288e43c991a062a",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/worker-full-array-shifted-power-20260926/result.md": "f637a10b9b8d24e5f44efe74dade5850f99a47960715869a8fd03a3a49269692",
+    "docs/queue/w16-refill.yaml": "e43a5fb577dd81728407ac488bf1105da12a0b091ccb9bd24581c7b1086f7059"
+  },
+  "review_status": "not independently reviewed; precise block only, no promotion"
+}

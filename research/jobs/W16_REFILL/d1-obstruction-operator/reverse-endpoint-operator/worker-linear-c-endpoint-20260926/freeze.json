@@ -1,0 +1,15 @@
+{
+  "base_commit": "0896895e1956fd81cdb4206e4428080a49043a72",
+  "result": "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/worker-linear-c-endpoint-20260926/result.md",
+  "result_sha256": "c86df18d16a9c52b6133d78ce75f8f1bd05c4f4cf352432daddb5a8ba5b07d35",
+  "scoped_patch_sha256": "dec95a624547226afbf7bd1e20b26e4997578a1967deb6fa9cf78e00008be00b",
+  "patch_scope": "New result.md only; freeze is excluded from the patch digest.",
+  "scope": "Precise block on simultaneous nonzero-J full-array feasibility in the linear-C endpoint stratum; no automatic-lift inference.",
+  "inputs": {
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/astra-xhigh-20260926T013522Z/result.md": "e75dbeb01954ced59ec479498a997b155a7baaa35e9fc448ea69bc009cda5511",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/reverse-endpoint-operator/continuation-luna-20260926/result.md": "eae105867a2eca7af418be0d421858a8c4890aa8d47b19c0c3fc30ae55b672e1",
+    "docs/queue/w16-refill.yaml": "e43a5fb577dd81728407ac488bf1105da12a0b091ccb9bd24581c7b1086f7059"
+  },
+  "review_status": "not independently reviewed; precise block only, no promotion"
+}
