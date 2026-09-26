@@ -1,0 +1,13 @@
+{
+  "reviewer": "independent Luna worker",
+  "job": "W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "disposition": "PASS WITH SCOPE; two-ended pure-beta source descent",
+  "base_commit": "728676fc729d583ae4e88cf0de81158ab55df9c6",
+  "author_commit": "9efbe11bb3ffe65f758922fa7bce3c072561e171",
+  "inputs": {
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/two-ended-descent-20260926.md": "14a8987296f1a2f14ed83e60021edf1f50f7caf497d1a88ad4ea140f10aa7394"
+  },
+  "review_scope": "Independent reconstruction of the source normal form and normality/common-root claim, homogeneous bracket obstruction, signs of both extreme weights, support proportionality on the full outer half-circle including endpoints, and legal simultaneous two-ended descent with termination.",
+  "promotion": "none"
+}

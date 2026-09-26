@@ -1,0 +1,16 @@
+{
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "base_commit": "eb68f45aa916aaf6664061b05c4c877c06e61352",
+  "worktree_patch_sha256_excluding_this_freeze": "09e6ce35a5c6f27bfe73a4a19ca8681091737868e19d0e349949f461624a34d8",
+  "author_input": {
+    "commit": "9efbe11bb3ffe65f758922fa7bce3c072561e171",
+    "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/two-ended-descent-20260926.md",
+    "sha256": "14a8987296f1a2f14ed83e60021edf1f50f7caf497d1a88ad4ea140f10aa7394"
+  },
+  "review": {
+    "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-two-ended-descent-20260926/review.md",
+    "sha256": "40cfaedde4869d0e44f9f5c229f1315e578e00471fd61ac3de254f2b0ce5fe86",
+    "verdict": "PASS WITH SCOPE"
+  },
+  "promotion": "none"
+}

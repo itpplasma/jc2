@@ -1,0 +1,18 @@
+{
+  "job": "W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "reviewer": "independent Luna worker",
+  "disposition": "PASS WITH SCOPE; two-ended pure-beta source descent",
+  "declared_read_base": "728676fc729d583ae4e88cf0de81158ab55df9c6",
+  "author_commit": "9efbe11bb3ffe65f758922fa7bce3c072561e171",
+  "author_input": {
+    "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/two-ended-descent-20260926.md",
+    "sha256": "14a8987296f1a2f14ed83e60021edf1f50f7caf497d1a88ad4ea140f10aa7394"
+  },
+  "review": {
+    "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/review-two-ended-descent-20260926/review.md",
+    "sha256": "40cfaedde4869d0e44f9f5c229f1315e578e00471fd61ac3de254f2b0ce5fe86"
+  },
+  "scope": "The source normal form and common-root membership, homogeneous bracket exclusion, signs of both extremes, all-half-circle support proportionality through boundary rays, and simultaneous integer-power descent. Terminal theta=k/h with h,k>=2 is unresolved.",
+  "promotion": "none"
+}
