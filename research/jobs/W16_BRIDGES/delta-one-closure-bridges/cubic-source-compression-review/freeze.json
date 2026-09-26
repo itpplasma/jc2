@@ -1,0 +1,41 @@
+{
+  "job": "W16_BRIDGES/delta-one-closure-bridges/cubic-source-compression-review",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "worktree_result_sha256": "930a0467d84efa64631e1c43342b3d7b45dfaa151f52b147929b7aa40ee64fa5",
+  "inputs": [
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/result.md",
+      "sha256": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/freeze.json",
+      "sha256": "ea4b176ab7ebb1eeb828eb70b627461cea6bc1b0ac744a6ad749b3004c144bf6"
+    },
+    {
+      "path": "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md",
+      "sha256": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md",
+      "sha256": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "sha256": "c5dc7678a758a15e35824059a8bbb7c822928360c562e632e37cf6c1f61dc173"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/fallbacks-verification.json",
+      "sha256": "edaf6e5f2df271bf716ca6133126324ec670712c9cfe084703753d1339f3e06c"
+    },
+    {
+      "path": "docs/agent/rules.md#lead-synthesis",
+      "sha256": "recorded-by-base-commit-4d967f008699ed1548b17e5db8da5bc41682c136"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md#source-or-carrier-transfer",
+      "sha256": "recorded-by-base-commit-4d967f008699ed1548b17e5db8da5bc41682c136"
+    }
+  ],
+  "scope": "Independent reconstruction of cubic source compression and chart restrictions in adapter sections 2.1-2.2; conditional field classification/termination checked only on the same selected source pair.",
+  "result": "The selected cubic source profile is incompatible with full polynomial termination, conditional on actual q_chart=1,n=3,beta=s, delta=1 strict-system and membership hypotheses. No source-quantified chart admission or W16 promotion."
+}

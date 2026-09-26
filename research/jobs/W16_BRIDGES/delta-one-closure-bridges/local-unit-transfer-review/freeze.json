@@ -1,0 +1,22 @@
+{
+  "job": "W16_BRIDGES/delta-one-closure-bridges/local-unit-transfer-review",
+  "base_commit": "4d967f008699ed1548b17e5db8da5bc41682c136",
+  "review_inputs": {
+    "research/coord-20260926/connector-global-bridges/delta-one-and-chart-adapters.md": "7b27ffa4e3b8aefe2beeaa49dba35326925e7285a8453bb30f3b24d03eae3512",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md": "9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/result.md": "37dea18f2f2c9019d4ee47e672ab0eb52a6c69f5782cd3af2a9ec3217606c7d7",
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/review.md": "603f9fc6d7827559f55b524b434297681920a50b1028acf93ac631faede2a392",
+    "research/jobs/W16/strict-delta-one/strict-membership/result.md": "7c80b8270331c9b4573b4feb77665400b50f4b26564fa9b39ce0f3c2c27ccc39",
+    "research/jobs/W16/strict-delta-one/ode-shapes-independent-review/review.md": "2e332f9269127bf5933d348d3f4b16c9d34fd30c8507cba928c99c9d5d89e6c9",
+    "research/jobs/W16/strict-delta-one/strict-membership/review-independent/review.md": "a97ae7e45039d9d1c71c25277ca281c11ba58684020e74d91fe0a69a3beb20fc",
+    "research/lane-depth/W16/strict-delta-one/strict-root-orders/result.md": "03f2302e9c34bb72e16333a95247fafc91a6e9eed8ef9860d978a1ca052a46f9",
+    "research/lane-depth/W16/strict-delta-one/inhomogeneous-z/rational-shape-classification.md": "169155d82882f7b069f45585166cc37ba524f7493d90d5c3cc1cdb6a0e3436dc",
+    "research/coord-20260926/connector-global-bridges/fallbacks-verification.json": "edaf6e5f2df271bf716ca6133126324ec670712c9cfe084703753d1339f3e06c",
+    "docs/agent/rules.md": "f9d62ad015b6134fb6a887e4b07017bb2426d3479b722cb34592ffe213b7926a",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+  },
+  "result_sha256": "2403c89205829a2f1bd436323c06758d6553b17e03111728b3eb38d80e37a52c",
+  "uncommitted_patch_sha256": "bba978bddf55e39f66ab08589967708ef50c90c42371e393edf5743517e3cfbf",
+  "patch_scope": "git diff --no-index --binary /dev/null result.md; freeze.json excluded to avoid self-reference",
+  "commit_or_push": false
+}
