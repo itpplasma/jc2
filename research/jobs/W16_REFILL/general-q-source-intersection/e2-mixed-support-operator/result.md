@@ -36,6 +36,23 @@ The first row below the top row is exactly
 ```text
 H_(D-1),F(w) = f_(D-1)(w^q) - D w^n beta(w) f_D(w^q).
 ```
+
+**Erratum (26 September 2026).** The displayed row has the factors of `w^n`
+on the wrong terms. From the defining formula for `H_l,F`, the correct row is
+
+```text
+H_(D-1),F(w) = w^n f_(D-1)(w^q) - D beta(w) f_D(w^q).
+```
+
+Accordingly, the residue convolution and cancellation conclusions immediately
+following the earlier display (which used exponents `q*a+n+k` and put
+`f_(D-1)(w^q)` in residue zero) are invalid and must not be used. The corrected
+coefficient of `w^s` in the correction term is
+`-D * sum_{a,k : q*a+k=s} A_a b_k`; the first term is supported at exponents
+`n+q*m`. No replacement residue exclusion is asserted here. See the
+26 September full-system checkpoint for a formulation that uses the defining
+`H_l,F` operator and does not rely on the old first-row calculation.
+
 Write `f_D(X)=sum_(a>=0) A_a X^a`. For each residue `s mod q`, the
 coefficient at `w^s` from the correction term is
 

@@ -1,0 +1,7 @@
+Review input base commit: 8d79d4c75b1371c08145689836c485408e20c8ab
+Author artifact: research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/astra-xhigh-20260926T013522Z/pivot-beta/pivot.md
+Author artifact SHA-256 (reviewed worktree bytes): 16cd7c80c651cc65f07177588bc84a27a7a6ecb40bf586e266323eb67ee2bef3
+Note: author artifact is absent from the named base commit; review froze its exact worktree bytes by this SHA-256.
+Current singleton continuation: research/jobs/W16_REFILL/boundary-prime-count/leading-form-bounds-at-r1/continuation-codex-luna-20260926/result.md
+Continuation SHA-256 (reviewed worktree bytes): b5bcabfb5c3db8c3db28d46d9547257067a15070c449efd2c5af44124ca28575
+Review scope: Mechanism 1 and its embedded source-intersection adapter only.
