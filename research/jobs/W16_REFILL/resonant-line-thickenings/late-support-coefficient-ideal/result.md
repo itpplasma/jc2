@@ -182,27 +182,41 @@ pair, in `z^-1`, so both are constant. Then both t-derivatives vanish on
 
 The candidate claims this eliminates the complete same-pair support ideal
 under the stated simple-root hypotheses. It does not prove chart admission or
-close W16/JC2, and it does not cover other root profiles or q>1. The referenced
-independent review is not treated as resolving the lead audit below.
+close W16/JC2, and it does not cover other root profiles or q>1. The referenced independent review covers the Newton/residue argument; the
+termwise sign correction below addresses the high-degree support objection.
 
-## Lead audit: support-maximum bridge unresolved
+## Audit correction: omitted high-x-degree terms are above the face
 
-The Newton-support construction defines its maximum using `(e-v)/i` only
-for `i>0`, then treats the resulting forms as if every array monomial has
-ordinary positive weight `v+r*i<=e`. This does not account for `i=0,v>e`
-or `i>0,v>e`: those terms are omitted from the maximum, while their positive
-weight can exceed `e`. The exact coefficient ring alone does not remove them.
-For example, with `p=2mh`, the allowed member `c^(p-1)` of
-`I=C[t,st,s^2*t,c]` has a `t^(p-1)` coefficient `s^(3p-3)`. Adding it to a
-polynomial with fixed top coefficient `alpha*(s-a)^(mh)` preserves that top
-coefficient and membership but creates an `A` support monomial
-`x^(3p-3)z`, with exponent `v>nu=mh`. This is a control against deriving
-the claimed bound from source membership and top root order alone; it is not
-a solution of the coupled power/Jacobian system.
+The objection that the maximum omits `v>e` terms confuses the direction of
+the filtration inequality. For each array, let `e` be respectively `mh`,
+`mk`, or `rho`. The reviewed endpoint order says its `z^0` coefficient has
+no terms below `x^e` and has a nonzero coefficient at `x^e`:
 
-The decisive missing bridge is either (i) a proof from the full same-pair
-identities and literal rows that all omitted high-`v` terms vanish (or cannot
-enter the selected initial form), or (ii) a corrected Newton filtration that
-includes them and still yields the claimed identities. Until then, the
-residue contradiction and chart extension are valid only conditional on the
-support inequalities, and no full-array exclusion follows from this packet.
+```text
+A(x,0)=alpha*x^(mh)+O(x^(mh+1)),
+B(x,0)=beta*x^(mk)+O(x^(mk+1)),
+G(x,0)=gamma*x^rho+O(x^(rho+1)).
+```
+
+Thus the only `i=0` support monomial on the minimum face is `v=e`; every
+`i=0,v>e` term has weight strictly above it. For every `i>0`, if `v<=e`,
+the definition `r>= (e-v)/i` gives `v+r*i>=e`. If `v>e`, the included
+zero in the maximum gives `r>=0`, and again `v+r*i>e`. Therefore every
+monomial in each full finite array has weight at least `e`; a monomial with
+`v>e` has strictly greater weight and cannot enter the minimum-weight face.
+If `r>1/2`, a term attaining r has `i>0,v<e`, so it is a genuine extra
+monomial on that face. This also covers terms such as the displayed
+`x^(3p-3)z` from `c^(p-1)`: they are above the face and already obey the
+support bound. No vanishing of such coefficients is needed from R/E or I.
+
+After the one possible translation `x=y-bz`, the leading `z^0` terms remain
+the same pure powers and higher `y`-degree terms remain above that face.
+Recompute the maximum over the entire translated finite
+support, including all high-y-degree terms; the same termwise argument
+applies. Consequently the Newton initial forms and the ensuing support
+inequalities do not require a missing high-v coefficient vanishing lemma.
+The earlier lead audit's claimed filtration gap is closed by this sign check;
+the uniform Newton/residue conclusion above is conditional only on the
+stated reviewed simple-root same-array hypotheses. A genuine remaining
+falsifier would be an error in the full same-array power/Jacobian identities
+or their simple-root endpoint adapter, rather than an omitted `v>e` term.

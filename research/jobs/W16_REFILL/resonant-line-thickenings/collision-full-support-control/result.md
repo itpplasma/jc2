@@ -89,3 +89,26 @@ exact Jacobian row jointly with literal membership, and determine whether the
 augmented rank defect persists on the resulting parameter strata or a complete
 array appears. Both endpoints, the unchanged line pair, and `kappa=1` must be
 retained.
+
+## Higher-degree tangent samples
+
+I extended the exact sample to `lambda=1+t`, `t^2`, and `1+t^2`, keeping the
+same `p,q`, both collision points, and `kappa=1`. For `lambda=1+t`, the
+verifier again constructs a literal-`I` prefix through power rows `s^0..s^5`
+and Jacobian rows `s^0..s^4`, and the unrestricted order-six repair matrix
+again has ranks `(27,28)`. For `lambda=t^2` and `1+t^2`, the coupled `J1` plus
+all forbidden `W2[t^j]`, `j=9..18`, equations have coefficient/augmented
+ranks `(13,14)` in the verifier's `deg(U),deg(V)<=7` ansatz, so no second jet
+exists in that bounded ansatz. The exact check is in
+`verify_jet_variants.py`.
+
+This split is useful evidence that the order-six rank defect does not extend
+uniformly over even these tangent samples: some pass the full displayed prefix,
+while others fail earlier. The `(13,14)` result is only for the stated
+degree-bounded ansatz; I have not shown that every source-admissible second jet
+has this bound, nor classified the rank strata for general polynomial
+`lambda`. The first missing implication is to derive the applicable degree
+bounds from actual chart admission (or solve the uncapped polynomial system),
+then stratify all lower collision jets while imposing each exact Jacobian,
+power-support, and membership row. A full compatible array or a uniform
+obstruction remains open.

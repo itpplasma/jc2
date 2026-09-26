@@ -1,0 +1,23 @@
+{
+  "date": "2026-09-26",
+  "job": "W16_REFILL/resonant-line-thickenings/late-support-coefficient-ideal",
+  "base_commit": "b4a3da812af20f519c470e4c6edd3c67e8cf3e15",
+  "worktree_patch": "result.md only",
+  "worktree_patch_sha256": "c24bc0642d9b32b82f6bec060084486a6acc3b1b77151cb27a43685c5eb3ac98",
+  "inputs": {
+    "newton_candidate": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/astra-xhigh-20260926T013522Z/result.md",
+      "sha256": "9b0a79e49bc47af15ae5da7c16d8888f959a1e1952d6137c388078056acd6977"
+    },
+    "independent_newton_audit": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/children/independent-newton-audit-20260926/result.md",
+      "sha256": "37dea18f2f2c9019d4ee47e672ab0eb52a6c69f5782cd3af2a9ec3217606c7d7"
+    },
+    "finite_prefix_control": {
+      "path": "research/jobs/W16/delta-one-survivor-lifts/simple-root/resonant-offline-compat-20260925/result.md",
+      "sha256": "b2eff5039c80978f31219d29fbed161e70f4e2cb95d5f4837e513b4bfb75bd6e"
+    }
+  },
+  "scope": "Conditional resonant simple-root profile only; not chart admission, W16 closure, or JC2.",
+  "oracle": "No independent behavioral oracle applies to this proof task; the support bridge is an algebraic filtration argument. An independent mathematical audit is referenced in inputs."
+}
