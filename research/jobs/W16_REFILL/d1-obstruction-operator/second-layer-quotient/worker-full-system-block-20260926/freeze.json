@@ -1,0 +1,11 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "observed_head": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "result_file": "result.md",
+  "result_sha256": "92ea27b56a70ce9b2ac5d189bb5646f5fb4e08be460326f335bd76269003f4ca",
+  "patch_file": "candidate.patch",
+  "worktree_patch_sha256": "244cb5d631dd0c54353c6730af4e855c8fa72bf360d89542f84631b1d1de3d62",
+  "patch_scope": "Only this new capsule-local block result; no shared state edited.",
+  "status": "SCOPED-UNRESOLVED-BLOCK",
+  "scope": "Conditional R/J compression for (h,k)=(2,3), d>=3, retaining exact residue, all membership rows, actual endpoints, and kappa!=0; no feasibility conclusion."
+}

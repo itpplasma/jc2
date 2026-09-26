@@ -1,0 +1,19 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "candidate_patch": "candidate.patch",
+  "candidate_patch_sha256": "08a515c81ce878fa4062cf87f8ddbd3a6bb0177496deeab85db17bcf1b6041d3",
+  "input_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-variable-pair-t11-20260926/result.md": "e3b9f749095d4aa0d95bd5fea24ef764e4e3703d00e3e2dabf24dca6ed8ae6f5",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-variable-pair-t11-20260926/verify.py": "3a532fe9aea5dbd7faae68809ff9cd2f3c98a344173bc5b02aca9bdb48207c8f",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-variable-class-q2-identity-20260926/result.md": "fdf9b3f5da0016a3cb6abaea6a614cf24ea65aae211126a3cf029efff539f909",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-principal-part-boundary-20260926/result.md": "d84028e89f849af29c78377bf90b70a0196709edc918e09a20f4768c5a783f41",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-uniform-class-boundary-20260926/result.md": "7a00e31c8ccb151769e5da71ce2f3532ab75424b624855e4a53226e0169454ca",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/lead-synthesis-20260926.md": "326cd9e78696c1b2f612c6cf2c390a729177e0bb735d802f9f20a098443b2cfd",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/astra-xhigh-20260926T013522Z/lead-euler-residue-review.md": "7fd7a5f9b9fe9ba68b939f73a0eda7ff11886b8201fe7c675f2087ebcc58a209"
+  },
+  "output_sha256": {
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-t11-full-row-audit-20260926/audit.py": "d1b5458072c1ea00a3285e37fc6fec42de3f36f38882546d6123604fbe229dff",
+    "research/jobs/W16_REFILL/d1-obstruction-operator/prefix-lift-boundary/worker-t11-full-row-audit-20260926/result.md": "bff236cadb3dac6a07a0072729917abb459dc5dec4e4c62f139c6ce666f0462c"
+  },
+  "scope": "W16_INTEGRALITY; exact all-row audit of one variable-P (d,h,k)=(3,2,3) control and its t^11 recurrence; no class-wide result or source admission"
+}

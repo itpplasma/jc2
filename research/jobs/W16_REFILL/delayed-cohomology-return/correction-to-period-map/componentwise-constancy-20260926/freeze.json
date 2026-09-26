@@ -1,0 +1,15 @@
+{
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "result": "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/componentwise-constancy-20260926/result.md",
+  "result_sha256": "97e3136919ac71df6b85099643024a8e685de06051e3e8609a19d9e436cc983b",
+  "scoped_patch_sha256": "97e3136919ac71df6b85099643024a8e685de06051e3e8609a19d9e436cc983b",
+  "patch_scope": "New result.md only; freeze excluded from the digest.",
+  "scope": "For fixed three-root M=3d data, state the exact componentwise constancy criterion for the full same-array kappa!=0 locus; its component calculation remains unresolved.",
+  "inputs": {
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/full-locus-dominance-20260926/result.md": "f4e6b7084746e70df02364c1242d5c51124a8d86793a95acd4d8656654595b33",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/full-locus-dominance-20260926/freeze.json": "bc066c37f97a9787abe7703305f9eb43b6ff85af57bd33d3e7edbe52c5a512a6",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/full-nonzero-j-image-20260926/result.md": "37f57cc602264ad89b759a157a07cea7529fe9234df533aa3048dc125b185e0d",
+    "research/jobs/W16_REFILL/delayed-cohomology-return/correction-to-period-map/astra-xhigh-20260926T013522Z/review-astra-xhigh-period/review.md": "1caf74cd54e2c0f58e8b37daaddbd2d48d1ae3b9739a14aceada28a0e9603ea2"
+  },
+  "review_status": "scoped block; no resolution of componentwise constancy on the full nonzero-J locus"
+}

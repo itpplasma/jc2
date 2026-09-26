@@ -1,0 +1,26 @@
+{
+  "capsule": "W16_REFILL/d1-obstruction-operator/rank-drop-stratification",
+  "base_commit": "1d784ee9fd001104d66be4cf9e952cb79450ff68",
+  "status": "precise block; no saturation run; no promotion",
+  "patch_scope": [
+    "research/jobs/W16_REFILL/d1-obstruction-operator/rank-drop-stratification/worker-rank-drop-saturation-block-20260926/result.md"
+  ],
+  "worktree_patch_sha256": "073e6cc2e3c87430807295f6bdca3694df856d43d33e59a9c0cf807b37580f82",
+  "artifact_sha256": {
+    "result.md": "b20d17426a8f735cfa7a4b6e206e8bf8abcd9ea0b2a912cdff2d6fb29b49d1b0"
+  },
+  "inputs": {
+    "worker-rank-drop-full-system-20260926/result.md": "98aed0c2b2dd94d2ff53d4a9e22c2fe156e090433937d67b3fbe92fc490134d5",
+    "worker-repeated-root-rank-stratification-20260926/result.md": "caf3f2f0c157522765e4ac24c83668efc6bd8f7941faf82785f5a45d78699c14",
+    "worker-luna-elimination-20260926/result.md": "211b3f7ae0039313c5535438b3169e2e7f787de015f6937541e290eb9247ea58",
+    "worker-repeated-root-full-array-check-20260926/result.md": "4c2abdd533b7f1f88824aa5d13b67e55a01eb24589b303eff094edcd8db3ae02",
+    "worker-luna-full-ideal-audit-20260926/result.md": "df2d1490996e723bdedae2aaf736128f457984597f9b5dbbc4a5fbfccb6d6d88"
+  },
+  "verification": null,
+  "nonclaims": [
+    "No Singular saturation computation was run",
+    "No unit certificate for the complete saturated ideal",
+    "No admissible kappa-nonzero point",
+    "No source transfer, chart-admission claim, W16 closure, or JC2 conclusion"
+  ]
+}
