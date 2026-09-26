@@ -1,0 +1,55 @@
+{
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "read_base": "728676fc729d583ae4e88cf0de81158ab55df9c6",
+  "concurrent_queue_base": "d0d626f9f1ed9c18d1887fb1d5792b7524787104",
+  "latest_refresh": "312334e8a26df9390541b65deb94093918d8ec04",
+  "disposition": "AUTHOR PROOFS AND SCOPE REPAIRS; fresh independent Luna reconstruction required",
+  "promotion": "none",
+  "proofs": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/two-ended-descent-20260926.md",
+      "commit": "9efbe11bb3ffe65f758922fa7bce3c072561e171",
+      "scope": "all-n e=1 pure-beta normal form, proportional outer faces, common-root membership and well-founded two-ended divisible descent"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/chart-conductor-contact-20260926.md",
+      "commit": "3bffe8983b4530603b4e9ee35d63f8cbed7d6a70",
+      "scope": "primitive maximal-pole actual charts; exact self-conductor and same-chart contact lower bound; actual generic-pencil budget"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/multiplicative-factor-obstruction-20260926.md",
+      "commit": "2ba4d4b75576230226d26f092967b7d61d6f1ce8",
+      "scope": "source-diagonal algebra split; singleton has no second algebra character; unit module blocks and differentiated matrix identities do not supply multiplicativity"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-prime-selector-20260926.md",
+      "commit": "cc5fcbcb7a65b50cbbd8ca4016f63cc1037a729e",
+      "scope": "every hypothetical noninverse has a ramified actual missing prime; e_chart=s*e_M; e_chart=1 exclusions are not mandatory for the existential ramified-record route"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/ramified-pure-beta-descent-20260926.md",
+      "commit": "f5006cc7616e7e6949f2ac702044418b91ebf8b7",
+      "scope": "all coprime q,e pure-beta charts, including e>=2: exact membership, two-ended descent, source-root adapter and conductor/contact specialization"
+    }
+  ],
+  "checker": {
+    "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/check_frontier_unblocking_20260926.py",
+    "commit": "f78fc53b7e8cca5f7c8189525f23c60397203b67",
+    "git_blob": "4f1a89c5fefaf3c809ec99ec33abeb0ee3d82c0f",
+    "sha256": "9b11a0e0bf1cf0fa9ce53d52d355715f76a74c1f988fa43390051b5d5fdb8cf5",
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "checks_passed": 452,
+    "status": "PASS",
+    "readback_blob_matches_executed_bytes": true,
+    "interpretation": "Exact finite identities, independent representations, resultants and hostile controls only; not independent review or proof of the universal conclusions. This is not a full-repository test run."
+  },
+  "remaining": [
+    "independent mathematical scope reviews",
+    "nondividing complete same-pair power/Jacobian/membership obstruction after the proved descent",
+    "source-faithful mixed-beta ramified-sector extension or selector",
+    "new source restriction on actual cross-branch contact excesses, not a free numerical ledger",
+    "singleton multiplicative character producer or other contradiction; no such character is constructed here"
+  ],
+  "not_claimed": ["universal ramified-sector exclusion", "W16 closure", "JC2 proof", "independent Luna review", "agents launched"]
+}
