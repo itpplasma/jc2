@@ -178,8 +178,10 @@ packages:
         and marked boundary valuation forces every source automorphism in the pair stabilizer to preserve C[x]. Prove
         this under explicit actual-source hypotheses or give a control satisfying those same hypotheses that moves the
         fibration. Keep q>1 Kummer covers distinct from the source field and do not assume a chart selector.
-      state: narrowed
-      result: research/jobs/W16/chart-coverage/unmarked-stabilizer/result.md
+      state: blocked
+      next_test: "For an admitted q=1 pair, prove F composed with phi_m equals a polynomial target involution composed with F, or rule out every such involution using the exact L_m image and normalization branches."
+      freeze: "research/jobs/W16/chart-coverage/unmarked-stabilizer/continuation-wave7-w7-20260926/freeze.json"
+      result: "research/jobs/W16/chart-coverage/unmarked-stabilizer/continuation-wave7-w7-20260926/result.md"
       review: research/jobs/W16/chart-coverage/unmarked-stabilizer/review-independent-luna/review.md
     selected-cell-selector:
       task: Starting from W16_SOURCE_CHART_COVERAGE_PARTITION, prove that every hypothetical source has an actual missing prime and legal original-source frame with q=1,e=2,beta(w)=w, or prove a consumer uniform over all admitted q,e,beta while preserving f versus g and K_source versus K_cover.
@@ -844,7 +846,7 @@ packages:
         the unchanged polynomial Keller pair over C, complete finite P,Q arrays, exact nonzero Jacobian, all literal
         source membership/endpoints and actual missing primes; no q=1-to-q>1 or source-to-cover transfer without its
         exact adapter.
-      freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/astra-xhigh-20260926T013522Z/freeze.json
+      freeze: "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/lead-wave7-20260926/freeze.json"
       r2_j2_continuation: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/result.md
       r2_j2_freeze: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-r2-j2-20260925/freeze.json
       r2_j2_review: research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/review-independent-luna-low-20260925/review.md
@@ -874,8 +876,8 @@ packages:
       evidence_scope: The old A1/A0=p/(s-a)^2 branch cannot terminate. Imported author/Astra evidence; not fresh Luna
         certification.
       state: narrowed
-      result: "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/continuation-epsilon-j2-sample-20260926/result.md"
-      next_test: "Impose full G2 support and actual A8,B20 endpoints on one fixed nonzero-epsilon profile."
+      result: "research/jobs/W16/delta-one-survivor-lifts/quartic-two-simple/lead-wave7-20260926/erratum-epsilon-r2.md"
+      next_test: "Recompute full G2 support and A8,B20 endpoints for the corrected epsilon sample; decide whether it admits a full array."
     square-resonance:
       task: Fresh Luna review of the imported constant-slope theorem AND the nested quartic-refill all-degree exclusion,
         including polynomial chart membership, degree-two/no-equilibrium exceptions and the monomial termination obstruction.
@@ -1427,17 +1429,18 @@ packages:
         w_i^n_i phi(w_i^m_i) with rho phi^g constant, and its degree inequality is already implied by
         the top rows. The new discriminator is the beta-bearing row coupling, not a repeat of that subtraction.
       state: narrowed
-      result: research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260926/result.md
-      next_test: >-
-        Eliminate shared source coefficients from beta-bearing rows across actual primes with remaining exact-J equations; test beyond top and off-residue bounds.
+      freeze: "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260926/beta-square-isolated-residue-freeze.json"
+      result: "research/jobs/W16/uniform-chart-exact-j/two-prime-coefficient-coupling/continuation-20260926/beta-square-isolated-residue.md"
+      next_test: "Test beta rows across actual primes together with the remaining exact-J rows; do not assume cancellation."
     source-restriction-injectivity:
       task: Restrict the unchanged polynomial Keller pair to the retained coordinate line of the common frame
         and derive its exact divided-difference collision equations from the admitted charts. Test whether
         simultaneous missing-prime constraints force those equations to have no off-diagonal solution; do
         not infer line injectivity from J!=0, a generic fibre, or a formal inverse.
-      state: narrowed
-      result: research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/result.md
-      freeze: research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/freeze.json
+      state: blocked
+      next_test: "Derive a Bezout certificate for D(P(0,y)),D(Q(0,y)) in C[s,t] from a globally polynomial Keller pair and all actual-source boundary hypotheses."
+      result: "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/continuation-w6-20260926/result.md"
+      freeze: "research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/continuation-w6-20260926/freeze.json"
       review: research/jobs/W16/uniform-chart-exact-j/source-restriction-injectivity/review-independent-luna-low/review.md
       note: >-
         Reviewed reduction: line injectivity is equivalent to the divided-difference pair generating the unit ideal;

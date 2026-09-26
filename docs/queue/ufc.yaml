@@ -659,43 +659,64 @@ packages:
       task: >-
         Define component and branch labels via the normalization of D0 on one common compactification
         and prove which labels persist across a component split at an exceptional finite value.
-      state: open
+      state: narrowed
+      result: "research/jobs/UFC/label-transport/label-carrier/result.md"
+      next_test: "Construct cross-fibre affine component transport preserving branch and split incidence."
+      freeze: "research/jobs/UFC/label-transport/label-carrier/freeze.json"
       falsifier: a split fibre where the definition assigns one label to two components.
     component-count-law:
       task: >-
         Using that Q|C is nonconstant and unramified on every affine component, derive a source-valid
         constraint on the number r_p of affine components and their genera across critical values.
-      state: open
+      state: narrowed
+      result: "research/jobs/UFC/label-transport/component-count-law/result.md"
+      next_test: "Prove cross-critical transport and constancy of r_p and the genera; fibrewise Riemann-Hurwitz alone is insufficient."
+      freeze: "research/jobs/UFC/label-transport/component-count-law/freeze.json"
       falsifier: r_p unconstrained by both outputs.
     finite-branch-to-affine:
       task: >-
         Map each finite-valued horizontal branch over a finite target point (p,q) to an affine point of
         P=p,Q=q on the fixed compactification and apply the multiplicity-one certificate there.
-      state: open
+      state: blocked
+      result: "research/jobs/UFC/label-transport/finite-branch-to-affine/result.md"
+      next_test: "On the fixed compactification, prove x and y regular at each relevant finite-valued branch and identify its center with an original affine source point."
+      freeze: "research/jobs/UFC/label-transport/finite-branch-to-affine/freeze.json"
       falsifier: a finite-valued branch over (p,q) whose image is not an affine point.
     fixed-P-shear-transport:
       task: >-
         Prove that Q->Q+h(P) transports every label identically and derive the exact re-labelling
         required by a first-coordinate shear.
-      state: open
+      state: narrowed
+      result: "research/jobs/UFC/label-transport/fixed-P-shear-transport/result.md"
+      next_test: "Find cross-critical selector transport, allowing Q-polar marks to be reselected while preserving all incidences."
+      freeze: "research/jobs/UFC/label-transport/fixed-P-shear-transport/freeze.json"
       falsifier: a fixed-P shear that permutes labels.
     vertical-only-labels:
       task: >-
         Extend the label rule to vertical-only branches and target-infinity incidences without assigning
         them affine ramification.
-      state: open
+      state: narrowed
+      result: "research/jobs/UFC/label-transport/vertical-only-labels/result.md"
+      next_test: "Extend source-valid label transport across critical values while preserving every branch and split incidence."
+      freeze: "research/jobs/UFC/label-transport/vertical-only-labels/freeze.json"
       falsifier: a vertical-only branch labelled as an affine contact.
     residue-assignment-test:
       task: >-
         Apply the transported labels to the residue assignments of the rational full-J controls and test
         whether the finite-source-units conditions now reject them.
-      state: open
+      state: blocked
+      result: "research/jobs/UFC/label-transport/residue-assignment-test/result.md"
+      next_test: "Construct source-valid transport from boundary residue labels to affine components and finite Q-values, preserving component splits and incidences."
+      freeze: "research/jobs/UFC/label-transport/residue-assignment-test/freeze.json"
       falsifier: every assignment passes all affine conditions.
     g10b-profile-labels:
       task: >-
         Carry labels through the G10b survivor profile with D and E distinct and record which branches
         can never map to affine points.
-      state: open
+      state: blocked
+      result: "research/jobs/UFC/label-transport/g10b-profile-labels/result.md"
+      next_test: "Construct source-carried transport from the labeled D/E branches to affine components and finite Q-values, preserving splits, vertical-only branches and incidences."
+      freeze: "research/jobs/UFC/label-transport/g10b-profile-labels/freeze.json"
       falsifier: every branch of the profile is boundary-only, leaving no affine test.
 - id: sign-to-mu-one
   proof_path: research/coord-20260926/proof-paths/ufc-sign-path.md

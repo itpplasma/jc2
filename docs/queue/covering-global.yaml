@@ -656,24 +656,29 @@ packages:
       task: >-
         For each reviewed R1, R2, R3 and R5 predicate bundle, record which clauses follow from the G0
         object alone and which require a separate same-source derivation.
-      state: open
+      state: narrowed
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/fresh-clean-luna/result.md"
+      next_test: "Produce one same-source record of full M, residue maps, infinity/end data, support and markings, then check every applicable consumer on that unchanged carrier."
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/predicate-derivation-table/fresh-clean-luna/freeze.json"
       falsifier: >-
         every clause follows from G0, which would make the bundles universal and contradict the packets.
     disjunction-landing:
       task: Evaluate the partition-predicates disjunction on the G0 object and assign each branch its residual label
         among R1-R7 and the Row8c gate, or exhibit the first branch without a label.
-      state: open
+      state: narrowed
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/disjunction-landing/isolated-clean-luna/result.md"
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/disjunction-landing/isolated-clean-luna/freeze.json"
       falsifier: a divisor branch has no assigned residual label, exposing an uncovered predicate.
-      next_test: Derive an exhaustive disjunction on ONE actual complete source using the full R6 irreducibility/depth
-        and R7 support/marking predicates, retaining singleton/multiple support and finite singular strata. Route each
-        branch to a scoped exclusion or name the exact uncovered predicate. Historical labels, overlapping ledger cells
-        and independent compatibility assignments are not a source-level disjunction.
+      next_test: "Source-admit the (h,r,m)=(1,1,1) case on one unchanged carrier, or prove it lands in a reviewed recipient."
     carrier-clause-matrix:
       task: >-
         Apply the r6-independent incidence trichotomy (one active component, shared ends, at least three
         active components) and the Row8c o=1, e_j|k_j gate to the frozen degree-eleven carrier and
         record every clause outcome.
-      state: open
+      state: narrowed
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/fresh-clean-luna/result.md"
+      next_test: "Source-admit the conditional degree-11 data and supply full-carrier markings to evaluate all clauses."
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/carrier-clause-matrix/fresh-clean-luna/freeze.json"
       falsifier: >-
         the carrier satisfies a reviewed bypass predicate completely, giving a same-carrier exclusion
         that must be independently reviewed.
@@ -682,13 +687,19 @@ packages:
         Identify the strata and incidences (cusp of D, D meets D', infinity attachments) that the
         generic-fibre ledgers do not see and state the separate argument each divisor-level consumer
         needs there.
-      state: open
+      state: narrowed
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/fresh-clean-luna/result.md"
+      next_test: "Obtain complete same-carrier cusp, crossing and infinity data with source-derived markings."
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/omitted-strata-audit/fresh-clean-luna/freeze.json"
       falsifier: no consumer depends on those strata, so the generic-fibre ledgers suffice.
     residue-two-clause-audit:
       task: >-
         List every clause of the archived coprime residue-one two-prime trace author proof that fails at
         f_E=2 or reducible support and state the weakest surviving trace contract.
-      state: open
+      state: blocked
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/residue-two-clause-audit/result.md"
+      next_test: "Reconstruct the archived two-prime cap proof on actual source-derived embedded surfaces and classes, then verify Stein adjunction without deleting E."
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/residue-two-clause-audit/freeze.json"
       falsifier: >-
         no clause survives at f_E=2, so a residue-two trace contract needs an entirely new construction.
     singular-normalizer-test:
@@ -696,7 +707,10 @@ packages:
         Determine from the (3,2) and (2,1) prime data and the etale source whether the carrier
         normalizer is singular over the cusp of D or over D meets D', and if so specialize the (F3)
         discrepancy identity there.
-      state: open
+      state: blocked
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/singular-normalizer-test/result.md"
+      next_test: "Supply one actual source-derived carrier identifying cusp and crossing locations, resolution graph, all boundary branches, maps, contractions, infinity contributions, local Jacobian orders and attachments."
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/singular-normalizer-test/freeze.json"
       falsifier: >-
         the normalizer is smooth everywhere, so the singular-resolution block has no carrier in this
         bundle.
@@ -704,7 +718,10 @@ packages:
       task: >-
         Run the admission clause table on the scluster adj-nofold (8,9), mu=9, D=2 seed and the acluster
         mu=6, D=1 seed and record the first failed clause for each.
-      state: open
+      state: blocked
+      result: "research/jobs/COVERING_GLOBAL/covering-admission-audit/cluster-seed-controls/isolated-clean-luna/result.md"
+      next_test: "Admit an unchanged Keller pair realizing each abstract seed with its same-source (Y,j(X),M,pi(M)) carrier; keep controls separate otherwise."
+      freeze: "research/jobs/COVERING_GLOBAL/covering-admission-audit/cluster-seed-controls/isolated-clean-luna/freeze.json"
       falsifier: >-
         a seed passes every clause, contradicting the synthesis that cluster records are not Keller
         carriers.
