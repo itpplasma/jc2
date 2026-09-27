@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "bezout_and_mutations",
+      "status": "PASS",
+      "assertions": 195,
+      "pid": 682,
+      "normalized_orders_tested": 45,
+      "division_d_max": 16
+    },
+    {
+      "name": "full_polynomial_and_jet_crosscheck",
+      "status": "PASS",
+      "assertions": 99,
+      "pid": 680,
+      "fully_expanded_source_d": 1,
+      "exact_jet_oracle_points": 4
+    },
+    {
+      "name": "independent_rational_derivative_oracle",
+      "status": "PASS",
+      "assertions": 336,
+      "pid": 683,
+      "exact_rational_source_points": 112,
+      "d_max": 16,
+      "includes_cusp_and_source_axes": true
+    },
+    {
+      "name": "complete_chart_membership",
+      "status": "PASS",
+      "assertions": 36,
+      "pid": 681,
+      "whole_chart_d_max": 4,
+      "fully_expanded_basic_pairs_d_max": 2,
+      "no_formal_prefix_used": true
+    },
+    {
+      "name": "decomposability_and_false_recombination",
+      "status": "PASS",
+      "assertions": 19,
+      "pid": 677,
+      "bivector_rank": 8,
+      "all_d_independence_checked_by_degree_polynomials": true,
+      "naive_collapsed_pair_jacobian_at_d1_x1_y2": "-58429521183/10240",
+      "no_claim_about_other_preimages": true
+    }
+  ],
+  "total_assertions": 685,
+  "worker_processes_observed": 5,
+  "elapsed_seconds": 5.513,
+  "sympy_version": "1.14.0",
+  "ai_agents_launched": 0,
+  "independent_mathematical_reviews": 0,
+  "full_repository_ci": false,
+  "scope": "Finite exact controls only. All-d proof is in result.md."
+}

@@ -1,0 +1,77 @@
+{
+  "date_utc": "2026-09-27T16:41:22.872575+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "9f656628e52379f1b137da2e68565eb18cebfc28",
+  "consumer": "W16_INTEGRALITY",
+  "universal_target": "U1",
+  "job": "W16_GLOBAL/ramified/well-founded-source-reduction",
+  "review_status": "AUTHOR_PROOF_SCOPED_NOGO_PENDING_INDEPENDENT_MATHEMATICAL_REVIEW",
+  "scope": "For every d>=1, an explicit sum of four full source Jacobians equals 1 inside the actual late-band intersection; its chosen lifted bivector has rank 8. No minimum-rank theorem, single Keller pair, residual-source exclusion, or W16 closure.",
+  "validation": {
+    "commands": [
+      "python -m py_compile verify_linear_span.py",
+      "python verify_linear_span.py"
+    ],
+    "result": "PASS",
+    "parallel_local_processes": 5,
+    "check_groups": 5,
+    "exact_assertions": 685,
+    "ai_agents_launched": 0,
+    "independent_reviews": 0,
+    "full_repository_ci": false,
+    "prior_execution_attempts": [
+      {
+        "status": "TIMEOUT",
+        "seconds_limit": 120,
+        "cause": "Naive expansion of nested chart polynomials; no theorem verdict."
+      },
+      {
+        "status": "TIMEOUT",
+        "seconds_limit": 40,
+        "cause": "Diagnostic run isolated chart expansion as the slow group."
+      }
+    ],
+    "correction": "Use exact sparse polynomial multiplication and exact division by the proved monomial factor u. No change to mathematical identities; no finite-jet replacement."
+  },
+  "artifacts": {
+    "result.md": {
+      "bytes": 13428,
+      "sha256": "2914bf91e330eab810821b1a05bf1d5a971763f944554050c5c8204bc666c9df",
+      "git_blob": "401da3d409cb888ec7570d0ed4fab11258115a96"
+    },
+    "verify_linear_span.py": {
+      "bytes": 11904,
+      "sha256": "5e08b97a2e693efdbac6b88895812f7f61f6e54aad17ee448905293c747c9c4a",
+      "git_blob": "b9979c704abd6f47e7ab7705da4d5d08efe86ca4"
+    },
+    "checks.json": {
+      "bytes": 1533,
+      "sha256": "2070afef697184745081ab72361435c6d0db2682b238e089bb4c6cffe62c05e4",
+      "git_blob": "95155a5fabe7b61b02158f941a68d795738c4562"
+    }
+  },
+  "source_inputs": [
+    {
+      "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/ramification-gap-localization-20260927/result.md",
+      "blob": "57df28ce7636e6e06c9561596a5760a66dd1a704",
+      "status": "Existing author proof. New polynomial identities do not depend on the global geometric realization."
+    },
+    {
+      "path": "research/coord-20260926/cross-lane-bridges/lemmas.md",
+      "blob": "a912512b2b432e575750b042d34e07fe185eafc4",
+      "section": "L5: baseline decomposability requirement, not newly claimed."
+    },
+    {
+      "path": "research/jobs/W16/unweighted-residue-primitive-20260925/result.md",
+      "blob": "a182358219b1a03e25d176812fb9f0cf0bdbacf6",
+      "scope": "Read for existing primitive criterion; not an input to the explicit elementary four-bracket proof."
+    }
+  ],
+  "new_external_theorem_imports": [],
+  "no_promotions": [
+    "W16_INTEGRALITY",
+    "W16_SCOPE_ASSEMBLY",
+    "INVERSE_THEOREM",
+    "JC2_RESOLUTION"
+  ]
+}
