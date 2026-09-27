@@ -1,0 +1,91 @@
+{
+  "date_utc": "2026-09-27T22:59:45.221483+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "6dfc972ef7d85f9955902d821ad8dd33e71b0411",
+  "job": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "universal_target": "U3",
+  "disposition": "AUTHOR_THREE_GENERATOR_MODULE_THEOREM_PENDING_INDEPENDENT_REVIEW",
+  "claim": "Every plane Keller source admits a degree-at-most-five coordinate shear t=y+f(x) for which S=R[t]+R[t]D_P(t)+R[t]D_Q(t) as a module and the full conductor equals the hypersurface Jacobian ideal.",
+  "gain": "Linear module generation replaces arbitrary algebra powers of first jets; all source fibres including triples are controlled. No source is excluded.",
+  "unremoved_obligation": "The conductor/Jacobian ideal has not been shown to be a unit. Neither W16 nor JC2 is proved.",
+  "validation": {
+    "status": "PASS",
+    "groups": [
+      {
+        "name": "hermite_interpolation_and_rank",
+        "assertions": 167,
+        "pid": 520,
+        "status": "PASS"
+      },
+      {
+        "name": "pair_triple_symplectic_incidence",
+        "assertions": 375,
+        "pid": 521,
+        "status": "PASS"
+      },
+      {
+        "name": "source_shear_and_finite_projection",
+        "assertions": 41,
+        "pid": 522,
+        "status": "PASS"
+      },
+      {
+        "name": "whole_fibre_module_and_conductor_controls",
+        "assertions": 34,
+        "pid": 523,
+        "status": "PASS"
+      }
+    ],
+    "assertions": 617,
+    "worker_processes_observed": 4,
+    "sympy_version": "1.14.0",
+    "ai_agents_launched": 0,
+    "independent_reviews": 0,
+    "full_repository_ci": false,
+    "scope": "Finite exact controls only; no certification of the all-source incidence proof or W16 closure."
+  },
+  "artifacts": {
+    "result.md": {
+      "bytes": 15175,
+      "sha256": "5237a0d67a43426b60e3d3dd1623bb8894cd5da6434b6ce07807d2963c6a0f29",
+      "git_blob": "77402ede7e2db9ae4206a00387dee18173b3dddb"
+    },
+    "verify.py": {
+      "bytes": 9748,
+      "sha256": "cd0748b8edc5b1100d36bee96cc940c1ba91b86d6187fa3df88f9e497930bafb",
+      "git_blob": "246af6d54ac2aafe8e1e6d589b09d146171ece06"
+    },
+    "checks.json": {
+      "bytes": 843,
+      "sha256": "251f35870a2768f2696c76c1c80e4afc9efb897d753de391b0eea50eccda82b3",
+      "git_blob": "a2fff4738ccb2612217087f66e75b0ff3a6da8dd"
+    }
+  },
+  "source_inputs": [
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/first-target-jet-normalization-20260927/result.md",
+      "blob": "80d6b00d0721331e9cdcc6ae5f8ac2241e9b2d13",
+      "scope": "Algebra-generation baseline; facts needed by the new module proof are reconstructed."
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://stacks.math.columbia.edu/tag/04XV",
+      "read_scope": "Statement and proof read; finite unramified context. The module-Nakayama argument is given explicitly."
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0BTC",
+      "read_scope": "Trace and different context read. Monogenic trace-dual conductor calculation reconstructed."
+    }
+  ],
+  "new_pdf_imports": [],
+  "priority_claim": false,
+  "ai_agents_launched": 0,
+  "independent_reviews": 0,
+  "live_runtime_observed": false,
+  "full_repository_ci": false,
+  "theorem_promotions": [],
+  "queue_changes": false,
+  "publication_scope": "Four additive evidence files in the existing U3 job. Pin current parent; verify diff and all blob hashes; fast-forward only."
+}

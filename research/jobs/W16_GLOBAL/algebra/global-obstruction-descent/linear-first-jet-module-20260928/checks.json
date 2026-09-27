@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "hermite_interpolation_and_rank",
+      "assertions": 167,
+      "pid": 520,
+      "status": "PASS"
+    },
+    {
+      "name": "pair_triple_symplectic_incidence",
+      "assertions": 375,
+      "pid": 521,
+      "status": "PASS"
+    },
+    {
+      "name": "source_shear_and_finite_projection",
+      "assertions": 41,
+      "pid": 522,
+      "status": "PASS"
+    },
+    {
+      "name": "whole_fibre_module_and_conductor_controls",
+      "assertions": 34,
+      "pid": 523,
+      "status": "PASS"
+    }
+  ],
+  "assertions": 617,
+  "worker_processes_observed": 4,
+  "sympy_version": "1.14.0",
+  "ai_agents_launched": 0,
+  "independent_reviews": 0,
+  "full_repository_ci": false,
+  "scope": "Finite exact controls only; no certification of the all-source incidence proof or W16 closure."
+}
