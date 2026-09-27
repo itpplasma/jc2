@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "positive_full_source_and_inverse_controls",
+      "assertions": 165,
+      "pid": 595,
+      "status": "PASS"
+    },
+    {
+      "name": "independent_companion_trace_dual_oracle",
+      "assertions": 156,
+      "pid": 596,
+      "status": "PASS"
+    },
+    {
+      "name": "all_degree_nodal_normalization_formula_controls",
+      "assertions": 147,
+      "pid": 597,
+      "status": "PASS"
+    },
+    {
+      "name": "derivation_spanning_and_hostile_scope_controls",
+      "assertions": 31,
+      "pid": 598,
+      "status": "PASS"
+    },
+    {
+      "name": "all_line_specialization_and_vertical_torsion_controls",
+      "assertions": 85,
+      "pid": 599,
+      "status": "PASS"
+    }
+  ],
+  "assertions": 584,
+  "worker_processes_observed": 5,
+  "elapsed_seconds": 0.285,
+  "sympy_version": "1.14.0",
+  "scope": "Exact finite controls for the formulas; not proof of conductor stability or W16",
+  "ai_agents_launched": 0,
+  "independent_mathematical_reviews": 0,
+  "full_repository_ci": false
+}

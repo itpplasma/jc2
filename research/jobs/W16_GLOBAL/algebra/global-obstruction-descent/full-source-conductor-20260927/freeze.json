@@ -1,0 +1,112 @@
+{
+  "date_utc": "2026-09-27T20:46:24.269560+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "ab7b7ce7d9456d0eb761c5d26e4024b98d16513c",
+  "intended_directory": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/full-source-conductor-20260927",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "universal_target": "U3",
+  "job": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "disposition": "AUTHOR_RECONSTRUCTION_AND_ALL_LINE_SPECIALIZATION_PENDING_REVIEW",
+  "mathematical_result": "Generic source coordinates supply S finite over B=R[t] with Frac B=Frac S. The complete conductor is H_t(t,P,Q)S. Stability under both Keller derivations implies invertibility, but its production is unproved and equivalent to the desired inverse conclusion.",
+  "continuation": "Every source-line specialization remains primitive with the same relation degree. Normalization and the conductor specialize on every line. S/B is torsion-free over C[t]; the conductor has no vertical source-line factor. This does not force normality of B or conductor stability.",
+  "validation": {
+    "status": "PASS",
+    "groups": [
+      {
+        "name": "positive_full_source_and_inverse_controls",
+        "assertions": 165,
+        "pid": 595,
+        "status": "PASS"
+      },
+      {
+        "name": "independent_companion_trace_dual_oracle",
+        "assertions": 156,
+        "pid": 596,
+        "status": "PASS"
+      },
+      {
+        "name": "all_degree_nodal_normalization_formula_controls",
+        "assertions": 147,
+        "pid": 597,
+        "status": "PASS"
+      },
+      {
+        "name": "derivation_spanning_and_hostile_scope_controls",
+        "assertions": 31,
+        "pid": 598,
+        "status": "PASS"
+      },
+      {
+        "name": "all_line_specialization_and_vertical_torsion_controls",
+        "assertions": 85,
+        "pid": 599,
+        "status": "PASS"
+      }
+    ],
+    "assertions": 584,
+    "worker_processes_observed": 5,
+    "elapsed_seconds": 0.285,
+    "sympy_version": "1.14.0",
+    "scope": "Exact finite controls for the formulas; not proof of conductor stability or W16",
+    "ai_agents_launched": 0,
+    "independent_mathematical_reviews": 0,
+    "full_repository_ci": false
+  },
+  "prior_packet": {
+    "archive_sha256": "5af98001bad511b610986b909db1043e42e165ed615b8befa593c8bbf339025c",
+    "date_utc": "2026-09-27T20:25:41.352765+00:00",
+    "disposition": "AUTHOR_RECONSTRUCTION_INCOMPLETE_CLOSURE_NOT_PUBLISHED",
+    "assertions": 499,
+    "publication": "Previous turn left a local patch only; connector write actions are available in this turn."
+  },
+  "development_corrections": [
+    "First run failed because an unreduced resultant returned a sign opposite the chosen monic-V relation for odd degree combinations. Final checks normalize the harmless scalar and independently compute the resultant after exact polynomial remainder reduction.",
+    "Literal integers in the direct-conductor oracle were sympified before substitution."
+  ],
+  "artifacts": {
+    "result.md": {
+      "bytes": 17449,
+      "sha256": "aecca88c49b27fe941a15e151b2f2f47eb358bbd5d3a9dbbbd86a1cf47fcfd84",
+      "git_blob": "42b3ca0b2b9c5eb640441ee3a8413ca73a21291c"
+    },
+    "verify.py": {
+      "bytes": 10089,
+      "sha256": "6e6e4d2622b5b15c6c96a09241a50df0fabc897f850271026831a1c70a68f651",
+      "git_blob": "78bffea304a65431f37dfc1fd25bee40974c793f"
+    },
+    "checks.json": {
+      "bytes": 1055,
+      "sha256": "0ad1437f400ea04d5f3616bce012539c24c976b83dd08a1824f3f80352f2ad4b",
+      "git_blob": "d2ab8cb52893da62fe8ae7e1794d6fa0d3242448"
+    }
+  },
+  "source_inputs": [
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/primitive-projection-divisor-20260927/result.md",
+      "blob": "2d8fe9d7e73ab37fb6decc963c2693407f11cdec",
+      "read_scope": "Previous primitive-projection criterion and remaining divisor-balance gap; its A3 control is not an input to this proof."
+    }
+  ],
+  "primary_sources": [
+    {
+      "author": "Eloise Hamann",
+      "title": "Algebraic observations on the Jacobian conjecture",
+      "year": 2003,
+      "doi": "10.1016/S0021-8693(03)00226-6",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021869303002266",
+      "read_scope": "Publisher abstract only. It already discusses finite intermediate normalization and principal conductor; no novelty claimed. The full article was not accessed."
+    },
+    {
+      "title": "Stacks Project Section 49.9, The different",
+      "url": "https://stacks.math.columbia.edu/tag/0BTC",
+      "read_scope": "Trace/different context. The exact monogenic trace-dual equality is proved directly in result.md."
+    }
+  ],
+  "publication_protocol": "Publish four explicit paths on the pinned current tree, inspect commit diff, update main without force, and verify the resulting ref and blob hashes. The post-push receipt is a separate conversation artifact.",
+  "independent_mathematical_review": false,
+  "ai_agents_launched": 0,
+  "theorem_promotions": [],
+  "queue_changes": false,
+  "full_repository_ci": false,
+  "unremoved_obligation": "Prove conductor stability or a different source-wide contradiction; no R or B terminal excluded."
+}
