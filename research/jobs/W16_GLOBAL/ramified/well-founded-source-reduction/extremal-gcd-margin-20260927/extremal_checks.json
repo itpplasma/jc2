@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "review_status": "AUTHOR_ONLY_NOT_INDEPENDENT_REVIEW",
+  "processes": 5,
+  "groups": {
+    "symbolic_identity": {
+      "checks": 2,
+      "scope": "one identity before substituting v=u**d; all coefficients symbolic"
+    },
+    "support_filter": {
+      "checks": 1750,
+      "scope": "finite gcd-tower falsifiers, including composite d; not the sign theorem"
+    },
+    "normal_form": {
+      "checks": 72,
+      "scope": "full finite Laurent expansions and exact generator relation"
+    },
+    "jacobian_factor": {
+      "checks": 3,
+      "scope": "symbolic full derivatives, no degree bound on U or V"
+    },
+    "next_layer_control": {
+      "checks": 33,
+      "scope": "exact non-Keller controls defeat automatic extension to e=d+2"
+    },
+    "arithmetic_bounds": {
+      "checks": 5922,
+      "excluded_controls": 59,
+      "scope": "bounded arithmetic corroboration only; inequalities proved in the note"
+    },
+    "finite_local_controls": {
+      "checks": 48,
+      "scope": "finite local maps are not actual W16 sources; retained pole verified"
+    }
+  },
+  "sympy_version": "1.14.0",
+  "script_sha256": "d097bcbb5092d50ccb561101976499672ffbcc414d9c91be957ae3381492cb4c",
+  "script_git_blob": "20060d9e166165fd9b1c19e3702bf9dd055028d2",
+  "interpretation": "Exact identities and hostile finite controls, not JC2 closure or a degree cutoff."
+}

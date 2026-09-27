@@ -1,0 +1,83 @@
+{
+  "date_utc": "2026-09-27T15:36:43.040491+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "2e15584d1b1c1efdc465ecb657a108627590febb",
+  "consumer": "W16_INTEGRALITY",
+  "universal_target": "U1",
+  "job": "W16_GLOBAL/ramified/well-founded-source-reduction",
+  "review_status": "AUTHOR_PROOF_PENDING_INDEPENDENT_MATHEMATICAL_REVIEW",
+  "scope": "All d>=1 extremal two-pole charts q=2d,r=3d,e=d+1; no output-degree/delay cutoff. Other terminals remain open.",
+  "validation": {
+    "commands": [
+      "python -m py_compile verify_extremal.py",
+      "python verify_extremal.py"
+    ],
+    "result": "PASS",
+    "parallel_local_processes": 5,
+    "check_groups": 7,
+    "ai_agents_launched": 0,
+    "independent_reviews": 0,
+    "full_repository_ci": false
+  },
+  "artifacts": {
+    "result.md": {
+      "bytes": 17315,
+      "sha256": "2ba05509fe0fcb484385a6654f1b06a986e70c77cab7269282d05da6d34f3803",
+      "git_blob": "1e6002026951d8a324c3fbd714fee3fcaeb67fbb"
+    },
+    "verify_extremal.py": {
+      "bytes": 8857,
+      "sha256": "d097bcbb5092d50ccb561101976499672ffbcc414d9c91be957ae3381492cb4c",
+      "git_blob": "20060d9e166165fd9b1c19e3702bf9dd055028d2"
+    },
+    "extremal_checks.json": {
+      "bytes": 1381,
+      "sha256": "a090301f042e4399986460201e80e3422c2ed75ac7a67a78babcaa18ecd99159",
+      "git_blob": "5329f34f004a4e2444fb9d133e05f630fdd43300"
+    }
+  },
+  "source_inputs": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md",
+      "blob": "3d6c060c155fa9f6f90076ffa306b4cb11237492",
+      "status": "existing author proof, not promoted"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/result.md",
+      "blob": "a0200c0443ba1f245ee77206cfade2f1d8f19847"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-coprime-poles-20260926.md",
+      "blob": "2c3d815fcf0e3c5169d8c8271bd752c9034b8802"
+    },
+    {
+      "path": "research/jobs/W16/uniform-chart-exact-j/quotient-point-jacobian-20260925/result.md",
+      "blob": "7f86f485802f725c6190ce7eb3813fe7815f7295"
+    }
+  ],
+  "primary_imports": [
+    {
+      "source": "Mondal, Algebra & Number Theory 10 (2016), 1639-1682",
+      "statements": "Theorem 3.17(4), Definition 3.20, Proposition 3.21",
+      "pages": [
+        1651,
+        1652
+      ],
+      "read_depth": "primary theorem text and page images; not full independent proof reconstruction"
+    },
+    {
+      "source": "Mondal, Michigan Math. J. 66 (2017), 227-244",
+      "statements": "Theorem 1.4(1)",
+      "pages": [
+        229
+      ],
+      "read_depth": "primary theorem text and page image; not full independent proof reconstruction"
+    }
+  ],
+  "no_promotions": [
+    "W16_INTEGRALITY",
+    "W16_SCOPE_ASSEMBLY",
+    "INVERSE_THEOREM",
+    "JC2_RESOLUTION"
+  ]
+}
