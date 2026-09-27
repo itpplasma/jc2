@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "group": "whole_source_jacobian",
+      "status": "PASS",
+      "assertions": 11,
+      "pid": 628
+    },
+    {
+      "group": "primitive_field_and_reverse_map",
+      "status": "PASS",
+      "assertions": 10,
+      "pid": 629
+    },
+    {
+      "group": "resultants_discriminants_and_contents",
+      "status": "PASS",
+      "assertions": 13,
+      "pid": 630
+    },
+    {
+      "group": "source_factorization_and_gradient",
+      "status": "PASS",
+      "assertions": 8,
+      "pid": 631
+    },
+    {
+      "group": "complete_rational_fibre_collision",
+      "status": "PASS",
+      "assertions": 21,
+      "pid": 632
+    },
+    {
+      "group": "normalization_open_and_slice_boundary",
+      "status": "PASS",
+      "assertions": 6,
+      "pid": 633
+    },
+    {
+      "group": "positive_controls_and_invalid_transfers",
+      "status": "PASS",
+      "assertions": 11,
+      "pid": 634
+    }
+  ],
+  "assertions": 80,
+  "worker_processes_observed": 7,
+  "elapsed_seconds": 1.245,
+  "sympy_version": "1.14.0",
+  "scope": "Exact finite identities for the explicit control; no proof of the universal W16 descent hypothesis.",
+  "ai_agents_launched": 0,
+  "independent_reviews": 0,
+  "full_repository_ci": false
+}

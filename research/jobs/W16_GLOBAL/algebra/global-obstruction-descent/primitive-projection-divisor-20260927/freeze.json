@@ -1,0 +1,118 @@
+{
+  "date_utc": "2026-09-27T20:00:04.793298+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "c9e49635c9af3da050d10cbda992b5d16b9c8fe5",
+  "job": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "universal_target": "U3",
+  "disposition": "AUTHOR_CONDITIONAL_CRITERION_AND_SCOPED_NOGO_PENDING_REVIEW",
+  "mathematical_gain": "Exact multiplicity balance identifies the required primitive-derivative descent. A known whole A3 Keller map with an explicitly computed primitive source-coordinate relation refutes automatic dimension-free descent. No plane-source exclusion or universal W16 quantifier is supplied.",
+  "validation": {
+    "status": "PASS",
+    "groups": [
+      {
+        "group": "whole_source_jacobian",
+        "status": "PASS",
+        "assertions": 11,
+        "pid": 628
+      },
+      {
+        "group": "primitive_field_and_reverse_map",
+        "status": "PASS",
+        "assertions": 10,
+        "pid": 629
+      },
+      {
+        "group": "resultants_discriminants_and_contents",
+        "status": "PASS",
+        "assertions": 13,
+        "pid": 630
+      },
+      {
+        "group": "source_factorization_and_gradient",
+        "status": "PASS",
+        "assertions": 8,
+        "pid": 631
+      },
+      {
+        "group": "complete_rational_fibre_collision",
+        "status": "PASS",
+        "assertions": 21,
+        "pid": 632
+      },
+      {
+        "group": "normalization_open_and_slice_boundary",
+        "status": "PASS",
+        "assertions": 6,
+        "pid": 633
+      },
+      {
+        "group": "positive_controls_and_invalid_transfers",
+        "status": "PASS",
+        "assertions": 11,
+        "pid": 634
+      }
+    ],
+    "assertions": 80,
+    "worker_processes_observed": 7,
+    "elapsed_seconds": 1.245,
+    "sympy_version": "1.14.0",
+    "scope": "Exact finite identities for the explicit control; no proof of the universal W16 descent hypothesis.",
+    "ai_agents_launched": 0,
+    "independent_reviews": 0,
+    "full_repository_ci": false
+  },
+  "artifacts": {
+    "result.md": {
+      "bytes": 16587,
+      "sha256": "b7d69cda962638ac7d4edbb8ffd73471403b061c414f2e41fa8fbf3d749134e5",
+      "git_blob": "2d8fe9d7e73ab37fb6decc963c2693407f11cdec"
+    },
+    "verify.py": {
+      "bytes": 8689,
+      "sha256": "87e21a70136ebd8258c2495b103d3dc89946bc683438e90062a062142b8d638f",
+      "git_blob": "151433e35d845c58198c13c3ca8d15dfe72696bd"
+    },
+    "checks.json": {
+      "bytes": 1260,
+      "sha256": "ba970ea98ed07d10f3be64faec92bf768d9c1223845c1792b59fc58c5b10371e",
+      "git_blob": "2f6a1972e69093254932b0e98f9a05f08e79baa1"
+    }
+  },
+  "source_inputs": [
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "blob": "6c504ddd3d47b507d49915d98e439d44605e9594"
+    },
+    {
+      "path": "docs/agent/repo-safety.md",
+      "blob": "e4c71b29a81ce3ada9bd91e64f094443b9e1085a"
+    }
+  ],
+  "primary_sources": [
+    {
+      "title": "A digestion of the Jacobian conjecture counterexample",
+      "author": "Terence Tao",
+      "date": "2026-07-21",
+      "url": "https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/",
+      "role": "Attribution for the known A3 map, determinant and original collision. No novelty claim for the map."
+    },
+    {
+      "title": "On endomorphisms of affine spaces and the Jacobian problem",
+      "authors": "Alexander Borisov, Ofer Gabber, Adrian Vasiu",
+      "version": "arXiv:2609.05746v1",
+      "url": "https://arxiv.org/pdf/2609.05746v1",
+      "pages_read": [
+        124,
+        125,
+        126
+      ],
+      "statements": "Proposition 27.5; conditional weak-type-one inverse criterion. Primary page images read; not a proof of a universal type-one producer."
+    }
+  ],
+  "independent_mathematical_review": false,
+  "live_runtime_observed": false,
+  "theorem_promotions": [],
+  "queue_changes": false,
+  "full_repository_ci": false
+}
