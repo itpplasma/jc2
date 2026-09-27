@@ -1,0 +1,80 @@
+{
+  "date_utc": "2026-09-27T23:27:46.844647+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "d29c49d5e3f111e47b4b7a4b1206a396dafbc344",
+  "job": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "universal_target": "U3",
+  "disposition": "AUTHOR_EXPLICIT_DIMENSION_THREE_COUNTERCONTROL_PENDING_REVIEW",
+  "claim": "The known whole A3 Keller counterexample satisfies S=B+B D_U(x), with an explicit monic quadratic normalization and radical conductor equal to the full hypersurface Jacobian ideal.",
+  "scope": "Refutes only a dimension-free inference from these properties to inversion; no plane source excluded, no W16 closure.",
+  "validation": {
+    "status": "PASS",
+    "groups": [
+      {
+        "name": "whole_source_identities",
+        "assertions": 10,
+        "pid": 693,
+        "status": "PASS"
+      },
+      {
+        "name": "universal_polynomial_certificate",
+        "assertions": 4,
+        "pid": 694,
+        "status": "PASS"
+      },
+      {
+        "name": "field_and_conductor_identities",
+        "assertions": 12,
+        "pid": 695,
+        "status": "PASS"
+      },
+      {
+        "name": "independent_rational_fibre_checks",
+        "assertions": 38,
+        "pid": 696,
+        "status": "PASS"
+      }
+    ],
+    "assertions": 64,
+    "worker_processes_observed": 4,
+    "elapsed_seconds": 0.275,
+    "sympy_version": "1.14.0",
+    "scope": "Exact identities for the specified A3 control; no plane W16 closure or independent mathematical review.",
+    "ai_agents_launched": 0,
+    "independent_reviews": 0,
+    "full_repository_ci": false
+  },
+  "artifacts": {
+    "result.md": {
+      "bytes": 12166,
+      "sha256": "fa7d77b7e3a168221e595f0db16b697c2d9dfa4dd5fb13057671949c22c71fe6",
+      "git_blob": "34b9d83bef26b6dd8f269354bb18935396806cb3"
+    },
+    "verify.py": {
+      "bytes": 5869,
+      "sha256": "733eac918ef8aef1fcbb0024995bba5f2b6392e668576e6e861b25d7cfbc5e3f",
+      "git_blob": "47c2e570505e2d6abb796ecd5ba35544afac2884"
+    },
+    "checks.json": {
+      "bytes": 857,
+      "sha256": "4cf33a9d7738c86c29d8aba4b37f790d56da8d166d86c6d84d4617bf25ea2c06",
+      "git_blob": "2863b3fb5c1f17b9dfe3d0559d9ab86b911c7110"
+    }
+  },
+  "source_inputs": {
+    "linear-first-jet-module-20260928/result.md": "77402ede7e2db9ae4206a00387dee18173b3dddb",
+    "primitive-projection-divisor-20260927/result.md": "2d8fe9d7e73ab37fb6decc963c2693407f11cdec"
+  },
+  "primary_sources": [
+    "https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/",
+    "https://stacks.math.columbia.edu/tag/0BTC"
+  ],
+  "development_correction": "Expanded an abstract identity before substituting a product in one verifier; no mathematical formula change.",
+  "independent_mathematical_review": false,
+  "ai_agents_launched": 0,
+  "full_repository_ci": false,
+  "theorem_promotions": [],
+  "queue_changes": false,
+  "publication": "Four additive evidence files only in the existing U3 owner; refresh main, compare diff, update without force, verify blobs."
+}

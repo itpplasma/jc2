@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "whole_source_identities",
+      "assertions": 10,
+      "pid": 693,
+      "status": "PASS"
+    },
+    {
+      "name": "universal_polynomial_certificate",
+      "assertions": 4,
+      "pid": 694,
+      "status": "PASS"
+    },
+    {
+      "name": "field_and_conductor_identities",
+      "assertions": 12,
+      "pid": 695,
+      "status": "PASS"
+    },
+    {
+      "name": "independent_rational_fibre_checks",
+      "assertions": 38,
+      "pid": 696,
+      "status": "PASS"
+    }
+  ],
+  "assertions": 64,
+  "worker_processes_observed": 4,
+  "elapsed_seconds": 0.275,
+  "sympy_version": "1.14.0",
+  "scope": "Exact identities for the specified A3 control; no plane W16 closure or independent mathematical review.",
+  "ai_agents_launched": 0,
+  "independent_reviews": 0,
+  "full_repository_ci": false
+}
