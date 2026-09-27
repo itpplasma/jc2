@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "quadratic_source_shear_and_all_triple_identity",
+      "assertions": 13,
+      "status": "PASS",
+      "pid": 604
+    },
+    {
+      "name": "finite_projection_leading_coefficients",
+      "assertions": 26,
+      "status": "PASS",
+      "pid": 605
+    },
+    {
+      "name": "pair_fibres_and_critical_value_scope_controls",
+      "assertions": 12,
+      "status": "PASS",
+      "pid": 606
+    },
+    {
+      "name": "node_conductor_and_normality_mutations",
+      "assertions": 29,
+      "status": "PASS",
+      "pid": 607
+    },
+    {
+      "name": "whole_polynomial_keller_and_conductor_controls",
+      "assertions": 30,
+      "status": "PASS",
+      "pid": 608
+    }
+  ],
+  "assertions": 110,
+  "worker_processes_observed": 5,
+  "elapsed_seconds": 0.129,
+  "sympy_version": "1.14.0",
+  "ai_agents_launched": 0,
+  "independent_mathematical_reviews": 0,
+  "full_repository_ci": false,
+  "scope": "Finite exact algebra controls, not certification of the universal geometric proof."
+}

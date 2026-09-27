@@ -1,0 +1,101 @@
+{
+  "date_utc": "2026-09-27T21:39:38.955370+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "5fa9aac460cf9075da5e73a20f13f789e3ab6195",
+  "job": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "universal_target": "U3",
+  "disposition": "AUTHOR_SOURCE_WIDE_REDUCTION_PENDING_INDEPENDENT_REVIEW",
+  "claim": "Every complex plane Keller source admits a polynomial source-coordinate projection R[t] with finite unramified normalization S, ordinary double singularities outside a finite set, squarefree full conductor, and seminormal intermediate hypersurface.",
+  "source_coordinate": "After a generic linear source frame: t=y+a*x^2+lambda*x, s=x. Choices avoid the explicitly described finite exceptional sets; the literal target subring R is unchanged.",
+  "unremoved_obligation": "Reduced double gluing is not proved absent or derivation-stable. No actual Keller source excluded; no W16 or JC2 closure.",
+  "validation": {
+    "status": "PASS",
+    "groups": [
+      {
+        "name": "quadratic_source_shear_and_all_triple_identity",
+        "assertions": 13,
+        "status": "PASS",
+        "pid": 604
+      },
+      {
+        "name": "finite_projection_leading_coefficients",
+        "assertions": 26,
+        "status": "PASS",
+        "pid": 605
+      },
+      {
+        "name": "pair_fibres_and_critical_value_scope_controls",
+        "assertions": 12,
+        "status": "PASS",
+        "pid": 606
+      },
+      {
+        "name": "node_conductor_and_normality_mutations",
+        "assertions": 29,
+        "status": "PASS",
+        "pid": 607
+      },
+      {
+        "name": "whole_polynomial_keller_and_conductor_controls",
+        "assertions": 30,
+        "status": "PASS",
+        "pid": 608
+      }
+    ],
+    "assertions": 110,
+    "worker_processes_observed": 5,
+    "elapsed_seconds": 0.129,
+    "sympy_version": "1.14.0",
+    "ai_agents_launched": 0,
+    "independent_mathematical_reviews": 0,
+    "full_repository_ci": false,
+    "scope": "Finite exact algebra controls, not certification of the universal geometric proof."
+  },
+  "artifacts": {
+    "result.md": {
+      "bytes": 17072,
+      "sha256": "e6c397559cd04844b1e3d3c7f8748c08fc6e1fd64496eecf8b5288672a75d1bf",
+      "git_blob": "daef77d340ecadf13d871ac7dcdaaa427b7118e5"
+    },
+    "verify.py": {
+      "bytes": 9038,
+      "sha256": "d908cf5d86209213c67533e31e9bf392ca6fd114b7c2ce47a93f9c4e8b0fdb62",
+      "git_blob": "62d86aad36821162aef6beef3de78e535d4cf61e"
+    },
+    "checks.json": {
+      "bytes": 1042,
+      "sha256": "da6249662d6aa11dc7bd20a18f47e77773bf8e8dc205bd0330840047705eec9f",
+      "git_blob": "13c3fee89f55b5aa37750f458fb9798b4903c92f"
+    }
+  },
+  "source_inputs": [
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/full-source-conductor-20260927/result.md",
+      "blob": "42b3ca0b2b9c5eb640441ee3a8413ca73a21291c",
+      "scope": "Preceding conductor and all-line statements; the finite normalization and conductor arguments needed here are reconstructed."
+    }
+  ],
+  "primary_imports": [
+    {
+      "authors": "S. Greco and C. Traverso",
+      "title": "On seminormal schemes",
+      "year": 1980,
+      "url": "https://www.numdam.org/item/CM_1980__40_3_325_0.pdf",
+      "statements": "Theorem 2.6(c), Corollary 2.7",
+      "printed_pages": [
+        330,
+        331
+      ],
+      "read_depth": "Primary text and page images read. Section 3, pp.333-335, read for classical generic-projection context. Not full independent reconstruction."
+    }
+  ],
+  "literature_scope": "Generic-projection seminormality and the Hamann conductor strategy are classical. No literature-priority claim. BGV weak-type-one criterion was checked only to avoid asserting its additional saturation premise.",
+  "pdf_archival": "Literature directory inspected; matching GT PDF absent. Container download failed. No local archival or PDF upload claimed.",
+  "publication": "Four additive files only in a new subdirectory of the existing U3 owner. No queue, graph, or shared script edits; no force push.",
+  "ai_agents_launched": 0,
+  "independent_mathematical_reviews": 0,
+  "live_runtime_observed": false,
+  "theorem_promotions": [],
+  "full_repository_ci": false
+}
