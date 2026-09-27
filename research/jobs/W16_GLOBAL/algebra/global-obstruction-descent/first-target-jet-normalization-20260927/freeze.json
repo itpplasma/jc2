@@ -1,0 +1,94 @@
+{
+  "date_utc": "2026-09-27T22:05:12.194558+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "2e1b77cfe3dc10c96f324cd846dc86ca2f5f3083",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "universal_target": "U3",
+  "job": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "disposition": "AUTHOR_SOURCE_WIDE_FIRST_JET_NORMALIZATION_PENDING_REVIEW",
+  "claim": "For a generic linear source coordinate t, the entire source is R[t,D_P(t),D_Q(t)]. A degree-d source polynomial gives a d by d^3 surjective coefficient matrix over C[t,P]. One generic derivative combination leaves only a finite-length normalization defect.",
+  "gain": "A bounded derivative-adjoining construction valid for every source; not an inverse or a new exclusion of a hypothetical source.",
+  "unremoved_obligation": "Membership of both derivative generators in R[t], or another full-source inverse argument, remains unproved. Finiteness over C[t,P] is not finiteness over R.",
+  "validation": {
+    "status": "PASS",
+    "groups": [
+      {
+        "name": "complete_source_derivations_and_coordinate_maps",
+        "assertions": 104,
+        "pid": 468,
+        "status": "PASS"
+      },
+      {
+        "name": "finite_free_module_and_reconstruction_controls",
+        "assertions": 24,
+        "pid": 469,
+        "status": "PASS"
+      },
+      {
+        "name": "pair_differential_and_critical_direction_controls",
+        "assertions": 17,
+        "pid": 470,
+        "status": "PASS"
+      },
+      {
+        "name": "normalization_and_missing_hypothesis_controls",
+        "assertions": 19,
+        "pid": 471,
+        "status": "PASS"
+      }
+    ],
+    "assertions": 164,
+    "worker_processes_observed": 4,
+    "elapsed_seconds": 0.393,
+    "sympy_version": "1.14.0",
+    "ai_agents_launched": 0,
+    "independent_mathematical_reviews": 0,
+    "full_repository_ci": false,
+    "scope": "Finite exact controls; the all-source proof is in result.md. No W16 closure."
+  },
+  "artifacts": {
+    "result.md": {
+      "bytes": 13526,
+      "sha256": "e479ba21f97f72ff6344e3e87c24d9bd7a0f2a15845b395e4464d8bbbfab9b00",
+      "git_blob": "80d6b00d0721331e9cdcc6ae5f8ac2241e9b2d13"
+    },
+    "verify.py": {
+      "bytes": 8082,
+      "sha256": "149546385f0e021bc5fef70ef3c6a30a73f99407aeb72a6e037dbcda8bd73867",
+      "git_blob": "787b8b5850f590ee809093d16dfe83f46a6a99e0"
+    },
+    "checks.json": {
+      "bytes": 915,
+      "sha256": "f13560b4f51779b2718ec55d565b47e0e4356838d7d1b7f9c16ebdec720f334d",
+      "git_blob": "c38f594179d34054c5b332870e06da80b17d3cb3"
+    }
+  },
+  "source_inputs": [
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-coordinate-nodalization-20260927/result.md",
+      "blob": "daef77d340ecadf13d871ac7dcdaaa427b7118e5",
+      "read_scope": "Actual equal-image pair scheme and generic fibre motivation. Required facts are reconstructed directly; no triple-point, seminormality or BGV theorem is imported."
+    }
+  ],
+  "primary_sources": [
+    {
+      "source": "The Stacks Project",
+      "url": "https://stacks.math.columbia.edu/tag/06ND",
+      "statements": "Lemmas 41.7.2 (04XV) and 41.7.3 (04DG)",
+      "read_depth": "HTML statement and proof read. The finite unramified one-point affine Nakayama argument is reconstructed in result.md."
+    },
+    {
+      "source": "Eloise Hamann, Algebraic observations on the Jacobian conjecture, Journal of Algebra 265 (2003), 539-561",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0021869303002266",
+      "read_depth": "Publisher abstract rechecked for classical finite-projection and conductor context; full article not accessed; no theorem imported from uninspected text."
+    }
+  ],
+  "priority_claim": false,
+  "ai_agents_launched": 0,
+  "independent_mathematical_reviews": 0,
+  "full_repository_ci": false,
+  "live_runtime_observed": false,
+  "theorem_promotions": [],
+  "queue_changes": false,
+  "publication_scope": "Four new evidence files only, in the existing U3 descent owner. Recheck main, compare exact diff and update without force."
+}

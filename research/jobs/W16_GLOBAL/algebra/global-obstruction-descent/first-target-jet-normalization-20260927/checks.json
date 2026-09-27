@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "complete_source_derivations_and_coordinate_maps",
+      "assertions": 104,
+      "pid": 468,
+      "status": "PASS"
+    },
+    {
+      "name": "finite_free_module_and_reconstruction_controls",
+      "assertions": 24,
+      "pid": 469,
+      "status": "PASS"
+    },
+    {
+      "name": "pair_differential_and_critical_direction_controls",
+      "assertions": 17,
+      "pid": 470,
+      "status": "PASS"
+    },
+    {
+      "name": "normalization_and_missing_hypothesis_controls",
+      "assertions": 19,
+      "pid": 471,
+      "status": "PASS"
+    }
+  ],
+  "assertions": 164,
+  "worker_processes_observed": 4,
+  "elapsed_seconds": 0.393,
+  "sympy_version": "1.14.0",
+  "ai_agents_launched": 0,
+  "independent_mathematical_reviews": 0,
+  "full_repository_ci": false,
+  "scope": "Finite exact controls; the all-source proof is in result.md. No W16 closure."
+}
