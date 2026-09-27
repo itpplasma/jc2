@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "root_oracle_and_gap",
+      "assertions": 5177,
+      "positive_sigma_samples": 354,
+      "pid": 694,
+      "status": "PASS"
+    },
+    {
+      "name": "strict_boundary_and_mutations",
+      "assertions": 2701,
+      "pid": 695,
+      "status": "PASS"
+    },
+    {
+      "name": "phase_preserving_full_pullbacks",
+      "assertions": 51,
+      "pid": 696,
+      "status": "PASS"
+    },
+    {
+      "name": "source_jacobians_and_chart_identity",
+      "assertions": 64,
+      "pid": 697,
+      "status": "PASS"
+    },
+    {
+      "name": "uniform_quadratic_bezout_certificate",
+      "assertions": 160,
+      "pid": 698,
+      "status": "PASS"
+    }
+  ],
+  "worker_processes_observed": 5,
+  "elapsed_seconds": 3.864,
+  "sympy_version": "1.14.0",
+  "ai_agents_launched": 0,
+  "independent_mathematical_reviews": 0,
+  "full_repository_ci": false,
+  "scope": "Finite exact controls only; universal claims reside in result.md."
+}

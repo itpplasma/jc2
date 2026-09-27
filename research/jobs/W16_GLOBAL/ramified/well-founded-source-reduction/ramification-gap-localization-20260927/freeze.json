@@ -1,0 +1,91 @@
+{
+  "date_utc": "2026-09-27T15:57:22.910615+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "94bca575e258a059e540c23a7d1485723784bedf",
+  "consumer": "W16_INTEGRALITY",
+  "universal_target": "U1",
+  "job": "W16_GLOBAL/ramified/well-founded-source-reduction",
+  "review_status": "AUTHOR_PROOFS_PENDING_INDEPENDENT_MATHEMATICAL_REVIEW",
+  "scope": "All-B gap localization and high-gcd tail reduction; all-degree phase-preserving 2:3 strip exclusion; all-d source-open countercontrol to intersection-only common-factor closure. R and residual B remain open.",
+  "validation": {
+    "commands": [
+      "python -m py_compile verify_gap.py",
+      "python verify_gap.py"
+    ],
+    "result": "PASS",
+    "parallel_local_processes": 5,
+    "check_groups": 5,
+    "ai_agents_launched": 0,
+    "independent_reviews": 0,
+    "full_repository_ci": false
+  },
+  "artifacts": {
+    "result.md": {
+      "bytes": 16076,
+      "sha256": "cfe2f79523d3ed4d96ad03ff87ae34b7ca52acb3b49163c2118bcb3c27189532",
+      "git_blob": "57df28ce7636e6e06c9561596a5760a66dd1a704"
+    },
+    "verify_gap.py": {
+      "bytes": 8505,
+      "sha256": "4bc6f18c3c815fb739ea2744c330d98a532e63e48bab73c1466846895ebdb642",
+      "git_blob": "692d217a5f9078b584ca57158f0bb4e004d56940"
+    },
+    "checks.json": {
+      "bytes": 983,
+      "sha256": "ad16f383233350e7a9f6a5519a07d6d4f99f66d434e70a98e4581d090f8328a1",
+      "git_blob": "ce8220000d7ba731222447dc910bba7c9b88d3bf"
+    }
+  },
+  "source_inputs": [
+    {
+      "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/extremal-gcd-margin-20260927/result.md",
+      "blob": "1e6002026951d8a324c3fbd714fee3fcaeb67fbb",
+      "status": "author proof, not promoted"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md",
+      "blob": "3d6c060c155fa9f6f90076ffa306b4cb11237492",
+      "status": "author proof, not promoted"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/result.md",
+      "blob": "a0200c0443ba1f245ee77206cfade2f1d8f19847",
+      "status": "author proof, not promoted"
+    }
+  ],
+  "primary_imports": [
+    {
+      "source": "Mondal ANT 10 (2016), 1641-1682",
+      "statements": "Theorem 3.17(4), Definition 3.20, Proposition 3.21",
+      "pages": [
+        1651,
+        1652
+      ]
+    },
+    {
+      "source": "Mondal MMJ 66 (2017), 227-244",
+      "statements": "Theorem 1.4(1)",
+      "pages": [
+        229
+      ]
+    },
+    {
+      "source": "Borisov-Gabber-Vasiu arXiv:2609.05746v1",
+      "statements": "Corollary 11.4",
+      "pages": [
+        55
+      ]
+    },
+    {
+      "source": "Stacks 035S",
+      "statements": "Normalization of a Nagata scheme is finite"
+    }
+  ],
+  "primary_read_scope": "Primary text and specified page images read online; published proofs not independently reconstructed. Local PDF downloads failed; no local archival claim.",
+  "no_promotions": [
+    "W16_INTEGRALITY",
+    "W16_SCOPE_ASSEMBLY",
+    "INVERSE_THEOREM",
+    "JC2_RESOLUTION"
+  ]
+}
