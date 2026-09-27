@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "Queue preservation and frozen review-contract validation only",
+  "base": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+  "original_queue_blob": "e9aa1b240b2b3eb97e8c5cac515cf4cfb4091e11",
+  "updated_queue_blob": "700efa643b4f129a2a8f0916ffd44181bae43a11",
+  "globality_checker_blob": "0de3d8c3cea9167946fb19701aa04502beb4e216",
+  "existing_jobs_preserved": 21,
+  "new_open_review_jobs": 7,
+  "globality_errors": [],
+  "hostile_mutations_rejected": [
+    "missing-candidate",
+    "wrong-candidate-hash",
+    "moving-branch-input",
+    "fake-completed-review",
+    "missing-quantifier",
+    "extra-contract-field",
+    "target-mixing",
+    "deleted-runtime-guard",
+    "unrelated-U2-promotion",
+    "duplicate-YAML-key"
+  ],
+  "synthetic_runtime_guard_cases": 2,
+  "elementary_algebra_control_identities": 3,
+  "candidate_blobs": "Seven paths and hashes verified through GitHub reads; mathematical proofs not reviewed by this validator",
+  "ai_agents_launched": 0,
+  "independent_mathematical_reviews": 0,
+  "live_runtime_observed": false,
+  "full_repository_scheduler_executed": false,
+  "full_repository_ci": false,
+  "theorem_promotions": []
+}

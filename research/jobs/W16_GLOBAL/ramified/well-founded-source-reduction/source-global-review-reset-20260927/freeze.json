@@ -1,0 +1,80 @@
+{
+  "date_utc": "2026-09-27T17:51:52.403552+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+  "consumer": "W16_INTEGRALITY",
+  "universal_target": "U1",
+  "disposition": "BLOCKED_SOURCE_ATTEMPT_NO_NEW_THEOREM",
+  "change": "One U1 package of seven frozen open review requests and one source-global next_test; all prior job states, guards, dependencies, priors and proof status preserved.",
+  "mathematical_gain": "No new universal source quantifier removed. One-coordinate regularity/integrality route remains unproved.",
+  "validation": {
+    "status": "PASS",
+    "scope": "Queue preservation and frozen review-contract validation only",
+    "base": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+    "original_queue_blob": "e9aa1b240b2b3eb97e8c5cac515cf4cfb4091e11",
+    "updated_queue_blob": "700efa643b4f129a2a8f0916ffd44181bae43a11",
+    "globality_checker_blob": "0de3d8c3cea9167946fb19701aa04502beb4e216",
+    "existing_jobs_preserved": 21,
+    "new_open_review_jobs": 7,
+    "globality_errors": [],
+    "hostile_mutations_rejected": [
+      "missing-candidate",
+      "wrong-candidate-hash",
+      "moving-branch-input",
+      "fake-completed-review",
+      "missing-quantifier",
+      "extra-contract-field",
+      "target-mixing",
+      "deleted-runtime-guard",
+      "unrelated-U2-promotion",
+      "duplicate-YAML-key"
+    ],
+    "synthetic_runtime_guard_cases": 2,
+    "elementary_algebra_control_identities": 3,
+    "candidate_blobs": "Seven paths and hashes verified through GitHub reads; mathematical proofs not reviewed by this validator",
+    "ai_agents_launched": 0,
+    "independent_mathematical_reviews": 0,
+    "live_runtime_observed": false,
+    "full_repository_scheduler_executed": false,
+    "full_repository_ci": false,
+    "theorem_promotions": []
+  },
+  "artifacts": {
+    "docs/queue/w16-global.yaml": {
+      "bytes": 40627,
+      "sha256": "e43617d3de4211f292ef70373edb5d702164718430090d5c5c20bbad87cfda4f",
+      "git_blob": "700efa643b4f129a2a8f0916ffd44181bae43a11"
+    },
+    "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/source-global-review-reset-20260927/result.md": {
+      "bytes": 6240,
+      "sha256": "fb9905f1e718b6aa4d83247133c141a1a28881a0c29c10e0699883451cd4b4df",
+      "git_blob": "80a8579a6c07c5843502bde16a86d14c7d05d7d3"
+    },
+    "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/source-global-review-reset-20260927/verify.py": {
+      "bytes": 11002,
+      "sha256": "3c09f6b162d3654af9540c38562dfda988b5447de301ff504eea028e758be71c",
+      "git_blob": "36e8296f7384b351064c60ec9ca011d9f1a92fb2"
+    },
+    "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/source-global-review-reset-20260927/checks.json": {
+      "bytes": 1178,
+      "sha256": "4b53b442d6ff8ce2b2d3ac76340c01f0f2d330a7277739564444beaa6f8b698a",
+      "git_blob": "026b32a2bcd2e337a8d84e88a0156b18b304485c"
+    }
+  },
+  "candidate_inputs": {
+    "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md": "3d6c060c155fa9f6f90076ffa306b4cb11237492",
+    "research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/result.md": "a0200c0443ba1f245ee77206cfade2f1d8f19847",
+    "research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/source-end-pole-removal-20260926.md": "7827594d8b2f33cd4665c7126390bcf44ba278de",
+    "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/extremal-gcd-margin-20260927/result.md": "1e6002026951d8a324c3fbd714fee3fcaeb67fbb",
+    "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/ramification-gap-localization-20260927/result.md": "57df28ce7636e6e06c9561596a5760a66dd1a704",
+    "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/linear-jacobian-span-20260927/result.md": "401da3d409cb888ec7570d0ed4fab11258115a96",
+    "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/witness-space-decomposability-20260927/result.md": "4f32a4558d792cbbbadb318590f102e6e83fae5a"
+  },
+  "new_external_theorem_imports": [],
+  "operational_limits": [
+    "No callable independent AI-agent runner found",
+    "Direct container download could not resolve network host; GitHub connector reads used",
+    "No live runtime observed or agents launched",
+    "No independent mathematical review or full repository CI"
+  ]
+}

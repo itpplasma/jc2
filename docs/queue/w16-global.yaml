@@ -40,6 +40,12 @@ packages:
         degrees and delay after each source change. Name and characterize the entire terminal set; a new infinite
         subclass without control of its complement is not the deliverable. Consume incoming primitive and simple-pole
         reviews before rebuilding their proofs.
+      next_test: >-
+        Consume the frozen author-packet reviews before using their conclusions. Work on the entire regular-coordinate
+        terminal or the residual two-pole terminal with the complete same P,Q. Do not enlarge the witness space or
+        its two-generator algebra family unless a source-derived reduction of every relevant pair into that family
+        is first proved. One-prime regularity is not membership in the complete target normalization. The one-coordinate
+        integrality attempt in source-global-review-reset-20260927/result.md is blocked, not an inverse criterion.
       globality:
         kind: theorem
         claim: Every admissible ramified record admits a strict lawful reduction or belongs to an explicitly characterized
@@ -402,3 +408,158 @@ packages:
         failure: A passing finite algebra control proves no universal character theorem and creates no successor
           jobs.
       tests_claim: W16_GLOBAL/algebra/source-preserving-character
+
+- id: author-packet-reviews-20260927
+  consumer: W16_INTEGRALITY
+  universal_target: U1
+  role: review
+  target: Independently check the seven frozen U1 author packets before any theorem promotion; retain the unrestricted
+    R and B obligations.
+  source_contract: One actual polynomial Keller source, literal R=C[P,Q], all actual missing primes and original
+    versus auxiliary fields. A scoped control is not an actual source and a reviewed consumer is not its missing
+    producer.
+  falsifier: A failed frozen proof step, unverified imported hypothesis, missing actual-source map or unjustified
+    widening of scope rejects the affected claim.
+  inputs:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  files:
+  - research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/source-global-review-reset-20260927/result.md
+  candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+  review_policy: Use a fresh independent Luna reviewer for each exact claim. Read candidate at candidate_ref and
+    verify candidate_blob; freeze every imported input. Existing checks are corroboration, not review. Report accepted
+    scope or first failed implication, not a new profile solver. Pending sibling proofs are conditional inputs,
+    not assumed passes. Observe live runtime and reconcile any existing review of the same candidate before launch.
+    These capsules neither launch agents nor certify acceptance.
+  jobs:
+    pole-reduction:
+      state: open
+      candidate: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md
+      candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+      candidate_blob: 3d6c060c155fa9f6f90076ffa306b4cb11237492
+      task: Reconstruct the arbitrary-r source/chart pivot, both directions of whole-intersection equality, primitive
+        ramification adapter and lexicographic decrease. Check the exact published key-form sign hypotheses and
+        the complete R/B terminal partition. Audit the two-pole e=2 exclusion separately. The older mixed-beta review
+        owns its original candidate, not this subsequent arbitrary-r theorem; do not duplicate that review.
+      globality:
+        kind: review
+        claim: The all-source pole reduction terminates in exactly its declared R and B alternatives at the frozen
+          source scope.
+        quantifiers: Every actual ramified missing prime, every finite beta, composite q, arbitrary output degrees
+          and delays.
+        gain: Validate or reject the universal entrance used by both remaining terminal branches, not the unsolved
+          terminal exclusions.
+        failure: Reject a changed source field, an unproved sign import, a nondecreasing step or a missing terminal
+          alternative.
+      wait_for_runtime:
+      - W16_BRIDGES/global-constant-field-adapters/mixed-beta-source-reductions-review
+    all-residue-normal-form:
+      state: open
+      candidate: research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/result.md
+      candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+      candidate_blob: a0200c0443ba1f245ee77206cfade2f1d8f19847
+      task: Reconstruct the Vandermonde-defect termination, nonprimitive conjugate counting, actual transcendental-c
+        perturbation and all-degree minimum formula. Retain the complete cancellation of negative source powers
+        as a separate condition. Audit the polynomial-key corollary only under its additional hypotheses. Do not
+        infer a lawful source descent from a terminating Laurent-basis computation.
+      globality:
+        kind: review
+        claim: The arbitrary-beta normal form and its separate original-source-end condition are exact at every
+          finite support.
+        quantifiers: All positive q and e, finite mixed beta, composite polydromy and complete source polynomials
+          of arbitrary degree.
+        gain: Settle the common membership interface without confusing basis termination with exclusion of the terminal
+          source pair.
+        failure: Reject any discarded residue class, tied leading cancellation or termwise substitution for complete
+          source polynomiality.
+    source-end-pole-removal:
+      state: open
+      candidate: research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/source-end-pole-removal-20260926.md
+      candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+      candidate_blob: 7827594d8b2f33cd4665c7126390bcf44ba278de
+      task: Reconstruct the submersion constant-field argument, pole support, constant Laurent principal parts on
+        every component and diagonal matching criterion. Retain components with zero principal part. Check the rational-to-polynomial
+        construction and actual horizontal-chart selector with its finite field extensions. Separate a complete
+        fixed-Q test from the absent theorem excluding every possible Q.
+      globality:
+        kind: review
+        claim: The fixed-Q polynomial-mate criterion and same-source horizontal extension hold with every exceptional
+          fibre component retained.
+        quantifiers: Every polynomial submersion Q in the original plane, every rational primitive, all source fibre
+          components and actual horizontal charts.
+        gain: Certify the exact fixed-Q consumer while leaving the universal source-Q obstruction explicitly unproved.
+        failure: Reject omitted zero entries, replacement of special-fibre irreducibility by generic irreducibility
+          or a hidden source-cover identification.
+    extremal-gcd:
+      state: open
+      candidate: research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/extremal-gcd-margin-20260927/result.md
+      candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+      candidate_blob: 1e6002026951d8a324c3fbd714fee3fcaeb67fbb
+      task: Independently prove the all-d phase forcing, exact residue deletion, polynomial H, monic no-cancellation
+        basis and full intersection presentation. Audit the derived terminal bounds separately from the chart theorem
+        and retain dependence on the pole-reduction review. Check the complete next-gap countercontrol; it prevents
+        automatic induction in e.
+      globality:
+        kind: review
+        claim: Every extremal chart q=2d, r=3d, e=d+1 is excluded at all source degrees under the stated exact hypotheses.
+        quantifiers: Every integer d at least one, every lower coefficient, complete finite P and Q, and nonzero
+          constant source Jacobian.
+        gain: Validate or reject removal of the entire d=e-1 boundary without promoting the remaining R or B terminals.
+        failure: Reject an invalid key-form sign adapter, nonpolynomial H, leading cancellation or inference that
+          the next gap is excluded.
+    ramification-gap:
+      state: open
+      candidate: research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/ramification-gap-localization-20260927/result.md
+      candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+      candidate_blob: 57df28ce7636e6e06c9561596a5760a66dd1a704
+      task: Audit the exact gcd-drop budget and both localization bands including the threshold and no-drop cases.
+        Reconstruct the phase-preserving strip exclusion. Give separate verdicts for the elementary common-factor
+        countercontrol and its affine-source-open realization, checking the exact BGV applicability, complete boundary
+        and localization claims. Do not infer a constant-J pair from a unit ideal of Jacobians.
+      globality:
+        kind: review
+        claim: The all-B gap restriction and phase-preserving exclusion hold at the stated quantifiers, with the
+          no-go scopes separated.
+        quantifiers: Every admitted two-pole terminal, all gaps and gcds, arbitrary finite beta and source supports;
+          the explicit control for all d.
+        gain: Check the universal residual restrictions and the precise boundary of the common-factor mechanism
+          without creating a new case census.
+        failure: Reject a dropped phase, an invalid threshold, a missing source-open map or a promotion of a weakened
+          control to a Keller source.
+    four-bracket:
+      state: open
+      candidate: research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/linear-jacobian-span-20260927/result.md
+      candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+      candidate_blob: 401da3d409cb888ec7570d0ed4fab11258115a96
+      task: Reconstruct the intersection-valued Bezout equation, full polynomial one-form identity and four complete
+        Jacobians summing to one for all d. Check every argument belongs to the same I. Audit the displayed tensor
+        rank separately from its affine kernel fibre. This review concerns the frozen linear-separator no-go, not
+        construction of another witness or a larger coefficient space.
+      globality:
+        kind: review
+        claim: The all-d late-band ring has the stated four-bracket identity and defeats precisely the intersection-only
+          linear separator.
+        quantifiers: Every integer d at least one and the complete explicit source-polynomial families, with no
+          finite-jet replacement.
+        gain: Accept or reject a reusable mechanism no-go; this review does not remove a universal source terminal.
+        failure: Reject coefficients left outside brackets, failed source membership or an inference from one rank-eight
+          lift to all lifts.
+    witness-extraction:
+      state: open
+      candidate: research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/witness-space-decomposability-20260927/result.md
+      candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+      candidate_blob: 4f32a4558d792cbbbadb318590f102e6e83fae5a
+      task: Reconstruct all 28 bracket-column independence claims and both exceptional-d=1 minors, the unique restricted
+        fibre, Pluecker violation and two-generator chain-rule corollary. Explicitly reject any transfer to the
+        whole intersection or to polynomial expressions in three or more witness generators. Return the frozen verdict
+        and stop; do not enlarge W or create successor rank experiments.
+      globality:
+        kind: review
+        claim: The restricted all-d witness-space extraction theorem holds only on W and the declared two-generator
+          subalgebras.
+        quantifiers: Every integer d at least one, all coefficient vectors in the fixed W, and arbitrary polynomial
+          recombinations of two selected functions.
+        gain: Resolve the outstanding review without presenting a finite-dimensional restriction as a universal
+          U1 source reduction.
+        failure: Reject a vanishing exceptional minor, an unaccounted kernel element or an assumed reduction of
+          arbitrary I-pairs to W.
