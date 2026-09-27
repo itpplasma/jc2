@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "name": "symbolic_field_brackets",
+      "assertions": 4,
+      "pid": 643
+    },
+    {
+      "name": "exact_rank_small",
+      "assertions": 6,
+      "results": [
+        {
+          "d": 1,
+          "rank_over_Q": 28,
+          "rows": 139
+        },
+        {
+          "d": 2,
+          "rank_over_Q": 28,
+          "rows": 223
+        },
+        {
+          "d": 3,
+          "rank_over_Q": 28,
+          "rows": 278
+        }
+      ],
+      "pid": 644
+    },
+    {
+      "name": "exact_rank_larger",
+      "assertions": 6,
+      "results": [
+        {
+          "d": 4,
+          "rank_over_Q": 28
+        },
+        {
+          "d": 5,
+          "rank_over_Q": 28
+        },
+        {
+          "d": 6,
+          "rank_over_Q": 28
+        }
+      ],
+      "pid": 645
+    },
+    {
+      "name": "large_parameter_mutation_checks",
+      "assertions": 10,
+      "results": [
+        {
+          "d": 7,
+          "prime": 1000003,
+          "rank": 28
+        },
+        {
+          "d": 7,
+          "prime": 1000033,
+          "rank": 28
+        },
+        {
+          "d": 11,
+          "prime": 1000003,
+          "rank": 28
+        },
+        {
+          "d": 11,
+          "prime": 1000033,
+          "rank": 28
+        },
+        {
+          "d": 19,
+          "prime": 1000003,
+          "rank": 28
+        },
+        {
+          "d": 19,
+          "prime": 1000033,
+          "rank": 28
+        },
+        {
+          "d": 31,
+          "prime": 1000003,
+          "rank": 28
+        },
+        {
+          "d": 31,
+          "prime": 1000033,
+          "rank": 28
+        },
+        {
+          "d": 64,
+          "prime": 1000003,
+          "rank": 28
+        },
+        {
+          "d": 64,
+          "prime": 1000033,
+          "rank": 28
+        }
+      ],
+      "pid": 646
+    },
+    {
+      "name": "six_column_core_and_sign_mutation",
+      "assertions": 58,
+      "pid": 647
+    },
+    {
+      "name": "independent_source_dual_number_oracle",
+      "assertions": 348,
+      "pid": 648
+    },
+    {
+      "name": "nonlinear_rank_pluecker_and_scope_controls",
+      "assertions": 18,
+      "pid": 649
+    }
+  ],
+  "assertions": 450,
+  "parallel_local_processes_observed": 7,
+  "ai_agents_launched": 0,
+  "independent_mathematical_reviews": 0,
+  "full_repository_ci": false,
+  "elapsed_seconds": 2.756,
+  "sympy_version": "1.14.0",
+  "scope": "Finite exact falsifiers; all-d theorem is proved in result.md. No full-I or JC2 closure."
+}

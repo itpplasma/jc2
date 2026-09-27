@@ -1,0 +1,59 @@
+{
+  "date_utc": "2026-09-27T17:08:09.104524+00:00",
+  "repository": "itpplasma/jc2",
+  "read_base": "e9d1641a75df73bbd13dcf9d5c27b5b0fdb09181",
+  "consumer": "W16_INTEGRALITY",
+  "universal_target": "U1",
+  "job": "W16_GLOBAL/ramified/well-founded-source-reduction",
+  "review_status": "AUTHOR_PROOF_PENDING_INDEPENDENT_MATHEMATICAL_REVIEW",
+  "scope": "For all d>=1 the restricted Jacobian map on exterior^2 W_d is injective. Its nonzero constant fiber has unique rank-eight lift, exact bracket length four, and no single pair. No Keller pair in C[f,g] for f,g in C+W_d, at arbitrary target-polynomial degrees. No reduction of an arbitrary source pair to W_d is supplied; full I_d, R, B and JC2 remain open.",
+  "validation": {
+    "commands": [
+      "python -m py_compile verify_decomposability.py",
+      "python verify_decomposability.py"
+    ],
+    "result": "PASS",
+    "parallel_local_processes": 7,
+    "check_groups": 7,
+    "assertions": 450,
+    "ai_agents_launched": 0,
+    "independent_reviews": 0,
+    "full_repository_ci": false,
+    "proof_vs_checks": "Unbounded d is handled by the algebraic coefficient proof, including two explicit exceptional-d=1 minors. Rational and modular samples are falsifiers, not universalization.",
+    "development_corrections": [
+      "The initial symbolic-oracle normalization did not fully reduce the quadratic-field numerator; exact polynomial remainder corrected it.",
+      "The displayed determinant scalar was corrected to 144 before the final passing run."
+    ]
+  },
+  "artifacts": {
+    "result.md": {
+      "bytes": 16125,
+      "sha256": "7df9a2e05655efc13be16bd886f5f9c477abe0a23956729733b778c3a4a1ab6d",
+      "git_blob": "4f32a4558d792cbbbadb318590f102e6e83fae5a"
+    },
+    "verify_decomposability.py": {
+      "bytes": 12243,
+      "sha256": "c96decad05fe98580bf910160e23ffc7f10d2e3e781841c7c1b976f7069b1441",
+      "git_blob": "8e09f1afa25ccf5e75069916a585b40a9fe5374a"
+    },
+    "checks.json": {
+      "bytes": 2504,
+      "sha256": "ec3cb921483d3183ba03d8f703c358101610804482f1a7ef3347837a9b710d3a",
+      "git_blob": "8c5448a899b64a7a64c54caacc2a484490718357"
+    }
+  },
+  "source_inputs": [
+    {
+      "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/linear-jacobian-span-20260927/result.md",
+      "blob": "401da3d409cb888ec7570d0ed4fab11258115a96",
+      "status": "Existing author proof. Its elementary membership and four-bracket identity are reconstructed; no geometric-normalization or key-form input is used."
+    }
+  ],
+  "new_external_theorem_imports": [],
+  "no_promotions": [
+    "W16_INTEGRALITY",
+    "W16_SCOPE_ASSEMBLY",
+    "INVERSE_THEOREM",
+    "JC2_RESOLUTION"
+  ]
+}
