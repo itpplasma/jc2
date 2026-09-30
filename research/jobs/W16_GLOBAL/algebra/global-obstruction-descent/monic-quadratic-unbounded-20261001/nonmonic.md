@@ -77,8 +77,11 @@ A=t0, C has negative c-order. Here A_u(v,c) has order sigma=delta/2,
 and alpha has order d<2sigma. For z=xi c^-sigma,
  A(v+z,c)=t0+A_u(v,c)z+alpha z^2
 is bounded, so C(v+xi c^-sigma,c) has strictly negative order, with
-polynomial coefficients in xi. Expand C(v+z,c)=sum d_i(c)z^i and choose
- rho=min_i(-ord d_i/i)>-sigma.
+polynomial coefficients in xi. Expand C(v+z,c)=sum d_i(c)z^i.
+Some d_i with i>=1 is nonzero: otherwise C is a polynomial in c alone,
+and C(v(c),c) having strictly negative c-order forces C=0, contradicting
+J(A,C)=k u^m. This uses the active nonproper-graph hypothesis.
+Now choose rho=min_(i>=1,d_i!=0)(-ord d_i/i)>-sigma.
 The truncated precursor psi of v above rho, with free xi c^rho, has
  C(psi,c)=q(xi)+negative terms, deg q>0,
  A(psi,c)=p(xi)c^a+lower, a=max(sigma+rho,d+2rho)>0.

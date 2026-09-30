@@ -1,0 +1,52 @@
+{
+  "reviewer": {
+    "requested_model": "gpt-6-luna",
+    "requested_reasoning": "max",
+    "serving_identity_independently_queried": false,
+    "review_artifact": "review.md",
+    "review_artifact_sha256": "b3cf1f5cf589caae104912695d67b475800e812c806ea7c3637401e8129a6e19",
+    "verdict": "PASS WITH SCOPE"
+  },
+  "candidate": {
+    "directory": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001",
+    "base_commit": "e2d679f507392d4eb78eab4fdd3c316967d5ae2d",
+    "worktree_patch_sha256": "8b008aa7607ea22693c6a0ba20a482d407efa4c0c41826d3a840e203d5f16cdb",
+    "final_freeze_sha256": "afcc8e221f78dafedb959d84491a835d8c85b69934be30f50e33f92a39a71d2c",
+    "files": {
+      "final-candidate.patch": "8b008aa7607ea22693c6a0ba20a482d407efa4c0c41826d3a840e203d5f16cdb",
+      "nonmonic.md": "7a4519356e1cd0dbe4337c570044193c9e2d1e1e18c048864f486edd8e725400",
+      "trace-root-reduction.md": "f704404d632ae45ce7316db83186cc260d831f1f63ae438c3727bfac887833af",
+      "verify_trace.py": "5be62388cd75a75f54a5df73ef32dbb65b44bb96f48d9d71db14a3631467d8c6",
+      "trace-checks.json": "756274fa7b8f80b015170f8c452e35797981b12b909f60b2a4106306e4ef5261",
+      "result.md": "d056122c9994f1af3c70ee9c113b663df6062cbecbefbacf94de546aea4d342c",
+      "verify_nonmonic.py": "8b75b25f621e78823fbe0b621ef030b8765ef96229c8cb7f2ee2e852a486fd1a",
+      "nonmonic-checks.json": "94d387b22c26cdeb14df4cc60da8b075a7691b860dcbb2ed5ee382677b98367c",
+      "nonmonic-freeze.json": "e4d9cfc94a253a17985511dfb40cb53ff114d3382bc243ef63c4b1fbe2e2c26e",
+      "review-nonmonic-luna-max-20261001/review.md": "51bc8f9f3e5598991c1520ca8300d575ff4f33fc2e2e68f97b3d208a59688189",
+      "review-nonmonic-luna-max-20261001/freeze.json": "07bcc88e424bbb2fbb4626ecffd4c5777eacdeb28b7383fff7ac54f27115cf5e",
+      "review-luna-max-20261001/review.md": "e2ff5b6a60c8a0a7d5ecceb7feb29579e26aeee76c8ba554db090927a50aa4ad",
+      "review-luna-max-20261001/freeze.json": "410b0b68986f1c681cf2fa1b89eb7295da0105045f4d34d34e1db6cf1aa57c3e"
+    }
+  },
+  "premises_read": {
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "proof-audit/SKILL.md": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d",
+    "pdf/SKILL.md": "9f78b8359fbd4943ad260a7a1e436e5a96503406d6c34e99f69223d647d85b9c",
+    "literature/milne-LEC-v2.21-2013.pdf": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077",
+    "literature/chau-arxiv-0710.pdf": "177e9589273c01b2ed507b0d38381b33fdbe919236f39fca680c413be33e3311",
+    "literature/jelonek-1993-nonproper.pdf": "30b497466c1c27923a918db1c7277e90485667647fb3f2d6505f3f2c26ef420e"
+  },
+  "audit": {
+    "reviewed_claims": [
+      "The repaired nonmonic producer: arbitrary quadratic A with b nonconstant, J=k*u^m, and deg(a^2-4*alpha*b)>deg(alpha) imply whole T finite over literal R.",
+      "For arbitrary B and J=k*u^(2r+1), the generic quadratic-fiber trace forces alpha constant or a pure power C*(c-c0)^d with d*(r+1)>=2."
+    ],
+    "first_gap": "None in the final frozen candidate; the previously found nonempty-index omission in rho is repaired using negative order of C(v(c),c) on the assumed nonproper graph.",
+    "trace_argument": "Verified by independent recurrence, coefficient extraction, rational-residue/finite-pole analysis, and the degree-zero divisor argument. The 18 controls are finite corroboration only and were not used as proof.",
+    "source_transfer": "Finite T/R makes u^q integral over literal R and S; the relation u^q=1/x puts it in Frac(S), so normality forces 1/x in S, contradicting its pole at retained x=0. No source/cover field identification is used.",
+    "scope_limit": "No source selector, no JC2 conclusion. For odd Jacobian exponent, the quadratic residual after the monic and nonresonant producers is nonconstant alpha=C*(c-c0)^d with deg(D)<=d and d*(r+1)>=2; higher primitive normal degrees and other chart cases remain.",
+    "method": "Independent proof reconstruction; verify_trace.py and finite checks were inspected as corroboration, not treated as universal proof.",
+    "candidate_bytes": "Final candidate and dependency hashes were rechecked. Only review.md and this freeze.json were written in review-final-luna-max-20261001."
+  }
+}

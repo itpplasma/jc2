@@ -1,0 +1,25 @@
+{
+  "scope": "four positive rational primitives, twelve multi-root residue controls, simple-pole and mutation negatives; universal proof is the separate divisor argument",
+  "passed": 18,
+  "failed": 0,
+  "checks": [
+    "one root d=1,K=2: exact rational primitive",
+    "one root d=2,K=1: exact rational primitive",
+    "one root d=3,K=2: exact rational primitive",
+    "one root d=5,K=4: exact rational primitive",
+    "c*(c - 1),K=1: nonzero finite residue oracle",
+    "c*(c - 1),K=2: nonzero finite residue oracle",
+    "c*(c - 1),K=3: nonzero finite residue oracle",
+    "c*(c - 1),K=4: nonzero finite residue oracle",
+    "(c - 1)**3*(c + 2)**2,K=1: nonzero finite residue oracle",
+    "(c - 1)**3*(c + 2)**2,K=2: nonzero finite residue oracle",
+    "(c - 1)**3*(c + 2)**2,K=3: nonzero finite residue oracle",
+    "(c - 1)**3*(c + 2)**2,K=4: nonzero finite residue oracle",
+    "c*(c - 1)*(c + 2),K=1: nonzero finite residue oracle",
+    "c*(c - 1)*(c + 2),K=2: nonzero finite residue oracle",
+    "c*(c - 1)*(c + 2),K=3: nonzero finite residue oracle",
+    "c*(c - 1)*(c + 2),K=4: nonzero finite residue oracle",
+    "single simple root K=1 has unavoidable log residue",
+    "mutated proposed primitive fails"
+  ]
+}

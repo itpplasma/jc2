@@ -1,0 +1,25 @@
+{
+  "base_commit": "e2d679f507392d4eb78eab4fdd3c316967d5ae2d",
+  "worktree_patch_sha256": "8b008aa7607ea22693c6a0ba20a482d407efa4c0c41826d3a840e203d5f16cdb",
+  "files": {
+    "nonmonic.md": "7a4519356e1cd0dbe4337c570044193c9e2d1e1e18c048864f486edd8e725400",
+    "trace-root-reduction.md": "f704404d632ae45ce7316db83186cc260d831f1f63ae438c3727bfac887833af",
+    "verify_trace.py": "5be62388cd75a75f54a5df73ef32dbb65b44bb96f48d9d71db14a3631467d8c6",
+    "trace-checks.json": "756274fa7b8f80b015170f8c452e35797981b12b909f60b2a4106306e4ef5261",
+    "review-nonmonic-luna-max-20261001/review.md": "51bc8f9f3e5598991c1520ca8300d575ff4f33fc2e2e68f97b3d208a59688189",
+    "review-nonmonic-luna-max-20261001/freeze.json": "07bcc88e424bbb2fbb4626ecffd4c5777eacdeb28b7383fff7ac54f27115cf5e",
+    "result.md": "d056122c9994f1af3c70ee9c113b663df6062cbecbefbacf94de546aea4d342c",
+    "verify_nonmonic.py": "8b75b25f621e78823fbe0b621ef030b8765ef96229c8cb7f2ee2e852a486fd1a",
+    "nonmonic-checks.json": "94d387b22c26cdeb14df4cc60da8b075a7691b860dcbb2ed5ee382677b98367c",
+    "nonmonic-freeze.json": "e4d9cfc94a253a17985511dfb40cb53ff114d3382bc243ef63c4b1fbe2e2c26e",
+    "review-luna-max-20261001/review.md": "e2ff5b6a60c8a0a7d5ecceb7feb29579e26aeee76c8ba554db090927a50aa4ad",
+    "review-luna-max-20261001/freeze.json": "410b0b68986f1c681cf2fa1b89eb7295da0105045f4d34d34e1db6cf1aa57c3e",
+    "final-candidate.patch": "8b008aa7607ea22693c6a0ba20a482d407efa4c0c41826d3a840e203d5f16cdb"
+  },
+  "claim": "Final repaired nonresonant quadratic whole-ring producer and independent odd-power trace root reduction; no source selector or JC2 closure",
+  "external_premises": {
+    "literature/milne-LEC-v2.21-2013.pdf": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077",
+    "literature/chau-arxiv-0710.pdf": "177e9589273c01b2ed507b0d38381b33fdbe919236f39fca680c413be33e3311",
+    "literature/jelonek-1993-nonproper.pdf": "30b497466c1c27923a918db1c7277e90485667647fb3f2d6505f3f2c26ef420e"
+  }
+}

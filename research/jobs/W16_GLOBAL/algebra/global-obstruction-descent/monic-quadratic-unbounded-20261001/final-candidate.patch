@@ -1,0 +1,260 @@
+diff --git a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/nonmonic.md b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/nonmonic.md
+index 876a10506..c42da678d 100644
+--- a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/nonmonic.md
++++ b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/nonmonic.md
+@@ -77,8 +77,11 @@ A=t0, C has negative c-order. Here A_u(v,c) has order sigma=delta/2,
+ and alpha has order d<2sigma. For z=xi c^-sigma,
+  A(v+z,c)=t0+A_u(v,c)z+alpha z^2
+ is bounded, so C(v+xi c^-sigma,c) has strictly negative order, with
+-polynomial coefficients in xi. Expand C(v+z,c)=sum d_i(c)z^i and choose
+- rho=min_i(-ord d_i/i)>-sigma.
++polynomial coefficients in xi. Expand C(v+z,c)=sum d_i(c)z^i.
++Some d_i with i>=1 is nonzero: otherwise C is a polynomial in c alone,
++and C(v(c),c) having strictly negative c-order forces C=0, contradicting
++J(A,C)=k u^m. This uses the active nonproper-graph hypothesis.
++Now choose rho=min_(i>=1,d_i!=0)(-ord d_i/i)>-sigma.
+ The truncated precursor psi of v above rho, with free xi c^rho, has
+  C(psi,c)=q(xi)+negative terms, deg q>0,
+  A(psi,c)=p(xi)c^a+lower, a=max(sigma+rho,d+2rho)>0.
+diff --git a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/trace-root-reduction.md b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/trace-root-reduction.md
+new file mode 100644
+index 000000000..7a6fbc5b1
+--- /dev/null
++++ b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/trace-root-reduction.md
+@@ -0,0 +1,52 @@
++# Odd power Jacobian forces one leading-coefficient root
++
++Let A=alpha(c)u^2+a(c)u+b(c), alpha!=0, B in C[u,c],
++and J_(u,c)(A,B)=k u^(2r+1), k!=0, r>=0. Then alpha is
++constant or alpha=C(c-c0)^d, C!=0, d>=1. In the latter case
++d(r+1)>=2. No degree bound or noncollapse assumption is used.
++This removes every multi-root quadratic leading coefficient for odd
++power-Jacobian exponents; it is a necessary condition, not finiteness.
++
++## Trace differential
++
++Over the independent variable t, let u_+,u_- be the roots of A=t
++in the quadratic algebra over C(t,c). Its discriminant is nonzero as
++a polynomial in t. Put F(t,c)=B(u_+,c)+B(u_-,c), in C(c)[t].
++Differentiation at fixed t gives
++ F_c=k (u_+^(2r+1)-u_-^(2r+1))/(alpha*(u_+-u_-)).
++For roots with sum s=-a/alpha and product p=(b-t)/alpha, the difference
++quotient H_n=(u_+^(n+1)-u_-^(n+1))/(u_+-u_-) satisfies
++ H_0=1, H_1=s, H_n=s H_(n-1)-p H_(n-2).
++Therefore H_(2r) has t-degree r and t^r coefficient alpha^-r.
++Taking the coefficient of t^r in F proves that a rational function
++f(c) has derivative f'=k/alpha^(r+1). Higher t coefficients, if any,
++have derivative zero and do not affect this coefficient equation.
++
++## Rational primitive root count
++
++More generally, if a nonconstant polynomial alpha of degree d has
++n distinct roots and 1/alpha^K has a rational primitive f, K>=1,
++then n=1 and Kd>=2. At a root of multiplicity d_i, 1/alpha^K
++has pole order K d_i. If K d_i=1, a rational derivative cannot
++have this simple pole. Otherwise f has pole order K d_i-1.
++There are no other finite poles of f. Since its derivative decays
++at infinity with order -Kd, f has no polynomial part except a
++constant. Subtract that constant. It then has a zero at infinity
++of order Kd-1, but its total finite pole order is Kd-n.
++The divisor of a nonzero rational function on P1 has degree zero,
++so Kd-1<=Kd-n, hence n<=1. Nonconstancy gives n=1.
++Apply K=r+1 to the trace differential.
++
++## Scope and next missing input
++
++This is independent of discriminant resonance and applies before
++any localization or field descent. For an odd-exponent actual chart
++with a quadratic output, all multiple distinct leading-coefficient
++roots are excluded by the full Jacobian equation itself. The existing
++nonresonant finite producer, if independently accepted, would leave
++only alpha=C(c-c0)^d with deg(a^2-4alpha b)<=d, and the separately
++explicit higher-normal-degree and even-exponent residuals.
++There is no source-wide selector, no complete residual exclusion,
++and no JC2 conclusion. The rational trace is taken only in the generic
++quadratic A-fiber algebra; it is not a trace from the original Keller
++source field or from an unrelated normalizer.
+diff --git a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/verify_trace.py b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/verify_trace.py
+new file mode 100644
+index 000000000..4a7b5104b
+--- /dev/null
++++ b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/verify_trace.py
+@@ -0,0 +1,26 @@
++#!/usr/bin/env python3
++"""Exact rational residue oracle for bounded declared trace-root controls."""
++import json
++from pathlib import Path
++import sympy as s
++c=s.symbols('c'); checks=[]
++def check(name,truth):
++    assert truth,name
++    checks.append(name)
++for d,K in [(1,2),(2,1),(3,2),(5,4)]:
++    alpha=3*(c-2)**d
++    # Use rational constants, including the normalization of alpha.
++    F=s.Rational(1,3**K)*s.Rational(1,1-d*K)*(c-2)**(1-d*K)
++    check(f'one root d={d},K={K}: exact rational primitive',
++          s.cancel(s.diff(F,c)-alpha**(-K))==0)
++for alpha,roots in [(c*(c-1),[0,1]),((c+2)**2*(c-1)**3,[-2,1]),
++                    (c*(c-1)*(c+2),[0,1,-2])]:
++    for K in range(1,5):
++        residues=[s.residue(alpha**(-K),c,z) for z in roots]
++        check(f'{alpha},K={K}: nonzero finite residue oracle',any(v!=0 for v in residues))
++check('single simple root K=1 has unavoidable log residue',s.residue(1/(c-2),c,2)==1)
++check('mutated proposed primitive fails',s.cancel(s.diff(1/c,c)-1/c**2)!=0)
++out={'scope':'four positive rational primitives, twelve multi-root residue controls, simple-pole and mutation negatives; universal proof is the separate divisor argument',
++     'passed':len(checks),'failed':0,'checks':checks}
++Path(__file__).with_name('trace-checks.json').write_text(json.dumps(out,indent=2)+'\n')
++print(json.dumps({k:out[k] for k in ['scope','passed','failed']}))
+diff --git a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/trace-checks.json b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/trace-checks.json
+new file mode 100644
+index 000000000..88ec70418
+--- /dev/null
++++ b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/trace-checks.json
+@@ -0,0 +1,25 @@
++{
++  "scope": "four positive rational primitives, twelve multi-root residue controls, simple-pole and mutation negatives; universal proof is the separate divisor argument",
++  "passed": 18,
++  "failed": 0,
++  "checks": [
++    "one root d=1,K=2: exact rational primitive",
++    "one root d=2,K=1: exact rational primitive",
++    "one root d=3,K=2: exact rational primitive",
++    "one root d=5,K=4: exact rational primitive",
++    "c*(c - 1),K=1: nonzero finite residue oracle",
++    "c*(c - 1),K=2: nonzero finite residue oracle",
++    "c*(c - 1),K=3: nonzero finite residue oracle",
++    "c*(c - 1),K=4: nonzero finite residue oracle",
++    "(c - 1)**3*(c + 2)**2,K=1: nonzero finite residue oracle",
++    "(c - 1)**3*(c + 2)**2,K=2: nonzero finite residue oracle",
++    "(c - 1)**3*(c + 2)**2,K=3: nonzero finite residue oracle",
++    "(c - 1)**3*(c + 2)**2,K=4: nonzero finite residue oracle",
++    "c*(c - 1)*(c + 2),K=1: nonzero finite residue oracle",
++    "c*(c - 1)*(c + 2),K=2: nonzero finite residue oracle",
++    "c*(c - 1)*(c + 2),K=3: nonzero finite residue oracle",
++    "c*(c - 1)*(c + 2),K=4: nonzero finite residue oracle",
++    "single simple root K=1 has unavoidable log residue",
++    "mutated proposed primitive fails"
++  ]
++}
+diff --git a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-nonmonic-luna-max-20261001/review.md b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-nonmonic-luna-max-20261001/review.md
+new file mode 100644
+index 000000000..5e8be185b
+--- /dev/null
++++ b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-nonmonic-luna-max-20261001/review.md
+@@ -0,0 +1,62 @@
++# Independent proof audit: nonmonic quadratic extension
++
++**VERDICT: REPAIR.** The extension’s global mechanism is sound on the stated sector, but one inference in the generalized Newton step needs its graph hypothesis stated. The exact repair below uses that existing hypothesis; it does not narrow the theorem.
++
++**REVIEWED SCOPE.** For \(T=\mathbb C[u,c]\), \(A=\alpha(c)u^2+a(c)u+b(c)\), \(\alpha\ne0\), \(b\) nonconstant, \(B\in T\), and \(J_{u,c}(A,B)=ku^m\), \(k\ne0\), \(m\ge1\), the claim is that \(\deg D>\deg\alpha\), \(D=a^2-4\alpha b\), implies \(T\) finite over literal \(R=\mathbb C[A,B]\). No degree bound on \(B\), no localization, no universal source-chart selector, and no JC2 conclusion are claimed.
++
++The requested review invocation was **gpt-6-luna, reasoning max**. I did not independently query serving identity. I reconstructed the universal arguments; the 21 finite checks are corroboration only.
++
++## First unsupported bridge and exact repair
++
++Section 3 expands \(C(v+z,c)=\sum d_i(c)z^i\) and immediately defines \(\rho=\min_i(-\operatorname{ord}d_i/i)\). It does not first establish that the indexing set of nonzero \(d_i\) with \(i\ge1\) is nonempty. Without that fact, the minimum and the subsequent truncation are not yet defined. The Jacobian identity alone does not provide the missing fact: \(A=u^2+b(c)\), \(C=c\) has \(J(A,C)=2u\) while every such \(d_i\) vanishes. This example is finite and is not a counterexample to the theorem; it shows why the active graph hypothesis is needed here.
++
++The exact repair under the existing graph hypothesis is immediate. Here \(v(c)\) is a root branch with \(c\to\infty\) on the nonproper graph, and \(C(v(c),c)\) has strictly negative \(c\)-order. If every \(d_i\), \(i\ge1\), vanished, then \(C=F(c)\) for a polynomial \(F\), so \(F(c)=C(v(c),c)\) would have strictly negative order at infinity. A nonzero polynomial in \(c\) has nonnegative order there, hence \(F=0\). This would give \(J(A,C)=0\), contradicting \(ku^m\ne0\). Thus some \(d_i\ne0\), and the stated \(\rho\) is defined. This replacement uses the candidate’s existing graph hypothesis and leaves the Newton argument unchanged.
++
++## Escape analysis and cited inputs
++
++The map \((A,B):\mathbb A^2\to\mathbb A^2\) is dominant since its Jacobian is nonzero. Jelonek’s Theorem 15 (local 1993 paper, printed p.259) gives an empty or pure uniruled curve as the nonproper-value set. The generic branch extraction can be seen directly: close the graph in \(\mathbb P^2\times\mathbb A^2\); the image of its source-infinity boundary is exactly the set of escaping limits. For each nonproper curve component, a boundary curve dominates it. Normalize that boundary curve and take a local parameter at a generic point; Newton–Puiseux gives the required branch over the component function field. Its source coordinates fall into the candidate’s finite-\(c\) or \(c\)-infinity cases, which exhaust escape.
++
++For a finite-\(c\) branch with a nonconstant \(A\)-coordinate on its image component, fixing the generic value \(A=t\) gives a Puiseux root \(c=c(t,u)\) bounded as \(u\to\infty\). Along this fixed-\(A\) branch,
++\[
++ \frac{dB}{du}=-\frac{J_{u,c}(A,B)}{A_c}
++              =-\frac{k u^m}{A_c}.
++\]
++The coefficients of \(A_c=\alpha'(c)u^2+a'(c)u+b'(c)\) stay bounded on the branch, so if \(A_c\) is nonzero its \(u\)-order is at most \(2\). If it vanished identically, differentiating \(A(u,c(t,u))=t\) would also give \(A_u=0\), contrary to the nonzero Jacobian. Thus the displayed derivative is nonzero and has order at least \(m-2\ge-1\). A bounded Puiseux series has derivative of order strictly less than \(-1\); order exactly \(-1\) also has no Puiseux primitive. This excludes such a generic branch.
++
++For a vertical component \(A=t_0\), the cited Chau result applies with \(x=u\), \(y=c\), \(P=B\), \(Q=A-t_0\): these lie in \(\mathbb C((u^{-1}))[c]\), since their \(u\)-coefficients are polynomials, and the local Section 6 explicitly extends Theorem 1.2 to such coefficient-field pairs without a generic source-coordinate assumption. Along a dicritical series for the vertical component, \(P\) has a nonconstant finite limit and \(Q\) tends to zero with negative order, so \(a_\phi=0,b_\phi<0\). The exact Jacobian \(J(P,Q)=-ku^m\) has a nonzero leading coefficient independent of the free series parameter after every substitution; hence \(\phi\) cannot be singular. Chau Theorem 1.2 (printed p.3), proved in Section 5 (pp.7–8), would then produce a horizontal series \(\psi\) of \(Q\) that is singular. But the same parameter-independent Jacobian coefficient makes every such \(\psi\) nonsingular, a contradiction. Equivalently, the Section 5 determinant identity makes the Jacobian leading coefficient proportional to \(p_\psi q'_\psi\); the predecessor specialization that yields the finite dicritical limit forces the required vanishing. Thus finite-\(c\) vertical escape is excluded, including at zeros of \(\alpha\) and common zeros of \(\alpha,a\).
++
++For \(c\to\infty\), put \(d=\deg\alpha\), \(\delta=\deg D>d\), and \(\sigma=\delta/2\). The two roots of \(A=t\) are
++\[
++ u_\pm=\frac{-a\pm\sqrt{D+4\alpha t}}{2\alpha}.
++\]
++The discriminant square root has order \(\sigma\) and leading coefficient independent of bounded \(t\), because \(4\alpha t\) has strictly lower degree than \(D\). Both root expansions are Puiseux series with coefficients polynomial in \(t\). Their leading coefficients are nonzero and independent of \(t\): if the leading terms in the numerator cancel, use \(u_+u_-=(b-t)/\alpha\), whose leading term is independent of \(t\) because \(b\) is nonconstant. Also \(A_u(u_\pm,c)=\pm\sqrt{D+4\alpha t}\) has order \(\sigma\) and nonzero \(t\)-independent leading coefficient.
++
++Consequently \(dB/dc|_{A=t}=ku^m/A_u\) has a nonzero leading term independent of \(t\). If its order is \(>-1\), integration forces a pole; if it is \(-1\), no Puiseux primitive exists; if it is \(<-1\), \(B\) has a finite limit \(f(t)\in\mathbb C[t]\). These expansions and conclusions are uniform for \(t\) in compact sets, including exceptional fixed target values. Every c-infinity nonproper component is therefore a polynomial graph \(B=f(A)\).
++
++## Generalized graph precursor and finite suffix
++
++Fix one graph, set \(C=B-f(A)\), and take a root \(v(c)\) of \(A=t_0\) realizing that graph. Then \(C(v,c)\) has strictly negative order, \(A_u(v,c)\) has order \(\sigma\), and \(\deg\alpha=d<2\sigma\). For \(z=\xi c^{-\sigma}\),
++\[
++ A(v+z,c)=t_0+A_u(v,c)z+\alpha(c)z^2
++\]
++stays bounded. The uniform graph estimate therefore makes \(C(v+\xi c^{-\sigma},c)\) strictly negative-order coefficientwise in \(\xi\), giving \(\operatorname{ord}d_i-i\sigma<0\). By the repair above at least one \(d_i\ne0\); hence \(\rho=\min_i(-\operatorname{ord}d_i/i)>-\sigma\).
++
++Truncate \(v\) above order \(\rho\), insert \(\xi c^\rho\), and call the result \(\psi(c,\xi)\). The active \(d_i\) terms give \(C(\psi,c)=q(\xi)+\) strictly negative Puiseux orders with nonconstant \(q\). The exact quadratic Taylor identity for \(A\) gives \(A(\psi,c)=p(\xi)c^\gamma+\) lower terms, with
++\[
++ \gamma=\max(\sigma+\rho,d+2\rho)>0.
++\]
++The leading polynomial \(p\) is nonzero: the linear term has nonzero coefficient from \(A_u(v)\), and if the linear and quadratic orders tie, the nonzero leading coefficient of \(\alpha\) supplies a nonzero quadratic term. At the coefficient \(\xi_0\) matching \(v\), \(p(\xi_0)=q(\xi_0)=0\).
++
++The same chain-rule determinant identity as in the frozen monic result, now with rational Puiseux orders, gives leading Jacobian coefficient proportional to \(-\gamma p q'\). Indeed the total \(c\)-derivative of \(C(\psi,c)\) has order strictly less than \(-1\), so it is lower than the \(A_c C_\xi\) term. Since \(p(\xi_0)=0\), this coefficient vanishes at \(\xi_0\). A fixed nonzero prefix term above \(\rho\) would make the leading coefficient of \(k\psi^m\) a nonzero constant in \(\xi\), impossible. Therefore \(\psi=\xi c^\rho\). Comparing leading coefficients gives \(\xi_0=0\), and \(C(0,c)\) is a polynomial with only negative-order terms, hence \(C(0,c)=0\).
++
++For each graph this proves \(B(0,c)=f(b(c))\). If two graphs \(f_1,f_2\) occurred, \((f_1-f_2)(b(c))=0\); since \(b\) is nonconstant, \(f_1=f_2\). Thus a nonempty nonproper set is exactly one graph, and the critical image lies on it.
++
++After the literal target shear, the cyclic-cover suffix from the frozen monic result does not use monicity. The map \(G=(A,C)\) is quasi-finite because any contracted curve must lie in \(u=0\), where \(G=(b(c),0)\) is nonconstant. Over \(W=\operatorname{Spec}\mathbb C[A,C,C^{-1}]\), absence of nonproper values makes \(G\) finite étale; its inverse image is a nonempty open in the irreducible source plane, hence connected. Milne Theorem 21.3 (v2.21, printed p.130) identifies this cover with \(C=w^n\), so the target normalization is \(\mathbb C[A,w]\). The normal source ring contains that normalization, inducing a birational quasi-finite map to the normalized plane; Zariski’s Main Theorem makes it an open immersion. Constant units exclude a missing divisor, and normal Hartogs extension excludes a codimension-two complement, so the immersion is an isomorphism. This contradicts the nonempty graph. If the nonproper set was empty from the start, the map is proper and hence finite by the affine properness criterion. Thus the repaired argument establishes the sector theorem.
++
++## Source transfer, dependencies, and non-claims
++
++For an admitted chart, keep \(R\subset S=\mathbb C[x,y]\) literal and the retained relation \(u^q=1/x\). Finiteness makes \(u^q\) integral over \(R\), hence over \(S\). Since \(u^q=1/x\) lies in the original \(\operatorname{Frac}(S)\), normality of \(S\) forces \(u^q\in S\), contradicting its pole on the retained line \(x=0\). This does not require \(u\in\operatorname{Frac}(S)\) when \(q>1\), nor equality of source and cover fields. The exponent remains the chart exponent; it is not promoted to an intrinsic source ramification index in a nonprimitive chart.
++
++I checked the cited local primary inputs at the frozen versions: Jelonek Theorem 15; Chau Theorem 1.2 and Sections 5–6; Milne Theorem 21.3. Chau’s Section 6 is the needed formal-pair extension, not a claim that every actual Keller chart has this quadratic shape. The cyclic suffix depends on the earlier frozen result’s proof, whose review is included in this packet’s freeze. No finite verifier example supplies the universal statements.
++
++The repaired conclusion is limited to \(\deg D>\deg\alpha\). The resonance \(\deg D\le\deg\alpha\), charts of primitive normal degrees both at least three, and any source selector into the producer remain open. This result is not a JC2 proof.
+diff --git a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-nonmonic-luna-max-20261001/freeze.json b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-nonmonic-luna-max-20261001/freeze.json
+new file mode 100644
+index 000000000..06db082db
+--- /dev/null
++++ b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-nonmonic-luna-max-20261001/freeze.json
+@@ -0,0 +1,47 @@
++{
++  "reviewer": {
++    "requested_model": "gpt-6-luna",
++    "requested_reasoning": "max",
++    "serving_identity_independently_queried": false,
++    "review_artifact": "review.md",
++    "review_artifact_sha256": "51bc8f9f3e5598991c1520ca8300d575ff4f33fc2e2e68f97b3d208a59688189",
++    "verdict": "REPAIR"
++  },
++  "candidate": {
++    "directory": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001",
++    "base_commit": "b45a3ef7e43e78c8ec032582b790f03e6687133a",
++    "worktree_patch_sha256": "0c1df917b29c5a3135663221ec479db209f9b0066d0f8d825d11d12568433f78",
++    "candidate_freeze_sha256": "e4d9cfc94a253a17985511dfb40cb53ff114d3382bc243ef63c4b1fbe2e2c26e",
++    "files": {
++      "nonmonic.md": "830c5303a12bd40ae54146386bab1d1187b35f45bb8b7c72f2f7b4aeb543c491",
++      "verify_nonmonic.py": "8b75b25f621e78823fbe0b621ef030b8765ef96229c8cb7f2ee2e852a486fd1a",
++      "nonmonic-checks.json": "94d387b22c26cdeb14df4cc60da8b075a7691b860dcbb2ed5ee382677b98367c",
++      "nonmonic-candidate.patch": "0c1df917b29c5a3135663221ec479db209f9b0066d0f8d825d11d12568433f78",
++      "result.md": "d056122c9994f1af3c70ee9c113b663df6062cbecbefbacf94de546aea4d342c",
++      "review-luna-max-20261001/review.md": "e2ff5b6a60c8a0a7d5ecceb7feb29579e26aeee76c8ba554db090927a50aa4ad",
++      "review-luna-max-20261001/freeze.json": "410b0b68986f1c681cf2fa1b89eb7295da0105045f4d34d34e1db6cf1aa57c3e"
++    }
++  },
++  "premises_read": {
++    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
++    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
++    "proof-audit/SKILL.md": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d",
++    "pdf/SKILL.md": "9f78b8359fbd4943ad260a7a1e436e5a96503406d6c34e99f69223d647d85b9c",
++    "literature/chau-arxiv-0710.pdf": "177e9589273c01b2ed507b0d38381b33fdbe919236f39fca680c413be33e3311",
++    "literature/jelonek-1993-nonproper.pdf": "30b497466c1c27923a918db1c7277e90485667647fb3f2d6505f3f2c26ef420e",
++    "literature/milne-LEC-v2.21-2013.pdf": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077"
++  },
++  "audit": {
++    "reviewed_claim": "If A=alpha(c)u^2+a(c)u+b(c), alpha nonzero, b nonconstant, J=k*u^m with m>=1, and deg(a^2-4alpha*b)>deg(alpha), then C[u,c] is finite over literal C[A,B], for arbitrary polynomial B.",
++    "first_gap": "Section 3's assertion that C independent of u is incompatible with the Jacobian identity is not true without its active nonproper-graph hypothesis.",
++    "repair": "On the graph branch c->infinity, C(v(c),c) has negative c-order. If C=F(c), then F has negative order at infinity, so F=0; this contradicts J(A,C)=k*u^m!=0. Thus a nonzero d_i exists and the existing rho construction proceeds.",
++    "external_read_depth": [
++      "Jelonek, Theorem 15, printed p.259: empty or pure uniruled nonproper hypersurface; used with the standard boundary-normalization/Puiseux extraction for generic components.",
++      "Chau, Theorem 1.2, printed p.3; proof Section 5, pp.7-8; Section 6 formal coefficient-pair extension.",
++      "Milne, Theorem 21.3, v2.21 printed p.130: finite etale versus analytic finite coverings, applied only to smooth A1 x Gm."
++    ],
++    "method": "Independent proof reconstruction; verifier examples were not used as universal proof.",
++    "scope_limit": "The repaired result is only the nonresonant quadratic producer sector. No source-chart selector, no claim for deg(D)<=deg(alpha), no claim covering both primitive normal degrees >=3, and no JC2 conclusion.",
++    "candidate_bytes": "Candidate files and frozen dependencies were hash-checked and not modified. Only review.md and this freeze.json were written in review-nonmonic-luna-max-20261001."
++  }
++}
