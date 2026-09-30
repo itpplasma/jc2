@@ -264,6 +264,34 @@ nodes:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/quadratic-candidate.patch
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/review-quadratic-luna-max-20260930/review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/review-quadratic-luna-max-20260930/freeze.json
+- id: W16_QUADRATIC_GRAPH_CYCLIC_FINITE_PRODUCER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every A=u^2+a(c)*u+b(c) and arbitrary B in C[u,c] with J=k*u^m, k!=0, m>=1,
+    a noncollapsed critical line forces the whole chart ring T=C[u,c] finite over literal R=C[A,B].
+    There is no bound on the second normal degree or coefficient degrees. Infinity roots reduce every possible
+    escape to one polynomial graph; the horizontal determinant forces the critical image onto it, and the cyclic
+    cover normalization is an affine plane with no missing affine-plane open.
+  boundary: Proper U3 producer sector only. Constant nonzero leading coefficient can be rescaled; nonconstant
+    coefficients are not inverted. No source-wide selector forces one output into this class. Both higher normal
+    degrees and nonconstant quadratic leading coefficients remain open. Source transfer uses u^q=1/x in the original
+    field, where integrality of u^q over S and normality exclude its retained pole, without putting cover u in S.
+    Cover degree and e_chart=s*e_M remain distinct from intrinsic source indices. JC2 and U1/U2/U3 remain OPEN.
+  next_test: Remove the constant-leading hypothesis while retaining zeros of that coefficient, all bounded-target
+    escapes, and literal R; analyze discriminant resonance rather than localizing it away. Alternatively produce
+    an actual-source-preserving selector into the reviewed finite sectors.
+  applicability_depends_on:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-luna-max-20261001/review.md
+  source_ref: aed527cde7167261934a14abffe8ccdc1f21395c
+  source_patch_sha256: 4c7d49135fd5f5df3ab8be042061d46f14711acb0f9e43291b8fe8e3fd77fab2
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/result.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/verify.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/checks.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-luna-max-20261001/freeze.json
 - id: W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every fixed hypothetical plane Keller noninverse F of field degree mu>1 and every N>=1, polynomial

@@ -1,0 +1,19 @@
+{
+  "base_commit": "b45a3ef7e43e78c8ec032582b790f03e6687133a",
+  "worktree_patch_sha256": "0c1df917b29c5a3135663221ec479db209f9b0066d0f8d825d11d12568433f78",
+  "files": {
+    "nonmonic.md": "830c5303a12bd40ae54146386bab1d1187b35f45bb8b7c72f2f7b4aeb543c491",
+    "verify_nonmonic.py": "8b75b25f621e78823fbe0b621ef030b8765ef96229c8cb7f2ee2e852a486fd1a",
+    "nonmonic-checks.json": "94d387b22c26cdeb14df4cc60da8b075a7691b860dcbb2ed5ee382677b98367c",
+    "nonmonic-candidate.patch": "0c1df917b29c5a3135663221ec479db209f9b0066d0f8d825d11d12568433f78",
+    "result.md": "d056122c9994f1af3c70ee9c113b663df6062cbecbefbacf94de546aea4d342c",
+    "review-luna-max-20261001/review.md": "e2ff5b6a60c8a0a7d5ecceb7feb29579e26aeee76c8ba554db090927a50aa4ad",
+    "review-luna-max-20261001/freeze.json": "410b0b68986f1c681cf2fa1b89eb7295da0105045f4d34d34e1db6cf1aa57c3e"
+  },
+  "claim": "Arbitrary quadratic A=alpha*u^2+a*u+b, b nonconstant, J=k*u^m m>=1, and deg(a^2-4alpha*b)>deg alpha imply whole T finite over literal R; unrestricted B degree, no localization, proper U3 sector",
+  "external_premises": {
+    "literature/milne-LEC-v2.21-2013.pdf": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077",
+    "literature/chau-arxiv-0710.pdf": "177e9589273c01b2ed507b0d38381b33fdbe919236f39fca680c413be33e3311",
+    "literature/jelonek-1993-nonproper.pdf": "30b497466c1c27923a918db1c7277e90485667647fb3f2d6505f3f2c26ef420e"
+  }
+}

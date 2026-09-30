@@ -384,8 +384,11 @@ packages:
         Consume W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER: descend generic normal parameter degree n,
         preserving literal R; the noncollapsed affine and quadratic normal classes produce complete integrality.
         The remaining primitive pair has both normal degrees >=2 and one >=3 after every target automorphism.
-        Extend the constant-leading elimination mechanism without coefficient-degree cutoffs or prove a lawful
-        actual-source reduction into its covered class. n divides e_chart=s*e_M, not necessarily e_M. Preserve all
+        Consume W16_QUADRATIC_GRAPH_CYCLIC_FINITE_PRODUCER: if m=e_chart-1>=1 and one output is monic quadratic
+        in the normal parameter, the other output degree is arbitrary and complete chart integrality follows.
+        Remove the constant-leading hypothesis without discarding its zeros, or prove a lawful actual-source
+        reduction into a reviewed finite class. A descended exponent m=0 is outside this new theorem.
+        n divides e_chart=s*e_M, not necessarily e_M. Preserve all
         missing primes and source/cover fields. Retain W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION: a uniform
         field-degree-only conductor bound would itself imply JC2 and is not supplied by normalization identities.
         W16_POSITIVE_COORDINATE_SOURCE_FLOW supplies an original complete shear and a crossed retained branch

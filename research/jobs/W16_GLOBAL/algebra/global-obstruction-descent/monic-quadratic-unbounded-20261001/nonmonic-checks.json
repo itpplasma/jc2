@@ -1,0 +1,28 @@
+{
+  "scope": "three declared exact pairs with arbitrary-degree target shears, independent full resultant oracle, and an excluded resonant A control; not a universal proof",
+  "passed": 21,
+  "failed": 0,
+  "checks": [
+    "2: full power Jacobian",
+    "2: outside discriminant resonance",
+    "2: noncollapsed critical line",
+    "2: identity at zero of leading coefficient",
+    "2: whole-ring monic elimination",
+    "2: elimination vanishes",
+    "3: full power Jacobian",
+    "3: outside discriminant resonance",
+    "3: noncollapsed critical line",
+    "3: identity at zero of leading coefficient",
+    "3: whole-ring monic elimination",
+    "3: elimination vanishes",
+    "5: full power Jacobian",
+    "5: outside discriminant resonance",
+    "5: noncollapsed critical line",
+    "5: identity at zero of leading coefficient",
+    "5: whole-ring monic elimination",
+    "5: elimination vanishes",
+    "resonant excluded A: exact discriminant",
+    "resonant excluded A: b remains nonconstant",
+    "deliberate mate mutation fails"
+  ]
+}

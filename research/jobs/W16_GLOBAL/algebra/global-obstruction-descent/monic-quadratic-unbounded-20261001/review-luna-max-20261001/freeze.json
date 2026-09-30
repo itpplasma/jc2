@@ -1,0 +1,38 @@
+{
+  "reviewer": {
+    "requested_model": "gpt-6-luna",
+    "requested_reasoning": "max",
+    "serving_identity_independently_queried": false,
+    "review_artifact": "review.md",
+    "review_artifact_sha256": "e2ff5b6a60c8a0a7d5ecceb7feb29579e26aeee76c8ba554db090927a50aa4ad",
+    "verdict": "PASS WITH SCOPE"
+  },
+  "candidate": {
+    "directory": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001",
+    "base_commit": "aed527cde7167261934a14abffe8ccdc1f21395c",
+    "worktree_patch_sha256": "4c7d49135fd5f5df3ab8be042061d46f14711acb0f9e43291b8fe8e3fd77fab2",
+    "candidate_freeze_sha256": "9c844e99fb9411f202faabf46175712ea478efa632a4c6a7b3cf5729057acd1a",
+    "files": {
+      "result.md": "d056122c9994f1af3c70ee9c113b663df6062cbecbefbacf94de546aea4d342c",
+      "verify.py": "ca505bc52d6ddf1aeb4a1428b8bf433c023fff68ea8dc785cc86fa24d0222eb5",
+      "checks.json": "78e051fe6be0c1eed111fec78be24875327de77602c65afdf4f2c0931e572a95",
+      "candidate.patch": "4c7d49135fd5f5df3ab8be042061d46f14711acb0f9e43291b8fe8e3fd77fab2"
+    }
+  },
+  "premises_read": {
+    "research/AGENTS.md": "69136de0b8f0fc80a2ece2c2c3137f9114fa9744e21f6f45e0ebe2449ea0b83e",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "proof-audit/SKILL.md": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d",
+    "Milne Lectures on Etale Cohomology v2.21 PDF": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077",
+    "Milne local text extraction": "75b2935e87b3afffafffbc0b0a139b789b0c34370f50ff8be4900cb009241afa"
+  },
+  "audit_scope": [
+    "Bounded-target root branches, including constant discriminant and special bounded target values",
+    "Newton horizontal-precursor determinant identity and C(0,c)=0",
+    "Finite etale cyclic cover on W, normalization, Zariski Main Theorem, units and codimension-two extension",
+    "Conditional literal-R reciprocal-source adapter and chart-versus-source exponent distinction",
+    "No universal chart selector, no U3 closure, no JC2 conclusion"
+  ],
+  "method": "Independent reconstruction of the universal proof. The bounded verifier examples were treated as corroboration only; verify.py was not used as proof.",
+  "candidate_bytes": "All frozen candidate file hashes were rechecked before writing this review. Only review.md and this freeze.json were written under review-luna-max-20261001."
+}
