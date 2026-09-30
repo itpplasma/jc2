@@ -1,0 +1,9 @@
+{"l": 1, "D": 37, "new": 39, "piv": 24, "cons": 0, "nfree": 15, "resid": 0, "rdeg": 0, "sec": 0.0}
+{"l": 2, "D": 36, "new": 38, "piv": 23, "cons": 12, "nfree": 30, "resid": 12, "rdeg": 2, "sec": 0.5}
+{"l": 3, "D": 35, "new": 36, "piv": 22, "cons": 14, "nfree": 44, "resid": 26, "rdeg": 3, "sec": 304.1}
+{"l": 4, "D": 34, "new": 34, "piv": 21, "cons": 14, "nfree": 57, "resid": 40, "rdeg": 4, "sec": 326.6}
+{"l": 5, "D": 33, "new": 32, "piv": 20, "cons": 14, "nfree": 69, "resid": 54, "rdeg": 5, "sec": 120.6}
+{"l": 6, "D": 32, "new": 30, "piv": 19, "cons": 14, "nfree": 80, "resid": 68, "rdeg": 6, "sec": 573.2}
+{"l": 7, "D": 31, "new": 28, "piv": 18, "cons": 14, "nfree": 90, "resid": 82, "rdeg": 7, "sec": 2834.2}
+{"l": 8, "D": 30, "new": 25, "piv": 16, "cons": 15, "nfree": 99, "resid": 97, "rdeg": 8, "sec": 11199.7}
+{"l": 9, "D": 29, "new": 24, "piv": 16, "cons": 14, "nfree": 107, "resid": 111, "rdeg": 9, "sec": 42617.5}

@@ -1,0 +1,9 @@
+2026-09-23_22:26:08	L=0	parents=1	ntask=1	array=2876293	merge=2876294	retry=0
+2026-09-23_22:26:43	L=1	parents=1	inline=2876294
+2026-09-23_22:26:44	L=2	parents=1	inline=2876294
+2026-09-23_22:26:48	L=3	parents=53	inline=2876294
+2026-09-23_22:27:23	L=4	parents=1	inline=2876294
+2026-09-23_22:29:58	L=5	parents=1	inline=2876294
+2026-09-24_12:32:07	L=6	parents=272	ntask=272	array=2882949	merge=2882950	retry=0
+2026-09-25_10:28:21	L=7	parents=30	ntask=30	array=2933089	merge=2933090	retry=0
+2026-09-29_11:29:22	L=7	parents=30	ntask=30	array=2976889	merge=2976890	retry=1

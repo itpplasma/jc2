@@ -1,0 +1,34 @@
+{
+  "snapshots": {
+    "acluster": {
+      "kind": "snapshot",
+      "mode": "read existing metadata only; no solver, submit, restart or checkpoint loading",
+      "root": "/home/ert/jc2run/runs",
+      "utc": "2026-09-30T22:43:28.942355+00:00",
+      "queue": {
+        "kind": "queue",
+        "returncode": 0,
+        "rows": [],
+        "stderr": ""
+      }
+    },
+    "scluster": {
+      "kind": "snapshot",
+      "mode": "read existing metadata only; no solver, submit, restart or checkpoint loading",
+      "root": "/home/ert/jc2run/runs",
+      "utc": "2026-09-30T22:43:28.512851+00:00",
+      "queue": {
+        "kind": "queue",
+        "returncode": 0,
+        "rows": [],
+        "stderr": ""
+      }
+    }
+  },
+  "collector_sha256": "ee587b9c6ffe79d72819f79fbed867b2be79ae682d55b49609304cec3abdbdc7",
+  "method": "SSH read-only existing top-level metadata and small logs; 256 MiB process address-space cap; 512 KiB file limit; 64 KiB log-tail limit; checkpoint stat only",
+  "files_collected": 94,
+  "bytes_collected": 135632,
+  "restarts_or_submissions": 0,
+  "scope": "Existing finite-field computations only. Engine statuses do not promote mathematical claims."
+}

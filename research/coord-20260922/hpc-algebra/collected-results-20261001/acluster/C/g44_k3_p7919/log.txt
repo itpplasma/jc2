@@ -1,0 +1,40 @@
+{"l": 1, "D": 12, "new": 14, "piv": 8, "cons": 0, "nfree": 6, "resid": 0, "rdeg": 0, "sec": 0.0}
+{"l": 2, "D": 11, "new": 13, "piv": 7, "cons": 3, "nfree": 12, "resid": 3, "rdeg": 2, "sec": 0.0}
+{"l": 3, "D": 10, "new": 10, "piv": 6, "cons": 5, "nfree": 16, "resid": 8, "rdeg": 3, "sec": 0.0}
+{"l": 4, "D": 9, "new": 9, "piv": 5, "cons": 5, "nfree": 20, "resid": 13, "rdeg": 4, "sec": 0.3}
+{"l": 5, "D": 8, "new": 7, "piv": 4, "cons": 5, "nfree": 23, "resid": 18, "rdeg": 5, "sec": 300.2}
+{"l": 6, "D": 7, "new": 4, "piv": 3, "cons": 5, "nfree": 24, "resid": 23, "rdeg": 6, "sec": 300.2}
+{"l": 7, "D": 6, "new": 3, "piv": 2, "cons": 5, "nfree": 25, "resid": 28, "rdeg": 7, "sec": 0.0}
+{"l": 8, "D": 5, "new": 2, "piv": 1, "cons": 5, "nfree": 26, "resid": 33, "rdeg": 8, "sec": 0.0}
+{"l": 9, "D": 4, "new": 0, "piv": 0, "cons": 5, "nfree": 26, "resid": 38, "rdeg": 9, "sec": 0.1}
+{"l": 10, "D": 3, "new": 0, "piv": 0, "cons": 4, "nfree": 26, "resid": 42, "rdeg": 10, "sec": 0.1}
+{"l": 11, "D": 2, "new": 0, "piv": 0, "cons": 3, "nfree": 26, "resid": 45, "rdeg": 11, "sec": 0.1}
+{"l": 12, "D": 1, "new": 0, "piv": 0, "cons": 2, "nfree": 26, "resid": 47, "rdeg": 11, "sec": 0.1}
+{"l": 13, "D": 0, "new": 0, "piv": 0, "cons": 1, "nfree": 26, "resid": 48, "rdeg": 11, "sec": 0.0}
+special j=21/26 try 1 -> one
+special j=17/26 try 0 -> one
+special j=16/26 try 0 -> one
+special j=16/26 try 1 -> one
+special j=15/26 try 0 -> one
+special j=15/26 try 1 -> one
+special j=14/26 try 0 -> one
+special j=14/26 try 1 -> one
+special j=13/26 try 0 -> one
+special j=12/26 try 1 -> one
+special j=11/26 try 0 -> one
+special j=10/26 try 0 -> one
+special j=10/26 try 1 -> one
+special j=9/26 try 1 -> one
+special j=8/26 try 1 -> one
+special j=7/26 try 1 -> one
+special j=6/26 try 0 -> one
+special j=5/26 try 0 -> one
+special j=5/26 try 1 -> timeout
+special j=4/26 try 0 -> timeout
+special j=4/26 try 1 -> timeout
+special j=3/26 try 0 -> one
+special j=3/26 try 1 -> timeout
+special j=2/26 try 0 -> timeout
+special j=2/26 try 1 -> one
+special j=1/26 try 0 -> timeout
+special j=1/26 try 1 -> timeout

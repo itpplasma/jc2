@@ -1,0 +1,6 @@
+{"l": 1, "D": 52, "new": 54, "piv": 33, "cons": 0, "nfree": 21, "resid": 0, "rdeg": 0, "sec": 0.2}
+{"l": 2, "D": 51, "new": 53, "piv": 32, "cons": 18, "nfree": 42, "resid": 18, "rdeg": 2, "sec": 3.8}
+{"l": 3, "D": 50, "new": 51, "piv": 31, "cons": 20, "nfree": 62, "resid": 38, "rdeg": 3, "sec": 326.6}
+{"l": 4, "D": 49, "new": 49, "piv": 30, "cons": 20, "nfree": 81, "resid": 58, "rdeg": 4, "sec": 546.1}
+{"l": 5, "D": 48, "new": 47, "piv": 29, "cons": 20, "nfree": 99, "resid": 78, "rdeg": 5, "sec": 1677.7}
+{"l": 6, "D": 47, "new": 45, "piv": 28, "cons": 20, "nfree": 116, "resid": 98, "rdeg": 6, "sec": 14201.3}
