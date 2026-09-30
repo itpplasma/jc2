@@ -24,3 +24,12 @@ understated CPU reservations, ordinary exit status, oversized allocations,
 and several individually admissible children exceeding the aggregate budget.
 Only resource handling changed. No mathematical status, checkpoint, or
 scientific result was promoted, deleted, or rerun by this repair.
+
+Deployment and live verification: repaired scripts deployed to both clusters,
+with stopped runs kept stopped. Jobs 21804864 (aCluster) and 3000096
+(sCluster), each 1 CPU / 512 MiB / 3 minutes, completed with exit 0 and
+all five checks passed. The first aCluster test used three 28 MiB allocations,
+which did not reliably exceed its 90 MiB test budget; the allocation oracle
+was corrected to three 35 MiB allocations. Each fits the per-process cap,
+and the allocations alone now exceed the aggregate cap on both platforms.
+The site scheduler configuration itself has not been changed.

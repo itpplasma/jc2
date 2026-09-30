@@ -41,7 +41,7 @@ class MemoryLimits(unittest.TestCase):
         self.assertIn('MemoryError', result.stderr)
 
     def test_aggregate_limit_stops_children_that_fit_individually(self):
-        command = "for i in 1 2 3; do python3 -c 'import os,time; a=bytearray(28*1024*1024); print(\"child:\"+str(os.getpid()),flush=True); time.sleep(10)' & done; wait"
+        command = "for i in 1 2 3; do python3 -c 'import os,time; a=bytearray(35*1024*1024); print(\"child:\"+str(os.getpid()),flush=True); time.sleep(10)' & done; wait"
         result = self.run_shell(command)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('JC2_MEMORY_LIMIT aggregate_rss_mib=', result.stderr)
