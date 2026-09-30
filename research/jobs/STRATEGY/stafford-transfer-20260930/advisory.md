@@ -238,3 +238,12 @@ existence of P, not a new input. The claim that B != 16 would be new is based
 only on the repository's literature audit (`docs/state-of-art-and-novelty.md`),
 which lists no such proof; it is not a priority search. Statements quoted
 from GGV keep their QUOTED-CHECKED status.
+
+## 7. Update: first B2 attack
+
+See `../b2-attack-20260930/result.md`. The matching lemma is proved. So are,
+for all d, the parity rigidity of the homogeneous (mu=0) equation, first-order
+rigidity above weight d-2, and Theorem Q1: if q1 = y^d + mu3, then
+mu2 = mu0 = 0. B2 is thereby reduced to one open lemma, q-rigidity: the
+intermediate coefficients of q1 vanish. New exact computations support it
+through d=7, and they show that the coupling q1(0)=mu3 is necessary.
