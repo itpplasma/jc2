@@ -1,0 +1,33 @@
+{
+  "scope": "six declared finite polynomial pairs, independent resultant integrality controls and collapsed/mutated negatives; no universal theorem verification",
+  "passed": 26,
+  "failed": 0,
+  "checks": [
+    "1,1: full Jacobian",
+    "1,1: noncollapsed boundary",
+    "1,1: constant leading elimination",
+    "1,1: elimination vanishes",
+    "2,2: full Jacobian",
+    "2,2: noncollapsed boundary",
+    "2,2: constant leading elimination",
+    "2,2: elimination vanishes",
+    "3,3: full Jacobian",
+    "3,3: noncollapsed boundary",
+    "3,3: constant leading elimination",
+    "3,3: elimination vanishes",
+    "5,4: full Jacobian",
+    "5,4: noncollapsed boundary",
+    "5,4: constant leading elimination",
+    "5,4: elimination vanishes",
+    "7,5: full Jacobian",
+    "7,5: noncollapsed boundary",
+    "7,5: constant leading elimination",
+    "7,5: elimination vanishes",
+    "nonzero a and degree14 B: full Jacobian",
+    "nonzero a: constant leading elimination",
+    "nonzero a: elimination vanishes",
+    "collapsed control: full power Jacobian",
+    "collapsed control: escaping branch",
+    "mutation violates exact Jacobian"
+  ]
+}

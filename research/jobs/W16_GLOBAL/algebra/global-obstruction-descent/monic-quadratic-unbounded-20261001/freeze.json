@@ -1,0 +1,17 @@
+{
+  "base_commit": "aed527cde7167261934a14abffe8ccdc1f21395c",
+  "worktree_patch_sha256": "4c7d49135fd5f5df3ab8be042061d46f14711acb0f9e43291b8fe8e3fd77fab2",
+  "files": {
+    "result.md": "d056122c9994f1af3c70ee9c113b663df6062cbecbefbacf94de546aea4d342c",
+    "verify.py": "ca505bc52d6ddf1aeb4a1428b8bf433c023fff68ea8dc785cc86fa24d0222eb5",
+    "checks.json": "78e051fe6be0c1eed111fec78be24875327de77602c65afdf4f2c0931e572a95",
+    "candidate.patch": "4c7d49135fd5f5df3ab8be042061d46f14711acb0f9e43291b8fe8e3fd77fab2"
+  },
+  "claim": "Monic quadratic A, arbitrary B normal degree, J=k*u^m m>=1 and noncollapsed critical line imply whole T finite over literal R; proper sector, no selector or JC2 closure",
+  "external_premise": {
+    "url": "https://www.jmilne.org/math/CourseNotes/LEC.pdf",
+    "version": "2.21, 22 March 2013",
+    "theorem": "21.3, printed p.130",
+    "sha256": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077"
+  }
+}
