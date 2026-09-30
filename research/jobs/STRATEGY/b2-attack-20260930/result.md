@@ -1,10 +1,14 @@
 # B2 attack: matching lemma, parity rigidity, and the exact remaining lemma
 
 30 September 2026. Continuation of `../stafford-transfer-20260930/advisory.md`.
-AUTHOR PROOFS below are pending independent review. No proof-graph or
-queue change. **B2, (Res_j) and JC2 remain OPEN.**
+The 1 October independent Luna MAX audit repairs Lemma M(c) and supports
+Theorems P, L and Q1 within their stated scopes; see
+`review-luna-max-20261001/review.md` and `matching-repair.md`.
+The original reviewed input is preserved at main commit `a5adb2f0a`.
+**B2, (Res_j) and JC2 remain OPEN.**
 
-**Outcome in one paragraph.** The matching lemma is proved. By itself it
+**Outcome in one paragraph.** Polynomial matching is exact after the
+negative-resonance repair. By itself it
 reduces nothing, so I pivoted to a parity mechanism. That mechanism proves,
 for every degree, that the homogeneous (mu=0) GGV equation has only the
 trivial polynomial solution. A weighted linearization then proves that every
@@ -62,21 +66,26 @@ coefficient of A.
     is j = 6r - 6r^2 <= 0 or j = -2d - 6r, and j = 0 forces r = 1. The
     exhaustive check covers d <= 2000.
 
-(c) Hence, except at (3, -1/4), a polynomial solution is the unique formal
-    solution, and it exists iff the formal solution terminates. That happens
-    iff a_{-1} = ... = a_{-2d} = 0. For the converse: once these vanish, row
-    -m contains a_{-2d-m} times the nonzero coefficient and nothing else
-    nonzero, so all further tail coefficients vanish by induction.
+(c) For polynomial A, determine a_j in descending order j=2d-1,...,0
+    using (a). In the sole nonnegative resonance (3,-1/4,0), require
+    compatibility of row 2d and impose a_0=-mu3^2/4. After these rows,
+    A*M-V has degree at most 2d-1. Every remaining polynomial row must
+    vanish, and every initial condition must hold. These requirements are
+    necessary and sufficient. Formal Laurent uniqueness and a finite
+    negative-tail termination test are false; `matching-repair.md` gives
+    an exact counterexample at (d,lambda,j)=(3,1/12,-12).
 
 (d) Weights. Give y weight 1, a_j weight 2d-j, and q_i (the coefficient of
     y^i in q1) weight d-i. Give mu3, mu2, mu1, mu0 the weights d, 2d-1, 3d-2,
-    4d-3. Every row is weighted homogeneous, and a_{2d-k} is a weighted
-    polynomial of weight k. mu2 first enters at a_1, mu1 at a_{2-d} and mu0
+    4d-3. Every row is weighted homogeneous. The nonnegative coefficients
+    forced by nonresonant matching are weighted polynomials of their
+    assigned weights. mu2 first enters at a_1, mu1 at a_{2-d} and mu0
     at a_{3-2d}.
 
 (e) At y=0 the coupling q1(0)=mu3 gives g''(u(0),0) = 0 and A(0) = ±mu3^2/4.
-    The recursion there has coefficient (4k-12)A(0), so its unique resonance
-    is k=3. Row y^3 is 2(a2 mu2 - 3mu0) = 0, and **mu0 enters the equation at
+    The recursion there has coefficient (4k-12)A(0); its unique resonance
+    is k=3 when mu3!=0. When mu3=0 that coefficient vanishes at every k.
+    Row y^3 is 2(a2 mu2 - 3mu0) = 0, and **mu0 enters the equation at
     y=0 only in this resonant row.**
 
 The resonance at infinity sits exactly where the one nontrivial family lives:
@@ -127,7 +136,8 @@ coefficients), every solution of the full GGV system has mu2 = mu0 = 0.
 
 *Proof.* Every unknown of weight < d vanishes: q-intermediates by hypothesis,
 their A-partners by injectivity. At weights d+1..2d-1 the smallest possible
-product weight is 2d, so the equations there are linear. Hence alpha = 0 and
+product weight is 2d, so the equations there are linear. Hence the
+A-coefficients in weights d+1..2d-1 vanish and
 mu2 = 0. Then mu0 = a2 mu2/3 = 0 by row y^3. ∎
 
 ## 3. The remaining uniform lemma

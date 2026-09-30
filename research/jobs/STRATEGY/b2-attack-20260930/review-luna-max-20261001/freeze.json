@@ -1,0 +1,22 @@
+{
+  "reviewer_model": "gpt-6-luna",
+  "requested_reasoning_effort": "max",
+  "serving_identity_note": "Model and effort recorded as requested; no independent serving-identity query was made.",
+  "base_commit": "a5adb2f0a4734b463e9224e7070f88ebe5ed6ab9",
+  "candidate_inputs": {
+    "result.md_sha256": "d91fd8eb21c66cc59455614c460826df1f839d22a80620031f8d9c36034ad84b",
+    "result.md_tracked_at_base": true,
+    "matching-repair.md_sha256": "2eb472410f3bcc2bf5ffeca185864313c835cd5eb90cadff90c9c0b74c0f0d09",
+    "matching-repair.md_untracked_at_review": true,
+    "matching-repair_addition_patch_sha256": "85dc9a43e92074c217a99ce2c6bbfb68f54ac8b0084534a0441d437a92b62f6a",
+    "verify_b2.py_sha256": "9cc15fa1c90d65a53826a7908a5a8caa49b1856c0042cf92c1f48bf45e5f292d"
+  },
+  "reviewed_instructions": {
+    "docs/agent/rules.md": "898233ccb3f5a17cece3124c6e4839fa0d7105ebb7ad36cbbc193477069fec63",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "proof-audit/SKILL.md": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d"
+  },
+  "review_sha256": "2b9a47b5aebc01bc1f9ab28f750147c51c19f5b58388439ecafd72a9b6e448dd",
+  "verdict": "REPAIR",
+  "scope": "Negative-resonance counterexample and exact polynomial replacement; Theorems P, L, Q1. No q-rigidity, B2, Res_j, or JC2 closure."
+}
