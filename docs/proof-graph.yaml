@@ -158,6 +158,145 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every fixed hypothetical plane Keller noninverse F of field degree mu>1 and every N>=1, polynomial
+    source coordinates yield a finite primitive projection R[t] with normalization S, at least N ordinary nodes on
+    a retained coordinate-line image, and full coordinate-fibre conductor degree at least 2N. F, literal R and mu
+    are unchanged. A bound depending only on mu and uniform over all these projections would imply JC2; conversely
+    JC2 gives the zero bound.
+  boundary: Conditional amplification, not a numerical noninverse or source exclusion. A uniform field-degree-only
+    bound is not unconditionally refuted. These are retained-line nodes, not missing-boundary nodes, so no U2 node
+    bound is retired. A coordinate regular at any actual missing valuation cannot yield a finite projection because
+    its valuation ring contains R[t] but not S. No U1/U2/U3 terminal is discharged.
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930-repaired/review.md
+  source_ref: 9cb2c96276ba387c380de5693222082adaa5a142
+  source_patch_sha256: b639dcf577248a2b364949166d66b3a48a8e0dd53f3a62a970100126687e2d64
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/result.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/verify.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/checks.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930/candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930-repaired/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930-repaired/freeze.json
+- id: W16_RAMIFIED_POLE_TERMINAL_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Every admitted actual ramified chart has a primitive quotient and whole-intersection-preserving lawful
+    reduction decreasing a lexicographic measure until R or B. R has nu(x)=-q<0, nu(y)>0, beta_e=0, deg(beta)<=q+e-1.
+    B has 2<=q<r, q not dividing r, d=gcd(q,r), a=q/d, b=r/d and d(ab-a-b)<e. Every e=2 B chart is excluded at all
+    source degrees.
+  boundary: Conditional on separately reviewed per-prime source-to-normalizer chart admission. Raw E_chart=s*e_M;
+    primitive e=e_M. R and B for e>=3 remain open. Output degrees and delay are unbounded.
+  review: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/pole-reduction/review-luna-max-20260930/review.md
+  source_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+  source_blob: 3d6c060c155fa9f6f90076ffa306b4cb11237492
+  files:
+  - research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/pole-reduction/review-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/pole-reduction/review-luna-max-20260930/freeze.json
+  applicability_depends_on:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  primary_sources:
+  - MONDAL_KEYFORMS_2016
+  - MONDAL_SIGN_2017
+- id: W16_ALL_RESIDUE_NORMAL_FORM
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Every finite mixed-beta chart has a terminating Vandermonde-defect Laurent basis and exact all-degree
+    minimum formula, including nonprimitive conjugates and transcendental-residue separation. Negative original-source-power
+    cancellation remains a separate membership condition.
+  boundary: Basis termination is not lawful source descent or exclusion. The polynomial-key corollary requires keys
+    in S and their declared negative values.
+  review: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/all-residue-normal-form/review-luna-max-20260930/review.md
+  source_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+  source_blob: a0200c0443ba1f245ee77206cfade2f1d8f19847
+  files:
+  - research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/result.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/all-residue-normal-form/review-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/all-residue-normal-form/review-luna-max-20260930/freeze.json
+- id: W16_SOURCE_END_MATE_CRITERION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every fixed polynomial submersion Q and rational primitive of J(-,Q), a polynomial mate exists exactly
+    when the complete constant principal-part vectors, including zero entries, are diagonal on every fibre. Rational-to-polynomial
+    correction and same-source horizontal extension hold at the frozen hypotheses.
+  boundary: A fixed-Q criterion is not universal exclusion of Q. An actual Keller pair already provides a mate; the
+    criterion supplies no contradiction.
+  review: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/source-end-pole-removal/review-luna-max-20260930/review.md
+  source_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+  source_blob: 7827594d8b2f33cd4665c7126390bcf44ba278de
+  files:
+  - research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/source-end-pole-removal-20260926.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/source-end-pole-removal/review-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/source-end-pole-removal/review-luna-max-20260930/freeze.json
+- id: W16_EXTREMAL_GCD_TERMINAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Every admitted q=2d,r=3d,e=d+1 chart with constant nonzero source Jacobian is excluded, for all d>=1
+    and finite supports. With the R/B reduction, surviving B has e>=3, d<=e-2, q<=2e-4, r<=3e-6 and deg(beta)<=6e-10.
+  boundary: The complete e=d+2 countercontrol defeats repeated same-H divisibility. It is not a constant-J pair or
+    an exclusion of that gap. R and residual B remain open.
+  review: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/extremal-gcd/review-luna-max-20260930/review.md
+  source_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+  source_blob: 1e6002026951d8a324c3fbd714fee3fcaeb67fbb
+  files:
+  - research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/extremal-gcd-margin-20260927/result.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/extremal-gcd/review-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/extremal-gcd/review-luna-max-20260930/freeze.json
+  proof_depends_on:
+  - W16_RAMIFIED_POLE_TERMINAL_REDUCTION
+  primary_sources:
+  - MONDAL_KEYFORMS_2016
+  - MONDAL_SIGN_2017
+- id: W16_RAMIFICATION_GAP_LOCALIZATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Every admitted B terminal has Sigma=d*m-C>0, where L0=ab-a-b, m=e-d*L0, N0=(a-1)r and C is the exact
+    gcd-drop cost. Off-phase support lies in [N0-m+1,N0+m-1], or [N0+1,N0+m-1] if d>=2m-1. The phase-preserving (2:3)
+    strip 1<=m<=d is excluded. The complete all-d countercontrol has a unit Jacobian ideal and an affine normal realization
+    containing the entire source plane as an open subset.
+  boundary: Actual terminal arithmetic uses the reviewed pole/sign adapter. The affine-open control is not target
+    normalization of a Keller pair. Several Jacobians generating the unit ideal are not one constant Jacobian. Only
+    the intersection-only common-factor mechanism is defeated.
+  review: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/ramification-gap/review-luna-max-20260930/review.md
+  source_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+  source_blob: 57df28ce7636e6e06c9561596a5760a66dd1a704
+  files:
+  - research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/ramification-gap-localization-20260927/result.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/ramification-gap/review-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/ramification-gap/review-luna-max-20260930/freeze.json
+  proof_depends_on:
+  - W16_RAMIFIED_POLE_TERMINAL_REDUCTION
+  primary_sources:
+  - MONDAL_KEYFORMS_2016
+  - MONDAL_SIGN_2017
+  - BGV_BOUNDARY_2026
+- id: W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every d>=1 the frozen late-band intersection contains four complete source-polynomial pairs whose
+    Jacobians sum to one. No complex-linear separator annihilating all its brackets can separate one.
+  boundary: The displayed rank-eight exterior lift does not classify its full affine kernel fibre. A four-bracket
+    sum is not a single constant-J pair and excludes no actual source terminal.
+  review: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/four-bracket/review-luna-max-20260930/review.md
+  source_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+  source_blob: 401da3d409cb888ec7570d0ed4fab11258115a96
+  files:
+  - research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/linear-jacobian-span-20260927/result.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/four-bracket/review-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/four-bracket/review-luna-max-20260930/freeze.json
+- id: W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every d>=1 the fixed W_d has 28 independent bracket columns, including the exceptional d=1 minors.
+    Its unique constant fibre has rank eight and violates decomposability. No constant-J pair lies in C+W_d or polynomial
+    recombinations of two selected witness functions.
+  boundary: No reduction of every full-intersection pair to W_d is proved. The two-generator corollary does not cover
+    three or more witness generators. Arbitrary finite source pairs remain open.
+  review: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/witness-extraction/review-luna-max-20260930/review.md
+  source_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
+  source_blob: 4f32a4558d792cbbbadb318590f102e6e83fae5a
+  files:
+  - research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/witness-space-decomposability-20260927/result.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/witness-extraction/review-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/author-packet-reviews-20260927/witness-extraction/review-luna-max-20260930/freeze.json
 - id: POISSON_BOUNDARY_LINEAR_NO_MATE
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For a native constant-nonzero-bracket pair F,G in B2, the restriction pair to L1={q=0,w=1} cannot be injective. In particular no
@@ -1245,8 +1384,14 @@ nodes:
     on actual chart membership and its common-leading-form hypotheses; no universal selector follows. Wave8 also excludes only the exact
     d=1,p=2,q=3,deg(r)=3 same-array profile and aligned d=3,h=2,k=3 quartic profile. The normalized q=3,e=1,t!=0 source intersection is
     excluded at its exact chart scope. Other q=1 profiles, q>1 full-source exclusion, literal-ring integrality production and W16 remain open.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_STRICT_DELTA_ONE_31_ONE_BOTTOM_ZERO_ARRAY, W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING, W16_DELTA_ONE_SQUARE_RESONANCE_FIRST_LAYER_NOGO, W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION, W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL, W16_DELTA_ONE_C2_BOTTOM_RECURRENCE_FIRST_SUPPORT_CUT, W16_DELTA_ONE_C2_FIRST_SUPPORT_ROW_CONTROL, W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL, W16_Q2_BETA_W4_INTERSECTION_EXCLUSION, W16_Q2_E1_ALL_EVEN_BETA_TAILS_EXCLUSION, W16_D1_P2_Q3_DEG3_ROOTWISE_ENDPOINT_EXCLUSION, W16_D3_H2_K3_ALIGNED_QUARTIC_EXCLUSION, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_Q1_N3_BETA_S_DELTA1_TEN_ROW_EXCLUSION]
-  next_test: Use b_e=0 to focus chart work on proving q=1,e=2 entrance or a consumer uniform over residual q,e; eliminate the full strict coefficient arrays on the same pair, retaining c2!=0 and other unresolved profiles. The selected [3,1], delta=1 one-bottom-zero branch is excluded by W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION. Preserve the q>1 source/cover field distinction and the literal-ring integrality gap. The nonresonant simple-root delta=1 branch is excluded by W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION; the resonant line cannot be injective, and the first off-line compatibility package W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL has an exact finite prefix that passes initial constraints but fails later global power/J rows. Continue with higher same-pair coefficients, seeking a uniform obstruction or a fully compatible array. For actually admitted q=2,e=1,beta=w^2 charts, terminal profiles R>d and R=d odd are excluded; the all-even-tail intersection theorem additionally excludes every admitted beta=w^2*a(w^2) with deg(a)>=1. The pure beta=w^2 orbit and actual chart admission remain open. The nonzero-c2 [3,1] continuation passes its first zero-support row in a finite control but fails later; the full same-array system remains open. Actual chart admission and the source-side literal-ring integrality producer remain open.
+    Reviewed arbitrary-pole reduction reaches the full R/B partition; extremal-gcd exclusion and gap localization
+    narrow B uniformly. R and residual B retain unbounded output degrees and delay and remain unsolved.
+  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_STRICT_DELTA_ONE_31_ONE_BOTTOM_ZERO_ARRAY, W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING, W16_DELTA_ONE_SQUARE_RESONANCE_FIRST_LAYER_NOGO, W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION, W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL, W16_DELTA_ONE_C2_BOTTOM_RECURRENCE_FIRST_SUPPORT_CUT, W16_DELTA_ONE_C2_FIRST_SUPPORT_ROW_CONTROL, W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL, W16_Q2_BETA_W4_INTERSECTION_EXCLUSION, W16_Q2_E1_ALL_EVEN_BETA_TAILS_EXCLUSION, W16_D1_P2_Q3_DEG3_ROOTWISE_ENDPOINT_EXCLUSION, W16_D3_H2_K3_ALIGNED_QUARTIC_EXCLUSION, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_Q1_N3_BETA_S_DELTA1_TEN_ROW_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR]
+  next_test: Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
+    B with e>=3, d<=e-2, q<=2e-4, r<=3e-6, deg(beta)<=6e-10 and the reviewed gap bands. Seek a complete-boundary contradiction
+    or source-derived global algebra producer, retaining every missing valuation. Basis termination and fixed-Q mate
+    existence are not source exclusion. Do not repeat phase-preserving divisibility, linear bracket separation or fixed-W
+    extraction without a reviewed reduction of arbitrary source pairs. Preserve literal R and source/cover fields.
   output: research/coord-20260924/queue/w16
   controls: The reviewed all-target-moment/arbitrary-jet control is still nonintegral; its full determinant is not constant. Any invariant also satisfied there is insufficient. Negative-definite graphs give analytic contraction, not the algebraic contraction needed for a key-form criterion.
   consumer: 'The retained-reciprocal endpoint is a contradiction consumer: deriving u-integrality from additional actual-source hypotheses would contradict its negative retained-line valuation. Fixed-pair membership alone cannot supply that integrality. Any use of this endpoint must identify the extra source implication explicitly rather than restate monicity.'
@@ -1641,8 +1786,14 @@ nodes:
     For an actually admitted pure-beta q=2,e=1 chart, an independent review now forces the source Euler x-component
     to have deg_Y U>=3; under the same-source common-leading-form compression this gives ell>=4. This is a lower-complexity
     barrier, not an exclusion of the remaining q=2 pure-beta family.
-  next_test: For the actual pure-beta q=2,e=1 residual, start at the reviewed ell>=4 barrier and the exact B2 intersection, then solve the remaining same-source all-weight Jacobian/membership system; the new weight-convolution packet is author evidence pending review. For other actual q_i>1 charts, combine the terminal source profile G>=3 with every exact membership row and the source Jacobian to prove incompatibility or produce a full compatible array. For q=1, eliminate the remaining nonzero-J R/J/H systems. Conditional multi-prime coefficient exclusion may assume r>=2 and use the reviewed same-source adapter; it needs no universal prime-count theorem, while singleton assembly remains open. Independently, seek a source-side all-order producer of literal reciprocal integrality or an impossible condition on the complete boundary data. Preserve K_source versus K_cover, f versus g, and every actual missing prime; do not repeat common-frame or omitted quotient-map construction.
-  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION]
+    Reviewed arbitrary-pole reduction reaches the full R/B partition; extremal-gcd exclusion and gap localization
+    narrow B uniformly. R and residual B retain unbounded output degrees and delay and remain unsolved.
+  next_test: Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
+    B with e>=3, d<=e-2, q<=2e-4, r<=3e-6, deg(beta)<=6e-10 and the reviewed gap bands. Seek a complete-boundary contradiction
+    or source-derived global algebra producer, retaining every missing valuation. Basis termination and fixed-Q mate
+    existence are not source exclusion. Do not repeat phase-preserving divisibility, linear bracket separation or fixed-W
+    extraction without a reviewed reduction of arbitrary source pairs. Preserve literal R and source/cover fields.
+  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
@@ -3770,6 +3921,19 @@ routes:
     logical_status: incomplete-map
     requires: {all: [COVERING_SOURCE_COVERAGE, COVERING_CASE_ASSEMBLY]}
 sources:
+  MONDAL_KEYFORMS_2016:
+    url: https://msp.org/ant/2016/10-8/ant-v10-n8-p02-p.pdf
+    scope: Theorem 3.17(4), Definition 3.20, Proposition 3.21, printed pp1651-1652; last-key factorization independently
+      checked in the 30 September pole/extremal/gap reviews. Not Theorem 4.1 algebraicity.
+  MONDAL_SIGN_2017:
+    url: https://pinakimondal.org/papers/mmj.pdf
+    scope: Theorem 1.4, printed p229; divisorial semidegree sign on source polynomials from the last key form. Reviews
+      check delta=-nu, delta(x)>0, the complete Puiseux prefix and actual-source adapter.
+  BGV_BOUNDARY_2026:
+    url: https://arxiv.org/pdf/2609.05746v1
+    scope: Corollary 11.4, printed p55; boundary components of a connected affine normal surface containing A2 as a
+      proper open, and X union one component is open affine. Independent affine-source-open adapter, not target normalization
+      of a Keller map.
   MOSKOWICZ18:
     url: https://arxiv.org/pdf/1810.08202v2
     scope: 'Theorems 1.1, 2.6 and 2.7 in characteristic zero. The source-degree adapter is limited to literal polynomial Keller pairs in the stated source coordinates; no chart degree is transferred without an explicit source map.'

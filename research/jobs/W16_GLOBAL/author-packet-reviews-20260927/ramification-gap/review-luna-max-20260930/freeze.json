@@ -1,0 +1,93 @@
+{
+  "frozen_at_utc": "2026-09-30T12:18:04Z",
+  "reviewer_route": {
+    "assigned_by": "controller",
+    "requested_model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "fork_turns": "none",
+    "identity_note": "Recorded from the controller's explicit invocation; no serving-identity query was made."
+  },
+  "repository_context": {
+    "candidate_commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+    "candidate_read_base": "94bca575e258a059e540c23a7d1485723784bedf",
+    "context_head_at_capsule_read": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "candidate_path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/ramification-gap-localization-20260927/result.md",
+    "candidate_git_blob": "57df28ce7636e6e06c9561596a5760a66dd1a704",
+    "candidate_sha256": "cfe2f79523d3ed4d96ad03ff87ae34b7ca52acb3b49163c2118bcb3c27189532",
+    "live_capsule_id": "W16_GLOBAL/author-packet-reviews-20260927/ramification-gap",
+    "capsule_capture_sha256": "75169e70277052280906a3763dfb29eac3de2f081a2dcb03d221e611bacab8ac",
+    "status_capture_sha256": "c5b2fc0562568d889fc3c1c9f024731db1f9ce1aa7b3234f1f53d3e7d789650c",
+    "proof_context_script_blob_at_context_head": "9b11ad3ffca9e429196a007c581c6dff7b228795",
+    "target_blob_at_context_head": "de4fa08a07b74bb7659891830e1619e69a063f3c",
+    "queue_blob_at_context_head": "700efa643b4f129a2a8f0916ffd44181bae43a11",
+    "proof_graph_blob_at_context_head": "6e99a8babf7a5e0913a3a9177eb4fdb389c02401"
+  },
+  "candidate_packet": {
+    "freeze_json_git_blob": "0e0bf04efe32e7b567de67d980fd1621dbc646ce",
+    "freeze_json_sha256": "c4cbc2b695757683f5a69d7ec44fc7b8a439f74740f97a5944473be5ea10b930",
+    "checks_json_git_blob": "ce8220000d7ba731222447dc910bba7c9b88d3bf",
+    "checks_json_sha256": "ad16f383233350e7a9f6a5519a07d6d4f99f66d434e70a98e4581d090f8328a1",
+    "verifier_git_blob": "692d217a5f9078b584ca57158f0bb4e004d56940",
+    "verifier_sha256": "4bc6f18c3c815fb739ea2744c330d98a532e63e48bab73c1466846895ebdb642",
+    "verifier_policy": "Inspected only; not run. Finite checks are corroboration, not the universal proof or independent review."
+  },
+  "conditional_author_inputs_at_read_base": [
+    {
+      "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/extremal-gcd-margin-20260927/result.md",
+      "git_blob": "1e6002026951d8a324c3fbd714fee3fcaeb67fbb",
+      "sha256": "2ba05509fe0fcb484385a6654f1b06a986e70c77cab7269282d05da6d34f3803",
+      "status": "Author proof; not assumed promoted."
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md",
+      "git_blob": "3d6c060c155fa9f6f90076ffa306b4cb11237492",
+      "sha256": "10a93d3068573428dc7ee76303fc090cb4a21902e39462338bc05da7a3fc07af",
+      "status": "Author proof; actual-source coverage and terminal reduction remain conditional."
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/result.md",
+      "git_blob": "a0200c0443ba1f245ee77206cfade2f1d8f19847",
+      "sha256": "945c4f83fb0909ba5a910aa49174dda741dcca0eacc840c6da1dd2fbd851859b",
+      "status": "Author proof; not assumed promoted."
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "git_blob": "6c504ddd3d47b507d49915d98e439d44605e9594",
+      "status": "Project instructions read."
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "git_blob": "99135192ebc4d494189d864072e250a886f88f3d",
+      "status": "Project instructions read."
+    }
+  ],
+  "primary_sources": [
+    {
+      "citation": "Borisov-Gabber-Vasiu, arXiv:2609.05746v1, Corollary 11.4, printed p. 55; header dates v1 to 4 Sep 2026.",
+      "local_path": "literature/borisov-gabber-vasiu-2026-endomorphisms.pdf",
+      "sha256": "814c3f2572f660a47778663384077d6357e9947f1585c1e16372f6cdbe138425",
+      "workspace_status": "Present but ignored and absent from pinned HEAD; exact file frozen by SHA256.",
+      "read_depth": "Corollary 11.4 and its proof; Theorem 11.2 context, printed pp. 52-56."
+    },
+    {
+      "citation": "P. Mondal, Algebraicity of normal analytic compactifications of C^2 with one irreducible curve at infinity, ANT 10 (2016), Theorem 3.17(4), Definition 3.20, Proposition 3.21, printed pp. 1651-1652.",
+      "primary_url": "https://msp.org/ant/2016/10-8/ant-v10-n8-p02-p.pdf",
+      "read_depth": "Statement and key-form factorization; published primary PDF."
+    },
+    {
+      "citation": "P. Mondal, How to Determine the Sign of a Valuation on C[x,y], Michigan Math. J. 66 (2017), Theorem 1.4(1), printed p. 229.",
+      "primary_url": "https://pinakimondal.org/papers/mmj.pdf",
+      "read_depth": "Exact divisorial-semidegree hypothesis and sign equivalence; published primary PDF."
+    },
+    {
+      "citation": "Stacks Project, Tag 035S / Lemma 29.55.11.",
+      "primary_url": "https://stacks.math.columbia.edu/tag/035S",
+      "read_depth": "A Nagata scheme has finite normalization."
+    }
+  ],
+  "review_method": {
+    "independent_work": "Reconstructed the integer identity, both localization bands, the strip argument, the two Jacobians and Bezout identity, and the affine-open/localization argument by hand.",
+    "tests": "No tests or verifier were run; candidate checks were inspected only as corroboration.",
+    "working_tree": "No commit, push, authority edit, or modification of other untracked review artifacts."
+  }
+}

@@ -33,30 +33,32 @@ packages:
   - research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/outer-face-scalar-synchronization-20260926.md
   jobs:
     well-founded-source-reduction:
-      state: open
-      task: On an arbitrary admitted ramified record, construct a source-faithful reduction using the primitive
-        quotient, key-polynomial steps and lawful source/target automorphisms. Prove a well-founded ordinal or integer-tuple
-        measure decreases at EVERY nonterminal step, including interacting beta residues and higher poles. Recompute
-        degrees and delay after each source change. Name and characterize the entire terminal set; a new infinite
-        subclass without control of its complement is not the deliverable. Consume incoming primitive and simple-pole
-        reviews before rebuilding their proofs.
-      next_test: >-
-        Consume the frozen author-packet reviews before using their conclusions. Work on the entire regular-coordinate
-        terminal or the residual two-pole terminal with the complete same P,Q. Do not enlarge the witness space or
-        its two-generator algebra family unless a source-derived reduction of every relevant pair into that family
-        is first proved. One-prime regularity is not membership in the complete target normalization. The one-coordinate
-        integrality attempt in source-global-review-reset-20260927/result.md is blocked, not an inverse criterion.
+      state: narrowed
+      task: Consume the reviewed R/B source reduction, extremal-gcd exclusion and ramification-gap localization. On
+        the same actual plane source and literal R=C[P,Q], prove a uniform exclusion or a further strict lawful reduction
+        of the entire regular-coordinate R terminal or residual B terminal. Preserve complete finite P,Q, every relevant
+        missing prime and unbounded source degrees and delays. A larger witness space is not a continuation unless
+        every relevant source pair is first proved to reduce into it.
+      next_test: 'The seven frozen author-packet reviews are consumed. Use the reviewed lawful R/B reduction and extremal-gcd
+        exclusion: R retains unbounded q with one regular source coordinate; B retains e>=3, q<=2e-4, r<=3e-6 and
+        deg(beta)<=6e-10. Work on either complete terminal with the same P,Q and all relevant missing primes. Do not
+        enlarge the witness space or its two-generator algebra family unless a source-derived reduction of every relevant
+        pair into that family is first proved. One-prime regularity is not membership in the complete target normalization.
+        The one-coordinate integrality attempt in source-global-review-reset-20260927/result.md is blocked, not an
+        inverse criterion.'
       globality:
         kind: theorem
-        claim: Every admissible ramified record admits a strict lawful reduction or belongs to an explicitly characterized
-          terminal set.
+        claim: Every admitted record in one complete remaining R or B terminal is excluded or admits a further strict
+          lawful source reduction.
         quantifiers: All q,e,beta and finite source supports, with no a priori bound on any parameter.
-        gain: Replace unbounded chart-case expansion by a proved terminating reduction on the complete domain.
+        gain: Remove an entire residual branch after the reviewed entrance, rather than rebuilding the terminating
+          reduction or enumerating bounded charts.
         failure: Stop at the first legal move that fails to decrease the measure or loses an actual source hypothesis.
       wait_for_runtime:
       - W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage
     mixed-residue-normal-form:
-      state: open
+      state: done
+      result: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/all-residue-normal-form/review-luna-max-20260930/review.md
       task: Derive an exact original-source intersection normal form for arbitrary finite beta with interacting
         residue classes. Use a finite valuation/key-polynomial chain and prove absence or exact accounting of leading
         cancellations at every step. Seek a uniform curve-contraction or one-variable-image criterion on the resulting
@@ -378,6 +380,11 @@ packages:
         failure: A conclusion also satisfied by the recorded non-Keller matrix control supplies no new source information.
     global-obstruction-descent:
       state: open
+      next_test: >-
+        Consume W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION. A field-degree-only bound uniform over all finite
+        source-coordinate projections would itself imply JC2 and is not supplied by normalization identities.
+        Seek an invariant on complete original-plane boundary/conductor gluing with a source-derived obstruction.
+        A coordinate regular at a missing prime cannot provide a finite R[t] projection; preserve every missing valuation.
       task: For the finite-normalization connection and character approaches, prove the precise descent criterion
         from source base change back to the literal target. Identify all non-faithful/localized steps and retain
         their cokernels instead of assuming them zero. Seek an obstruction class whose vanishing is forced by S=C[x,y]
@@ -433,7 +440,8 @@ packages:
     These capsules neither launch agents nor certify acceptance.
   jobs:
     pole-reduction:
-      state: open
+      state: done
+      result: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/pole-reduction/review-luna-max-20260930/review.md
       candidate: research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md
       candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
       candidate_blob: 3d6c060c155fa9f6f90076ffa306b4cb11237492
@@ -454,7 +462,8 @@ packages:
       wait_for_runtime:
       - W16_BRIDGES/global-constant-field-adapters/mixed-beta-source-reductions-review
     all-residue-normal-form:
-      state: open
+      state: done
+      result: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/all-residue-normal-form/review-luna-max-20260930/review.md
       candidate: research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/result.md
       candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
       candidate_blob: a0200c0443ba1f245ee77206cfade2f1d8f19847
@@ -473,7 +482,8 @@ packages:
         failure: Reject any discarded residue class, tied leading cancellation or termwise substitution for complete
           source polynomiality.
     source-end-pole-removal:
-      state: open
+      state: done
+      result: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/source-end-pole-removal/review-luna-max-20260930/review.md
       candidate: research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/source-end-pole-removal-20260926.md
       candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
       candidate_blob: 7827594d8b2f33cd4665c7126390bcf44ba278de
@@ -491,7 +501,8 @@ packages:
         failure: Reject omitted zero entries, replacement of special-fibre irreducibility by generic irreducibility
           or a hidden source-cover identification.
     extremal-gcd:
-      state: open
+      state: done
+      result: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/extremal-gcd/review-luna-max-20260930/review.md
       candidate: research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/extremal-gcd-margin-20260927/result.md
       candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
       candidate_blob: 1e6002026951d8a324c3fbd714fee3fcaeb67fbb
@@ -508,7 +519,8 @@ packages:
         failure: Reject an invalid key-form sign adapter, nonpolynomial H, leading cancellation or inference that
           the next gap is excluded.
     ramification-gap:
-      state: open
+      state: done
+      result: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/ramification-gap/review-luna-max-20260930/review.md
       candidate: research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/ramification-gap-localization-20260927/result.md
       candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
       candidate_blob: 57df28ce7636e6e06c9561596a5760a66dd1a704
@@ -527,7 +539,8 @@ packages:
         failure: Reject a dropped phase, an invalid threshold, a missing source-open map or a promotion of a weakened
           control to a Keller source.
     four-bracket:
-      state: open
+      state: done
+      result: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/four-bracket/review-luna-max-20260930/review.md
       candidate: research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/linear-jacobian-span-20260927/result.md
       candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
       candidate_blob: 401da3d409cb888ec7570d0ed4fab11258115a96
@@ -545,7 +558,8 @@ packages:
         failure: Reject coefficients left outside brackets, failed source membership or an inference from one rank-eight
           lift to all lifts.
     witness-extraction:
-      state: open
+      state: done
+      result: research/jobs/W16_GLOBAL/author-packet-reviews-20260927/witness-extraction/review-luna-max-20260930/review.md
       candidate: research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/witness-space-decomposability-20260927/result.md
       candidate_ref: b748b5ac9a1cd6c8aa0c63a83ed0c86612415792
       candidate_blob: 4f32a4558d792cbbbadb318590f102e6e83fae5a

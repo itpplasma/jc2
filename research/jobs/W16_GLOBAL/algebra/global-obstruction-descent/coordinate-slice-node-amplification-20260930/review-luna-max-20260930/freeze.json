@@ -1,0 +1,32 @@
+{
+  "reviewed_candidate": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930",
+  "verdict": "REPAIR",
+  "reviewed_at": "2026-09-30",
+  "input": {
+    "base_commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "patch_sha256": "bb2d6629157aedbbffc14d6e5e0a345722ef050598bab33e84855d1ec50c4293",
+    "patch_recipe": "Concatenate git diff --no-index -- /dev/null PATH stdout for the three sorted artifact paths; exit code one means a nonempty patch.",
+    "paths_sorted": [
+      "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/checks.json",
+      "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/result.md",
+      "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/verify.py"
+    ],
+    "artifact_sha256": {
+      "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/checks.json": "6b64dac2822b2509dcb5965b735da8a28f70dc1525c4ec137d750c1cdcadcf84",
+      "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/result.md": "ede933574ec306f40a54e3e85c8f3f93036566db4aa2b26f74bb4116c5b68bf3",
+      "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/verify.py": "456833a1115a11368cb42e46777a62d0a05f5e1c558d6db817beee0fffa0343a"
+    }
+  },
+  "review_artifact": {
+    "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930/review.md",
+    "sha256": "91cc08cd2d27f816aadd025f9761a29e625a2c34c8626a3c262042dd62ef5046"
+  },
+  "invocation": {
+    "requested_assigned_model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "fork_turns": "none",
+    "serving_identity": "not_independently_queried"
+  },
+  "premises": [],
+  "note": "The candidate freeze path array is not lexically sorted; its stated sorted-path recipe reproduces the recorded patch digest."
+}

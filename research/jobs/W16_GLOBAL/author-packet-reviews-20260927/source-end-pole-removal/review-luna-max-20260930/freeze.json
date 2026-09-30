@@ -1,0 +1,83 @@
+{
+  "review_date": "2026-09-30",
+  "verdict": "PASS",
+  "reviewer_role": "fresh independent Luna MAX mathematical proof audit",
+  "candidate": {
+    "path": "research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/source-end-pole-removal-20260926.md",
+    "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+    "blob_sha1": "7827594d8b2f33cd4665c7126390bcf44ba278de",
+    "sha256": "93b32c8456dd58b0340fc2acf3b9c88aa707a53a768b408317999bfa89fdd5b0",
+    "author_read_base": "05b94a30aef87475a8cbce28f4cf482cd09de05f"
+  },
+  "reviewed_scope": [
+    "submersion constant-field argument and geometric generic-fibre integrality",
+    "pole support on all actual source fibre components",
+    "constant full Laurent principal parts with zero entries retained",
+    "diagonal matching iff a polynomial mate exists, plus construction and literal-ring preservation",
+    "same-source horizontal output selector on a finite list of actual missing primes",
+    "horizontal chart regularity using only finite separable extensions of C(T)",
+    "fixed-Q finite-dimensional primitive exactness criterion"
+  ],
+  "frozen_inputs": [
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/result.md",
+      "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+      "blob_sha1": "2e981b8cca073b034259d34de76d52a59ea9e69c",
+      "role": "conditional per-prime actual chart admission; does not select q=1,e=2,beta=w"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md",
+      "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+      "blob_sha1": "468d4cfc56541c7fc43f4394755a01ad65083664",
+      "role": "scoped PASS WITH SCOPE review of per-prime partition; relied on only within that scope"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md",
+      "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+      "blob_sha1": "582559a4460697db7004bbc941ef387f12f6a22e",
+      "role": "conditional same-source chart context; no selected cell or universal exclusion inferred"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md",
+      "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+      "blob_sha1": "eee048b374aa4ac6f2a354cb77740cf63c878c1d",
+      "role": "scoped PASS review; not used to identify source and cover fields"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/rational-slice-family-review/result.md",
+      "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+      "blob_sha1": "2cb444e6b8e2eaaf115284f2a29c1d0563febd7a",
+      "role": "local exactness corroboration; proof independently checked"
+    },
+    {
+      "path": "research/coord-20260926/connector-global-bridges/architecture-fallbacks.md",
+      "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+      "blob_sha1": "fb301bdad9e3c1bf8d0e7b836ef3d6b96b1fdd08",
+      "role": "local C1-C2 exactness statement; corroboration only"
+    }
+  ],
+  "capsule_freeze": {
+    "command": "python3 scripts/proof_context.py job W16_GLOBAL/author-packet-reviews-20260927/source-end-pole-removal",
+    "context_commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "captured_output_sha256": "1f1665982c149c203e862640526c64490fc687dd1c402a6840f6c9ccbb9996c9",
+    "supporting_blobs": {
+      "scripts/proof_context.py": "9b11ad3ffca9e429196a007c581c6dff7b228795",
+      "docs/queue/w16-global.yaml": "700efa643b4f129a2a8f0916ffd44181bae43a11",
+      "docs/proof-graph.yaml": "6e99a8babf7a5e0913a3a9177eb4fdb389c02401",
+      "docs/agent/mathematical-contract.md": "6c504ddd3d47b507d49915d98e439d44605e9594",
+      "docs/agent/rules.md": "99135192ebc4d494189d864072e250a886f88f3d"
+    },
+    "runtime": "proof_context status reported zero running assignments and runtime_observed=false; no scheduler runtime path was supplied. The live collaboration list showed this as the sole source-end review agent; active sibling reviewers had distinct packet tasks.",
+    "same_candidate_review_scan": "No prior review artifact for this exact candidate was present at review start."
+  },
+  "first_bad_bridge": "none",
+  "universal_q_exclusion": "not proved; fixed-Q test is not an exclusion of every possible Q",
+  "external_literature": "No external source or PDF was needed; no novelty claim made.",
+  "reviewer_invocation": {
+    "requested_model": "gpt-6-luna",
+    "requested_reasoning_effort": "max",
+    "fork_turns": "none",
+    "provenance": "controller collaboration.spawn_agent invocation, as reported by the controller",
+    "serving_identity": "not independently queried"
+  }
+}

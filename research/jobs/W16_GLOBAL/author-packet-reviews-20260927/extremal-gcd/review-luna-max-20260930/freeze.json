@@ -1,0 +1,71 @@
+{
+  "review_date": "2026-09-30",
+  "reviewer_assignment": {
+    "requested_model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "fork_turns": "none",
+    "provenance": "Controller spawn invocation; serving identity was not independently queried."
+  },
+  "candidate": {
+    "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+    "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/extremal-gcd-margin-20260927/result.md",
+    "git_blob": "1e6002026951d8a324c3fbd714fee3fcaeb67fbb",
+    "sha256": "2ba05509fe0fcb484385a6654f1b06a986e70c77cab7269282d05da6d34f3803",
+    "declared_read_base": "2e15584d1b1c1efdc465ec657a108627590febb",
+    "declared_read_base_available_in_review_object_database": false,
+    "reproducibility_note": "The candidate and all mathematical input blobs used here are pinned directly at the candidate commit; the unavailable declared read_base object was not needed."
+  },
+  "capsule_and_runtime": {
+    "repository_head": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "lane_queue_blob": "83c9b12792b68c0a10006fdde94b0b79c47a2b93",
+    "proof_graph_blob": "6e99a8babf7a5e0913a3a9177eb4fdb389c02401",
+    "job_id": "W16_GLOBAL/author-packet-reviews-20260927/extremal-gcd",
+    "job_output_sha256": "4a3d0490f2cf86c82bdfea07c65bad766d61c86a1fdf904c879a57bb41ef86c5",
+    "runtime_status_command": "python3 scripts/proof_context.py status",
+    "runtime_status_sha256": "c5b2fc0562568d889fc3c1c9f024731db1f9ce1aa7b3234f1f53d3e7d789650c",
+    "runtime_result": "No running workers; no same-candidate review observed."
+  },
+  "imported_inputs": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md",
+      "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+      "git_blob": "3d6c060c155fa9f6f90076ffa306b4cb11237492",
+      "sha256": "10a93d3068573428dc7ee76303fc090cb4a21902e39462338bc05dc7a3fc07af",
+      "use": "Only supplies the terminal two-pole inequality and source interpretation; remains a separate pending review input."
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/source-global-review-reset-20260927/result.md",
+      "commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+      "git_blob": "80a8579a6c07c5843502bde16a86d14c7d05d7d3",
+      "use": "Review-status context only; confirms the source-pole reduction is in the separate U1 review set."
+    }
+  ],
+  "primary_literature": [
+    {
+      "citation": "P. Mondal, Algebraicity of normal analytic compactifications of C^2 with one irreducible curve at infinity, Algebra & Number Theory 10 (2016), DOI 10.2140/ant.2016.10.1641",
+      "url": "https://msp.org/ant/2016/10-8/ant-v10-n8-p02-p.pdf",
+      "statements": "Theorem 3.17(4), Definition 3.20, Proposition 3.21",
+      "printed_pages": "1651-1652",
+      "accessed": "2026-09-30",
+      "local_copy": false
+    },
+    {
+      "citation": "P. Mondal, How to Determine the Sign of a Valuation on C[x,y], Michigan Mathematical Journal 66 (2017), 227-244",
+      "url": "https://pinakimondal.org/papers/mmj.pdf",
+      "statement": "Theorem 1.4(1), including the strict-positive case in part 2(a)",
+      "printed_page": "229",
+      "accessed": "2026-09-30",
+      "local_copy": false
+    }
+  ],
+  "review_output": {
+    "path": "research/jobs/W16_GLOBAL/author-packet-reviews-20260927/extremal-gcd/review-luna-max-20260930/review.md",
+    "sha256": "6ebbc0d6169b38a49b11d9f2a8ce78ee1ddc3a389d9a46fef825a4e062ede0e6"
+  },
+  "verification": {
+    "mathematical_review": true,
+    "existing_candidate_checks_used_as_proof": false,
+    "tests_run": false,
+    "commit_or_push": false
+  }
+}

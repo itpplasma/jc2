@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "assertions": 58,
+  "groups": [
+    "Hermite versus independent linear oracle",
+    "complete three-point fibres and transverse tangents",
+    "coordinate inverses and finite projection",
+    "primitive node conductor",
+    "automorphism selection gate"
+  ],
+  "scope": "Exact N=1,2 non-Keller controls and one automorphism; no universal theorem certification",
+  "sympy": "1.14.0"
+}

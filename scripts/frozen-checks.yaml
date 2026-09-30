@@ -4127,3 +4127,28 @@ A_20260922_SOURCE_TIME_FORM_ROOT_EXCLUSION:
   provenance: gate-run
   result: PASS
   seconds: 0.66
+W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION:
+  cap_seconds: 120
+  command:
+  - python3 research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/verify.py
+  cwd: .
+  date: '2026-09-30'
+  expect: '"status": "PASS"'
+  files:
+    research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/checks.json: 6b64dac2822b2509dcb5965b735da8a28f70dc1525c4ec137d750c1cdcadcf84
+    research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/freeze.json: be54bb995c4bfdafd5180076c930d6b2c8b01df6e4308367b201faf44dd969bd
+    research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/result.md: c3bbfa3c5581f5820b74a7d5e360fa775cee0f8f2ae70a415b3af504620c7c57
+    ? research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930-repaired/freeze.json
+    : 520d3c4830c290b7099c83edc6b341a3e41af04a9c0b4e2cf4eb375ebb7e76d3
+    ? research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930-repaired/review.md
+    : 53d74d41de1f49af219035368d497ff5d5f81f1a25681561d77283c1afcf0e34
+    ? research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930/candidate.patch
+    : bb2d6629157aedbbffc14d6e5e0a345722ef050598bab33e84855d1ec50c4293
+    ? research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930/freeze.json
+    : a0c6375a6e1855c42194814fee492561c9a8188568160ca5e4638d2d01c9e84a
+    ? research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930/review.md
+    : 91cc08cd2d27f816aadd025f9761a29e625a2c34c8626a3c262042dd62ef5046
+    research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/verify.py: 456833a1115a11368cb42e46777a62d0a05f5e1c558d6db817beee0fffa0343a
+  provenance: gate-run
+  result: PASS
+  seconds: 0.47

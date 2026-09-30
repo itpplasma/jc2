@@ -1,0 +1,65 @@
+{
+  "job": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "universal_target": "U3",
+  "read_base": "9cb2c96276ba387c380de5693222082adaa5a142",
+  "status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "claim": "Every hypothetical plane Keller noninverse has finite primitive source-coordinate projections with arbitrarily large coordinate-fibre conductor degree at unchanged field degree.",
+  "nonclaims": [
+    "No Keller source excluded",
+    "No missing-boundary node bound refuted",
+    "No U1/U2/U3/JC2 closure",
+    "No numerical counterexample or novelty claim"
+  ],
+  "review_input": {
+    "base_commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "patch_sha256": "b639dcf577248a2b364949166d66b3a48a8e0dd53f3a62a970100126687e2d64",
+    "patch_recipe": "Concatenate git diff --no-index -- /dev/null PATH stdout for the three sorted artifact paths; exit code one means a nonempty patch.",
+    "paths": [
+      "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/result.md",
+      "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/verify.py",
+      "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/checks.json"
+    ]
+  },
+  "artifacts": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/result.md": {
+      "sha256": "c3bbfa3c5581f5820b74a7d5e360fa775cee0f8f2ae70a415b3af504620c7c57"
+    },
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/verify.py": {
+      "sha256": "456833a1115a11368cb42e46777a62d0a05f5e1c558d6db817beee0fffa0343a"
+    },
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/checks.json": {
+      "sha256": "6b64dac2822b2509dcb5965b735da8a28f70dc1525c4ec137d750c1cdcadcf84"
+    }
+  },
+  "check": {
+    "status": "PASS",
+    "assertions": 58,
+    "groups": [
+      "Hermite versus independent linear oracle",
+      "complete three-point fibres and transverse tangents",
+      "coordinate inverses and finite projection",
+      "primitive node conductor",
+      "automorphism selection gate"
+    ],
+    "scope": "Exact N=1,2 non-Keller controls and one automorphism; no universal theorem certification",
+    "sympy": "1.14.0"
+  },
+  "author": "controller, no author subagents",
+  "review_requested": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max"
+  },
+  "previous_input": {
+    "patch_sha256": "bb2d6629157aedbbffc14d6e5e0a345722ef050598bab33e84855d1ec50c4293",
+    "patch": "review-luna-max-20260930/candidate.patch",
+    "review": "review-luna-max-20260930/review.md",
+    "verdict": "REPAIR: conditional bound framing and degree-one reduction"
+  },
+  "accepted_review": {
+    "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/review-luna-max-20260930-repaired/review.md",
+    "sha256": "53d74d41de1f49af219035368d497ff5d5f81f1a25681561d77283c1afcf0e34",
+    "input_patch_sha256": "b639dcf577248a2b364949166d66b3a48a8e0dd53f3a62a970100126687e2d64",
+    "scope": "Conditional conductor amplification and regular-coordinate finite-projection obstruction; no source excluded"
+  }
+}

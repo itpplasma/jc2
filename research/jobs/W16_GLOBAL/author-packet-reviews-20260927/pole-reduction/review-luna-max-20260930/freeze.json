@@ -1,0 +1,98 @@
+{
+  "review_id": "W16_GLOBAL/author-packet-reviews-20260927/pole-reduction/review-luna-max-20260930",
+  "review_date": "2026-09-30",
+  "reviewed_at_utc": "2026-09-30 12:24:01 UTC",
+  "verdict": "PASS",
+  "verdict_scope": "Conditional on the admitted actual-source chart and its generically finite map to the same finite normalizer prime; the chart-admission construction is an imported premise and is not recertified here.",
+  "reviewer_route": {
+    "assigned_by": "controller",
+    "invocation": "spawn_agent(model=\"gpt-6-luna\", reasoning_effort=\"max\", fork_turns=\"none\")",
+    "serving_identity_queried": false
+  },
+  "candidate": {
+    "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+    "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-pole-descent-and-terminal-bound-20260926.md",
+    "git_blob": "3d6c060c155fa9f6f90076ffa306b4cb11237492",
+    "content_sha256": "10a93d3068573428dc7ee76303fc090cb4a21902e39462338bc05dc7a3fc07af",
+    "input_mode": "committed candidate at exact commit/blob; no worktree candidate patch"
+  },
+  "capsule": {
+    "job_id": "W16_GLOBAL/author-packet-reviews-20260927/pole-reduction",
+    "command": "python3 scripts/proof_context.py job W16_GLOBAL/author-packet-reviews-20260927/pole-reduction",
+    "captured_output_sha256": "714b4b173b194d2192470b24b8fa9698c7f3d34df944c2b8805adab1eaceb472",
+    "repository_head_at_capture": "9cb2c96276ba387c380de5693222082adaa5a142"
+  },
+  "repository_context": {
+    "base_commit_at_review_start": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "project_rule_blobs": {
+      "AGENTS.md": "9f39e0a6150ec87aa466430dbb890ffc062e626c",
+      "research/AGENTS.md": "6280b1369f4c8fa4e15cdd5fb014fe0a91a17a41",
+      "docs/agent/rules.md": "99135192ebc4d494189d864072e250a886f88f3d",
+      "docs/agent/mathematical-contract.md": "6c504ddd3d47b507d49915d98e439d44605e9594"
+    },
+    "historical_route_ledger_archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7"
+  },
+  "conditional_source_premise": {
+    "source": "S=C[x,y] with L=Frac(S), literal R=C[P,Q] inside S, J(P,Q)=kappa in C*, and A the finite normalizer of R in L",
+    "actual_prime": "M is an actual ramified missing height-one prime; nu is its normalized divisorial valuation and e_M>=2",
+    "admitted_chart": "A chart morphism lambda:Spec C[u,c]->Y=Spec A, generically finite and dominant along u=0 over the same M, with x=u^(-q_c), y=phi(u)+u^(q_c+E_chart)c; tangential residue maps are separable in characteristic zero",
+    "status": "conditional_imported_premise; the algebraic reduction and e_chart=s*e_M adapter are independently reconstructed here, but production of this chart for every actual M is not reviewed"
+  },
+  "literature": [
+    {
+      "key": "M16",
+      "citation": "P. Mondal, Algebra & Number Theory 10 (2016), no. 8, 1639-1682",
+      "title": "Algebraicity of normal analytic compactifications of C^2 with one irreducible curve at infinity",
+      "primary_source_url": "https://msp.org/ant/2016/10-8/ant-v10-n8-p02-p.pdf",
+      "local_copy": "literature/mondal-2016-algebraicity-normal-analytic-compactifications.pdf",
+      "sha256": "5070d27aa07f2aa896c0bb77dd9d106feba9efe7279bae61fc571b6a3ac14be4",
+      "read_depth": "Theorem 3.8; Theorem 3.17(1),(4); Definition 3.20; Proposition 3.21",
+      "printed_pages": "1649-1652",
+      "used_for": "Finite key forms, last-key Puiseux factorization, and degree/value adapter"
+    },
+    {
+      "key": "M17",
+      "citation": "P. Mondal, Michigan Mathematical Journal 66 (2017), no. 2, 227-244",
+      "title": "How to Determine the Sign of a Valuation on C[x,y]",
+      "primary_source_url": "https://pinakimondal.org/papers/mmj.pdf",
+      "local_copy": "literature/mondal-2017-sign-of-valuation.pdf",
+      "sha256": "d0e2f3d0fa88084034b723b42f2c66cdbbe9f387f62cff3735b99d616c0a66f1",
+      "read_depth": "Theorem 1.4 and Remark 1.5",
+      "printed_page": "229",
+      "used_for": "Nonnegative-on-S and positive-on-nonconstants implications for the last key form"
+    },
+    {
+      "key": "BGV-context",
+      "citation": "Borisov-Gabber-Vasiu, arXiv:2609.05746v1",
+      "local_copy": "literature/borisov-gabber-vasiu-2026-endomorphisms.pdf",
+      "sha256": "814c3f2572f660a47778663384077d6357e9947f1585c1e16372f6cdbe138425",
+      "read_depth": "Theorem 11.2, printed pp. 52-53",
+      "role": "Context only; this theorem does not by itself prove the full polynomial chart (1)"
+    }
+  ],
+  "local_cross_checks": [
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/primitive-residue-exact-contact-20260926.md",
+      "commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+      "blob": "3ae892c4c91ce71056d5ebd5b44a2497db74d744",
+      "role": "Provenance cross-check only; primitive quotient independently reconstructed"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-prime-selector-audit-20260926.md",
+      "commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+      "blob": "5ad9bfbb9010712fd9921650d03e3fc266cdfeb8",
+      "role": "Source-selection context only; no source-admission pass is inferred from this audit"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/sources/bgv-local.txt",
+      "commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+      "blob": "16c4e37e2200363a35444d062bf838967f305bc0",
+      "role": "Text extraction cross-check for the locally archived BGV v1 PDF"
+    }
+  ],
+  "review_artifact": {
+    "path": "research/jobs/W16_GLOBAL/author-packet-reviews-20260927/pole-reduction/review-luna-max-20260930/review.md",
+    "sha256": "52a1526881e7345b219eae106eb2b386982a146426026da73d1beda4cd244c8d"
+  },
+  "method": "Independent manual reconstruction; no author checker, verifier, or profile solver was run."
+}

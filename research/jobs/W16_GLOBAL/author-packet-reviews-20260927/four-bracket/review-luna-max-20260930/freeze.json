@@ -1,0 +1,62 @@
+{
+  "review_id": "W16_GLOBAL/author-packet-reviews-20260927/four-bracket/review-luna-max-20260930",
+  "reviewed_on": "2026-09-30",
+  "reviewer": {
+    "assigned_invocation": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "fork_turns": "none",
+      "source": "controller spawn_agent call; invocation accepted"
+    },
+    "serving_identity_independently_queried": false,
+    "note": "Assigned as a Luna review through the explicit available model override."
+  },
+  "candidate": {
+    "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/linear-jacobian-span-20260927/result.md",
+    "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+    "git_blob": "401da3d409cb888ec7570d0ed4fab11258115a96",
+    "sha256": "2914bf91e330eab810821b1a05bf1d5a971763f944554050c5c8204bc666c9df"
+  },
+  "candidate_declared_read_base": "9f656628e52379f1b137da2e68565eb18cebfc28",
+  "capsule": {
+    "id": "W16_GLOBAL/author-packet-reviews-20260927/four-bracket",
+    "task_contract": "docs/queue/w16-global.yaml",
+    "task_contract_checkout_commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "task_contract_git_blob": "700efa643b4f129a2a8f0916ffd44181bae43a11",
+    "scope": "Review the all-d intersection-valued Bezout identity, full polynomial one-form identity and four complete Jacobians; check membership of every argument in I; separate displayed lift rank from the full affine fiber. No new witness or larger coefficient space."
+  },
+  "review_rules_at_checkout": {
+    "checkout_commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "AGENTS.md_blob": "9f39e0a6150ec87aa466430dbb890ffc062e626c",
+    "research/AGENTS.md_blob": "6280b1369f4c8fa4e15cdd5fb014fe0a91a17a41",
+    "docs/agent/rules.md_blob": "99135192ebc4d494189d864072e250a886f88f3d"
+  },
+  "candidate_declared_context_inputs_not_used_as_proof_premises": [
+    {
+      "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/ramification-gap-localization-20260927/result.md",
+      "commit": "9f656628e52379f1b137da2e68565eb18cebfc28",
+      "git_blob": "57df28ce7636e6e06c9561596a5760a66dd1a704"
+    },
+    {
+      "path": "research/coord-20260926/cross-lane-bridges/lemmas.md",
+      "commit": "9f656628e52379f1b137da2e68565eb18cebfc28",
+      "git_blob": "a912512b2b432e575750b042d34e07fe185eafc4"
+    },
+    {
+      "path": "research/jobs/W16/unweighted-residue-primitive-20260925/result.md",
+      "commit": "9f656628e52379f1b137da2e68565eb18cebfc28",
+      "git_blob": "a182358219b1a03e25d176812fb9f0cf0bdbacf6"
+    }
+  ],
+  "sibling_author_packets": {
+    "status": "conditional and not assumed",
+    "use": "No sibling proof or broader source/geometry claim is a premise of this review."
+  },
+  "review_method": {
+    "basis": "Independent manual derivation from the frozen candidate's explicit definitions and polynomial identities.",
+    "candidate_verifier_run": false,
+    "external_literature_used": false,
+    "promotion_or_authoritative_state_change": false
+  },
+  "verdict": "PASS"
+}

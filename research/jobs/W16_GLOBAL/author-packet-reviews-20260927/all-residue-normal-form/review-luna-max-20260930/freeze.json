@@ -1,0 +1,96 @@
+{
+  "review_id": "W16_GLOBAL/author-packet-reviews-20260927/all-residue-normal-form/review-luna-max-20260930",
+  "verdict": "PASS",
+  "review_file": "review.md",
+  "review_sha256": "2fb8057d4af37ac243db1aa0f981217a558dd223e83d01072c3d8cdd2d30e5c2",
+  "uncommitted_evidence_patch": {
+    "base_commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "scope": ["review.md"],
+    "sha256": "e9d8bf6736295c83fc1d233834c92732c9aa246eb7f6ff2e21ee8714fe91a214"
+  },
+  "reviewer_invocation": {
+    "requested_model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "invocation_provenance": "Controller-confirmed collaboration.spawn_agent model override; no separate serving-model identity was queried.",
+    "fresh_independent_review": true,
+    "children_spawned": false
+  },
+  "existing_review_reconciliation": "Before creating this artifact, searched existing research references to the candidate path and blob. No prior independent review of this candidate was found; other packet freezes reference it as an input only. The live agent snapshot showed no other reviewer assigned to this candidate; active sibling reviews cover different scopes.",
+  "candidate": {
+    "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+    "path": "research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/result.md",
+    "blob": "a0200c0443ba1f245ee77206cfade2f1d8f19847",
+    "sha256": "945c4f83fb0909ba5a910aa49174dda741dcca0eacc840c6da1dd2fbd851859b",
+    "author_freeze_blob": "a28fbcb545b0a81fc8cd8a66262c6049c6a189fd",
+    "read_base": "91b938751a052672cebf5c0bf1478ed816e536a6"
+  },
+  "assignment_context": {
+    "controller_head": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "lane_queue_blob": "83c9b12792b68c0a10006fdde94b0b79c47a2b93",
+    "proof_graph_blob": "6e99a8babf7a5e0913a3a9177eb4fdb389c02401",
+    "target_blob": "de4fa08a07b74bb7659891830e1619e69a063f3c",
+    "proof_context_script_blob": "9b11ad3ffca9e429196a007c581c6dff7b228795",
+    "job_capture_sha256": "427093f727c565ec343bfee469458f986dd8a7260b284b6e6760a6749ecdac40",
+    "status_capture_sha256": "c5b2fc0562568d889fc3c1c9f024731db1f9ce1aa7b3234f1f53d3e7d789650c",
+    "queue_status_runtime_observed": false,
+    "queue_status_agents_launched": 0
+  },
+  "live_runtime_reconciliation": "Controller confirmed this worker's gpt-6-luna/max launch. The live agent listing showed no other reviewer assigned to this candidate; active sibling reviews cover different scopes.",
+  "scope": {
+    "claim": "The arbitrary-beta normal form and separate original-source-end condition are exact at every finite support and source degree.",
+    "quantifiers": "All q,e>=1; finite beta in w*C[w]; composite polydromy and nonprimitive support; arbitrary finite source polynomials.",
+    "conditional_corollary_hypotheses": [
+      "N and every B_j belong to S=C[x,y]",
+      "v_j<0 for every j>=1"
+    ],
+    "excluded_inferences": [
+      "No removal of complete negative-x cancellation",
+      "No lawful source descent from Laurent-basis termination",
+      "No terminal nondividing-pair exclusion or U1/W16/JC2 closure"
+    ]
+  },
+  "mathematical_premises": {
+    "imported_sibling_theorems": [],
+    "external_theorems": [],
+    "method": "Direct proof reconstruction from the frozen candidate definitions, Vandermonde identity, interpolation, and polynomial-ring algebra."
+  },
+  "local_literature_read_as_context_only": [
+    {
+      "commit": "91b938751a052672cebf5c0bf1478ed816e536a6",
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-source-reductions-20260926.md",
+      "blob": "c12b66745f18b0a1b2f169a2c3f17043c794fb04"
+    },
+    {
+      "commit": "91b938751a052672cebf5c0bf1478ed816e536a6",
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/mixed-beta-coprime-poles-20260926.md",
+      "blob": "2c3d815fcf0e3c5169d8c8271bd752c9034b8802"
+    },
+    {
+      "commit": "91b938751a052672cebf5c0bf1478ed816e536a6",
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/primitive-residue-exact-contact-20260926.md",
+      "blob": "3ae892c4c91ce71056d5ebd5b44a2497db74d744"
+    },
+    {
+      "commit": "91b938751a052672cebf5c0bf1478ed816e536a6",
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/ramified-pure-beta-descent-20260926.md",
+      "blob": "2cf3498361ecb35005e1153c73129deb60750af9"
+    },
+    {
+      "commit": "91b938751a052672cebf5c0bf1478ed816e536a6",
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/q2-pure-beta-field-transfer/outer-face-scalar-synchronization-20260926.md",
+      "blob": "8fee8284c69b7724ba1afb3825812c321dbc9c45"
+    }
+  ],
+  "verification": {
+    "behavioral_oracle": "Independent mathematical reconstruction",
+    "candidate_checker_run": false,
+    "tests_added_or_run": false,
+    "reason": "Finite checker results are not a universal proof and were not needed for this proof audit."
+  },
+  "authority": {
+    "shared_state_edited": false,
+    "candidate_edited": false,
+    "commit_or_push": false,
+    "promotion": false
+  }
+}

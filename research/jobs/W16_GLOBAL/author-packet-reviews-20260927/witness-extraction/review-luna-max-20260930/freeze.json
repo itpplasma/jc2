@@ -1,0 +1,37 @@
+{
+  "review_id": "W16_GLOBAL/author-packet-reviews-20260927/witness-extraction/review-luna-max-20260930",
+  "reviewer": "fresh independent Luna MAX",
+  "model_provenance": {
+    "source": "controller-reported accepted spawn_agent invocation",
+    "requested_model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "fork_turns": "none",
+    "serving_identity_independently_queried": false
+  },
+  "review_date": "2026-09-30",
+  "candidate": {
+    "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+    "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/witness-space-decomposability-20260927/result.md",
+    "git_blob": "4f32a4558d792cbbbadb318590f102e6e83fae5a"
+  },
+  "imported_inputs": [
+    {
+      "commit": "b748b5ac9a1cd6c8aa0c63a83ed0c86612415792",
+      "path": "research/jobs/W16_GLOBAL/ramified/well-founded-source-reduction/linear-jacobian-span-20260927/result.md",
+      "git_blob": "401da3d409cb888ec7570d0ed4fab11258115a96"
+    }
+  ],
+  "capsule": {
+    "id": "W16_GLOBAL/author-packet-reviews-20260927/witness-extraction",
+    "captured_command": "python3 scripts/proof_context.py job W16_GLOBAL/author-packet-reviews-20260927/witness-extraction",
+    "captured_output_sha256": "f5674c35a24194a84e990ab43ab3fbe1349099b4205942b8f8a31892740ff291",
+    "state_at_review_start": "open",
+    "runtime_at_review_start": "running=0; agents_launched=0"
+  },
+  "worktree": {
+    "base_commit": "9cb2c96276ba387c380de5693222082adaa5a142",
+    "candidate_and_imported_inputs_are_committed": true
+  },
+  "local_literature": "Canonical local literature search found no relevant imported theorem; the candidate uses no external result. No PDF was needed.",
+  "verdict": "PASS WITH SCOPE: fixed W_d and arbitrary polynomial recombinations of two chosen elements only"
+}
