@@ -1,0 +1,343 @@
+diff --git a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/checks.json b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/checks.json
+new file mode 100644
+index 000000000..4a852e5e7
+--- /dev/null
++++ b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/checks.json
+@@ -0,0 +1,82 @@
++{
++  "scope": "declared bounded families and mutations only",
++  "passed": 75,
++  "failed": 0,
++  "checks": [
++    "constant alpha: m=1,ell=1",
++    "constant leading: m=1,ell=1",
++    "descent: n=2,m=1,ell=1",
++    "descent: n=3,m=1,ell=1",
++    "constant alpha: m=1,ell=2",
++    "constant leading: m=1,ell=2",
++    "descent: n=2,m=1,ell=2",
++    "descent: n=3,m=1,ell=2",
++    "constant alpha: m=1,ell=3",
++    "constant leading: m=1,ell=3",
++    "descent: n=2,m=1,ell=3",
++    "descent: n=3,m=1,ell=3",
++    "constant alpha: m=2,ell=1",
++    "constant leading: m=2,ell=1",
++    "descent: n=2,m=2,ell=1",
++    "descent: n=3,m=2,ell=1",
++    "constant alpha: m=2,ell=2",
++    "constant leading: m=2,ell=2",
++    "descent: n=2,m=2,ell=2",
++    "descent: n=3,m=2,ell=2",
++    "constant alpha: m=2,ell=3",
++    "constant leading: m=2,ell=3",
++    "descent: n=2,m=2,ell=3",
++    "descent: n=3,m=2,ell=3",
++    "constant alpha: m=3,ell=1",
++    "constant leading: m=3,ell=1",
++    "descent: n=2,m=3,ell=1",
++    "descent: n=3,m=3,ell=1",
++    "constant alpha: m=3,ell=2",
++    "constant leading: m=3,ell=2",
++    "descent: n=2,m=3,ell=2",
++    "descent: n=3,m=3,ell=2",
++    "constant alpha: m=3,ell=3",
++    "constant leading: m=3,ell=3",
++    "descent: n=2,m=3,ell=3",
++    "descent: n=3,m=3,ell=3",
++    "linear alpha: m=1,ell=1",
++    "two monic certificates: m=1,ell=1",
++    "whole identities: m=1,ell=1",
++    "linear alpha: m=1,ell=2",
++    "two monic certificates: m=1,ell=2",
++    "whole identities: m=1,ell=2",
++    "linear alpha: m=1,ell=3",
++    "two monic certificates: m=1,ell=3",
++    "whole identities: m=1,ell=3",
++    "resonance detected: m=2,ell=1",
++    "linear alpha: m=2,ell=2",
++    "two monic certificates: m=2,ell=2",
++    "whole identities: m=2,ell=2",
++    "linear alpha: m=2,ell=3",
++    "two monic certificates: m=2,ell=3",
++    "whole identities: m=2,ell=3",
++    "linear alpha: m=3,ell=1",
++    "two monic certificates: m=3,ell=1",
++    "whole identities: m=3,ell=1",
++    "resonance detected: m=3,ell=2",
++    "linear alpha: m=3,ell=3",
++    "two monic certificates: m=3,ell=3",
++    "whole identities: m=3,ell=3",
++    "resonance detected: m=4,ell=1",
++    "linear alpha: m=4,ell=2",
++    "two monic certificates: m=4,ell=2",
++    "whole identities: m=4,ell=2",
++    "resonance detected: m=4,ell=3",
++    "linear alpha: m=5,ell=1",
++    "two monic certificates: m=5,ell=1",
++    "whole identities: m=5,ell=1",
++    "linear alpha: m=5,ell=2",
++    "two monic certificates: m=5,ell=2",
++    "whole identities: m=5,ell=2",
++    "linear alpha: m=5,ell=3",
++    "two monic certificates: m=5,ell=3",
++    "whole identities: m=5,ell=3",
++    "collapsed boundary has full positive-dimensional fibre",
++    "constant-term resonance rejects mutation"
++  ]
++}
+diff --git a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/result.md b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/result.md
+new file mode 100644
+index 000000000..5b01f1e98
+--- /dev/null
++++ b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/result.md
+@@ -0,0 +1,174 @@
++# Monomial parameter descent and a complete affine-normal producer
++
++30 September 2026. Controller author; independent review pending.
++Existing job W16_GLOBAL/algebra/global-obstruction-descent; consumer
++W16_SCOPE_ASSEMBLY; universal target U3. No JC2 claim or promotion.
++
++## Claim and scope
++
++Let A,B in C[u,c] satisfy J_(u,c)(A,B)=k*u^(e-1), k!=0, e>=1.
++Let R=C[A,B], F0=C(c), and
++
++  n=[F0(u):F0(A,B)].
++
++This is the generic u-parametrization degree, NOT [C(u,c):Frac(R)],
++source field degree mu, pole q, residue degree f or chart stabilizer g.
++The Jacobian makes R a polynomial ring and at least one component varies
++with u, so n is a finite positive integer.
++
++Theorem 1. n divides e. There are COMPLETE polynomials Abar,Bbar in
++C[v,c] with A=Abar(u^n,c), B=Bbar(u^n,c), and
++
++  J_(v,c)(Abar,Bbar)=(k/n)*v^(e/n-1).
++
++Their generic v-parametrization is birational. The literal ring R is
++unchanged under its displayed embedding in C[u,c]. Moreover
++
++  u integral over R <=> v=u^n integral over R,
++  C[u,c] finite over R <=> C[v,c] finite over R.
++
++Theorem 2. If deg_u A<=1 and c -> (A(0,c),B(0,c)) is nonconstant,
++then C[u,c] is finite over R. Degrees of coefficients, e, and the other
++component are unrestricted. After the descent of Theorem 1, the same
++conclusion holds whenever either component has u-degree n or zero.
++A polynomial target automorphism may precede this test: it preserves R,
++n, nonconstancy, and the power-Jacobian condition up to a constant.
++
++Actual-source consequence: an admitted chart of a hypothetical plane
++Keller source cannot have any target polynomial coordinate of u-degree
++zero or n. Every target automorphism therefore leaves both component
++u-degrees at least 2n. This is a conditional class exclusion, not admission
++of that class for every chart. The primitive residual n=1 with both degrees
++at least two remains open. No source or missing prime is discarded.
++
++Globality: kind theorem; claim all nonprimitive generic normal parameters
++have the displayed monomial descent, and all affine-normal chart pairs
++with noncollapsed boundary produce literal-R integrality; quantifiers all
++complex polynomial pairs with the exact full power Jacobian, arbitrary
++coefficient/output degrees and every admitted source chart; gain a strict
++e decrease for n>1 and a complete integrality producer for the named class;
++failure loss of polynomial coefficients, collapsed boundary, or missing
++source/cover embedding invalidates the corresponding implication.
++
++## 1. Polynomial Luroth and the exact descent
++
++Use the polynomial form of Luroth over F0: an intermediate field generated
++by nonconstant polynomials in u is F0(h), h in F0[u], and its polynomial
++members form F0[h]. Explanation: ordinary Luroth gives a rational field;
++the unique place above infinity of F0[Z], for a component Z nonconstant
++in u, has residue F0 (it is the
++restriction of u=infinity), so choose a rational coordinate with only a
++simple pole there. Its pullback has no finite pole and is a polynomial.
++A and B have no other poles on this rational curve, hence belong to F0[h].
++Make h monic and h(0)=0; deg_u h=n. Write A=p(c,h), B=q(c,h), allowing
++rational c-coefficients only during this field argument. Differentiating
++also those coefficients gives the exact chain rule
++
++  J_(u,c)(A,B)=h_u*(p_h*q_c-p_c*q_h).
++
++The h_c terms cancel. Thus h_u divides k*u^(e-1) in F0[u]. In
++characteristic zero, monicity and h(0)=0 force h=u^n. Consequently all
++u-exponents of A,B are multiples of n; their original polynomial
++c-coefficients are unchanged. The chain rule now reads
++
++  n*u^(n-1)*J_(v,c)(Abar,Bbar)(u^n,c)=k*u^(e-1).
++
++It proves n|e and the claimed Jacobian. By the definition of h the
++parametrization over F0 is now birational. For integrality, v=u^n and u
++is integral over R[v] by Z^n-v; transitivity gives both directions.
++For finiteness, C[u,c] is finite over C[v,c]; conversely C[v,c] is an
++R-submodule of a finite R-module, and R is Noetherian.
++
++## 2. A component independent of u
++
++If A=a(c), then -a'(c)*B_u=k*u^(e-1). Comparing coefficients forces
++a' to be a nonzero constant. Integration gives
++
++  B=-(k/(e*a'))*u^e+b(c).
++
++Thus c belongs to R and u satisfies a monic equation over R. This
++case is finite without needing the noncollapsed-boundary hypothesis.
++
++## 3. Reduce the affine-u case without changing R
++
++Write A=alpha(c)*u+b(c), alpha!=0, and m=e-1. Let j=deg_u B.
++For each j>m its leading coefficient beta_j obeys
++
++  alpha*beta_j'-j*alpha'*beta_j=0.
++
++Hence beta_j=C*alpha^j, C in C, and replacing B by B-C*A^j
++strictly lowers j while preserving R and J. There are finitely many steps.
++When m>=1, the resulting B has j=m, and its top coefficient beta satisfies
++
++  alpha*beta'-m*alpha'*beta=k.                 (L)
++
++If alpha has degree a>=1, a leading comparison shows either
++m*a=deg(beta), or a+deg(beta)=1. In the former case subtract C*A^m
++again to make deg(beta)<m*a; (L) is unchanged. Its nonzero leading
++coefficient now has degree a+deg(beta)-1, so a=1 and beta is constant.
++Thus alpha is constant or linear. For m=0, reduction leaves B=B(c),
++and alpha*B'=k forces alpha constant and B affine; the map is an
++automorphism. It remains to prove finiteness for m>=1.
++
++## 4. Constant alpha
++
++Use coordinates (A,c) on the source. Then
++
++  (B_c)|A=k*alpha^(-m-1)*(A-b(c))^m.
++
++If b is nonconstant of degree ell, integration makes B a degree
++m*ell+1 polynomial in c with a nonzero CONSTANT leading coefficient.
++It gives a monic equation for c over R; then u=(A-b(c))/alpha is
++integral too. If b is constant, integration gives
++B=(k/alpha)*u^m*c+d(A), so u=0 maps to a point. The noncollapsed
++hypothesis removes exactly this alternative.
++
++## 5. Linear alpha: full polynomial finiteness certificates
++
++An affine change of c, with k rescaled accordingly, makes alpha=c.
++Subtract b(0) from A. Write b(c)=c*h(c) and put z=u+h(c).
++This is a polynomial SOURCE coordinate change; A=c*z. The exact
++Jacobian equation becomes
++
++  (c*partial_c-z*partial_v)B=k*(z-h(c))^m.     (E)
++
++The coefficient of z^0*c^0 on the left is zero; therefore h(0)=0.
++The kernel of the displayed derivation is C[c*z]=C[A]. Subtract
++that polynomial part from B; this preserves R. For the remaining B,
++a monomial z^i*c^j has coefficient given by division of the corresponding
++right-hand coefficient by j-i. Resonant terms with j=i must vanish
++since B actually solves (E); none is silently inverted.
++
++If h=0, this gives B=-(k/m)*z^m, up to the removed target polynomial,
++and u=0 maps to a point. Otherwise let ell=deg h>=1. Then B has
++- a pure z^m term with coefficient -k/m;
++- a pure c^(m*ell) term with coefficient k*(-h_ell)^m/(m*ell);
++- every other term z^i*c^j satisfying 0<=i<=m and
++  0<=j<=(m-i)*ell.
++
++Substitute z=A/c into B and multiply B(A/c,c)-B_target by c^m.
++This is a polynomial with highest c-degree m*(ell+1) and nonzero
++CONSTANT leading coefficient from the indicated pure c term; all i>0
++terms have strictly smaller degree. Thus c is integral over R.
++Independently substitute c=A/z and multiply by z^(m*ell). The pure
++z^m term gives highest degree m*(ell+1), again with nonzero constant
++leading coefficient; all other terms have smaller degree. Thus z is
++integral over R. So u=z-h(c) is integral, and the complete source
++C[u,c] is finite over R. No localization is used in the conclusions.
++
++## 6. Return to the actual plane
++
++For an admitted chart retain the embedding of the unchanged S=C[x,y],
++R=C[P,Q], into E=C(u,c), with u^q=1/x and
++J_(u,c)(P(lambda),Q(lambda))=k*u^(e-1). The critical-line image is
++nonconstant because it is the actual finite normalizer's missing prime
++mapping to a target curve. Apply the two theorems to these complete
++chart polynomials. A finite chart gives a monic equation for u over the
++literal R, hence for 1/x=u^q. It is also an equation over S. Normality
++of S in L=C(x,y) would force 1/x into S, a contradiction.
++
++The descent ring C[v,c] lies in E; it is NOT identified with the original
++source S or L. All other missing primes remain untouched. Only the one
++produced reciprocal is used. The explicit residual is n=1 with both
++component normal degrees >=2 after any target automorphism. Neither
++coverage of the excluded class nor that residual has been proved.
+diff --git a/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/verify.py b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/verify.py
+new file mode 100644
+index 000000000..08028a1bc
+--- /dev/null
++++ b/research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/verify.py
+@@ -0,0 +1,69 @@
++#!/usr/bin/env python3
++"""Exact corroboration of the named families; not a universal proof."""
++import json
++from pathlib import Path
++import sympy as S
++
++u, c, z, a, b = S.symbols('u c z a b')
++checks = []
++
++
++def check(label, condition):
++    assert condition, label
++    checks.append(label)
++
++
++def jac(p, q):
++    return S.expand(S.diff(p, u)*S.diff(q, c)-S.diff(p, c)*S.diff(q, u))
++
++
++for m in range(1, 4):
++    for ell in range(1, 4):
++        # Integrate at fixed A independently of the displayed source formula.
++        qa = S.integrate((a-c**ell)**m, c)
++        p = u+c**ell
++        q = S.expand(qa.subs(a, p))
++        check(f'constant alpha: m={m},ell={ell}', jac(p, q) == u**m)
++        cert = S.Poly(qa-b, c)
++        check(f'constant leading: m={m},ell={ell}',
++              not cert.LC().free_symbols)
++        for n in (2, 3):
++            pn, qn = p.subs(u, u**n), q.subs(u, u**n)
++            check(f'descent: n={n},m={m},ell={ell}',
++                  jac(pn, qn) == n*u**(n*(m+1)-1))
++
++for m in range(1, 6):
++    for ell in range(1, 4):
++        rhs = S.Poly((z-c**ell)**m, z, c)
++        resonant = [(powers, coef) for powers, coef in rhs.terms()
++                    if powers[0] == powers[1] and coef]
++        if resonant:
++            check(f'resonance detected: m={m},ell={ell}', m % (ell+1) == 0)
++            continue
++        qz = S.expand(sum(coef*z**i*c**j/S.Integer(j-i)
++                         for (i, j), coef in rhs.terms()))
++        p = c*(u+c**ell)
++        q = S.expand(qz.subs(z, u+c**ell))
++        check(f'linear alpha: m={m},ell={ell}', jac(p, q) == u**m)
++        cert_c = S.Poly(S.cancel(c**m*(qz.subs(z, a/c)-b)), c)
++        cert_z = S.Poly(S.cancel(z**(m*ell)*(qz.subs(c, a/z)-b)), z)
++        check(f'two monic certificates: m={m},ell={ell}',
++              cert_c.degree() == m*(ell+1) and
++              cert_z.degree() == m*(ell+1) and
++              not cert_c.LC().free_symbols and not cert_z.LC().free_symbols)
++        check(f'whole identities: m={m},ell={ell}',
++              S.expand(cert_c.as_expr().subs({a:c*z, b:qz})) == 0 and
++              S.expand(cert_z.as_expr().subs({a:c*z, b:qz})) == 0)
++
++# Noncollapsed critical image is essential: this exact power-Jacobian map
++# has a whole affine line over (0,0), so cannot be finite.
++check('collapsed boundary has full positive-dimensional fibre',
++      jac(u, u**3*c) == u**3 and
++      (u**3*c).subs(u, 0) == 0)
++check('constant-term resonance rejects mutation',
++      S.Poly((z-c-1)**3, z, c).coeff_monomial(1) != 0)
++
++output = {'scope': 'declared bounded families and mutations only',
++          'passed': len(checks), 'failed': 0, 'checks': checks}
++Path(__file__).with_name('checks.json').write_text(json.dumps(output, indent=2)+'\n')
++print(json.dumps({'passed': len(checks), 'failed': 0, 'scope': output['scope']}))

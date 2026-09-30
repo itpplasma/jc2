@@ -1,0 +1,46 @@
+{
+  "reviewer_route": {
+    "requested_model": "gpt-6-luna",
+    "requested_reasoning_effort": "max",
+    "serving_identity_independently_verified": false
+  },
+  "base_commit": "7c37d47a275f48c58e3bc180679018aa89c74e16",
+  "candidate_patch_sha256": "6c9dadf8f5461039ed85ec4554b1222d4648f19473c509eb74937148dc403bca",
+  "reviewed_inputs": [
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/freeze.json",
+      "sha256": "aa7cb7dfc4216dcfe8a227ad8d4785320125527dd632faf80119e58a0de67393"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/result.md",
+      "sha256": "0c6e784c94260df626e9d54c5f1135b67598d68345ab21a7bd3221f467b3461e"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/verify.py",
+      "sha256": "8ccb6b051d6c831e482a272f8bfd1d41c91663383cf3ec967944c17b1be9fe56"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/checks.json",
+      "sha256": "e12d6eeb261901020fb71ba610ea4629f22cd3e0074535c63cda4a0ba4fdf206"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/result.md",
+      "sha256": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md",
+      "sha256": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/ramified-prime-selector-audit-20260926.md",
+      "sha256": "03912a1d180a498e0636e26a319db80c92d8b8f5118d5b47ae0ea1051b87d9e2"
+    },
+    {
+      "path": "research/jobs/W16_BRIDGES/global-constant-field-adapters/all-prime-adapter-coverage/review-ramified-selector-20260926/review.md",
+      "sha256": "2de7c600b270890af347a77853c6c6426c89047fc6a08a4d9bdab879bf4256cc"
+    }
+  ],
+  "review_scope": "Theorem 1 monomial parametrization descent; Theorem 2 affine-normal polynomial-pair finiteness; conditional actual-source reciprocal consequence and its chart/cover fields.",
+  "review_verdict": "PASS WITH SCOPE",
+  "candidate_bytes_preserved": true
+}

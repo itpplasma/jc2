@@ -1,0 +1,15 @@
+{
+  "base_commit": "7c37d47a275f48c58e3bc180679018aa89c74e16",
+  "candidate_patch_sha256": "6c9dadf8f5461039ed85ec4554b1222d4648f19473c509eb74937148dc403bca",
+  "candidate_patch_path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/candidate.patch",
+  "inputs": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/result.md": "0c6e784c94260df626e9d54c5f1135b67598d68345ab21a7bd3221f467b3461e",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/verify.py": "8ccb6b051d6c831e482a272f8bfd1d41c91663383cf3ec967944c17b1be9fe56",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/checks.json": "e12d6eeb261901020fb71ba610ea4629f22cd3e0074535c63cda4a0ba4fdf206"
+  },
+  "status": "AUTHOR; independent review pending",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "job": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "claims": "Theorem 1 exact monomial descent; Theorem 2 complete affine-normal producer; actual-source reciprocal consequence only at named chart class",
+  "residual": "Primitive generic normal parametrization with both target-coordinate normal degrees at least two remains open."
+}

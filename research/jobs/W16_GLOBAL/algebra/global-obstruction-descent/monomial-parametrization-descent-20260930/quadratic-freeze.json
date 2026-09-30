@@ -1,0 +1,16 @@
+{
+  "base_commit": "7c37d47a275f48c58e3bc180679018aa89c74e16",
+  "worktree_patch_sha256": "08a24616cd0f908cfdcb94c6d5e6bb3e7314ab8fcb80d7abde3a89c189cbfd0a",
+  "files": {
+    "result.md": "0c6e784c94260df626e9d54c5f1135b67598d68345ab21a7bd3221f467b3461e",
+    "verify.py": "8ccb6b051d6c831e482a272f8bfd1d41c91663383cf3ec967944c17b1be9fe56",
+    "checks.json": "e12d6eeb261901020fb71ba610ea4629f22cd3e0074535c63cda4a0ba4fdf206",
+    "quadratic.md": "d164f31974b10e1b14fe00792a189bc331416ea9c4d091902af11d03874bb034",
+    "verify_quadratic.py": "417b759b5d4e7cf73f5b435784c41e2fa2744f5ff2e8eadcb10e57553e9d7af0",
+    "quadratic-checks.json": "b8f55ef70ab7a5416b5423ad977c838013863bb857827cbe6d1eb0a98c4721d2",
+    "quadratic-candidate.patch": "08a24616cd0f908cfdcb94c6d5e6bb3e7314ab8fcb80d7abde3a89c189cbfd0a",
+    "review-luna-max-20260930/review.md": "b8c1d724f85dc064f5a4723afbf19f721195a9533ab5ae045c209b6a234f8b27",
+    "review-luna-max-20260930/freeze.json": "445d560759e4112c9d2bc65c779d27de6a5ddda13e36a9a31be5c58fea1da7e6"
+  },
+  "claim": "Quadratic-normal uniform finiteness; dependency affine-normal producer reviewed PASS WITH SCOPE; no JC2 closure"
+}

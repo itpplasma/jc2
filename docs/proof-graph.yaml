@@ -158,6 +158,41 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every A,B in C[u,c] with J=k*u^(e_chart-1), k!=0, the generic u-parametrization degree n over C(c)
+    divides e_chart; A,B belong to C[u^n,c] and descend to a birational parameter with exponent e_chart/n, preserving
+    literal R and u-integrality. After that descent a noncollapsed critical line forces the full chart ring finite
+    over R whenever one parameter degree is at most one, or both are at most two; the original chart is finite
+    as well. These class producers allow arbitrary coefficient degrees.
+  boundary: Universal monomial descent and named complete integrality producers only. An actual admitted hypothetical
+    Keller chart must, after every target automorphism, have both u-degrees at least 2n and one at least 3n. Higher
+    primitive normal degrees remain open; no selector puts every chart in the finite class. n divides e_chart=s*e_M,
+    not necessarily e_M. Source S,L are never identified with the descended chart carrier; one forbidden reciprocal
+    suffices only after integrality has been produced. JC2 and U1/U2/U3 remain OPEN.
+  next_test: Extend the constant-leading elimination mechanism to higher primitive normal degrees without coefficient-degree
+    cutoffs, or prove an actual-source-preserving reduction into the covered class. Preserve literal R, full power
+    Jacobian, every prime and the source/cover distinction.
+  applicability_depends_on:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/review-quadratic-luna-max-20260930/review.md
+  source_ref: 7c37d47a275f48c58e3bc180679018aa89c74e16
+  source_patch_sha256: 08a24616cd0f908cfdcb94c6d5e6bb3e7314ab8fcb80d7abde3a89c189cbfd0a
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/result.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/verify.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/checks.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/review-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/review-luna-max-20260930/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/quadratic.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/verify_quadratic.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/quadratic-checks.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/quadratic-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/quadratic-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/review-quadratic-luna-max-20260930/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/review-quadratic-luna-max-20260930/freeze.json
 - id: W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every fixed hypothetical plane Keller noninverse F of field degree mu>1 and every N>=1, polynomial
@@ -1386,8 +1421,12 @@ nodes:
     excluded at its exact chart scope. Other q=1 profiles, q>1 full-source exclusion, literal-ring integrality production and W16 remain open.
     Reviewed arbitrary-pole reduction reaches the full R/B partition; extremal-gcd exclusion and gap localization
     narrow B uniformly. R and residual B retain unbounded output degrees and delay and remain unsolved.
-  evidence_refs: [A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_STRICT_DELTA_ONE_31_ONE_BOTTOM_ZERO_ARRAY, W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING, W16_DELTA_ONE_SQUARE_RESONANCE_FIRST_LAYER_NOGO, W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION, W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL, W16_DELTA_ONE_C2_BOTTOM_RECURRENCE_FIRST_SUPPORT_CUT, W16_DELTA_ONE_C2_FIRST_SUPPORT_ROW_CONTROL, W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL, W16_Q2_BETA_W4_INTERSECTION_EXCLUSION, W16_Q2_E1_ALL_EVEN_BETA_TAILS_EXCLUSION, W16_D1_P2_Q3_DEG3_ROOTWISE_ENDPOINT_EXCLUSION, W16_D3_H2_K3_ALIGNED_QUARTIC_EXCLUSION, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_Q1_N3_BETA_S_DELTA1_TEN_ROW_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR]
-  next_test: Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
+    Reviewed monomial parameter descent preserves literal R and divides the chart exponent by n; affine and
+    quadratic normal classes now have complete finiteness producers. The unrestricted primitive higher-degree
+    complement remains open.
+  evidence_refs: [W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, A_20260922_W16_SOURCE_ADMISSION_AND_DEGREE_COVERAGE, W16_Q1_TWO_CHART_INTERSECTION, W16_RESULTANT_DIRECT_MONICITY_NOGO, W16_Q_GREATER_ONE_INTERSECTION, W16_EXACT_J_KEYFORM_REDUCTION, W16_TERMINAL_KEYFORM_COEFFICIENT_CHECKPOINT, W16_ALL_R_EQUALITY_STRICTNESS, W16_STRICT_COMMON_POWER_RESIDUAL, W16_STRICT_DELTA_ONE_ODE, W16_STRICT_DELTA_ONE_ODE_SHAPES, W16_STRICT_DELTA_ONE_EXACT_SYSTEM, W16_STRICT_DELTA_ONE_POWER_SUBCASES, W16_STRICT_DELTA_ONE_DESCENT_NOGO, W16_STRICT_DELTA_ONE_ZERO_J_CONTROL, W16_DELTA_ONE_XI_NO_ADDITIONAL_SEPARATOR, W16_STRICT_DELAYED_KUMMER_EXACTNESS, W16_STRICT_DELAYED_HOMOGENEOUS_CHAIN, W16_STRICT_DELAYED_COMMON_ROOT_NETWORK, W16_STRICT_DELAYED_PPOWER_RESONANCES, W16_DELAY_BOUND_ZERO_J_FAMILY, W16_STRICT_TAIL_D2_R3_CONTROL, W16_FIRST_FORCING_D2_R3_PROFILE_REMAINS_OPEN, W16_LOWER_EQUALITY_ONE_ROOT, W16_EQUALITY_LOWER_MEMBERSHIP_FRAGMENT, W16_POSITIVE_M_EQUALITY_FULL_JACOBIAN_NOGO, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_STRICT_WRONSKIAN_DIVISOR, W16_STRICT_WRONSKIAN_VERTICAL_CONTENT, W16_INTRINSIC_INTERSECTION_SYZYGIES_NOGO, W16_RESULTANT_FIXED_PREFIX_NOGO, W16_CHART_TRANSPORT_CORRECTED, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_STRICT_DELTA_ONE_C2_ENDPOINT_REDUCTION, W16_STRICT_DELTA_ONE_31_ONE_BOTTOM_ZERO_ARRAY, W16_DELTA_ONE_SIMPLE_ROOT_R1_BOUND, W16_DELTA_ONE_QUINTIC_ROOT_ARRAY_NARROWING, W16_DELTA_ONE_SQUARE_RESONANCE_FIRST_LAYER_NOGO, W16_GWOZDZIEWICZ_ONE_BOTTOM_ZERO_EXCLUSION, W16_Q2_E1_ALL_ROW_DEGREE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_NONRESONANT_LINE_EXCLUSION, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_LINE_NOGO, W16_DELTA_ONE_SIMPLE_ROOT_RESONANT_OFFLINE_PREFIX_CONTROL, W16_DELTA_ONE_C2_BOTTOM_RECURRENCE_FIRST_SUPPORT_CUT, W16_DELTA_ONE_C2_FIRST_SUPPORT_ROW_CONTROL, W16_Q2_E1_RESIDUAL_SUBLEADING_CONTROL, W16_Q2_BETA_W4_INTERSECTION_EXCLUSION, W16_Q2_E1_ALL_EVEN_BETA_TAILS_EXCLUSION, W16_D1_P2_Q3_DEG3_ROOTWISE_ENDPOINT_EXCLUSION, W16_D3_H2_K3_ALIGNED_QUARTIC_EXCLUSION, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_Q1_N3_BETA_S_DELTA1_TEN_ROW_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR]
+  next_test: Consume the reviewed monomial descent and normal-degree producers while preserving their higher-degree
+    complement. Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
     B with e>=3, d<=e-2, q<=2e-4, r<=3e-6, deg(beta)<=6e-10 and the reviewed gap bands. Seek a complete-boundary contradiction
     or source-derived global algebra producer, retaining every missing valuation. Basis termination and fixed-Q mate
     existence are not source exclusion. Do not repeat phase-preserving divisibility, linear bracket separation or fixed-W
@@ -1788,12 +1827,16 @@ nodes:
     barrier, not an exclusion of the remaining q=2 pure-beta family.
     Reviewed arbitrary-pole reduction reaches the full R/B partition; extremal-gcd exclusion and gap localization
     narrow B uniformly. R and residual B retain unbounded output degrees and delay and remain unsolved.
-  next_test: Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
+    Reviewed monomial parameter descent preserves literal R and divides the chart exponent by n; affine and
+    quadratic normal classes now have complete finiteness producers. The unrestricted primitive higher-degree
+    complement remains open.
+  next_test: Consume the reviewed monomial descent and normal-degree producers while preserving their higher-degree
+    complement. Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
     B with e>=3, d<=e-2, q<=2e-4, r<=3e-6, deg(beta)<=6e-10 and the reviewed gap bands. Seek a complete-boundary contradiction
     or source-derived global algebra producer, retaining every missing valuation. Basis termination and fixed-Q mate
     existence are not source exclusion. Do not repeat phase-preserving divisibility, linear bracket separation or fixed-W
     extraction without a reviewed reduction of arbitrary source pairs. Preserve literal R and source/cover fields.
-  evidence_refs: [W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
+  evidence_refs: [W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.

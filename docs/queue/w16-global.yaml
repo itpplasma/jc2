@@ -381,10 +381,13 @@ packages:
     global-obstruction-descent:
       state: open
       next_test: >-
-        Consume W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION. A field-degree-only bound uniform over all finite
-        source-coordinate projections would itself imply JC2 and is not supplied by normalization identities.
-        Seek an invariant on complete original-plane boundary/conductor gluing with a source-derived obstruction.
-        A coordinate regular at a missing prime cannot provide a finite R[t] projection; preserve every missing valuation.
+        Consume W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER: descend generic normal parameter degree n,
+        preserving literal R; the noncollapsed affine and quadratic normal classes produce complete integrality.
+        The remaining primitive pair has both normal degrees >=2 and one >=3 after every target automorphism.
+        Extend the constant-leading elimination mechanism without coefficient-degree cutoffs or prove a lawful
+        actual-source reduction into its covered class. n divides e_chart=s*e_M, not necessarily e_M. Preserve all
+        missing primes and source/cover fields. Retain W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION: a uniform
+        field-degree-only conductor bound would itself imply JC2 and is not supplied by normalization identities.
       task: For the finite-normalization connection and character approaches, prove the precise descent criterion
         from source base change back to the literal target. Identify all non-faithful/localized steps and retain
         their cokernels instead of assuming them zero. Seek an obstruction class whose vanishing is forced by S=C[x,y]
