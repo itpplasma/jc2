@@ -1,0 +1,18 @@
+{
+  "base_commit": "bc82132897b4b05d34e5d23f8315fc8a547db243",
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "candidate": {
+    "result.md": "c092c9f009f4c640ab22895370adc6170d9e35616a9b938579a6de4162faf292",
+    "verify.py": "ace17878ae1d5db6035d069c83ac2e81dd274ed77a0f49eaba3e1fa908b90925",
+    "checks.json": "ce6b72768048bcc3fc0876290f02b2d4881531c94ed12da6792d363d0fc05c12"
+  },
+  "inputs": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "442a0b612bf2745c2f6ac5f42d0995076976e973328d646cc0f8ceef3cb1011f",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/coord-20260926/proof-paths/w16-assembly.md": "9830e9b197dcf5cbac48eb528e576ad84e85ef0c443e53da2156f7658e8a5d10",
+    "research/jobs/W16_GLOBAL/ramified/mixed-residue-normal-form/result.md": "945c4f83fb0909ba5a910aa49174dda741dcca0eacc840c6da1dd2fbd851859b",
+    "research/a1-20260922/frontier-max/proof.md": "4b825d72d9144b3ac3ef0bf9496d0ed1fe551e4d5fc6f9575cd29df716dea605",
+    "research/a1-20260922/frontier-max/review-luna-20260922/review.md": "c694a9d975f3305e76bfb94c03cc1e7a17458150b7e0d3b87d3dbbb6d0b6301f"
+  }
+}

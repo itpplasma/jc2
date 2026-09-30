@@ -1,0 +1,11 @@
+{
+  "base_commit": "bc82132897b4b05d34e5d23f8315fc8a547db243",
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inputs": {
+    "boundary-cover.md": "30c3426e4c1721d88dacb3866fdf5842f3bd02c63f6f3ca84e7ced4c32c8e3d8",
+    "result.md": "c092c9f009f4c640ab22895370adc6170d9e35616a9b938579a6de4162faf292",
+    "freeze.json": "21b81f4be5ffd9cd724a85d0c3c44f5d33c77619fb9c0559b1d7b0000f0484d3",
+    "review.md": "da836f97c5829f4ff121f88695b85cda39ec8bf73b469b5503e7af960ce1ec46",
+    "review-freeze.json": "f8d66c2f28a789581f6ec54a02a9801ae2b6d42e67dba7c3bdad8ab3581facfd"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "reviewed_base_commit": "bc82132897b4b05d34e5d23f8315fc8a547db243",
+  "reviewed_worktree_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reviewer_requested_setting": "gpt-6-luna MAX; serving identity not independently queried",
+  "verdict": "PASS WITH SCOPE",
+  "review": "branch-review.md",
+  "review_sha256": "4159c9b9dd0b27ff6faa578b3e4c74df16525d1284aa2315ad8be7a95646e0a5",
+  "inputs_sha256": {
+    "branch-defect.md": "df750238023d0bd30d1ac9f16c43d40f6f0f1eae636e4310e83388d2e4a0e5b1",
+    "branch-freeze.json": "6ec6007d7bf8da6409f1d70f5173309cd997cf1f1093c3c969b3394e241c1489",
+    "boundary-cover.md": "30c3426e4c1721d88dacb3866fdf5842f3bd02c63f6f3ca84e7ced4c32c8e3d8",
+    "boundary-cover-freeze.json": "28efcf7f132b4f2533cd5eaab6812bca244e8e24d180a1611b705cf1f02cb789",
+    "source-flow/result.md": "c092c9f009f4c640ab22895370adc6170d9e35616a9b938579a6de4162faf292",
+    "source-flow/freeze.json": "21b81f4be5ffd9cd724a85d0c3c44f5d33c77619fb9c0559b1d7b0000f0484d3",
+    "source-flow/review.md": "da836f97c5829f4ff121f88695b85cda39ec8bf73b469b5503e7af960ce1ec46",
+    "source-flow/review-freeze.json": "f8d66c2f28a789581f6ec54a02a9801ae2b6d42e67dba7c3bdad8ab3581facfd",
+    "repo/docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "repo/docs/proof-graph.yaml": "442a0b612bf2745c2f6ac5f42d0995076976e973328d646cc0f8ceef3cb1011f",
+    "repo/docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "repo/research/coord-20260926/proof-paths/w16-assembly.md": "9830e9b197dcf5cbac48eb528e576ad84e85ef0c443e53da2156f7658e8a5d10",
+    "repo/literature/chau-arxiv-0710.pdf": "177e9589273c01b2ed507b0d38381b33fdbe919236f39fca680c413be33e3311",
+    "proof-audit/SKILL.md": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d"
+  }
+}

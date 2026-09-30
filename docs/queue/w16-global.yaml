@@ -388,6 +388,10 @@ packages:
         actual-source reduction into its covered class. n divides e_chart=s*e_M, not necessarily e_M. Preserve all
         missing primes and source/cover fields. Retain W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION: a uniform
         field-degree-only conductor bound would itself imply JC2 and is not supplied by normalization identities.
+        W16_POSITIVE_COORDINATE_SOURCE_FLOW supplies an original complete shear and a crossed retained branch
+        factor on actual positive-coordinate charts; at the moving boundary its cover residue degree is one.
+        This is a reusable source structure, not a U3 producer. No implication forces the retained defect to
+        vanish, and the flow need not preserve literal R. Do not replace target descent by boundary preservation.
       task: For the finite-normalization connection and character approaches, prove the precise descent criterion
         from source base change back to the literal target. Identify all non-faithful/localized steps and retain
         their cokernels instead of assuming them zero. Seek an obstruction class whose vanishing is forced by S=C[x,y]
