@@ -43,3 +43,27 @@ Children/reviewers never push. Leads may fast-forward push only their assigned
 state/rules/scripts. Refresh `main` before every push; never force, reset,
 clean, stash others' work or overwrite stale history. See
 `docs/agent/repo-safety.md`.
+
+## Cluster resources and stopped campaigns
+
+Never submit memory-heavy single-CPU jobs on acluster or scluster. Every
+Slurm job, array task, merge and child solver must have explicit positive
+memory and CPU reservations before submission. Reserve at least one CPU
+per 8 GiB; a job expected to use about 50 GiB needs at least 8 CPUs and
+64 GiB, including headroom. Bound concurrency by the total reserved memory
+and CPUs, not the number of tasks alone.
+
+These clusters use CR_CORE and do not reliably enforce memory reservations.
+An explicit --mem request is insufficient: enforce a hard per-process memory
+limit and an aggregate process-tree memory watchdog, with a working budget
+at most 90% of the reservation. Use the existing hpc-algebra resource guard;
+fail closed if the limits are missing or cannot be enforced. An OOM or
+resource stop is an incomplete computation, never an emptiness verdict.
+See research/coord-20260922/hpc-algebra/RESOURCE_INCIDENT_20261001.md.
+
+The existing A/B/C campaigns on acluster and scluster are stopped. Collect
+and preserve their existing results and checkpoints only. Do not restart,
+resume, requeue, resubmit or create dependent jobs unless Chris explicitly
+changes this instruction. Collection must not launch solvers or merge/resume
+scripts. Read metadata and logs with bounded memory; do not deserialize huge
+checkpoints on login nodes or copy them into Git.
