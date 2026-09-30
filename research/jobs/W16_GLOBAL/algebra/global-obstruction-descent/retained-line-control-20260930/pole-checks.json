@@ -1,0 +1,13 @@
+{
+  "scope": "bounded original-source Laurent expansions; the all-target assertion uses the written proof",
+  "passed": 7,
+  "checks": [
+    "P actual leading pole and residue",
+    "Q actual leading pole and residue",
+    "h actual leading pole and residue",
+    "g actual leading pole and residue",
+    "wrong cancellation coefficient rejected",
+    "mixed degree18 leading residue survives",
+    "mixed degree30 leading residue survives"
+  ]
+}

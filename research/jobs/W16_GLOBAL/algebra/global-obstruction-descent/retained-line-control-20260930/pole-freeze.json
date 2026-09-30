@@ -1,0 +1,13 @@
+{
+  "base_commit": "6c300bc50c061096a4eb4802557b70a87882acf7",
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "candidate": {
+    "no-polynomial-target.md": "f32d9279dd5f3469100da1772d633bb57b91bb35ffa899418d8462eaf73ddee0",
+    "verify_poles.py": "b82ebd0f90c5535ebd46068e2806f61f9a31433d0900b5aed88c514d5a0a535f",
+    "pole-checks.json": "cab2102d90391f3462f83942d94a58f1be8d4c110f3206704772913e06c14d70"
+  },
+  "inputs": {
+    "result.md": "b964a35f86584c06439dfd1f0a96b892bcecc30d4a0a2d8d3eb8be07dfbf3ebe",
+    "freeze.json": "d0c10b17ba89101d083a38332a9854c2b85711b93cc8f2df6aa5848ee52fcee5"
+  }
+}

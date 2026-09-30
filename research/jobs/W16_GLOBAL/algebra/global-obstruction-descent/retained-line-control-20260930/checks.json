@@ -1,0 +1,24 @@
+{
+  "scope": "exact Laurent-source countercontrol, not a polynomial plane source",
+  "passed": 18,
+  "checks": [
+    "finite cubic relation",
+    "normalizer determinant",
+    "source coordinate determinant",
+    "full original Laurent determinant",
+    "source inverse x",
+    "source inverse c",
+    "complete branch pullback",
+    "missing cusp parametrization",
+    "retained factor crossed",
+    "source shear equals lifted translation",
+    "flow x coordinate",
+    "flow y coordinate",
+    "volume preserved by flow",
+    "exact primitive u coefficient",
+    "exact primitive c coefficient",
+    "P retained line pole",
+    "Q retained line pole",
+    "wrong full determinant rejected"
+  ]
+}

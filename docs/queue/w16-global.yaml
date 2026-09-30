@@ -392,6 +392,10 @@ packages:
         factor on actual positive-coordinate charts; at the moving boundary its cover residue degree is one.
         This is a reusable source structure, not a U3 producer. No implication forces the retained defect to
         vanish, and the flow need not preserve literal R. Do not replace target descent by boundary preservation.
+        W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO defeats that weakened structural consumer even with full
+        constant Jacobian on a Laurent source: every nonconstant target polynomial has a retained y=0 pole.
+        Finite shear saturation gives an integral invariant, not the forbidden reciprocal. The original
+        polynomial-source extension premise and whole reciprocal-chart adapter remain indispensable.
       task: For the finite-normalization connection and character approaches, prove the precise descent criterion
         from source base change back to the literal target. Identify all non-faithful/localized steps and retain
         their cokernels instead of assuming them zero. Seek an obstruction class whose vanishing is forced by S=C[x,y]

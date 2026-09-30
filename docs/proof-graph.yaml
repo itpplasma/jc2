@@ -158,6 +158,40 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: The exact Laurent source C[x,y,y^(-1)] with x=u^(-2)+u*c, y=u and target
+    P=u+c^2, Q=u*c+(2/3)c^3 has full source Jacobian -1, finite cubic normalizer C[u,c],
+    a complete volume-preserving shear y*partial_x translating the missing line, a cusp
+    nonproper curve and a transverse retained branch factor. Nevertheless every nonconstant
+    element of literal R=C[P,Q] has a pole at the deleted source line y=0, so R intersect
+    C[x,y]=C. A rank-six basis proves this for arbitrary target polynomial degree.
+  boundary: Scoped no-go for the weakened structural consumer allowing Laurent sources. It neither
+    refutes the original polynomial-plane source-flow theorem nor excludes actual Keller pairs.
+    Finite closure under shear derivatives is the full normalizer and produces integral u=y;
+    this is not the reciprocal 1/x, which has a retained source pole. Whole polynomial-source
+    extension and actual whole reciprocal-chart admission cannot be dropped. JC2 and U3 remain OPEN.
+  next_test: A new closing implication must use extension across the retained coordinate line or
+    another actual-source premise violated by this control. Do not replace that premise by the
+    full determinant, complete flow, exact primitive or finite differential saturation alone.
+  evidence_refs: [W16_POSITIVE_COORDINATE_SOURCE_FLOW]
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/pole-review.md
+  source_ref: 6c300bc50c061096a4eb4802557b70a87882acf7
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/README.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/result.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/verify.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/checks.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/review-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/no-polynomial-target.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/verify_poles.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/pole-checks.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/pole-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/pole-review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/retained-line-control-20260930/pole-review-freeze.json
 - id: W16_POSITIVE_COORDINATE_SOURCE_FLOW
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every actual positive-coordinate reciprocal chart x=u^(-q), y=phi(u)+u^(q+e_chart)c
@@ -1876,7 +1910,7 @@ nodes:
     or source-derived global algebra producer, retaining every missing valuation. Basis termination and fixed-Q mate
     existence are not source exclusion. Do not repeat phase-preserving divisibility, linear bracket separation or fixed-W
     extraction without a reviewed reduction of arbitrary source pairs. Preserve literal R and source/cover fields.
-  evidence_refs: [W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
+  evidence_refs: [W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.

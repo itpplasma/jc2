@@ -1,0 +1,17 @@
+{
+  "base_commit": "6c300bc50c061096a4eb4802557b70a87882acf7",
+  "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "candidate": {
+    "result.md": "b964a35f86584c06439dfd1f0a96b892bcecc30d4a0a2d8d3eb8be07dfbf3ebe",
+    "verify.py": "5d1d06aa804bfb9ff83076cadf75b0c7c6bd48cdee70c111e1b219d323ffdc70",
+    "checks.json": "2fe2b2160122f59643377084cefa9bf805249f0a0484401280a388745576b73e"
+  },
+  "inputs": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/proof-graph.yaml": "ef038531ff9a7b19c31a0a2ae2d08629ba22303c8bcdc80b6ae1838d45f92047",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/result.md": "c092c9f009f4c640ab22895370adc6170d9e35616a9b938579a6de4162faf292",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/branch-defect.md": "df750238023d0bd30d1ac9f16c43d40f6f0f1eae636e4310e83388d2e4a0e5b1",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/branch-review.md": "4159c9b9dd0b27ff6faa578b3e4c74df16525d1284aa2315ad8be7a95646e0a5"
+  }
+}
