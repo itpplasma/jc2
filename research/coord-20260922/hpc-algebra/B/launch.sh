@@ -5,10 +5,10 @@
 # J=0 branches die when the J != 0 inequation enters.
 # usage: bash launch.sh [CAP]     requires $RUNS/smokeB/SMOKE_PASS
 source ~/jc2run/hpc-algebra/env.sh
-CAP=${1:-25}
+CAP=${1:-4}
 [ -f $RUNS/smokeB/SMOKE_PASS ] || { echo "smoke test not passed"; exit 1; }
 grep -v '^#' $HPC/B/shapes.tsv | cut -f1 | while read F; do
   R=$RUNS/B/$F; mkdir -p $R
-  [ -f $R/config.json ] || echo "{\"family\": \"$F\", \"name\": \"B$F\", \"sq\": false, \"msolve\": true, \"ms_timeout\": 120, \"lend\": 1000000, \"cap\": $CAP, \"cpus\": 1, \"mem\": \"12G\", \"task_time\": \"3-00:00:00\"}" > $R/config.json
+  [ -f $R/config.json ] || echo "{\"family\": \"$F\", \"name\": \"B$F\", \"sq\": false, \"msolve\": true, \"ms_timeout\": 120, \"lend\": 1000000, \"cap\": $CAP, \"cpus\": 2, \"mem\": \"12G\", \"task_time\": \"3-00:00:00\"}" > $R/config.json
   bash $HPC/A/start.sh $R $F
 done

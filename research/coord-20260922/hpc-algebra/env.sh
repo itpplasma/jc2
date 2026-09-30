@@ -10,3 +10,6 @@ export PYTHONUNBUFFERED=1
 if [ -n "$SLURM_JOB_ID" ] && [ -d /tmp ]; then
   export TMPDIR=/tmp/jc2_${SLURM_JOB_ID}_${SLURM_ARRAY_TASK_ID:-0}; mkdir -p $TMPDIR
 fi
+
+# Fail closed if the site does not enforce the requested memory.
+source "$(dirname "${BASH_SOURCE[0]}")/resource_limits.sh" || exit 64

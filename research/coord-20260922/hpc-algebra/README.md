@@ -31,7 +31,7 @@ Engine: Lemma S (`cex-shape-search/proof.md` s.1), same exact rule solver
 (`solver2.py`), ported as follows.
 
 - Each layer is a Slurm array with one task per open branch, capped at 1000 tasks
-  (above that, round robin) and `%75` concurrency per chain. A dependent merge job
+  (above that, round robin) and an explicit concurrency cap per chain (default `%8`). A dependent merge job
   writes `ck/L{L}.jsonl.gz` and submits the next layer.
 - msolve: every branch with residual equations gets a Rabinowitsch GB of its
   connected variable block. GB = 1 kills the branch, and linear or small quadratic
@@ -114,7 +114,7 @@ Resume after preemption, node failure or a STOP.
   them as `unresolved` in `summary.jsonl`. `touch RUNDIR/STOP` stops a chain after its
   current layer.
 - C: resubmit the array index, e.g.
-  `sbatch --array=IDX --mem=16G $HPC/C/array.sbatch`. `fullspace.py` resumes from
+  `sbatch --array=IDX --cpus-per-task=8 --mem=64G $HPC/C/array.sbatch`. `fullspace.py` resumes from
   `state.json.gz`, and a finished task exits at once because `result.json` exists.
 - All array tasks use `--requeue`.
 
@@ -127,3 +127,26 @@ depth, free parameters). On a cluster: `python3 $HPC/A/collect.py $RUNS/A/*`,
 `python3 $HPC/A/collect.py $RUNS/B/*`, `python3 $HPC/C/collect.py`.
 Storage guard: a chain stops (DONE = STORAGE CAP) once one layer checkpoint exceeds
 1.5 GB. Only the last two layers are kept.
+
+## Enforced resources (October 1, 2026)
+
+The aCluster/sCluster `CR_CORE` configuration does not reserve memory as a
+consumable resource. A request alone did not constrain the JC2 jobs: active
+8–16 GiB requests reached roughly 372–540 GiB peak RSS. See
+`RESOURCE_INCIDENT_20261001.md`; the runaway jobs and their dependent merges
+were cancelled, and checkpoints retained. The affected A chains have STOP
+files and are not resumed by this repair.
+
+Every algebra batch entry sources `resource_limits.sh` through `env.sh`.
+It requires explicit memory, reserves at least one CPU per 8 GiB, and enforces
+a kernel address-space limit per process plus aggregate RSS monitoring of the
+batch process tree. The budget is 90% of requested memory; exceeding it is a
+resource failure, never an algebraic verdict. New A tasks default to 8 CPUs,
+64 GiB, and eight concurrent tasks. C uses 8 CPUs/64 GiB or 12 CPUs/96 GiB,
+with array concurrency four or two. Existing A/B configuration values also
+receive the CPU floor before submission.
+
+Run `python3 -m unittest discover -s lib -p test_memory_limits.py -v` for
+behavioral allocation checks before deployment. Site-wide memory enforcement
+would additionally require Slurm administrator configuration; this repair
+works without it and changes no system settings.

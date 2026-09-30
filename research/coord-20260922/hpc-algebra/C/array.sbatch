@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -J jc2C -p compute -c 2 -t 21-00:00:00 --requeue
+#SBATCH -J jc2C -p compute -c 8 --mem=64G -t 21-00:00:00 --requeue
 # Campaign C array element: full completion space, one (k, prime) per task (tasks.tsv).
 # Resumable: fullspace.py restarts from OUTDIR/state.json.gz.
 source ~/jc2run/hpc-algebra/env.sh
