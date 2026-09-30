@@ -146,3 +146,23 @@ print('PASS pure-ODE family A=kappa*u^2, d=2..7 (both kappa)')
 # with the GGV initial conditions only kappa=-1, d=3 survives: q1 = y^3 + mu3, A = -q1^2/4
 check('d=3 family satisfies the full GGV conditions',
       sp.expand(ggv_residual(-(y**3 + m3)**2/4, y**3 + m3, 0, 0, 0, m3)) == 0)
+
+# 7. Perfect-square form: ODE <=> N^2 = M.
+u_ = sp.Function('u')(y)
+Nsq = u_**2 + m3*u_/2 - Af
+Msq = (y/3)*Af*(2*Af.diff(y) + m2) + (m3**2/4 - m2*y)*u_**2 - m1*y**2*u_ - m0*y**3
+ode_u = Af*(4*y*Af.diff(y) - 6*Af + sp.diff(g(Z), Z, 2).subs(Z, u_)) - 6*g(u_)
+check('perfect-square form: ODE = -6(N^2 - M)', sp.expand(ode_u + 6*(Nsq**2 - Msq)) == 0)
+
+# 8. Theorem C core: q-rigid, mu3=1, A in C[s], s=y^d: 4 d s A A_s = 6(A-u^2)(A-u(u+1)).
+s, al, be = sp.symbols('s alpha beta')
+for d in range(2, 12):
+    As = al*s**2 + be*s - sp.Rational(1, 4)
+    us = -(1 + s)/2
+    eq = sp.expand(4*d*s*As*sp.diff(As, s) - 6*(As - us**2)*(As - us*(us + 1)))
+    sols = sp.solve([eq.coeff(s, k) for k in range(5)], [al, be], dict=True)
+    if d == 3:
+        assert sols == [{al: -sp.Rational(1, 4), be: -sp.Rational(1, 2)}], sols
+    else:
+        assert sols == [], (d, sols)
+print('PASS Theorem C core: only d=3, A=-(1+s)^2/4 (d=2..11)')

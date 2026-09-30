@@ -1,11 +1,19 @@
 # B2 attack: matching lemma, parity rigidity, and the exact remaining lemma
 
 30 September 2026. Continuation of `../stafford-transfer-20260930/advisory.md`.
+<<<<<<< HEAD
 The 1 October independent Luna MAX audit repairs Lemma M(c) and supports
 Theorems P, L and Q1 within their stated scopes; see
 `review-luna-max-20261001/review.md` and `matching-repair.md`.
 The original reviewed input is preserved at main commit `a5adb2f0a`.
 **B2, (Res_j) and JC2 remain OPEN.**
+=======
+AUTHOR PROOFS below are pending independent review. No proof-graph or
+queue change. **B2, (Res_j) and JC2 remain OPEN.** An independent adversarial review
+(fresh context, own sympy/msolve checks; summarized in section 6) passed
+Lemmas N, I and S and Theorems P, L, Q1 and the reduction; Lemma M was
+repaired as marked. Theorem C was added after that review.
+>>>>>>> 42ee99f3d (Classify GGV solutions modulo q-rigidity and record independent review)
 
 **Outcome in one paragraph.** Polynomial matching is exact after the
 negative-resonance repair. By itself it
@@ -66,6 +74,7 @@ coefficient of A.
     is j = 6r - 6r^2 <= 0 or j = -2d - 6r, and j = 0 forces r = 1. The
     exhaustive check covers d <= 2000.
 
+<<<<<<< HEAD
 (c) For polynomial A, determine a_j in descending order j=2d-1,...,0
     using (a). In the sole nonnegative resonance (3,-1/4,0), require
     compatibility of row 2d and impose a_0=-mu3^2/4. After these rows,
@@ -74,6 +83,17 @@ coefficient of A.
     necessary and sufficient. Formal Laurent uniqueness and a finite
     negative-tail termination test are false; `matching-repair.md` gives
     an exact counterexample at (d,lambda,j)=(3,1/12,-12).
+=======
+(c) Hence rows 4d-1 down to 2d determine a_{2d-1}, ..., a_0 uniquely from
+    (q1, mu, lambda). At (3, -1/4), a_0 is instead fixed by the IC
+    a_0 = -mu3^2/4. A polynomial solution with leading coefficient lambda
+    exists iff the remaining rows 2d-1, ..., 0 vanish for this A. Degree
+    < 2d is impossible, because the term (3/8)y^(4d) of V must be matched. [Repaired
+    after independent review: an earlier version phrased (c) through a
+    formal Laurent tail. That tail has resonances at negative indices, for
+    example d=12, lambda=-1/12, j=-12, so its uniqueness and termination
+    claim was false. Nothing below uses the tail.]
+>>>>>>> 42ee99f3d (Classify GGV solutions modulo q-rigidity and record independent review)
 
 (d) Weights. Give y weight 1, a_j weight 2d-j, and q_i (the coefficient of
     y^i in q1) weight d-i. Give mu3, mu2, mu1, mu0 the weights d, 2d-1, 3d-2,
@@ -82,11 +102,20 @@ coefficient of A.
     assigned weights. mu2 first enters at a_1, mu1 at a_{2-d} and mu0
     at a_{3-2d}.
 
+<<<<<<< HEAD
 (e) At y=0 the coupling q1(0)=mu3 gives g''(u(0),0) = 0 and A(0) = ±mu3^2/4.
     The recursion there has coefficient (4k-12)A(0); its unique resonance
     is k=3 when mu3!=0. When mu3=0 that coefficient vanishes at every k.
     Row y^3 is 2(a2 mu2 - 3mu0) = 0, and **mu0 enters the equation at
     y=0 only in this resonant row.**
+=======
+(e) Assume mu3 != 0. At y=0 the coupling q1(0)=mu3 gives g''(u(0),0) = 0 and A(0) = ±mu3^2/4.
+    The recursion there has coefficient (4k-12)A(0), so its unique resonance
+    is k=3. Under the IC q1'(0)=0, A(0)=-mu3^2/4 and A'(0)=mu2, row y^3 is
+    2(a2 mu2 - 3mu0) = 0; this identity also holds when mu3=0. **mu0 enters
+    the equation at y=0 only in this resonant row.** When mu3 = 0 the
+    recursion at y=0 degenerates instead.
+>>>>>>> 42ee99f3d (Classify GGV solutions modulo q-rigidity and record independent review)
 
 The resonance at infinity sits exactly where the one nontrivial family lives:
 d=3, lambda=-1/4, q1 = y^3 + mu3, A = -q1^2/4. It is the only solution
@@ -134,11 +163,68 @@ unknowns vanish. This proves:
 **Theorem Q1 (AUTHOR PROOF, all d).** If q1 = y^d + mu3 (no intermediate
 coefficients), every solution of the full GGV system has mu2 = mu0 = 0.
 
-*Proof.* Every unknown of weight < d vanishes: q-intermediates by hypothesis,
+*Proof.* The only IC used are a_1 = mu2 and q1'(0) = 0. Every unknown of weight < d vanishes: q-intermediates by hypothesis,
 their A-partners by injectivity. At weights d+1..2d-1 the smallest possible
 product weight is 2d, so the equations there are linear. Hence the
 A-coefficients in weights d+1..2d-1 vanish and
 mu2 = 0. Then mu0 = a2 mu2/3 = 0 by row y^3. ∎
+
+## 2b. Classification modulo q-rigidity, and equivalent forms (AUTHOR PROOFS)
+
+**Lemma S (perfect-square form; exact).** With N = u^2 + mu3 u/2 - A,
+
+    A*M - V = -6 (N^2 - M_S),
+    M_S = (y/3) A (2A' + mu2) + (mu3^2/4 - mu2 y) u^2 - mu1 y^2 u - mu0 y^3.
+
+So every solution makes M_S a perfect square. At mu=0 this is Theorem P's
+identity. When mu3 = mu1 = 0 the quartic in u behind this identity is even,
+and the condition splits into two nested square conditions.
+
+**Theorem C (classification modulo q-rigidity).** Let d >= 3 and suppose
+q1 = y^d + mu3. (For d = 2, q1'(0)=0 already forces q1 = y^2 + mu3, and the
+exact computation of section 4 shows only the trivial solution.)
+Then every solution of the full GGV system is either the trivial solution
+(mu=0, q1=y^d, A=lambda y^(2d)) or the d=3 family
+(q1 = y^3+mu3, A = -q1^2/4, mu2=mu1=mu0=0).
+
+*Proof.* Theorem Q1 gives mu2 = mu0 = 0. For mu1 (weight 3d-2), row d+2 is
+3mu1 plus products of total weight 3d-2. Theorem Q1's proof shows every
+unknown of weight in (0,2d) other than mu3 and alpha_d vanishes. The only
+products of weight 3d-2 built from mu3, alpha_d and unknowns of weight >= 2d
+would need a factor of weight d-2 or 2d-2, and both lie in the vanishing
+ranges when d >= 3. So mu1 = 0.
+
+If mu3 = 0, then mu = 0 and Theorem P gives the trivial solution.
+
+If mu3 != 0, normalize mu3 = 1. For zeta^d = 1, A(zeta y) solves the same
+equation with the same u, mu and leading coefficient lambda. By Lemma M(c) it
+equals A(y). At (d, lambda) = (3, -1/4) the free coefficient a_0 is fixed by
+the IC, so uniqueness still holds. Hence A = alpha s^2 + beta s - 1/4 with
+s = y^d. The ODE becomes the identity
+
+    4 d s A A_s = 6 (A - u^2)(A - u(u+1)),   u = -(1+s)/2.
+
+Its s^0 coefficient gives beta(d-3) = 0. If d != 3, then beta = 0, the s^2
+coefficient forces alpha = 1/4, and the s^3 coefficient becomes d/2 = 0, a
+contradiction. If d = 3, the coefficient equations have the unique solution
+alpha = -1/4, beta = -1/2 (the root alpha = 1/12 fails the s^1 equation). ∎
+
+**Proposition R (equivalent forms of q-rigidity).**
+
+(i) *Isolated point, branch mu3 = 0.* Every coordinate has positive weight,
+so the weight torus contracts every solution to the trivial solution x*.
+Hence q-rigidity, and with it B2, in this branch is equivalent to x* being
+an isolated point of the solution set. That is a formal-deformation
+question at x*. Its tangent space is spanned by the q1-intermediate
+directions (Theorem L).
+
+(ii) *Finite symmetry.* Normalize mu3 = 1. The residual group mu_d acts by
+q_i -> z^(-i) q_i, mu2 -> z^(-1) mu2, mu1 -> z^(-2) mu1 and
+mu0 -> z^(-3) mu0, and it fixes lambda. A fixed solution is q-rigid.
+In branch mu3 = 0, normalize mu2 = 1: mu_{2d-1} acts and fixed solutions are
+trivial. Hence q-rigidity is equivalent to every solution being fixed by
+this residual finite group. It would follow, for instance, from uniqueness of
+the solution for each lambda.
 
 ## 3. The remaining uniform lemma
 
@@ -177,7 +263,8 @@ for the tested coordinate was added.
 | Full GGV, radical of the eliminated mu-ideal (Singular) | 2, 3 (both branches), 4 (mu3=0) | (mu0, mu1, mu2) |
 | ODE with only q1 monic, q1(0)=mu3 (no A-IC, no q1'(0)=0) | 3, 4, 5 | mu2 = 0 forced |
 | same | 2 | mu2 != 0 occurs (so the IC are needed at d=2) |
-| same | 3 | mu0 != 0 occurs (so row y^3 with the IC is needed) |
+| same | 3 | mu0 != 0 occurs (so row y^3 with the IC is needed); the solution is q1=y^3+1, A=-u^2+1/2 |
+| same, testing q-rigidity (each intermediate q_i != 0 separately) | 3, 4 (both branches) | empty: the bare coupled ODE is q-rigid |
 | q1(0) and mu3 decoupled | 2, 3 | mu2 != 0 occurs |
 
 At d=3, mu3=1, the full GGV system with the IC has no solution with mu0 != 0.
@@ -199,3 +286,24 @@ behind Theorem P, and the kappa-family.
    splits as 6(A - u^2)(A - u(u+mu3)). The IC should force d = 3.
 3. **Review and formalization.** Send Theorems P, Q1 and L to independent
    review. Theorem P is short enough to formalize in `jc2-formal`.
+
+## 6. Independent review record
+
+Scope: a fresh-context adversarial referee, which re-derived the proofs and
+ran its own sympy and msolve checks.
+
+- Lemma N, the square identity: PASS.
+- Lemma M: PASS-WITH-REPAIR. Part (c) is repaired in place; parts (a), (b)
+  and (d) were re-derived by hand. Resonance requires 8lambda^2(6-4j) = 3,
+  so j <= 1, and j >= 0 leaves only (3, -1/4, 0).
+- Lemma M(e): PASS-WITH-REPAIR. The hypotheses are now stated.
+- Theorem P: PASS.
+- Theorem L: PASS. At (3, -1/4) the weight-2d block is injective only
+  after adding the linearized IC alpha_0 = 0.
+- Theorem Q1: PASS. The referee's independent msolve test with
+  q1 = y^d + mu3 found no solution with mu2 != 0 or mu0 != 0 for
+  d = 2..6 and mu3 in {0,1}; the positive control recovered the d=3 family.
+- The reduction q-rigidity implies B2: PASS.
+
+Theorem C and Proposition R were written after this review and still need
+one.
