@@ -381,19 +381,18 @@ packages:
     global-obstruction-descent:
       state: open
       next_test: >-
-        Consume W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER: descend generic normal parameter degree n,
-        preserving literal R; the noncollapsed affine and quadratic normal classes produce complete integrality.
-        The remaining primitive pair has both normal degrees >=2 and one >=3 after every target automorphism.
-        Consume W16_QUADRATIC_GRAPH_CYCLIC_FINITE_PRODUCER: for m=e_chart-1>=1, one quadratic output
-        A=alpha*u^2+a*u+b gives complete chart integrality if alpha is constant and the critical line noncollapsed,
-        or b is nonconstant and deg(a^2-4alpha*b)>deg(alpha); the second output degree is arbitrary.
-        The full odd-m trace forces nonconstant alpha=C*(c-c0)^d with d*(m+1)/2>=2. The quadratic residual has
-        nonconstant alpha and deg(a^2-4alpha*b)<=deg(alpha), with that one-root restriction for odd m.
-        Prove a uniform residual obstruction or a lawful actual-source selector, retaining higher normal degrees
-        and all coefficient zeros. A descended exponent m=0 is outside these new statements.
-        n divides e_chart=s*e_M, not necessarily e_M. Preserve all
-        missing primes and source/cover fields. Retain W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION: a uniform
-        field-degree-only conductor bound would itself imply JC2 and is not supplied by normalization identities.
+        Consume W16_RETAINED_LINE_JET_DEGREE_BOUND: on every complete actual-source chart, both
+        normal degrees are >=2(q+e), and one >=3(q+e), after every target automorphism.
+        Lawful complete descent U=u^h, h|e, m=e/h-1>=0 preserves literal R and forces both
+        primitive degrees >=2(m+1)+ceil(2q/h)>=2m+3, and one >=3(m+1)+ceil(3q/h)>=3m+4.
+        This removes all affine/quadratic source presentations, including even exponents and m=0.
+        Seek a uniform higher-degree obstruction, or a terminating actual-source target reduction
+        contradicting these lower bounds. Do not extend quadratic case tables or infer upper bounds
+        from jets. W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY defeats abstract unconditional
+        quadratic finiteness for every m>=1; retain actual source regularity and source/cover fields.
+        Preserve every missing prime and distinguish q,h,e_chart=s*e_M and intrinsic indices.
+        Retain W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION: a uniform field-degree-only conductor
+        bound would itself imply JC2 and is not supplied by normalization identities.
         W16_POSITIVE_COORDINATE_SOURCE_FLOW supplies an original complete shear and a crossed retained branch
         factor on actual positive-coordinate charts; at the moving boundary its cover residue degree is one.
         This is a reusable source structure, not a U3 producer. No implication forces the retained defect to

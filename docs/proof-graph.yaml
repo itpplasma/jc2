@@ -274,15 +274,15 @@ nodes:
     noncollapse consolidates the graph, and the cyclic-cover normalization leaves no missing source plane.
     Independently, for every odd m=2*r+1, the quadratic fiber trace forces alpha constant or C*(c-c0)^d
     with d*(r+1)>=2, without any noncollapse hypothesis or degree bound on B.
-  boundary: Proper U3 producer and universal quadratic necessary-condition reduction only. The quadratic residual
-    has nonconstant alpha and deg(D)<=deg(alpha); for odd m its leading coefficient has exactly one distinct root.
-    Even-m resonance and both primitive normal degrees >=3 remain open. A descended exponent m=0 is outside
-    these new statements. No source-wide selector forces a chart into the finite sector. Source transfer uses
-    integrality of u^q=1/x in the original field and normality of S; cover u need not belong to S.
-    Cover degree and e_chart=s*e_M remain distinct from intrinsic source indices. JC2 and U1/U2/U3 remain OPEN.
-  next_test: Supply an actual-source-preserving selector or a uniform obstruction for the resonant pure-power
-    quadratic class and the higher normal degrees. The square-root dependence on the target in resonance can
-    give a nongraph image, so neither a polynomial graph nor a cyclic complement may be assumed there.
+  boundary: Abstract power-Jacobian finiteness and odd-exponent trace criteria only.
+    Resonant nonfinite quadratic pairs exist for every m>=1; source regularity is essential.
+    W16_RETAINED_LINE_JET_DEGREE_BOUND now excludes every affine/quadratic actual-source
+    presentation, including even exponents and m=0. No selector or higher-degree producer
+    is supplied. Source transfer retains u^q=1/x and distinct source/cover fields.
+    JC2 and U1/U2/U3 remain OPEN.
+  next_test: Consume the stronger actual-source jet bound and seek a uniform higher-degree
+    obstruction. Do not refill quadratic cases or infer unconditional finiteness in resonance.
+  evidence_refs: [W16_RETAINED_LINE_JET_DEGREE_BOUND, W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY]
   applicability_depends_on:
   - W16_SOURCE_CHART_COVERAGE_PARTITION
   review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-final-luna-max-20261001/review.md
@@ -310,6 +310,81 @@ nodes:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/final-freeze.json
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-final-luna-max-20261001/review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-final-luna-max-20261001/freeze.json
+- id: W16_RETAINED_LINE_JET_DEGREE_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For any actual polynomial plane Keller pair and any complete reciprocal chart with
+    q,e>=1, n=q+e and beta in w*C[w], every source-line derivative satisfies
+    partial_y^r P(w^q,y)=w^(nr)*partial_c^r A(w^-1,w^n*y+beta(w)).
+    Thus deg_y P(0,y)<=floor(deg_u A/n), and similarly for Q. Injectivity on the actual
+    source line and a target shear give deg_u A,deg_u B>=2n and max>=3n after every target
+    automorphism. Lawful complete descent U=u^h, h|e, m=e/h-1>=0 gives both degrees
+    >=2(m+1)+ceil(2q/h)>=2m+3 and maximum >=3(m+1)+ceil(3q/h)>=3m+4.
+  boundary: Uniform necessary source bounds only; all affine/quadratic descended presentations,
+    including even exponents and m=0, are excluded. There is no upper degree bound,
+    terminating reduction or higher-degree exclusion. Only u^q=1/x is in the original
+    source field by hypothesis; h, q, chart e and intrinsic ramification remain distinct.
+    JC2 and U1/U2/U3 remain OPEN.
+  next_test: Produce a source-faithful higher-degree obstruction or a terminating target
+    reduction contradicting these bounds, retaining complete pullbacks and every prime.
+    Repeating quadratic coefficient cases or inferring an upper bound from jets is not progress.
+  applicability_depends_on:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  primary_sources: [GWOZDZIEWICZ93]
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-retained-line-jet-luna-max-20261001/review.md
+  source_ref: b047483acbdda5df74fe84ac9910dfd81d931f86
+  source_patch_sha256: b290cdd0a45ffd6d7ca80a6a5ee98cc7088ea480a4cb0da81e30ff9b96d11ab0
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/retained-line-jet-bound.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/retained-line-jet-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/verify_retained_line.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-retained-line-jet-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-retained-line-jet-luna-max-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/retained-line-degree-bound.md
+- id: W16_QUADRATIC_RETAINED_VALUATION_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For A=alpha(c)*U^2+a(c)*U+b(c), arbitrary polynomial B and J=k*U^m,
+    m>=1, a retained valuation trivial on C with v(U)<0<v(c), v(A),v(B)>=0
+    excludes 2*ord_0(a)<ord_0(alpha). If m is odd and the line U=0 is noncollapsed,
+    it excludes every such quadratic pair. The weighted-kernel normalization is finite
+    without any degree bound on B or the coefficients.
+  boundary: An abstract valuation lemma; balanced even-exponent roots, m=0 and higher
+    normal degrees are outside its exclusion. The stronger actual-source jet theorem
+    now excludes all quadratic source presentations. No chart selector or JC2 proof follows.
+  next_test: Reuse the valuation normalization only if it supplies a new higher-degree
+    source obstruction; preserve the exact least component and full literal invariants.
+  proof_depends_on: [W16_QUADRATIC_GRAPH_CYCLIC_FINITE_PRODUCER]
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-valuation-luna-max-20261001/review.md
+  source_ref: 181a3f72ddb1aa5d1d86bce05bfd2e614aa5a903
+  source_patch_sha256: e3f662886286cdf7102737a46d37baa6cc71ccfc5e9ecddadfeff03bc6601eb9
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/valuation-quadratic-obstruction.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/valuation-quadratic-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/weighted-root-obstruction.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-weighted-root-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-weighted-root-luna-max-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/verify_weighted_source.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-valuation-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-valuation-luna-max-20261001/freeze.json
+- id: W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every m>=1 an explicit quadratic A_m and polynomial B_m satisfy
+    J(A_m,B_m)=u^m, have noncollapsed critical line and define a quasifinite nonfinite
+    plane map. The discriminant is c^2 and leading coefficient is c^(2m+2).
+    The exact escape u=-t/2,c=1/t has regular target coordinates and a pole of c.
+  boundary: This defeats unconditional quadratic finiteness for abstract power-Jacobian
+    pairs. The escape has v(u)>0>v(c), and these pairs are neither Keller pairs nor
+    actual complete polynomial-source charts. No actual-source exclusion or JC2 refutation follows.
+  next_test: Retain actual source regularity in any finiteness producer; the source jet
+    bound already removes quadratic actual charts, so this family is a scope control.
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-counterfamily-luna-max-20261001/review.md
+  source_ref: 181a3f72ddb1aa5d1d86bce05bfd2e614aa5a903
+  source_patch_sha256: e3b0d805aa382d87ae496a1773674bcb78e985480bbbe2487521de13c4e0b502
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/resonant-counterfamily.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/resonant-counterfamily-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/verify_weighted_source.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-counterfamily-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-counterfamily-luna-max-20261001/freeze.json
 - id: W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every fixed hypothetical plane Keller noninverse F of field degree mu>1 and every N>=1, polynomial
@@ -1944,19 +2019,21 @@ nodes:
     barrier, not an exclusion of the remaining q=2 pure-beta family.
     Reviewed arbitrary-pole reduction reaches the full R/B partition; extremal-gcd exclusion and gap localization
     narrow B uniformly. R and residual B retain unbounded output degrees and delay and remain unsolved.
-    Reviewed monomial parameter descent preserves literal R and divides the chart exponent by n; affine and
-    quadratic normal classes now have complete finiteness producers. The unrestricted primitive higher-degree
-    complement remains open.
+    Reviewed complete monomial descent preserves literal R. The source retained-line jet bound forces
+    both original normal degrees >=2(q+e) and one >=3(q+e), after every target automorphism.
+    After lawful descent U=u^h, h|e, m=e/h-1>=0, both degrees are >=2m+3 and one >=3m+4.
+    This excludes all affine/quadratic actual-source presentations even for m=0. Abstract resonant
+    power-Jacobian pairs can still be nonfinite; unrestricted higher-degree source pairs remain open.
     Positive-coordinate charts also carry a reviewed complete original source shear. Its moving sector has
     trivial cover residue degree, and full Kellerness forces a transverse retained branch factor; this adds
     no integrality producer and no theorem forbids that factor.
-  next_test: Consume the reviewed monomial descent and normal-degree producers while preserving their higher-degree
-    complement. Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
+  next_test: Consume the complete descent and source retained-line jet bounds; seek a uniform higher-degree
+    obstruction or a terminating source-faithful reduction. Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
     B with e>=3, d<=e-2, q<=2e-4, r<=3e-6, deg(beta)<=6e-10 and the reviewed gap bands. Seek a complete-boundary contradiction
     or source-derived global algebra producer, retaining every missing valuation. Basis termination and fixed-Q mate
     existence are not source exclusion. Do not repeat phase-preserving divisibility, linear bracket separation or fixed-W
     extraction without a reviewed reduction of arbitrary source pairs. Preserve literal R and source/cover fields.
-  evidence_refs: [W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
+  evidence_refs: [W16_RETAINED_LINE_JET_DEGREE_BOUND, W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY, W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.

@@ -1,0 +1,59 @@
+{
+  "reviewer_model": "gpt-6-luna",
+  "requested_reasoning_effort": "max",
+  "serving_identity_note": "Model and effort recorded as requested; no independent serving-identity query was made.",
+  "base_commit": "b047483acbdda5df74fe84ac9910dfd81d931f86",
+  "candidate": {
+    "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/retained-line-jet-bound.md",
+    "sha256": "fc9d63e110e5689113912a402a19d813255c229ef89d4103afb7c2b8791d7175",
+    "status": "uncommitted addition at review",
+    "addition_patch_path": "/tmp/jc2-retained-line-jet-candidate.patch",
+    "addition_patch_sha256": "b290cdd0a45ffd6d7ca80a6a5ee98cc7088ea480a4cb0da81e30ff9b96d11ab0"
+  },
+  "reviewed_inputs": {
+    "candidate": {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/retained-line-jet-bound.md",
+      "sha256": "fc9d63e110e5689113912a402a19d813255c229ef89d4103afb7c2b8791d7175"
+    },
+    "addition_patch": {
+      "path": "/tmp/jc2-retained-line-jet-candidate.patch",
+      "sha256": "b290cdd0a45ffd6d7ca80a6a5ee98cc7088ea480a4cb0da81e30ff9b96d11ab0"
+    },
+    "primary_pdf": {
+      "path": "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf",
+      "sha256": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a"
+    },
+    "proof_graph": {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "fa97c9a399b765a23ce02c9077fab4ef128895a4288a6294c437870ca073ca27"
+    },
+    "one_bottom_zero": {
+      "path": "research/jobs/W16/injective-line-one-bottom-zero-20260925/result.md",
+      "sha256": "e61cc4acc768ae8e2b57edb368d80bd035d2b303e121b2145b75a95ae87d307c"
+    },
+    "moskowicz_review": {
+      "path": "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md",
+      "sha256": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b"
+    },
+    "source_degree_adapter": {
+      "path": "research/jobs/W16/uniform-chart-exact-j/source-degree-terminal-adapter-20260925/result.md",
+      "sha256": "1f914b8628d44ff006fed86a0d74327b3f79727e042fdd690721c43da09d5219"
+    },
+    "proof_audit_skill": {
+      "path": "/home/ert/.codex/skills/proof-audit/SKILL.md",
+      "sha256": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d"
+    },
+    "mathematical_contract": {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "prior_degree_bound": {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/retained-line-degree-bound.md",
+      "sha256": "fe8d8bc7820ee20f6a0d15a3dff154bd517d1189f99b13225d4994020698d915"
+    }
+  },
+  "literature_read_depth": "Gwozdziewicz arXiv:alg-geom/9305008v1 local PDF, Theorem 1.1 printed p.1 and proof pp.1-2.",
+  "review_sha256": "dbc4c4667c68da3caca1a06bc5f9833e3c9f946ad8e48d49ca86c37d01544364",
+  "verdict": "PASS WITH SCOPE",
+  "scope": "All-q actual-source retained-line jet lower bounds for complete reciprocal chart pullbacks: each deg_u>=2(q+e), maximum>=3(q+e), with lawful complete monomial descent arithmetic. No source selector or JC2 closure."
+}
