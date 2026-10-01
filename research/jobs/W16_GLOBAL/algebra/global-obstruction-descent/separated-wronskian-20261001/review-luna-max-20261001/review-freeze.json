@@ -1,0 +1,46 @@
+{
+  "review": "review.md",
+  "review_sha256": "69a175fc59d2757a200724aac7e8e28ba6af3193d89397c7a59551afdcbc0f1b",
+  "verdict": "PASS WITH SCOPE",
+  "requested_model_effort": "gpt-6-luna MAX; serving identity not independently verified",
+  "candidate": {
+    "commit": "89c42e8ff212831817f1293d13c6991d47814711",
+    "parent_and_declared_base": "319eb1a89ded725db16ae78127fda23600f65b91",
+    "worktree_patch": "none; candidate is committed",
+    "packet": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001",
+    "files_sha256": {
+      "result.md": "a29069f62fa1e73fed08fa6530306957378bc834c63cc5769e97fb8ea02b8cb8",
+      "verify.py": "a784f477d228688d3419001af115c673625f07137c2479029a7da43d8507d6b8",
+      "checks.json": "477994eb27317def1daf0e91dc8bf8f1d8ce56c066ba30b63eb26551822d02b5",
+      "freeze.json": "2cda29e6e0d22d6876c10ebaad020880660fead282fbfaba5b9c4c85caa3e397",
+      "proof-audit/SKILL.md": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d",
+      "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "review_environment_head": "afe4dae52d0806d3060eda3cfd3a45e2977b8fad"
+  },
+  "review_dependencies": {
+    "degree_zero": {
+      "candidate": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md",
+      "candidate_sha256": "e33c70debcca17885c8bd4e22db1567df8a2e08b2e4e0949070c329fe7cd8929",
+      "independent_review": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/review-luna-max-20261001/review.md",
+      "independent_review_sha256": "0fe79b29e181fe14d0206d3df0bb6dd798c2bca22f9de16fae8d806ccd08a511",
+      "review_freeze_sha256": "2c83508e805a19c5ab6dc0436ddb00f1cf905f528650ec8d3e84626e5b7344f5"
+    },
+    "degree_one": {
+      "candidate": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-wronskian.md",
+      "candidate_sha256": "c572bf7cec50e31bd6028b3d0c9fd7d6383aaff40d048d228eba03932491d9ae",
+      "independent_review": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-review-luna-max-20261001/review.md",
+      "independent_review_sha256": "119d9e570503c1a60443c855caad56127c3e060d284b92e8dae2d48ff2e1a597",
+      "review_freeze_sha256": "54ae380255892f0648aa82693a1b66327a009dc62d862183df9f58dff1ff29f4",
+      "scope_note": "Uses the prior recorded repair for the n=m case."
+    }
+  },
+  "independent_verification": {
+    "command": "ulimit -v 1048576; python3 research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/verify.py --output /tmp/jc2-separated-wronskian-review-checks.json",
+    "status": "PASS",
+    "checks_passed": 239,
+    "output_sha256": "6e7b1df421ddf1596fab9af887e9b0012b61d5537a8c96374cf04eb69a41fecc",
+    "scope": "Corroborating exact identities and controls only; not proof."
+  },
+  "scope": "Actual monic Keller pairs with additively separated W=A(x)+c(y), degree_x A=r>=2; with reviewed r<=1 dependency gives only the separated-W inverse corollary. No general source selector, mixed-W theorem, U3 closure, or JC2 proof."
+}

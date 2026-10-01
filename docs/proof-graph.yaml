@@ -250,6 +250,11 @@ nodes:
     Thus nonconstant N has deg N<=deg T+1. Every middle coefficient and repeated
     component is retained. For actual binomial W=a*x^r+c(y), r>=2, a in C*,
     a reviewed uniform cofactor argument proves r>=min(n,m) in all degrees.
+    A fresh independently reviewed exact-Hamiltonian and full-cofactor proof further
+    constructs a polynomial inverse for every additively separated W=A(x)+c(y),
+    retaining arbitrary W-degree and every constant middle coefficient of A.
+    For deg A>=2 it gives min(n,m)<=deg A; the reviewed degree-zero/one cases and
+    the monic degree-one-output inverse cover the remaining separated cases.
   boundary: The actual-source producer W in C[y] for an arbitrary hypothetical noninverse
     is unproved. Kellerness in a preselected frame and generic normal-parameter primitivity
     do not supply it. Keep all lower target parameters; complete pure-power exclusion does
@@ -272,6 +277,11 @@ nodes:
     Persistent repeated W components can contribute polynomial terms to T/N; the
     generalized-field control exhibiting this is not a Keller pair. The binomial
     inequality supplies no selector for W with general middle coefficients.
+    The separated-W inverse is constructed by actual affine and polynomial shear
+    maps after excluding nonlinear c through the exact Hamiltonian. Its formal carrier
+    supplies no inverse. A mixed-W Keller automorphism has W_xy!=0 in a preselected
+    frame, so separation is not automatic. No lawful universal separated-frame reduction
+    is proved; the y-dependent middle-coefficient sector remains open.
     Unrestricted JC2, U3 and higher-degree R/B remain OPEN.
   next_test: Decide whether the complete joint polynomial source forces the norm quotient
     (N'-Delta*T)/N to vanish, or supplies a uniform bound controlling it. Use an actual
@@ -280,9 +290,9 @@ nodes:
     needs a lawful actual-source producer; a formal change cannot assume polynomiality or monicity.
     Seek a uniform obstruction or well-founded source reduction, not a coefficient-degree ladder.
     Any low-W selector must preserve the same actual source, literal R and inverse transport.
-  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-review-luna-max-20261001/review.md
-  source_ref: 319eb1a89ded725db16ae78127fda23600f65b91
-  source_patch_sha256: cabaf731d1d546e029422ebc8c37a98c3164a5cf0cfb615209f753c5b38ce951
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/review-luna-max-20261001/review.md
+  source_ref: 89c42e8ff212831817f1293d13c6991d47814711
+  source_blob: 8ecc91a7948c0c17252690d910869eefd4aaca33
   files:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify.py
@@ -314,6 +324,12 @@ nodes:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-freeze.json
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-review-luna-max-20261001/review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-review-luna-max-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/result.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/verify.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/checks.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/review-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/review-luna-max-20261001/review-freeze.json
 - id: W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every admitted complete actual Keller chart in any source frame, let s=gcd(q,e,supp(beta)) be the
@@ -2199,8 +2215,11 @@ nodes:
     The all-degree source norm now satisfies N!=0 and N divides N'-Delta*T, with
     every middle coefficient and repeated component retained. The binomial consumer
     W=a*x^r+c(y) implies r>=min(n,m) uniformly, but selects no general source frame.
+    The reviewed exact-Hamiltonian extension constructs an actual polynomial inverse
+    whenever W=A(x)+c(y), in all degrees and with every constant middle coefficient.
+    It selects no separated frame for general y-dependent middle coefficients.
   next_test: Consume W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY and its all-degree norm constraint
-    and binomial exclusion. Decide whether the complete joint source forces the polynomial
+    and separated-W inverse. Decide whether the complete joint source forces the polynomial
     quotient (N'-Delta*T)/N to vanish or controls it uniformly, or find a lawful source reduction.
     Apply the full Euler/equilibrium mechanism to complete higher-W systems, retaining
     negative and positive Laurent parameters. Any low-degree producer must preserve literal R;

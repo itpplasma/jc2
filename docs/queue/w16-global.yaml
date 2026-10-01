@@ -396,7 +396,7 @@ packages:
         degrees, with the equal-degree case split supplied in its independent review.
         Thus deg_x W>=2 is a sharp actual-source constraint. Attack the complete
         deg_x W>=2 systems; neither a low-degree selector nor the stronger
-        deg_x W>=min(n,m) claim is supplied. Retain the negative constant Laurent
+        general deg_x W>=min(n,m) claim is supplied. Retain the negative constant Laurent
         parameters as well as the positive ones.
         The full quadratic-W Euler/resultant bound and formal leading-kernel/cofactor
         closure are independently reviewed: n,m>=3 forces deg_x W>=3, uniformly in all
@@ -407,6 +407,12 @@ packages:
         after actual source normalization N=det(M_V)!=0 and N divides N'-Delta*T,
         with T the x^(r-1) coefficient of adj(M_V)*1 and original Delta=nm*kappa^2.
         Actual binomial W=a*x^r+c(y), r>=2, forces r>=min(n,m) uniformly in all degrees.
+        The fresh Luna MAX reviewed separated-W proof constructs an actual polynomial
+        inverse whenever W=A(x)+c(y), retaining all constant middle coefficients and
+        arbitrary W-degree. Its exact Hamiltonian absorbs those coefficients; all formal
+        steps only contradict original-source identities. The surviving affine case has
+        an explicit triangular or linear inverse. The theorem supplies no separated-frame
+        selector; a general y-dependent A invalidates its Hamiltonian identity.
         The general middle-coefficient sector remains open. Decide whether the complete
         joint polynomial source forces the quotient (N'-Delta*T)/N to vanish or controls
         it uniformly; generalized-field controls are not Keller falsifiers. Retain every
