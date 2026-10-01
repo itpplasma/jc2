@@ -1,0 +1,19 @@
+{
+  "base_commit": "ea9c51eeacaab091544b570d9080772650e4ca65",
+  "candidate": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/result.md",
+  "patch_sha256": "655750ea500a0e844cfcc7a843386ac5144fc99d4bd2a45dac74483d8b820fb7",
+  "inputs": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/result.md": "223694221227259d4b10ae4f8ab6bb10350232bf7e1c596d33ae222a0a1f0355",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/verify.py": "68bb310b2e1ccbf347314880b95b138b3d2d3e12d4695aa1cbfc1fbab2084a28",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/candidate.patch": "655750ea500a0e844cfcc7a843386ac5144fc99d4bd2a45dac74483d8b820fb7",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d",
+    "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/result.md": "0c6e784c94260df626e9d54c5f1135b67598d68345ab21a7bd3221f467b3461e",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/review-luna-max-20260930/review.md": "b8c1d724f85dc064f5a4723afbf19f721195a9533ab5ae045c209b6a234f8b27",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/result.md": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42",
+    "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b",
+    "docs/proof-graph.yaml": "b8144121fdaed64a5757a12bf6ee27a0a5a5141fb8afdfec72e930d444f53090",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+  },
+  "status": "uncommitted frozen addition; no mathematical promotion"
+}

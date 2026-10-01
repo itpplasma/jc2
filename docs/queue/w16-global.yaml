@@ -381,6 +381,12 @@ packages:
     global-obstruction-descent:
       state: open
       next_test: >-
+        Consume W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT: in the common actual pole frame,
+        h=gcd(q,e,supp(beta)) and h divides the same-divisor cover index s. Original
+        pole-order charts q=-v_M(x) have s=h=1. Keep q>1 source/cover fields distinct
+        and preserve intrinsic ramification in inflated covers. Work on the surviving
+        primitive higher-degree source class; repeating abstract nonprimitive descent
+        does not discharge it.
         Consume W16_RETAINED_LINE_JET_DEGREE_BOUND: on every complete actual-source chart, both
         normal degrees are >=2(q+e), and one >=3(q+e), after every target automorphism.
         Lawful complete descent U=u^h, h|e, m=e/h-1>=0 preserves literal R and forces both

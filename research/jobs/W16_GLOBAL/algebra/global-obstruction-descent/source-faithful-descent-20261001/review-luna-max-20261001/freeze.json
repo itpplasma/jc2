@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "scope": "Source-faithful monomial reduction, h=g_common, complete-boundary source preservation, valuation corollaries; no JC2 closure.",
+  "base_commit": "ea9c51eeacaab091544b570d9080772650e4ca65",
+  "candidate_path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/result.md",
+  "candidate_sha256": "223694221227259d4b10ae4f8ab6bb10350232bf7e1c596d33ae222a0a1f0355",
+  "candidate_patch_sha256": "655750ea500a0e844cfcc7a843386ac5144fc99d4bd2a45dac74483d8b820fb7",
+  "candidate_freeze_sha256": "1e415923ae0c9227b6e86d389194d145b1ae2a4ce21c05bd6a75470694cc98a3",
+  "named_inputs": [
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/result.md",
+      "sha256": "223694221227259d4b10ae4f8ab6bb10350232bf7e1c596d33ae222a0a1f0355"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/verify.py",
+      "sha256": "68bb310b2e1ccbf347314880b95b138b3d2d3e12d4695aa1cbfc1fbab2084a28"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/candidate.patch",
+      "sha256": "655750ea500a0e844cfcc7a843386ac5144fc99d4bd2a45dac74483d8b820fb7"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/result.md",
+      "sha256": "99feb636e0d4e9cea282abcd3630574436b1b9e2fc15885eeb157f866c319b4d"
+    },
+    {
+      "path": "research/jobs/W16/strategy-astra-max-20260925/children/shared-linear-frame/review-independent-luna-low/review.md",
+      "sha256": "d453d21cc0e045b83892f0d997f00cbebe50e3c409dafc141f70287456130d23"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/result.md",
+      "sha256": "0c6e784c94260df626e9d54c5f1135b67598d68345ab21a7bd3221f467b3461e"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monomial-parametrization-descent-20260930/review-luna-max-20260930/review.md",
+      "sha256": "b8c1d724f85dc064f5a4723afbf19f721195a9533ab5ae045c209b6a234f8b27"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/result.md",
+      "sha256": "7e2273e33f2cbc96062aa1c60a97e3a8eca06390d03d98b21b7b87d2a432be42"
+    },
+    {
+      "path": "research/jobs/W16/chart-coverage/coverage-alternatives/review-independent-luna/review.md",
+      "sha256": "e42029a1f5f5d19c963ead0faa5cead146af0465684c2c4f1d031cdb578adf6b"
+    },
+    {
+      "path": "docs/proof-graph.yaml",
+      "sha256": "b8144121fdaed64a5757a12bf6ee27a0a5a5141fb8afdfec72e930d444f53090"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    }
+  ],
+  "review_artifact_sha256": "c96b6947889281c10978011dacb1ad0a80a57de0b61cd0c4cce0741ed80c4a7a",
+  "reviewer_model_provenance": "gpt-6-luna MAX requested; serving identity not independently queried",
+  "independent_check": "verify.py completed; bounded exact checks corroborate substitutions/Jacobian only, not universal proof"
+}

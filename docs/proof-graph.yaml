@@ -229,6 +229,35 @@ nodes:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/boundary-cover-freeze.json
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/branch-review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/branch-review-freeze.json
+- id: W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For an actual plane Keller source in a common pole frame covering every missing normalizer divisor, every
+    d with complete chart A,B in C[u^d,c] divides q,e and every beta-support exponent. The generic normal-parameter
+    degree h equals gcd(q,e,supp(beta)); the descended chart field still contains the same embedded source field L
+    and preserves literal R.
+  boundary: This is a uniform actual-source reduction, not integrality or a high-degree exclusion. For the same missing
+    divisor with v_u|L=s*v_M, h divides s. Only when the chart pole q equals -v_M(x) does s=1 and h=1 follow. In an
+    inflated admitted cover with e=s*e_M, descent gives e/h=(s/h)*e_M and cannot remove intrinsic ramification e_M>=2.
+    The gcd here differs from the admission stabilizer gcd(q,{q+e-j}); q>1 still gives E/L of degree q even when h=1.
+    Complete boundary, chart polynomiality and the original source open are essential. JC2 and U1/U2/U3 stay OPEN.
+  next_test: Work on the primitive normalized source chart, with both normal degrees >=2(q+e) and maximum >=3(q+e)
+    after every target automorphism. Prove a complete higher-degree obstruction or a terminating source-faithful target
+    reduction; monomial nonprimitive cases and arbitrary power-Jacobian controls do not close the residual.
+  proof_depends_on:
+  - W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER
+  applicability_depends_on:
+  - W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/review-luna-max-20261001/review.md
+  source_ref: ea9c51eeacaab091544b570d9080772650e4ca65
+  source_patch_sha256: 655750ea500a0e844cfcc7a843386ac5144fc99d4bd2a45dac74483d8b820fb7
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/result.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/verify.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/review-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/review-luna-max-20261001/freeze.json
 - id: W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every A,B in C[u,c] with J=k*u^(e_chart-1), k!=0, the generic u-parametrization degree n over C(c)
@@ -2027,13 +2056,17 @@ nodes:
     Positive-coordinate charts also carry a reviewed complete original source shear. Its moving sector has
     trivial cover residue degree, and full Kellerness forces a transverse retained branch factor; this adds
     no integrality producer and no theorem forbids that factor.
-  next_test: Consume the complete descent and source retained-line jet bounds; seek a uniform higher-degree
+    Reviewed source-faithful monomial descent forces h=gcd(q,e,supp(beta)) and h|s for the same missing valuation.
+    Original pole-order charts q=-v_M(x) have s=h=1; the primitive higher-degree source class stays open.
+    The descended field contains L without identifying either chart ring with S.
+  next_test: Use the reviewed source-faithful primitive reduction; original pole-order charts have generic normal
+    parameter degree one. Consume the complete descent and source retained-line jet bounds; seek a uniform higher-degree
     obstruction or a terminating source-faithful reduction. Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
     B with e>=3, d<=e-2, q<=2e-4, r<=3e-6, deg(beta)<=6e-10 and the reviewed gap bands. Seek a complete-boundary contradiction
     or source-derived global algebra producer, retaining every missing valuation. Basis termination and fixed-Q mate
     existence are not source exclusion. Do not repeat phase-preserving divisibility, linear bracket separation or fixed-W
     extraction without a reviewed reduction of arbitrary source pairs. Preserve literal R and source/cover fields.
-  evidence_refs: [W16_RETAINED_LINE_JET_DEGREE_BOUND, W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY, W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
+  evidence_refs: [W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT, W16_RETAINED_LINE_JET_DEGREE_BOUND, W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY, W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
