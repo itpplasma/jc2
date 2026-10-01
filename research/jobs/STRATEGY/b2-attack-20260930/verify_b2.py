@@ -166,3 +166,30 @@ for d in range(2, 12):
     else:
         assert sols == [], (d, sols)
 print('PASS Theorem C core: only d=3, A=-(1+s)^2/4 (d=2..11)')
+
+# 9. Lemma R (branch mu3=0, mu1=0, mu2=1) and the p=12/25 no-go family.
+t_ = sp.Symbol('t')
+gR = lambda Zv: Zv**4 + y*Zv**2 + m0*y**3
+odeR = Af*(4*y*Af.diff(y) - 6*Af + sp.diff(gR(Z), Z, 2).subs(Z, u_)) - 6*gR(u_)
+sR = u_**2
+NR = sR - Af
+ER = sp.Rational(2, 3)*y*Af*(Af.diff(y) - 1) - NR*(NR + y) - m0*y**3
+check('Lemma R: ODE = 6E', sp.expand(odeR - 6*ER) == 0)
+OmR = 2*Af - y - 2*sR
+check('Lemma R: square form = 12E',
+      sp.expand(3*y**2 + 8*y*Af*(Af.diff(y) - 1) - 12*m0*y**3 - 3*OmR**2 - 12*ER) == 0)
+pp = sp.Rational(12, 25)
+Ax = y - 25*t_*y**2 + sp.Rational(625, 6)*t_**2*y**3
+sx = -sp.Rational(125, 6)*t_**2*y**3
+Nx = sx - Ax
+check('no-go family solves the p=12/25 relaxed equation',
+      sp.expand(pp*y*Ax*(Ax.diff(y) - 1) - Nx*(Nx + y) - t_*y**3) == 0)
+# monomial family: W_p(1 + b y^j) is a square iff p = 1/(j+1)
+bb = sp.Symbol('b')
+for jj in range(1, 7):
+    Bm = 1 + bb*y**jj
+    Wp = sp.expand(sp.Rational(1, 4) + sp.Rational(1, jj + 1)*Bm*(Bm - 1 + y*Bm.diff(y))
+                   - (sp.Rational(2, jj + 1) - 1)*(bb if jj == 1 else 0)*y)
+    om = sp.Rational(1, 2) + bb*y**jj
+    assert sp.expand(Wp - om**2) == 0
+print('PASS monomial exceptional family p = 1/(j+1), j=1..6')

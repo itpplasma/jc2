@@ -196,10 +196,84 @@ trivial. Hence q-rigidity is equivalent to every solution being fixed by
 this residual finite group. It would follow, for instance, from uniqueness of
 the solution for each lambda.
 
+## 2c. Branch mu3 = 0 reduces to one polynomial (Lemma S); its spectral structure
+
+The reduction was found by a dedicated prover pass and re-verified here
+(`verify_b2.py`, section 9).
+
+**Lemma R (exact).** Take branch mu3 = 0. The IC give mu1 = 0. Normalize
+mu2 = 1 by the torus, and put s = u^2 and N = s - A. Then
+
+    A*M - V = 6 E,   E := (2/3) y A (A' - 1) - N(N + y) - mu0 y^3,
+    3y^2 + 8y A (A' - 1) - 12 mu0 y^3 - 3 Omega^2 = 12 E,   Omega := 2A - y - 2s.
+
+Row y^3 gives 3mu0 = a2 = A''(0)/2.
+
+**Lemma S (OPEN; single polynomial).** Let B in C[y] with B(0) = 1 and
+b1 = B'(0). If
+
+    W(B) := 1/4 + (2/3) B (B - 1 + yB') - (1/3) b1 y
+
+is the square of a polynomial, then B = 1. Equivalently, with A = yB: if
+3y^2 + 8yA(A'-1) - 4a2 y^3 is 3 times a square, then A = y.
+
+**Proposition (Lemma S implies B2 in branch mu3=0).** Suppose a solution
+has mu3 = 0 and mu2 != 0. Normalize mu2 = 1. Then A(0) = 0, A'(0) = 1 and
+4a2 = 12mu0, and Lemma R exhibits the required square, with Omega = yω.
+Lemma S then forces A = y, which contradicts deg A = 2d >= 4. So mu2 = 0.
+Row y^3 then gives mu0 = 0, and Theorem P gives the trivial solution. ∎
+
+Lemma S involves no u, no q1 and no mu. Its only remaining content is
+whether one explicit expression in a single polynomial B can be a perfect
+square.
+
+**The p-family and a no-go.** Replace 2/3 by a parameter p. The y^2-row
+condition s = O(y^3) then fixes the linear term:
+
+    W_p(B) := 1/4 + p B (B - 1 + yB') - (2p - 1) b1 y.
+
+Call p *exceptional* if W_p(B) is a square for some B != 1. Two facts:
+
+- The lemma is false for exceptional p. For example, at p = 12/25 there is
+  the family A = y - 25t y^2 + (625/6) t^2 y^3, verified exactly. A proof
+  must therefore use the value 2/3, not only parity-type structure, since
+  Theorem P's mechanism does not depend on p.
+- Exact exceptional sets (Singular elimination; deg B = n-1, scaling
+  normalized):
+
+| n | b1 = 1 | b1 = 0 |
+|---|---|---|
+| 2 | 1/2 | - |
+| 3 | 1/2, 12/25 | 1/3 |
+| 4 | 1/2, 12/25, roots of 512656p^3 - 659620p^2 + 279356p - 38809 (0.3328; 0.4769 ± 0.0022i) | 1/3, 1/4 |
+| 5 | the above plus 8 octic roots, all with \|p\| < 0.48 | 1/3, 1/4, 1/5, 16/45 |
+
+- *Monomial family (exact).* B = 1 + b y^j is a solution iff p = 1/(j+1).
+  For j = 1 this is p = 1/2 with A = y + y^2.
+
+**Spectral conjecture (OPEN).** Every exceptional p satisfies 0 < |p| <= 1/2.
+Equality holds only for the degree-2 solution A = y + y^2.
+
+The conjecture implies Lemma S, since 2/3 > 1/2, and with it B2 and
+q-rigidity in branch mu3 = 0. It holds for every computed degree (n <= 5).
+The threshold 1/2 is where the linear term (2p-1)b1 y vanishes. In generating
+form, with B = 1 + beta and omega = 1/2 + psi, the equation is
+
+    psi + psi^2 = p(theta+1)beta + (p/2)(theta+2)beta^2 - (2p-1) b1 y,   theta = y d/dy.
+
+**The true branch appears p-independent** (reported by the prover pass; not
+re-run in this note). Keeping s = u^2 with u = O(y^2), the
+full mu3 = 0 system has no solution for any p != 0 at d = 2, 3, by symbolic
+elimination of everything except p. At d = 4 and d = 5 it has none at the
+sampled values, including the exceptional 12/25 and 16/45. So a second,
+p-uniform proof route is to use the square s = u^2 directly.
+
 ## 3. The remaining uniform lemma
 
 **q-rigidity (OPEN).** Every polynomial solution of the full GGV system has
-q1 = y^d + mu3.
+q1 = y^d + mu3. In branch mu3 = 0 it follows from Lemma S (section 2c). In
+branch mu3 != 0 no reduction of comparable sharpness is known; there B2 is
+equivalent to mu1 mu2 = 0, because mu0 = -mu1 mu2/mu3.
 
 By Theorem Q1, q-rigidity implies B2. That gives B != 16 and then B > 20, all
 conditional on the quoted GGV reduction B1.
@@ -234,7 +308,7 @@ for the tested coordinate was added.
 | ODE with only q1 monic, q1(0)=mu3 (no A-IC, no q1'(0)=0) | 3, 4, 5 | mu2 = 0 forced |
 | same | 2 | mu2 != 0 occurs (so the IC are needed at d=2) |
 | same | 3 | mu0 != 0 occurs (so row y^3 with the IC is needed); the solution is q1=y^3+1, A=-u^2+1/2 |
-| same, testing q-rigidity (each intermediate q_i != 0 separately) | 3, 4 (both branches) | empty: the bare coupled ODE is q-rigid |
+| same, testing q-rigidity (each intermediate q_i != 0 separately) | 3, 4 (both branches); 5 (mu3=0 all i; mu3=1, i=1,2,3) | empty: the bare coupled ODE is q-rigid |
 | q1(0) and mu3 decoupled | 2, 3 | mu2 != 0 occurs |
 
 At d=3, mu3=1, the full GGV system with the IC has no solution with mu0 != 0.
@@ -246,16 +320,18 @@ behind Theorem P, and the kappa-family.
 
 ## 5. Next steps, in order
 
-1. **q-rigidity in the mu3=0 branch.** Assume mu2 != 0 and let the smallest
-   nonzero q-intermediate have weight w0 <= d-2. Follow its quadratic
-   interaction up to the first tail row, and try to extend Theorem P's
-   parity argument to the double cover s^2 = R/6. That cover is branched at
-   infinity exactly when mu2 != 0 (Lemma N), so a counting argument on it is
-   the natural generalization.
-2. **Branch mu3 != 0.** Classify the factored case, where 6A^2 - g''A + 6g
-   splits as 6(A - u^2)(A - u(u+mu3)). The IC should force d = 3.
-3. **Review and formalization.** Send Theorems P, Q1 and L to independent
-   review. Theorem P is short enough to formalize in `jc2-formal`.
+1. **Prove the spectral conjecture of section 2c** (all exceptional p have
+   |p| <= 1/2), or Lemma S directly. Either proves B2 in branch mu3 = 0 for
+   all d. The data suggest the extremal case is the degree-2 solution
+   A = y + y^2 at p = 1/2, so look for an estimate that is sharp there. A
+   Hermitian Rayleigh quotient cannot work, because some exceptional p are
+   non-real.
+2. **Branch mu3 != 0.** Find a reduction analogous to Lemma R. Here u enters
+   linearly (u/2 in N and mu1 y^2 u in M), so the s = u^2 relaxation is not
+   available. Then apply Theorem C.
+3. **Review and formalization.** Run an independent review of Theorem C,
+   Proposition R and Lemma R/S, which were added after the first review.
+   Theorem P is a natural first Lean target.
 
 ## 6. Independent review record
 
