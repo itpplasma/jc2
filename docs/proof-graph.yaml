@@ -246,8 +246,8 @@ nodes:
     For arbitrary r=deg_x W>=1, the leading coefficient is constant. After actual
     source scaling makes the transported W monic, let N=det(M_V) on C[y][x]/(W)
     and T be the x^(r-1) coefficient of adj(M_V)*1. Then N!=0 and
-    N divides N'-Delta*T, where Delta=nm*kappa^2 retains its original cofactor value.
-    Thus nonconstant N has deg N<=deg T+1. Every middle coefficient and repeated
+    N'=Delta*T, where Delta=nm*kappa^2 retains its original cofactor value.
+    Thus nonconstant N has deg T=deg N-1; constant N forces T=0. Every middle coefficient and repeated
     component is retained. For actual binomial W=a*x^r+c(y), r>=2, a in C*,
     a reviewed uniform cofactor argument proves r>=min(n,m) in all degrees.
     A fresh independently reviewed exact-Hamiltonian and full-cofactor proof further
@@ -273,9 +273,12 @@ nodes:
     systems, including their negative constant Laurent parameters, remain open. Quadratic
     W can occur when an output has x-degree two. Formal expansion is only an injective
     carrier for original-source identities, not a polynomial source change or integrality.
-    The norm quotient (N'-Delta*T)/N is polynomial, not proved zero for actual pairs.
-    Persistent repeated W components can contribute polynomial terms to T/N; the
-    generalized-field control exhibiting this is not a Keller pair. The binomial
+    The complete polynomial source forces the norm quotient (N'-Delta*T)/N to vanish.
+    A direct proper-partial-fraction transfer uses f/(P*W), f=P_x, and the equality
+    (W,V)=(P,Q) to compare both finite source-zero modules. For an auxiliary W/h
+    normalization without conjugating the field, the identity is N'=Delta*T/h.
+    Abstract repeated-W and zero-free constant-divergence fields can have nonzero
+    quotients; those controls lack the complete Keller pair. The binomial
     inequality supplies no selector for W with general middle coefficients.
     The separated-W inverse is constructed by actual affine and polynomial shear
     maps after excluding nonlinear c through the exact Hamiltonian. Its formal carrier
@@ -283,16 +286,18 @@ nodes:
     frame, so separation is not automatic. No lawful universal separated-frame reduction
     is proved; the y-dependent middle-coefficient sector remains open.
     Unrestricted JC2, U3 and higher-degree R/B remain OPEN.
-  next_test: Decide whether the complete joint polynomial source forces the norm quotient
-    (N'-Delta*T)/N to vanish, or supplies a uniform bound controlling it. Use an actual
-    Keller falsifier or a universal proof retaining every middle coefficient, repeated
-    component, complete Laurent tail and infinity contribution. A binomial normal form
-    needs a lawful actual-source producer; a formal change cannot assume polynomiality or monicity.
+  next_test: Use the exact full-source norm and the Hamiltonian/cofactor equations to
+    control y-dependent middle coefficients or produce a well-founded actual-source
+    reduction. Translate the target by the image of an actual source point to make the
+    source-zero norm nonconstant, then inspect all residue blocks at infinity, including
+    persistent repeated W components. A finite source-zero algebra or exact trace identity
+    is not finiteness of S over R and is not a forbidden character. A separated normal
+    form needs a lawful actual-source producer; a formal change cannot assume polynomiality or monicity.
     Seek a uniform obstruction or well-founded source reduction, not a coefficient-degree ladder.
     Any low-W selector must preserve the same actual source, literal R and inverse transport.
-  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/review-luna-max-20261001/review.md
-  source_ref: 89c42e8ff212831817f1293d13c6991d47814711
-  source_blob: 8ecc91a7948c0c17252690d910869eefd4aaca33
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality-review-luna-max-20261001/direct-review.md
+  source_ref: 55038c04e507f5b7b201ee8798cd4d6ddd3652f2
+  source_patch_sha256: 9af010e30cf37f6c26c1119010324c78c2488e9cce5349f65c281f5e5b6eeeb4
   files:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify.py
@@ -330,6 +335,17 @@ nodes:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/freeze.json
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/review-luna-max-20261001/review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/separated-wronskian-20261001/review-luna-max-20261001/review-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_source_norm_equality.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-direct-proof.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-direct-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-direct-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality-review-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality-review-luna-max-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality-review-luna-max-20261001/direct-review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality-review-luna-max-20261001/direct-freeze.json
 - id: W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every admitted complete actual Keller chart in any source frame, let s=gcd(q,e,supp(beta)) be the
@@ -2212,15 +2228,16 @@ nodes:
     closure also exclude quadratic W for n,m>=3, uniformly in every coefficient degree.
     Thus deg_x W>=3 in this domain, sharply; general higher W-degree systems and their
     negative Laurent parameters remain open. No low-degree selector follows.
-    The all-degree source norm now satisfies N!=0 and N divides N'-Delta*T, with
+    The all-degree source norm now satisfies N!=0 and N'=Delta*T, with
     every middle coefficient and repeated component retained. The binomial consumer
     W=a*x^r+c(y) implies r>=min(n,m) uniformly, but selects no general source frame.
     The reviewed exact-Hamiltonian extension constructs an actual polynomial inverse
     whenever W=A(x)+c(y), in all degrees and with every constant middle coefficient.
     It selects no separated frame for general y-dependent middle coefficients.
   next_test: Consume W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY and its all-degree norm constraint
-    and separated-W inverse. Decide whether the complete joint source forces the polynomial
-    quotient (N'-Delta*T)/N to vanish or controls it uniformly, or find a lawful source reduction.
+    and separated-W inverse. The complete-source polynomial norm quotient is zero;
+    use all residue blocks at infinity and the exact Hamiltonian/cofactor equations
+    to control general mixed coefficients, or find a lawful terminating source reduction.
     Apply the full Euler/equilibrium mechanism to complete higher-W systems, retaining
     negative and positive Laurent parameters. Any low-degree producer must preserve literal R;
     primitivity alone does not supply it.

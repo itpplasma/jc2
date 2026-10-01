@@ -1,0 +1,16 @@
+{
+  "base_commit": "afe4dae52d0806d3060eda3cfd3a45e2977b8fad",
+  "candidate": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality.md",
+  "patch_sha256": "0b16266ddbd9e8ccf56e8add5e4184c0f02b9194a47e7e092d5a40a4195fcadd",
+  "inputs": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality.md": "8ac6d0987536ef420df5f7f825d3222e303327c09f34b4a44982850637672cf7",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_source_norm_equality.py": "69e2affc4e415cdc7c03618a0b871b675598bdf39ebf39bc4482801adb071461",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality-candidate.patch": "0b16266ddbd9e8ccf56e8add5e4184c0f02b9194a47e7e092d5a40a4195fcadd",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-wronskian.md": "f8f57cebcb8774fb9d1e17d02e86dbf933a70d6769bece1011bb9db8f0c6d4bc",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-review-luna-max-20261001/review.md": "e9cd4bce354f5d4033f86ae4851f4bcb18f3531751a965278859fb799090567d",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-review-luna-max-20261001/freeze.json": "24f72c5100643ef9e653681cb1bd67e63c2567351af02236f250bc08db6963ec",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+  },
+  "status": "frozen uncommitted addition; fresh independent review pending"
+}
