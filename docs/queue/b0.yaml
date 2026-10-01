@@ -164,19 +164,22 @@ packages:
         prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
       review: research/coord-20260926/low-first-integration/b0/review.md
     coefficient-coupling:
-      task: Use the reviewed both-output residue localization and complete polynomial
-        coefficient rows to exclude ramification at finite-target omitted branches,
-        retaining all factors and the symmetric and resonant edge cases.
+      task: Use the reviewed common-source Laurent gap and complete polynomial
+        remainder equations to produce a lawful source reduction or a finite-target
+        ramification obstruction, retaining all RNS parameters and edge cases.
       state: narrowed
-      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
-      next_test: Start with u>v, where all x-pole branches have the same y-limit.
-        Prove the mixed-valuation polar bound ord(h_Y)=(deg_x(T)-1)*ord(1/x)-1
-        uniformly from the remaining actual rows, or give a scoped no-go and the
-        first missing coefficient implication. Do not evaluate the Laurent series
-        at f=0 without proving convergence, extend finite jets, or count a boundary
-        cluster as one branch. The symmetric and integer-ratio cases remain required
-        before any aggregate sign or parent promotion.
-      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
+      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/r2s3-endpoint-20261002.md
+      next_test: For r=2,s=3,g=1 and p>q>=2, attack the complete actual polynomial
+        W,A,B system, with ceil(p/2)+ceil(q/2)<=deg A<p+q and deg B=2deg A-p-q.
+        Prove a lawful degree-decreasing transformation or contradiction, or isolate
+        the first missing lower-coefficient implication. Repeating the common-gap extraction,
+        the bare norm corner, and an abstract derivation fixing both outputs are
+        exhausted mechanisms at their reviewed scopes. Preserve all other r,s,g,
+        the q=1/resonant edges and symmetric cases. A marked ramification consumer
+        additionally needs the original generic-center data expressed in this frame;
+        never evaluate the formal series on a mixed-pole branch or infer W is a
+        coordinate. All parent obligations remain open.
+      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/review.md
     source-normal-form:
       task: Test whether a legal source change can simplify the joint extension equations while preserving the full
         factor and boundary marking.

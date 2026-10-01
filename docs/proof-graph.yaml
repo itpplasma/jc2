@@ -2632,14 +2632,44 @@ nodes:
     single translated power, so all x-pole finite-target branches share one y-limit.
     Every root multiplicity differs from u; u=v is excluded. This necessary row
     survives a rational full-J source with an affine pole and supplies no marked
-    conductor sign or ramification prohibition.
-  next_test: At the source-derived root clusters, use all remaining polynomial rows
-    to force ord(h_Y)=(deg_x(T)-1)*ord(1/x)-1 at each marked branch, or return the
-    precise additional source coefficient implication needed. Preserve the symmetric
-    and resonant cases; a formal expansion cannot be evaluated at f=0 without proof.
+    conductor sign or ramification prohibition. For p>q>=2, the two expansions now
+    force one common finite Laurent expression and a gap in both inverse variables.
+    Its orbit norm has a permitted polynomial corner, so the bare norm gives no
+    contradiction. In r=2,s=3,g=1, legal target normalization gives an actual
+    polynomial approximate root W and lower remainders A,B with the complete Euler
+    equations; their surviving degree interval is nonempty.
+  next_test: Exclude the complete actual W,A,B remainder system or produce a lawful
+    degree reduction uniformly in the stated endpoint. Alternatively supply the
+    missing mixed-valuation gradient bound with its full source hypotheses and
+    marked-center transition. Retain all other r,s,g and the symmetric/resonant
+    edge cases. Formal expansions and abstract derivations do not transfer to
+    missing branches or the actual source without their proved adapters.
+  evidence_refs: [B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION]
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
+- id: B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For an actual literal-rectangle Keller pair with p>q>=2, both infinity
+    expansions have the same finite Laurent expression and exact simultaneous gap.
+    In the r=2,s=3,g=1 endpoint, lawful target normalization forces a nonzero inverse
+    coefficient and a polynomial W with P=W^2+A and Q=beta*W^3+(3*beta/2)*W*A+B,
+    ceil(p/2)+ceil(q/2)<=deg A<p+q and deg B=2deg A-p-q.
+  boundary: The full source equations, primitive Hamiltonian and low-degree elliptic
+    relation are retained. W has no proved coordinate status. The normalized
+    target center need not be the earlier generic finite-etale center. The general
+    distinct-orbit norm has K_N>=g and cannot replace a Keller output; an abstract
+    derivation killing both outputs cannot descend to the source. No missing-branch
+    ramification bound, conductor allocation, properness or JC2 conclusion follows.
+  next_test: Attack the complete polynomial remainder equations and their lower
+    support, rather than repeating the gap or off-ray norm calculation. Other
+    r,s,g and the q=1/resonant cases remain outside this endpoint narrowing.
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/two-infinity-gap.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/r2s3-endpoint-20261002.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/freeze.json
 - id: NEWTON_SOURCE_MARKS
   status: OPEN
   statement: The complete nonproper support and both actual source zero-fibre links have been produced in one common frame.
