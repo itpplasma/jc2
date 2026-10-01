@@ -1,19 +1,14 @@
 # B2 attack: matching lemma, parity rigidity, and the exact remaining lemma
 
 30 September 2026. Continuation of `../stafford-transfer-20260930/advisory.md`.
-<<<<<<< HEAD
 The 1 October independent Luna MAX audit repairs Lemma M(c) and supports
 Theorems P, L and Q1 within their stated scopes; see
 `review-luna-max-20261001/review.md` and `matching-repair.md`.
 The original reviewed input is preserved at main commit `a5adb2f0a`.
 **B2, (Res_j) and JC2 remain OPEN.**
-=======
-AUTHOR PROOFS below are pending independent review. No proof-graph or
-queue change. **B2, (Res_j) and JC2 remain OPEN.** An independent adversarial review
-(fresh context, own sympy/msolve checks; summarized in section 6) passed
-Lemmas N, I and S and Theorems P, L, Q1 and the reduction; Lemma M was
-repaired as marked. Theorem C was added after that review.
->>>>>>> 42ee99f3d (Classify GGV solutions modulo q-rigidity and record independent review)
+The branch additions Theorem C, Proposition R and the square-lemma
+reduction are author candidates pending fresh Luna review. Section 6 records
+the branch author's earlier review report.
 
 **Outcome in one paragraph.** Polynomial matching is exact after the
 negative-resonance repair. By itself it
@@ -74,7 +69,6 @@ coefficient of A.
     is j = 6r - 6r^2 <= 0 or j = -2d - 6r, and j = 0 forces r = 1. The
     exhaustive check covers d <= 2000.
 
-<<<<<<< HEAD
 (c) For polynomial A, determine a_j in descending order j=2d-1,...,0
     using (a). In the sole nonnegative resonance (3,-1/4,0), require
     compatibility of row 2d and impose a_0=-mu3^2/4. After these rows,
@@ -83,17 +77,6 @@ coefficient of A.
     necessary and sufficient. Formal Laurent uniqueness and a finite
     negative-tail termination test are false; `matching-repair.md` gives
     an exact counterexample at (d,lambda,j)=(3,1/12,-12).
-=======
-(c) Hence rows 4d-1 down to 2d determine a_{2d-1}, ..., a_0 uniquely from
-    (q1, mu, lambda). At (3, -1/4), a_0 is instead fixed by the IC
-    a_0 = -mu3^2/4. A polynomial solution with leading coefficient lambda
-    exists iff the remaining rows 2d-1, ..., 0 vanish for this A. Degree
-    < 2d is impossible, because the term (3/8)y^(4d) of V must be matched. [Repaired
-    after independent review: an earlier version phrased (c) through a
-    formal Laurent tail. That tail has resonances at negative indices, for
-    example d=12, lambda=-1/12, j=-12, so its uniqueness and termination
-    claim was false. Nothing below uses the tail.]
->>>>>>> 42ee99f3d (Classify GGV solutions modulo q-rigidity and record independent review)
 
 (d) Weights. Give y weight 1, a_j weight 2d-j, and q_i (the coefficient of
     y^i in q1) weight d-i. Give mu3, mu2, mu1, mu0 the weights d, 2d-1, 3d-2,
@@ -102,20 +85,12 @@ coefficient of A.
     assigned weights. mu2 first enters at a_1, mu1 at a_{2-d} and mu0
     at a_{3-2d}.
 
-<<<<<<< HEAD
-(e) At y=0 the coupling q1(0)=mu3 gives g''(u(0),0) = 0 and A(0) = ±mu3^2/4.
-    The recursion there has coefficient (4k-12)A(0); its unique resonance
-    is k=3 when mu3!=0. When mu3=0 that coefficient vanishes at every k.
-    Row y^3 is 2(a2 mu2 - 3mu0) = 0, and **mu0 enters the equation at
-    y=0 only in this resonant row.**
-=======
 (e) Assume mu3 != 0. At y=0 the coupling q1(0)=mu3 gives g''(u(0),0) = 0 and A(0) = ±mu3^2/4.
     The recursion there has coefficient (4k-12)A(0), so its unique resonance
     is k=3. Under the IC q1'(0)=0, A(0)=-mu3^2/4 and A'(0)=mu2, row y^3 is
     2(a2 mu2 - 3mu0) = 0; this identity also holds when mu3=0. **mu0 enters
     the equation at y=0 only in this resonant row.** When mu3 = 0 the
     recursion at y=0 degenerates instead.
->>>>>>> 42ee99f3d (Classify GGV solutions modulo q-rigidity and record independent review)
 
 The resonance at infinity sits exactly where the one nontrivial family lives:
 d=3, lambda=-1/4, q1 = y^3 + mu3, A = -q1^2/4. It is the only solution
