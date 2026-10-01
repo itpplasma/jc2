@@ -237,6 +237,9 @@ nodes:
     Thus no such pair has constant nonzero Jacobian. This excludes every complete
     pure-power Laurent coefficient system P=C^n, Q=polynomial_part(C^m),
     Q-C^m=y*x^(1-n)+O(x^-n), for all degrees and gcds.
+    A reviewed full Euler-field and residue argument also excludes deg_x W=1.
+    Hence every such monic actual Keller pair has deg_x W>=2, sharply and without
+    any output-degree, coefficient-degree or gcd bound.
   boundary: The actual-source producer W in C[y] for an arbitrary hypothetical noninverse
     is unproved. Kellerness in a preselected frame and generic normal-parameter primitivity
     do not supply it. Keep all lower target parameters; complete pure-power exclusion does
@@ -244,13 +247,20 @@ nodes:
     Already G in C[x] contains an affine family of dimension d-1 for d>=2; allowing C[y]
     coefficients enlarges it. Nonzero-fiber rigidity supplies no finiteness or properness
     of the whole family. No theorem from the motivating 2025 paper is a premise.
+    The linear-W proof uses the explicit Luna repair in its review. Equal output degrees
+    contradict similarity of the non-scalar equilibrium matrix to n*kappa*I directly;
+    the affine diagonalization/eigenweight argument applies only to distinct degrees.
+    No low-W-degree selector or bound deg_x W>=min(n,m) is proved. General deg_x W>=2
+    systems, including their negative constant Laurent parameters, remain open.
     Unrestricted JC2, U3 and higher-degree R/B remain OPEN.
-  next_test: Produce the Wronskian hypothesis from the same actual polynomial source via
-    lawful changes retaining literal R and inverse transport, or identify an exact
-    obstruction to that producer. Do not assume lower parameters vanish.
-  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/review-luna-max-20261001/review.md
-  source_ref: 013371f5291c403b805660458b49615d14faf659
-  source_patch_sha256: faec9f115d047f16f35cb20f2fd8b81eab8bc6bdbb6f22633186e4af0b912a23
+  next_test: Apply the full two-output Euler field and all-equilibrium index mechanism
+    to complete higher-W systems. First derive the quadratic-W resultant identity with
+    every root, the zero-free cases and the residue at infinity retained. Any producer
+    forcing lower W degree still needs the same actual source, literal R and lawful
+    inverse transport. Do not assume lower parameters vanish or import localized monicity.
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-review-luna-max-20261001/review.md
+  source_ref: ac21074f046929ea778f2e0f0520d9123e2ddef0
+  source_patch_sha256: abdc54a5c19c5eaba1edf28bdb0d4bb34bc3fba3135d8245bdb44236a4bae90d
   files:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify.py
@@ -258,6 +268,12 @@ nodes:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/freeze.json
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/review-luna-max-20261001/review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/review-luna-max-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-wronskian.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_linear.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-review-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-review-luna-max-20261001/freeze.json
 - id: W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every admitted complete actual Keller chart in any source frame, let s=gcd(q,e,supp(beta)) be the
@@ -2134,8 +2150,13 @@ nodes:
     degree or gcd bounds. A producer of W in C[y] is absent; lower target parameters and
     general higher-degree R/B remain open. The zero-W fiber contains an affine family
     of dimension gcd(n,m)-1 for gcd(n,m)>=2 and gives no whole-family finiteness.
-  next_test: Seek an actual-source producer of W in C[y] using W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY,
-    preserving literal R and all lower target parameters. Primitivity alone does not supply it.
+    The repaired Euler-field/residue extension uniformly excludes deg_x W=1, so every
+    monic actual Keller pair of x-degrees n,m>=2 has deg_x W>=2. The bound is sharp;
+    general higher W-degree systems and their negative Laurent parameters remain open.
+  next_test: Consume W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY and its repaired linear-W exclusion.
+    Apply the full Euler/equilibrium mechanism to complete higher-W systems, retaining
+    negative and positive Laurent parameters. Any low-degree producer must preserve literal R;
+    primitivity alone does not supply it.
     Consume the arbitrary-frame symmetry orbit only against a complete same-source boundary budget; t divides
     mu and e_M, t>1 forces q<e, mu>=2t and r>=t. Use the reviewed source-faithful primitive reduction; original
     pole-order charts have generic normal

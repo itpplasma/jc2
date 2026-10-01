@@ -392,6 +392,15 @@ packages:
         dimension gcd(n,m)-1 when gcd(n,m)>=2, so nonzero-fiber rigidity does not
         prove finiteness or properness. The general higher-degree R/B complement
         remains open.
+        The reviewed Euler-field/residue extension also excludes deg_x W=1 in all
+        degrees, with the equal-degree case split supplied in its independent review.
+        Thus deg_x W>=2 is a sharp actual-source constraint. Attack the complete
+        deg_x W>=2 systems; neither a low-degree selector nor the stronger
+        deg_x W>=min(n,m) claim is supplied. Retain the negative constant Laurent
+        parameters as well as the positive ones.
+        For the quadratic-W case, derive the full Euler equilibrium resultant and its
+        all-root residue identity, including zero-free and exceptional vertical fibers
+        and the residue at infinity. A source change may not assume localized monicity.
         Consume W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT in arbitrary source frames:
         t=h/s divides intrinsic e_M and mu, gcd(h,q)=s, and t>1 forces q<e.
         It forces t-1 actual missing unramified residue-degree-one primes and a
