@@ -1,0 +1,17 @@
+{
+  "base_commit": "823ca5119d402a94952bacf309b588a4a0ddc3b6",
+  "candidate": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-fiber-amplification.md",
+  "patch_sha256": "99512a6f5573061caca1e12695f3f75b711a708349f4bdfa2c68744409e1510d",
+  "inputs": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-fiber-amplification.md": "de4a3f3e1a6e86c72896bbb1c4ececaaeea2d952bf05fe9ffb214a8e2debd6a2",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/verify_fiber_orbit.py": "2faedf1b10724d94a68a7ecdf60e44c495c7350f51d3f486e239152145dc2e73",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-fiber-candidate.patch": "99512a6f5573061caca1e12695f3f75b711a708349f4bdfa2c68744409e1510d",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/arbitrary-frame-orbit.md": "9e50c499e1ecd3f710365277f6e96482f36e6a55c4476cfcd8aec50700ea048c",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-candidate.patch": "179247b8963b2179a050167e7cf521b7a342b90ab01bdf93fbce259d1ac39b7c",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-freeze.json": "806b4cc44ca9a6afbc5f4b2561d72da1aed4a039566b3bbed3f950c6e8f36619",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/retained-line-jet-bound.md": "fc9d63e110e5689113912a402a19d813255c229ef89d4103afb7c2b8791d7175",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/review-retained-line-jet-luna-max-20261001/review.md": "dbc4c4667c68da3caca1a06bc5f9833e3c9f946ad8e48d49ca86c37d01544364",
+    "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a"
+  },
+  "status": "uncommitted frozen addition; no mathematical promotion"
+}

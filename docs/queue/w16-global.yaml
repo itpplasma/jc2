@@ -381,6 +381,13 @@ packages:
     global-obstruction-descent:
       state: open
       next_test: >-
+        Consume W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT in arbitrary source frames:
+        t=h/s divides intrinsic e_M and mu, gcd(h,q)=s, and t>1 forces q<e.
+        It forces t-1 actual missing unramified residue-degree-one primes and a
+        pairwise disjoint full-line orbit giving mu>=2t and total boundary r>=t.
+        Use only a complete same-source boundary/degree budget for a contradiction;
+        no upper bound or primitive t=1 exclusion follows. Singleton boundary or
+        q>=e forces h=s in every admitted frame, including lawful R/B pivots.
         Consume W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT: in the common actual pole frame,
         h=gcd(q,e,supp(beta)) and h divides the same-divisor cover index s. Original
         pole-order charts q=-v_M(x) have s=h=1. Keep q>1 source/cover fields distinct

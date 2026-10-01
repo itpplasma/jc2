@@ -229,6 +229,44 @@ nodes:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/boundary-cover-freeze.json
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/branch-review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/branch-review-freeze.json
+- id: W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every admitted complete actual Keller chart in any source frame, let s=gcd(q,e,supp(beta)) be the
+    same-divisor cover inertia, h the generic monomial normal-parameter degree and t=h/s. Then gcd(h,q)=s and t
+    divides e_M and mu. A nontrivial t forces q<e and t-1 actual missing unramified primes with v(x)=1, v(y)<=-2
+    and residue degree one. Together with the retained source line x=0 they form a free cyclic orbit of t pairwise
+    disjoint closed affine lines, with the finite normalizer map etale everywhere on their union. Every fiber containing
+    nu_p points on that retained line gives mu>=t*nu_p; the actual-line inverse criterion forces mu>=2t.
+  boundary: No common-pole assumption is imposed. The selected polar prime is fixed and distinct, giving total missing-prime
+    count r>=t. Only if it has the same target image as the retained-line orbit may its e_M*f_M contribution be
+    added, giving mu>=t+e_M*f_M. The inequalities supply no upper bound on mu or complete boundary count, no exclusion
+    of primitive t=1 and no literal integrality. If t>1, the complete monomial quotient C(u^h,c) omits the full
+    source field L and supplies no new polynomial source; literal R alone is preserved. Complete pullbacks, the
+    actual source open and the same valuation e=s*e_M are essential. JC2 and U1/U2/U3 remain OPEN.
+  next_test: Apply this actual unramified orbit and full-line fiber amplification only against a complete same-source
+    boundary/degree budget. Singleton boundary or q>=e forces h=s in every frame. Work on the unrestricted primitive
+    higher-degree R/B complement; more monomial cases or generic birationality do not exclude it.
+  proof_depends_on:
+  - W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER
+  - W16_RAMIFIED_POLE_TERMINAL_REDUCTION
+  applicability_depends_on:
+  - W16_SOURCE_CHART_COVERAGE_PARTITION
+  primary_sources:
+  - GWOZDZIEWICZ93
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/review-orbit-luna-max-20261001/review.md
+  source_ref: 823ca5119d402a94952bacf309b588a4a0ddc3b6
+  source_patch_sha256: 179247b8963b2179a050167e7cf521b7a342b90ab01bdf93fbce259d1ac39b7c
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/arbitrary-frame-orbit.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/verify_orbit.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-fiber-amplification.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/verify_fiber_orbit.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-fiber-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/orbit-fiber-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/review-orbit-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-faithful-descent-20261001/review-orbit-luna-max-20261001/freeze.json
 - id: W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For an actual plane Keller source in a common pole frame covering every missing normalizer divisor, every
@@ -2058,15 +2096,19 @@ nodes:
     no integrality producer and no theorem forbids that factor.
     Reviewed source-faithful monomial descent forces h=gcd(q,e,supp(beta)) and h|s for the same missing valuation.
     Original pole-order charts q=-v_M(x) have s=h=1; the primitive higher-degree source class stays open.
-    The descended field contains L without identifying either chart ring with S.
-  next_test: Use the reviewed source-faithful primitive reduction; original pole-order charts have generic normal
+    The descended field contains L without identifying either chart ring with S. Arbitrary-frame extra symmetry now
+    forces t-1 actual unramified missing primes and a disjoint full-line orbit with mu>=2t and r>=t.
+    This does not exclude the primitive t=1 higher-degree class.
+  next_test: Consume the arbitrary-frame symmetry orbit only against a complete same-source boundary budget; t divides
+    mu and e_M, t>1 forces q<e, mu>=2t and r>=t. Use the reviewed source-faithful primitive reduction; original
+    pole-order charts have generic normal
     parameter degree one. Consume the complete descent and source retained-line jet bounds; seek a uniform higher-degree
     obstruction or a terminating source-faithful reduction. Use reviewed R/B reduction on the same actual source. Eliminate complete regular-coordinate R or residual
     B with e>=3, d<=e-2, q<=2e-4, r<=3e-6, deg(beta)<=6e-10 and the reviewed gap bands. Seek a complete-boundary contradiction
     or source-derived global algebra producer, retaining every missing valuation. Basis termination and fixed-Q mate
     existence are not source exclusion. Do not repeat phase-preserving divisibility, linear bracket separation or fixed-W
     extraction without a reviewed reduction of arbitrary source pairs. Preserve literal R and source/cover fields.
-  evidence_refs: [W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT, W16_RETAINED_LINE_JET_DEGREE_BOUND, W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY, W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
+  evidence_refs: [W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT, W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT, W16_RETAINED_LINE_JET_DEGREE_BOUND, W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY, W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
