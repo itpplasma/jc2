@@ -1,0 +1,57 @@
+{
+  "audit": "independent-audit.md",
+  "audit_sha256": "51da56bd8d0b182ced4504529fae25e8cc9cefd7df0de15d15ba39605fa2395f",
+  "base_commit": "50077d222d4c8cd8eb3abc66d97922414791d322",
+  "archive_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "frozen_inputs_sha256": {
+    "research/jobs/B0/joint-factor-divisors/source-cross/astra-ultra-wave-20260926/result.md": "16c5358ad1c005429723bfe0202a4658a4618a77e8924d3a8b6e49e768c1a0a7",
+    "archive:B0/25-translation-stable-rns-and-generic-equilibrium-fibre.md": "e38d9564c993919dbc953243960711072e9b8345185318503481520b632c4cd7",
+    "archive:B0/26-special-cancellation-gradient-ideal-and-cusp-algebra.md": "c51e4fa16f7c68e97effbd4d788b63fd190200d0faa93dff3020bbcf6379ae63",
+    "archive:B0/29-cusp-component-normalization-and-nonproper-ramification.md": "beb847a77099ef7f1b03f844b5c1d10b9b6414be18461a09763b177a623f2625",
+    "archive:B0/33-finite-contact-capacity-and-basechange.md": "ffea2d54c5e49eef060730998c98d4a72847ba6a8cd79a1a53eb6234b4b1d4c0",
+    "archive:B0/35-generic-centre-all-fi1-exclusion.md": "e596e7ccf04d7c6dfa024ef8bea7254367e159f724d320ff814ee12ca381d1b9",
+    "archive:B0/36-generic-centre-exact-contact-boundary.md": "d5fa5e18730b5462242c789104b197123aa75527783667707a9ec1c97baad590",
+    "archive:B0/36-independent-review-generic-centre-all-fi1.md": "761e0c13a9dd1c639c567899e0949882754baf2470a711cdb647b95fc7a55a1f",
+    "archive:B0/38-forced-contact-degree-drop.md": "40c75341eca08789eb5c57b3ba5f19487315bef94cc3b8a783d14b8675260778",
+    "archive:B0/40-independent-review-forced-contact-degree-drop.md": "e216734b0c3f73e5710ba45026886cee8c1de5d18c22f69456d0ccffecb74bc8",
+    "archive:B0/41-sol-cross-review-forced-contact-degree-drop.md": "0427f5dd3196905d201c3847850ee28a154a5b465c8262b35d8d3ff3c30c0291",
+    "archive:B0/42-global-cross-factor-adjunction.md": "64c8ac7bd66c5056dfe26553352bce66b219f78ee41ededb862db7d8055dd2dd",
+    "archive:B0/43-independent-review-cross-factor-adjunction.md": "5b7c9a4a5bef60314471e7429992d73ee825e65a09d77259fd7fc95ef3835ae1",
+    "archive:B0/44-generic-translation-degree-floor.md": "ef9480f1fae6c614dd19a37f382d28519d741b88e00a870ab94892e74f3ad13f",
+    "archive:B0/45-ramification-genus-degree-obstruction.md": "4b01d4fe089072adb5b4232700b7ccf1fcb599c141eaf879c41562c41b22932b",
+    "archive:B0/47-independent-review-floor-genus-toric.md": "cb99abae6ad4d19f10d9b08a521587e635df3771278bfe27d2f09afbfc9bbc65",
+    "archive:B0/52-luna-review-adjunction-sign-strata.md": "124617dd77eb08853a97988d69c646786efe0d24d62c462308a287afd04d84ec"
+  },
+  "verdict": "INDEPENDENT PASS WITH SCOPE for R_fin >= (s-1)(mu-1), pending a fresh independent Luna review of this exact note",
+  "scope": "literal polynomial RNS Keller pair, 1<r<s coprime, beta nonzero, Chau component parametrizations, one same generic finite-etale centre, all components and missing places retained",
+  "repository_mutation": false,
+  "result_path": "research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/result.md",
+  "result_sha256": "8416bcffac1c574fb131fd1c1a35114031f1b51199b615f420160696dcef440f",
+  "worktree_patch_sha256": "5c975c54c2859453260455a95e1e35650a7a6c8f3a34616652d3cbdd88838f04",
+  "worktree_patch_path": "/tmp/jc2-rns-consumer-20261001/consumer-repaired-candidate.patch",
+  "replay": "apply the new-file patch to exact base 50077d222d4c8cd8eb3abc66d97922414791d322",
+  "review_status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "initial_candidate": {
+    "result_sha256": "51da56bd8d0b182ced4504529fae25e8cc9cefd7df0de15d15ba39605fa2395f",
+    "worktree_patch_sha256": "e84b9e51107767dc8be78249fb9ecbc3f797ea43ddf8369e1f4514d6c0b0247b"
+  },
+  "repair_review_sha256": "9dc72747a94a86c5ec56b4a6fb37ef022d960de7aa7921ba45ccd79ebbae1f2d",
+  "review_path": "research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/review.md",
+  "review_sha256": "8f68ad16e3a2110af210e4ad65b00576ef65b00cd6ba77dc771c5c4f5514b7b0",
+  "artifact_sha256": {
+    "research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/result.md": "8416bcffac1c574fb131fd1c1a35114031f1b51199b615f420160696dcef440f",
+    "research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/review-repair.md": "9dc72747a94a86c5ec56b4a6fb37ef022d960de7aa7921ba45ccd79ebbae1f2d",
+    "research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/review.md": "8f68ad16e3a2110af210e4ad65b00576ef65b00cd6ba77dc771c5c4f5514b7b0"
+  },
+  "primary_pdf_sha256": {
+    "literature/chau-2004-note-jacobian-nonproper.pdf": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af"
+  },
+  "review_text_normalization": {
+    "operation": "remove trailing Markdown hard-break spaces; all words, mathematical text and reviewed input hashes unchanged",
+    "original_review_sha256": {
+      "review.md": "a744f55b7cf28dc1357b92cc2aa6dabed69abfd8423cad4ec2b7a2f9c91731d4",
+      "review-repair.md": "4ffa4148ad9f2f9f120355ce6ab520792e051cf0a596be86aeb8f740c9210e11"
+    }
+  },
+  "primary_pdf_storage": "Local ignored literature cache, preserved with exact primary URL and PDF SHA; not vendored in Git."
+}

@@ -69,9 +69,12 @@ packages:
       task: Formulate the minimal joint-factor source theorem needed for the sign consumer and exhibit the first explicit
         failure of the localized controls.
       state: blocked
-      next_test: Derive the marked conductor allocation from the original polynomial source with every infinity branch
-        retained. The displayed inequality is equivalent to the desired sign, not a producer.
-      result: research/jobs/B0/joint-factor-divisors/source-cross/astra-ultra-wave-20260926/result.md
+      next_test: The complete same-centre lower bound R_fin>=(s-1)(mu-1)>0 now has a
+        fresh independent reconstruction, including the missing projection bridge.
+        Derive the opposite marked allocation from the polynomial source with every
+        branch retained; unmarked total balances and a repeat of monodromy are exhausted.
+      result: research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/result.md
+      review: research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/review.md
 - id: global-differential-lattice
   target: Use a complete differential module rather than separate factor valuations.
   consumer: B0_NEW_GLOBAL_INPUT
@@ -161,13 +164,19 @@ packages:
         prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
       review: research/coord-20260926/low-first-integration/b0/review.md
     coefficient-coupling:
-      task: Identify coefficient equations that couple distinct factors rather than adding further independent local
-        expansion terms.
-      state: done
-      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/low-first-20260926/result.md
-      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
-        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
-      review: research/coord-20260926/low-first-integration/b0/review.md
+      task: Use the reviewed both-output residue localization and complete polynomial
+        coefficient rows to exclude ramification at finite-target omitted branches,
+        retaining all factors and the symmetric and resonant edge cases.
+      state: narrowed
+      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
+      next_test: Start with u>v, where all x-pole branches have the same y-limit.
+        Prove the mixed-valuation polar bound ord(h_Y)=(deg_x(T)-1)*ord(1/x)-1
+        uniformly from the remaining actual rows, or give a scoped no-go and the
+        first missing coefficient implication. Do not evaluate the Laurent series
+        at f=0 without proving convergence, extend finite jets, or count a boundary
+        cluster as one branch. The symmetric and integer-ratio cases remain required
+        before any aggregate sign or parent promotion.
+      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
     source-normal-form:
       task: Test whether a legal source change can simplify the joint extension equations while preserving the full
         factor and boundary marking.

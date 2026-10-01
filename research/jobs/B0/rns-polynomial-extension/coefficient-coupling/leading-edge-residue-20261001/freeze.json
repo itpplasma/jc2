@@ -1,0 +1,24 @@
+{
+  "base_commit": "50077d222d4c8cd8eb3abc66d97922414791d322",
+  "result_path": "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md",
+  "result_sha256": "0e8704f84501851d876f32a3ca4340647865282150ee9730f06eb6a759124dfb",
+  "worktree_patch_sha256": "1db14389b1f00ae0544321857ab7692948463596ed26d6bc9883f2609cc8913d",
+  "worktree_patch_path": "/tmp/jc2-rns-consumer-20261001/source-row-final-candidate.patch",
+  "review_status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "scope": "necessary both-output residue equation, leading-edge root classification and exact marked polar identity; no conductor sign or JC2 closure",
+  "review_path": "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md",
+  "review_sha256": "e9a8df25fe283f1ef30a3344c19bc11d8a584b1d2edbef0350f3df8b58bc6481",
+  "artifact_sha256": {
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/controls.json": "8fe38d424ffab05ca47f129d6e992a4e5fa3afef3fa5780edbb3a27cf1a72651",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md": "0e8704f84501851d876f32a3ca4340647865282150ee9730f06eb6a759124dfb",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review-original.md": "d4f9389811cde24741055293f372634e2a8a35c081f7dbe69c4473433996f3f1",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md": "e9a8df25fe283f1ef30a3344c19bc11d8a584b1d2edbef0350f3df8b58bc6481",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/check_controls.py": "612cf085ab905309703a68517c783cc4e61a9640adc3ff6209ea97c9e8d0e7cb"
+  },
+  "bounded_controls": "6 actual polynomial Keller calibrations outside literal RNS; 1 rational full-J survivor; 1 rejected Jacobian mutation. No universal implication from computations.",
+  "initial_candidate": {
+    "result_sha256": "3403d8fa0151176ec18452cd6aa86a242e9116a23f9e7c042ee39cd4e3a96b12",
+    "worktree_patch_sha256": "20fa55b3f2fb24cf2c6ad64b872a49593e5f24bf220200dffefa1636f3b7334d",
+    "review_sha256": "d4f9389811cde24741055293f372634e2a8a35c081f7dbe69c4473433996f3f1"
+  }
+}

@@ -2022,12 +2022,21 @@ nodes:
   wall: approaching
   statement: Prove the global cross-factor divisor sign at the complete literal RNS source, not independently on each factor.
   evidence_refs: [B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN]
-  next_test: Identify a cross-factor invariant that distinguishes the full Keller pair from arbitrary-order local controls.
+  next_test: Use the reviewed same-centre positive ramification bound and source residue
+    localization. Produce the opposite marked conductor allocation from all remaining
+    polynomial coefficient rows, retaining every finite and infinity branch.
   output: research/coord-20260924/queue/b0
   start_requires: [B0_NEW_GLOBAL_INPUT]
-  boundary: The archived 52-luna-review-adjunction-sign-strata says Delta=e/gcd(e,I)-1 at clean points and positive finite ramification survives the known identities. This is a source-global exclusion target, not an easy L3 local sign lemma.
+  boundary: A fresh independent reconstruction supplies R_fin>=(s-1)(mu-1)>0 for the
+    literal RNS source, with the Chau degree adapter, a direct monic-complement
+    projection proof, residue multiplicities and one simultaneous generic centre.
+    The opposite allocation R_fin<=0 remains unproved. The source residue row
+    restricts leading-edge roots but also survives a rational full-J control.
   controls: Local full-J, one-factor and arbitrary finite-jet arguments have explicit controls. Reopen only with a genuinely new joint factor/global boundary relation.
-  files: [research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md]
+  files:
+  - research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md
+  - research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/result.md
+  - research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/review.md
 - id: POISSON_PAIR
   status: OPEN
   kind: counterexample
@@ -2303,16 +2312,20 @@ nodes:
     entrance for a minimum-total-degree counterexample, including closed coefficient
     rectangles, coprime exponents 1<r<s, a fresh finite-etale target center and mu>1.
     The proof does not normalize every starting pair by an asserted algorithm.
-    The marked conductor inequality and its complete source-cross application
-    hypotheses remain open; this consumer and JC2 are not promoted.
-  next_test: Consume the reviewed minimum-counterexample source entrance. Audit the
-    actual source-cross lower-bound and normalization premises, then seek the marked
-    conductor allocation on that complete source. Do not repeat rectangle admission
-    or import an unmarked conductor budget as the finite-target sign.
+    The complete same-centre source-cross positive lower bound has also passed fresh
+    review after its projection-generation bridge was supplied. The opposite marked
+    conductor allocation and full contradiction application remain open; this
+    consumer and JC2 are not promoted.
+  next_test: Produce the marked conductor allocation on the reviewed minimum RNS
+    source. Use the exact both-output residue localization and remaining lower
+    coefficient rows; do not repeat source entrance, the positive lower bound, or
+    unmarked total-conductor identities.
   evidence_refs: [W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY]
   files:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-source.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-review.md
+  - research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/result.md
+  - research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/review.md
 - id: UFC_CONSUMPTION
   status: OPEN
   statement: Prove the completed global contradiction from a sign theorem; do not assume sign alone proves JC2.
@@ -2614,6 +2627,19 @@ nodes:
 - id: B0_NEW_GLOBAL_INPUT
   status: OPEN
   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign controls.
+  boundary: The reviewed finite Laurent residue of both complete outputs gives a
+    polynomial b with u*f*b'-f'*b=(kappa/r)*f. If u does not divide v, f is a
+    single translated power, so all x-pole finite-target branches share one y-limit.
+    Every root multiplicity differs from u; u=v is excluded. This necessary row
+    survives a rational full-J source with an affine pole and supplies no marked
+    conductor sign or ramification prohibition.
+  next_test: At the source-derived root clusters, use all remaining polynomial rows
+    to force ord(h_Y)=(deg_x(T)-1)*ord(1/x)-1 at each marked branch, or return the
+    precise additional source coefficient implication needed. Preserve the symmetric
+    and resonant cases; a formal expansion cannot be evaluated at f=0 without proof.
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
 - id: NEWTON_SOURCE_MARKS
   status: OPEN
   statement: The complete nonproper support and both actual source zero-fibre links have been produced in one common frame.
