@@ -1390,10 +1390,21 @@ nodes:
     scale with d0. At finite target points c_V=m+n-1+epsilon signs only the complete residual; at target infinity c_V=m-n-1+epsilon has
     no fixed sign. Allowed boundary blowups make infinity excess and neighbouring residual unbounded while preserving the source and marked
     G10b data. The rational full-J (4,3) family has polar gap one and unbounded k_D0 but fails polynomial extension across A2. An actual-source
-    sign restriction remains missing.
+    sign restriction remains missing. A fresh Luna-reviewed repair gives the necessary
+    whole-plane bound deg(P)>=M/gcd(M,rho) at strict equal-pole centers with finite
+    nonconstant P residue. Minimizing homogeneous degrees differ by a multiple of
+    rho/gcd(M,rho), not M/gcd(M,rho); an exact birational degree-3/degree-2 control
+    refutes the reversed divisibility. This supplies no discrepancy excess or sign bound.
   next_test: Control the infinity excess together with its complete neighbouring residual on a specified invariant model, or prove a branch-labelled transfer from the finite-point complete-residual sign to the marked G10b polar gap. Keep every horizontal divisor, pole, vertical coefficient, affine component, and fibre incidence; the scalar identities do not give a marked branchwise sign by themselves.
   output: research/coord-20260924/queue/ufc
   files:
+  - research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-bound.md
+  - research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-review-20261001/independent-review.md
+  - research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-review-20261001/freeze.json
+  - research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-review-20261001/candidate.md
+  - research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-review-20261001/candidate.patch
+  - research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-review-20261001/controller-repair.md
+  - research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-review-20261001/verify.py
   - research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/result.md
   - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/result.md
   - research/coord-20260924/strategy-execution/G10d-actual-source-boundary/review-luna/review.md

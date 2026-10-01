@@ -601,8 +601,16 @@ packages:
       task: >-
         For beta=M>=2 and c!=0 test whether vanishing of M*U*dV/dt-rho*V*dU/dt at order M+rho-1 is
         compatible with the Keller identity and nonconstant P|_E.
-      result: "research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/result.md"
-      next_test: "Resolve whole-plane polynomial extension versus strict-triangle equal-pole profiles, with a cancellation-depth bound or actual source control."
+      result: "research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-bound.md"
+      review: "research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-review-20261001/independent-review.md"
+      next_test: >-
+        Consume the reviewed degree bound deg(P)>=M/gcd(M,rho). The homogeneous-degree
+        gap is a multiple of rho/gcd(M,rho); the root-order gap is a multiple of
+        M/gcd(M,rho). The reversed assertion is exactly refuted. Couple full polynomial
+        extension of both actual outputs and the complete Keller equation to the
+        still-missing excess bound A_E-(M+rho)>=M-rho. Preserve every marked branch
+        and vertical neighbor; neither the degree bound nor the non-Keller valuation
+        control supplies that source sign. Do not repeat the first-jet compatibility test.
       state: narrowed
       falsifier: a source-valid local model with rho<M.
     y-chart-symmetry:

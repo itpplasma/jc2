@@ -1,0 +1,13 @@
+{
+  "base": "fbdf5ceb1eb433c25ffc07ddd5ba2d556bee3154",
+  "candidate": "research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-bound.md",
+  "candidate_sha256": "7275ae44b980203a9ada98deec515c6eeaf2c491f96eb0227ba0b1d810f47df9",
+  "patch_sha256": "6c44776b28a98474d7df7e4bb73aacf7a6131de9443c97f5820dcf49cdff5c7b",
+  "scope": "Untracked author result frozen by its exact bytes and add-file patch; unrelated worktree changes excluded.",
+  "frozen_candidate_copy": "research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-review-20261001/candidate.md",
+  "frozen_patch": "research/jobs/UFC/volume-discrepancy-profile/equal-pole-center/degree-gap-review-20261001/candidate.patch",
+  "controller_proposal_sha256": "f718c8fa98d1887a613d16627c3f41d45001f7ee5e9062a53ef983db2450a8ef",
+  "review_sha256": "a25c6e910fffbf4afc35bf39a254ed4ace1edfc5ab00d46d4a18e649836f4c72",
+  "oracle_sha256": "b5365b289ba64f40aa3b261ab65104cf6e887c8f0aba4d05b6b0498338d7021a",
+  "integration": "Original author bytes preserved here; degree-gap-bound.md will contain the reviewed repair."
+}
