@@ -1,0 +1,21 @@
+{
+  "reviewer_model_effort_requested": "gpt-6-luna MAX",
+  "serving_identity_independently_queried": false,
+  "base_commit": "013371f5291c403b805660458b49615d14faf659",
+  "candidate": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md",
+  "candidate_sha256": "e33c70debcca17885c8bd4e22db1567df8a2e08b2e4e0949070c329fe7cd8929",
+  "patch_sha256": "faec9f115d047f16f35cb20f2fd8b81eab8bc6bdbb6f22633186e4af0b912a23",
+  "source_freeze_sha256": "e51e68022bc6fb1baced41701b8b97aea058ae1251e3ea1c29e0f43b30e6d9ed",
+  "inputs": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md": "e33c70debcca17885c8bd4e22db1567df8a2e08b2e4e0949070c329fe7cd8929",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify.py": "19fd39c2dfaa25d437a672377fdba57f93fbaf1a4df02dc7488991f498d395b0",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/candidate.patch": "faec9f115d047f16f35cb20f2fd8b81eab8bc6bdbb6f22633186e4af0b912a23",
+    "docs/proof-graph.yaml": "e8429e0a240b1a7217a86993d39ad6f1890b66e7e30d996b6656a23c6a856daa",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "literature/ramirez-valqui-2025-2506.05697v1.pdf": "c9bbb2049752a687fbc31a242dea5f0d103eed1bc9dcb2897e3466b84d7b2695"
+  },
+  "nonpremise": "https://arxiv.org/pdf/2506.05697v1",
+  "review_sha256": "0fe79b29e181fe14d0206d3df0bb6dd798c2bca22f9de16fae8d806ccd08a511",
+  "verdict": "PASS WITH SCOPE; minor clarification advised for finite-dimensional wording of zero-W family",
+  "status": "independent review artifact only; no candidate or authority state changed"
+}

@@ -381,6 +381,17 @@ packages:
     global-obstruction-descent:
       state: open
       next_test: >-
+        Consume W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY: for monic actual-source
+        P,Q of x-degrees n,m>=2, W=n*P*Q_x-m*P_x*Q in C[y] forces
+        J=-c'/(n+m-1) and nonconstant c to be a proper power, contradicting
+        constant nonzero J. Seek a source-produced W in C[y] after lawful
+        source/target changes with literal R and inverse transport retained;
+        generic normal-parameter primitivity does not supply it. Complete pure-power
+        coefficient systems are excluded in all degrees and gcds; do not discard
+        lower target parameters. The zero-W fiber contains an affine family of
+        dimension gcd(n,m)-1 when gcd(n,m)>=2, so nonzero-fiber rigidity does not
+        prove finiteness or properness. The general higher-degree R/B complement
+        remains open.
         Consume W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT in arbitrary source frames:
         t=h/s divides intrinsic e_M and mu, gcd(h,q)=s, and t>1 forces q<e.
         It forces t-1 actual missing unramified residue-degree-one primes and a

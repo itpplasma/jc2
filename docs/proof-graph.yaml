@@ -229,6 +229,35 @@ nodes:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/boundary-cover-freeze.json
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/branch-review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-flow-20260930/branch-review-freeze.json
+- id: W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For monic P,Q in actual S=C[x,y] with x-degrees n,m>=2 and
+    W=n*P*Q_x-m*P_x*Q=c(y), put w=n+m-1. If c=0, P,Q are common powers and J=0.
+    If c!=0, J=-c'/w; nonconstant c=gamma*h(y)^ell for some ell>=2 dividing w.
+    Thus no such pair has constant nonzero Jacobian. This excludes every complete
+    pure-power Laurent coefficient system P=C^n, Q=polynomial_part(C^m),
+    Q-C^m=y*x^(1-n)+O(x^-n), for all degrees and gcds.
+  boundary: The actual-source producer W in C[y] for an arbitrary hypothetical noninverse
+    is unproved. Kellerness in a preselected frame and generic normal-parameter primitivity
+    do not supply it. Keep all lower target parameters; complete pure-power exclusion does
+    not cover their general systems. The zero-W fiber has P=G^(n/d), Q=G^(m/d), d=gcd(n,m).
+    Already G in C[x] contains an affine family of dimension d-1 for d>=2; allowing C[y]
+    coefficients enlarges it. Nonzero-fiber rigidity supplies no finiteness or properness
+    of the whole family. No theorem from the motivating 2025 paper is a premise.
+    Unrestricted JC2, U3 and higher-degree R/B remain OPEN.
+  next_test: Produce the Wronskian hypothesis from the same actual polynomial source via
+    lawful changes retaining literal R and inverse transport, or identify an exact
+    obstruction to that producer. Do not assume lower parameters vanish.
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/review-luna-max-20261001/review.md
+  source_ref: 013371f5291c403b805660458b49615d14faf659
+  source_patch_sha256: faec9f115d047f16f35cb20f2fd8b81eab8bc6bdbb6f22633186e4af0b912a23
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/review-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/review-luna-max-20261001/freeze.json
 - id: W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every admitted complete actual Keller chart in any source frame, let s=gcd(q,e,supp(beta)) be the
@@ -2099,7 +2128,15 @@ nodes:
     The descended field contains L without identifying either chart ring with S. Arbitrary-frame extra symmetry now
     forces t-1 actual unramified missing primes and a disjoint full-line orbit with mu>=2t and r>=t.
     This does not exclude the primitive t=1 higher-degree class.
-  next_test: Consume the arbitrary-frame symmetry orbit only against a complete same-source boundary budget; t divides
+    Reviewed weighted-Wronskian rigidity excludes monic actual-source pairs of any x-degrees
+    n,m>=2 with W=n*P*Q_x-m*P_x*Q in C[y], since J=-c'/(n+m-1) and nonconstant c
+    is a proper power. It excludes every complete pure-power coefficient system without
+    degree or gcd bounds. A producer of W in C[y] is absent; lower target parameters and
+    general higher-degree R/B remain open. The zero-W fiber contains an affine family
+    of dimension gcd(n,m)-1 for gcd(n,m)>=2 and gives no whole-family finiteness.
+  next_test: Seek an actual-source producer of W in C[y] using W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY,
+    preserving literal R and all lower target parameters. Primitivity alone does not supply it.
+    Consume the arbitrary-frame symmetry orbit only against a complete same-source boundary budget; t divides
     mu and e_M, t>1 forces q<e, mu>=2t and r>=t. Use the reviewed source-faithful primitive reduction; original
     pole-order charts have generic normal
     parameter degree one. Consume the complete descent and source retained-line jet bounds; seek a uniform higher-degree
@@ -2108,7 +2145,7 @@ nodes:
     or source-derived global algebra producer, retaining every missing valuation. Basis termination and fixed-Q mate
     existence are not source exclusion. Do not repeat phase-preserving divisibility, linear bracket separation or fixed-W
     extraction without a reviewed reduction of arbitrary source pairs. Preserve literal R and source/cover fields.
-  evidence_refs: [W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT, W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT, W16_RETAINED_LINE_JET_DEGREE_BOUND, W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY, W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
+  evidence_refs: [W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY, W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT, W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT, W16_RETAINED_LINE_JET_DEGREE_BOUND, W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY, W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
