@@ -6,9 +6,10 @@ Theorems P, L and Q1 within their stated scopes; see
 `review-luna-max-20261001/review.md` and `matching-repair.md`.
 The original reviewed input is preserved at main commit `a5adb2f0a`.
 **B2, (Res_j) and JC2 remain OPEN.**
-The branch additions Theorem C, Proposition R and the square-lemma
-reduction are author candidates pending fresh Luna review. Section 6 records
-the branch author's earlier review report.
+The branch additions Theorem C, Proposition R and the conditional square-lemma
+reduction have a fresh Luna MAX audit with the presentation and scope repairs
+recorded in `review-branch-luna-max-20261001/review.md`. Lemma S and the spectral
+conjecture remain open. Section 6 records the branch author's earlier review report.
 
 **Outcome in one paragraph.** Polynomial matching is exact after the
 negative-resonance repair. By itself it
@@ -146,7 +147,7 @@ mu2 = 0. Then mu0 = a2 mu2/3 = 0 by row y^3. ∎
 
 ## 2b. Classification modulo q-rigidity, and equivalent forms (AUTHOR PROOFS)
 
-**Lemma S (perfect-square form; exact).** With N = u^2 + mu3 u/2 - A,
+**Lemma S0 (perfect-square form; exact).** With N = u^2 + mu3 u/2 - A,
 
     A*M - V = -6 (N^2 - M_S),
     M_S = (y/3) A (2A' + mu2) + (mu3^2/4 - mu2 y) u^2 - mu1 y^2 u - mu0 y^3.
@@ -157,7 +158,8 @@ and the condition splits into two nested square conditions.
 
 **Theorem C (classification modulo q-rigidity).** Let d >= 3 and suppose
 q1 = y^d + mu3. (For d = 2, q1'(0)=0 already forces q1 = y^2 + mu3, and the
-exact computation of section 4 shows only the trivial solution.)
+author-reported computation of section 4 gives only the trivial solution;
+that computation is not independently certified in this audit.)
 Then every solution of the full GGV system is either the trivial solution
 (mu=0, q1=y^d, A=lambda y^(2d)) or the d=3 family
 (q1 = y^3+mu3, A = -q1^2/4, mu2=mu1=mu0=0).
@@ -179,27 +181,44 @@ s = y^d. The ODE becomes the identity
 
     4 d s A A_s = 6 (A - u^2)(A - u(u+1)),   u = -(1+s)/2.
 
-Its s^0 coefficient gives beta(d-3) = 0. If d != 3, then beta = 0, the s^2
+Both sides are divisible by s; cancel s before taking coefficients.
+Put C=alpha-1/4 and E=beta-1/2. The reduced coefficient equations are
+
+    -d beta = -3 beta,
+    4d beta^2-2d alpha = 6(E beta-C/2),
+    12d alpha beta = 6C(2 beta-1/2),
+    8d alpha^2 = 6C^2.
+
+The s^0 coefficient gives beta(d-3) = 0. If d != 3, then beta = 0, the s^2
 coefficient forces alpha = 1/4, and the s^3 coefficient becomes d/2 = 0, a
-contradiction. If d = 3, the coefficient equations have the unique solution
-alpha = -1/4, beta = -1/2 (the root alpha = 1/12 fails the s^1 equation). ∎
+contradiction. If d=3, the s^3 equation gives alpha=-1/4 or 1/12.
+For alpha=-1/4 the s^2 equation gives beta=-1/2 and the s^1 equation
+holds. For alpha=1/12 the s^2 equation instead gives beta=1/10; the
+s^1 equation then has sides -19/50 and 13/50, so it fails. Thus the only
+normalized survivor is alpha=-1/4, beta=-1/2. ∎
 
 **Proposition R (equivalent forms of q-rigidity).**
 
-(i) *Isolated point, branch mu3 = 0.* Every coordinate has positive weight,
-so the weight torus contracts every solution to the trivial solution x*.
-Hence q-rigidity, and with it B2, in this branch is equivalent to x* being
-an isolated point of the solution set. That is a formal-deformation
-question at x*. Its tangent space is spanned by the q1-intermediate
-directions (Theorem L).
+(i) *Isolated point, branch mu3 = 0.* Fix one leading root lambda. All
+remaining coordinates have positive weight, so the weight torus contracts
+every solution in this component to its trivial solution x*. Q-rigidity
+in this component is equivalent to x* being isolated; it implies B2.
+For the entire branch this isolation condition is required for both leading
+roots; lambda has weight zero, and there are two trivial points globally.
+This is a formal-deformation question at each x*. Its tangent space is spanned by the coupled q1-intermediate/A-partner
+directions (Theorem L). Such infinitesimal directions need not extend to
+actual solution branches.
 
 (ii) *Finite symmetry.* Normalize mu3 = 1. The residual group mu_d acts by
 q_i -> z^(-i) q_i, mu2 -> z^(-1) mu2, mu1 -> z^(-2) mu1 and
-mu0 -> z^(-3) mu0, and it fixes lambda. A fixed solution is q-rigid.
-In branch mu3 = 0, normalize mu2 = 1: mu_{2d-1} acts and fixed solutions are
-trivial. Hence q-rigidity is equivalent to every solution being fixed by
-this residual finite group. It would follow, for instance, from uniqueness of
-the solution for each lambda.
+mu0 -> z^(-3) mu0, a_j -> z^(-j) a_j, and it fixes lambda. A fixed solution is q-rigid.
+In the full branch mu3 = 0, the group mu_{2d-1} acts and its fixed
+solutions are trivial. On the slice mu2 = 1 it has no fixed solutions:
+invariance forces q1=y^d, and Theorem Q1 then contradicts mu2=1.
+The stratum mu2=0 is already trivial by the IC, row y^3 and Theorem P.
+Thus q-rigidity is equivalent to all solutions in the full mu3=0 branch
+being fixed, or equivalently to the normalized mu2=1 slice being empty.
+It would follow, for instance, from uniqueness of the solution for each lambda.
 
 ## 2c. Branch mu3 = 0 reduces to one polynomial (Lemma S); its spectral structure
 
@@ -237,14 +256,14 @@ condition s = O(y^3) then fixes the linear term:
 
     W_p(B) := 1/4 + p B (B - 1 + yB') - (2p - 1) b1 y.
 
-Call p *exceptional* if W_p(B) is a square for some B != 1. Two facts:
+Call a nonzero p *exceptional* if W_p(B) is a square for some B != 1. Two facts:
 
 - The lemma is false for exceptional p. For example, at p = 12/25 there is
   the family A = y - 25t y^2 + (625/6) t^2 y^3, verified exactly. A proof
   must therefore use the value 2/3, not only parity-type structure, since
   Theorem P's mechanism does not depend on p.
-- Exact exceptional sets (Singular elimination; deg B = n-1, scaling
-  normalized):
+- Author-reported nonzero exceptional sets (Singular elimination;
+  deg B = n-1, scaling normalized; certificates are not tracked):
 
 | n | b1 = 1 | b1 = 0 |
 |---|---|---|
@@ -253,14 +272,20 @@ Call p *exceptional* if W_p(B) is a square for some B != 1. Two facts:
 | 4 | 1/2, 12/25, roots of 512656p^3 - 659620p^2 + 279356p - 38809 (0.3328; 0.4769 ± 0.0022i) | 1/3, 1/4 |
 | 5 | the above plus 8 octic roots, all with \|p\| < 0.48 | 1/3, 1/4, 1/5, 16/45 |
 
-- *Monomial family (exact).* B = 1 + b y^j is a solution iff p = 1/(j+1).
+The table excludes p=0. In each b1=0 row with n>=3, p=0 is also an
+exceptional degenerate case under the original unrestricted definition:
+B=1+y^(n-1) makes W_0(B)=1/4. No elimination is needed for this observation.
+
+- *Monomial family (exact, b != 0 and p != 0).* B = 1 + b y^j is a solution iff p = 1/(j+1).
   For j = 1 this is p = 1/2 with A = y + y^2.
 
 **Spectral conjecture (OPEN).** Every exceptional p satisfies 0 < |p| <= 1/2.
-Equality holds only for the degree-2 solution A = y + y^2.
+Equality holds only for the degree-2 solution A = y + y^2, up to scaling.
+The restriction p != 0 is necessary: at p=0, B=1+y^2 gives W_0(B)=1/4.
 
 The conjecture implies Lemma S, since 2/3 > 1/2, and with it B2 and
-q-rigidity in branch mu3 = 0. It holds for every computed degree (n <= 5).
+q-rigidity in branch mu3 = 0. The author reports support through n<=5;
+this audit does not certify those eliminations.
 The threshold 1/2 is where the linear term (2p-1)b1 y vanishes. In generating
 form, with B = 1 + beta and omega = 1/2 + psi, the equation is
 
@@ -319,7 +344,11 @@ for the tested coordinate was added.
 At d=3, mu3=1, the full GGV system with the IC has no solution with mu0 != 0.
 Together with the rest of the table, this is consistent with the stronger
 classification: every solution is either trivial or the d=3 family. The generators
-are in `compute/`, and the raw msolve verdicts are in `compute/*.log`. `verify_b2.py` checks Lemmas N and I, the Lemma M coefficient and
+are in `compute/`. The table records author-reported elimination results;
+the branch contains no tracked raw msolve verdicts or elimination certificates.
+These results are retained as reported bounded evidence, not independently
+certified emptiness or a uniform proof. `verify_b2.py` checks Lemmas N and I,
+the Lemma M coefficient and
 resonance set, Theorem L's linearization rows for d=3..7, the mu=0 identity
 behind Theorem P, and the kappa-family.
 
@@ -338,9 +367,9 @@ behind Theorem P, and the kappa-family.
    Proposition R and Lemma R/S, which were added after the first review.
    Theorem P is a natural first Lean target.
 
-## 6. Independent review record
+## 6. Review provenance
 
-Scope: a fresh-context adversarial referee, which re-derived the proofs and
+Branch author's earlier review report: a fresh-context adversarial referee, which re-derived the proofs and
 ran its own sympy and msolve checks.
 
 - Lemma N, the square identity: PASS.
@@ -356,5 +385,8 @@ ran its own sympy and msolve checks.
   d = 2..6 and mu3 in {0,1}; the positive control recovered the d=3 family.
 - The reduction q-rigidity implies B2: PASS.
 
-Theorem C and Proposition R were written after this review and still need
-one.
+Theorem C, Proposition R and Lemma R with the conditional Lemma S reduction
+were written after this reported review. Their fresh frozen-input Luna audit
+and exact repairs are in `review-branch-luna-max-20261001/`. The full symbolic
+checker passed under a 120-second timeout and 1 GiB memory limit. It checks
+identities and finite instances; it does not certify the elimination table.

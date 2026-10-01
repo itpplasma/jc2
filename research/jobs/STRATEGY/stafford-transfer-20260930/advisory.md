@@ -248,6 +248,9 @@ mu2 = mu0 = 0. B2 is thereby reduced to one open lemma, q-rigidity: the
 intermediate coefficients of q1 vanish. New exact computations support it
 through d=7, and they show that the coupling q1(0)=mu3 is necessary. Second
 pass: Theorem C (q-rigidity implies the solution set is trivial or the
-d=3 family). In branch mu3=0, B2 is reduced to Lemma S, a statement about
-one polynomial, and to a spectral conjecture: every exceptional p has
-|p| <= 1/2, which is verified for degrees up to 5.
+d=3 family), with the exact repairs in the fresh Luna MAX branch audit.
+In branch mu3=0, B2 is reduced to the open Lemma S, a statement about one
+polynomial. The associated spectral conjecture is restricted to nonzero
+exceptional p; p=0 is degenerate. The author reports support through degree
+5, but the branch contains no tracked elimination certificates. B2 and JC2
+remain open.

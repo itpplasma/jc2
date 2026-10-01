@@ -1,0 +1,52 @@
+{
+  "reviewer_model": "gpt-6-luna",
+  "requested_reasoning_effort": "max",
+  "serving_identity_note": "Model and effort recorded as requested; no independent serving-identity query was made.",
+  "base_commit": "3a6fe1af7317d11a8af6ae99f692fc5edb17a2b2",
+  "current_checkpoint_commit": "18cfb730173a7bdc696c3d8b99beaf42aec368c9",
+  "candidate": {
+    "path": "research/jobs/STRATEGY/b2-attack-20260930/result.md",
+    "sha256": "a7ec6516f3c80a965527ccbbaf03fac36983ce107fcdabd398ba9db61f217dd5",
+    "status_at_review": "tracked at current checkpoint; frozen reconstruction is base plus supplied patch",
+    "addition_or_integration_patch_path": "/tmp/jc2-b2-branch-integration.patch",
+    "patch_sha256": "f9a42fc30521d5fc74e5e6eef01dd2959eea12568a846d494cd190da4ad88cb8"
+  },
+  "reviewed_inputs": {
+    "result": {
+      "path": "research/jobs/STRATEGY/b2-attack-20260930/result.md",
+      "sha256": "a7ec6516f3c80a965527ccbbaf03fac36983ce107fcdabd398ba9db61f217dd5"
+    },
+    "integration_patch": {
+      "path": "/tmp/jc2-b2-branch-integration.patch",
+      "sha256": "f9a42fc30521d5fc74e5e6eef01dd2959eea12568a846d494cd190da4ad88cb8"
+    },
+    "matching_repair": {
+      "path": "research/jobs/STRATEGY/b2-attack-20260930/matching-repair.md",
+      "sha256": "2eb472410f3bcc2bf5ffeca185864313c835cd5eb90cadff90c9c0b74c0f0d09"
+    },
+    "prior_review": {
+      "path": "research/jobs/STRATEGY/b2-attack-20260930/review-luna-max-20261001/review.md",
+      "sha256": "2b9a47b5aebc01bc1f9ab28f750147c51c19f5b58388439ecafd72a9b6e448dd"
+    },
+    "prior_review_freeze": {
+      "path": "research/jobs/STRATEGY/b2-attack-20260930/review-luna-max-20261001/freeze.json",
+      "sha256": "7f3d7ac1560e02004a4756b896bb27b3044fac9bde2115c790c362f519a1bef1"
+    },
+    "b16_contract": {
+      "path": "docs/b16-proof/b16-proof.md",
+      "sha256": "88dfa8ce824f9a3d884ccca36758824fb6f6420979646c9c969ced3088bb024e"
+    },
+    "mathematical_contract": {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "proof_audit_skill": {
+      "path": "/home/ert/.codex/skills/proof-audit/SKILL.md",
+      "sha256": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d"
+    }
+  },
+  "computation_policy": "No solver logs or finite-degree eliminations were used or treated as proof; theorem claims reconstructed algebraically.",
+  "review_sha256": "df6ee6d15f3bffff5c35750b45f0f54983b92e31387f6717eefdb7b3ad50b093",
+  "verdict": "REPAIR",
+  "scope": "Theorem C, Proposition R, Lemma R, conditional single-polynomial Lemma S=>B2 on mu3=0; auxiliary p-family edge check. No open square-lemma/spectral proof and no global B2/JC2 closure."
+}

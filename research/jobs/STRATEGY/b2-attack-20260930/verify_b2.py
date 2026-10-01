@@ -193,3 +193,19 @@ for jj in range(1, 7):
     om = sp.Rational(1, 2) + bb*y**jj
     assert sp.expand(Wp - om**2) == 0
 print('PASS monomial exceptional family p = 1/(j+1), j=1..6')
+
+# 10. Audit repairs: direct ODE expansion for arbitrary symbolic d.
+dsym = sp.Symbol('d')
+As = al*s**2 + be*s - sp.Rational(1, 4)
+us = -(1+s)/2
+raw = sp.expand(4*dsym*s*As*sp.diff(As, s) - 6*(As-us**2)*(As-us*(us+1)))
+C, E = al-sp.Rational(1, 4), be-sp.Rational(1, 2)
+rows = [-dsym*be+3*be,
+        4*dsym*be**2-2*dsym*al-6*(E*be-C/2),
+        12*dsym*al*be-6*C*(2*be-sp.Rational(1, 2)),
+        8*dsym*al**2-6*C**2]
+check('Theorem C: corrected rows after cancelling common s',
+      sp.expand(raw - sum(row*s**(i+1) for i, row in enumerate(rows))) == 0)
+Bp = 1+y**2
+Wp0 = sp.Rational(1, 4) + 0*Bp*(Bp-1+y*sp.diff(Bp, y)) + sp.diff(Bp, y).subs(y, 0)*y
+check('p=0 spectral countercontrol B=1+y^2', sp.expand(Wp0-sp.Rational(1, 4)) == 0)
