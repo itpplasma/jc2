@@ -1,0 +1,25 @@
+{
+  "reviewer_model": "gpt-6-luna",
+  "requested_reasoning_effort": "max",
+  "serving_identity_note": "Model and effort recorded as requested; no independent serving-identity query was made.",
+  "candidate_base_commit": "a5adb2f0a4734b463e9224e7070f88ebe5ed6ab9",
+  "initial_head_observed_at_review_start": "a5adb2f0a4734b463e9224e7070f88ebe5ed6ab9",
+  "final_shared_head_observed_during_review": "181a3f72ddb1aa5d1d86bce05bfd2e614aa5a903",
+  "candidate_base_is_ancestor_of_final_shared_head": true,
+  "candidate": {
+    "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/weighted-root-obstruction.md",
+    "sha256": "63b1103f394f856371d61c8085b99db389adcd06b6fca1dd4d72ea6bcaa6e8ba",
+    "status": "uncommitted addition at review start; exact patch was frozen by controller",
+    "addition_patch_path": "/tmp/jc2-weighted-root-candidate.patch",
+    "addition_patch_sha256": "6b21c226bb90736c5321d675bb784b295d66a198fc27e833ac6f13ff08b99e6d"
+  },
+  "reviewed_instructions": {
+    "proof-audit/SKILL.md": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "898233ccb3f5a17cece3124c6e4839fa0d7105ebb7ad36cbbc193477069fec63"
+  },
+  "other_unrelated_worktree_note": "The B2 matching-repair edit present at review start was excluded from this audit; shared HEAD advanced while review was in progress.",
+  "review_sha256": "b14e8437e32ff524f84c2bd97d436aad5b25dcbe5b604f2a4726aaf1a5767dc5",
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Necessary weighted-root obstruction for all polynomial B and m>=1 at a root with 2 ord(a)<ord(alpha), for A quadratic in u and J(A,B)=kappa*u^m. No source selector or JC2 closure."
+}

@@ -1,0 +1,32 @@
+{
+  "reviewer_model": "gpt-6-luna",
+  "requested_reasoning_effort": "max",
+  "serving_identity_note": "Model and effort recorded as requested; no independent serving-identity query was made.",
+  "base_commit": "181a3f72ddb1aa5d1d86bce05bfd2e614aa5a903",
+  "candidate": {
+    "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/monic-quadratic-unbounded-20261001/odd-source-quadratic.md",
+    "sha256": "a8617e91c07c826827480ecdd9cb9a8473c7198230afaafdc7a52588fdd15184",
+    "status": "uncommitted addition at review",
+    "addition_patch_path": "/tmp/jc2-odd-source-quadratic.patch",
+    "addition_patch_sha256": "65f4aad8976de5003316e25dc93b2bf9aa88c3c3e62ea6e22eb756b29a67d181"
+  },
+  "dependencies": {
+    "weighted-root-obstruction.md": "63b1103f394f856371d61c8085b99db389adcd06b6fca1dd4d72ea6bcaa6e8ba",
+    "trace-root-reduction.md": "f704404d632ae45ce7316db83186cc260d831f1f63ae438c3727bfac887833af",
+    "nonmonic.md": "7a4519356e1cd0dbe4337c570044193c9e2d1e1e18c048864f486edd8e725400",
+    "monic-result.md": "d056122c9994f1af3c70ee9c113b663df6062cbecbefbacf94de546aea4d342c",
+    "trace-review.md": "b3cf1f5cf589caae104912695d67b475800e812c806ea7c3637401e8129a6e19",
+    "nonmonic-review.md": "51bc8f9f3e5598991c1520ca8300d575ff4f33fc2e2e68f97b3d208a59688189",
+    "monic-review-freeze.json": "c81664eb93cff626ef49d4a5f2c03d02c6d564bd9a09c25321a72a582ddacdf6",
+    "nonmonic-review-freeze.json": "07bcc88e424bbb2fbb4626ecffd4c5777eacdeb28b7383fff7ac54f27115cf5e",
+    "weighted-review.md": "b14e8437e32ff524f84c2bd97d436aad5b25dcbe5b604f2a4726aaf1a5767dc5",
+    "weighted-review-freeze.json": "f09948f3ded89d0f71fc8ae04b900d7391e95f178225cbcaf15f3b2995639595"
+  },
+  "reviewed_instructions": {
+    "proof-audit-skill.md": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d",
+    "mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+  },
+  "review_sha256": "7eb7b9a4f85b4c2bf19266f67596494784da31810f4586a9290971aa569eea7b",
+  "verdict": "PASS WITH SCOPE",
+  "scope": "Exclusion for original source charts x=u^-q, y=u^(q+e)(c-beta(1/u)), quadratic A in original chart u, exact odd power Jacobian m>=1, and noncollapsed critical line. No selector, higher degree/even exponent, descended-coordinate extension, or JC2 closure."
+}
