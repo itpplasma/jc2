@@ -338,7 +338,7 @@ for the tested coordinate was added.
 | ODE with only q1 monic, q1(0)=mu3 (no A-IC, no q1'(0)=0) | 3, 4, 5 | mu2 = 0 forced |
 | same | 2 | mu2 != 0 occurs (so the IC are needed at d=2) |
 | same | 3 | mu0 != 0 occurs (so row y^3 with the IC is needed); the solution is q1=y^3+1, A=-u^2+1/2 |
-| same, testing q-rigidity (each intermediate q_i != 0 separately) | 3, 4 (both branches); 5 (mu3=0 all i; mu3=1, i=1,2,3) | empty: the bare coupled ODE is q-rigid |
+| same, testing q-rigidity (each intermediate q_i != 0 separately) | 3, 4, 5 (both branches, every i) | empty: the bare coupled ODE is q-rigid |
 | q1(0) and mu3 decoupled | 2, 3 | mu2 != 0 occurs |
 
 At d=3, mu3=1, the full GGV system with the IC has no solution with mu0 != 0.
