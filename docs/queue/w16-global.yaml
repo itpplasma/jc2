@@ -402,9 +402,16 @@ packages:
         closure are independently reviewed: n,m>=3 forces deg_x W>=3, uniformly in all
         coefficient degrees. The low-degree resonance uses the exact independent repair
         comparing both X and X^2 coefficients. All roots, exceptional vertical fibers,
-        zero-free cases and infinity terms were retained. Extend this mechanism to arbitrary
-        W-degree with every middle coefficient and Laurent tail, or find a well-founded
-        actual-source reduction. A binomial normal form needs a lawful producer. A formal
+        zero-free cases and infinity terms were retained. The newly reviewed arbitrary-degree
+        norm constraint retains every middle coefficient and persistent repeated component:
+        after actual source normalization N=det(M_V)!=0 and N divides N'-Delta*T,
+        with T the x^(r-1) coefficient of adj(M_V)*1 and original Delta=nm*kappa^2.
+        Actual binomial W=a*x^r+c(y), r>=2, forces r>=min(n,m) uniformly in all degrees.
+        The general middle-coefficient sector remains open. Decide whether the complete
+        joint polynomial source forces the quotient (N'-Delta*T)/N to vanish or controls
+        it uniformly; generalized-field controls are not Keller falsifiers. Retain every
+        Laurent tail, or find a well-founded actual-source reduction. A binomial normal
+        form needs a lawful producer. A formal
         carrier does not supply polynomial coordinates, integrality or localized monicity.
         Do not replace the complete obstruction by a coefficient-degree ladder.
         Consume W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT in arbitrary source frames:

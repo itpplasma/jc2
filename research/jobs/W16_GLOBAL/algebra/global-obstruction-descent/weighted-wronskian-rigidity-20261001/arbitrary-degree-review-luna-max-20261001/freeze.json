@@ -1,0 +1,49 @@
+{
+  "reviewer_invocation": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "MAX",
+    "serving_identity_independently_verified": false
+  },
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "319eb1a89ded725db16ae78127fda23600f65b91",
+  "candidate_patch_sha256": "cabaf731d1d546e029422ebc8c37a98c3164a5cf0cfb615209f753c5b38ce951",
+  "candidate_sha256": "f8f57cebcb8774fb9d1e17d02e86dbf933a70d6769bece1011bb9db8f0c6d4bc",
+  "verifier_sha256": "14be0f57696d14156e5efa483589191a3f0532e67df979af94bbab4afc36281b",
+  "source_freeze_sha256": "50e638c1f521a25a56b8432bc60f5b33957a01b71acb9d3cdf91cf374021f58b",
+  "frozen_inputs": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-wronskian.md": "f8f57cebcb8774fb9d1e17d02e86dbf933a70d6769bece1011bb9db8f0c6d4bc",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_arbitrary_degree.py": "14be0f57696d14156e5efa483589191a3f0532e67df979af94bbab4afc36281b",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-candidate.patch": "cabaf731d1d546e029422ebc8c37a98c3164a5cf0cfb615209f753c5b38ce951",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-wronskian.md": "199a400860a93404ba701d15851dc3a51bcad42b41093b5405c762914b425c00",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/review.md": "0b371862cad0b0ee6d68862fbff7ec7daab8d88de8668df779a1582276f6a70c",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/freeze.json": "c99a71d14c312596de065c697169da2cf6563fd91cd0f9ec0a956df4c5daf5c0",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-closure.md": "d6fbbf2fce58b592b1c57e256bcc3f22fd80edfd018df83348624784ace3d0f2",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-review-luna-max-20261001/review.md": "e38004cbac71e99a26db94d96ac63f7cee53d22e29caf07f16be34913a857c58",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-review-luna-max-20261001/freeze.json": "fd96e173a6722cc1a114f740bb68107450b185250f62686206b1610824dc9b12",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+  },
+  "observed_input_sha256": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-wronskian.md": "f8f57cebcb8774fb9d1e17d02e86dbf933a70d6769bece1011bb9db8f0c6d4bc",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_arbitrary_degree.py": "14be0f57696d14156e5efa483589191a3f0532e67df979af94bbab4afc36281b",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/arbitrary-degree-candidate.patch": "cabaf731d1d546e029422ebc8c37a98c3164a5cf0cfb615209f753c5b38ce951",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-wronskian.md": "199a400860a93404ba701d15851dc3a51bcad42b41093b5405c762914b425c00",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/review.md": "0b371862cad0b0ee6d68862fbff7ec7daab8d88de8668df779a1582276f6a70c",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/freeze.json": "c99a71d14c312596de065c697169da2cf6563fd91cd0f9ec0a956df4c5daf5c0",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-closure.md": "d6fbbf2fce58b592b1c57e256bcc3f22fd80edfd018df83348624784ace3d0f2",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-review-luna-max-20261001/review.md": "e38004cbac71e99a26db94d96ac63f7cee53d22e29caf07f16be34913a857c58",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-review-luna-max-20261001/freeze.json": "fd96e173a6722cc1a114f740bb68107450b185250f62686206b1610824dc9b12",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+  },
+  "skill": {
+    "path": "/home/ert/.codex/skills/proof-audit/SKILL.md",
+    "sha256": "76183704f4e0296cb3b0927b09e68fb922d69c0f8bf1e9ef9ec567d395bb0f3d"
+  },
+  "review_sha256": "e9cd4bce354f5d4033f86ae4851f4bcb18f3531751a965278859fb799090567d",
+  "verification": {
+    "command": "ulimit -v 1048576; python3 research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_arbitrary_degree.py",
+    "result": "PASS; identities and bounded controls corroborate proof, not a universal proof"
+  },
+  "scope_note": "General resultant/norm divisibility for actual monic Keller pairs, and binomial W exclusion when 2 <= r < min(n,m). The r=2 hard case uses the frozen quadratic-uniform closure and its reviewed affine-resonance repair. No general W selector or JC2 closure."
+}
