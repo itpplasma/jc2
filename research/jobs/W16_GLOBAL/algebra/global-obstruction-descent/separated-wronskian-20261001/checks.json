@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Exact identity and hostile-control checks, not a proof or independent mathematical review.",
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "checks_passed": 239,
+  "check_records_sha256": "85f1704ff208d3264771a06d7b6f92d7fba8de6a6cc9a279f4f83f3b1f83d935",
+  "includes": [
+    "symbolic all-degree identities",
+    "full separated resultant",
+    "exact Hamiltonian with every constant middle coefficient",
+    "mixed-coefficient hypothesis mutation",
+    "cofactor linear systems",
+    "quadratic resonance and exceptional-fibre countercontrol",
+    "actual two-sided polynomial inverses",
+    "non-Keller controls",
+    "mixed-W Keller controls",
+    "triangular resonance test"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": "AUTHOR-PROOF; PENDING-INDEPENDENT-REVIEW",
+  "base_commit": "319eb1a89ded725db16ae78127fda23600f65b91",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "universal_target": "U3",
+  "existing_owner": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "globality": {
+    "kind": "theorem",
+    "claim": "A monic actual plane Keller pair with additively separated weighted Wronskian of any x-degree r>=2 has a polynomial inverse and min(n,m)<=r.",
+    "quantifiers": "Every r>=2, n,m>=1, all constant middle coefficients of A(x), all coefficients of c(y), arbitrary output coefficient degrees and complete Laurent tails, on one actual polynomial source with nonzero constant Jacobian.",
+    "gain": "One exact-Hamiltonian/cofactor argument replaces all separated-W degree cases. The proof for r>=2 is self-contained; the already reviewed r<=1 inputs give the full separated-W inverse corollary.",
+    "failure": "No source theorem forces general W_xy=0. Mixed y-dependent middle coefficients, source selection, unrestricted higher-degree R/B and JC2 remain open."
+  },
+  "files_sha256": {
+    "result.md": "a29069f62fa1e73fed08fa6530306957378bc834c63cc5769e97fb8ea02b8cb8",
+    "verify.py": "a784f477d228688d3419001af115c673625f07137c2479029a7da43d8507d6b8",
+    "checks.json": "477994eb27317def1daf0e91dc8bf8f1d8ce56c066ba30b63eb26551822d02b5"
+  },
+  "verification": {
+    "command": "python3 verify.py --output checks.json",
+    "result": "PASS",
+    "checks": 239,
+    "byte_compile": "PASS",
+    "repository_wide_gate": "NOT RUN",
+    "independent_mathematical_review": "NOT RUN"
+  },
+  "review_focus": [
+    "All exceptional fibres and resultant degree bound (8)",
+    "Formal root degree and injective complete Laurent embedding",
+    "Exact Hamiltonian subtraction and no omitted middle coefficients (14)",
+    "Root orders and k=1/r=2 resonance exception",
+    "Actual affine/triangular inverse construction; no formal inverse promotion"
+  ],
+  "shared_graph_and_queue": "Unchanged; no mathematical status promotion or new worker assignment.",
+  "novelty": "No claim of priority in the literature; this packet records the stated source-family result."
+}
