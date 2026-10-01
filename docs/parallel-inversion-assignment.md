@@ -46,11 +46,13 @@ coordinate changes need not be polynomial. The doubled Hessian span-seven
 sector occurs even for automorphisms and is not covered by the span-six
 theorem. Use HC4 only if it supplies an actual step in your producer.
 
-Current execution and escalation routing follows `AGENTS.md`: Luna Max is the
-default executor, with one sparing escalation to Astra Max after repeated
-substantive failure or a real strategy pivot. The former Sol/Astra ladder in
-this assignment is superseded. Keep the independent reviewer separate and in
-the Luna family. Use workers on genuinely different mechanisms. Do not replace
+Current execution and escalation routing follows `AGENTS.md`: Luna leads and
+workers execute the assigned coherent bundles. Leads send repeated substantive
+failure, exhausted mechanisms, and strategy pivots directly to the current
+root/controller, who investigates escalated tasks and replenishes strategy and
+the queue autonomously. Do not escalate to an Astra strategist. Keep the
+independent reviewer separate and in the Luna family. Use workers on genuinely
+different mechanisms. Do not replace
 production with intermediate reviews, new conditional criteria, proof maps,
 or formal work.
 Each worker returns a complete derivation in the actual polynomial objects,

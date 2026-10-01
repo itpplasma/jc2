@@ -18,6 +18,13 @@ job score. At strategy review or replenishment the controller may update the
 single 0-5 leverage prior for each proof consumer. Between those reviews,
 allocation is automatic.
 
+The current root/controller in this session owns strategy review, autonomous
+queue replenishment, and escalated mathematical tasks. Leads send exhausted
+mechanisms, strategic blocks, and underfill directly to this controller; the
+controller investigates the first gap and admits the next concrete obligations.
+Do not appoint an Astra strategist or route escalations to Astra. See
+`docs/agent/rules.md#controller-strategy-and-escalation`.
+
 Each Luna lead owns exactly one proof consumer and manages seven workers. The
 scheduler anchors them in one package when possible and may fill from another
 package only when it has the same consumer and universal target. A lead never

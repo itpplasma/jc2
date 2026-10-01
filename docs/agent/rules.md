@@ -109,13 +109,42 @@ new infinity input. Apply injectivity or inverse criteria at their exact source
 hypotheses; a one-line theorem does not apply to an arbitrary curve. Preserve all
 source-transfer safeguards in `docs/agent/mathematical-contract.md`.
 
+## Controller strategy and escalation
+
+The current root/controller in the active session authors strategy, replenishes
+the queue, and receives escalated mathematical tasks. These duties stay with
+that controller; do not appoint a separate Astra strategist or escalate to
+Astra. Leads synthesize evidence within their consumer and send the controller
+the first unsupported implication when a mechanism is exhausted, a substantive
+repair fails, a new source premise is needed, or useful capacity is underfilled.
+Workers report through their lead and preserve frozen running packets.
+
+An escalation contains the assigned capsule and consumer, exact input base
+and worktree patch digest, quantified claim, first unsupported bridge, attempted
+repairs and their falsifiers, surviving conditional suffix, evidence and review
+status, and the precise theorem or strategy decision required. A repeated block
+is an escalation for the controller to investigate, not a reason to redispatch
+the same mechanism or manufacture profile descendants.
+
+The controller works on the escalated gap directly, synthesizes results across
+consumers, and chooses the next distinct mechanism or substantive repair.
+Bounded worker subquestions may support that investigation; strategy ownership,
+queue admission, shared-state integration and promotion remain with the
+controller. Fresh independent Luna review still precedes decisive mathematical
+promotion. Escalation is not theorem evidence or approval to change a source
+hypothesis.
+
 ## Replenishment and evidence
 
-Replenish on explicit request or when observed capacity cannot form seven bundles.
-Consume current results, retire exhausted mechanisms, add only concrete admitted
-obligations, and reassess consumer leverage priors once. Keep existing ownership
-and read every review verdict and scope: DONE means the job completed, not that
-its mathematical claim passed. A failed proof reopens only the affected scope.
+The controller replenishes autonomously when observed useful capacity cannot
+form seven coherent bundles, a completed wave repeats known mechanisms without
+new information, or an escalation changes the next proof obligation. An explicit
+user request also triggers replenishment. Consume current results and reviews,
+retire exhausted mechanisms at their exact scope, add only concrete admitted
+obligations, and reassess consumer leverage priors once per review. Preserve
+running ownership and all globality contracts. DONE means the job completed,
+not that its mathematical claim passed; a failed proof reopens only its affected
+scope. Report genuine underfill rather than padding the queue.
 
 A runnable capsule names a concrete claim, consumer and falsifier. `narrowed`
 means execute the new discriminator. A checker, finite search, model agreement,

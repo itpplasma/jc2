@@ -9,3 +9,7 @@ reviewers return artifacts to the lead and never push. The lead may
 fast-forward push only its assigned `research/jobs/LANE/PACKAGE/**` subtree.
 The controller owns shared queue/proof state and promotion. Preserve provenance,
 notation, concurrent work and the same mathematical source.
+Workers send exact blocks to their lead. Leads send strategic blocks, exhausted
+mechanisms and underfill directly to the current root/controller, who owns
+strategy replenishment and escalated investigations under
+`docs/agent/rules.md#controller-strategy-and-escalation`.
