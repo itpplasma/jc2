@@ -320,8 +320,15 @@ packages:
   consumer: RNS_SCOPE_ASSEMBLY
   falsifier: A classification excludes only a chosen ansatz or loses a boundary case.
   jobs:
-    source-entrance: Reconstruct the original-source reduction to the complete RNS carrier and list every hypothesis
-      not already supplied by scoped evidence.
+    source-entrance:
+      state: done
+      task: Reconstruct the original-source reduction to the complete RNS carrier and list every hypothesis
+        not already supplied by scoped evidence.
+      result: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-source.md
+      review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-review.md
+      note: Fresh independent PASS WITH SCOPE supplies the minimum-counterexample literal entrance,
+        exact closed rectangles, coprime exponents 1<r<s, fresh finite-etale centering and mu>1.
+        The B0 marked conductor allocation and full application prerequisites remain open.
     multiple-factors: Classify the ways multiple active factors can share boundary components and mark which interactions
       remain unrestricted.
     resonance-boundary: Reconcile reviewed resonant-monomial exclusions with the remaining nontransverse cases without

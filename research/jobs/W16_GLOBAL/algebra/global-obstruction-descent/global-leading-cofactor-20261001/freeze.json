@@ -1,0 +1,46 @@
+{
+  "status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "base_commit": "7fc49a03edc4e4929e04de5c09b5a60d519581a3",
+  "source_patch_sha256": "0b2f7998ae6745b9179b887a116bf38ad887e948566eba4d7f1c3dc07aa849d5",
+  "patch_replay": "git diff --no-index -- /dev/null research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/result.md",
+  "existing_owner": "W16_GLOBAL/algebra/global-obstruction-descent",
+  "consumer": "W16_SCOPE_ASSEMBLY",
+  "universal_target": "U3",
+  "claim": "The full Keller Euler field gives an explicit inverse when affine; otherwise its primitive leading Hamiltonian has one line or two unequal lines. The reduced rational first integral fixes k and the exact polynomial cancellation.",
+  "quantifiers": "All output degrees, coefficients, gcds and homogeneous Laurent tails of an actual plane Keller pair; no separated or binomial W premise.",
+  "gain": "Remove every >=3-line and equal-two-line leading Hamiltonian shape, and the affine-field case, by one exact cofactor argument. Expose the dependent first row and invalid target-cancellation inference.",
+  "residual": "One-line and unequal-two-line high-degree fields remain; no lawful general degree reduction, forbidden character, integrality or unrestricted inverse.",
+  "novelty": "No literature-priority claim.",
+  "files_sha256": {
+    "result.md": "e58c288c92741ceb286fabc5f39d9d660a2042963e6648f898fb2dc31b1c5f80",
+    "review.md": "4943eedc5990ecae3ef1162c8f7da1673eb0e7cdc5dbee8d8b813f699738b972",
+    "weighted-descent.md": "d0b2d75c2e0e2df58518b4877a811dcbd0dba437a70d5f8e2b4157a3b860d753",
+    "weighted-review.md": "32bb72774e4fe50fd5c1a212657e7fa10d941d031ebacdb6ea5db83257952290",
+    "rectangle-source.md": "7fdefba08b1dd11a547bfc8c815a570985212109480022e42a138cbd5945ce67",
+    "rectangle-review.md": "ffef5e9bf29de54ee363b5c9fffa21c9a6ec4099f3d8ff0b49455567db2f6a4f"
+  },
+  "verification": {
+    "independent_mathematical_review": "PASS WITH SCOPE; frozen full result, base and patch verified",
+    "bounded_source_oracle": "24 exact affine-source four-composition/cofactor and wrong-sign controls at k=1,2,5; not universal proof evidence"
+  },
+  "weighted_descent": {
+    "status": "INDEPENDENT-PASS-WITH-SCOPE",
+    "base_commit": "7fc49a03edc4e4929e04de5c09b5a60d519581a3",
+    "source_patch_sha256": "a4abce5cb9c3b6af83d077d81d836cd5aa45414e8b5adfe63916e2a1ba65f871",
+    "patch_replay": "git diff --no-index -- /dev/null research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-descent.md",
+    "claim": "A one-line ordinary leading Hamiltonian gives an explicit inverse or an actual polynomial source shear strictly lowering both total output degrees; a minimum counterexample therefore has the two-unequal-line type.",
+    "residual": "The next ordinary top can be two-line. No iteration confined to one-line pairs or unrestricted inverse is claimed.",
+    "source_oracle": "Actual nested Keller pair degree(8,16), weighted H top -8(y+x^2)^6; source shear gives degree(4,8) and exact field transport. Wrong shear sign fails degree decrease."
+  },
+  "rectangle_source": {
+    "status": "INDEPENDENT-PASS-WITH-SCOPE",
+    "base_commit": "7fc49a03edc4e4929e04de5c09b5a60d519581a3",
+    "source_patch_sha256": "37d553d67f5418880aa9fab4f92f57d71a6a504e9d77140e62bc579232d63de6",
+    "patch_replay": "git diff --no-index -- /dev/null research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-source.md",
+    "recipient": "RNS_SCOPE_ASSEMBLY/source-entrance",
+    "claim": "Existence of any Keller counterexample implies a minimum-degree counterexample with the complete literal RNS coefficient rectangles, coprime exponents 1<r<s, fresh finite-etale target center, and mu>1.",
+    "gain": "Supply the source entrance from the actual pair through global weighted cofactor equations; no unproved normal-form selector remains in this minimum-counterexample entrance.",
+    "residual": "The B0 marked conductor allocation and application prerequisites remain open; no RNS parent or JC2 promotion.",
+    "finite_etale_open": "Clear only rational minimal-polynomial denominators to choose a generic finite-etale center; this does not claim global literal-R integrality."
+  }
+}

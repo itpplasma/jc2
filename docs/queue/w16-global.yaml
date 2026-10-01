@@ -379,8 +379,26 @@ packages:
         gain: Turn a formal unit-ideal fact into a proved global algebra constraint, or retire that inference uniformly.
         failure: A conclusion also satisfied by the recorded non-Keller matrix control supplies no new source information.
     global-obstruction-descent:
-      state: open
+      state: narrowed
       next_test: >-
+        Consume the independently reviewed global-leading-cofactor-20261001 packet.
+        An affine full-source Euler field gives an explicit polynomial inverse;
+        every remaining primitive leading Hamiltonian has one line or two unequal
+        lines. The reduced rational first integral fixes k=a+b-s and
+        1<=k<=lcm(a,b)-1, but its polynomial cancellation is not a lawful target
+        coordinate and its cofactor lies outside the interval obstruction in the
+        nondivisibility cases. The two first cofactor rows are dependent.
+        The fresh reviewed weighted extension supplies a real polynomial source
+        shear strictly lowering both total degrees, or an inverse, in the one-line
+        ordinary-leading case. A minimum counterexample therefore has two unequal
+        leading lines; do not assume the new top stays one-line after a shear.
+        The further independent rectangle-source audit supplies the complete literal
+        RNS entrance for a minimum counterexample, with fresh finite-etale centering
+        and mu>1. The remaining B0 marked conductor allocation is a distinct source
+        theorem; do not repeat source admission or infer its sign from global totals.
+        Work on an actual polynomial degree-decreasing transformation or a new
+        full-source obstruction on these residuals; do not repeat that row,
+        treat k as already decreasing, or turn formal roots into source coordinates.
         Consume W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY: for monic actual-source
         P,Q of x-degrees n,m>=2, W=n*P*Q_x-m*P_x*Q in C[y] forces
         J=-c'/(n+m-1) and nonconstant c to be a proper power, contradicting

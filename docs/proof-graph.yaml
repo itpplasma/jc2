@@ -255,6 +255,23 @@ nodes:
     retaining arbitrary W-degree and every constant middle coefficient of A.
     For deg A>=2 it gives min(n,m)<=deg A; the reviewed degree-zero/one cases and
     the monic degree-one-output inverse cover the remaining separated cases.
+    A fresh independently reviewed full Hamiltonian/cofactor argument now handles
+    arbitrary mixed coefficients in ordinary total degree; an affine Euler field
+    gives an explicit polynomial inverse. Otherwise H_top=h^s has primitive h
+    with one linear factor or two factors of unequal multiplicities. Three factors
+    and equal two-factor multiplicities are excluded without any degree bound.
+    For generic affine source degrees n=a*D,m=b*D, the reduced first integral
+    Q^(a/g)/P^(b/g), g=gcd(a,b), has first nonconstant term C*h^(-k),
+    k=a+b-s and 1<=k<=lcm(a,b)-1, with its exact coefficient retained.
+    The independently reviewed weighted extension now gives an explicit inverse
+    or a polynomial source shear strictly lowering both total output degrees in
+    the one-line ordinary-leading case. A minimum-total-degree counterexample
+    must therefore have the two-unequal-line ordinary-leading type.
+    A fresh independent source audit further gives complete rectangular supports
+    for that minimum counterexample from the weighted equations in every positive
+    direction. Lawful minimum-degree target shears give coprime exponents 1<r<s;
+    a fresh finite-etale target center supplies the literal B0/RNS source with
+    mu>1. This is a source entrance, not the marked conductor inequality.
   boundary: The actual-source producer W in C[y] for an arbitrary hypothetical noninverse
     is unproved. Kellerness in a preselected frame and generic normal-parameter primitivity
     do not supply it. Keep all lower target parameters; complete pure-power exclusion does
@@ -285,7 +302,14 @@ nodes:
     supplies no inverse. A mixed-W Keller automorphism has W_xy!=0 in a preselected
     frame, so separation is not automatic. No lawful universal separated-frame reduction
     is proved; the y-dependent middle-coefficient sector remains open.
-    Unrestricted JC2, U3 and higher-degree R/B remain OPEN.
+    The leading cofactor rows for both outputs are dependent. The reduced
+    cancellation Q^(a/g)-c*P^(b/g) is not generally a target automorphism;
+    its cofactor ratio exceeds one in the nondivisibility cases, so the same
+    interval obstruction cannot close them. The one-line descent can change the
+    next leading type; no iteration inside that subclass is assumed. The minimum
+    two-unequal-line residual, unrestricted JC2, U3 and higher-degree R/B remain OPEN.
+    The reviewed minimum-counterexample RNS entrance does not prove B0's marked
+    conductor allocation or release unreviewed source-cross application premises.
   next_test: Use the exact full-source norm and the Hamiltonian/cofactor equations to
     control y-dependent middle coefficients or produce a well-founded actual-source
     reduction. Translate the target by the image of an actual source point to make the
@@ -295,10 +319,20 @@ nodes:
     form needs a lawful actual-source producer; a formal change cannot assume polynomiality or monicity.
     Seek a uniform obstruction or well-founded source reduction, not a coefficient-degree ladder.
     Any low-W selector must preserve the same actual source, literal R and inverse transport.
+    Consume the global leading partition and exact reduced first integral. Seek
+    an actual polynomial transformation with a strict well-founded decrease;
+    do not repeat the dependent first cofactor row or promote formal coordinates.
   review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/source-norm-equality-review-luna-max-20261001/direct-review.md
   source_ref: 55038c04e507f5b7b201ee8798cd4d6ddd3652f2
   source_patch_sha256: 9af010e30cf37f6c26c1119010324c78c2488e9cce5349f65c281f5e5b6eeeb4
   files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/result.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-descent.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-source.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify.py
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/candidate.patch
@@ -2265,6 +2299,20 @@ nodes:
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
   statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
+  boundary: A fresh independent weighted-cofactor audit supplies the literal RNS source
+    entrance for a minimum-total-degree counterexample, including closed coefficient
+    rectangles, coprime exponents 1<r<s, a fresh finite-etale target center and mu>1.
+    The proof does not normalize every starting pair by an asserted algorithm.
+    The marked conductor inequality and its complete source-cross application
+    hypotheses remain open; this consumer and JC2 are not promoted.
+  next_test: Consume the reviewed minimum-counterexample source entrance. Audit the
+    actual source-cross lower-bound and normalization premises, then seek the marked
+    conductor allocation on that complete source. Do not repeat rectangle admission
+    or import an unmarked conductor budget as the finite-target sign.
+  evidence_refs: [W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY]
+  files:
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-source.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-review.md
 - id: UFC_CONSUMPTION
   status: OPEN
   statement: Prove the completed global contradiction from a sign theorem; do not assume sign alone proves JC2.
