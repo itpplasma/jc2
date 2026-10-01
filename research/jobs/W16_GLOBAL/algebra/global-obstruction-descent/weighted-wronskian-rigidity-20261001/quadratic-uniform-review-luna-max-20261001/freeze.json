@@ -1,0 +1,37 @@
+{
+  "reviewer_invocation": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "serving_identity_independently_verified": false
+  },
+  "verdict": "PASS WITH SCOPE",
+  "base_commit": "59931eba75f7e7ea4071541b0c08499de1d602f3",
+  "inputs": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-closure.md": "d6fbbf2fce58b592b1c57e256bcc3f22fd80edfd018df83348624784ace3d0f2",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_quadratic_uniform.py": "25323901bd187ba599d8292c8e72ea1d3dfab55fcdecbae723c5c43087dc8c40",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-candidate.patch": "b84f46be3c1c3ded0538a0f7f5348b1d524e543bd79f958e9071ec077b452d30",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-freeze.json": "76955c5f7b82849d7667e4cd3c2d1a13a82103a3a3c117f6798863c253095feb",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-wronskian.md": "199a400860a93404ba701d15851dc3a51bcad42b41093b5405c762914b425c00",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-freeze.json": "191ea75350d1cd21719bb5445dda1f2ae3ba194fdff9966cecb0459dcac855cf",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/review.md": "0b371862cad0b0ee6d68862fbff7ec7daab8d88de8668df779a1582276f6a70c",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/freeze.json": "c99a71d14c312596de065c697169da2cf6563fd91cd0f9ec0a956df4c5daf5c0",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-wronskian.md": "c572bf7cec50e31bd6028b3d0c9fd7d6383aaff40d048d228eba03932491d9ae",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-review-luna-max-20261001/review.md": "119d9e570503c1a60443c855caad56127c3e060d284b92e8dae2d48ff2e1a597",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-review-luna-max-20261001/freeze.json": "54ae380255892f0648aa82693a1b66327a009dc62d862183df9f58dff1ff29f4",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-freeze.json": "19556cc0e177977ecd3d8a72b2dc9ac05d1d0de83b17908d4aebf2784dab102e",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md": "e33c70debcca17885c8bd4e22db1567df8a2e08b2e4e0949070c329fe7cd8929",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/review-luna-max-20261001/review.md": "0fe79b29e181fe14d0206d3df0bb6dd798c2bca22f9de16fae8d806ccd08a511",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/review-luna-max-20261001/freeze.json": "2c83508e805a19c5ab6dc0436ddb00f1cf905f528650ec8d3e84626e5b7344f5"
+  },
+  "review": {
+    "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-review-luna-max-20261001/review.md",
+    "sha256": "e38004cbac71e99a26db94d96ac63f7cee53d22e29caf07f16be34913a857c58",
+    "summary": "The formal coordinate is an injective Laurent expansion of the actual source. Weighted extraction, leading kernel, R-degree bound, two root-order lower bounds, and final cofactor contradiction all hold uniformly; prior lower-W exclusions give the stated threshold after their exact repairs."
+  },
+  "verification": {
+    "command": "ulimit -t 120; ulimit -v 1048576; python3 research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_quadratic_uniform.py",
+    "result": "PASS; symbolic checks are corroboration, not the universal proof"
+  }
+}

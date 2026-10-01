@@ -398,9 +398,15 @@ packages:
         deg_x W>=2 systems; neither a low-degree selector nor the stronger
         deg_x W>=min(n,m) claim is supplied. Retain the negative constant Laurent
         parameters as well as the positive ones.
-        For the quadratic-W case, derive the full Euler equilibrium resultant and its
-        all-root residue identity, including zero-free and exceptional vertical fibers
-        and the residue at infinity. A source change may not assume localized monicity.
+        The full quadratic-W Euler/resultant bound and formal leading-kernel/cofactor
+        closure are independently reviewed: n,m>=3 forces deg_x W>=3, uniformly in all
+        coefficient degrees. The low-degree resonance uses the exact independent repair
+        comparing both X and X^2 coefficients. All roots, exceptional vertical fibers,
+        zero-free cases and infinity terms were retained. Extend this mechanism to arbitrary
+        W-degree with every middle coefficient and Laurent tail, or find a well-founded
+        actual-source reduction. A binomial normal form needs a lawful producer. A formal
+        carrier does not supply polynomial coordinates, integrality or localized monicity.
+        Do not replace the complete obstruction by a coefficient-degree ladder.
         Consume W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT in arbitrary source frames:
         t=h/s divides intrinsic e_M and mu, gcd(h,q)=s, and t>1 forces q<e.
         It forces t-1 actual missing unramified residue-degree-one primes and a

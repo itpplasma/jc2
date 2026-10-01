@@ -1,0 +1,13 @@
+{
+  "base_commit": "59931eba75f7e7ea4071541b0c08499de1d602f3",
+  "candidate": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-wronskian.md",
+  "patch_sha256": "1297b2b8cff71909d9ff22d669a798594ce90062982c4686899655aee35b844d",
+  "inputs": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-wronskian.md": "199a400860a93404ba701d15851dc3a51bcad42b41093b5405c762914b425c00",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_quadratic.py": "335c4c4975a1d5db20927763f7a09eb3a62bb9788cdf1aecd44d7b859d52e7ef",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-candidate.patch": "1297b2b8cff71909d9ff22d669a798594ce90062982c4686899655aee35b844d",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+  },
+  "status": "frozen uncommitted addition; independent review pending"
+}

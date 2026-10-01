@@ -1,0 +1,17 @@
+{
+  "base_commit": "59931eba75f7e7ea4071541b0c08499de1d602f3",
+  "candidate": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-closure.md",
+  "patch_sha256": "b84f46be3c1c3ded0538a0f7f5348b1d524e543bd79f958e9071ec077b452d30",
+  "inputs": {
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-closure.md": "d6fbbf2fce58b592b1c57e256bcc3f22fd80edfd018df83348624784ace3d0f2",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_quadratic_uniform.py": "25323901bd187ba599d8292c8e72ea1d3dfab55fcdecbae723c5c43087dc8c40",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-candidate.patch": "b84f46be3c1c3ded0538a0f7f5348b1d524e543bd79f958e9071ec077b452d30",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-wronskian.md": "199a400860a93404ba701d15851dc3a51bcad42b41093b5405c762914b425c00",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-freeze.json": "191ea75350d1cd21719bb5445dda1f2ae3ba194fdff9966cecb0459dcac855cf",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/review.md": "0b371862cad0b0ee6d68862fbff7ec7daab8d88de8668df779a1582276f6a70c",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/freeze.json": "c99a71d14c312596de065c697169da2cf6563fd91cd0f9ec0a956df4c5daf5c0",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+  },
+  "status": "frozen uncommitted addition; independent review pending"
+}

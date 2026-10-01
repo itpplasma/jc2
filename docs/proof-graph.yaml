@@ -240,6 +240,9 @@ nodes:
     A reviewed full Euler-field and residue argument also excludes deg_x W=1.
     Hence every such monic actual Keller pair has deg_x W>=2, sharply and without
     any output-degree, coefficient-degree or gcd bound.
+    A reviewed all-root resultant bound and formal leading-kernel/cofactor argument
+    uniformly exclude quadratic W when n,m>=3. Thus deg_x W>=3 in that domain,
+    sharply, with all coefficient degrees and all Laurent tails retained.
   boundary: The actual-source producer W in C[y] for an arbitrary hypothetical noninverse
     is unproved. Kellerness in a preselected frame and generic normal-parameter primitivity
     do not supply it. Keep all lower target parameters; complete pure-power exclusion does
@@ -250,17 +253,24 @@ nodes:
     The linear-W proof uses the explicit Luna repair in its review. Equal output degrees
     contradict similarity of the non-scalar equilibrium matrix to n*kappa*I directly;
     the affine diagonalization/eigenweight argument applies only to distinct degrees.
-    No low-W-degree selector or bound deg_x W>=min(n,m) is proved. General deg_x W>=2
-    systems, including their negative constant Laurent parameters, remain open.
+    The quadratic low-coefficient-degree proof uses its independent resonance repair;
+    at beta=2*alpha, both the X and X^2 coefficients force the corresponding output
+    gradient to vanish. The uniform closure then excludes every remaining even degree
+    by one leading-kernel equation.
+    No low-W-degree selector or bound deg_x W>=min(n,m) is proved. General deg_x W>=3
+    systems, including their negative constant Laurent parameters, remain open. Quadratic
+    W can occur when an output has x-degree two. Formal expansion is only an injective
+    carrier for original-source identities, not a polynomial source change or integrality.
     Unrestricted JC2, U3 and higher-degree R/B remain OPEN.
-  next_test: Apply the full two-output Euler field and all-equilibrium index mechanism
-    to complete higher-W systems. First derive the quadratic-W resultant identity with
-    every root, the zero-free cases and the residue at infinity retained. Any producer
-    forcing lower W degree still needs the same actual source, literal R and lawful
-    inverse transport. Do not assume lower parameters vanish or import localized monicity.
-  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-review-luna-max-20261001/review.md
-  source_ref: ac21074f046929ea778f2e0f0520d9123e2ddef0
-  source_patch_sha256: abdc54a5c19c5eaba1edf28bdb0d4bb34bc3fba3135d8245bdb44236a4bae90d
+  next_test: Extend the full Euler/all-equilibrium and leading-kernel/cofactor mechanism
+    to arbitrary W-degree, retaining every middle coefficient, complete Laurent tails,
+    zero-free cases and infinity contributions. A binomial normal form needs a lawful
+    actual-source producer; a formal change cannot assume polynomiality or monicity.
+    Seek a uniform obstruction or well-founded source reduction, not a coefficient-degree ladder.
+    Any low-W selector must preserve the same actual source, literal R and inverse transport.
+  review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-review-luna-max-20261001/review.md
+  source_ref: 59931eba75f7e7ea4071541b0c08499de1d602f3
+  source_patch_sha256: b84f46be3c1c3ded0538a0f7f5348b1d524e543bd79f958e9071ec077b452d30
   files:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/result.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify.py
@@ -274,6 +284,18 @@ nodes:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-freeze.json
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-review-luna-max-20261001/review.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/linear-review-luna-max-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-wronskian.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_quadratic.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-review-luna-max-20261001/freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-closure.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/verify_quadratic_uniform.py
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-candidate.patch
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-freeze.json
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-review-luna-max-20261001/review.md
+  - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/weighted-wronskian-rigidity-20261001/quadratic-uniform-review-luna-max-20261001/freeze.json
 - id: W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For every admitted complete actual Keller chart in any source frame, let s=gcd(q,e,supp(beta)) be the
@@ -2151,9 +2173,14 @@ nodes:
     general higher-degree R/B remain open. The zero-W fiber contains an affine family
     of dimension gcd(n,m)-1 for gcd(n,m)>=2 and gives no whole-family finiteness.
     The repaired Euler-field/residue extension uniformly excludes deg_x W=1, so every
-    monic actual Keller pair of x-degrees n,m>=2 has deg_x W>=2. The bound is sharp;
-    general higher W-degree systems and their negative Laurent parameters remain open.
-  next_test: Consume W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY and its repaired linear-W exclusion.
+    monic actual Keller pair of x-degrees n,m>=2 has deg_x W>=2. The bound is sharp.
+    The independently reviewed all-root resultant and formal leading-kernel/cofactor
+    closure also exclude quadratic W for n,m>=3, uniformly in every coefficient degree.
+    Thus deg_x W>=3 in this domain, sharply; general higher W-degree systems and their
+    negative Laurent parameters remain open. No low-degree selector follows.
+  next_test: Consume W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY and its repaired linear and
+    complete quadratic exclusions. Extend the leading-kernel/cofactor argument to arbitrary
+    W-degree with every middle coefficient retained, or find a lawful source reduction.
     Apply the full Euler/equilibrium mechanism to complete higher-W systems, retaining
     negative and positive Laurent parameters. Any low-degree producer must preserve literal R;
     primitivity alone does not supply it.
