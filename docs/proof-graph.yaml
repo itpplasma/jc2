@@ -136,22 +136,25 @@ metadata:
       Keller-source realizations.
   last_strategy_round:
     date: '2026-10-02'
-    base: c1c29825dff433d08cee155457c924f756b33006
-    path: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md
+    base: 70ba71815804c3649a44be6be37e56e8fcd9eea0
+    path: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md
     method: Current root/controller investigates escalated gaps and owns strategy, replenishment and promotion;
-      three fresh independent Luna reviews certify exact frozen scopes.
-    outcome: One entire mixed infinity family excluded uniformly. Field-preserving and low-generator degree
-      replacement mechanisms exhausted at their exact scopes. General algebraic remainder now has an honest
-      cyclic source carrier; no parent theorem closed.
+      fresh independent Luna reviews certify the literal degree adapter and repaired Euler packet at exact frozen inputs.
+    outcome: The literal RNS source-degree adapter excludes g=1,2 uniformly. A centered degree-n Laurent
+      control retains polynomial E,H,PQ and has complete finite missing ramification r(n-1); separate P
+      polynomiality fails at one affine divisor. Positive plane nodes and even entire analytic flow do
+      not imply local finiteness. No source-global producer or parent theorem is closed.
     admission: A live tactic must name its exact terminal consumer, actual polynomial-source hypotheses,
       every relevant prime/branch, global support or termination requirement, first missing implication
       and hostile falsifier. Local compatibility, a JC2-equivalent restatement, or an idea count supplies
       no proof progress.
-    next: Investigate the surviving y-pole/x-zero family and full retained polynomial forcing; retain canonical
-      N>1 and every source-transfer adapter. B0 leverage prior remains 5. Do not refill exhausted mechanisms
-      merely to occupy capacity.
+    next: Investigate whether both full polynomial eigenoutputs and whole-plane positive nodes constrain
+      the missing-boundary time field; foliation saturation alone does not. Retain complete g>=3 sources,
+      canonical N>1, q=1/resonant cases and every source/marked-center adapter. B0 leverage prior remains 5.
+      Do not admit bare local finiteness as a producer or refill exhausted mechanisms to occupy capacity.
     proof_status: JC2_RESOLUTION, INVERSE_THEOREM and B0_NEW_GLOBAL_INPUT remain OPEN.
-    path_audit: Three frozen candidates independently reconstructed by separate Luna reviewers; strategy
+    path_audit: The degree adapter and uniform controls independently reconstructed by separate Luna reviewers;
+      the Euler normalization received an explicit birationality repair and confirmation. Strategy
       and integration stay with the current controller, not Astra.
   recent_archives:
   - commit: b775757ade3146f55419d91afece47b21883e3cf
@@ -2315,14 +2318,18 @@ nodes:
     rectangles, coprime exponents 1<r<s, a fresh finite-etale target center and mu>1.
     The proof does not normalize every starting pair by an asserted algorithm.
     The complete same-centre source-cross positive lower bound has also passed fresh
-    review after its projection-generation bridge was supplied. The opposite marked
-    conductor allocation and full contradiction application remain open; this
-    consumer and JC2 are not promoted.
+    review after its projection-generation bridge was supplied. A fresh independent
+    RNS adapter review applies Moskowicz's source-degree criterion to the complete
+    closed rectangles and excludes g=gcd(u,v)=1,2. Every remaining minimum
+    counterexample has g>=3, including q=1 and closed-edge cases. The opposite
+    marked conductor allocation and full contradiction application remain open;
+    this consumer and JC2 are not promoted.
   next_test: Produce the marked conductor allocation on the reviewed minimum RNS
-    source. Use the exact both-output residue localization and remaining lower
+    source with g>=3. Use the exact both-output residue localization and remaining lower
     coefficient rows; do not repeat source entrance, the positive lower bound, or
-    unmarked total-conductor identities.
-  evidence_refs: [W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY]
+    g<=2 counterexample profiles or unmarked total-conductor identities.
+    Hamiltonian N=1 does not imply g=1.
+  evidence_refs: [W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY, B0_RNS_SOURCE_DEGREE_FILTER]
   files:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-source.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-review.md
@@ -2626,6 +2633,78 @@ nodes:
       - NORMALIZER_DIVISOR_BRIDGE
       - unknown: critical-value-compatibility-beyond-residual-divisor-control
     - unknown: other-reviewed-source-global-critical-value-relation
+- id: B0_RNS_SOURCE_DEGREE_FILTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: >-
+    For every actual polynomial Keller pair supported in the complete closed
+    rectangles [0,rgp]x[0,rgq] and [0,sgp]x[0,sgq], with nonzero northeast
+    coefficients, positive p,q,g, gcd(p,q)=1 and coprime 1<r<s, g=1 or 2
+    implies a polynomial inverse. Thus any noninverse literal RNS source has
+    g=gcd(u,v)>=3. The exact same-source adapter checks Moskowicz Theorem 2.6;
+    an independent source shear and Theorem 1.1 give the same conclusion.
+  boundary: >-
+    This applies a known inverse criterion; it proves no general g bound or
+    source existence. It includes q=1 and closed-edge terms. The entire
+    primitive 2:3,g=1 counterexample sector is excluded, but primitive-H N=1
+    is distinct from g=1 and remains possible at the parameter level for
+    g>=3. Source degree scale g, field degree mu and Hamiltonian N remain
+    distinct. All unbounded g>=3, marked-conductor and JC2 obligations remain.
+  next_test: >-
+    Use the complete g>=3 source in every new RNS counterexample assignment;
+    preserve frozen conditional g<=2 algebra and running packets. Supply an
+    actual global contradiction without transferring g=1 remainder equations.
+  evidence_refs: [W16_MOSKOWICZ_SOURCE_DEGREE_FILTER]
+  primary_sources: [MOSKOWICZ18]
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/review-luna-20261002.md
+  source_ref: 70ba71815804c3649a44be6be37e56e8fcd9eea0
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/result.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/verify.py
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/review-input-freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/review-luna-20261002.md
+- id: B0_WEIGHTED_EULER_GLOBALIZATION_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: >-
+    For an actual polynomial Keller source, local finiteness of the lifted
+    positive weighted Euler field implies mu=1 and a polynomial inverse.
+    For every n>=2 and coprime 1<r<s, the centered Laurent source
+    P=1+x^-n, Q=-x^(n+1)y/n has J=1 and degree n, with polynomial E,H,PQ
+    but finite missing cusp ramification r(n-1). Its complete normalization
+    identifies every finite missing mark. Separately, a polynomial plane
+    field of divergence 2 with a unique positive node and entire analytic
+    flow need not be locally finite.
+  boundary: >-
+    The first conclusion is only a conditional inverse consumer. The Laurent
+    control drops separate polynomiality of P and has an additional whole-plane
+    saddle at its affine pole; it is not an RNS or polynomial Keller source.
+    The positive-node control drops rational integrability and the full-J
+    eigenpolynomial pair. No stronger conjunction of the actual source
+    premises is refuted, and no local-finiteness producer is supplied.
+    Polynomiality of E,H,PQ and regularity of the saturated foliation or
+    logarithmic form cannot alone supply the marked conductor upper bound.
+  next_test: >-
+    Test a substantive source-polynomial repair at the failed affine P row,
+    using both full P,Q and every boundary prime. A proposed boundary index
+    inequality must control the unsaturated time field and survive the
+    centered Laurent falsifier at its exact scope. Do not repeat total
+    principal-divisor identities or admit bare local finiteness as a mechanism.
+  evidence_refs: [B0_GENERAL_GAP_HAMILTONIAN, B0_ACTUAL_INVARIANT_LINE]
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/final-confirmation-20261002.md
+  source_ref: 70ba71815804c3649a44be6be37e56e8fcd9eea0
+  source_patch_sha256: ec43b515f557c5398453415517b491d3a02b9fe69b44b2b09c3d2041e8fc902b
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/verify.py
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/review-input-freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/repaired-input-freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/final-input-freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/review-luna-20261002.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/review-confirmation-20261002.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/final-confirmation-20261002.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-original.patch
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-repaired.patch
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-final.patch
 - id: B0_NEW_GLOBAL_INPUT
   status: OPEN
   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
@@ -2641,14 +2720,22 @@ nodes:
     smooth cyclic root carrier and a nonrational integral tail; the base-changed map keeps degree mu and
     is finite exactly when the original map is finite. None supplies the missing global contradiction
     or transports the generic marked center.
-  next_test: Attack the surviving y-pole/x-zero family through the full actual polynomial source and retained
+  next_test: Apply the reviewed RNS source-degree filter and work on complete g>=3 sources;
+    primitive-H N=1 is distinct from g=1 and canonical N>1 remains. The historical
+    primitive 2:3,g=1 counterexample sector is already inverse. Attack the surviving
+    y-pole/x-zero family through the full actual polynomial source and retained
     xy forcing, including principal-root transition ties; do not repeat the excluded family or single-function
     adjunction with reversed sign. Any degree-lowering replacement must leave K and independently preserve
     noninverse behavior; within W,A,B,Z3,Z5 it must use at least three generators collectively and a nonlinear
     output. Use full joint P,Q polynomiality on the actual cyclic carrier for canonical N>1. Preserve
-    general r,s,g, q=1/resonant and symmetric complements and the marked-center adapter. Even extension
-    uniqueness would give only mu=p-q in primitive 2:3, not automatic inversion.
+    general r,s,g>=3, q=1/resonant and symmetric complements and the marked-center adapter.
+    Do not transfer the g=1 W,A,B equations to general g. A globalization repair must use both polynomial
+    eigenoutputs and constrain the unsaturated field at every missing boundary prime; polynomial E,H,PQ,
+    positive retained nodes and saturated-foliation regularity alone are insufficient. The whole-source
+    contradiction remains missing.
   evidence_refs:
+  - B0_RNS_SOURCE_DEGREE_FILTER
+  - B0_WEIGHTED_EULER_GLOBALIZATION_NOGO
   - B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
   - B0_GENERAL_GAP_HAMILTONIAN
   - B0_ACTUAL_INVARIANT_LINE

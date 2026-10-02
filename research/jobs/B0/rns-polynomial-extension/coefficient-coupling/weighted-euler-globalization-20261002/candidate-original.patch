@@ -1,0 +1,263 @@
+diff --git a/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md
+new file mode 100644
+index 000000000..bb755c0bf
+--- /dev/null
++++ b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md
+@@ -0,0 +1,164 @@
++# Weighted Euler globalization and finite missing ramification
++
++2 October 2026. Controller discovery and falsification packet.
++Base: 70ba71815804c3649a44be6be37e56e8fcd9eea0.
++Consumer: B0_NEW_GLOBAL_INPUT. Fresh independent review pending.
++
++The reader is a mathematical reviewer checking a proposed global replacement
++for the marked conductor inequality. The proposed replacement lifts weighted
++target scaling to the whole source. This packet proves a conditional inverse
++consumer and supplies exact controls for two weaker globalization premises.
++It does not produce the missing source implication or prove JC2.
++
++## Actual source and the conditional inverse consumer
++
++Let P,Q in S=C[x,y] satisfy J(P,Q)=kappa!=0. Choose a target center
++in a finite-etale open and translate it to zero. The fiber over zero then
++has exactly mu=[C(x,y):C(P,Q)] retained points. For positive integers r,s,
++put
++
++    E=kappa^-1*((r*P*Q_y-s*Q*P_y)*partial_x
++               +(s*Q*P_x-r*P*Q_x)*partial_y).
++
++Then EP=rP, EQ=sQ, div E=r+s. The rational function Q^r/P^s is a
++nonconstant first integral. E vanishes exactly where P=Q=0, and its
++linearization at each zero is conjugate to diag(r,s). Indeed the
++invertible Jacobian matrix sends E to (rP,sQ); at a zero, differentiation
++gives the asserted conjugacy. Every zero is isolated and nondegenerate.
++
++If E is locally finite on S, then mu=1 and the original pair has a
++polynomial inverse. Here locally finite means that for each f in S the
++span of E^j(f), j>=0, is finite dimensional.
++
++Proof: fix one retained zero a. The completed source local ring at a is
++C[[P,Q]], and E acts there as rP*partial_P+sQ*partial_Q. A generalized
++eigenvector with eigenvalue lambda has Taylor coefficients satisfying
++(ri+sj-lambda)^N*f_ij=0. Thus it is an actual eigenvector, lambda is a
++nonnegative integer, and the zero eigenvectors are constants. Injectivity
++of S into its completed local ring transfers these conclusions to S.
++Local finiteness decomposes each f in S into finitely many eigenvectors.
++Every positive eigenvector vanishes at every zero of E. The constant
++component of f therefore gives the same value at all such zeros. Applying
++this to x,y shows that E has at most one zero. The chosen finite-etale
++fiber has mu points, so mu=1. The reviewed mu-one terminal inverse theorem
++then supplies all four identities in docs/target.md.
++
++This is a conditional consumer. For all actual Keller sources, producing
++its local-finiteness premise would be a JC2-strength theorem; the consumer
++does not make that premise true. In particular, eigenvectors P,Q alone
++do not decompose the whole source ring into eigenvectors.
++
++## A uniform centered rational control
++
++For every n>=2, coprime 1<r<s, and beta!=0, use the Laurent source
++
++    B=C[x,y,1/x], P=1+x^-n, Q=-x^(n+1)*y/n.
++
++Exactly J(P,Q)=1. The source field is a degree-n extension of C(P,Q):
++
++    x^n=(P-1)^-1, y=-n*Q/x^(n+1).
++
++Irreducibility follows from the simple P=1 valuation. Over P!=1 this
++map is finite etale: x is a unit satisfying a monic equation with unit
++derivative n*x^(n-1). Target zero has n retained preimages x^n=-1,y=0.
++
++Its lifted weighted Euler field is nevertheless polynomial on A2:
++
++    E=-(r/n)*(x^(n+1)+x)*partial_x
++      +[r+s+(r/n)*((n+1)*x^n+1)]*y*partial_y.
++
++It satisfies EP=rP, EQ=sQ, div E=r+s and
++
++    E=X_H+(r+s)*x*partial_x,
++    H=[-(r/n)*x^(n+1)-(r+s+r/n)*x]*y,
++    X_H=H_y*partial_x-H_x*partial_y.
++
++Even PQ=-x*(x^n+1)*y/n is polynomial and squarefree. On the Laurent
++source all E zeros are the n retained target-zero preimages, each with
++linearization diag(r,s). On the whole plane there is an extra zero at
++x=y=0 with eigenvalues -r/n and r+s+r/n. The entire-plane node
++condition cannot be transferred from this source open.
++
++The complete cusp pullback Q^r=beta^r*P^s has affine normalization
++
++    t^n=z^r-1, t=1/x,
++    P=z^r, Q=beta*z^s, y=-n*beta*z^s*t^(n+1).
++
++The affine curve is smooth: the two derivatives of t^n-z^r+1 cannot
++vanish simultaneously on it. It is irreducible by Eisenstein at any
++simple root of z^r-1. The actual Laurent cusp is its t!=0 open. Its
++normalization is obtained there by adjoining z; it is finite there
++because z satisfies z^r=P. Thus the finite missing marks are exactly
++the r points t=0,z=z0 with z0^r=1. The n points above z=0 are retained.
++Any further points in the smooth projective completion lie over z=infinity.
++
++At a finite missing mark, t is a local parameter and
++
++    z=z0*(1+t^n)^(1/r), ord_t(z-z0)=n.
++
++Hence the complete finite ramification sum is r*(n-1)>0. It is unbounded
++in n and retains every cusp component and finite missing mark.
++
++In the honest birational boundary chart v=x^(n+1)*y, the field and its
++logarithmic first-integral form become
++
++    E=(r/n)*(t^(1-n)+t)*partial_t+s*v*partial_v,
++    eta=r*dQ/Q-s*dP/P
++        =r*dv/v-s*n*t^(n-1)/(1+t^n)*dt.
++
++At the cusp marks v=-n*beta*z0^s!=0, eta is regular and has zero residue
++along t=0. The saturated foliation t^(n-1)*E is regular and transverse
++to that boundary. The time-parametrized field itself has a pole of order
++n-1 there; its restriction satisfies E(z)=z. Thus regularity of the
++foliation or of eta does not remove positive finite missing ramification.
++
++The precise dropped source hypothesis is nu_(x=0)(P)=-n. Q, E, H and
++PQ are already polynomial on the whole plane. This is a uniform scoped
++no-go for replacing separate full P,Q polynomiality by these weaker data.
++It is not an RNS realization or a polynomial Keller counterexample.
++
++## Positive finite nodes do not supply an algebraic flow
++
++On the actual plane, consider
++
++    G=x*(1+xy)*partial_x+y*(1-xy)*partial_y.
++
++It has divergence 2, unique zero (0,0), and DG(0)=I. With u=xy,
++G(u)=2u and G^j(x)=x*f_j(u), where
++
++    f_0=1, f_(j+1)=(1+u)*f_j+2u*f_j'.
++
++Thus deg f_j=j with leading coefficient 1, so G is not locally finite.
++Its analytic flow is entire in complex time:
++
++    x(t)=x0*exp[t+u0*(exp(2t)-1)/2],
++    y(t)=y0*exp[t-u0*(exp(2t)-1)/2].
++
++It has no nonconstant rational first integral. Expand a rational invariant
++in C(u)((x)). Each coefficient a_m(u) in C(u) obeys
++
++    2u*a_m'+m*(1+u)*a_m=0.
++
++For m!=0, a nonzero rational coefficient would have logarithmic derivative
++-m/2-m/(2u), whose nonzero constant limit at infinity is impossible for
++a rational logarithmic derivative. The m=0 coefficient is constant.
++The Laurent expansion is injective, proving the assertion.
++
++This control excludes the inference from positive finite-node type and
++constant divergence to local finiteness, even with analytic completeness.
++It drops rational integrability and the actual full-J eigenpolynomial pair.
++No stronger claim retaining those premises is refuted here.
++
++## First gap and next distinct implication
++
++The actual source supplies polynomiality of both eigenoutputs, rational
++integrability, constant divergence, and uniform positive finite-node type.
++A global theorem using this conjunction to control the unsaturated field
++at every missing boundary prime is still absent. The first unsupported
++bridge is extension of local/eigenpolynomial structure to the whole source
++flow or to the finite target normalization. An invariant affine line is
++already a reviewed inverse consumer and supplies no fresh selector.
++
++Use the rational control's exact failed affine row P at x=0 to test a
++source-polynomial repair. Preserve all g>=3 RNS sources, q=1/resonant
++cases, and canonical N>1. No graph parent or terminal theorem is closed.
+diff --git a/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/verify.py b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/verify.py
+new file mode 100644
+index 000000000..558e859c9
+--- /dev/null
++++ b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/verify.py
+@@ -0,0 +1,87 @@
++#!/usr/bin/env python3
++"""Exact controls; the uniform theorem is the proof in result.md.
++
++Independent oracle: the discriminant of the complete normalized cusp
++projection locates every finite branch value and its multiplicity.
++No finite loop establishes the theorem for unrestricted integers.
++"""
++import json
++import sympy as sp
++
++x, y, t, z, v = sp.symbols('x y t z v')
++cases = [(2, 2, 3), (3, 2, 3), (4, 3, 5), (5, 4, 7)]
++checks = 0
++
++
++def require(condition):
++    global checks
++    if not condition:
++        raise AssertionError('exact control failed')
++    checks += 1
++
++
++records = []
++for n, r, s in cases:
++    P = 1 + x**(-n)
++    Q = -x**(n+1)*y/n
++    J = sp.diff(P, x)*sp.diff(Q, y)-sp.diff(P, y)*sp.diff(Q, x)
++    require(sp.cancel(J) == 1)
++    Ex = sp.cancel(r*P*sp.diff(Q, y)-s*Q*sp.diff(P, y))
++    Ey = sp.cancel(s*Q*sp.diff(P, x)-r*P*sp.diff(Q, x))
++    require(sp.Poly(Ex, x, y).is_multivariate)
++    require(sp.Poly(Ey, x, y).is_multivariate)
++    require(sp.cancel(Ex*sp.diff(P, x)+Ey*sp.diff(P, y)-r*P) == 0)
++    require(sp.cancel(Ex*sp.diff(Q, x)+Ey*sp.diff(Q, y)-s*Q) == 0)
++    require(sp.expand(sp.diff(Ex, x)+sp.diff(Ey, y)) == r+s)
++    H = sp.integrate(-Ey, x)
++    require(sp.expand(sp.diff(H, y)+(r+s)*x-Ex) == 0)
++    product = sp.Poly(sp.cancel(P*Q), x, y)
++    require(sp.gcd(product, product.diff(x), product.diff(y)).total_degree() == 0)
++    # Finite target-center fiber, derived directly from P=Q=0.
++    require(sp.rem(sp.together(P).as_numer_denom()[0], x**n+1, x) == 0)
++    require(sp.rem(sp.diff(Ex, x)-r, x**n+1, x) == 0)
++    require(sp.rem(sp.diff(Ey, y)-s, x**n+1, x) == 0)
++    # The omitted origin violates the actual whole-plane node condition.
++    require(Ex.subs({x: 0, y: 0}) == 0)
++    require(Ey.subs({x: 0, y: 0}) == 0)
++    require(sp.diff(Ex, x).subs(x, 0) == -sp.Rational(r, n))
++    # Normalize independently using the plane curve and compute its
++    # discriminant rather than inserting the asserted ramification index.
++    F = t**n-z**r+1
++    disc = sp.factor(sp.discriminant(F, t))
++    monic_disc = sp.Poly(disc, z).monic().as_expr()
++    require(sp.expand(monic_disc-(z**r-1)**(n-1)) == 0)
++    require(sp.gcd(sp.Poly(z**r-1, z), sp.Poly(r*z**(r-1), z)).degree() == 0)
++    y_norm = -n*z**s*t**(n+1)
++    cusp = sp.cancel((Q**r-P**s).subs({x: 1/t, y: y_norm}, simultaneous=True))
++    require(sp.rem(cusp, F, t) == 0)
++    # Boundary field is obtained by coordinate differentiation, not by
++    # assuming that the normalized foliation and time field coincide.
++    Et = sp.cancel((-Ex/x**2).subs(x, 1/t))
++    Ev = sp.cancel((Ex*sp.diff(x**(n+1)*y, x)
++                    +Ey*sp.diff(x**(n+1)*y, y))/ (x**(n+1)*y))
++    require(sp.expand(Et*t**(n-1)).subs(t, 0) == sp.Rational(r, n))
++    require(Ev == s)
++    records.append({'n': n, 'r': r, 's': s,
++                    'finite_branch_values': r,
++                    'discriminant_degree': sp.degree(disc, z),
++                    'finite_missing_ramification': r*(n-1)})
++
++# Positive-node control: actual iterates and independent closed flow.
++Gx = x*(1+x*y)
++Gy = y*(1-x*y)
++require(sp.diff(Gx, x)+sp.diff(Gy, y) == 2)
++iterate = x
++for j in range(1, 7):
++    iterate = sp.expand(Gx*sp.diff(iterate, x)+Gy*sp.diff(iterate, y))
++    require(sp.Poly(iterate, x, y).total_degree() == 2*j+1)
++time, x0, y0 = sp.symbols('time x0 y0')
++u0 = x0*y0
++flow_x = x0*sp.exp(time+u0*(sp.exp(2*time)-1)/2)
++flow_y = y0*sp.exp(time-u0*(sp.exp(2*time)-1)/2)
++require(sp.simplify(sp.diff(flow_x, time)-flow_x*(1+flow_x*flow_y)) == 0)
++require(sp.simplify(sp.diff(flow_y, time)-flow_y*(1-flow_x*flow_y)) == 0)
++
++print(json.dumps({'status': 'PASS', 'checks': checks, 'controls': records,
++                  'scope': 'Exact bounded controls; no universal Keller conclusion.'},
++                 indent=2, default=int))

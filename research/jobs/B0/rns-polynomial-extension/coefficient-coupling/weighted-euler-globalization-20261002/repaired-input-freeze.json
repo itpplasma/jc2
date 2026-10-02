@@ -1,0 +1,11 @@
+{
+  "base": "70ba71815804c3649a44be6be37e56e8fcd9eea0",
+  "tracked_worktree_patch_sha256": "f91f77f0a4f1255dbd5f181b9b82de675d442f061d38a8be58fc93f2ca84ef52",
+  "candidate_patch": "/tmp/jc2-weighted-euler-20261002-repaired.patch",
+  "candidate_patch_sha256": "930987ef81ad7de918d290635ff9f2a85564d074ac4eba42bab451301f2a0e26",
+  "files": {
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md": "ee1ad6e5cc1fd8a374ed0b1ec945c889637e1fd063377b9bb50385d715607b61",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/verify.py": "5a677ba732100b7820d7a37beaf5833a7e68decafade7a66f9fe8dd4426dfd03",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/review-luna-20261002.md": "fedd2b1ccde8730104a4f632376ac6fb391103426f5a4ca59447f3186b12218e"
+  }
+}

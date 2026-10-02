@@ -1,3 +1,49 @@
+B0_WEIGHTED_EULER_GLOBALIZATION_NOGO:
+  cap_seconds: 120
+  command:
+  - python3 research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/verify.py
+  cwd: .
+  date: '2026-10-02'
+  expect: '"status": "PASS"'
+  files:
+    research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-final.patch: ec43b515f557c5398453415517b491d3a02b9fe69b44b2b09c3d2041e8fc902b
+    ? research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-original.patch
+    : a8f3fff00678ef440e8cb72d26c2b6a6f7b49a26494943df03ce78ef04b21f34
+    ? research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-repaired.patch
+    : 930987ef81ad7de918d290635ff9f2a85564d074ac4eba42bab451301f2a0e26
+    ? research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/final-confirmation-20261002.md
+    : 8f57e3a8772634e513598f447fad53a06d40ecc0477989af9bfbdc2130ad2f12
+    ? research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/final-input-freeze.json
+    : c9be75cfb4abe6de424a98b7d1636f80b55d555f462d9b0eaf861773adb0c0b6
+    ? research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/repaired-input-freeze.json
+    : 3f4ba7e923407704777e5b10cecf42ef363f0c6fcab2100201f5588a3f303116
+    research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md: 3c4535b370b39bb371d4a110cdd995cf90ec137369e1a572e5d140eac16f3928
+    ? research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/review-confirmation-20261002.md
+    : 1514aca6885c5bf0305de7593db170e73f0810e26dc26d3cf181e7e02cd0b238
+    ? research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/review-input-freeze.json
+    : fc2851f95fc88ac76f85dcd1ffc5730a9d57bd0fb322a18498aa4372f21547d4
+    ? research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/review-luna-20261002.md
+    : fedd2b1ccde8730104a4f632376ac6fb391103426f5a4ca59447f3186b12218e
+    research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/verify.py: 5a677ba732100b7820d7a37beaf5833a7e68decafade7a66f9fe8dd4426dfd03
+  provenance: gate-run
+  result: PASS
+  seconds: 0.48
+B0_RNS_SOURCE_DEGREE_FILTER:
+  cap_seconds: 120
+  command:
+  - python3 research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/verify.py
+    --output scripts/gate-logs/rns-source-degree-filter-checks.json
+  cwd: .
+  date: '2026-10-02'
+  expect: '"status": "PASS"'
+  files:
+    research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/result.md: 7790e312d27ee068d18166d34283ab7cb4f54f7053eb7260c473d690736c36b6
+    research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/review-input-freeze.json: e7fe4263f7d12c63181b606e4531be0ed68d4ccc98b3a7e5b768c99e2bd8e138
+    research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/review-luna-20261002.md: 1597d3a7d046a6860ae207e3b52c158687fd822f8ffd96678432191fde0d2c90
+    research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/verify.py: ce09d0f87ed4fddc76d3717d4c5de5d0d806df70097304895785035fb8d4f303
+  provenance: gate-run
+  result: PASS
+  seconds: 0.21
 F_20260922_B2_SURFACE_SCOPE_TRANSFER:
   cap_seconds: 30
   command:

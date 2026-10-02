@@ -1,0 +1,10 @@
+{
+  "base": "70ba71815804c3649a44be6be37e56e8fcd9eea0",
+  "candidate_patch": "/tmp/jc2-weighted-euler-20261002-final.patch",
+  "candidate_patch_sha256": "ec43b515f557c5398453415517b491d3a02b9fe69b44b2b09c3d2041e8fc902b",
+  "files": {
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md": "3c4535b370b39bb371d4a110cdd995cf90ec137369e1a572e5d140eac16f3928",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/verify.py": "5a677ba732100b7820d7a37beaf5833a7e68decafade7a66f9fe8dd4426dfd03"
+  },
+  "changes_from_repaired": "Only source notation B renamed S_laur and header records completed independent review."
+}

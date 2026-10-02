@@ -172,20 +172,22 @@ packages:
       state: narrowed
       result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md
       candidate: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/result.md
-      next_test: First independently review the pinned literal RNS source-degree adapter against
-        Moskowicz 1810.08202v2 Theorem 2.6 and the existing W16 source-degree review.
-        In the actual closed rectangles the two leading-coefficient gcds are r*g and s*g;
-        their gcd is g and both reduced ratios agree. Thus g=1,2 are already inverse cases,
-        including the entire primitive 2:3,g=1 endpoint. Do not dispatch further such
-        counterexample descendants while this applicability audit is pending. Preserve all
-        frozen proofs and running packets. After review, work on the complete g>=3 source,
-        not an unproved transfer of the g=1 W,A,B system. The uniform heavy-axis exclusion
+      next_test: >-
+        Fresh independent review passes the literal RNS source-degree adapter:
+        g=1,2 are inverse cases, including the entire primitive 2:3,g=1 endpoint.
+        Work on the complete g>=3 source without transferring the g=1 W,A,B system.
+        Preserve all frozen conditional proofs and running packets. The uniform heavy-axis exclusion
         remains available; primitive-H N=1 does not imply g=1, and canonical N>1 remains.
         Retain q=1/resonant and symmetric cases and all source/marked-center adapters.
+        The reviewed weighted-Euler controls require a new implication using both full polynomial
+        eigenoutputs and whole-plane node structure. Polynomial E,H,PQ or regularity of a saturated
+        foliation alone cannot control the unsaturated field at finite missing marks. Test any
+        source-polynomial repair against the centered degree-n Laurent control; bare local finiteness
+        is only a conditional consumer, not an admitted producer.
         The marked conductor upper bound and all parent conclusions are still open.
-      review_policy: Fresh independent Luna review is required for this RNS adapter before
-        graph promotion. The previous x-review below certifies only the x-pole theorem.
-      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-review.md
+      review_policy: The fresh Luna review certifies the literal degree adapter only;
+        each new global contradiction or source reduction still needs independent review.
+      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/review-luna-20261002.md
     source-normal-form:
       task: Test whether a legal source change can simplify the joint extension equations while preserving the full
         factor and boundary marking.

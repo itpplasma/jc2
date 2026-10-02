@@ -1,0 +1,11 @@
+{
+  "base": "70ba71815804c3649a44be6be37e56e8fcd9eea0",
+  "tracked_worktree_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "files": {
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/result.md": "7790e312d27ee068d18166d34283ab7cb4f54f7053eb7260c473d690736c36b6",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/verify.py": "ce09d0f87ed4fddc76d3717d4c5de5d0d806df70097304895785035fb8d4f303",
+    "research/jobs/W16/moskowicz-w16-filter/review-independent-luna-low/review.md": "b8a81b464e64e668147106989dae43e518b6316c181238fd520a3836aab6a62b",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-source.md": "7fdefba08b1dd11a547bfc8c815a570985212109480022e42a138cbd5945ce67",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-review.md": "ffef5e9bf29de54ee363b5c9fffa21c9a6ec4099f3d8ff0b49455567db2f6a4f"
+  }
+}
