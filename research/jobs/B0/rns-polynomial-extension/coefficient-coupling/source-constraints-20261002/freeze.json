@@ -1,0 +1,42 @@
+{
+  "base_commit": "065cb2dc10d97ac64b7f9104847d14a547de97df",
+  "proof_patch_sha256": "2a8097254d8db82e16ade3576cf4f47810a9d3edbea2c9672d87a76763fa9bfd",
+  "proof_paths": [
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/odd-remainders.md",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-field.md",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/invariant-lines.md"
+  ],
+  "candidate_sha256": {
+    "general-hamiltonian.md": "3d7009f1f953e2bb23195a186ff38a2852fce0a4a8089556cb3987e224ee7d47",
+    "odd-remainders.md": "9be4e5e311dad99410361688efb39fcb6be457367f25be8988ea68337e7779cf",
+    "graded-field.md": "0993ba2633265a751ad30c9103fcf161d0e52d90fb7b9c61bc9d4e1daeba48ba",
+    "invariant-lines.md": "a4c6562e26d02485cb087ec56e1348b73c96ede07186200337e57f30aab5afb7"
+  },
+  "review_scope": "source constraints only; no JC2 closure",
+  "status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "reviews": {
+    "general-review.md": {
+      "sha256": "8b21909fdb50662e7dd1f9ecc956dd8a2c8cd28c87d592ac604805e1ee3368df",
+      "model": "gpt-6-luna",
+      "verdict": "PASS with stated scope"
+    },
+    "odd-review.md": {
+      "sha256": "b21bdc3408960a0635d2d876e46bf909e3da37f27c249d7d5a0130ffc5cfdc78",
+      "model": "gpt-6-luna",
+      "verdict": "PASS with stated scope"
+    },
+    "graded-review.md": {
+      "sha256": "e4d186017ad5d3b865bdc33ef4631a6ed81669ff37b42560f7f2cd63175a1268",
+      "model": "gpt-6-luna",
+      "verdict": "PASS with stated scope"
+    }
+  },
+  "integration_parent": "932c0e15b25f415432a18b251224edeb23412ba3",
+  "reproduction": "git diff --binary BASE_COMMIT INTEGRATION_COMMIT -- PROOF_PATHS; SHA256 of raw output",
+  "input_sha256": {
+    "coupled-gap-primitive-root-20261002/two-infinity-gap.md": "ef3e8842dc56f4fa86f1ac02497413e3a9dc2093ff262fba4bf76d1a6f52e522",
+    "coupled-gap-primitive-root-20261002/r2s3-endpoint-20261002.md": "c82ace48aeeb4fd3ce4ed8d0858eb808e05023a81679b44c06392ca8ac22e332",
+    "literature/gwozdziewicz-1993-injectivity-one-line-v1.pdf": "4cce6a7334640ea47036b1fb8c676e28da7946dbd15d0a48868b30d94c68585a"
+  }
+}

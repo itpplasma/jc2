@@ -1,0 +1,27 @@
+{
+  "base_commit": "932c0e15b25f415432a18b251224edeb23412ba3",
+  "proof_patch_sha256": "a2f49cfad2b181472e4d013bde185b8426c7206f0a03fb2650c9fe8fcc9e6441",
+  "proof_paths": [
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-gap-adapter.md",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-strip-theorem.md"
+  ],
+  "candidate_sha256": {
+    "henselian-gap-adapter.md": "1d55d428a6e1c3fee6c1be0e7baf0d3bfeeac90d679739266d131b6b5ac8db5e",
+    "edge-strip-theorem.md": "8109f93be5ccc9db1f34f92e87d08f07427a3fb4f62e935d1bd3a9c47fe71252"
+  },
+  "input_freeze": "freeze.json",
+  "status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "reviews": {
+    "edge-review.md": {
+      "sha256": "f81ff10831aed07a220bc8fc3e32b81db294bbfe3d4331af7fea7d16497bb90e",
+      "model": "gpt-6-luna",
+      "verdict": "PASS with stated scope"
+    },
+    "henselian-review.md": {
+      "sha256": "60fda43b35cc3dbab87f7ed5494638e98f9b2bca8fc186fcf0e9afde2f754f5e",
+      "model": "gpt-6-luna",
+      "verdict": "PASS with stated scope"
+    }
+  },
+  "reproduction": "git diff --binary BASE_COMMIT INTEGRATION_COMMIT -- PROOF_PATHS; SHA256 of raw output"
+}

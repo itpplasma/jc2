@@ -2637,17 +2637,38 @@ nodes:
     Its orbit norm has a permitted polynomial corner, so the bare norm gives no
     contradiction. In r=2,s=3,g=1, legal target normalization gives an actual
     polynomial approximate root W and lower remainders A,B with the complete Euler
-    equations; their surviving degree interval is nonempty.
-  next_test: Exclude the complete actual W,A,B remainder system or produce a lawful
-    degree reduction uniformly in the stated endpoint. Alternatively supply the
-    missing mixed-valuation gradient bound with its full source hypotheses and
-    marked-center transition. Retain all other r,s,g and the symmetric/resonant
-    edge cases. Formal expansions and abstract derivations do not transfer to
-    missing branches or the actual source without their proved adapters.
-  evidence_refs: [B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION]
+    equations. Fresh review now excludes every p<5 endpoint and forces
+    deg A>4(p+q)/5 for every surviving endpoint, while retained source forcing
+    blocks blind iteration. The exact initial target ring gives
+    local ef=p-q and only mu>=p-q; every extra extension is at a mixed pole/zero
+    corner. A separately constructed henselian root now carries the exact gap
+    at every extension, retaining all principal cancellation cases. General
+    common-gap Hamiltonian and actual invariant-line constraints also pass review.
+    None supplies the missing source-global contradiction.
+  next_test: Couple the higher-remainder xy forcing to the full polynomial source,
+    or exclude both actual mixed root-cancellation extension families. An invariant
+    affine source line would suffice, but is not forced by the current constraints.
+    Preserve all other r,s,g, nonprimitive Hamiltonians, q=1/resonant and symmetric
+    cases and the marked-center adapter. Local degree is not a global upper bound.
+  evidence_refs: [B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION, B0_GENERAL_GAP_HAMILTONIAN,
+    B0_ACTUAL_INVARIANT_LINE, B0_R2S3_ODD_REMAINDER_BOUND, B0_R2S3_EXACT_GRADED_FIELD,
+    B0_R2S3_EDGE_STRIP_SUPPORT, B0_R2S3_HENSELIAN_GAP_ADAPTER]
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/invariant-lines.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/odd-remainders.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-field.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-strip-theorem.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-gap-adapter.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/odd-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/addendum-freeze.json
 - id: B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For an actual literal-rectangle Keller pair with p>q>=2, both infinity
@@ -2670,6 +2691,122 @@ nodes:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/r2s3-endpoint-20261002.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/review.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/freeze.json
+- id: B0_GENERAL_GAP_HAMILTONIAN
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Every actual common-gap Keller source with d=rg,e=sg,1<r<s,
+    gcd(r,s)=gcd(p,q)=1,p>q>=2 has a polynomial Hamiltonian transform with
+    H_top proportional to M^(d+j_star). Both southwest coefficients
+    P_(dp-1,dq-1) and Q_(ep-1,eq-1) vanish. Primitive H is equivalent to
+    Phi=beta*T^e+c*T^(1-d),c!=0; it supplies a polynomial W and A=P-W^d with
+    (d-2)D+3<=deg A<=(d-1)D-1, an exact correction degree and leading divisibility.
+  boundary: Primitivity is not universal. The negative formal tail is only a
+    coefficient carrier and cannot be evaluated on mixed branches. The primitive
+    signed-weight necessity retains its equality case. No lawful reduction,
+    conductor allocation, inverse or JC2 conclusion follows.
+  next_test: Use actual polynomiality of both outputs to force a lawful reduction
+    or contradiction beyond the reviewed Hamiltonian classification; retain N>1.
+  evidence_refs: [B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION]
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/freeze.json
+- id: B0_ACTUAL_INVARIANT_LINE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every polynomial plane Keller pair and positive integers d,e,
+    its actual weighted-Euler lift preserving an affine source line forces
+    polynomial automorphy, by a residue argument and injectivity on that line.
+    Thus every noninverse common-gap primitive-H source has both W axis
+    restrictions nonconstant, with pure x and pure y terms surviving in C0.
+  boundary: The exact Gwozdziewicz line hypotheses are checked. No arbitrary
+    Darboux or normalized curve is substituted for an affine source line, and
+    the complete source constraints do not yet force such a line.
+  next_test: Force an actual invariant affine source line or another lawful
+    reduction from the full primitive source equations, retaining both axes.
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/invariant-lines.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/freeze.json
+- id: B0_R2S3_ODD_REMAINDER_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: In the reviewed actual r=2,s=3,g=1 primitive endpoint, Z3 and Z5
+    are nonconstant. For F=A_top, M^2 divides F^3 and deg A>2D/3. For every
+    admissible D>=7, M^4 divides F^5 and
+    ceil(4p/5)+ceil(4q/5)<=deg A<D, hence deg A>4D/5.
+  boundary: All source Jacobian forcing is retained. D=5 has a linear forcing
+    exception and only the third-remainder bound here. The next remainder has
+    substantial forcing, so infinite divisibility iteration is unsupported.
+    No inverse, lawful degree decrease or parent closure follows.
+  next_test: Control the retained xy forcing in higher polynomial combinations,
+    with the actual W,A,B source equations; do not extend a truncated prefix.
+  evidence_refs: [B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION]
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/odd-review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/odd-remainders.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/odd-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/freeze.json
+- id: B0_R2S3_EXACT_GRADED_FIELD
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: In the reviewed r=2,s=3,g=1 endpoint, gr R=C[M^2,M^3,Mxy]
+    exactly. Ordinary infinity contributes ef=p-q, with e=gcd(D,2) and
+    f=(p-q)/e, hence mu>=p-q. It is the unique both-polar extension of the
+    restricted target valuation; every other extension is mixed pole/zero.
+    The Jacobian discrepancy forces northeast cancellation at x-pole/y-zero.
+  boundary: Root-cancellation valuations at both mixed corners remain open.
+    Ring normalization is C[M,Mxy], not C[M,xy]. Rees normality and its distinct
+    central valuation do not prove extension uniqueness, source integrality,
+    mu<=p-q, properness, inverse or JC2. The non-Keller control has no transfer.
+  next_test: Exclude both mixed extension families using the full actual source,
+    or bound their aggregate contribution; generic toric exclusion is insufficient.
+  evidence_refs: [B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION]
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-field.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/freeze.json
+- id: B0_R2S3_EDGE_STRIP_SUPPORT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: Every reviewed actual r=2,s=3,g=1 endpoint has whole-edge
+    divisibility y^ceil(4q/5) dividing [x^p]A and x^ceil(4p/5) dividing [y^q]A.
+    All retained a and gap forcing has coordinate degree below these strips.
+    Combining these strips with the reviewed odd-remainder bounds excludes
+    every p<5 endpoint, including the former D=5 exception. Every surviving
+    endpoint has p>=5,D>=7 and deg A>4D/5.
+  boundary: This is uniform polynomial coefficient support, not enumeration.
+    The high-degree family, general r,s,g and q=1/resonant edges remain open.
+    Neither an invariant line nor a lawful degree reduction follows, and this
+    formal coefficient support is not transported to mixed valuations.
+  next_test: Couple the full strips and lower polynomial coefficients to a
+    lawful reduction or the complete mixed-branch cancellation tree.
+  evidence_refs: [B0_R2S3_ODD_REMAINDER_BOUND]
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-strip-theorem.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/addendum-freeze.json
+- id: B0_R2S3_HENSELIAN_GAP_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every normalized extension nu of the reviewed primitive 2:3
+    ordinary-target valuation, a selected rho with rho^2=P exists in the
+    target henselization and embeds into the source henselization. For
+    c=e(nu/w)/gcd(D,2), nu(rho)=-Dc and nu(beta*rho^3+a/rho-Q)=(2D-2)c.
+    Exact Z3,Z5 formulas retain all W poles, units, zeros, opposite-root
+    cases and principal epsilon valuations with both forcing-transition ties.
+  boundary: This is an independently constructed valued-field carrier, not
+    evaluation of the original inverse-variable series. Its negative-coordinate
+    support does not transfer. No mixed extension is excluded; no aggregate
+    degree bound, source integrality, properness or inverse follows.
+  next_test: Use the full polynomial source equations to exclude or budget
+    every mixed extension, including principal-root cancellation trees and both
+    transition ties. Generic logarithmic DVR regularity is not pointwise
+    regularity on the complete boundary, and local e*f is not total degree.
+  evidence_refs: [B0_R2S3_EXACT_GRADED_FIELD, B0_R2S3_ODD_REMAINDER_BOUND]
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-gap-adapter.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/addendum-freeze.json
 - id: NEWTON_SOURCE_MARKS
   status: OPEN
   statement: The complete nonproper support and both actual source zero-fibre links have been produced in one common frame.

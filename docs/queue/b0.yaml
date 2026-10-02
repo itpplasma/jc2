@@ -168,18 +168,26 @@ packages:
         remainder equations to produce a lawful source reduction or a finite-target
         ramification obstruction, retaining all RNS parameters and edge cases.
       state: narrowed
-      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/r2s3-endpoint-20261002.md
-      next_test: For r=2,s=3,g=1 and p>q>=2, attack the complete actual polynomial
-        W,A,B system, with ceil(p/2)+ceil(q/2)<=deg A<p+q and deg B=2deg A-p-q.
-        Prove a lawful degree-decreasing transformation or contradiction, or isolate
-        the first missing lower-coefficient implication. Repeating the common-gap extraction,
-        the bare norm corner, and an abstract derivation fixing both outputs are
-        exhausted mechanisms at their reviewed scopes. Preserve all other r,s,g,
-        the q=1/resonant edges and symmetric cases. A marked ramification consumer
-        additionally needs the original generic-center data expressed in this frame;
-        never evaluate the formal series on a mixed-pole branch or infer W is a
-        coordinate. All parent obligations remain open.
-      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/review.md
+      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-strip-theorem.md
+      next_test: Couple the retained xy Jacobian forcing to the complete actual
+        polynomial W,A,B system, or exclude both mixed pole/zero extensions of
+        the exact restricted ordinary valuation. In r=2,s=3,g=1, whole-edge
+        divisibility excludes every p<5 endpoint; remaining D=p+q>=7 sources
+        force ceil(4p/5)+ceil(4q/5)<=deg A<D. Blind higher-remainder iteration
+        drops forcing and is invalid. A reviewed henselian carrier now justifies
+        the exact root and gap at every extension, including principal-root
+        cancellation ties; original negative-coordinate support still does not
+        transfer. Logarithmic DVR preservation is not complete-boundary regularity.
+        A noninverse primitive-H source must have both W axis restrictions
+        nonconstant; an actual invariant affine source line would force inversion.
+        General common-gap sources have a reviewed Hamiltonian classification
+        and southwest coefficient vanishing, but primitivity is not universal.
+        Preserve all other r,s,g, q=1/resonant and symmetric cases, every mixed
+        root-cancellation branch, and the original generic-center adapter for
+        marked ramification. Local ef=p-q proves only mu>=p-q; Rees normality
+        supplies no extension uniqueness or source integrality. Do not repeat
+        the gap, bare norm, or abstract derivation descent. All parents remain open.
+      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-review.md
     source-normal-form:
       task: Test whether a legal source change can simplify the joint extension equations while preserving the full
         factor and boundary marking.
