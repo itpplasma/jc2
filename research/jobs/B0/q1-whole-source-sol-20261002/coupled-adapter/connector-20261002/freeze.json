@@ -1,0 +1,53 @@
+{
+  "status": "AUTHOR-PROOF; FRESH-INDEPENDENT-REVIEW-PENDING",
+  "base_commit": "a85f42fba21617d29fa86724766b9cb65f26665a",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "job": "q1-whole-source-sol-20261002/coupled-adapter",
+  "claim": "Unrestricted q=1 actual-source coupled Laurent gap with the full algebraic y-edge retained; total-degree all-Phi key algebra; finite exceptional edge centres and exact unramified contributions at regular edge roots.",
+  "quantifiers": "All p>=2, coprime 1<r<s, g>=1 (remaining counterexample sources have g>=3), all coefficients in the stated closed rectangles, arbitrary finite Phi and every algebraic edge branch. No degree cutoff or primitive-H assumption.",
+  "gain": "Supplies the missing q=1 formal source adapter as a candidate proof. Extends the total-degree initial algebra but not the old strict double-support/unit-edge exclusion. Counts regular edge-centre contributions without discarding root-centre extensions.",
+  "files_sha256": {
+    "result.md": "034e3a84f96eaa98fac4c9d884f4d2897601908e71a37615c60288f0f4542777",
+    "verify.py": "c527b436624400e35773950936a33405728c38793e1738b5b32fe0fedfe0c347",
+    "checks.json": "b172d44f56f5bba69b663b7534889640ffc8454e0250a56a4527c35e7600aa4a"
+  },
+  "files_git_blob": {
+    "result.md": "b0091fc9ca6d8471bc6b8be2ef19c2e04f7bf2b7",
+    "verify.py": "5c69d805354ae14f701044604b4dde7d34445c46",
+    "checks.json": "188f578da8f6670a75f38e745069a08801d5db6d"
+  },
+  "source_blob_pins": {
+    "leading-edge-residue-20261001/result.md": "1b300b71a82bfa2c08b6fff9e41fde99db87e7b9",
+    "sol-20261002-general-n-algebra.md": "c4d5727971b20c07dd11b7be51d79ab4af727160",
+    "sol-20261002-general-n-support.md": "dda0e4c7b25ac0efc22e1777bfc00bfa77c50d09",
+    "x-pole-exclusion.md": "83d565d9cfc02c12ed175b1e185e43e6f33e47b9"
+  },
+  "verification": {
+    "command": "python verify.py --output checks.json",
+    "result": "PASS",
+    "exact_checks": 639,
+    "byte_compile": "PASS",
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "independent_mathematical_review": "NOT RUN",
+    "repository_wide_gate": "NOT RUN",
+    "scope": "Exact symbolic identities and bounded controls, not theorem certification."
+  },
+  "development_note": "An initial symbolic simplification check was repaired without changing the identity. A fully expanded rational control timed out; it was replaced by an exact symbolic coefficient calculation. The final complete script passed.",
+  "residual": "Full q>=2 light-axis extensions, q=1 extensions at roots of the leading edge, their marked conductor allocation, and the unrestricted inverse theorem remain open.",
+  "review_focus": [
+    "Exact cutoff and exceptional coefficient B_(1-d)",
+    "Finite rational residue and retention of all roots of F",
+    "One-sided key polynomialization and total-degree equality",
+    "Grouped final edge polynomial",
+    "Completed-local-parameter proof of e=f=1 at regular edge roots"
+  ],
+  "nonclaims": [
+    "No independent agent or Sol review was run",
+    "No canonical proof-graph promotion",
+    "No source-cover identification with the polynomial plane",
+    "No evaluation of the original double Laurent series at mixed valuations",
+    "No global upper bound on mu or JC2 proof",
+    "No novelty or literature-priority claim"
+  ]
+}

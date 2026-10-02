@@ -1,0 +1,17 @@
+{
+  "groups": {
+    "edge_controls": 24,
+    "keller_controls": 18,
+    "key_identities": 49,
+    "mutations": 3,
+    "support_checks": 527,
+    "universal_identities": 2,
+    "valuation_checks": 16
+  },
+  "independent_mathematical_review": "NOT RUN",
+  "rational_controls": "Nonpolynomial Q; no counterexample to JC2.",
+  "repository_wide_gate": "NOT RUN",
+  "scope": "Exact identities and bounded coefficient/support controls; not universal proof certification.",
+  "status": "PASS",
+  "total_checks": 639
+}
