@@ -1,0 +1,11 @@
+{
+  "base": "71ee03fef92c6170a1cfb046ac8cf2dbf0798586",
+  "full_HEAD_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch_path": "/tmp/jc2-axis-lead-final-20261002/full-HEAD.patch",
+  "files": {
+    "sol-20261002-axis-producer.md": "c0e7fdaa61ba6f06aacd27ab83e30e7c0e9c5d2e3f5ee3b54103ced145df4242",
+    "sol-20261002-axis-independent-review.md": "8cdd2ff9b71627abb3204bb30f357c9e631e751c5e4afd1002faf12155be6295",
+    "sol-20261002-axis-synthesis.md": "9e4c3aace6cccfd4b2889ddde0dc2d9058748cb6327311c1cd941a46824ab7c5",
+    "sol-20261002-axis-falsifier.md": "c68d56c15d6c1aecdef1f1c7221eea4d3a75e6340b063df361c7698d9c014af2"
+  }
+}

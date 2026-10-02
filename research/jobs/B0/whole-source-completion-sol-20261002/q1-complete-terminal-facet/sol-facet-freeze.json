@@ -1,0 +1,23 @@
+{
+  "capsule": "B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet",
+  "head": "71ee03fef92c6170a1cfb046ac8cf2dbf0798586",
+  "initial_head": "a85f42fba21617d29fa86724766b9cb65f26665a",
+  "initial_full_HEAD_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "final_observed_full_HEAD_patch_sha256": "ec18a476a94b5a32d7e3c4fa32da5da945b8466719e0a232b9782ca738581b78",
+  "inputs": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-adapter.md": "6871ef5fea46377cbabae41584bbb486aa369f3d6b04d365cadd42db4c17e2e4",
+    "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-audit.md": "d8014f429b44ec7b6b3e8d570d5c90f05b775355b357a570ad83dfa5557e3152",
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-algebra.md": "e533670769ed076c573a493fff9342b4d0c271b11b2d52dd26244ce399009947",
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-support.md": "405506d1a2b35358d5ec01e9cf69970e67305bd810ea455d1bd9c2645ed53872"
+  },
+  "outputs": {
+    "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-complete-facet.md": "64c6bb112d288871e755e1180c2f0ad05096c60efe672131f15060067d8ba755",
+    "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-facet-review.md": "89f8de5fd38c91e63ac3fde43a53f180d13b6bad536bfd5793f1d2ca7875ba4f",
+    "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-lead-result.md": "aaebb4318b59c275e49bcc65ce9b5618bae233ab9172c14353ede057a9ebb023",
+    "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-root-discriminator.md": "8ce5ed24675e0060d11b59652fd642338395527979775ec1d554de550e302eca"
+  },
+  "verdict": "Independent Sol PASS declared exact complete-facet/root-discriminator scope. No promotion.",
+  "residual": "Ordinary-target valuation existence at candidate centers, mixed lower-row cancellations, and total marked ef allocation remain open. Separate key-algebra/selector reviews remain integration dependencies.",
+  "finalization": "User asked conclude and push; discovery stopped, no child commits/pushes/shared edits. All output writes complete after this manifest."
+}

@@ -1,0 +1,11 @@
+{
+  "base": "a85f42fba21617d29fa86724766b9cb65f26665a",
+  "full_HEAD_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inputs": {
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra.md": "06b44ebab675140401412a93e9a05a0fcee61a58a942f6f0383685d76bea23a0",
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-support.md": "4f0780564b7032e1e5a256d1a9afd2cb117fc3c0296604f0c5fca63d9245be1b",
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra-review.md": "25aba9a08af81c5bfa9c3b5c7cf77b15637b7f8a12390fdb7c5646a54bde285f",
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-support-review.md": "7d9e7f7385f8ccf5daa073ed8930e8d6b3ff7478dcd3e9507a030154a5db6dc1",
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-dual.md": "52091210fb9dabe2c85013dd9de4262c5d1ba892329b9fcedd7cad3e5415310d"
+  }
+}

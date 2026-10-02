@@ -1,0 +1,205 @@
+{
+  "base_commit": "71ee03fef92c6170a1cfb046ac8cf2dbf0798586",
+  "full_HEAD_patch_sha256": "ec3ab4337f15a5ff586e8fd3cbac29776bcf7925ee7e654bde13158501e57d65",
+  "request": "Conclude and push current state fully; discovery stopped.",
+  "proof_status": {
+    "JC2_RESOLUTION": "OPEN",
+    "INVERSE_THEOREM": "OPEN",
+    "B0_NEW_GLOBAL_INPUT": "OPEN"
+  },
+  "reviewed_promotion_inputs": {
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-algebra.md": "e533670769ed076c573a493fff9342b4d0c271b11b2d52dd26244ce399009947",
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-support.md": "405506d1a2b35358d5ec01e9cf69970e67305bd810ea455d1bd9c2645ed53872",
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-review.md": "77749fa518b4bf95b5b634c8208d15e5b41e45ea2fc4a6d481f7f6623f1f1cd5",
+    "research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-result.md": "4c8da25c9c89557c2dc612e96774a02359a7133cb38e356995d7b64484dc7e98",
+    "research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-review.md": "5a50c2942649929cff751c3f45233b2bd7a31f6e958efb885f6ef3b1a54c38d4",
+    "research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-no-finite-defect.md": "c075af5f7cb599a218b3576e363f3fd5f6578c9a8d0044bbca4485d8c058c36c",
+    "research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-review.md": "86b74478bf7a31ca7c035e8bc3a4e31e66af42b0ae3147f7086ab98714e3e529",
+    "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-toric-source-no-go.md": "24e3b5ceac5dc7128c72ddab507cfd2f7bd674ddc85e4e93630f16fcc95c0de3",
+    "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-q1-reparam-independent-review.md": "0cc9b82be0a6baa0d26a95239531e9beef446acff204cf0eb9aec065e8778908",
+    "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-complete-facet.md": "64c6bb112d288871e755e1180c2f0ad05096c60efe672131f15060067d8ba755",
+    "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-root-discriminator.md": "8ce5ed24675e0060d11b59652fd642338395527979775ec1d554de550e302eca",
+    "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-facet-review.md": "89f8de5fd38c91e63ac3fde43a53f180d13b6bad536bfd5793f1d2ca7875ba4f"
+  },
+  "preserved_current_artifacts": [
+    {
+      "path": "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-initial-field-control.md",
+      "sha256": "31158e5b7089072aa7ca566dafe5e3504c5b361a369bb526772ed432623d7df5"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-initial-field-independent-review.md",
+      "sha256": "44058c6ec55104a2cbf7ee9d3c7881b9fdcc10b077f4d2b659ca53f9ee4238a2"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-q1-reparam-independent-review.md",
+      "sha256": "0cc9b82be0a6baa0d26a95239531e9beef446acff204cf0eb9aec065e8778908"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-q1-reparam.md",
+      "sha256": "d438baac76c561435421e5f453b222a594c65a05afe807ffc9f79220e3c1700e"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-toric-source-no-go.md",
+      "sha256": "24e3b5ceac5dc7128c72ddab507cfd2f7bd674ddc85e4e93630f16fcc95c0de3"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-falsifier.md",
+      "sha256": "c68d56c15d6c1aecdef1f1c7221eea4d3a75e6340b063df361c7698d9c014af2"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-independent-review.md",
+      "sha256": "8cdd2ff9b71627abb3204bb30f357c9e631e751c5e4afd1002faf12155be6295"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-output-freeze.json",
+      "sha256": "c4ce75c9f2cc8c3a9522bfdb50414c36b83702ada3c2538752735a92edce5726"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-producer.md",
+      "sha256": "c0e7fdaa61ba6f06aacd27ab83e30e7c0e9c5d2e3f5ee3b54103ced145df4242"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-start-freeze.json",
+      "sha256": "e04e5a3089dad1d2c64f25325bd02a519f9af06d4c98b2231a372c9b076ad748"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-synthesis.md",
+      "sha256": "9e4c3aace6cccfd4b2889ddde0dc2d9058748cb6327311c1cd941a46824ab7c5"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-cyclic-character-continuation.md",
+      "sha256": "befc0490ddd4b502eb5ac0b996e76711280c256e3c3d6d70fc1eae27ec69168c"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-endpoint-continuation.md",
+      "sha256": "81a6aa7dbd5bbc67000f59899d6dca3921570553915220a67009ebde99dd0c26"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-finite-independent-review.md",
+      "sha256": "dc084c29d957c0208b846e443797d6560a6651327ebb9e31a15c47ca21d8e481"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-finite-recurrence-continuation.md",
+      "sha256": "c185b0aca5cb15104b8c577229c6ae4edc5066ed9157079f7646adce22392201"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-fullpair-lead-synthesis.md",
+      "sha256": "80a3ca72f3804dc00237f1774089873c93402456ef1c015140aaa99a3afcfaf5"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-global-root-continuation.md",
+      "sha256": "3204bb67d37dc9d0b42d8f77c0a84dce754406ef394b2b838957669d831dc656"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-global-root-independent-review.md",
+      "sha256": "fb9c8e97d843ac59475b47c6fe4d7fd7d28dc1e71df31954752509afe06507d1"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-lead-synthesis.md",
+      "sha256": "736a4fa4e0cff2a80a35c721de493ef90fdff040e7a0e763ffb7c1e446d16d1d"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-support-gcd-independent-review.md",
+      "sha256": "2c8feb582bb56e05f0f0be98a43f2df962da32f5828bfcca09518e78e9555d6f"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-algebra.md",
+      "sha256": "e533670769ed076c573a493fff9342b4d0c271b11b2d52dd26244ce399009947"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-review.md",
+      "sha256": "77749fa518b4bf95b5b634c8208d15e5b41e45ea2fc4a6d481f7f6623f1f1cd5"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-support.md",
+      "sha256": "405506d1a2b35358d5ec01e9cf69970e67305bd810ea455d1bd9c2645ed53872"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-freeze.json",
+      "sha256": "0c5f496dc83e2b30ee02dfc139e45b16b961f4e98e65a282e043403439c06ade"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-no-finite-defect.md",
+      "sha256": "c075af5f7cb599a218b3576e363f3fd5f6578c9a8d0044bbca4485d8c058c36c"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-review-context.patch",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-review.md",
+      "sha256": "86b74478bf7a31ca7c035e8bc3a4e31e66af42b0ae3147f7086ab98714e3e529"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-synthesis.md",
+      "sha256": "4cb35d8e26445358d7ec13a9a60a79562685b797dd0be099978a3ba6a978908f"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-workerA.md",
+      "sha256": "812a693d3019814553fab698adfbf0e1c26d9b89306022ba478ddd48c03f6f04"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-workerB.md",
+      "sha256": "182fd1ab795be932e80cbfce335edcb2f721631cbeb4bd81f95dcd52488f028e"
+    },
+    {
+      "path": "research/jobs/B0/source-global-sol-20261002/euler-family/continuation-boundary-object.md",
+      "sha256": "368d297ade5dd8a2510bc8027e5fcd5623434bfb41edcc35d84251e19adf483a"
+    },
+    {
+      "path": "research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-result.md",
+      "sha256": "4c8da25c9c89557c2dc612e96774a02359a7133cb38e356995d7b64484dc7e98"
+    },
+    {
+      "path": "research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-review.md",
+      "sha256": "5a50c2942649929cff751c3f45233b2bd7a31f6e958efb885f6ef3b1a54c38d4"
+    },
+    {
+      "path": "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-complete-facet.md",
+      "sha256": "64c6bb112d288871e755e1180c2f0ad05096c60efe672131f15060067d8ba755"
+    },
+    {
+      "path": "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-facet-freeze.json",
+      "sha256": "283dfc9c03478dbaa4fcc554048174e95dc4df41a7f67f65e2211fb6d2c35a7f"
+    },
+    {
+      "path": "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-facet-review.md",
+      "sha256": "89f8de5fd38c91e63ac3fde43a53f180d13b6bad536bfd5793f1d2ca7875ba4f"
+    },
+    {
+      "path": "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-lead-result.md",
+      "sha256": "aaebb4318b59c275e49bcc65ce9b5618bae233ab9172c14353ede057a9ebb023"
+    },
+    {
+      "path": "research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-root-discriminator.md",
+      "sha256": "8ce5ed24675e0060d11b59652fd642338395527979775ec1d554de550e302eca"
+    }
+  ],
+  "replay_archive": {
+    "path": "research/jobs/B0/whole-source-completion-sol-20261002/controller-review-inputs.tar.gz",
+    "sha256": "7bbdb52e397d39f9881ceac81d0d546ef127ecb6a06129c10ffdf0d9d393716c",
+    "entries": 115
+  },
+  "replay_directory_mapping": {
+    "freeze-00": "/tmp/jc2-sol-q1-key-algebra-20261002",
+    "freeze-01": "/tmp/jc2-q1-key-support-hftoqsci",
+    "freeze-02": "/tmp/jc2-q1-key-review-2d_up8v_",
+    "freeze-03": "/tmp/jc2-q1-reparam-review",
+    "freeze-04": "/tmp/jc2-sol-global-falsify-final-20261002",
+    "freeze-05": "/tmp/jc2-axis-lead-final-20261002",
+    "freeze-06": "/tmp/jc2-axis-producer",
+    "freeze-07": "/var/folders/l3/rxm2y4_d3gq1p8kqg20nlz340000gn/T/jc2-axis-independent-review-l4003q58",
+    "freeze-08": "/var/folders/l3/rxm2y4_d3gq1p8kqg20nlz340000gn/T/jc2-facet-review-_znmcbjk",
+    "freeze-09": "/var/folders/l3/rxm2y4_d3gq1p8kqg20nlz340000gn/T/jc2-q1-fullpair-review-o5vv2lh4",
+    "freeze-10": "/var/folders/l3/rxm2y4_d3gq1p8kqg20nlz340000gn/T/jc2-q1-finite-independent-_55oakw0",
+    "freeze-11": "/var/folders/l3/rxm2y4_d3gq1p8kqg20nlz340000gn/T/jc2-q1-finite-recurrence-freeze-2xocs3we"
+  },
+  "boundary_review_provenance": {
+    "base": "71ee03fef92c6170a1cfb046ac8cf2dbf0798586",
+    "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "candidate_sha256": "4c8da25c9c89557c2dc612e96774a02359a7133cb38e356995d7b64484dc7e98",
+    "scope": "Independent reconstruction and exact candidate review at this base.",
+    "historical_author_patch_sha256": "2815982e471646bc43203eb25e3388fd9f2172dc4179770eec655b1c64b0c852",
+    "historical_author_patch_copy": "Not saved by worker; historical hash retained, promotion uses reproducible independent review base and exact candidate snapshots."
+  }
+}

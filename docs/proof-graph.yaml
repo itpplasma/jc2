@@ -159,6 +159,13 @@ metadata:
       y-pole/x-unit complement until its full facet is proved. Retire the defeated single-field and commuting-family
       completeness bridges. Neither primitivity nor polynomial FG/d alone supplies the missing implication.
       A local derivative sign reversal or one ordinary-infinity summand cannot bound the full source degree.
+    conclusion: User requested concluding and pushing the complete current checkpoint. The q=1 common
+      source and all-Phi key theorems passed independent review. A finite unrestricted boundary defect
+      now records every omitted sheet, including unramified cycles, but its vanishing is unproved.
+      Source-wide toric pole-chart and finite adjoint extraction no-gos retire those exact mechanisms.
+      No percentage or time-to-proof estimate is justified; a substantive global contradiction is missing.
+    checkpoint_action: Preserve all current author packets, exact independent reviews, failed candidates
+      and frozen replay inputs; stop discovery and push the complete reviewed checkpoint as requested.
     proof_status: JC2_RESOLUTION, INVERSE_THEOREM and B0_NEW_GLOBAL_INPUT remain OPEN.
     path_audit: Independent Sol audit reconstructs exact all-g monic basis, residue field, degree floor and both-polar
       selector; old evidence and review provenance preserved.
@@ -2904,6 +2911,109 @@ nodes:
   - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/review-input.patch.gz
   - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/author-candidate.patch.gz
   - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/frozen-job-input.yaml.gz
+- id: B0_Q1_EXACT_INITIAL_RING
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every actual q=1 residual RNS source in B0_Q1_COMMON_SOURCE_GAP and every finite Phi,
+    a terminating characteristic gcd chain and monic digit-basis polynomialization produce actual
+    keys G_i,Z with exact gr R=C[M^d,M^nu_i,xy*M^B], Frac(gr R)=C(M^h,xy), and ordinary
+    infinity contribution e0*f0=h*(p-1). Every scalar key and Z have x-strict/y-weak support.
+    Ordinary infinity is the unique both-polar extension; every other extension has y a pole and
+    x tending to a finite root of A or the complete highest-y coefficient L_Z of Z. All x-unit roots
+    are retained. Negative-P digit deletion has y degree at most B and cannot change L_Z of degree B+1.
+    The full critical stabilizer k=gcd(d,Phi support strictly above 1-d), not merely minimal edge
+    degree m_A, supplies every one of its k/m_A norm phase blocks in the exact terminal facet.
+    A separate fresh facet audit proves every A-root remains a facet root; outside-A phase roots
+    are simple and counted with every phase block. L_Z has no nonzero finite root exactly when
+    A=x^(gp) and either b_infinity=0 or the full critical stabilizer k=1.
+  boundary: This supplies the exact all-Phi key algebra and necessary weak-edge selector on the entire
+    admitted q=1 complement, without N=1, h=1, degree cutoff, single-root or genericity assumptions.
+    It proves only mu>=h*(p-1). A listed finite root need not supply an extension; no existence,
+    ramification count, aggregate upper bound, source reduction or polynomial inverse follows.
+  next_test: Control the complete sum of e_i*f_i at every retained finite center using both original
+    full polynomial outputs, including all A-roots, norm phase blocks and lower-row cancellations.
+  evidence_refs: [B0_Q1_COMMON_SOURCE_GAP, B0_GENERAL_PHI_EXACT_INITIAL_RING, B0_ORDINARY_TARGET_X_POLE_EXCLUSION]
+  review: research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-review.md
+  facet_review: research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-facet-review.md
+  source_ref: 71ee03fef92c6170a1cfb046ac8cf2dbf0798586
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-algebra.md
+  - research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-support.md
+  - research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-review.md
+  - research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-complete-facet.md
+  - research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-root-discriminator.md
+  - research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-facet-review.md
+  - research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-facet-freeze.json
+  - research/jobs/B0/whole-source-completion-sol-20261002/controller-checkpoint-freeze.json
+  - research/jobs/B0/whole-source-completion-sol-20261002/controller-review-inputs.tar.gz
+- id: B0_COMPLETE_BOUNDARY_DEFECT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every unrestricted actual polynomial Keller source, let A be the finite normalization
+    of R in L and X=Spec(S) open in Y=Spec(A). The finite fractional module M=A+Ax+Ay gives a
+    nonzero denominator ideal D=Ann_A(M/A), whose radical I is the intrinsic ideal of the entire
+    omitted boundary Y minus X. The finite torsion module T=(I+A*D_P(I)+A*D_Q(I))/I has exact
+    support Y minus X. At every omitted height-one prime its length is the normal ramification
+    index e, including length one for omitted unramified primes. Its target generic cycle is the
+    complete missing-sheet sum of e*f. No stability of A or I under the two translations is assumed.
+  boundary: This constructs a genuine finite complete-boundary object from the original coordinates;
+    it supplies no vanishing theorem or upper budget. The full nonfinite conductor (A:S) is zero
+    when a boundary exists. Boundary ideals and finite higher denominator powers leak under the
+    transverse translation; any stable finite fractional rank-one A-lattice would already force
+    translation preservation of A and cannot exist at a ramified missing prime. T has no induced
+    translation action unless its defining denominator is stable. No inverse is proved.
+  next_test: Derive T=0 or an independent global contradiction to its exact compulsory leakage from
+    both whole-plane polynomial outputs; do not infer stability from regularity only on X.
+  review: research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-review.md
+  source_ref: 71ee03fef92c6170a1cfb046ac8cf2dbf0798586
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-result.md
+  - research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-review.md
+  - research/jobs/B0/source-global-sol-20261002/euler-family/continuation-boundary-object.md
+  - research/jobs/B0/whole-source-completion-sol-20261002/controller-checkpoint-freeze.json
+  - research/jobs/B0/whole-source-completion-sol-20261002/controller-review-inputs.tar.gz
+- id: B0_WEYL_FINITE_ADJOINT_EXTRACTION_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every actual polynomial Keller source and its literal operator image B in D(S),
+    the actual B-bimodule C_op=D(S)/B has no nonzero finite-dimensional subspace stable under
+    all four canonical adjoint actions. It has no nonzero finite-dimensional quotient compatible
+    even with ad(P) alone, which is surjective and locally nilpotent on the whole PBW carrier.
+    Every nonzero class therefore has strictly growing adjoint word spans, of dimension at least n+1.
+  boundary: This rules out finite-dimensional adjoint extraction from an invariant subspace or a
+    quotient of the whole defect. It does not cover arbitrary subquotients of proper infinite
+    subspaces, produce a growth upper bound, imply C_op=0 or prove an inverse. A proper B is not
+    a D(S)-ideal; deleting higher operator orders or source-degree tails does not create a stable quotient.
+  next_test: Construct an independent whole-source obstruction or a genuinely invariant finite object
+    rather than applying traces to an unconstructed cutoff.
+  review: research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-review.md
+  source_ref: 71ee03fef92c6170a1cfb046ac8cf2dbf0798586
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-no-finite-defect.md
+  - research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-review.md
+  - research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-freeze.json
+  - research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-review-context.patch
+- id: B0_TORIC_SOURCE_REPARAMETRIZATION_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every actual polynomial Keller source and every translated unimodular integer
+    monomial birational source chart, simultaneous polynomiality of both transported outputs forces
+    every exponent of both chart coordinates to be nonnegative. If the transported Jacobian is
+    constant nonzero, the chart is a coordinate permutation or identity up to the displayed translations.
+    Thus every nontrivial constant-area monomial pole chart is unavailable on the actual source.
+  boundary: The proof uses independent linear Taylor coefficient vectors forced by the constant
+    Jacobian and injectivity of the exponent map. No RNS, degree or genericity assumption is needed.
+    The proposed q=1 high-root chart fails polynomial extension at an actual lower linear row.
+    This does not exclude general nonmonomial birational changes or polynomial source automorphisms.
+  next_test: Any alternative reduction must produce both literal polynomial outputs and a decreasing
+    source-faithful measure outside the retired monomial pole-chart class.
+  review: research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-q1-reparam-independent-review.md
+  source_ref: 71ee03fef92c6170a1cfb046ac8cf2dbf0798586
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-toric-source-no-go.md
+  - research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-q1-reparam-independent-review.md
+  - research/jobs/B0/whole-source-completion-sol-20261002/controller-checkpoint-freeze.json
+  - research/jobs/B0/whole-source-completion-sol-20261002/controller-review-inputs.tar.gz
 - id: B0_NEW_GLOBAL_INPUT
   status: OPEN
   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
@@ -2915,7 +3025,10 @@ nodes:
     throughout this domain. Every additional extension has y a pole and x a zero; its total contribution remains open.
     The independently reviewed q=1 common source gap now retains the full boundary polynomial,
     its generally nonconstant first strip S0(X), every root and the forced resonant coefficient
-    b_infinity. Its key algebra and complete weak-edge selector are separate open obligations.
+    b_infinity. The independently reviewed q=1 all-Phi key algebra now supplies the exact initial
+    ring and complete weak-edge necessary selector; all finite A and full terminal-facet roots are
+    retained, including x-unit centers. The unrestricted finite boundary defect records every omitted
+    sheet with local length e, including unramified cycles, but its global vanishing remains open.
     The odd-remainder and whole-edge bounds exclude p<5 and force deg A>4D/5 in every
     surviving primitive endpoint. The exact initial target ring gives local ef=p-q and only mu>=p-q. A
     fresh reviewed derivative inequality now excludes every x-pole/y-zero extension of the ordinary-target
@@ -2940,6 +3053,10 @@ nodes:
     positive retained nodes and saturated-foliation regularity alone are insufficient. The whole-source
     contradiction remains missing.
   evidence_refs:
+  - B0_Q1_EXACT_INITIAL_RING
+  - B0_COMPLETE_BOUNDARY_DEFECT
+  - B0_WEYL_FINITE_ADJOINT_EXTRACTION_NOGO
+  - B0_TORIC_SOURCE_REPARAMETRIZATION_NOGO
   - B0_Q1_COMMON_SOURCE_GAP
   - B0_GENERAL_PHI_EXACT_INITIAL_RING
   - B0_ACTUAL_CUSP_PENCIL_PRIMITIVE

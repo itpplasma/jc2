@@ -1,0 +1,24 @@
+{
+  "author_base": "a85f42fba21617d29fa86724766b9cb65f26665a",
+  "author_initial_full_HEAD_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_observed_HEAD": "71ee03fef92c6170a1cfb046ac8cf2dbf0798586",
+  "review_observed_full_HEAD_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inputs": {
+    "sol-weyl-20261002-workerA.md": "812a693d3019814553fab698adfbf0e1c26d9b89306022ba478ddd48c03f6f04",
+    "sol-weyl-20261002-workerB.md": "182fd1ab795be932e80cbfce335edcb2f721631cbeb4bd81f95dcd52488f028e",
+    "sol-weyl-20261002-no-finite-defect.md": "c075af5f7cb599a218b3576e363f3fd5f6578c9a8d0044bbca4485d8c058c36c"
+  },
+  "historical_superseded_bounded_hash": "8bc03df3fe28656f8bddeaad11f54fac771bd8bcaa63e12cc0d89847b25d1f4d",
+  "scope": "No finite-dimensional adjoint subspace or whole quotient; four canonical commutators; no terminal promotion",
+  "repair": "Qualify non-ideal/non-D(S)-module statement when B is proper; zero quotient case included.",
+  "review_patch_path": "sol-weyl-20261002-review-context.patch",
+  "read_context_not_proof_premises": {
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra.md": "06b44ebab675140401412a93e9a05a0fcee61a58a942f6f0383685d76bea23a0",
+    "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra-review.md": "25aba9a08af81c5bfa9c3b5c7cf77b15637b7f8a12390fdb7c5646a54bde285f"
+  },
+  "independent_review": {
+    "path": "sol-weyl-20261002-review.md",
+    "sha256": "86b74478bf7a31ca7c035e8bc3a4e31e66af42b0ae3147f7086ab98714e3e529",
+    "verdict": "PASS exact scoped no-finite extraction; no terminal or arbitrary subquotient conclusion"
+  }
+}

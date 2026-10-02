@@ -558,21 +558,32 @@ packages:
   falsifier: A lower degree bound, one edge primitive, formal action or finite coefficient prefix replaces the full source contradiction.
   jobs:
     q1-full-key-algebra:
-      state: open
+      state: done
+      outcome: "Fresh independent Sol APPROVE and controller promotion of the whole q=1 all-Phi monic key algebra, x-strict/y-weak support and complete necessary finite-center selector. Only mu>=h*(p-1); no root-to-extension existence or upper bound."
+      result: research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-algebra.md
+      review: research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-review.md
       task: For every actual q=1 residual source and every finite Phi, construct monic polynomial keys,
         prove the exact initial algebra and weaker x-strict/y-weak support, and determine the complete
         infinity-selector complement. Audit heavy-axis applicability and retain y-pole/x-unit places.
       first_falsifier: A q>=2 pure-top-y or strict-double-support inference erases finite-unit roots.
       note: Newly admitted only after independent review of B0_Q1_COMMON_SOURCE_GAP; no N=1 restriction.
     q1-fullpair-endpoint:
-      state: open
+      state: done
+      outcome: "Completed scoped investigation with independent ACCEPT of multiple-root h=1 narrowing and finite-tail countercontrols. The fullpair endpoint obstruction remains absent; polynomiality cannot be certified by any finite prefix."
+      result: research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-fullpair-lead-synthesis.md
+      review: research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-finite-independent-review.md
       task: Derive a uniform finite-support recurrence and endpoint obstruction from both original q=1
         polynomials, common Phi and exact B_edge. Seek a lawful source reduction or contradiction beyond
         the compatible first row, preserving all edge roots and arbitrary source degree.
       first_falsifier: First-row exactness, h=1 or finitely many vanishing tail slots is used as a fullpair exclusion.
       note: No first-row classification repeat or bounded-degree emptiness search.
     q1-complete-terminal-facet:
-      state: open
+      state: done
+      outcome: Fresh independent Sol PASS and controller integration of the complete polynomial terminal
+        facet, every critical phase block, exact root multiplicities and simple outside-A counts.
+        Facet roots do not yet give ordinary-target extension existence or a total marked e*f bound.
+      result: research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-lead-result.md
+      review: research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-facet-review.md
       task: Derive the full highest-y coefficient of the actual terminal polynomial key, retaining the
         full characteristic stabilizer and all minimal-edge phase blocks. Use the complete facet gcd
         to exclude or characterize every y-pole/x-unit cancellation in the actual source.
@@ -580,7 +591,10 @@ packages:
         or a formal carrier series is evaluated at a finite root without a polynomial adapter.
       note: Coordinate with the actual all-Phi key producer; preserve negative-P deletion bounds.
     all-phi-axis-globality:
-      state: open
+      state: done
+      outcome: "Completed with fresh reviewed axis-contact identity and an unbounded rational axis-only control. The control drops global polynomiality and all-Phi support; its higher jets vary. No actual-source mixed-extension upper budget."
+      result: research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-synthesis.md
+      review: research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-independent-review.md
       task: Use both complete polynomial axis jets and the commuting dual frame to construct a global
         allocation or contradiction for every remaining y-pole/x-zero extension in the reviewed q>=2
         all-Phi source domain, including every residue degree and cancellation.
@@ -588,14 +602,20 @@ packages:
         polynomial termination at its infinity point.
       note: The existing light-axis derivative inequality is compatible and cannot be repeated as a contradiction.
     full-weyl-module:
-      state: open
+      state: done
+      outcome: "Fresh reviewed source-wide no-go for finite-dimensional invariant adjoint subspaces and quotients of the whole operator defect. Strict adjoint growth does not provide a growth upper bound or make the defect vanish."
+      result: research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-no-finite-defect.md
+      review: research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-review.md
       task: Exploit the full actual polynomial dual frame and Keller-lift operator image inside D(S)
         to produce a finite global defect or force integrality. Construct any proposed quotient and
         growth bound from the source before applying traces or finite-dimensional representation arguments.
       first_falsifier: The proper subalgebra quotient is called a D(S)-module, or a cutoff is assumed invariant.
       note: Commuting dilation fields without primitive polynomial outputs are excluded controls, not source premises.
     complete-boundary-ideal:
-      state: open
+      state: done
+      outcome: "Fresh independent ACCEPT and controller promotion of the finite complete-boundary defect with exact support and local length e, including unramified missing cycles. Automatic stability and finite-lattice repairs fail; global vanishing remains open."
+      result: research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-result.md
+      review: research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-review.md
       task: Build a canonical finite denominator module from A and the original coordinates x,y,
         retaining every omitted prime, and derive or refute joint translation stability from actual
         whole-plane polynomiality. Determine the exact stability defect including unramified missing cycles.
@@ -603,7 +623,10 @@ packages:
         from derivation regularity only on the original plane.
       note: A stable-ideal consumer needs a source-produced stability theorem, not a formal ideal definition.
     source-faithful-reparametrization:
-      state: open
+      state: done
+      outcome: "Fresh independent PASS and controller promotion of the actual-source no-go for every nontrivial constant-area unimodular monomial pole chart. Full Jacobian forces an uncancelled linear Taylor pole; nonmonomial source-faithful reductions remain outside this no-go."
+      result: research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-toric-source-no-go.md
+      review: research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-q1-reparam-independent-review.md
       task: Seek a terminating source-faithful toric or projective reparametrization of the entire q=1
         complement into an inverse or q>=2 class. Transport both output polynomiality, field degree,
         noninverse behavior and inverse compositions; identify the exact full-support discriminator.
