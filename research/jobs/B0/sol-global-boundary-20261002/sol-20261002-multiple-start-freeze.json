@@ -1,0 +1,8 @@
+{
+  "base": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+  "full_HEAD_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inputs": {
+    "research/jobs/B0/sol-global-critical-20261002/sol-20261002-monodromy.md": "053a5bbc558e75901c028158f85d709dfaada88debdefc3988b42eacf6af5c9f",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-vanishing-cycles.md": "1a32f91948d082cf4bc45326b885ca386beccffe9fdf36b6e6db616a7060b348"
+  }
+}

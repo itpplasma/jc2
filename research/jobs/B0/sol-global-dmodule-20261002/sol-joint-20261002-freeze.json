@@ -1,0 +1,19 @@
+{
+  "base": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+  "full_HEAD_patch_sha256": "31a7f3ee00ca6a84949d7df5ebccca468bbf65946164c7dfa19e3de41531778e",
+  "scope": "Joint commuting divergence-one dilation control; exact rational character obstruction; no zero-count or full Keller refutation",
+  "inputs": {
+    "sol-joint-20261002-workerA.md": "07bafddcb5bc72a1422f0c9668d76794103573f92d9bb68725067237198303fc",
+    "sol-joint-20261002-workerB.md": "851f215ec11b790b7d63dd190bdcd4544daf73d7e93330b6c9cdbf8d19fd14fb",
+    "sol-flow-20261002-control.md": "ffc2d0adb390e5913416e6ac105f44138497c1c7095fb7f2a34f92eb1ab32efc",
+    "sol-flow-20261002-erratum.md": "13ba23389cd371d71cd6349407c8125e09bbf166b5a5ba4b932b25c76261704f",
+    "sol-joint-20261002-extension.md": "2f9b73b4d3b251b01c19e7929a113daa05352bdcc67927048960efc27efb1869"
+  },
+  "frozen_patch_path": "sol-joint-20261002-context.patch",
+  "frozen_patch_sha256": "31a7f3ee00ca6a84949d7df5ebccca468bbf65946164c7dfa19e3de41531778e",
+  "independent_review": {
+    "path": "sol-joint-20261002-reviewB.md",
+    "sha256": "4ef26e3f25560e2ea311c7cb6af2c8c9f6dc1ee89a93dac03a23bcd942d716a2",
+    "verdict": "PASS bounded extension scoped no-go; full Keller and zero count unrefuted"
+  }
+}

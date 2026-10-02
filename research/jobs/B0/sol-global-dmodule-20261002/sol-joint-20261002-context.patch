@@ -1,0 +1,180 @@
+diff --git a/docs/lane-queue.yaml b/docs/lane-queue.yaml
+index 0c6752fc7..862f907ab 100644
+--- a/docs/lane-queue.yaml
++++ b/docs/lane-queue.yaml
+@@ -32,6 +32,10 @@ output_prefix: research/jobs
+ # Controller strategy pivot 2026-10-02: park existing conditional/local consumers.
+ # B0 admits distinct whole-source mechanisms; unused capacity stays unused.
+ # Sol replaces Luna by explicit user instruction. No theorem status changes.
++# Controller continuation 2026-10-02: priors retained after the reviewed primitive
++# source theorem and full all-positive flow falsifier. The new joint-source
++# investigations replace the defeated completeness bridge; parked consumers
++# stay parked. No conditional consumer is revived to fill capacity.
+ leverage_prior:
+   W16_INTEGRALITY: 0
+   W16_SCOPE_ASSEMBLY: 0
+diff --git a/docs/proof-graph.yaml b/docs/proof-graph.yaml
+index 33979da00..ddbb8034f 100644
+--- a/docs/proof-graph.yaml
++++ b/docs/proof-graph.yaml
+@@ -136,21 +136,22 @@ metadata:
+       Keller-source realizations.
+   last_strategy_round:
+     date: '2026-10-02'
+-    base: d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa
+-    path: research/jobs/B0/sol-global-descent-20261002/primitive-h-audit.md
++    base: 1c31b4fefc97e258b4545d3ac71fca91ccdaab61
++    path: research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-freeze.json
+     method: Current root controller redirected seven Sol teams from conditional consumers to distinct full polynomial-source
+       mechanisms; fresh independent Sol reconstruction precedes promotion.
+-    outcome: Primitive-H N=1,p>q>=2,g>=3 now has an exact initial-ring basis, ordinary summand e0*f0=p-q, and
+-      unique both-polar extension. All extra extensions are mixed. Full-pencil and differential-module controls
+-      isolate missing whole-source extension rather than supplying it. No inverse, global marked conductor allocation
+-      or terminating descent was proved.
++    outcome: The original centered Keller cusp pencil is primitive, with exact invariant field C(Q^r/P^s)
++      and geometrically integral generic fiber. A fresh reviewed whole-plane counterexample for every positive
++      weight pair disproves all-positive rational-integrable constant-divergence fields implying completeness,
++      local finiteness or unramified exponential flow. The one-zero claim remains open. Prior exact initial-algebra
++      and mixed-extension results remain valid; no inverse or marked conductor allocation was proved.
+     admission: Existing conditional consumers are parked at leverage_prior zero; zero never supplies capacity
+       filler. Completed B0 reviews are done, stale retries blocked. Seven genuine source-global capsules replace
+       local repeats.
+-    next: Test polynomial rational-integrable constant-divergence fields with only identical positive nodes for
+-      a forced one-zero theorem. Actual Keller Euler fields have mu such nodes. Preserve all infinity places
+-      and require a whole-plane all-hypothesis falsifier. Continue mixed-extension constraints under exact primitive-H
+-      source, retaining q=1,N>1 complements.
++    next: Investigate joint commuting fields with their actual common polynomial outputs, multiple-node
++      boundary constraints, complete aligned-pencil topology and the arbitrary canonical N>1 initial algebra.
++      Retire the defeated single-field completeness bridge. Neither primitivity nor polynomial FG/d alone
++      supplies the missing whole-source implication. Preserve every boundary prime and all source complements.
+     proof_status: JC2_RESOLUTION, INVERSE_THEOREM and B0_NEW_GLOBAL_INPUT remain OPEN.
+     path_audit: Independent Sol audit reconstructs exact all-g monic basis, residue field, degree floor and both-polar
+       selector; old evidence and review provenance preserved.
+@@ -2766,6 +2767,48 @@ nodes:
+   - research/jobs/B0/sol-global-descent-20261002/adversarial-degree-delay.md
+   - research/jobs/B0/sol-global-descent-20261002/controller-input-freeze.json
+   - research/jobs/B0/sol-global-descent-20261002/review-input.patch.gz
++- id: B0_ACTUAL_CUSP_PENCIL_PRIMITIVE
++  status: INDEPENDENT-PASS-WITH-SCOPE
++  statement: For every polynomial Keller pair P,Q over C, any centered target point with a retained source
++    preimage and any coprime positive integers 1<r<s, the rational invariant field of E=rP*D_P+sQ*D_Q is
++    exactly C(I), I=Q^r/P^s. This field is relatively algebraically closed in C(x,y), and the geometric generic
++    pencil fiber is integral. Any primitive first-integral replacement differs by a Mobius map, with the
++    original zero and infinity markings transported explicitly.
++  boundary: The proof uses convergent meromorphic germs in actual etale coordinates at a retained point.
++    It does not apply to an enlarged iterated Laurent carrier, arbitrary abstract rational H or noncoprime
++    weights. No special-fiber irreducibility, genus-zero, completeness, marked ramification allocation or
++    inverse follows.
++  next_test: Use the primitive original pencil and both polynomial outputs to constrain missing boundary
++    ramification; do not substitute geometric generic integrality for a bound on special fibers or mu.
++  review: research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-cont-primitive-independent-review.md
++  source_ref: 1c31b4fefc97e258b4545d3ac71fca91ccdaab61
++  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
++  files:
++  - research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-continuation-primitive-audit.md
++  - research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-cont-primitive-independent-review.md
++  - research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-freeze.json
++  - research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-input.patch.gz
++- id: B0_POSITIVE_NODE_ALGEBRAIC_FLOW_NOGO
++  status: INDEPENDENT-PASS-WITH-SCOPE
++  statement: For every positive integer pair r,s, E=x(r+5xy^4)*partial_x+y(s-2xy^4)*partial_y is polynomial
++    on all C^2, has divergence r+s and complete zero set consisting of the origin with eigenvalues r,s.
++    With W=r+4s-3xy^4, H=x^(-3s)y^(3r)W^(-(2r+5s)) and h=xyW/(3(r+4s)H), it satisfies EH=0,
++    Eh=(r+s)h and J(h,H)=r+s. Its actual coordinate-flow field has ramification index three and finite-time
++    escape over a finite nonzero exponential parameter. E is not locally finite on C[x,y].
++  boundary: This refutes the all-positive rational-integrable constant-divergence completeness and
++    unramified-flow implications without dropping a stated field hypothesis. It has only one zero, so the
++    one-zero claim is not refuted. No full polynomial Keller eigenpair is supplied, and JC2 remains OPEN.
++  next_test: A new count argument must allow one-node branched escape and use a checked premise supplied
++    by the actual full polynomial source; do not rerun universal exclusion of all unit-h ramified exits.
++  evidence_refs: [B0_WEIGHTED_EULER_GLOBALIZATION_NOGO]
++  review: research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control-review.md
++  source_ref: 1c31b4fefc97e258b4545d3ac71fca91ccdaab61
++  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
++  files:
++  - research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control.md
++  - research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control-review.md
++  - research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-freeze.json
++  - research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-input.patch.gz
+ - id: B0_NEW_GLOBAL_INPUT
+   status: OPEN
+   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
+@@ -2795,6 +2838,8 @@ nodes:
+     positive retained nodes and saturated-foliation regularity alone are insufficient. The whole-source
+     contradiction remains missing.
+   evidence_refs:
++  - B0_ACTUAL_CUSP_PENCIL_PRIMITIVE
++  - B0_POSITIVE_NODE_ALGEBRAIC_FLOW_NOGO
+   - B0_PRIMITIVE_H_ALL_G_EXACT_INITIAL_RING
+   - B0_RNS_SOURCE_DEGREE_FILTER
+   - B0_WEIGHTED_EULER_GLOBALIZATION_NOGO
+diff --git a/docs/queue/b0.yaml b/docs/queue/b0.yaml
+index 1e8a1e471..6174a7162 100644
+--- a/docs/queue/b0.yaml
++++ b/docs/queue/b0.yaml
+@@ -440,9 +440,10 @@ packages:
+         filler.
+       outcome: "No Keller-specific ramification allocation: topology and Chern ledgers retain unresolved infinity contact flags."
+     euler-family:
+-      state: narrowed
+-      outcome: "The all-positive one-zero claim remains unproved and unfalsified. Exact rational companion and nonconstant saturation divisor are checked; component multiplicity does not by itself imply a whole multiple fiber."
+-      next_test: "For primitive H=F/G, d=gcd(GF_y-FG_y,FG_x-GF_x), use d*div(W)-W(d)=(r+s)/lambda*d^2 and the complete positive-node base set to prove a one-base-point theorem or exhibit a whole-plane all-hypothesis counterexample. Preserve every infinity flag; no finite ansatz or completeness assumption."
++      state: done
++      outcome: "Fresh Sol review proves actual Keller I=Q^r/P^s primitive with invariant field C(I). An exact whole-plane field for every positive r,s has all-positive finite zeros and rational integrability but cubic finite-time escape, refuting completeness and unramified-flow scopes. At-most-one-zero remains OPEN."
++      result: research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control.md
++      review: research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control-review.md
+       task: Test full polynomial rational-integrable constant-divergence fields with only identical positive
+         finite nodes for a forced zero count or completeness theorem.
+       first_falsifier: An exact whole-plane field has two such nodes or finite-time escape while preserving
+@@ -467,3 +468,51 @@ packages:
+       note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
+         filler.
+       outcome: "Scoped controls preserve full pencil or differential data while exposing exactly the missing source-extension or multiplicative-lattice premise."
++
++- id: source-joint-global-sol-20261002
++  target: Actual-source joint field, aligned pencil and arbitrary canonical N mechanisms after the reviewed flow falsifier.
++  consumer: B0_NEW_GLOBAL_INPUT
++  falsifier: A full-quantifier implication is inferred from a compatible scalar budget, formal action, localized source or primitive pencil alone.
++  jobs:
++    joint-flow:
++      state: open
++      task: Determine whether common commuting dilation and translation lifts constrain the complete
++        two-parameter algebraic flow correspondence enough to exclude missing ramification.
++      first_falsifier: The diagonal retained identity sheet is substituted for a regular global group action.
++      note: Root investigation; all source boundary primes retained, no finite-integrality assumption.
++    joint-weights:
++      state: open
++      task: Test irrational weights and all rational directions on the same actual Keller source for a
++        uniform missing-prime obstruction; distinguish transversality from regular extension.
++      first_falsifier: A pole at an omitted normalization prime is declared incompatible with regularity on X.
++      note: Root investigation; all centers, weights and actual common outputs retained.
++    multiple-node-boundary:
++      state: open
++      task: Derive a complete-boundary inequality specific to multiple positive nodes of the actual
++        primitive cusp pencil, permitting the now-verified one-node ramified escape.
++      first_falsifier: Additive smoothing Milnor cycles are imported into a multiplicative pencil normalization.
++      note: Root investigation; full two-parameter source and every infinity cluster retained.
++    spectrum-source:
++      state: open
++      task: Audit the primary saddle-spectrum theorem and supply or refute its exact adapter to the
++        actual centered Keller pencil, including homogeneous members and infinity degeneracies.
++      first_falsifier: Affine absence of saddles or a modern citation replaces the original projective hypotheses.
++      note: Root investigation; no genus or all-projective-singularities-distinct premise assumed.
++    aligned-pencil:
++      state: open
++      task: Use both whole multiple fibers, local branch degree one at every base point and the complete
++        vanishing-cycle or orbifold kernel to constrain the number of actual source sheets.
++      first_falsifier: Primitivity, local branch degree one or polynomial FG/d is substituted for whole-fiber alignment.
++      note: Root investigation; rationality and absence of infinity bifurcations remain unassumed.
++    joint-source-admission:
++      state: open
++      task: Test multiple common zeros under joint commuting polynomial div-one fields and characterize
++        exactly which polynomial joint eigenfunctions supply the actual Keller source frame.
++      first_falsifier: Commuting fields or logarithmic residues are used to infer rational or polynomial eigenoutputs.
++      note: Root investigation; reconstruction of a Keller pair alone is not an inverse theorem.
++    general-n-algebra:
++      state: open
++      task: Produce a terminating characteristic subduction for every actual canonical N>1 source,
++        yielding a monic polynomial initial-algebra basis or an exact obstruction to that universal construction.
++      first_falsifier: Laurent norm truncation discards terms above the claimed transverse initial degree.
++      note: Root investigation; arbitrary g,q and actual polynomial support retained, no fixed degree cutoff.

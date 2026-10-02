@@ -32,6 +32,10 @@ output_prefix: research/jobs
 # Controller strategy pivot 2026-10-02: park existing conditional/local consumers.
 # B0 admits distinct whole-source mechanisms; unused capacity stays unused.
 # Sol replaces Luna by explicit user instruction. No theorem status changes.
+# Controller continuation 2026-10-02: priors retained after the reviewed primitive
+# source theorem and full all-positive flow falsifier. The new joint-source
+# investigations replace the defeated completeness bridge; parked consumers
+# stay parked. No conditional consumer is revived to fill capacity.
 leverage_prior:
   W16_INTEGRALITY: 0
   W16_SCOPE_ASSEMBLY: 0

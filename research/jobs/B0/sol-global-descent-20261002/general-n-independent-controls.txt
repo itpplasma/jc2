@@ -1,0 +1,1 @@
+Seven exact independent controls passed: Laurent resultant, key-basis truncation, raw-basis mutation, transverse coefficient, and h>1 resonance count.

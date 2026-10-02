@@ -1,0 +1,21 @@
+{
+  "base": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+  "full_tracked_HEAD_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inputs": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-whole-multiple-fibers.md": "e56eaab133272ce3d52b139c4b4cd9f3998669159735e0ca08d8ac31764dbb39",
+    "research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-all-positive-review.md": "f3ed736bce0467c6e8d0fa9e493f8252b9ee69b0c4ee116ed35ad9545a6343a4",
+    "research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-orbifold-fibers.md": "c8fd4a9c6ed2422778d1c76f15d0ccd5a3eab6c1faa6598a9f0b0048bbcabe5d"
+  },
+  "outputs": {
+    "research/jobs/B0/sol-global-pencil-20261002/sol-continuation-saturation-falsifier.md": "0019a442f9b86eab6aff2f4dda5b2abfd345a302e0de48d79a4dac9b2bfdbaff",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-continuation-saturation-proof.md": "8513453d78035bcdfd51fae060b5e8ca54e0bb379cb4fdc002cd73bba0bb7574",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-continuation-saturation-review.md": "fd5c030dd09a7b488152e4cbc476215f1e888296b505e73892b862d02d131a47",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-continuation-saturation-synthesis.md": "91d744bb23ca0f7a8b15a804ae7f3c3565836da38e6b268c111cf1337fbc8ca0"
+  },
+  "review_scopes": {
+    "sol-continuation-saturation-proof.md sections1-4": "Independent reconstruction PASS in sol-continuation-saturation-review.md",
+    "sol-continuation-saturation-falsifier.md": "Independent reconstruction ACCEPT triangularizable theorem in proof artifact section5"
+  },
+  "disposition": "No universal counterexample or uniqueness proof. Root alone owns promotion."
+}

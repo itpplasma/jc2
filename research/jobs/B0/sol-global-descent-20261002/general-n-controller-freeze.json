@@ -1,0 +1,107 @@
+{
+  "base_commit": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+  "author_freeze": {
+    "base": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+    "tracked_patch_sha256": "31a7f3ee00ca6a84949d7df5ebccca468bbf65946164c7dfa19e3de41531778e",
+    "tracked_patch_path": "/tmp/jc2-sol-general-n-algebra-20261002/input-tracked.patch",
+    "inputs": {
+      "docs/agent/mathematical-contract.md": {
+        "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+        "tracked": true
+      },
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md": {
+        "sha256": "3d7009f1f953e2bb23195a186ff38a2852fce0a4a8089556cb3987e224ee7d47",
+        "tracked": true
+      },
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/two-infinity-gap.md": {
+        "sha256": "ef3e8842dc56f4fa86f1ac02497413e3a9dc2093ff262fba4bf76d1a6f52e522",
+        "tracked": true
+      },
+      "research/jobs/B0/sol-global-descent-20261002/primitive-h-audit.md": {
+        "sha256": "56996341659d9166673ba0f27a790854b4fbb117dfd6e61738acf12786487c64",
+        "tracked": true
+      },
+      "research/jobs/B0/sol-global-descent-20261002/key-semigroup.md": {
+        "sha256": "3e03a738a7bc44de83014c4855a8215bf76a6d9fdf430145bc5d09ce696bd02d",
+        "tracked": false
+      }
+    },
+    "status": "general-Phi finite monic key-chain author candidate; pending fresh review",
+    "candidate_path": "/Users/ert/proj/jc2/research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra.md",
+    "candidate_sha256": "06b44ebab675140401412a93e9a05a0fcee61a58a942f6f0383685d76bea23a0",
+    "candidate_patch_path": "/tmp/jc2-sol-general-n-algebra-20261002/candidate.patch",
+    "candidate_patch_sha256": "f2a42032ec6ed20682170a801e6112726bc932eb4001e30098000dc11c124030"
+  },
+  "review_freeze": {
+    "base": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+    "captured_utc": "2026-10-02T16:32:52.758360+00:00",
+    "author_sha256": "06b44ebab675140401412a93e9a05a0fcee61a58a942f6f0383685d76bea23a0",
+    "author_frozen_copy": "/tmp/jc2-general-n-algebra-review-gqpiema4/author-candidate.md",
+    "patch_path": "/tmp/jc2-general-n-algebra-review-gqpiema4/tracked-worktree.patch",
+    "patch_sha256": "1d120da2256dd2c087f9a77fca474ad3854b910be0fb753e24b7d65da1c19d3d",
+    "inputs": {
+      "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "docs/agent/rules.md": "d827ebef2317620b937739ed55c33dd7573f15cc5bfe5bbe30dd6bf713f685f2",
+      "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra.md": "06b44ebab675140401412a93e9a05a0fcee61a58a942f6f0383685d76bea23a0",
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md": "3d7009f1f953e2bb23195a186ff38a2852fce0a4a8089556cb3987e224ee7d47",
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/two-infinity-gap.md": "ef3e8842dc56f4fa86f1ac02497413e3a9dc2093ff262fba4bf76d1a6f52e522",
+      "/tmp/jc2-sol-general-n-algebra-20261002/freeze.json": "0f14cea5eb3f03857ba01b7f8084c576f97c069e2fb782cd3e198f410e1d1be2",
+      "/tmp/jc2-sol-general-n-algebra-20261002/candidate.patch": "f2a42032ec6ed20682170a801e6112726bc932eb4001e30098000dc11c124030"
+    },
+    "untracked_read_inputs": [
+      "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra.md"
+    ],
+    "external_uncommitted_inputs": [
+      "/tmp/jc2-sol-general-n-algebra-20261002/freeze.json",
+      "/tmp/jc2-sol-general-n-algebra-20261002/candidate.patch"
+    ],
+    "independent_evidence_sha256": {
+      "/tmp/jc2-general-n-algebra-review-gqpiema4/controls.py": "3758640f372c1c7bcefeb13badcccda6531f73838e5bbb680ac40f854cec5e2f",
+      "/tmp/jc2-general-n-algebra-review-gqpiema4/controls.out": "6ab7a6d2e1dd93ec3f7fb1b8f2cd44692e75e85174d137286274beed7b19ceba"
+    }
+  },
+  "durable_mapping": {
+    "/tmp/jc2-sol-general-n-algebra-20261002/input-tracked.patch": {
+      "durable_path": "research/jobs/B0/sol-global-descent-20261002/general-n-author-input.patch.gz",
+      "uncompressed_sha256": "31a7f3ee00ca6a84949d7df5ebccca468bbf65946164c7dfa19e3de41531778e",
+      "kind": "frozen review input or independent oracle"
+    },
+    "/tmp/jc2-general-n-algebra-review-gqpiema4/tracked-worktree.patch": {
+      "durable_path": "research/jobs/B0/sol-global-descent-20261002/general-n-review-input.patch.gz",
+      "uncompressed_sha256": "1d120da2256dd2c087f9a77fca474ad3854b910be0fb753e24b7d65da1c19d3d",
+      "kind": "frozen review input or independent oracle"
+    },
+    "/tmp/jc2-sol-general-n-algebra-20261002/candidate.patch": {
+      "durable_path": "research/jobs/B0/sol-global-descent-20261002/general-n-author-candidate.patch.gz",
+      "uncompressed_sha256": "f2a42032ec6ed20682170a801e6112726bc932eb4001e30098000dc11c124030",
+      "kind": "frozen review input or independent oracle"
+    },
+    "/tmp/jc2-general-n-algebra-review-gqpiema4/controls.py": {
+      "durable_path": "research/jobs/B0/sol-global-descent-20261002/general-n-independent-controls.py",
+      "uncompressed_sha256": "3758640f372c1c7bcefeb13badcccda6531f73838e5bbb680ac40f854cec5e2f",
+      "kind": "frozen review input or independent oracle"
+    },
+    "/tmp/jc2-general-n-algebra-review-gqpiema4/controls.out": {
+      "durable_path": "research/jobs/B0/sol-global-descent-20261002/general-n-independent-controls.txt",
+      "uncompressed_sha256": "6ab7a6d2e1dd93ec3f7fb1b8f2cd44692e75e85174d137286274beed7b19ceba",
+      "kind": "frozen review input or independent oracle"
+    },
+    "/tmp/jc2-sol-general-n-algebra-20261002/input-3e03a738a7bc44de83014c4855a8215bf76a6d9fdf430145bc5d09ce696bd02d.md": {
+      "durable_path": "research/jobs/B0/sol-global-descent-20261002/general-n-historical-input.md",
+      "uncompressed_sha256": "3e03a738a7bc44de83014c4855a8215bf76a6d9fdf430145bc5d09ce696bd02d",
+      "kind": "historical context only, not a promoted theorem"
+    }
+  },
+  "promoted_inputs": [
+    {
+      "path": "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra.md",
+      "sha256": "06b44ebab675140401412a93e9a05a0fcee61a58a942f6f0383685d76bea23a0"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra-review.md",
+      "sha256": "25aba9a08af81c5bfa9c3b5c7cf77b15637b7f8a12390fdb7c5646a54bde285f"
+    }
+  ],
+  "controller_scope": "Exact all-Phi coupled-gap initial algebra; q=1 excluded, h>1 retained, only mu>=h(p-q). No inverse or missing-extension bound.",
+  "review_model": "gpt-6.1-sol"
+}

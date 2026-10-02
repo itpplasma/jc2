@@ -1,0 +1,16 @@
+{
+  "base": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+  "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "Single-flow full-hypothesis control and scoped triangular source narrowing",
+  "inputs": {
+    "sol-flow-20261002-control.md": "ffc2d0adb390e5913416e6ac105f44138497c1c7095fb7f2a34f92eb1ab32efc",
+    "sol-flow-20261002-workerA.md": "f35a795f88372f0cfc223570a6e4dfc2172d6e614653183417981c7ae267d9f2",
+    "sol-flow-20261002-workerB.md": "ebbf68c252b2e48db0d1d7a37e6f9e4282791c825864812e095690b6f5452095",
+    "sol-flow-20261002-reviewB.md": "335db26e103f990241d0aea5f2082c31fc17fbdd762e50af92fec262a4062274"
+  },
+  "review": {
+    "path": "sol-flow-20261002-control-review.md",
+    "sha256": "d3075c1b055e0c01ad8e40c43277b056326184d3703e9061681c4d6d30286ca9"
+  },
+  "synthesis_sha256": "b12b9e94f9b78f29a66133106f1ff7641e8d7c6d54c7503a3a19a5f6dc0f1663"
+}

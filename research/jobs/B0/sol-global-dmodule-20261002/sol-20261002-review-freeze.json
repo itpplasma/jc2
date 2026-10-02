@@ -1,0 +1,13 @@
+{
+  "base": "d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa",
+  "tracked_patch_sha256": "fa21f772b41c87bb15d3643193397d8190f1b8d7fa83fb3ba06130df3af46825",
+  "scope": "Independent reconstruction of trace/retraction/dual-torsion/compact-support thresholds; no inverse promotion",
+  "inputs": {
+    "worker1.md": "924681079788886c85549b0a082d7d48c3d51394fedc16f0abfee97a6b338bcd",
+    "worker2.md": "0d477d9956ddf683b8618fb6189648b0ee0b5a3078ed9003d19085a75e999c8e",
+    "worker3.md": "52c3b48a37d174c4b5482332a6e8772352803c42595901e8d4c78851179028d2",
+    "worker4.md": "343bb55840ae429fd903cfc0581ceaa29cb0448eb80cbaa086b91111a379ffe2",
+    "worker5.md": "d31659d8b05820750b2dfe02bd5a79f1995179fb010084e6a0b721e5273891c9",
+    "worker6.md": "d5af03a29d04ad17fa064d175d63336bf4bf464fafe69aed76705552c62f59b6"
+  }
+}

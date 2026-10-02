@@ -1,0 +1,8 @@
+{
+  "base": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+  "full_HEAD_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inputs": {
+    "research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-all-positive-proof.md": "fb0a52c7a3b99c501a957bb1b33c00f968e7783e4b7712a59003a8903659a383",
+    "research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-bounded-outcome.md": "5699daa29a4b9205f09b0758e2dc02bbcd65af93aa2f2e772647f40a13b06d02"
+  }
+}

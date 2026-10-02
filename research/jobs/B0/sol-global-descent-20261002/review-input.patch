@@ -1,0 +1,773 @@
+diff --git a/PLAN.md b/PLAN.md
+index 26c93c720..d8a644464 100644
+--- a/PLAN.md
++++ b/PLAN.md
+@@ -1,13 +1,13 @@
+ ---
+ execution:
+   bank: docs/lane-queue.yaml
+-  model: Luna
++  model: Sol
+   leads: 7
+   workers_per_lead: 7
+ ---
+ # JC2 execution
+ 
+-Execution is fixed: seven Luna leads with seven workers each. The scheduler
++Execution is fixed: seven Sol leads with seven worker obligations each. The scheduler
+ chooses coherent consumer bundles automatically; lanes are namespaces only.
+ 
+ The only manual scheduling input is `leverage_prior` in
+diff --git a/docs/agent/rules.md b/docs/agent/rules.md
+index c426d45fa..a679bd8f6 100644
+--- a/docs/agent/rules.md
++++ b/docs/agent/rules.md
+@@ -2,7 +2,9 @@
+ 
+ ## Scheduling
+ 
+-Execution is always 7 Luna leads x 7 workers. The only manual scheduling datum
++Execution is 7 Sol leads x 7 worker obligations, following Chris's explicit
++2026-10-02 model override. Existing Luna evidence retains its provenance.
++The only manual scheduling datum
+ is `leverage_prior[CONSUMER]` in `docs/lane-queue.yaml`, an integer 0-5.
+ Review it at strategy review or replenishment. It measures expected leverage
+ on JC2, not a success probability or theorem status.
+@@ -130,7 +132,7 @@ The controller works on the escalated gap directly, synthesizes results across
+ consumers, and chooses the next distinct mechanism or substantive repair.
+ Bounded worker subquestions may support that investigation; strategy ownership,
+ queue admission, shared-state integration and promotion remain with the
+-controller. Fresh independent Luna review still precedes decisive mathematical
++controller. Fresh independent Sol review still precedes decisive mathematical
+ promotion. Escalation is not theorem evidence or approval to change a source
+ hypothesis.
+ 
+diff --git a/docs/lane-queue.yaml b/docs/lane-queue.yaml
+index 217659edb..0c6752fc7 100644
+--- a/docs/lane-queue.yaml
++++ b/docs/lane-queue.yaml
+@@ -2,7 +2,7 @@ version: consumer-bundles-v1
+ output_prefix: research/jobs
+ 
+ # Only manual scheduling input. Reassess at strategy review / replenishment.
+-# 0 = park unless capacity would otherwise go unused; 5 = highest current JC2 leverage.
++# 0 = park; do not refill unused capacity with this consumer. 5 = highest current JC2 leverage.
+ # Reassessed 2026-09-25 (replenishment after the 25 September batches; see proof-graph metadata.last_replenishment):
+ #   W16_SCOPE_ASSEMBLY 5->4: only compatibility ledgers and scoped no-gos arrived, no producer.
+ #     Correction 2026-09-26: conditional multi-prime exclusion needs no universal r>=2 theorem;
+@@ -29,30 +29,33 @@ output_prefix: research/jobs
+ # No fixed target quotas, second score, or proof-status promotion is introduced.
+ # Controller strategy review 2026-10-02: B0_NEW_GLOBAL_INPUT remains 5 after
+ # uniform mixed-family exclusion and three fresh reviews; other priors unchanged.
++# Controller strategy pivot 2026-10-02: park existing conditional/local consumers.
++# B0 admits distinct whole-source mechanisms; unused capacity stays unused.
++# Sol replaces Luna by explicit user instruction. No theorem status changes.
+ leverage_prior:
+-  W16_INTEGRALITY: 5
+-  W16_SCOPE_ASSEMBLY: 5
+-  UFC_SIGN: 2
+-  UFC_CONSUMPTION: 1
+-  SOURCE_AUTOMORPHISM: 1
+-  COVERING_SOURCE_COVERAGE: 2
+-  COVERING_R4_RESIDUAL: 3
+-  COVERING_R6_RESIDUAL: 2
+-  COVERING_R7_RESIDUAL: 2
+-  COVERING_CASE_ASSEMBLY: 2
+-  COVERING_ROW8C_GATE: 1
+-  ROW8C_GEOM_CONSUMPTION: 2
+-  NORMALIZER_DIVISOR_BRIDGE: 2
+-  ROW8C_CONNECTOR: 1
+-  ROW8C_TOPO_SCOPE: 1
++  W16_INTEGRALITY: 0
++  W16_SCOPE_ASSEMBLY: 0
++  UFC_SIGN: 0
++  UFC_CONSUMPTION: 0
++  SOURCE_AUTOMORPHISM: 0
++  COVERING_SOURCE_COVERAGE: 0
++  COVERING_R4_RESIDUAL: 0
++  COVERING_R6_RESIDUAL: 0
++  COVERING_R7_RESIDUAL: 0
++  COVERING_CASE_ASSEMBLY: 0
++  COVERING_ROW8C_GATE: 0
++  ROW8C_GEOM_CONSUMPTION: 0
++  NORMALIZER_DIVISOR_BRIDGE: 0
++  ROW8C_CONNECTOR: 0
++  ROW8C_TOPO_SCOPE: 0
+   B0_NEW_GLOBAL_INPUT: 5
+-  RNS_SCOPE_ASSEMBLY: 1
+-  G14_GLOBAL_INPUT: 1
+-  G14_SCOPE_ASSEMBLY: 1
+-  NEWTON_SOURCE_MARKS: 1
+-  NEWTON_LINK: 1
+-  OPEN_SURFACE: 1
+-  VALUATIVE_DYNAMICS: 1
++  RNS_SCOPE_ASSEMBLY: 0
++  G14_GLOBAL_INPUT: 0
++  G14_SCOPE_ASSEMBLY: 0
++  NEWTON_SOURCE_MARKS: 0
++  NEWTON_LINK: 0
++  OPEN_SURFACE: 0
++  VALUATIVE_DYNAMICS: 0
+   POISSON_CANDIDATE_ADMISSION: 0
+   POISSON_DECODE_VERIFY: 0
+   KALIMAN_NODROP: 0
+diff --git a/docs/proof-graph.yaml b/docs/proof-graph.yaml
+index 8b29c3c05..df6c4a4e3 100644
+--- a/docs/proof-graph.yaml
++++ b/docs/proof-graph.yaml
+@@ -136,14 +136,18 @@ metadata:
+       Keller-source realizations.
+   last_strategy_round:
+     date: '2026-10-02'
+-    base: 70ba71815804c3649a44be6be37e56e8fcd9eea0
+-    path: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md
+-    method: Current root/controller investigates escalated gaps and owns strategy, replenishment and promotion;
+-      fresh independent Luna reviews certify the literal degree adapter and repaired Euler packet at exact frozen inputs.
++    base: d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa
++    path: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md
++    method: Current root/controller investigates the source gap and owns strategy, replenishment and promotion;
++      seven scheduler-dispatched Luna teams audit separate consumers and targets, with fresh independent review
++      of the root's all-g primitive-H candidate.
+     outcome: The literal RNS source-degree adapter excludes g=1,2 uniformly. A centered degree-n Laurent
+       control retains polynomial E,H,PQ and has complete finite missing ramification r(n-1); separate P
+       polynomiality fails at one affine divisor. Positive plane nodes and even entire analytic flow do
+-      not imply local finiteness. No source-global producer or parent theorem is closed.
++      not imply local finiteness. Primitive-H cancellations now give C(M,xy) inside the initial source field
++      and e0*f0<=p-q for the ordinary-infinity summand for every g>=3, p>q>=2. Other extensions remain.
++      The parallel algebra, boundary, dynamics and topology audits supply no universal source producer.
++      No parent theorem is closed.
+     admission: A live tactic must name its exact terminal consumer, actual polynomial-source hypotheses,
+       every relevant prime/branch, global support or termination requirement, first missing implication
+       and hostile falsifier. Local compatibility, a JC2-equivalent restatement, or an idea count supplies
+@@ -151,6 +155,8 @@ metadata:
+     next: Investigate whether both full polynomial eigenoutputs and whole-plane positive nodes constrain
+       the missing-boundary time field; foliation saturation alone does not. Retain complete g>=3 sources,
+       canonical N>1, q=1/resonant cases and every source/marked-center adapter. B0 leverage prior remains 5.
++      In primitive-H N=1 use actual U,V to constrain every other ordinary-infinity extension without
++      evaluating the formal root there or treating the local summand bound as a mu upper bound.
+       Do not admit bare local finiteness as a producer or refill exhausted mechanisms to occupy capacity.
+     proof_status: JC2_RESOLUTION, INVERSE_THEOREM and B0_NEW_GLOBAL_INPUT remain OPEN.
+     path_audit: The degree adapter and uniform controls independently reconstructed by separate Luna reviewers;
+@@ -2705,6 +2711,41 @@ nodes:
+   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-original.patch
+   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-repaired.patch
+   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-final.patch
++- id: B0_PRIMITIVE_H_ALL_G_INITIAL_FIELD_BOUND
++  status: INDEPENDENT-PASS-WITH-SCOPE
++  statement: >-
++    For every actual strict common-gap primitive-H source with d=rg,e=sg,
++    g>=3, coprime 1<r<s and p>q>=2, the polynomial cancellations
++    U=Q^r-beta^r*P^s and V=U^d-alpha^d*P^n, n=g(rs-r-s)+1,
++    have the proved nonzero initial forms alpha*M^n and
++    -d*alpha^(d-1)*gamma*xy*M^(dn-1). Consequently C(M,xy) is
++    contained in Frac(gr R). For the ordinary-infinity summand,
++    e0 divides gcd(p+q,2), f0 divides (p-q)/gcd(p+q,2), and
++    e0*f0<=p-q. Every integer formal root power has zero double residue.
++  boundary: >-
++    This is a uniform necessary source restriction, not an exclusion or
++    termination theorem. The initial-field inclusion is one-way. Other
++    extensions remain and the local bound is not an upper bound on mu.
++    The formal root is never assumed in L or evaluated on another branch.
++    The M^-1 kernel resonance survives. J(P,U)=r*kappa*Q^(r-1)
++    supplies no Keller replacement. Canonical N>1 and q=1 remain outside
++    this statement. All terminal and marked-conductor obligations stay open.
++  next_test: >-
++    Use the actual U,V and cyclic source carrier to constrain the remaining
++    ordinary-infinity extensions in this same primitive-H source. A proposed
++    mixed-coefficient contradiction or degree decrease must use both full
++    polynomial outputs, preserve all extensions, and prove its terminal gain.
++    Do not import the g=1 exact initial field or replacement equations.
++  evidence_refs: [B0_GENERAL_GAP_HAMILTONIAN, B0_COMMON_GAP_CYCLIC_ROOT_CARRIER, B0_RNS_SOURCE_DEGREE_FILTER]
++  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md
++  source_ref: d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa
++  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
++  files:
++  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md
++  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md
++  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review-freeze.json
++  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/author-input-freeze.json
++  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/durable-input-manifest.json
+ - id: B0_NEW_GLOBAL_INPUT
+   status: OPEN
+   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
+@@ -2736,6 +2777,7 @@ nodes:
+   evidence_refs:
+   - B0_RNS_SOURCE_DEGREE_FILTER
+   - B0_WEIGHTED_EULER_GLOBALIZATION_NOGO
++  - B0_PRIMITIVE_H_ALL_G_INITIAL_FIELD_BOUND
+   - B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
+   - B0_GENERAL_GAP_HAMILTONIAN
+   - B0_ACTUAL_INVARIANT_LINE
+diff --git a/docs/queue/b0.yaml b/docs/queue/b0.yaml
+index ac3445dfd..360c52c80 100644
+--- a/docs/queue/b0.yaml
++++ b/docs/queue/b0.yaml
+@@ -8,9 +8,8 @@ scope: Prospective universal RNS route; new joint source input must precede glob
+ baseline: Clean-point Delta=e/gcd(e,I)-1 and arbitrary-order local controls survive. No pointwise sign theorem or
+   complete RNS scope assembly is available.
+ boundary: Do not retry a factorwise adjunction sign, a Hamiltonian-every-layer assertion, or extrapolate bounded
+-  expansions to every source. Before further g=1 or g=2 literal RNS counterexample
+-  continuation, obtain fresh review of the exact Moskowicz source adapter in the
+-  coefficient-coupling capsule. Preserve frozen packets; no parent is promoted.
++  expansions to every source. The independently reviewed literal RNS source adapter excludes g=1,2;
++  continue only complete g>=3 counterexample sources and preserve frozen packets. No parent is promoted.
+ packages:
+ - id: joint-factor-divisors
+   target: Find a cross-factor divisor constraint absent from localized adjunction identities.
+@@ -34,33 +33,36 @@ packages:
+     normalization-cross:
+       task: Compare the normalization of a product of factors with the product of their normalizations and locate an
+         actual-source conductor obstruction.
+-      state: narrowed
++      state: done
+       next_test: Review the complete marked conductor correction Delta_target=(d-3)ell-c-v(a). Preserve every branch
+         and the original T; clearing denominators changes this defect.
+       result: research/jobs/B0/joint-factor-divisors/normalization-cross/astra-ultra-wave-20260926/result.md
+       candidate: research/jobs/B0/joint-factor-divisors/normalization-cross/astra-ultra-wave-20260926/result.md
+       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+         the named global source discriminator.
++      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+     residue-cross:
+       task: Couple residue maps of different RNS factors through their common target coordinates and test whether ramification
+         assignments remain independent.
+-      state: narrowed
++      state: done
+       next_test: Fresh independent Luna review of the repaired control retaining the entire affine carrier, exact periods,
+         cusps and primitive field while R_fin=2. Then require a hypothesis using the original polynomial plane.
+       result: research/jobs/B0/joint-factor-divisors/residue-cross/astra-ultra-wave-20260926/result.md
+       candidate: research/jobs/B0/joint-factor-divisors/residue-cross/astra-ultra-wave-20260926/result.md
+       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+         the named global source discriminator.
++      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+     pole-cross:
+       task: Use the complete pole divisor of both original outputs to constrain simultaneous positive adjunction contributions
+         on different factors.
+-      state: narrowed
++      state: done
+       next_test: Review the complete resolution and uniform carrier-jet repair. The original affine x=0 pole is the
+         missing global condition; prove a source restriction that detects it before further lifting.
+       result: research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/result.md
+       candidate: research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/result.md
+       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+         the named global source discriminator.
++      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+     unit-cross:
+       task: Test whether the trivial unit group of the original affine plane prevents a candidate factorwise assignment
+         from gluing globally.
+@@ -106,13 +108,14 @@ packages:
+     dual-module:
+       task: Use duality on the same finite source module to compare different and conductor contributions without assuming
+         a perfect global pairing.
+-      state: narrowed
++      state: blocked
+       next_test: Fresh independent Luna review of Hom_R(S,R) nonzero iff S is finite, under the exact Noetherian finite-field-extension
+         hypotheses. Do not use existence of this dual as a new properness input.
+       result: research/jobs/B0/global-differential-lattice/dual-module/astra-ultra-wave-20260926/result.md
+       candidate: research/jobs/B0/global-differential-lattice/dual-module/astra-ultra-wave-20260926/result.md
+       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+         the named global source discriminator.
++      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+     connection-cross:
+       task: Test whether the two Keller Hamiltonian derivations preserve a finite cross-factor lattice, explicitly exposing
+         the missing denominator bound.
+@@ -123,13 +126,14 @@ packages:
+     exact-forms:
+       task: Compare global exactness of source differential forms with factorwise exactness and identify any nonzero
+         obstruction class.
+-      state: narrowed
++      state: blocked
+       next_test: Fresh independent Luna review of the complete retained-cusp control after the symplectic shear. Exact
+         canonical form alone does not exclude the displayed positive defects; any repair must use original-plane polynomiality.
+       result: research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
+       candidate: research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
+       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+         the named global source discriminator.
++      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+     module-falsifier:
+       task: Construct a complete algebraic module control with the proposed local data and determine the exact additional
+         source condition it violates.
+@@ -169,9 +173,8 @@ packages:
+       task: Use the reviewed common-source Laurent gap and complete polynomial remainder equations to produce
+         a lawful source reduction or a finite-target ramification obstruction, retaining all RNS parameters
+         and edge cases.
+-      state: narrowed
+-      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md
+-      candidate: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/result.md
++      state: done
++      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md
+       next_test: >-
+         Fresh independent review passes the literal RNS source-degree adapter:
+         g=1,2 are inverse cases, including the entire primitive 2:3,g=1 endpoint.
+@@ -179,23 +182,30 @@ packages:
+         Preserve all frozen conditional proofs and running packets. The uniform heavy-axis exclusion
+         remains available; primitive-H N=1 does not imply g=1, and canonical N>1 remains.
+         Retain q=1/resonant and symmetric cases and all source/marked-center adapters.
++        In primitive-H N=1,p>q>=2, the fresh reviewed actual U,V cancellations yield
++        C(M,xy) inside the initial source field and e0*f0<=p-q at ordinary infinity.
++        Use both polynomials to constrain every other extension via the actual cyclic
++        source carrier; do not evaluate the formal root on those branches. The initial-field
++        inclusion is one-way and this is not a mu upper bound or source exclusion.
+         The reviewed weighted-Euler controls require a new implication using both full polynomial
+         eigenoutputs and whole-plane node structure. Polynomial E,H,PQ or regularity of a saturated
+         foliation alone cannot control the unsaturated field at finite missing marks. Test any
+         source-polynomial repair against the centered degree-n Laurent control; bare local finiteness
+         is only a conditional consumer, not an admitted producer.
+         The marked conductor upper bound and all parent conclusions are still open.
+-      review_policy: The fresh Luna review certifies the literal degree adapter only;
+-        each new global contradiction or source reduction still needs independent review.
+-      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/review-luna-20261002.md
++      review_policy: Fresh Luna reviews certify the degree adapter and the all-g primitive-H necessary
++        constraints only; each new global contradiction or source reduction still needs independent review.
++      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md
++      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+     source-normal-form:
+       task: Test whether a legal source change can simplify the joint extension equations while preserving the full
+         factor and boundary marking.
+-      state: narrowed
++      state: blocked
+       result: research/jobs/B0/rns-polynomial-extension/source-normal-form/low-first-20260926/result.md
+       next_test: Compare different target recenterings on a common refinement, with a proved divisor and normalization
+         transition law; same-fiber translation alone preserves the defect.
+       review: research/coord-20260926/low-first-integration/b0/review.md
++      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+     normalizer-finite:
+       task: Determine the finite-normalizer criterion actually needed for the decoded source pair, distinguishing finite
+         normalization from finite polynomial map.
+@@ -220,13 +230,14 @@ packages:
+     intersection-lattice:
+       task: Analyze integral realizability of the complete RNS boundary intersection lattice with all cross-factor incidence
+         constraints fixed.
+-      state: narrowed
++      state: done
+       next_test: Review the complete local complementary-branch resolution and its precise partial-global scope. A new
+         global inequality must account for every remaining intersection on the original source.
+       result: research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
+       candidate: research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
+       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+         the named global source discriminator.
++      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+     positive-cone:
+       task: Test whether an actual-source effective cone inequality rules out a positive sign profile that survives
+         numerical intersection equalities.
+@@ -237,13 +248,14 @@ packages:
+     degree-tradeoff:
+       task: Derive a joint tradeoff between residue degrees and boundary discrepancies rather than an unsupported absolute
+         degree ceiling.
+-      state: narrowed
++      state: blocked
+       next_test: Review the pointwise residual-branching/conductor identity, then isolate an original-plane polynomial
+         constraint not already equivalent to that identity.
+       result: research/jobs/B0/nonlinear-sign-mechanisms/degree-tradeoff/astra-ultra-wave-20260926/result.md
+       candidate: research/jobs/B0/nonlinear-sign-mechanisms/degree-tradeoff/astra-ultra-wave-20260926/result.md
+       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+         the named global source discriminator.
++      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+     monodromy-sign:
+       task: Connect the full marked monodromy action to simultaneous sign contributions and test whether group data
+         adds a source-specific restriction.
+@@ -259,23 +271,25 @@ packages:
+     nonlinear-eliminate:
+       task: Eliminate a finite exact cross-factor system and test whether a discovered identity extends structurally
+         to arbitrary factor degree.
+-      state: narrowed
++      state: done
+       next_test: Fresh independent Luna review of the uniform deg_y(P)=2, odd deg_y(Q) exclusion, including coefficient
+         polynomiality and exceptional degrees. It is not an unrestricted Keller-source theorem.
+       result: research/jobs/B0/nonlinear-sign-mechanisms/nonlinear-eliminate/astra-ultra-wave-20260926/result.md
+       candidate: research/jobs/B0/nonlinear-sign-mechanisms/nonlinear-eliminate/astra-ultra-wave-20260926/result.md
+       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+         the named global source discriminator.
++      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+     sign-countercontrol:
+       task: Seek an exact non-Keller global control for each proposed nonlinear sign mechanism and identify the missing
+         whole-plane assumption.
+-      state: narrowed
++      state: done
+       next_test: Review the exact all-factor period detector and its repaired control. Then derive a restriction from
+         the same complete polynomial source beyond exact periods; residue cancellation alone is insufficient.
+       result: research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md
+       candidate: research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md
+       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
+         the named global source discriminator.
++      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+ - id: rns-new-input-comparison
+   target: Connect new cross-factor candidates to successful scoped mechanisms without silently transferring them.
+   consumer: B0_NEW_GLOBAL_INPUT
+@@ -308,11 +322,12 @@ packages:
+     source-change-compare:
+       task: Test protected source changes against the complete RNS marking and identify whether their degree reduction
+         preserves the sign consumer.
+-      state: narrowed
++      state: blocked
+       result: research/jobs/B0/rns-new-input-comparison/source-change-compare/low-first-20260926/result.md
+       next_test: Transport every source factor and boundary marking under an explicit legal coordinate change, including
+         the sign consumer equations.
+       review: research/coord-20260926/low-first-integration/b0/review.md
++      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+     valuation-compare:
+       task: Relate cross-factor boundary valuations to the map's dynamical action, with explicit checks that the relevant
+         factors survive iteration.
+@@ -382,3 +397,64 @@ packages:
+       target.
+     rns-audit: Independently audit the complete source-to-inverse chain and reject any sign-to-JC2 implication missing
+       a scope bridge.
++
++- id: source-global-sol-20261002
++  target: Controller investigation of distinct full-source mechanisms after conditional-consumer exhaustion.
++  consumer: B0_NEW_GLOBAL_INPUT
++  falsifier: No unbounded implication changes after the source hypotheses and all missing places are restored.
++  jobs:
++    dmodule-quotient:
++      state: open
++      task: Use the full polynomial source to prove or falsify a compact-support obstruction in the acyclic
++        quotient S/R, retaining algebra multiplication and both lifted derivatives.
++      first_falsifier: Generic flatness, middle-extension acyclicity or purity is substituted for a finite
++        multiplicative derivative-stable lattice.
++      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
++        filler.
++    whole-pencil:
++      state: open
++      task: Determine the global relative de Rham obstruction to a polynomial mate over the complete two-parameter
++        pencil, distinguishing fibrewise primitives from a uniform polynomial primitive.
++      first_falsifier: A rational constant-J open-plane family satisfies the proposed bridge while lacking
++        whole-plane extension.
++      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
++        filler.
++    critical-fibre:
++      state: open
++      task: Test whether the complete all-center cusp critical scheme and infinity vanishing-cycle lattice
++        impose an allocation beyond the original etale cover monodromy.
++      first_falsifier: The all-center nilpotent critical family merely reproduces the original sheet permutation
++        cover.
++      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
++        filler.
++    normalization-boundary:
++      state: open
++      task: Derive a source-produced restriction on the complete missing-boundary lattice beyond the free
++        class group, using exact singular topological corrections and ramification support.
++      first_falsifier: A smooth rational finite cover containing open A2 preserves the proposed lattice constraint
++        but has retained ramification.
++      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
++        filler.
++    euler-family:
++      state: open
++      task: Test full polynomial rational-integrable constant-divergence fields with only identical positive
++        finite nodes for a forced zero count or completeness theorem.
++      first_falsifier: An exact whole-plane field has two such nodes or finite-time escape while preserving
++        rational integrability and the full zero conditions.
++      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
++        filler.
++    source-descent:
++      state: open
++      task: Prove the exact initial algebra of the primitive-H all-g source and locate every remaining extension
++        of the ordinary-degree valuation, with mixed and N>1 residuals explicit.
++      first_falsifier: A claimed equality uses cancellation among equal initials, or a one-place identity
++        is summed as a bound on mu.
++      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
++        filler.
++    adversarial-global:
++      state: open
++      task: Independently reconstruct the strongest frozen global producer or scope-changing control, preserving
++        which whole-source rows each exact countercontrol drops.
++      first_falsifier: A weakened rational or branched model is incorrectly reported as a Keller counterexample.
++      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
++        filler.
+diff --git a/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/author-input-freeze.json b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/author-input-freeze.json
+new file mode 100644
+index 000000000..c4180816c
+--- /dev/null
++++ b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/author-input-freeze.json
+@@ -0,0 +1,9 @@
++{
++  "base": "d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa",
++  "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
++  "files": {
++    "/var/folders/l3/rxm2y4_d3gq1p8kqg20nlz340000gn/T/jc2-parallel-20261002-3ilonc18/primitive-h-all-g-candidate.md": "2c84c5e115143201187d00f87aa1aa4b09e4b49802a49fc23093ff7fbdbdab61",
++    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md": "3d7009f1f953e2bb23195a186ff38a2852fce0a4a8089556cb3987e224ee7d47",
++    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-source-carrier.md": "595956da261161ea42474646a6a35ffadc63b3fc765e9b2abbd5e44f2f5fb950"
++  }
++}
+diff --git a/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/durable-input-manifest.json b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/durable-input-manifest.json
+new file mode 100644
+index 000000000..08d7ec573
+--- /dev/null
++++ b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/durable-input-manifest.json
+@@ -0,0 +1,11 @@
++{
++  "base": "d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa",
++  "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
++  "candidate_copy": "Byte-for-byte copy of the independently reviewed temporary candidate.",
++  "files": {
++    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md": "2c84c5e115143201187d00f87aa1aa4b09e4b49802a49fc23093ff7fbdbdab61",
++    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md": "7317f6e80cb6a2a1d4c73e755bc9f214584437a28eae714b743923495dab848f",
++    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review-freeze.json": "738aee83962a182476e387bc8cc9b0088fbc5793e290b365cff3a3c63f11eb37",
++    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/author-input-freeze.json": "b41f75d2369725cee6d8bd54d115d5ed0b4d382fc4f4a14d040f659f71c06303"
++  }
++}
+diff --git a/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md
+new file mode 100644
+index 000000000..512c692dd
+--- /dev/null
++++ b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md
+@@ -0,0 +1,84 @@
++# Primitive-H actual cancellations with arbitrary source degree factor
++
++Controller handoff from /root/w16_evidence; author candidate, not promoted.
++Base d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa.
++Consumer B0_NEW_GLOBAL_INPUT. Scope p>q>=2, not q=1 or N>1.
++
++For an actual polynomial Keller source retain d=rg,e=sg,g>=3,
++1<r<s,gcd(r,s)=1,p>q>=2,gcd(p,q)=1,M=x^p*y^q,D=p+q.
++The reviewed primitive-H identity is
++
++    P=rho^d, Q=beta*rho^e+c*rho^(1-d)-delta,
++    delta=C*xy*rho^-d*(1+XY*h),
++    C=-kappa/[d*(p-q)], c!=0, beta!=0,
++    rho=M*f^(1/d), f in 1+XY*C[X,Y].
++
++All operations occur in C[[X,Y]][X^-1,Y^-1], X=1/x,Y=1/y.
++The formal rho is never assumed in L. The exact polynomial E satisfies
++E(rho)=kappa*rho and div E=(d+e)*kappa.
++
++## Two actual source cancellations
++
++Set n=g*(rs-r-s)+1, alpha=r*beta^(r-1)*c,
++gamma=r*beta^(r-1)*C. Actual U=Q^r-beta^r*P^s belongs to R.
++Since er=ds, its leading terms are
++
++    U=alpha*rho^n-gamma*xy*rho^(n-1)
++      +terms of degree < (n-1)*D+2.
++
++The single c correction has exponent e*(r-1)+1-d=n.
++The single delta correction has exponent e*(r-1)-d=n-1.
++The unit correction XY*h lowers its degree by at least two.
++Terms with two lower factors have smaller degree than the delta term.
++The degree gap D-2 is positive. Actual V=U^d-alpha^d*P^n then has
++
++    V_top=-d*alpha^(d-1)*gamma*xy*M^(d*n-1),
++
++with nonzero coefficient. The leading rho^(dn) cancels exactly.
++Two first corrections have another positive degree drop D-2.
++
++Because gcd(d,e)=g and n is 1 modulo g, gcd(d,e,n)=1.
++Integer combinations of initial P,Q,U give M in Frac(gr R).
++Dividing the initial V by the appropriate power of M gives xy there.
++Thus C(M,xy) is contained in Frac(gr R), only an inclusion.
++
++For the ordinary total-degree infinity valuation on L=C(x,y), let
++G=gcd(D,2). Its restricted value group on K contains -D and -2,
++so the ramification index e0 divides G. Degree-zero rational combinations
++have residue M^(2/G)/(xy)^(D/G)=(x/y)^((p-q)/G).
++The restricted residue field therefore contains C((x/y)^((p-q)/G)),
++and is a subfield of C(x/y). The ambient power-map extension is cyclic,
++so residue degree f0 divides (p-q)/G. Consequently e0*f0<=p-q.
++
++No upper bound on mu follows: other extensions remain. Also
++J(P,U)=r*kappa*Q^(r-1), so no Keller replacement is supplied.
++The degree nD is not uniformly below both original output degrees.
++
++## Formal residue condition
++
++Let Res extract x^-1*y^-1. For the polynomial field E, formal
++coefficientwise integration by parts gives Res(E f)=-Res((div E)*f).
++For every integer k this implies
++
++    (k+d+e)*Res(rho^k)=0.
++
++The exceptional k=-(d+e) has no residue by its strictly negative
++leading support, so Res(rho^k)=0 for all integer k.
++This is necessary compatibility, not a polynomiality contradiction.
++
++For the leading Hamiltonian operator
++
++    X_M(x^i*y^j)=(q*i-p*j)*x^(p+i-1)*y^(q+j-1),
++
++the first nonconstant kernel in the negative quadrant is M^-1.
++Its corresponding missing image slot is x^-1*y^-1. The residue
++condition does not force the M^-1 kernel coefficient to vanish.
++
++## Required independent audit and first gap
++
++Audit every cancellation, scope, initial-field inclusion, valuation index
++and residue implication against the exact reviewed primitive-H source.
++Do not substitute the old g=1 exact initial-ring theorem or W,A,B system.
++The remaining bridge is a mixed-coefficient source contradiction or
++source-preserving degree decrease. Neither displayed necessary condition
++supplies that bridge or closes the terminal target.
+diff --git a/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review-freeze.json b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review-freeze.json
+new file mode 100644
+index 000000000..62976d6ff
+--- /dev/null
++++ b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review-freeze.json
+@@ -0,0 +1,9 @@
++{
++  "base": "d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa",
++  "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
++  "inputs": {
++    "/var/folders/l3/rxm2y4_d3gq1p8kqg20nlz340000gn/T/jc2-parallel-20261002-3ilonc18/primitive-h-all-g-candidate.md": "2c84c5e115143201187d00f87aa1aa4b09e4b49802a49fc23093ff7fbdbdab61",
++    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md": "3d7009f1f953e2bb23195a186ff38a2852fce0a4a8089556cb3987e224ee7d47",
++    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-source-carrier.md": "595956da261161ea42474646a6a35ffadc63b3fc765e9b2abbd5e44f2f5fb950"
++  }
++}
+diff --git a/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md
+new file mode 100644
+index 000000000..49af4df8f
+--- /dev/null
++++ b/research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md
+@@ -0,0 +1,94 @@
++# Independent Luna audit: primitive-H cancellations for all surviving g
++
++MODE / RESULT: REVIEW -> candidate's displayed identities and bounds pass in
++its frozen scope; no source contradiction or lawful degree decrease found.
++No promotion or JC2 claim.
++
++## Frozen inputs
++
++Base: `d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa`.
++Tracked worktree patch SHA256:
++`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`.
++
++The candidate and both exact source inputs match the hashes in
++`review-freeze.json`. Existing unrelated untracked work was left untouched.
++
++## Audit
++
++The actual parameters satisfy `d=rg`, `e=sg`, `er=ds`, and
++`n=g(rs-r-s)+1`. Since `r>=2,s>=3` and they are coprime,
++`rs-r-s>=1`; with `g>=3`, `n>=4`. Thus the powers used below are positive.
++In the carrier, write
++
++`Q=beta*rho^e + c*rho^(1-d) - C*xy*rho^-d*(1+XYh)`.
++
++In `Q^r-beta^r P^s`, the leading exponent `er=ds` cancels exactly.
++The terms with one `c` factor have exponent
++`e(r-1)+1-d=ds-e+1-d=n` and coefficient
++`alpha=r beta^(r-1)c`. The terms with one leading delta factor have
++exponent `e(r-1)-d=ds-e-d=n-1`, coefficient
++`-gamma*xy`, where `gamma=r beta^(r-1)C`. The latter's total degree is
++`(n-1)D+2`; the former's is `nD`, strictly larger because `D=p+q>=5`.
++Replacing the leading delta by its `XYh` correction lowers total degree by
++at least two. A term with two lower factors is below the one-delta term:
++relative to a leading beta factor, a `c` factor loses `e+d-1` powers of
++rho, and a delta factor loses `e+d` powers while adding only degree two.
++Both losses exceed the possible degree-two gain. Hence the stated leading
++pair for `U` and its strict remainder bound are valid.
++
++In `U^d-alpha^d P^n`, the degree-`dnD` terms cancel because
++`P^n=rho^(dn)`. The unique next term is the linear use of
++`-gamma*xy*rho^(n-1)`, giving
++`-d*alpha^(d-1)*gamma*xy*rho^(dn-1)`. Any strict remainder term in `U`
++remains below it after multiplication by the leading term; two or more
++uses of the correction lose at least a second `D-2` degree gap. Since
++`rho=M(1+XY f)^(1/d)`, its unit changes this displayed polynomial's top
++form only below top degree. Thus the actual `V` has nonzero initial form
++`-d*alpha^(d-1)*gamma*xy*M^(dn-1)`.
++
++The initial forms of `P,Q,U` are nonzero scalar multiples of
++`M^d,M^e,M^n`. Here `gcd(d,e,n)=1`, because `gcd(d,e)=g` and
++`n=1 mod g`; Bezout integer powers therefore put `M` in
++`Frac(gr R)`. Dividing the initial form of `V` by the corresponding
++power of this `M` puts `xy` there as well. This proves the claimed
++inclusion `C(M,xy) subset Frac(gr R)`. It does not identify the fields or
++bound any remaining extension.
++
++For the ordinary degree valuation at infinity, the values of `P,Q,U`
++are `-dD,-eD,-nD`, whose integer combinations give `-D`. The value of
++`V` is `-((dn-1)D+2)`; combining it with `-dnD` gives `D-2`, hence the
++restricted value group contains `-D` and `-2`. Its index `e0` in `Z`
++therefore divides `G=gcd(D,2)`. The degree-zero element
++`M^(2/G)/(xy)^(D/G)` has residue `(x/y)^((p-q)/G)`. The ambient residue
++field is `C(x/y)`; since the restricted residue field lies between the
++field generated by this element and `C(x/y)`, its degree `f0` divides
++`(p-q)/G`. Consequently `e0*f0<=p-q`. This is an upper bound on these
++valuation invariants only, not on the Keller extension degree `mu`.
++
++Finally, for `Res=[x^-1 y^-1]`, coefficientwise integration by parts in
++the double Laurent completion gives
++`Res(Ef)=-Res((div E)f)`. Applying `E(rho^k)=k*kappa*rho^k` and
++`div E=(d+e)kappa` yields
++`(k+d+e)Res(rho^k)=0`. At the only exceptional integer
++`k=-(d+e)`, every term of `rho^k` has both exponents at most
++`-p(d+e)` and `-q(d+e)`, respectively, so the residue is zero directly.
++This establishes the formal residue statement for every integer `k`.
++It gives no condition on the resonant `M^-1` kernel coefficient: the
++candidate correctly leaves that coefficient unresolved.
++
++## Scope and disposition
++
++The literal source-degree filter applies to noninverse RNS sources and
++leaves `g>=3`. The candidate keeps that condition, `p>q>=2`, and primitive
++Hamiltonian `N=1` separate; it does not transfer the old `g=1` system.
++It also expressly leaves `q=1` and canonical `N>1` outside its scope.
++No invalid bridge was found in the displayed calculation.
++
++No source contradiction or K-preserving degree decrease follows from the
++new data. In particular, the initial-field result is one-way, the
++infinity estimate does not bound `mu`, and the residue identity leaves the
++leading-kernel resonance. The first remaining obligation is therefore a
++mixed-coefficient contradiction from the complete actual polynomial
++`P,Q` equations, or a lawful degree decrease preserving `K` and
++noninverse status, in the primitive `N=1`, `g>=3`, `p>q>=2` scope.
++The stated residuals `q=1` and canonical `N>1` also remain.
+diff --git a/scripts/lane_queue.py b/scripts/lane_queue.py
+index 13ae06643..3059b345b 100644
+--- a/scripts/lane_queue.py
++++ b/scripts/lane_queue.py
+@@ -120,8 +120,8 @@ class LaneQueue:
+         allowed_policy={'bank','model','leads','workers_per_lead'}
+         extras=set(self.policy)-allowed_policy
+         if extras: errors.append('Unknown execution option(s): '+', '.join(sorted(extras)))
+-        if self.policy.get('model')!='Luna' or self.policy.get('leads')!=7 or self.policy.get('workers_per_lead')!=7:
+-            errors.append('Execution is fixed to Luna with 7 leads x 7 workers')
++        if self.policy.get('model') not in {'Sol', 'Luna'} or self.policy.get('leads')!=7 or self.policy.get('workers_per_lead')!=7:
++            errors.append('Execution requires a supported model with 7 leads x 7 workers')
+         for lid,lane in self.lanes.items():
+             if lane.get('state','available') not in {'available','closed','parked'}: errors.append(lid+': invalid lane state')
+             for f in ('scope','baseline','parents','boundary'):
+@@ -185,7 +185,7 @@ class LaneQueue:
+         r=runtime or self.runtime(); caps=r.get('caps',{})
+         lead_cap=min(self.leads,caps.get('leads',self.leads)); worker_cap=min(self.workers_per_lead,caps.get('workers_per_lead',self.workers_per_lead)); total_cap=min(lead_cap*worker_cap,caps.get('workers_total',lead_cap*worker_cap))
+         if worker_cap != self.workers_per_lead: raise ValueError('Scheduler requires 7 workers per lead; lower worker cap cannot preserve bundle coherence')
+-        running=r['running']; busy={x['job'] for x in running}; pool={x['id'] for x in self.ready() if x['runnable'] and x['id'] not in busy}
++        running=r['running']; busy={x['job'] for x in running}; pool={x['id'] for x in self.ready() if x['runnable'] and x['id'] not in busy and self.priors[x['consumer']] > 0}
+         waiting = {k: self.globality.runtime_waits(self.jobs[k], busy) for k in pool}
+         waiting = {k: v for k, v in waiting.items() if v}
+         pool -= set(waiting)
+@@ -211,8 +211,9 @@ class LaneQueue:
+                     b['value']=b['raw_value']/(1+0.75*consumer_leads[c]);bundles.append(b)
+             if not bundles: break
+             b=max(bundles,key=lambda x:(x['value'],self.priors[x['consumer']],x['consumer']))
+-            while any(x['lead']==f'luna-lead-{next_id}' for x in leaders): next_id+=1
+-            lead=f'luna-lead-{next_id}'; next_id+=1; consumer_leads[b['consumer']]+=1
++            prefix=self.policy['model'].lower()
++            while any(x['lead']==f'{prefix}-lead-{next_id}' for x in leaders): next_id+=1
++            lead=f'{prefix}-lead-{next_id}'; next_id+=1; consumer_leads[b['consumer']]+=1
+             for j in b['jobs']:
+                 pool.remove(j['id']); proposed.append(self._proposal(lead,j,b['consumer'],b['anchor_package'],b['value']))
+             leaders.append({'lead':lead,'consumer':b['consumer'],'running':0,'proposed':len(b['jobs']),'anchor_package':b['anchor_package'],'universal_target':b['universal_target'],'bundle_value':round(b['value'],4)})
+@@ -222,7 +223,7 @@ class LaneQueue:
+                 'allocation_by_consumer':dict(Counter(x['consumer'] for x in proposed)),'allocation_by_lane':dict(Counter(x['lane'] for x in proposed)),'unfilled_workers':max(0,min(target,total_cap)-used),'needs_replenishment':used < min(target,total_cap),'agents_launched':0}
+ 
+     def _proposal(self,lead,j,consumer,anchor,bundle_value):
+-        return {'lead':lead,'consumer':consumer,'universal_target':self.globality.target(j),'anchor_package':anchor,'job':j['id'],'lane':j['lane'],'package':j['package'],'model':'Luna','output':j['output'],'job_value':round(self.job_value(j),4),'bundle_value':round(bundle_value,4)}
++        return {'lead':lead,'consumer':consumer,'universal_target':self.globality.target(j),'anchor_package':anchor,'job':j['id'],'lane':j['lane'],'package':j['package'],'model':self.policy['model'],'output':j['output'],'job_value':round(self.job_value(j),4),'bundle_value':round(bundle_value,4)}
+ 
+     def health(self, runtime=None):
+         r=runtime or self.runtime(); d=self.dispatch(r); ready=Counter(x['consumer'] for x in self.ready() if x['runnable'])
+diff --git a/tests/test_lane_queue.py b/tests/test_lane_queue.py
+index 79d4d83d7..77966572d 100644
+--- a/tests/test_lane_queue.py
++++ b/tests/test_lane_queue.py
+@@ -27,6 +27,12 @@ class T(unittest.TestCase):
+  def setUp(self):self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name);self.st,self.priors=fixture(self.root);self.q=LaneQueue(self.st)
+  def tearDown(self):self.tmp.cleanup()
+  def test_valid(self):self.assertEqual(self.q.validate()['errors'],[])
++ def test_sol_dispatch(self):
++  self.q.policy['model']='Sol';self.assertEqual(self.q.validate()['errors'],[])
++  d=self.q.dispatch();self.assertTrue(all(x['model']=='Sol' and x['lead'].startswith('sol-lead-') for x in d['proposed']))
++ def test_parked_consumers_never_fill_capacity(self):
++  self.q.priors={c:0 for c in self.q.priors};d=self.q.dispatch()
++  self.assertEqual(d['proposed'],[]);self.assertEqual(d['unfilled_workers'],49)
+  def test_exact_7x7(self):
+   d=self.q.dispatch();self.assertEqual((len(d['leaders']),d['proposed_count'],d['unfilled_workers']),(7,49,0));self.assertTrue(all(x['proposed']==7 for x in d['leaders']))
+  def test_each_lead_one_consumer(self):

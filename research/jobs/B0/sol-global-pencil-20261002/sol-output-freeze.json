@@ -1,0 +1,18 @@
+{
+  "base": "d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa",
+  "initial_tracked_patch_sha256": "fa21f772b41c87bb15d3643193397d8190f1b8d7fa83fb3ba06130df3af46825",
+  "final_observed_tracked_patch_sha256": "3e22c72aedc2a206dc029a0cb01c060215256b090ff3b1d64ce9238b6d088229",
+  "note": "Concurrent controller tracked changes preserved. Author output files untracked; this manifest freezes each exact artifact. No promotion.",
+  "files": {
+    "research/jobs/B0/sol-global-pencil-20261002/sol-curve-control.md": "d618b54dd3cf98b96c5996d7bbf67d61bbf2371107cf998e71d9463dcc43f230",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-gauss-manin.md": "280a95a8035bf161250a7e4c300361b1a397dc2cc242ccdd9dd2d6a1c1fdc439",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-lead-synthesis.md": "56f2abf360157b26e7c3dd8f0d449105ef0e81c3788498f3b2bbb985e68b893d",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-moving-infinity.md": "eeda4b9da5313d0a79e6941690e38b6417560efc29677f6cb61efdbcc39dbf3e",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-primary-audit.md": "bba870bd3db8ab58d0899bc721fe249597ae77bcc4b297bb6408b98d731ea702",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-relative-module.md": "65933e6a19edaf8a5493396f49c11e3a1087c6f96b9af7c07b62d10a29e66888",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-vanishing-cycles.md": "1a32f91948d082cf4bc45326b885ca386beccffe9fdf36b6e6db616a7060b348",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-whole-family-bridge.md": "0898d701d7464b2cdb6a17e96ef110818e46b552f98ef296d198e0b8d4b9ff4d",
+    "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-family-control.md": "c4c4ac404aceccc3b5352bddbf63a2947169782cc911e40dc4a9faea5b0948c6",
+    "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-full-pencil-control.md": "e9d9219baf3ab2b0a78b7c7069f1cd42ba6cc6f555032bc828bff421d89545cc"
+  }
+}

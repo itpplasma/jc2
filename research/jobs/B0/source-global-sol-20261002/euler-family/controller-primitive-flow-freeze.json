@@ -1,0 +1,46 @@
+{
+  "base_commit": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+  "full_head_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patch": "controller-primitive-flow-input.patch.gz",
+  "inputs": [
+    {
+      "path": "research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-continuation-primitive-audit.md",
+      "sha256": "33f4d9d1d191951ab983b7fc34c76a342ee26a217c5fe8a255f8be01b0c6ebaf"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-cont-primitive-independent-review.md",
+      "sha256": "32ee6ffaca3b47eb322ce4c0a97ac9589a002f4832f1e0e8ae4f6f441af4a225"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control.md",
+      "sha256": "ffc2d0adb390e5913416e6ac105f44138497c1c7095fb7f2a34f92eb1ab32efc"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control-review.md",
+      "sha256": "d3075c1b055e0c01ad8e40c43277b056326184d3703e9061681c4d6d30286ca9"
+    }
+  ],
+  "scope": "Fresh independent Sol reconstruction of actual centered Keller primitive invariant field and whole-plane rational-integrable positive-node flow counterexample. Neither is a JC2 inverse proof.",
+  "reviewers": "sol_global_falsify/positive_integrable_classification; sol_global_dmodule/de_rham",
+  "controller_decision": "Promote only the declared exact source lemma and refuted flow implication. Keep unrestricted JC2 and one-zero claim OPEN.",
+  "extension_inputs": {
+    "base_commit": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+    "full_head_patch_sha256": "31a7f3ee00ca6a84949d7df5ebccca468bbf65946164c7dfa19e3de41531778e",
+    "patch": "controller-joint-extension-input.patch.gz",
+    "inputs": [
+      {
+        "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-joint-20261002-extension.md",
+        "sha256": "2f9b73b4d3b251b01c19e7929a113daa05352bdcc67927048960efc27efb1869"
+      },
+      {
+        "path": "research/jobs/B0/sol-global-dmodule-20261002/sol-joint-20261002-reviewB.md",
+        "sha256": "4ef26e3f25560e2ea311c7cb6af2c8c9f6dc1ee89a93dac03a23bcd942d716a2"
+      },
+      {
+        "path": "research/jobs/B0/sol-global-pencil-20261002/sol-aligned-control-extension-review.md",
+        "sha256": "c7e02c047528ff40af38d4e11596d5bf9d87f690c0ac7161108592ec788de96d"
+      }
+    ],
+    "scope": "Fresh reviewed joint commuting algebraic-flow counterexample, exact index-three rational character lattice, corrected monodromy phases, and primitive (2,7) branch-one polynomial-V counterexample to whole-fiber assembly."
+  }
+}

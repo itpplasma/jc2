@@ -1,0 +1,12 @@
+{
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "obligations": 7,
+  "author_freeze": "sol-20261002-review-freeze.json",
+  "review": "worker7.md",
+  "review_sha256": "4e90d32c54c236be25feec602137dd748ddc007e1860dcae610c158e29fa3d27",
+  "synthesis": "sol-20261002-synthesis.md",
+  "synthesis_sha256": "4801ed02c9913ecbc068aeb05d4649b8d32ac4e59c3a798cef9dce17afe31a7f",
+  "result": "Reviewed exact trace/dual/compact-support thresholds; source producer blocked; no inverse promotion",
+  "models": "Sol only; root-authorized completed thread reuse",
+  "shared_edits": "None by lead/workers"
+}

@@ -440,9 +440,10 @@ packages:
         filler.
       outcome: "No Keller-specific ramification allocation: topology and Chern ledgers retain unresolved infinity contact flags."
     euler-family:
-      state: narrowed
-      outcome: "The all-positive one-zero claim remains unproved and unfalsified. Exact rational companion and nonconstant saturation divisor are checked; component multiplicity does not by itself imply a whole multiple fiber."
-      next_test: "For primitive H=F/G, d=gcd(GF_y-FG_y,FG_x-GF_x), use d*div(W)-W(d)=(r+s)/lambda*d^2 and the complete positive-node base set to prove a one-base-point theorem or exhibit a whole-plane all-hypothesis counterexample. Preserve every infinity flag; no finite ansatz or completeness assumption."
+      state: done
+      outcome: "Fresh Sol review proves actual Keller I=Q^r/P^s primitive with invariant field C(I). An exact whole-plane field for every positive r,s has all-positive finite zeros and rational integrability but cubic finite-time escape, refuting completeness and unramified-flow scopes. At-most-one-zero remains OPEN."
+      result: research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control.md
+      review: research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control-review.md
       task: Test full polynomial rational-integrable constant-divergence fields with only identical positive
         finite nodes for a forced zero count or completeness theorem.
       first_falsifier: An exact whole-plane field has two such nodes or finite-time escape while preserving
@@ -467,3 +468,64 @@ packages:
       note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
         filler.
       outcome: "Scoped controls preserve full pencil or differential data while exposing exactly the missing source-extension or multiplicative-lattice premise."
+
+- id: source-joint-global-sol-20261002
+  target: Actual-source joint field, aligned pencil and arbitrary canonical N mechanisms after the reviewed flow falsifier.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: A full-quantifier implication is inferred from a compatible scalar budget, formal action, localized source or primitive pencil alone.
+  jobs:
+    joint-flow:
+      state: done
+      outcome: "A fresh reviewed commuting whole-plane div-one algebraic-flow control still branches cubically. The full translation correspondence normalizer copies the original missing boundary; formal composition is not a global action."
+      result: research/jobs/B0/sol-global-dmodule-20261002/sol-joint-20261002-extension.md
+      review: research/jobs/B0/sol-global-dmodule-20261002/sol-joint-20261002-reviewB.md
+      task: Determine whether common commuting dilation and translation lifts constrain the complete
+        two-parameter algebraic flow correspondence enough to exclude missing ramification.
+      first_falsifier: The diagonal retained identity sheet is substituted for a regular global group action.
+      note: Root investigation; all source boundary primes retained, no finite-integrality assumption.
+    joint-weights:
+      state: done
+      outcome: "Irrational weights are transverse to every noncoordinate target divisor and force a pole of order e-1 at a ramified missing prime. All directions remain compatible in the same Kummer model; regularity on X does not extend to an omitted prime."
+      task: Test irrational weights and all rational directions on the same actual Keller source for a
+        uniform missing-prime obstruction; distinguish transversality from regular extension.
+      first_falsifier: A pole at an omitted normalization prime is declared incompatible with regularity on X.
+      note: Root investigation; all centers, weights and actual common outputs retained.
+    multiple-node-boundary:
+      state: done
+      outcome: "Complete cusp-cluster identities give only mu(r-1)(s-1)+2genus<=(degree-1)(degree-2). Persistent cusps are marked sections, not smoothing Milnor handles. No source-produced infinity allocation or mu upper bound independent of degree."
+      task: Derive a complete-boundary inequality specific to multiple positive nodes of the actual
+        primitive cusp pencil, permitting the now-verified one-node ramified escape.
+      first_falsifier: Additive smoothing Milnor cycles are imported into a multiplicative pencil normalization.
+      note: Root investigation; full two-parameter source and every infinity cluster retained.
+    spectrum-source:
+      state: done
+      outcome: "Primary saddle counting requires projective simplicity and excludes pure-power members. Actual polynomial automorphisms have arbitrarily degenerate infinity singularities and partial repeated projective components; the proposed source adapter fails."
+      task: Audit the primary saddle-spectrum theorem and supply or refute its exact adapter to the
+        actual centered Keller pencil, including homogeneous members and infinity degeneracies.
+      first_falsifier: Affine absence of saddles or a modern citation replaces the original projective hypotheses.
+      note: Root investigation; no genus or all-projective-singularities-distinct premise assumed.
+    aligned-pencil:
+      state: done
+      outcome: "Primitive branch-one polynomial-product control still lacks two whole multiple members. For the actual aligned pencil, all zero sheets are retained and unramified; the complete finite-nonzero infinity kernel must be transitive. Local Seifert and orbifold relations give no mu bound."
+      task: Use both whole multiple fibers, local branch degree one at every base point and the complete
+        vanishing-cycle or orbifold kernel to constrain the number of actual source sheets.
+      first_falsifier: Primitivity, local branch degree one or polynomial FG/d is substituted for whole-fiber alignment.
+      note: Root investigation; rationality and absence of infinity bifurcations remain unassumed.
+    joint-source-admission:
+      state: done
+      outcome: "Polynomial primitive joint characters are equivalent to Keller-lift representation, not an inverse producer. Exact commuting div-one controls can lack rational primitive characters. No compliant multiple-common-zero control or uniqueness theorem."
+      task: Test multiple common zeros under joint commuting polynomial div-one fields and characterize
+        exactly which polynomial joint eigenfunctions supply the actual Keller source frame.
+      first_falsifier: Commuting fields or logarithmic residues are used to infer rational or polynomial eigenoutputs.
+      note: Root investigation; reconstruction of a Keller pair alone is not an inverse theorem.
+    general-n-algebra:
+      state: done
+      outcome: "Fresh independent Sol PASS and controller promotion: every finite coupled Phi has a terminating monic key construction, exact initial ring and field C(M^h,xy). Fresh reviewed strict key supports extend the complete infinity selector and unit-edge exclusion to all N: extra extensions are y-pole/x-zero. Final h>1 remains and only mu>=h(p-q) follows; q=1 stays outside the adapter."
+      result: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra.md
+      review: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra-review.md
+      support_result: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-support.md
+      support_review: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-support-review.md
+      task: Produce a terminating characteristic subduction for every actual canonical N>1 source,
+        yielding a monic polynomial initial-algebra basis or an exact obstruction to that universal construction.
+      first_falsifier: Laurent norm truncation discards terms above the claimed transverse initial degree.
+      note: Root investigation; arbitrary g,q and actual polynomial support retained, no fixed degree cutoff.

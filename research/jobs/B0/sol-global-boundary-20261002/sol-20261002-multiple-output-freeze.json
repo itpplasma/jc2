@@ -1,0 +1,9 @@
+{
+  "base": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+  "full_HEAD_patch_sha256": "31a7f3ee00ca6a84949d7df5ebccca468bbf65946164c7dfa19e3de41531778e",
+  "untracked_packets": {
+    "sol-20261002-multiple-discrepancy.md": "f2e68d2e014dfa11da1955d9c4bbdf7580b8193f6ff7feb311f439fed0b16b70",
+    "sol-20261002-multiple-synthesis.md": "d4545e11719f2a7e64887f5091503ed34e41cbee8b8f65871e7dfbfe06a5ffac",
+    "sol-20261002-multiple-monodromy.md": "e3650346c56459b205210d1f096d01d9cb756793615f0fa521f4279147e18c72"
+  }
+}

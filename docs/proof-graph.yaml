@@ -136,21 +136,25 @@ metadata:
       Keller-source realizations.
   last_strategy_round:
     date: '2026-10-02'
-    base: d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa
-    path: research/jobs/B0/sol-global-descent-20261002/primitive-h-audit.md
+    base: 1c31b4fefc97e258b4545d3ac71fca91ccdaab61
+    path: research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-freeze.json
     method: Current root controller redirected seven Sol teams from conditional consumers to distinct full polynomial-source
       mechanisms; fresh independent Sol reconstruction precedes promotion.
-    outcome: Primitive-H N=1,p>q>=2,g>=3 now has an exact initial-ring basis, ordinary summand e0*f0=p-q, and
-      unique both-polar extension. All extra extensions are mixed. Full-pencil and differential-module controls
-      isolate missing whole-source extension rather than supplying it. No inverse, global marked conductor allocation
-      or terminating descent was proved.
+    outcome: The original centered Keller cusp pencil is primitive, with exact invariant field C(Q^r/P^s)
+      and geometrically integral generic fiber. A fresh reviewed whole-plane counterexample for every positive
+      weight pair disproves all-positive rational-integrable constant-divergence fields implying completeness,
+      local finiteness or unramified exponential flow, even for a commuting algebraic joint family. The exact
+      initial algebra now extends from N=1 to every finite coupled Phi through source-produced monic keys
+      and a terminating characteristic gcd chain. Strict coordinatewise support extends the complete infinity
+      selector to that entire admitted domain; extra extensions have y a pole and x a zero. The one-zero claim
+      and their total missing-extension allocation remain open; no inverse was proved.
     admission: Existing conditional consumers are parked at leverage_prior zero; zero never supplies capacity
       filler. Completed B0 reviews are done, stale retries blocked. Seven genuine source-global capsules replace
       local repeats.
-    next: Test polynomial rational-integrable constant-divergence fields with only identical positive nodes for
-      a forced one-zero theorem. Actual Keller Euler fields have mu such nodes. Preserve all infinity places
-      and require a whole-plane all-hypothesis falsifier. Continue mixed-extension constraints under exact primitive-H
-      source, retaining q=1,N>1 complements.
+    next: Attack the complete y-pole/x-zero family using the all-Phi polynomial keys and both original
+      outputs, or derive the separate q=1 source adapter. Retire the defeated single-field and commuting-family
+      completeness bridges. Neither primitivity nor polynomial FG/d alone supplies the missing implication.
+      A local derivative sign reversal or one ordinary-infinity summand cannot bound the full source degree.
     proof_status: JC2_RESOLUTION, INVERSE_THEOREM and B0_NEW_GLOBAL_INPUT remain OPEN.
     path_audit: Independent Sol audit reconstructs exact all-g monic basis, residue field, degree floor and both-polar
       selector; old evidence and review provenance preserved.
@@ -2766,12 +2770,113 @@ nodes:
   - research/jobs/B0/sol-global-descent-20261002/adversarial-degree-delay.md
   - research/jobs/B0/sol-global-descent-20261002/controller-input-freeze.json
   - research/jobs/B0/sol-global-descent-20261002/review-input.patch.gz
+- id: B0_ACTUAL_CUSP_PENCIL_PRIMITIVE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every polynomial Keller pair P,Q over C, any centered target point with a retained source
+    preimage and any coprime positive integers 1<r<s, the rational invariant field of E=rP*D_P+sQ*D_Q is
+    exactly C(I), I=Q^r/P^s. This field is relatively algebraically closed in C(x,y), and the geometric generic
+    pencil fiber is integral. Any primitive first-integral replacement differs by a Mobius map, with the
+    original zero and infinity markings transported explicitly.
+  boundary: The proof uses convergent meromorphic germs in actual etale coordinates at a retained point.
+    It does not apply to an enlarged iterated Laurent carrier, arbitrary abstract rational H or noncoprime
+    weights. No special-fiber irreducibility, genus-zero, completeness, marked ramification allocation or
+    inverse follows.
+  next_test: Use the primitive original pencil and both polynomial outputs to constrain missing boundary
+    ramification; do not substitute geometric generic integrality for a bound on special fibers or mu.
+  review: research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-cont-primitive-independent-review.md
+  source_ref: 1c31b4fefc97e258b4545d3ac71fca91ccdaab61
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-continuation-primitive-audit.md
+  - research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-cont-primitive-independent-review.md
+  - research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-freeze.json
+  - research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-input.patch.gz
+- id: B0_POSITIVE_NODE_ALGEBRAIC_FLOW_NOGO
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every positive integer pair r,s, E=x(r+5xy^4)*partial_x+y(s-2xy^4)*partial_y is polynomial
+    on all C^2, has divergence r+s and complete zero set consisting of the origin with eigenvalues r,s.
+    With W=r+4s-3xy^4, H=x^(-3s)y^(3r)W^(-(2r+5s)) and h=xyW/(3(r+4s)H), it satisfies EH=0,
+    Eh=(r+s)h and J(h,H)=r+s. Its actual coordinate-flow field has ramification index three and finite-time
+    escape over a finite nonzero exponential parameter. E is not locally finite on C[x,y]. With
+    V=5x^2*y^4*partial_x-2x*y^5*partial_y and d=r+4s, the whole-plane fields A=x*partial_x+V/d and
+    B=y*partial_y+4V/d commute, have divergence one, and still have a branched joint algebraic torus
+    correspondence. Their entire rational character lattice is m=n modulo three, excluding the two
+    primitive output characters. At weights (2,7), I=y^2/(x^7*(30-3xy^4)^13) is primitive with one local
+    branch and polynomial FG/d, yet its infinity whole-fiber multiplicity is one and cubic escape remains.
+  boundary: This refutes the all-positive rational-integrable constant-divergence completeness and
+    unramified-flow implications without dropping a stated field hypothesis. It has only one zero, so the
+    one-zero claim is not refuted. Commuting algebraic flow, primitive local branch one and a polynomial
+    product do not supply the separate polynomial eigenoutputs, translation frame or two aligned whole
+    multiple fibers. No full polynomial Keller eigenpair is supplied, and JC2 remains OPEN.
+  next_test: A new count argument must allow one-node branched escape and use a checked premise supplied
+    by the actual full polynomial source; do not rerun universal exclusion of all unit-h ramified exits.
+  evidence_refs: [B0_WEIGHTED_EULER_GLOBALIZATION_NOGO]
+  review: research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control-review.md
+  source_ref: 1c31b4fefc97e258b4545d3ac71fca91ccdaab61
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control.md
+  - research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control-review.md
+  - research/jobs/B0/sol-global-dmodule-20261002/sol-joint-20261002-extension.md
+  - research/jobs/B0/sol-global-dmodule-20261002/sol-joint-20261002-reviewB.md
+  - research/jobs/B0/sol-global-pencil-20261002/sol-aligned-control-extension-review.md
+  - research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-freeze.json
+  - research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-input.patch.gz
+  - research/jobs/B0/source-global-sol-20261002/euler-family/controller-joint-extension-input.patch.gz
+- id: B0_GENERAL_PHI_EXACT_INITIAL_RING
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every actual coupled-double-gap Keller source with d=rg,e=sg,g>=1, coprime 1<r<s,
+    coprime p>q>=2 and Phi=sum_(j=1-d)^e c_j*T^j, c_e!=0, a finite decreasing-gcd characteristic chain
+    produces actual monic target keys G_i,Z. With h=gcd(d,all nonzero Phi support exponents), n_i the
+    successive gcd ratios, nu_i the characteristic initial exponents and B=sum_i(n_i-1)*nu_i-d>0,
+    the exact embedded initial algebra is C[M^d,M^nu_i,xy*M^B] and its fraction field is C(M^h,xy).
+    A canonical monic Q-degree d/h basis has pairwise distinct initial monomials. With G=gcd(h(p+q),2),
+    the ordinary-infinity indices are exactly e0=G and f0=h(p-q)/G, yielding only mu>=h(p-q).
+    Every scalar key and the final transverse key have strict gaps in both source coordinates. The ordinary
+    infinity valuation is the unique both-polar extension; both valuation-zero edges are excluded. Together
+    with the reviewed heavy-axis theorem, every extra extension has y a pole and x a zero, for all admitted Phi.
+  boundary: This removes the N=1 restriction from the initial-algebra theorem for the complete admitted
+    p>q>=2 coupled-gap domain, including arbitrary canonical N>1, resonant coefficients and h>1.
+    It does not force h=1, produce an upper bound on mu, remove the remaining mixed extensions, make a key a target
+    coordinate or give a lawful Keller descent. The q=1 source adapter remains outside this theorem.
+    The formal root stays a coefficient carrier; every promoted key is an actual polynomial in P,Q.
+  next_test: Use the actual all-Phi keys and both full outputs to bound or exclude the complete y-pole/x-zero
+    family, preserving every residue degree and h>1. The existing light-axis derivative test is compatible;
+    a single ordinary-infinity summand is not a global degree bound. The q=1 gap adapter remains separate.
+  evidence_refs:
+  - B0_GENERAL_GAP_HAMILTONIAN
+  - B0_PRIMITIVE_H_ALL_G_EXACT_INITIAL_RING
+  - B0_ORDINARY_TARGET_X_POLE_EXCLUSION
+  review: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-support-review.md
+  algebra_review: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra-review.md
+  source_ref: 1c31b4fefc97e258b4545d3ac71fca91ccdaab61
+  source_patch_sha256: 31a7f3ee00ca6a84949d7df5ebccca468bbf65946164c7dfa19e3de41531778e
+  files:
+  - research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra.md
+  - research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra-review.md
+  - research/jobs/B0/sol-global-descent-20261002/general-n-controller-freeze.json
+  - research/jobs/B0/sol-global-descent-20261002/general-n-author-input.patch.gz
+  - research/jobs/B0/sol-global-descent-20261002/general-n-review-input.patch.gz
+  - research/jobs/B0/sol-global-descent-20261002/general-n-author-candidate.patch.gz
+  - research/jobs/B0/sol-global-descent-20261002/general-n-independent-controls.py
+  - research/jobs/B0/sol-global-descent-20261002/general-n-independent-controls.txt
+  - research/jobs/B0/sol-global-descent-20261002/general-n-historical-input.md
+  - research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-support.md
+  - research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-support-review.md
+  - research/jobs/B0/sol-global-descent-20261002/general-n-support-controller-freeze.json
+  - research/jobs/B0/sol-global-descent-20261002/general-n-support-author-input.patch.gz
+  - research/jobs/B0/sol-global-descent-20261002/general-n-support-review-input.patch.gz
+  - research/jobs/B0/sol-global-descent-20261002/general-n-support-historical-input.md.gz
 - id: B0_NEW_GLOBAL_INPUT
   status: OPEN
   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
     controls.
   boundary: The reviewed common Laurent gap and primitive 2:3 remainder equations retain the complete
-    polynomial source. The odd-remainder and whole-edge bounds exclude p<5 and force deg A>4D/5 in every
+    polynomial source. A fresh reviewed characteristic construction now gives the exact initial algebra
+    for every finite coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q).
+    Strict key supports make ordinary infinity the unique both-polar extension and exclude both unit edges
+    throughout this domain. Every additional extension has y a pole and x a zero; its total contribution remains open.
+    The odd-remainder and whole-edge bounds exclude p<5 and force deg A>4D/5 in every
     surviving primitive endpoint. The exact initial target ring gives local ef=p-q and only mu>=p-q. A
     fresh reviewed derivative inequality now excludes every x-pole/y-zero extension of the ordinary-target
     valuation, uniformly for all actual rectangle components with m>n>0. In primitive 2:3, every extra
@@ -2795,6 +2900,9 @@ nodes:
     positive retained nodes and saturated-foliation regularity alone are insufficient. The whole-source
     contradiction remains missing.
   evidence_refs:
+  - B0_GENERAL_PHI_EXACT_INITIAL_RING
+  - B0_ACTUAL_CUSP_PENCIL_PRIMITIVE
+  - B0_POSITIVE_NODE_ALGEBRAIC_FLOW_NOGO
   - B0_PRIMITIVE_H_ALL_G_EXACT_INITIAL_RING
   - B0_RNS_SOURCE_DEGREE_FILTER
   - B0_WEIGHTED_EULER_GLOBALIZATION_NOGO

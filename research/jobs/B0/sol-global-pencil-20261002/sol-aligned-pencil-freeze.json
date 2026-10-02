@@ -1,0 +1,24 @@
+{
+  "base": "1c31b4fefc97e258b4545d3ac71fca91ccdaab61",
+  "initial_full_tracked_HEAD_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "final_observed_full_tracked_HEAD_patch_sha256": "1d120da2256dd2c087f9a77fca474ad3854b910be0fb753e24b7d65da1c19d3d",
+  "note": "Concurrent controller edits preserved. Exact untracked artifacts frozen, no promotion.",
+  "inputs": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-continuation-primitive-audit.md": "33f4d9d1d191951ab983b7fc34c76a342ee26a217c5fe8a255f8be01b0c6ebaf",
+    "research/jobs/B0/source-global-sol-20261002/euler-family/sol-20261002-orbifold-fibers.md": "c8fd4a9c6ed2422778d1c76f15d0ccd5a3eab6c1faa6598a9f0b0048bbcabe5d",
+    "research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control.md": "ffc2d0adb390e5913416e6ac105f44138497c1c7095fb7f2a34f92eb1ab32efc",
+    "research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control-review.md": "d3075c1b055e0c01ad8e40c43277b056326184d3703e9061681c4d6d30286ca9"
+  },
+  "outputs": {
+    "research/jobs/B0/sol-global-pencil-20261002/sol-aligned-control-extension-review.md": "c7e02c047528ff40af38d4e11596d5bf9d87f690c0ac7161108592ec788de96d",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-aligned-pencil-synthesis.md": "5ebceb06a4955e2963ad63ee62a09fec47205a7e4fb357bb7cde2d4c3de83d83",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-aligned-pencil-topology-review.md": "e27c75dfda6508f0cef1b88db5964a07fa5be5d716c8156996d32a84bc8f39f6",
+    "research/jobs/B0/sol-global-pencil-20261002/sol-aligned-pencil-topology.md": "7f88cfefb971edda74e4efccf438db65ffe9547d0dab2417a4e9e7dfbe01b8f1"
+  },
+  "review_scopes": {
+    "sol-aligned-control-extension-review.md": "Independent exact r2s7 extension of existing singlefieldcontrol, verbal rootformula reconstructed; actualwholealignment notrefuted",
+    "sol-aligned-pencil-topology.md": "Fresh independent reconstruction PASS necessary topology in sol-aligned-pencil-topology-review.md, no upper bound"
+  },
+  "disposition": "Reviewed abstract localaxis-toWHOLE bridge falsifier; actualalignedsource infinitykernel remains open."
+}
