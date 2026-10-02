@@ -27,6 +27,8 @@ output_prefix: research/jobs
 # W16 globality pivot 2026-09-26: priors retained; new dispatch requires a U1/U2/U3
 # contract. Old W16 records remain readable and running packets drain unchanged.
 # No fixed target quotas, second score, or proof-status promotion is introduced.
+# Controller strategy review 2026-10-02: B0_NEW_GLOBAL_INPUT remains 5 after
+# uniform mixed-family exclusion and three fresh reviews; other priors unchanged.
 leverage_prior:
   W16_INTEGRALITY: 5
   W16_SCOPE_ASSEMBLY: 5

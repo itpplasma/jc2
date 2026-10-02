@@ -1,0 +1,50 @@
+{
+  "base_commit": "c1c29825dff433d08cee155457c924f756b33006",
+  "proof_paths": [
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/replacement-obstruction.md",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-source-carrier.md"
+  ],
+  "proof_only_patch_sha256": "1cf187443247f52f13942bcd0214bd34aafc8a61d2dbea7269640fe5361f0fbc",
+  "candidate_sha256": {
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md": "0b0501ee58530e556b18dafdb040181f3d71dc181111e48cadb1e5cc0e9a44ec",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/replacement-obstruction.md": "d55866eedceb29cf117ffcad263c848d9b91a3512c6476bb338655eb2c43aa23",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-source-carrier.md": "595956da261161ea42474646a6a35ffadc63b3fc765e9b2abbd5e44f2f5fb950"
+  },
+  "committed_inputs_sha256": {
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/target-coordinate-minimum.md": "ed4f1e0af049f84f765e68798c118f61aa104af2d6e686426c2a56221b9284ac",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-strip-theorem.md": "8109f93be5ccc9db1f34f92e87d08f07427a3fb4f62e935d1bd3a9c47fe71252",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/odd-remainders.md": "9be4e5e311dad99410361688efb39fcb6be457367f25be8988ea68337e7779cf",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-review.md": "60fda43b35cc3dbab87f7ed5494638e98f9b2bca8fc186fcf0e9afde2f754f5e",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-review.md": "8b21909fdb50662e7dd1f9ecc956dd8a2c8cd28c87d592ac604805e1ee3368df",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-field.md": "0993ba2633265a751ad30c9103fcf161d0e52d90fb7b9c61bc9d4e1daeba48ba",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-review.md": "e4d186017ad5d3b865bdc33ef4631a6ed81669ff37b42560f7f2cd63175a1268",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/edge-review.md": "f81ff10831aed07a220bc8fc3e32b81db294bbfe3d4331af7fea7d16497bb90e",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-gap-adapter.md": "1d55d428a6e1c3fee6c1be0e7baf0d3bfeeac90d679739266d131b6b5ac8db5e",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/odd-review.md": "b21bdc3408960a0635d2d876e46bf909e3da37f27c249d7d5a0130ffc5cfdc78",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/invariant-lines.md": "a4c6562e26d02485cb087ec56e1348b73c96ede07186200337e57f30aab5afb7",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md": "3d7009f1f953e2bb23195a186ff38a2852fce0a4a8089556cb3987e224ee7d47"
+  },
+  "status": "INDEPENDENT-PASS-WITH-SCOPE",
+  "review_input_freeze": "review-input-freeze.json",
+  "review_input_freeze_sha256": "a4ee1185bee23941c9af12d52975bf6fa44884839c8e525c7b247a6ad03ad009",
+  "reviews": {
+    "x-review.md": {
+      "sha256": "c021188263b2e09492c99a49a74e6d85c12ce46cf104dde535e1aede04df695d",
+      "model": "gpt-6-luna",
+      "verdict": "PASS with stated scope"
+    },
+    "replacement-review.md": {
+      "sha256": "75700d771f7a6d593b3cd6554d92f7e35c5fbba8b342f812156d1f25584121e5",
+      "model": "gpt-6-luna",
+      "verdict": "PASS with stated scope"
+    },
+    "root-review.md": {
+      "sha256": "adc571a3df7600cbc2bb889a3b3e15c376691deeb1d3039db1d4ca80b6d62607",
+      "model": "gpt-6-luna",
+      "verdict": "PASS with stated scope"
+    }
+  },
+  "reproduction": "git diff --binary BASE_COMMIT INTEGRATION_COMMIT -- PROOF_PATHS; SHA256 of raw output"
+}

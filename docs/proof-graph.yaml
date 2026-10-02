@@ -135,22 +135,24 @@ metadata:
     probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full
       Keller-source realizations.
   last_strategy_round:
-    date: '2026-09-26'
-    base: ae342cd1c6d02eea13f75dfa98ca61000ad1a6f3
-    path: research/coord-20260926/proof-paths/controller-paths.md
-    method: Astra Ultra strategy and author wave; controller consumes exact independently reviewed scopes. Existing dispatch selects
-      highest current consumer leverage; priors retained.
-    outcome: Reviewed bottom and boundary gates retire both Poisson proposal families. Imported affine-positive-profile exclusion registered.
-      B0 and normalized-curve/central-action consumers still lack a global source producer. Raw idea-bank entries are hypotheses, not
-      admitted routes.
-    admission: A live tactic must name its exact terminal consumer, actual polynomial-source hypotheses, every relevant prime/branch,
-      global support or termination requirement, first missing implication and hostile falsifier. Local compatibility, a JC2-equivalent
-      restatement, or an idea count supplies no proof progress.
-    next: Consume incoming high-priority results and fresh review obligations before normal highest-priority dispatch. Seek a source-derived
-      all-order obstruction on the complete unchanged Keller pair; do not refill retired mechanisms to occupy capacity.
-    proof_status: JC2_RESOLUTION remains OPEN. Scoped no-gos do not promote a parent theorem.
-    path_audit: Seven bounded Astra audits; exact review/repair/assembly/new-theorem obligations mapped; no near-complete unrestricted
-      route found and no promotion.
+    date: '2026-10-02'
+    base: c1c29825dff433d08cee155457c924f756b33006
+    path: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md
+    method: Current root/controller investigates escalated gaps and owns strategy, replenishment and promotion;
+      three fresh independent Luna reviews certify exact frozen scopes.
+    outcome: One entire mixed infinity family excluded uniformly. Field-preserving and low-generator degree
+      replacement mechanisms exhausted at their exact scopes. General algebraic remainder now has an honest
+      cyclic source carrier; no parent theorem closed.
+    admission: A live tactic must name its exact terminal consumer, actual polynomial-source hypotheses,
+      every relevant prime/branch, global support or termination requirement, first missing implication
+      and hostile falsifier. Local compatibility, a JC2-equivalent restatement, or an idea count supplies
+      no proof progress.
+    next: Investigate the surviving y-pole/x-zero family and full retained polynomial forcing; retain canonical
+      N>1 and every source-transfer adapter. B0 leverage prior remains 5. Do not refill exhausted mechanisms
+      merely to occupy capacity.
+    proof_status: JC2_RESOLUTION, INVERSE_THEOREM and B0_NEW_GLOBAL_INPUT remain OPEN.
+    path_audit: Three frozen candidates independently reconstructed by separate Luna reviewers; strategy
+      and integration stay with the current controller, not Astra.
   recent_archives:
   - commit: b775757ade3146f55419d91afece47b21883e3cf
     path: docs/proof-graph.yaml
@@ -2626,33 +2628,37 @@ nodes:
     - unknown: other-reviewed-source-global-critical-value-relation
 - id: B0_NEW_GLOBAL_INPUT
   status: OPEN
-  statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign controls.
-  boundary: The reviewed finite Laurent residue of both complete outputs gives a
-    polynomial b with u*f*b'-f'*b=(kappa/r)*f. If u does not divide v, f is a
-    single translated power, so all x-pole finite-target branches share one y-limit.
-    Every root multiplicity differs from u; u=v is excluded. This necessary row
-    survives a rational full-J source with an affine pole and supplies no marked
-    conductor sign or ramification prohibition. For p>q>=2, the two expansions now
-    force one common finite Laurent expression and a gap in both inverse variables.
-    Its orbit norm has a permitted polynomial corner, so the bare norm gives no
-    contradiction. In r=2,s=3,g=1, legal target normalization gives an actual
-    polynomial approximate root W and lower remainders A,B with the complete Euler
-    equations. Fresh review now excludes every p<5 endpoint and forces
-    deg A>4(p+q)/5 for every surviving endpoint, while retained source forcing
-    blocks blind iteration. The exact initial target ring gives
-    local ef=p-q and only mu>=p-q; every extra extension is at a mixed pole/zero
-    corner. A separately constructed henselian root now carries the exact gap
-    at every extension, retaining all principal cancellation cases. General
-    common-gap Hamiltonian and actual invariant-line constraints also pass review.
-    None supplies the missing source-global contradiction.
-  next_test: Couple the higher-remainder xy forcing to the full polynomial source,
-    or exclude both actual mixed root-cancellation extension families. An invariant
-    affine source line would suffice, but is not forced by the current constraints.
-    Preserve all other r,s,g, nonprimitive Hamiltonians, q=1/resonant and symmetric
-    cases and the marked-center adapter. Local degree is not a global upper bound.
-  evidence_refs: [B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION, B0_GENERAL_GAP_HAMILTONIAN,
-    B0_ACTUAL_INVARIANT_LINE, B0_R2S3_ODD_REMAINDER_BOUND, B0_R2S3_EXACT_GRADED_FIELD,
-    B0_R2S3_EDGE_STRIP_SUPPORT, B0_R2S3_HENSELIAN_GAP_ADAPTER]
+  statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
+    controls.
+  boundary: The reviewed common Laurent gap and primitive 2:3 remainder equations retain the complete
+    polynomial source. The odd-remainder and whole-edge bounds exclude p<5 and force deg A>4D/5 in every
+    surviving primitive endpoint. The exact initial target ring gives local ef=p-q and only mu>=p-q. A
+    fresh reviewed derivative inequality now excludes every x-pole/y-zero extension of the ordinary-target
+    valuation, uniformly for all actual rectangle components with m>n>0. In primitive 2:3, every extra
+    extension therefore has y a pole and x a zero. The henselian carrier retains every cancellation and
+    forcing tie there. Field-preserving Keller replacements cannot lower total degree below 5D; W, two-generator
+    constructions and affine combinations supply no replacement. General common-gap sources have an actual
+    smooth cyclic root carrier and a nonrational integral tail; the base-changed map keeps degree mu and
+    is finite exactly when the original map is finite. None supplies the missing global contradiction
+    or transports the generic marked center.
+  next_test: Attack the surviving y-pole/x-zero family through the full actual polynomial source and retained
+    xy forcing, including principal-root transition ties; do not repeat the excluded family or single-function
+    adjunction with reversed sign. Any degree-lowering replacement must leave K and independently preserve
+    noninverse behavior; within W,A,B,Z3,Z5 it must use at least three generators collectively and a nonlinear
+    output. Use full joint P,Q polynomiality on the actual cyclic carrier for canonical N>1. Preserve
+    general r,s,g, q=1/resonant and symmetric complements and the marked-center adapter. Even extension
+    uniqueness would give only mu=p-q in primitive 2:3, not automatic inversion.
+  evidence_refs:
+  - B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
+  - B0_GENERAL_GAP_HAMILTONIAN
+  - B0_ACTUAL_INVARIANT_LINE
+  - B0_R2S3_ODD_REMAINDER_BOUND
+  - B0_R2S3_EXACT_GRADED_FIELD
+  - B0_R2S3_EDGE_STRIP_SUPPORT
+  - B0_R2S3_HENSELIAN_GAP_ADAPTER
+  - B0_ORDINARY_TARGET_X_POLE_EXCLUSION
+  - B0_PRIMITIVE_REPLACEMENT_OBSTRUCTION
+  - B0_COMMON_GAP_CYCLIC_ROOT_CARRIER
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -2669,6 +2675,14 @@ nodes:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-review.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/freeze.json
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/addendum-freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/replacement-obstruction.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-source-carrier.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/replacement-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/review-input-freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/freeze.json
 - id: B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For an actual literal-rectangle Keller pair with p>q>=2, both infinity
@@ -2693,19 +2707,20 @@ nodes:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/freeze.json
 - id: B0_GENERAL_GAP_HAMILTONIAN
   status: INDEPENDENT-PASS-WITH-SCOPE
-  statement: Every actual common-gap Keller source with d=rg,e=sg,1<r<s,
-    gcd(r,s)=gcd(p,q)=1,p>q>=2 has a polynomial Hamiltonian transform with
-    H_top proportional to M^(d+j_star). Both southwest coefficients
-    P_(dp-1,dq-1) and Q_(ep-1,eq-1) vanish. Primitive H is equivalent to
-    Phi=beta*T^e+c*T^(1-d),c!=0; it supplies a polynomial W and A=P-W^d with
-    (d-2)D+3<=deg A<=(d-1)D-1, an exact correction degree and leading divisibility.
-  boundary: Primitivity is not universal. The negative formal tail is only a
-    coefficient carrier and cannot be evaluated on mixed branches. The primitive
-    signed-weight necessity retains its equality case. No lawful reduction,
-    conductor allocation, inverse or JC2 conclusion follows.
-  next_test: Use actual polynomiality of both outputs to force a lawful reduction
-    or contradiction beyond the reviewed Hamiltonian classification; retain N>1.
-  evidence_refs: [B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION]
+  statement: Every actual common-gap Keller source with d=rg,e=sg,1<r<s, gcd(r,s)=gcd(p,q)=1,p>q>=2 has
+    a polynomial Hamiltonian transform with H_top proportional to M^(d+j_star). Both southwest coefficients
+    P_(dp-1,dq-1) and Q_(ep-1,eq-1) vanish. Primitive H is equivalent to Phi=beta*T^e+c*T^(1-d),c!=0;
+    it supplies a polynomial W and A=P-W^d with (d-2)D+3<=deg A<=(d-1)D-1, an exact correction degree
+    and leading divisibility.
+  boundary: Primitivity is not universal. The separate cyclic-root theorem now realizes the formal tail
+    as an actual integral function on a smooth source cover, with degree d/h_F>=2 over L. This does not
+    permit direct evaluation of the original series on mixed branches or identify the cover with A2. The
+    primitive signed-weight necessity retains its equality case; no inverse or JC2 conclusion follows.
+  next_test: Use full joint polynomiality of both outputs on the actual source or its cyclic carrier to
+    eliminate canonical N>1 or supply a lawful noninverse-preserving replacement.
+  evidence_refs:
+  - B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
+  - B0_COMMON_GAP_CYCLIC_ROOT_CARRIER
   review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-review.md
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md
@@ -2748,18 +2763,20 @@ nodes:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/freeze.json
 - id: B0_R2S3_EXACT_GRADED_FIELD
   status: INDEPENDENT-PASS-WITH-SCOPE
-  statement: In the reviewed r=2,s=3,g=1 endpoint, gr R=C[M^2,M^3,Mxy]
-    exactly. Ordinary infinity contributes ef=p-q, with e=gcd(D,2) and
-    f=(p-q)/e, hence mu>=p-q. It is the unique both-polar extension of the
-    restricted target valuation; every other extension is mixed pole/zero.
-    The Jacobian discrepancy forces northeast cancellation at x-pole/y-zero.
-  boundary: Root-cancellation valuations at both mixed corners remain open.
-    Ring normalization is C[M,Mxy], not C[M,xy]. Rees normality and its distinct
-    central valuation do not prove extension uniqueness, source integrality,
-    mu<=p-q, properness, inverse or JC2. The non-Keller control has no transfer.
-  next_test: Exclude both mixed extension families using the full actual source,
-    or bound their aggregate contribution; generic toric exclusion is insufficient.
-  evidence_refs: [B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION]
+  statement: In the reviewed r=2,s=3,g=1 endpoint, gr R=C[M^2,M^3,Mxy] exactly. Ordinary infinity contributes
+    ef=p-q, with e=gcd(D,2) and f=(p-q)/e, hence mu>=p-q. It is the unique both-polar extension of the
+    restricted target valuation; every other extension is mixed pole/zero. The Jacobian discrepancy forces
+    northeast cancellation at x-pole/y-zero.
+  boundary: The separately reviewed derivative theorem excludes the x-pole/y-zero family; root-cancellation
+    valuations at y-pole/x-zero remain open. Ring normalization is C[M,Mxy], not C[M,xy]. Rees normality
+    and its distinct central valuation do not prove extension uniqueness, source integrality, mu<=p-q,
+    properness or inverse.
+  next_test: Exclude or budget the surviving y-pole/x-zero extensions using the full actual source, retaining
+    every cancellation. Local ef=p-q is not total degree, and even uniqueness would not by itself prove
+    mu=1.
+  evidence_refs:
+  - B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
+  - B0_ORDINARY_TARGET_X_POLE_EXCLUSION
   review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-review.md
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-field.md
@@ -2807,6 +2824,69 @@ nodes:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-gap-adapter.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/henselian-review.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/addendum-freeze.json
+- id: B0_ORDINARY_TARGET_X_POLE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For any actual polynomial plane Keller pair, if a component P has deg_x P=m, deg P=m+n and
+    [x^m]P=lambda*y^n with m>n>0 and lambda!=0, no extension of the normalized ordinary-source degree
+    restriction to the target field has x a pole and y a zero. The elementary derivative inequality controls
+    arbitrary cancellation depth. Ordinary infinity has e0 dividing 2.
+  boundary: Every coefficient is retained. The opposite y-pole/x-zero family remains open because the
+    symmetric inequality gives alpha>=c. Classification of all other extensions in primitive 2:3 uses
+    the separately reviewed graded-field theorem. No aggregate degree upper bound, properness or inverse
+    follows.
+  next_test: Derive a new joint source constraint for the surviving y-pole/x-zero family, rather than
+    repeating the exhausted sign-swapped adjunction inequality.
+  evidence_refs:
+  - B0_R2S3_EXACT_GRADED_FIELD
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/review-input-freeze.json
+- id: B0_PRIMITIVE_REPLACEMENT_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every actual Keller pair, S intersect K equals R. In the reviewed primitive 2:3 endpoint,
+    every Keller pair contained in R has min degree>=2D, max degree>=3D and total degree>=5D. A polynomial
+    component retaining primitive top M has no polynomial Keller mate. Every two-generator subring of
+    W,A,B,Z3,Z5 and every pair of affine combinations of the five generators is excluded.
+  boundary: The degree floor covers arbitrary Keller pairs in R, not only known target automorphisms.
+    It leaves field-changing nonlinear constructions open and does not transport noninverse behavior automatically.
+    No properness, finiteness or terminal JC2 conclusion follows.
+  next_test: A smaller-degree construction must leave K and prove that noninverse behavior survives; within
+    the five-generator ring it must collectively use at least three generators and a nonlinear output.
+  evidence_refs:
+  - B0_R2S3_ODD_REMAINDER_BOUND
+  - B0_R2S3_EDGE_STRIP_SUPPORT
+  - B0_R2S3_EXACT_GRADED_FIELD
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/replacement-review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/replacement-obstruction.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/replacement-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/review-input-freeze.json
+- id: B0_COMMON_GAP_CYCLIC_ROOT_CARRIER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every actual common-gap source in the reviewed literal rectangles, T^d-P is irreducible
+    over L and the smooth normal cyclic source cover S[T]/(T^d-P) is an actual etale target base change
+    with unchanged generic degree mu. It is finite over the new target exactly when the original Keller
+    map is finite. The Hamiltonian tail is an actual integral nonrational function with degree d/h_F>=2
+    over L and smooth normal carrier S[rho^h_F]. Bounded target automorphisms normalize the finite Laurent
+    coefficients but cannot eliminate canonical residual N>1.
+  boundary: Root degrees d and d/h_F are not mu; h_F need not divide g. The cyclic source surface is not
+    identified with A2, and no complete flow, missing-boundary regularity, properness, inverse or generic-center
+    transfer is inferred. Bare coprime-composite extraction is defeated by an explicitly non-Keller control;
+    full joint polynomiality is essential.
+  next_test: Use full actual P,Q polynomiality on the source or its honest cyclic carrier to eliminate
+    the residual algebraic tail or construct a lawful noninverse-preserving reduction.
+  evidence_refs:
+  - B0_GENERAL_GAP_HAMILTONIAN
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-review.md
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-source-carrier.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/review-input-freeze.json
 - id: NEWTON_SOURCE_MARKS
   status: OPEN
   statement: The complete nonproper support and both actual source zero-fibre links have been produced in one common frame.
