@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "counts": {
+    "integer_controls": 9156,
+    "keller_controls": 27,
+    "rejected_mutations": 6,
+    "symbolic_identities": 13,
+    "weighted_controls": 12
+  },
+  "total_checks": 9214,
+  "scope": "Exact identities, mutations and finite arithmetic controls only.",
+  "independent_mathematical_review": "NOT RUN",
+  "repository_wide_gate": "NOT RUN",
+  "compatible_leading_data": "Not a Keller witness or a full-system solution."
+}

@@ -1,0 +1,40 @@
+{
+  "status": "AUTHOR-PROOF; FRESH-INDEPENDENT-REVIEW-PENDING",
+  "base_commit": "065cb2dc10d97ac64b7f9104847d14a547de97df",
+  "owner": "B0/rns-polynomial-extension/coefficient-coupling",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "claim": "The quartic Theta is nonconstant for every actual plane Keller pair and polynomial W. On the reviewed primitive 2:3 endpoint, deg Theta=3deg A-2D>0, with the stated universal positive-weight faces and exact Euler/Jacobian degrees.",
+  "quantifiers": "All polynomial W for Theorem 1; all coprime p>q>=2 and every complete coefficient/tail system of the pinned r=2,s=3,g=1 endpoint for Theorem 2. No degree cutoff.",
+  "gain": "Excludes all constant quartic remainders and the complete deg A<=2D/3 interval; records exact positive-weight faces and proves the smaller pair (A,B) is not a Keller replacement.",
+  "source_blob_pins": {
+    "r2s3-endpoint-20261002.md": "f23e7438f3267280f06f0d21d1a0f5381a3ba2df",
+    "review.md": "e61f31d454d3acf33e2896b9ca8339201bf3222f",
+    "two-infinity-gap.md": "d52f99acd941d2e620bc689fb4535705ed5a352f"
+  },
+  "files_sha256": {
+    "quartic-remainder-20261002.md": "e1b3befbcc3931e6a508004f75a114687e5b7b08ad5506a9b3a35e5739534d12",
+    "verify_quartic_remainder.py": "8ba5d04cc1aa996e7e63acc3edbfc7f9f84dc07d9601976fc34b425d693408dc",
+    "quartic-remainder-checks.json": "c99e677bd2476bbd07367fca7517f6e935b155a2ffe1cb6e6069e4d4877ef751"
+  },
+  "verification": {
+    "command": "python verify_quartic_remainder.py --output quartic-remainder-checks.json",
+    "status": "PASS",
+    "report": "quartic-remainder-checks.json",
+    "byte_compile": "PASS",
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "fresh_independent_mathematical_review": "NOT RUN",
+    "repository_wide_gate": "NOT RUN",
+    "scope": "Symbolic identities plus bounded controls; not theorem certification."
+  },
+  "residual": "Nonconstant Theta with ceil(2p/3)+ceil(2q/3)<=deg A<D and all complete source equations. No marked conductor upper bound or exclusion of this residual is proved.",
+  "nonclaims": [
+    "No source or target coordinate change",
+    "No new Keller replacement pair",
+    "No convergence or evaluation of formal series on missing branches",
+    "No proof of unrestricted JC2 or of the whole 2:3 endpoint",
+    "No canonical graph/queue promotion",
+    "No independent agent or Luna review was run"
+  ],
+  "priority_in_literature": "Not claimed"
+}
