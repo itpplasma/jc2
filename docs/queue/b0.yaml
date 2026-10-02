@@ -529,3 +529,20 @@ packages:
         yielding a monic polynomial initial-algebra basis or an exact obstruction to that universal construction.
       first_falsifier: Laurent norm truncation discards terms above the claimed transverse initial degree.
       note: Root investigation; arbitrary g,q and actual polynomial support retained, no fixed degree cutoff.
+
+- id: q1-whole-source-sol-20261002
+  target: Derive the actual q=1 source adapter without assuming a monomial y-edge or importing the q>=2 gap.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: A compatible algebraic primitive or one-coordinate expansion is substituted for the common actual-source gap.
+  jobs:
+    coupled-adapter:
+      state: open
+      task: For every actual residual RNS Keller pair with coprime 1<r<s, g>=3,
+        corners (rgp,rg),(sgp,sg), p>=2 and unrestricted coefficients, derive the correct
+        common formal root and q=1 two-output gap, retaining the full leading y-edge polynomial
+        and every algebraic branch. Produce a source-faithful finite adapter or its exact obstruction;
+        do not assume a single edge root, primitive Hamiltonian N=1 or any degree cutoff.
+      first_falsifier: The q>=2 character/cutoff argument is applied where q divides p, or exactness
+        of dx/A^(1/g) is claimed to force A to be a single power without a theorem.
+      note: Root-owned investigation. Conditional key-algebra or valuation consumers remain unassigned
+        until the source adapter passes fresh independent Sol review. Preserve every root and boundary point.
