@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "converse_checks": 78,
+    "cover_identities": 156,
+    "exception_controls": 3,
+    "passport_checks": 195,
+    "permutation_oracle": 434,
+    "rational_controls": 4,
+    "rejected_mutations": 3,
+    "row_identities": 117,
+    "scope_controls": 3,
+    "sharp_controls": 36,
+    "transport_checks": 2,
+    "uniform_profile_controls": 280
+  },
+  "imported_existence_theorem": "Pakovich-Zvonkin 1306.4141v1 Theorems 2.24 and 3.1; finite oracle is not its unbounded proof.",
+  "independent_mathematical_review": "NOT RUN",
+  "permutation_oracle": [
+    {
+      "degree": 1,
+      "realizable_passports": 1,
+      "tested_partition_pairs": 1
+    },
+    {
+      "degree": 2,
+      "realizable_passports": 3,
+      "tested_partition_pairs": 4
+    },
+    {
+      "degree": 3,
+      "realizable_passports": 6,
+      "tested_partition_pairs": 9
+    },
+    {
+      "degree": 4,
+      "realizable_passports": 16,
+      "tested_partition_pairs": 25
+    },
+    {
+      "degree": 5,
+      "realizable_passports": 33,
+      "tested_partition_pairs": 49
+    },
+    {
+      "degree": 6,
+      "realizable_passports": 83,
+      "tested_partition_pairs": 121
+    },
+    {
+      "degree": 7,
+      "realizable_passports": 163,
+      "tested_partition_pairs": 225
+    }
+  ],
+  "python": "3.13.5",
+  "repository_wide_gate": "NOT RUN",
+  "row_controls": 39,
+  "scope": "Exact identities, row examples, mutations and finite permutation covers; not JC2 or source existence.",
+  "status": "PASS",
+  "sympy": "1.14.0",
+  "total_supporting_checks": 1311
+}

@@ -1,0 +1,61 @@
+{
+  "base_commit": "c697a39c4e84bc43cd6fc90cec815f9573d7513e",
+  "claim": "The complete degree-p q1 polynomial edge row has a three-point-cover description. A multiplicity passport is realizable if and only if D/delta >= p-1, and fixed p,g leave finitely many affine-normalized algebraic edge rows.",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "files_git_blob": {
+    "checks.json": "d37d06b9279727c80bca1c0042ef9342e8416021",
+    "result.md": "45f3b45ab3f23c2bf158561f032dc1fb921f91b4",
+    "sources.md": "685d4b02e0ab697daba2061598dbb33cd5599609",
+    "verify.py": "ed3045f9d097563e0b2190b939a2b2a89fdf31ed"
+  },
+  "files_sha256": {
+    "checks.json": "458d1e4de57520d00c8b7baeebc26e564ffa6c0fd1121329c32f2528fd730958",
+    "result.md": "5f7226de52ea9c14b7988479cf3eefc44ef37bbad9c42aad173fa787e9c81df4",
+    "sources.md": "3497fefc2f9833923437893a279b1bccee5a05e1e475eb38999101457524ad7f",
+    "verify.py": "4c1d91730d710b00613c75befb60f64ee68f17811eebe8d7369b0677cddfb8cd"
+  },
+  "historical_method": "Grothendieck Esquisse Section 3: preserve the complete object in an exact covering/combinatorial dictionary; motivation only, not a source premise.",
+  "imported_mathematics": [
+    "Pakovich-Zvonkin, arXiv:1306.4141v1, Theorems 2.24 and 3.1; exact one-variable adapter in Section 4.",
+    "Sijsling-Voight, DOI 10.5802/pmb.5, Propositions 1.2 and 1.4; only the coefficient P1 cover is classified."
+  ],
+  "literature_read_depth": "See sources.md. Browser primary text and available screenshots read. Container PDF downloads failed on DNS; no new byte-level literature hashes claimed.",
+  "new_relative_to_read_inputs": "Use the full signed-divisor gcd, not only the cyclic edge gcd; finish multiplicity-passport feasibility via the classical Davenport-Zannier theorem, and prove a finite normalized coefficient classification. Excludes the unbounded balanced two-level root family.",
+  "nonclaims": [
+    "No independent agent/reviewer was run",
+    "No proof-graph or queue promotion",
+    "No full Keller realization from a row or passport",
+    "No rationality over Q claimed for all normalized rows; only algebraicity",
+    "No literature novelty or priority claimed"
+  ],
+  "owner": "B0/q1-whole-source-sol-20261002/coupled-adapter",
+  "quantifiers": "All p>=2 and g>=1, including the residual g>=3 source; all actual edge roots and all off-A roots of the finite residue polynomial. Existence is for some root placement, not a prescribed placement or a full Keller source.",
+  "remaining": "No vanishing of Delta_high, no constraint excluding all feasible passports from the full polynomial source, no q>=2 closure, no marked conductor upper bound, and no JC2 proof.",
+  "review_focus": [
+    "Include zero multiplicities at off-A roots of E in the full divisor gcd.",
+    "Necessity from a rational power preserves the marked infinity ramification; handle p=2.",
+    "Exact scope of the imported DZ-existence theorem and reconstruction using the Wronskian.",
+    "Fixed-degree finiteness is of marked affine-normalized edge rows, not all Keller coefficients.",
+    "Separate coefficient-cover monodromy, the full stabilizer k, and the source degree mu."
+  ],
+  "source_blob_pins": {
+    "edge-valuation-author-packet": "3097355760b0f1c84330f7cbe9ec196dad076d92",
+    "q1-global-root-continuation": "1f3077d1ad120d06d8f8159894435ec8437c26fa",
+    "q1-source-adapter": "f91e6cab9d4aa0b64e2feff147c700149d7e6947",
+    "q1-source-audit": "398bcc5c221384111bcbf27bf4b45028ee186b1a"
+  },
+  "status": "AUTHOR SOURCE-ADAPTER; FRESH INDEPENDENT REVIEW PENDING",
+  "verification": {
+    "byte_compile": "PASS",
+    "command": "python verify.py --output checks.json",
+    "deterministic_replay": "PASS; second report byte-identical",
+    "independent_mathematical_review": "NOT RUN",
+    "permutation_oracle": "All 434 pairs of partitions through cover degree seven; actual transitive permutations tested independently of the arithmetic criterion.",
+    "python": "3.13.5",
+    "repository_wide_gate": "NOT RUN",
+    "row_controls": 39,
+    "status": "PASS",
+    "sympy": "1.14.0",
+    "total_supporting_checks": 1311
+  }
+}
