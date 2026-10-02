@@ -151,8 +151,12 @@ metadata:
     admission: Existing conditional consumers are parked at leverage_prior zero; zero never supplies capacity
       filler. Completed B0 reviews are done, stale retries blocked. Seven genuine source-global capsules replace
       local repeats.
-    next: Attack the complete y-pole/x-zero family using the all-Phi polynomial keys and both original
-      outputs, or derive the separate q=1 source adapter. Retire the defeated single-field and commuting-family
+    next: The separate q=1 common source adapter passed fresh independent review and is now promoted
+      at its exact scope in B0_Q1_COMMON_SOURCE_GAP. Seven distinct root-owned Sol investigations test
+      whole-q=1 keys, fullpair finite endpoints, complete terminal facets, all-Phi axis allocation,
+      the full Weyl quotient, the complete boundary denominator ideal and source-faithful reparametrization.
+      Attack the complete y-pole/x-zero family using both original outputs and preserve the weaker q=1
+      y-pole/x-unit complement until its full facet is proved. Retire the defeated single-field and commuting-family
       completeness bridges. Neither primitivity nor polynomial FG/d alone supplies the missing implication.
       A local derivative sign reversal or one ordinary-infinity summand cannot bound the full source degree.
     proof_status: JC2_RESOLUTION, INVERSE_THEOREM and B0_NEW_GLOBAL_INPUT remain OPEN.
@@ -2867,6 +2871,39 @@ nodes:
   - research/jobs/B0/sol-global-descent-20261002/general-n-support-author-input.patch.gz
   - research/jobs/B0/sol-global-descent-20261002/general-n-support-review-input.patch.gz
   - research/jobs/B0/sol-global-descent-20261002/general-n-support-historical-input.md.gz
+- id: B0_Q1_COMMON_SOURCE_GAP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every actual residual RNS Keller pair with closed corners (rgp,rg),(sgp,sg),
+    g>=3, coprime 1<r<s and p>=2, the complete q=1 source produces a common formal root
+    rho=(x^p*y)*f^(1/d), d=rg, f in 1+X*C[X,Y], and a finite constant Phi with support
+    in [1-d,sg]. The actual discrepancy is X^(dp-1)*Y^(d-1)*(S0(X)+XY*G),
+    with S0(0)=-kappa/[d*(p-1)]!=0. The whole top-y edge A(x)^r,beta*A(x)^s
+    is retained, deg A=gp. A source-produced polynomial B_edge satisfies
+    g*A*B_edge'-A'*B_edge=-g*kappa*A/d. On the chosen branch a^g=A, a~x^p,
+    b=B_edge/a has b'=-kappa/(d*a), and c_(1-d)=b_infinity is forced by the common gap.
+    Every finite root and the actual minimal edge cyclic degree are preserved.
+  boundary: This supplies the previously missing q=1 source adapter for arbitrary canonical N,
+    resonant coefficients and nonmonomial A. S0 generally is not constant and the source unit
+    has pure-X terms. The q>=2 strict-double-support theorem cannot be transferred unchanged.
+    General formal phases satisfy (eta*a)^d=A^r; they satisfy the same a^g=A only when eta^g=1.
+    No key-algebra consumer, missing-extension upper bound, legal descent or inverse is promoted.
+  next_test: Construct actual q=1 all-Phi monic keys with the weaker x-strict/y-weak support;
+    retain complete highest-y coefficients and every y-pole/x-unit cancellation. Seek a fullpair
+    finite-support condition beyond the compatible leading-edge primitive equation.
+  evidence_refs:
+  - B0_RNS_SOURCE_DEGREE_FILTER
+  - B0_GENERAL_GAP_HAMILTONIAN
+  review: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-audit.md
+  source_ref: a85f42fba21617d29fa86724766b9cb65f26665a
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-adapter.md
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-audit.md
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/controller-source-freeze.json
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/author-input.patch.gz
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/review-input.patch.gz
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/author-candidate.patch.gz
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/frozen-job-input.yaml.gz
 - id: B0_NEW_GLOBAL_INPUT
   status: OPEN
   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
@@ -2876,6 +2913,9 @@ nodes:
     for every finite coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q).
     Strict key supports make ordinary infinity the unique both-polar extension and exclude both unit edges
     throughout this domain. Every additional extension has y a pole and x a zero; its total contribution remains open.
+    The independently reviewed q=1 common source gap now retains the full boundary polynomial,
+    its generally nonconstant first strip S0(X), every root and the forced resonant coefficient
+    b_infinity. Its key algebra and complete weak-edge selector are separate open obligations.
     The odd-remainder and whole-edge bounds exclude p<5 and force deg A>4D/5 in every
     surviving primitive endpoint. The exact initial target ring gives local ef=p-q and only mu>=p-q. A
     fresh reviewed derivative inequality now excludes every x-pole/y-zero extension of the ordinary-target
@@ -2900,6 +2940,7 @@ nodes:
     positive retained nodes and saturated-foliation regularity alone are insufficient. The whole-source
     contradiction remains missing.
   evidence_refs:
+  - B0_Q1_COMMON_SOURCE_GAP
   - B0_GENERAL_PHI_EXACT_INITIAL_RING
   - B0_ACTUAL_CUSP_PENCIL_PRIMITIVE
   - B0_POSITIVE_NODE_ALGEBRAIC_FLOW_NOGO

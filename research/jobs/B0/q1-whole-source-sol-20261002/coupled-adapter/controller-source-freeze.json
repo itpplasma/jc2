@@ -1,0 +1,92 @@
+{
+  "base_commit": "a85f42fba21617d29fa86724766b9cb65f26665a",
+  "author_freeze": {
+    "base": "a85f42fba21617d29fa86724766b9cb65f26665a",
+    "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tracked_patch_path": "/tmp/jc2-q1-source-adapter-sol-20261002/input-tracked.patch",
+    "job_input_sha256": "e0bc7a66ecbc27d41d054cf917f8a5871ba5acf480039ac399839722dd07d482",
+    "inputs": {
+      "docs/agent/mathematical-contract.md": {
+        "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+        "tracked": true
+      },
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md": {
+        "sha256": "0e8704f84501851d876f32a3ca4340647865282150ee9730f06eb6a759124dfb",
+        "tracked": true
+      },
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md": {
+        "sha256": "e9a8df25fe283f1ef30a3344c19bc11d8a584b1d2edbef0350f3df8b58bc6481",
+        "tracked": true
+      },
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/two-infinity-gap.md": {
+        "sha256": "ef3e8842dc56f4fa86f1ac02497413e3a9dc2093ff262fba4bf76d1a6f52e522",
+        "tracked": true
+      }
+    },
+    "status": "actual q1 common-root repaired two-coordinate gap author candidate",
+    "candidate_path": "/Users/ert/proj/jc2/research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-adapter.md",
+    "candidate_sha256": "6871ef5fea46377cbabae41584bbb486aa369f3d6b04d365cadd42db4c17e2e4",
+    "candidate_patch_path": "/tmp/jc2-q1-source-adapter-sol-20261002/candidate.patch",
+    "candidate_patch_sha256": "c1f481f8bdb0b7e88a7b5659a0db85614dbaec9d3a73dbdf88d876aebf72fa51"
+  },
+  "review_freeze": {
+    "base": "a85f42fba21617d29fa86724766b9cb65f26665a",
+    "captured_utc": "2026-10-02T17:04:55.432596+00:00",
+    "author_sha256": "6871ef5fea46377cbabae41584bbb486aa369f3d6b04d365cadd42db4c17e2e4",
+    "author_frozen_copy": "/tmp/jc2-q1-source-audit-mjatzd8t/author-candidate.md",
+    "patch_path": "/tmp/jc2-q1-source-audit-mjatzd8t/tracked-worktree.patch",
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "inputs": {
+      "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "docs/agent/rules.md": "d827ebef2317620b937739ed55c33dd7573f15cc5bfe5bbe30dd6bf713f685f2",
+      "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-adapter.md": "6871ef5fea46377cbabae41584bbb486aa369f3d6b04d365cadd42db4c17e2e4",
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md": "0e8704f84501851d876f32a3ca4340647865282150ee9730f06eb6a759124dfb",
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md": "e9a8df25fe283f1ef30a3344c19bc11d8a584b1d2edbef0350f3df8b58bc6481",
+      "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/two-infinity-gap.md": "ef3e8842dc56f4fa86f1ac02497413e3a9dc2093ff262fba4bf76d1a6f52e522",
+      "/tmp/jc2-q1-source-adapter-sol-20261002/freeze.json": "457802043e090b238c3281ff89a2468af192647dded6282d6f7348cfd9c484e4",
+      "/tmp/jc2-q1-source-adapter-sol-20261002/job-input.yaml": "e0bc7a66ecbc27d41d054cf917f8a5871ba5acf480039ac399839722dd07d482",
+      "/tmp/jc2-q1-source-adapter-sol-20261002/candidate.patch": "c1f481f8bdb0b7e88a7b5659a0db85614dbaec9d3a73dbdf88d876aebf72fa51"
+    },
+    "untracked_input_copies": {
+      "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-adapter.md": "/tmp/jc2-q1-source-audit-mjatzd8t/input-02-sol-source-adapter.md"
+    },
+    "external_uncommitted_input_copies": {
+      "/tmp/jc2-q1-source-adapter-sol-20261002/freeze.json": "/tmp/jc2-q1-source-audit-mjatzd8t/input-06-freeze.json",
+      "/tmp/jc2-q1-source-adapter-sol-20261002/job-input.yaml": "/tmp/jc2-q1-source-audit-mjatzd8t/input-07-job-input.yaml",
+      "/tmp/jc2-q1-source-adapter-sol-20261002/candidate.patch": "/tmp/jc2-q1-source-audit-mjatzd8t/input-08-candidate.patch"
+    }
+  },
+  "durable_mapping": {
+    "/tmp/jc2-q1-source-adapter-sol-20261002/input-tracked.patch": {
+      "durable_path": "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/author-input.patch.gz",
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/tmp/jc2-q1-source-audit-mjatzd8t/tracked-worktree.patch": {
+      "durable_path": "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/review-input.patch.gz",
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/tmp/jc2-q1-source-adapter-sol-20261002/candidate.patch": {
+      "durable_path": "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/author-candidate.patch.gz",
+      "uncompressed_sha256": "c1f481f8bdb0b7e88a7b5659a0db85614dbaec9d3a73dbdf88d876aebf72fa51"
+    },
+    "/tmp/jc2-q1-source-adapter-sol-20261002/job-input.yaml": {
+      "durable_path": "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/frozen-job-input.yaml.gz",
+      "uncompressed_sha256": "e0bc7a66ecbc27d41d054cf917f8a5871ba5acf480039ac399839722dd07d482"
+    }
+  },
+  "promoted_inputs": [
+    {
+      "path": "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-adapter.md",
+      "sha256": "6871ef5fea46377cbabae41584bbb486aa369f3d6b04d365cadd42db4c17e2e4"
+    },
+    {
+      "path": "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-audit.md",
+      "sha256": "d8014f429b44ec7b6b3e8d570d5c90f05b775355b357a570ad83dfa5557e3152"
+    }
+  ],
+  "verdict": "INDEPENDENT-PASS-WITH-SCOPE: actual whole q=1 source adapter only; retains S0(X), all roots and branch phases",
+  "nonclaims": [
+    "No q=1 key theorem or unit-edge exclusion promoted.",
+    "No map-degree upper bound, legal descent or polynomial inverse."
+  ]
+}

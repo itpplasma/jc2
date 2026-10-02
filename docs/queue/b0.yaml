@@ -536,7 +536,12 @@ packages:
   falsifier: A compatible algebraic primitive or one-coordinate expansion is substituted for the common actual-source gap.
   jobs:
     coupled-adapter:
-      state: open
+      state: done
+      outcome: Fresh independent Sol PASS and controller promotion of the whole q=1 common root and finite Phi.
+        The resonant coefficient is b_infinity and the first strip S0(X) retains the complete edge polynomial,
+        every root and minimal cyclic degree. The q>=2 support theorem is not transferred unchanged.
+      result: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-adapter.md
+      review: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-audit.md
       task: For every actual residual RNS Keller pair with coprime 1<r<s, g>=3,
         corners (rgp,rg),(sgp,sg), p>=2 and unrestricted coefficients, derive the correct
         common formal root and q=1 two-output gap, retaining the full leading y-edge polynomial
@@ -544,5 +549,64 @@ packages:
         do not assume a single edge root, primitive Hamiltonian N=1 or any degree cutoff.
       first_falsifier: The q>=2 character/cutoff argument is applied where q divides p, or exactness
         of dx/A^(1/g) is claimed to force A to be a single power without a theorem.
-      note: Root-owned investigation. Conditional key-algebra or valuation consumers remain unassigned
-        until the source adapter passes fresh independent Sol review. Preserve every root and boundary point.
+      note: Root-owned investigation. The source premise passed fresh independent Sol review and is frozen
+        in controller-source-freeze.json. Downstream whole-source obligations are admitted separately.
+
+- id: whole-source-completion-sol-20261002
+  target: Close the actual complete-boundary source obstruction, using the reviewed all-Phi and q=1 adapters.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: A lower degree bound, one edge primitive, formal action or finite coefficient prefix replaces the full source contradiction.
+  jobs:
+    q1-full-key-algebra:
+      state: open
+      task: For every actual q=1 residual source and every finite Phi, construct monic polynomial keys,
+        prove the exact initial algebra and weaker x-strict/y-weak support, and determine the complete
+        infinity-selector complement. Audit heavy-axis applicability and retain y-pole/x-unit places.
+      first_falsifier: A q>=2 pure-top-y or strict-double-support inference erases finite-unit roots.
+      note: Newly admitted only after independent review of B0_Q1_COMMON_SOURCE_GAP; no N=1 restriction.
+    q1-fullpair-endpoint:
+      state: open
+      task: Derive a uniform finite-support recurrence and endpoint obstruction from both original q=1
+        polynomials, common Phi and exact B_edge. Seek a lawful source reduction or contradiction beyond
+        the compatible first row, preserving all edge roots and arbitrary source degree.
+      first_falsifier: First-row exactness, h=1 or finitely many vanishing tail slots is used as a fullpair exclusion.
+      note: No first-row classification repeat or bounded-degree emptiness search.
+    q1-complete-terminal-facet:
+      state: open
+      task: Derive the full highest-y coefficient of the actual terminal polynomial key, retaining the
+        full characteristic stabilizer and all minimal-edge phase blocks. Use the complete facet gcd
+        to exclude or characterize every y-pole/x-unit cancellation in the actual source.
+      first_falsifier: Minimal edge degree is substituted for the larger characteristic stabilizer,
+        or a formal carrier series is evaluated at a finite root without a polynomial adapter.
+      note: Coordinate with the actual all-Phi key producer; preserve negative-P deletion bounds.
+    all-phi-axis-globality:
+      state: open
+      task: Use both complete polynomial axis jets and the commuting dual frame to construct a global
+        allocation or contradiction for every remaining y-pole/x-zero extension in the reviewed q>=2
+        all-Phi source domain, including every residue degree and cancellation.
+      first_falsifier: Birationality of the finite axis image or formal jet solvability is treated as
+        polynomial termination at its infinity point.
+      note: The existing light-axis derivative inequality is compatible and cannot be repeated as a contradiction.
+    full-weyl-module:
+      state: open
+      task: Exploit the full actual polynomial dual frame and Keller-lift operator image inside D(S)
+        to produce a finite global defect or force integrality. Construct any proposed quotient and
+        growth bound from the source before applying traces or finite-dimensional representation arguments.
+      first_falsifier: The proper subalgebra quotient is called a D(S)-module, or a cutoff is assumed invariant.
+      note: Commuting dilation fields without primitive polynomial outputs are excluded controls, not source premises.
+    complete-boundary-ideal:
+      state: open
+      task: Build a canonical finite denominator module from A and the original coordinates x,y,
+        retaining every omitted prime, and derive or refute joint translation stability from actual
+        whole-plane polynomiality. Determine the exact stability defect including unramified missing cycles.
+      first_falsifier: A conductor for the nonintegral extension is assumed nonzero or stability is inferred
+        from derivation regularity only on the original plane.
+      note: A stable-ideal consumer needs a source-produced stability theorem, not a formal ideal definition.
+    source-faithful-reparametrization:
+      state: open
+      task: Seek a terminating source-faithful toric or projective reparametrization of the entire q=1
+        complement into an inverse or q>=2 class. Transport both output polynomiality, field degree,
+        noninverse behavior and inverse compositions; identify the exact full-support discriminator.
+      first_falsifier: A birational coordinate change with poles is passed off as a polynomial source
+        automorphism, or equality of initial fraction fields is treated as equality of full fraction fields.
+      note: Whole-source mechanism test; no local character or commuting-field retry.
