@@ -120,8 +120,8 @@ class LaneQueue:
         allowed_policy={'bank','model','leads','workers_per_lead'}
         extras=set(self.policy)-allowed_policy
         if extras: errors.append('Unknown execution option(s): '+', '.join(sorted(extras)))
-        if self.policy.get('model')!='Luna' or self.policy.get('leads')!=7 or self.policy.get('workers_per_lead')!=7:
-            errors.append('Execution is fixed to Luna with 7 leads x 7 workers')
+        if self.policy.get('model') not in {'Sol', 'Luna'} or self.policy.get('leads')!=7 or self.policy.get('workers_per_lead')!=7:
+            errors.append('Execution requires a supported model with 7 leads x 7 workers')
         for lid,lane in self.lanes.items():
             if lane.get('state','available') not in {'available','closed','parked'}: errors.append(lid+': invalid lane state')
             for f in ('scope','baseline','parents','boundary'):
@@ -185,7 +185,7 @@ class LaneQueue:
         r=runtime or self.runtime(); caps=r.get('caps',{})
         lead_cap=min(self.leads,caps.get('leads',self.leads)); worker_cap=min(self.workers_per_lead,caps.get('workers_per_lead',self.workers_per_lead)); total_cap=min(lead_cap*worker_cap,caps.get('workers_total',lead_cap*worker_cap))
         if worker_cap != self.workers_per_lead: raise ValueError('Scheduler requires 7 workers per lead; lower worker cap cannot preserve bundle coherence')
-        running=r['running']; busy={x['job'] for x in running}; pool={x['id'] for x in self.ready() if x['runnable'] and x['id'] not in busy}
+        running=r['running']; busy={x['job'] for x in running}; pool={x['id'] for x in self.ready() if x['runnable'] and x['id'] not in busy and self.priors[x['consumer']] > 0}
         waiting = {k: self.globality.runtime_waits(self.jobs[k], busy) for k in pool}
         waiting = {k: v for k, v in waiting.items() if v}
         pool -= set(waiting)
@@ -211,8 +211,9 @@ class LaneQueue:
                     b['value']=b['raw_value']/(1+0.75*consumer_leads[c]);bundles.append(b)
             if not bundles: break
             b=max(bundles,key=lambda x:(x['value'],self.priors[x['consumer']],x['consumer']))
-            while any(x['lead']==f'luna-lead-{next_id}' for x in leaders): next_id+=1
-            lead=f'luna-lead-{next_id}'; next_id+=1; consumer_leads[b['consumer']]+=1
+            prefix=self.policy['model'].lower()
+            while any(x['lead']==f'{prefix}-lead-{next_id}' for x in leaders): next_id+=1
+            lead=f'{prefix}-lead-{next_id}'; next_id+=1; consumer_leads[b['consumer']]+=1
             for j in b['jobs']:
                 pool.remove(j['id']); proposed.append(self._proposal(lead,j,b['consumer'],b['anchor_package'],b['value']))
             leaders.append({'lead':lead,'consumer':b['consumer'],'running':0,'proposed':len(b['jobs']),'anchor_package':b['anchor_package'],'universal_target':b['universal_target'],'bundle_value':round(b['value'],4)})
@@ -222,7 +223,7 @@ class LaneQueue:
                 'allocation_by_consumer':dict(Counter(x['consumer'] for x in proposed)),'allocation_by_lane':dict(Counter(x['lane'] for x in proposed)),'unfilled_workers':max(0,min(target,total_cap)-used),'needs_replenishment':used < min(target,total_cap),'agents_launched':0}
 
     def _proposal(self,lead,j,consumer,anchor,bundle_value):
-        return {'lead':lead,'consumer':consumer,'universal_target':self.globality.target(j),'anchor_package':anchor,'job':j['id'],'lane':j['lane'],'package':j['package'],'model':'Luna','output':j['output'],'job_value':round(self.job_value(j),4),'bundle_value':round(bundle_value,4)}
+        return {'lead':lead,'consumer':consumer,'universal_target':self.globality.target(j),'anchor_package':anchor,'job':j['id'],'lane':j['lane'],'package':j['package'],'model':self.policy['model'],'output':j['output'],'job_value':round(self.job_value(j),4),'bundle_value':round(bundle_value,4)}
 
     def health(self, runtime=None):
         r=runtime or self.runtime(); d=self.dispatch(r); ready=Counter(x['consumer'] for x in self.ready() if x['runnable'])

@@ -1,0 +1,11 @@
+{
+  "base": "d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa",
+  "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "candidate_copy": "Byte-for-byte copy of the independently reviewed temporary candidate.",
+  "files": {
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md": "2c84c5e115143201187d00f87aa1aa4b09e4b49802a49fc23093ff7fbdbdab61",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md": "7317f6e80cb6a2a1d4c73e755bc9f214584437a28eae714b743923495dab848f",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review-freeze.json": "738aee83962a182476e387bc8cc9b0088fbc5793e290b365cff3a3c63f11eb37",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/author-input-freeze.json": "b41f75d2369725cee6d8bd54d115d5ed0b4d382fc4f4a14d040f659f71c06303"
+  }
+}

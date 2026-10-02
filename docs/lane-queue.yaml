@@ -2,7 +2,7 @@ version: consumer-bundles-v1
 output_prefix: research/jobs
 
 # Only manual scheduling input. Reassess at strategy review / replenishment.
-# 0 = park unless capacity would otherwise go unused; 5 = highest current JC2 leverage.
+# 0 = park; do not refill unused capacity with this consumer. 5 = highest current JC2 leverage.
 # Reassessed 2026-09-25 (replenishment after the 25 September batches; see proof-graph metadata.last_replenishment):
 #   W16_SCOPE_ASSEMBLY 5->4: only compatibility ledgers and scoped no-gos arrived, no producer.
 #     Correction 2026-09-26: conditional multi-prime exclusion needs no universal r>=2 theorem;
@@ -29,30 +29,33 @@ output_prefix: research/jobs
 # No fixed target quotas, second score, or proof-status promotion is introduced.
 # Controller strategy review 2026-10-02: B0_NEW_GLOBAL_INPUT remains 5 after
 # uniform mixed-family exclusion and three fresh reviews; other priors unchanged.
+# Controller strategy pivot 2026-10-02: park existing conditional/local consumers.
+# B0 admits distinct whole-source mechanisms; unused capacity stays unused.
+# Sol replaces Luna by explicit user instruction. No theorem status changes.
 leverage_prior:
-  W16_INTEGRALITY: 5
-  W16_SCOPE_ASSEMBLY: 5
-  UFC_SIGN: 2
-  UFC_CONSUMPTION: 1
-  SOURCE_AUTOMORPHISM: 1
-  COVERING_SOURCE_COVERAGE: 2
-  COVERING_R4_RESIDUAL: 3
-  COVERING_R6_RESIDUAL: 2
-  COVERING_R7_RESIDUAL: 2
-  COVERING_CASE_ASSEMBLY: 2
-  COVERING_ROW8C_GATE: 1
-  ROW8C_GEOM_CONSUMPTION: 2
-  NORMALIZER_DIVISOR_BRIDGE: 2
-  ROW8C_CONNECTOR: 1
-  ROW8C_TOPO_SCOPE: 1
+  W16_INTEGRALITY: 0
+  W16_SCOPE_ASSEMBLY: 0
+  UFC_SIGN: 0
+  UFC_CONSUMPTION: 0
+  SOURCE_AUTOMORPHISM: 0
+  COVERING_SOURCE_COVERAGE: 0
+  COVERING_R4_RESIDUAL: 0
+  COVERING_R6_RESIDUAL: 0
+  COVERING_R7_RESIDUAL: 0
+  COVERING_CASE_ASSEMBLY: 0
+  COVERING_ROW8C_GATE: 0
+  ROW8C_GEOM_CONSUMPTION: 0
+  NORMALIZER_DIVISOR_BRIDGE: 0
+  ROW8C_CONNECTOR: 0
+  ROW8C_TOPO_SCOPE: 0
   B0_NEW_GLOBAL_INPUT: 5
-  RNS_SCOPE_ASSEMBLY: 1
-  G14_GLOBAL_INPUT: 1
-  G14_SCOPE_ASSEMBLY: 1
-  NEWTON_SOURCE_MARKS: 1
-  NEWTON_LINK: 1
-  OPEN_SURFACE: 1
-  VALUATIVE_DYNAMICS: 1
+  RNS_SCOPE_ASSEMBLY: 0
+  G14_GLOBAL_INPUT: 0
+  G14_SCOPE_ASSEMBLY: 0
+  NEWTON_SOURCE_MARKS: 0
+  NEWTON_LINK: 0
+  OPEN_SURFACE: 0
+  VALUATIVE_DYNAMICS: 0
   POISSON_CANDIDATE_ADMISSION: 0
   POISSON_DECODE_VERIFY: 0
   KALIMAN_NODROP: 0

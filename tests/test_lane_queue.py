@@ -27,6 +27,12 @@ class T(unittest.TestCase):
  def setUp(self):self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name);self.st,self.priors=fixture(self.root);self.q=LaneQueue(self.st)
  def tearDown(self):self.tmp.cleanup()
  def test_valid(self):self.assertEqual(self.q.validate()['errors'],[])
+ def test_sol_dispatch(self):
+  self.q.policy['model']='Sol';self.assertEqual(self.q.validate()['errors'],[])
+  d=self.q.dispatch();self.assertTrue(all(x['model']=='Sol' and x['lead'].startswith('sol-lead-') for x in d['proposed']))
+ def test_parked_consumers_never_fill_capacity(self):
+  self.q.priors={c:0 for c in self.q.priors};d=self.q.dispatch()
+  self.assertEqual(d['proposed'],[]);self.assertEqual(d['unfilled_workers'],49)
  def test_exact_7x7(self):
   d=self.q.dispatch();self.assertEqual((len(d['leaders']),d['proposed_count'],d['unfilled_workers']),(7,49,0));self.assertTrue(all(x['proposed']==7 for x in d['leaders']))
  def test_each_lead_one_consumer(self):

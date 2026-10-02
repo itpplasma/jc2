@@ -2,7 +2,9 @@
 
 ## Scheduling
 
-Execution is always 7 Luna leads x 7 workers. The only manual scheduling datum
+Execution is 7 Sol leads x 7 worker obligations, following Chris's explicit
+2026-10-02 model override. Existing Luna evidence retains its provenance.
+The only manual scheduling datum
 is `leverage_prior[CONSUMER]` in `docs/lane-queue.yaml`, an integer 0-5.
 Review it at strategy review or replenishment. It measures expected leverage
 on JC2, not a success probability or theorem status.
@@ -130,7 +132,7 @@ The controller works on the escalated gap directly, synthesizes results across
 consumers, and chooses the next distinct mechanism or substantive repair.
 Bounded worker subquestions may support that investigation; strategy ownership,
 queue admission, shared-state integration and promotion remain with the
-controller. Fresh independent Luna review still precedes decisive mathematical
+controller. Fresh independent Sol review still precedes decisive mathematical
 promotion. Escalation is not theorem evidence or approval to change a source
 hypothesis.
 

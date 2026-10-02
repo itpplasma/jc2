@@ -1,13 +1,13 @@
 ---
 execution:
   bank: docs/lane-queue.yaml
-  model: Luna
+  model: Sol
   leads: 7
   workers_per_lead: 7
 ---
 # JC2 execution
 
-Execution is fixed: seven Luna leads with seven workers each. The scheduler
+Execution is fixed: seven Sol leads with seven worker obligations each. The scheduler
 chooses coherent consumer bundles automatically; lanes are namespaces only.
 
 The only manual scheduling input is `leverage_prior` in

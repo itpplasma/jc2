@@ -8,9 +8,8 @@ scope: Prospective universal RNS route; new joint source input must precede glob
 baseline: Clean-point Delta=e/gcd(e,I)-1 and arbitrary-order local controls survive. No pointwise sign theorem or
   complete RNS scope assembly is available.
 boundary: Do not retry a factorwise adjunction sign, a Hamiltonian-every-layer assertion, or extrapolate bounded
-  expansions to every source. Before further g=1 or g=2 literal RNS counterexample
-  continuation, obtain fresh review of the exact Moskowicz source adapter in the
-  coefficient-coupling capsule. Preserve frozen packets; no parent is promoted.
+  expansions to every source. The independently reviewed literal RNS source adapter excludes g=1,2;
+  continue only complete g>=3 counterexample sources and preserve frozen packets. No parent is promoted.
 packages:
 - id: joint-factor-divisors
   target: Find a cross-factor divisor constraint absent from localized adjunction identities.
@@ -34,33 +33,36 @@ packages:
     normalization-cross:
       task: Compare the normalization of a product of factors with the product of their normalizations and locate an
         actual-source conductor obstruction.
-      state: narrowed
+      state: done
       next_test: Review the complete marked conductor correction Delta_target=(d-3)ell-c-v(a). Preserve every branch
         and the original T; clearing denominators changes this defect.
       result: research/jobs/B0/joint-factor-divisors/normalization-cross/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/joint-factor-divisors/normalization-cross/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
     residue-cross:
       task: Couple residue maps of different RNS factors through their common target coordinates and test whether ramification
         assignments remain independent.
-      state: narrowed
+      state: done
       next_test: Fresh independent Luna review of the repaired control retaining the entire affine carrier, exact periods,
         cusps and primitive field while R_fin=2. Then require a hypothesis using the original polynomial plane.
       result: research/jobs/B0/joint-factor-divisors/residue-cross/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/joint-factor-divisors/residue-cross/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
     pole-cross:
       task: Use the complete pole divisor of both original outputs to constrain simultaneous positive adjunction contributions
         on different factors.
-      state: narrowed
+      state: done
       next_test: Review the complete resolution and uniform carrier-jet repair. The original affine x=0 pole is the
         missing global condition; prove a source restriction that detects it before further lifting.
       result: research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
     unit-cross:
       task: Test whether the trivial unit group of the original affine plane prevents a candidate factorwise assignment
         from gluing globally.
@@ -106,13 +108,14 @@ packages:
     dual-module:
       task: Use duality on the same finite source module to compare different and conductor contributions without assuming
         a perfect global pairing.
-      state: narrowed
+      state: blocked
       next_test: Fresh independent Luna review of Hom_R(S,R) nonzero iff S is finite, under the exact Noetherian finite-field-extension
         hypotheses. Do not use existence of this dual as a new properness input.
       result: research/jobs/B0/global-differential-lattice/dual-module/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/global-differential-lattice/dual-module/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
     connection-cross:
       task: Test whether the two Keller Hamiltonian derivations preserve a finite cross-factor lattice, explicitly exposing
         the missing denominator bound.
@@ -123,13 +126,14 @@ packages:
     exact-forms:
       task: Compare global exactness of source differential forms with factorwise exactness and identify any nonzero
         obstruction class.
-      state: narrowed
+      state: blocked
       next_test: Fresh independent Luna review of the complete retained-cusp control after the symplectic shear. Exact
         canonical form alone does not exclude the displayed positive defects; any repair must use original-plane polynomiality.
       result: research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
     module-falsifier:
       task: Construct a complete algebraic module control with the proposed local data and determine the exact additional
         source condition it violates.
@@ -169,9 +173,8 @@ packages:
       task: Use the reviewed common-source Laurent gap and complete polynomial remainder equations to produce
         a lawful source reduction or a finite-target ramification obstruction, retaining all RNS parameters
         and edge cases.
-      state: narrowed
-      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md
-      candidate: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/result.md
+      state: done
+      result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md
       next_test: >-
         Fresh independent review passes the literal RNS source-degree adapter:
         g=1,2 are inverse cases, including the entire primitive 2:3,g=1 endpoint.
@@ -179,23 +182,30 @@ packages:
         Preserve all frozen conditional proofs and running packets. The uniform heavy-axis exclusion
         remains available; primitive-H N=1 does not imply g=1, and canonical N>1 remains.
         Retain q=1/resonant and symmetric cases and all source/marked-center adapters.
+        In primitive-H N=1,p>q>=2, the fresh reviewed actual U,V cancellations yield
+        C(M,xy) inside the initial source field and e0*f0<=p-q at ordinary infinity.
+        Use both polynomials to constrain every other extension via the actual cyclic
+        source carrier; do not evaluate the formal root on those branches. The initial-field
+        inclusion is one-way and this is not a mu upper bound or source exclusion.
         The reviewed weighted-Euler controls require a new implication using both full polynomial
         eigenoutputs and whole-plane node structure. Polynomial E,H,PQ or regularity of a saturated
         foliation alone cannot control the unsaturated field at finite missing marks. Test any
         source-polynomial repair against the centered degree-n Laurent control; bare local finiteness
         is only a conditional consumer, not an admitted producer.
         The marked conductor upper bound and all parent conclusions are still open.
-      review_policy: The fresh Luna review certifies the literal degree adapter only;
-        each new global contradiction or source reduction still needs independent review.
-      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/review-luna-20261002.md
+      review_policy: Fresh Luna reviews certify the degree adapter and the all-g primitive-H necessary
+        constraints only; each new global contradiction or source reduction still needs independent review.
+      review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
     source-normal-form:
       task: Test whether a legal source change can simplify the joint extension equations while preserving the full
         factor and boundary marking.
-      state: narrowed
+      state: blocked
       result: research/jobs/B0/rns-polynomial-extension/source-normal-form/low-first-20260926/result.md
       next_test: Compare different target recenterings on a common refinement, with a proved divisor and normalization
         transition law; same-fiber translation alone preserves the defect.
       review: research/coord-20260926/low-first-integration/b0/review.md
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
     normalizer-finite:
       task: Determine the finite-normalizer criterion actually needed for the decoded source pair, distinguishing finite
         normalization from finite polynomial map.
@@ -220,13 +230,14 @@ packages:
     intersection-lattice:
       task: Analyze integral realizability of the complete RNS boundary intersection lattice with all cross-factor incidence
         constraints fixed.
-      state: narrowed
+      state: done
       next_test: Review the complete local complementary-branch resolution and its precise partial-global scope. A new
         global inequality must account for every remaining intersection on the original source.
       result: research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
     positive-cone:
       task: Test whether an actual-source effective cone inequality rules out a positive sign profile that survives
         numerical intersection equalities.
@@ -237,13 +248,14 @@ packages:
     degree-tradeoff:
       task: Derive a joint tradeoff between residue degrees and boundary discrepancies rather than an unsupported absolute
         degree ceiling.
-      state: narrowed
+      state: blocked
       next_test: Review the pointwise residual-branching/conductor identity, then isolate an original-plane polynomial
         constraint not already equivalent to that identity.
       result: research/jobs/B0/nonlinear-sign-mechanisms/degree-tradeoff/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/nonlinear-sign-mechanisms/degree-tradeoff/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
     monodromy-sign:
       task: Connect the full marked monodromy action to simultaneous sign contributions and test whether group data
         adds a source-specific restriction.
@@ -259,23 +271,25 @@ packages:
     nonlinear-eliminate:
       task: Eliminate a finite exact cross-factor system and test whether a discovered identity extends structurally
         to arbitrary factor degree.
-      state: narrowed
+      state: done
       next_test: Fresh independent Luna review of the uniform deg_y(P)=2, odd deg_y(Q) exclusion, including coefficient
         polynomiality and exceptional degrees. It is not an unrestricted Keller-source theorem.
       result: research/jobs/B0/nonlinear-sign-mechanisms/nonlinear-eliminate/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/nonlinear-sign-mechanisms/nonlinear-eliminate/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
     sign-countercontrol:
       task: Seek an exact non-Keller global control for each proposed nonlinear sign mechanism and identify the missing
         whole-plane assumption.
-      state: narrowed
+      state: done
       next_test: Review the exact all-factor period detector and its repaired control. Then derive a restriction from
         the same complete polynomial source beyond exact periods; residue cancellation alone is insufficient.
       result: research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md
       review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
         the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
 - id: rns-new-input-comparison
   target: Connect new cross-factor candidates to successful scoped mechanisms without silently transferring them.
   consumer: B0_NEW_GLOBAL_INPUT
@@ -308,11 +322,12 @@ packages:
     source-change-compare:
       task: Test protected source changes against the complete RNS marking and identify whether their degree reduction
         preserves the sign consumer.
-      state: narrowed
+      state: blocked
       result: research/jobs/B0/rns-new-input-comparison/source-change-compare/low-first-20260926/result.md
       next_test: Transport every source factor and boundary marking under an explicit legal coordinate change, including
         the sign consumer equations.
       review: research/coord-20260926/low-first-integration/b0/review.md
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
     valuation-compare:
       task: Relate cross-factor boundary valuations to the map's dynamical action, with explicit checks that the relevant
         factors survive iteration.
@@ -382,3 +397,73 @@ packages:
       target.
     rns-audit: Independently audit the complete source-to-inverse chain and reject any sign-to-JC2 implication missing
       a scope bridge.
+
+- id: source-global-sol-20261002
+  target: Controller investigation of distinct full-source mechanisms after conditional-consumer exhaustion.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: No unbounded implication changes after the source hypotheses and all missing places are restored.
+  jobs:
+    dmodule-quotient:
+      state: done
+      task: Use the full polynomial source to prove or falsify a compact-support obstruction in the acyclic
+        quotient S/R, retaining algebra multiplication and both lifted derivatives.
+      first_falsifier: Generic flatness, middle-extension acyclicity or purity is substituted for a finite
+        multiplicative derivative-stable lattice.
+      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
+        filler.
+      outcome: "No finiteness producer: ordinary acyclicity does not remove dual boundary torsion or compact-support obstruction."
+    whole-pencil:
+      state: done
+      task: Determine the global relative de Rham obstruction to a polynomial mate over the complete two-parameter
+        pencil, distinguishing fibrewise primitives from a uniform polynomial primitive.
+      first_falsifier: A rational constant-J open-plane family satisfies the proposed bridge while lacking
+        whole-plane extension.
+      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
+        filler.
+      outcome: "No whole-source producer: coherent canonical exactness leaves finite-mate missing branches and relative module obstructions."
+    critical-fibre:
+      state: done
+      task: Test whether the complete all-center cusp critical scheme and infinity vanishing-cycle lattice
+        impose an allocation beyond the original etale cover monodromy.
+      first_falsifier: The all-center nilpotent critical family merely reproduces the original sheet permutation
+        cover.
+      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
+        filler.
+      outcome: "No new allocation: critical-family coherence reproduces cover monodromy and complete contacts give degree conservation."
+    normalization-boundary:
+      state: done
+      task: Derive a source-produced restriction on the complete missing-boundary lattice beyond the free
+        class group, using exact singular topological corrections and ramification support.
+      first_falsifier: A smooth rational finite cover containing open A2 preserves the proposed lattice constraint
+        but has retained ramification.
+      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
+        filler.
+      outcome: "No Keller-specific ramification allocation: topology and Chern ledgers retain unresolved infinity contact flags."
+    euler-family:
+      state: narrowed
+      outcome: "The all-positive one-zero claim remains unproved and unfalsified. Exact rational companion and nonconstant saturation divisor are checked; component multiplicity does not by itself imply a whole multiple fiber."
+      next_test: "For primitive H=F/G, d=gcd(GF_y-FG_y,FG_x-GF_x), use d*div(W)-W(d)=(r+s)/lambda*d^2 and the complete positive-node base set to prove a one-base-point theorem or exhibit a whole-plane all-hypothesis counterexample. Preserve every infinity flag; no finite ansatz or completeness assumption."
+      task: Test full polynomial rational-integrable constant-divergence fields with only identical positive
+        finite nodes for a forced zero count or completeness theorem.
+      first_falsifier: An exact whole-plane field has two such nodes or finite-time escape while preserving
+        rational integrability and the full zero conditions.
+      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
+        filler.
+    source-descent:
+      state: done
+      task: Prove the exact initial algebra of the primitive-H all-g source and locate every remaining extension
+        of the ordinary-degree valuation, with mixed and N>1 residuals explicit.
+      first_falsifier: A claimed equality uses cancellation among equal initials, or a one-place identity
+        is summed as a bound on mu.
+      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
+        filler.
+      result: research/jobs/B0/sol-global-descent-20261002/primitive-h-audit.md
+      review: research/jobs/B0/sol-global-descent-20261002/adversarial-degree-delay.md
+    adversarial-global:
+      state: done
+      task: Independently reconstruct the strongest frozen global producer or scope-changing control, preserving
+        which whole-source rows each exact countercontrol drops.
+      first_falsifier: A weakened rational or branched model is incorrectly reported as a Keller counterexample.
+      note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
+        filler.
+      outcome: "Scoped controls preserve full pencil or differential data while exposing exactly the missing source-extension or multiplicative-lattice premise."

@@ -136,26 +136,24 @@ metadata:
       Keller-source realizations.
   last_strategy_round:
     date: '2026-10-02'
-    base: 70ba71815804c3649a44be6be37e56e8fcd9eea0
-    path: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/result.md
-    method: Current root/controller investigates escalated gaps and owns strategy, replenishment and promotion;
-      fresh independent Luna reviews certify the literal degree adapter and repaired Euler packet at exact frozen inputs.
-    outcome: The literal RNS source-degree adapter excludes g=1,2 uniformly. A centered degree-n Laurent
-      control retains polynomial E,H,PQ and has complete finite missing ramification r(n-1); separate P
-      polynomiality fails at one affine divisor. Positive plane nodes and even entire analytic flow do
-      not imply local finiteness. No source-global producer or parent theorem is closed.
-    admission: A live tactic must name its exact terminal consumer, actual polynomial-source hypotheses,
-      every relevant prime/branch, global support or termination requirement, first missing implication
-      and hostile falsifier. Local compatibility, a JC2-equivalent restatement, or an idea count supplies
-      no proof progress.
-    next: Investigate whether both full polynomial eigenoutputs and whole-plane positive nodes constrain
-      the missing-boundary time field; foliation saturation alone does not. Retain complete g>=3 sources,
-      canonical N>1, q=1/resonant cases and every source/marked-center adapter. B0 leverage prior remains 5.
-      Do not admit bare local finiteness as a producer or refill exhausted mechanisms to occupy capacity.
+    base: d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa
+    path: research/jobs/B0/sol-global-descent-20261002/primitive-h-audit.md
+    method: Current root controller redirected seven Sol teams from conditional consumers to distinct full polynomial-source
+      mechanisms; fresh independent Sol reconstruction precedes promotion.
+    outcome: Primitive-H N=1,p>q>=2,g>=3 now has an exact initial-ring basis, ordinary summand e0*f0=p-q, and
+      unique both-polar extension. All extra extensions are mixed. Full-pencil and differential-module controls
+      isolate missing whole-source extension rather than supplying it. No inverse, global marked conductor allocation
+      or terminating descent was proved.
+    admission: Existing conditional consumers are parked at leverage_prior zero; zero never supplies capacity
+      filler. Completed B0 reviews are done, stale retries blocked. Seven genuine source-global capsules replace
+      local repeats.
+    next: Test polynomial rational-integrable constant-divergence fields with only identical positive nodes for
+      a forced one-zero theorem. Actual Keller Euler fields have mu such nodes. Preserve all infinity places
+      and require a whole-plane all-hypothesis falsifier. Continue mixed-extension constraints under exact primitive-H
+      source, retaining q=1,N>1 complements.
     proof_status: JC2_RESOLUTION, INVERSE_THEOREM and B0_NEW_GLOBAL_INPUT remain OPEN.
-    path_audit: The degree adapter and uniform controls independently reconstructed by separate Luna reviewers;
-      the Euler normalization received an explicit birationality repair and confirmation. Strategy
-      and integration stay with the current controller, not Astra.
+    path_audit: Independent Sol audit reconstructs exact all-g monic basis, residue field, degree floor and both-polar
+      selector; old evidence and review provenance preserved.
   recent_archives:
   - commit: b775757ade3146f55419d91afece47b21883e3cf
     path: docs/proof-graph.yaml
@@ -2705,6 +2703,69 @@ nodes:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-original.patch
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-repaired.patch
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/weighted-euler-globalization-20261002/candidate-final.patch
+- id: B0_PRIMITIVE_H_ALL_G_INITIAL_FIELD_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: >-
+    For every actual strict common-gap primitive-H source with d=rg,e=sg,
+    g>=3, coprime 1<r<s and p>q>=2, the polynomial cancellations
+    U=Q^r-beta^r*P^s and V=U^d-alpha^d*P^n, n=g(rs-r-s)+1,
+    have the proved nonzero initial forms alpha*M^n and
+    -d*alpha^(d-1)*gamma*xy*M^(dn-1). Consequently C(M,xy) is
+    contained in Frac(gr R). For the ordinary-infinity summand,
+    e0 divides gcd(p+q,2), f0 divides (p-q)/gcd(p+q,2), and
+    e0*f0<=p-q. Every integer formal root power has zero double residue.
+  boundary: >-
+    This is a uniform necessary source restriction, not an exclusion or
+    termination theorem. The initial-field inclusion is one-way. Other
+    extensions remain and the local bound is not an upper bound on mu.
+    The formal root is never assumed in L or evaluated on another branch.
+    The M^-1 kernel resonance survives. J(P,U)=r*kappa*Q^(r-1)
+    supplies no Keller replacement. Canonical N>1 and q=1 remain outside
+    this statement. All terminal and marked-conductor obligations stay open.
+  next_test: >-
+    Use the actual U,V and cyclic source carrier to constrain the remaining
+    ordinary-infinity extensions in this same primitive-H source. A proposed
+    mixed-coefficient contradiction or degree decrease must use both full
+    polynomial outputs, preserve all extensions, and prove its terminal gain.
+    Do not import the g=1 exact initial field or replacement equations.
+  evidence_refs: [B0_GENERAL_GAP_HAMILTONIAN, B0_COMMON_GAP_CYCLIC_ROOT_CARRIER, B0_RNS_SOURCE_DEGREE_FILTER]
+  review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md
+  source_ref: d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa
+  source_patch_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  files:
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review-freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/author-input-freeze.json
+  - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/durable-input-manifest.json
+- id: B0_PRIMITIVE_H_ALL_G_EXACT_INITIAL_RING
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  statement: For every actual primitive-H N=1 strict common-gap source with d=rg,e=sg,g>=3, coprime 1<r<s and
+    p>q>=2, n=g(rs-r-s)+1, the embedded initial ring equals C[M^d,M^e,M^n,xy*M^(gn-1)]. A source-produced monic
+    Q-degree d cancellation gives a canonical basis with pairwise distinct initial monomials. Thus the ordinary-infinity
+    indices are exactly e0=gcd(p+q,2), f0=(p-q)/e0. It is the unique both-polar extension; every extra extension
+    has one coordinate pole and one nonpole. Every polynomial Keller replacement preserving K has total degree
+    at least (d+e)(p+q).
+  boundary: This supplies necessary source structure, not a source exclusion or inverse. Only mu>=p-q follows;
+    mixed extensions, including zero-order edges, are unbounded. Canonical N>1 and q=1 are not admitted. Formal
+    root series are transferred to actual finite polynomial support before valuation; the root is never evaluated
+    on mixed branches.
+  next_test: Use both full source outputs to constrain every mixed extension or produce a lawful field-changing
+    descent with noninverse transport; exact initial field and one ordinary summand do not yield a mu upper
+    bound.
+  evidence_refs:
+  - B0_PRIMITIVE_H_ALL_G_INITIAL_FIELD_BOUND
+  - B0_GENERAL_GAP_HAMILTONIAN
+  - B0_COMMON_GAP_CYCLIC_ROOT_CARRIER
+  review: research/jobs/B0/sol-global-descent-20261002/adversarial-degree-delay.md
+  source_ref: d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa
+  source_patch_sha256: 3e22c72aedc2a206dc029a0cb01c060215256b090ff3b1d64ce9238b6d088229
+  files:
+  - research/jobs/B0/sol-global-descent-20261002/primitive-h-audit.md
+  - research/jobs/B0/sol-global-descent-20261002/all-valuations.md
+  - research/jobs/B0/sol-global-descent-20261002/adversarial-degree-delay.md
+  - research/jobs/B0/sol-global-descent-20261002/controller-input-freeze.json
+  - research/jobs/B0/sol-global-descent-20261002/review-input.patch.gz
 - id: B0_NEW_GLOBAL_INPUT
   status: OPEN
   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
@@ -2734,8 +2795,10 @@ nodes:
     positive retained nodes and saturated-foliation regularity alone are insufficient. The whole-source
     contradiction remains missing.
   evidence_refs:
+  - B0_PRIMITIVE_H_ALL_G_EXACT_INITIAL_RING
   - B0_RNS_SOURCE_DEGREE_FILTER
   - B0_WEIGHTED_EULER_GLOBALIZATION_NOGO
+  - B0_PRIMITIVE_H_ALL_G_INITIAL_FIELD_BOUND
   - B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
   - B0_GENERAL_GAP_HAMILTONIAN
   - B0_ACTUAL_INVARIANT_LINE

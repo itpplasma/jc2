@@ -1,0 +1,16 @@
+{
+  "base": "d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa",
+  "review_tracked_patch": "research/jobs/B0/sol-global-descent-20261002/review-input.patch.gz",
+  "review_tracked_patch_sha256": "3e22c72aedc2a206dc029a0cb01c060215256b090ff3b1d64ce9238b6d088229",
+  "exact_inputs": {
+    "research/jobs/B0/sol-global-descent-20261002/primitive-h-audit.md": "56996341659d9166673ba0f27a790854b4fbb117dfd6e61738acf12786487c64",
+    "research/jobs/B0/sol-global-descent-20261002/all-valuations.md": "3604ef49df23f068a1067ba85ea135d8a9420d7dcef16798e6705010a70343ad",
+    "research/jobs/B0/sol-global-descent-20261002/adversarial-degree-delay.md": "3301741b8946176c3218a88d2744dc850690b032fe94e6c18506aeab2895be21",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md": "2c84c5e115143201187d00f87aa1aa4b09e4b49802a49fc23093ff7fbdbdab61",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md": "3d7009f1f953e2bb23195a186ff38a2852fce0a4a8089556cb3987e224ee7d47",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/coupled-gap-primitive-root-20261002/two-infinity-gap.md": "ef3e8842dc56f4fa86f1ac02497413e3a9dc2093ff262fba4bf76d1a6f52e522"
+  },
+  "scope": "N=1,p>q>=2,g>=3, actual polynomial Keller source; other extensions not excluded; no mu upper bound.",
+  "patch_encoding": "gzip; review_tracked_patch_sha256 hashes decompressed exact bytes",
+  "compressed_patch_sha256": "7700a13dff9b78120efe7306a87820138106dc5ff1feb4d45e09b11d8a390923"
+}

@@ -1,0 +1,9 @@
+{
+  "base": "d46fc18d652f2a6f57e1b1d9c25c9ca5264896fa",
+  "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inputs": {
+    "/var/folders/l3/rxm2y4_d3gq1p8kqg20nlz340000gn/T/jc2-parallel-20261002-3ilonc18/primitive-h-all-g-candidate.md": "2c84c5e115143201187d00f87aa1aa4b09e4b49802a49fc23093ff7fbdbdab61",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/general-hamiltonian.md": "3d7009f1f953e2bb23195a186ff38a2852fce0a4a8089556cb3987e224ee7d47",
+    "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-source-carrier.md": "595956da261161ea42474646a6a35ffadc63b3fc765e9b2abbd5e44f2f5fb950"
+  }
+}
