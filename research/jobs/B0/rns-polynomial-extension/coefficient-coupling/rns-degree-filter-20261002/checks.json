@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "categories": {
+    "actual_keller_control": 2,
+    "closed_edge_degree": 3,
+    "corner_dominance": 71,
+    "equal_ratio_branch": 120,
+    "gcd_filter_controls": 120,
+    "parameter_dictionary": 120,
+    "polynomial_shear_degree": 3,
+    "polynomial_shear_inverse": 3,
+    "rejected_malformed_inputs": 3,
+    "rejected_overgeneralizations": 5,
+    "second_theorem_control": 1,
+    "shear_gcd": 120
+  },
+  "total_checks": 571,
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "scope": "Exact arithmetic, symbolic source maps and finite hostile controls; not a universal proof.",
+  "imported_theorems": "Moskowicz 1810.08202v2 Theorem 2.6; source proof retains its imports.",
+  "fresh_independent_review": "NOT RUN",
+  "repository_wide_gate": "NOT RUN"
+}

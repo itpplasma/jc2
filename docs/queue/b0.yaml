@@ -8,7 +8,9 @@ scope: Prospective universal RNS route; new joint source input must precede glob
 baseline: Clean-point Delta=e/gcd(e,I)-1 and arbitrary-order local controls survive. No pointwise sign theorem or
   complete RNS scope assembly is available.
 boundary: Do not retry a factorwise adjunction sign, a Hamiltonian-every-layer assertion, or extrapolate bounded
-  expansions to every source.
+  expansions to every source. Before further g=1 or g=2 literal RNS counterexample
+  continuation, obtain fresh review of the exact Moskowicz source adapter in the
+  coefficient-coupling capsule. Preserve frozen packets; no parent is promoted.
 packages:
 - id: joint-factor-divisors
   target: Find a cross-factor divisor constraint absent from localized adjunction identities.
@@ -169,16 +171,20 @@ packages:
         and edge cases.
       state: narrowed
       result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-pole-exclusion.md
-      next_test: Attack the surviving y-pole/x-zero extensions using the full polynomial W,A,B equations and
-        retained xy forcing. The reviewed derivative theorem excludes every x-pole/y-zero extension across
-        all literal RNS exponents; do not repeat that family or its sign-swapped single-function inequality.
-        In primitive 2:3, p>=5,D>=7 and deg A>4D/5, both W axes are nonconstant, and the henselian carrier
-        retains all principal-root transition ties. Local ef=p-q still proves only mu>=p-q; even uniqueness
-        does not prove inversion. Field-preserving replacements cannot lower total degree below 5D. A new
-        replacement must leave K and prove noninverse transport; W, two-generator constructions and affine
-        combinations are excluded. General canonical N>1 has an actual smooth cyclic source carrier with unchanged
-        mu and unchanged finiteness gap; use full joint P,Q polynomiality there. Preserve general r,s,g, q=1/resonant
-        and symmetric complements and the original marked-center adapter. All parents remain open.
+      candidate: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/result.md
+      next_test: First independently review the pinned literal RNS source-degree adapter against
+        Moskowicz 1810.08202v2 Theorem 2.6 and the existing W16 source-degree review.
+        In the actual closed rectangles the two leading-coefficient gcds are r*g and s*g;
+        their gcd is g and both reduced ratios agree. Thus g=1,2 are already inverse cases,
+        including the entire primitive 2:3,g=1 endpoint. Do not dispatch further such
+        counterexample descendants while this applicability audit is pending. Preserve all
+        frozen proofs and running packets. After review, work on the complete g>=3 source,
+        not an unproved transfer of the g=1 W,A,B system. The uniform heavy-axis exclusion
+        remains available; primitive-H N=1 does not imply g=1, and canonical N>1 remains.
+        Retain q=1/resonant and symmetric cases and all source/marked-center adapters.
+        The marked conductor upper bound and all parent conclusions are still open.
+      review_policy: Fresh independent Luna review is required for this RNS adapter before
+        graph promotion. The previous x-review below certifies only the x-pole theorem.
       review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-review.md
     source-normal-form:
       task: Test whether a legal source change can simplify the joint extension equations while preserving the full
