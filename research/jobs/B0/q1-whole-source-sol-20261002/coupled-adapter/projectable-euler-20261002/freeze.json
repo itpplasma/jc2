@@ -1,0 +1,59 @@
+{
+  "base_commit": "2730c71426958e809f44467015611518fec35fbc",
+  "claim": "A positive weighted Keller Euler lift preserving a known polynomial-coordinate subalgebra has an explicit polynomial inverse. Scalar weighted Wronskians in C[x] are impossible when both y-degrees are at least two. This excludes the entire admitted q=1 two-term-Phi N=1 sector for all g.",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "files_git_blob": {
+    "checks.json": "a35ef64ec76b59074f56e443f9e1733a198bf7ec",
+    "result.md": "1ad235b4018fe120aedb806dfa67b417c16aadd0",
+    "sources.md": "e60edccc4fa00e04b3af6eb89bd073816630c22c",
+    "verify.py": "eb264f6de01acc6d1239d08cb8738cba628cd491"
+  },
+  "files_sha256": {
+    "checks.json": "a5f35c7443600ab4b8cfb8174d26136ca7624caedd0e42f0e877fd02d4c5b7d9",
+    "result.md": "c86e96419104c8637082e1dcc8b157d3860eaa783a8f4bbef690c2f72b8c2211",
+    "sources.md": "bc363a972a15cce22716f8e413df4a1ce44e35fe9feb847c596e35f821656007",
+    "verify.py": "92c60cb761e1a1a1d067a3c4da3978709d1be9206741f64eb8a9abeedea9776c"
+  },
+  "gain": "Closes a whole unbounded full-source sector using the existing invariant-line mechanism with its missing projectability premise now supplied; not another necessary edge inequality.",
+  "inherited_mechanism": "Positive retained-zero eigenvalues and the invariant-line method are already in source-constraints-20261002/invariant-lines.md. The explicit projectable inverse and q=1 N=1 adapter are the present argument; novelty is not claimed.",
+  "nonclaims": [
+    "No independent agent or external review run",
+    "No canonical proof-graph or queue promotion",
+    "No assumed polynomial coordinate from a formal root",
+    "No replacement or overwriting of other workers evidence",
+    "No literature-priority claim"
+  ],
+  "owner": "B0/q1-whole-source-sol-20261002/coupled-adapter",
+  "quantifiers": "Theorem A: all actual polynomial plane Keller pairs, all positive integer Euler weights, at the actual coordinate-projectability hypothesis. Theorem B: arbitrary leading coefficients and arbitrary y-degrees >=2. Application C: all admitted q=1 sources with Phi=beta*T^e+c*T^(1-d), including g>=3, every algebraic edge root and arbitrary lower coefficients.",
+  "remaining": "No universal coordinate-projectability producer, no q=1 N>=2 closure, no q>=2 closure, no high-root degree upper bound or marked conductor allocation, no unrestricted JC2 theorem.",
+  "review_focus": [
+    "Every root of the projectable base field gives a retained zero; polynomiality of both outputs is used there.",
+    "Constant-base case, positivity and the reciprocal-residue count, without assuming completeness.",
+    "All resonances, including equal eigenvalues, and all four explicit inverse compositions.",
+    "Leading-y coefficient sign proof without monicity.",
+    "Full q1 gap yields actual polynomial projectability even with nonconstant S0(X).",
+    "Extra Phi terms and q>=2 produce nonzero y-degree contributions and are not removed."
+  ],
+  "source_blob_pins": {
+    "global_leading_cofactor": "4bf555c94715bd1fa2101b19085a41ac2acaf321",
+    "invariant_lines": "ae09b576515c8910e7bcb652c1e0ba62ab85900f",
+    "q1_source_adapter": "f91e6cab9d4aa0b64e2feff147c700149d7e6947",
+    "q1_source_audit": "398bcc5c221384111bcbf27bf4b45028ee186b1a",
+    "target": "de4fa08a07b74bb7659891830e1619e69a063f3c"
+  },
+  "status": "AUTHOR-PROOF; FRESH INDEPENDENT REVIEW NOT RUN",
+  "verification": {
+    "byte_compile": "PASS",
+    "command": "python verify.py --output checks.json",
+    "deterministic_replay": "PASS; reports byte-identical",
+    "independent_mathematical_review": "NOT RUN",
+    "inverse_examples": 28,
+    "inverse_identities": 112,
+    "python": "3.13.5",
+    "repository_wide_gate": "NOT RUN",
+    "scope": "Exact corroborating identities and controls, not certification of the universal proof.",
+    "status": "PASS",
+    "sympy": "1.14.0",
+    "total_checks": 340
+  }
+}

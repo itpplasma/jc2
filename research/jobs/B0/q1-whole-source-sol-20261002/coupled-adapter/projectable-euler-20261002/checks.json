@@ -1,0 +1,32 @@
+{
+  "checks_by_type": {
+    "affine_pole_retained": 3,
+    "degree_one_boundary": 8,
+    "full_eigenoutput": 56,
+    "full_gap_identity": 4,
+    "genuine_nonprojectable_control": 3,
+    "higher_N_not_excluded": 4,
+    "inverse_identity": 112,
+    "leading_coefficient_sign": 10,
+    "lift_divergence": 28,
+    "normal_form_identity": 56,
+    "one_output_control": 3,
+    "projectable_source": 28,
+    "rational_full_J_control": 3,
+    "rational_projectable_control": 3,
+    "rejected_gap_mutation": 4,
+    "rejected_rational_source": 3,
+    "rejected_resonance_deletion": 3,
+    "rejected_universal_selector": 3,
+    "resonance_control": 6
+  },
+  "four_identities_per_inverse": 4,
+  "independent_mathematical_review": "NOT RUN",
+  "inverse_examples": 28,
+  "rational_full_J_controls": 3,
+  "repository_wide_gate": "NOT RUN",
+  "scope": "Exact supporting identities, explicit inverse examples, and hostile controls; not universal theorem certification.",
+  "status": "PASS",
+  "total_checks": 340,
+  "unrestricted_JC2": "NOT PROVED"
+}
