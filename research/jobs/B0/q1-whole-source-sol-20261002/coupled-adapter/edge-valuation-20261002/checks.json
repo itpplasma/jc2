@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "counts": {
+    "actual_polynomial_sources": 6,
+    "arbitrary_cancellation_depth": 24,
+    "birational_toric_charts": 23,
+    "edge_free_root_counts": 48,
+    "edge_pole_degrees": 16,
+    "finite_source_residues": 12,
+    "high_root_filter": 16,
+    "key_basis_no_cancellation": 3631,
+    "precritical_key_arithmetic": 36,
+    "rational_field_tower": 2,
+    "rational_full_J_controls": 4,
+    "rejected_mutations": 7,
+    "single_root_all_stabilizers": 64,
+    "unbounded_edge_family": 32,
+    "universal_identities": 2,
+    "valuation_arithmetic": 396
+  },
+  "total_checks": 4319,
+  "scope": "Exact identities and bounded controls; not theorem certification.",
+  "valuation": "sigma=-deg_y, not ordinary total-degree infinity",
+  "independent_mathematical_review": "NOT RUN",
+  "repository_wide_gate": "NOT RUN",
+  "rational_controls": "Q has affine poles; not polynomial Keller sources."
+}

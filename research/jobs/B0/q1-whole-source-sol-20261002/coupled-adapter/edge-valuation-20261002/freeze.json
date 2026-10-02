@@ -1,0 +1,57 @@
+{
+  "status": "AUTHOR-PROOF; FRESH-INDEPENDENT-REVIEW-PENDING",
+  "base_commit": "4058277cc27768d0b3a31530b3d9734b52574062",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "owner": "B0/q1-whole-source-sol-20261002/coupled-adapter",
+  "new_valuation": "sigma=-deg_y; w_y=sigma restricted to K. Not ordinary total-degree infinity.",
+  "claim": "For any heavy-rectangle polynomial Keller source the other extensions of the coordinate-infinity restriction have y a pole at finite x-centres whose leading-coefficient multiplicity exceeds deg_y(P). On the complete q1 source, the visible residue degree and the exact high-root residual are computed for every finite Phi.",
+  "gain": "Excludes all low-multiplicity roots and off-edge centres for w_y. Computes kappa(w_y)=C((B_edge/a)^k), e_sigma=1, and mu=D_edge+Delta_high with D_edge=(k/g)*sum max(mult(A)-g,0).",
+  "quantifiers": "Universal heavy-rectangle lemma: arbitrary polynomial Keller pair with deg_x(P)>deg_y(P)>0 and pure top-x edge. Degree_y initial-field theorem: every admitted q1 source, all finite Phi, all g>=3, all critical stabilizers and algebraic edge roots; no degree cutoff.",
+  "source_blob_pins": {
+    "q1-source-adapter": "f91e6cab9d4aa0b64e2feff147c700149d7e6947",
+    "q1-source-audit": "398bcc5c221384111bcbf27bf4b45028ee186b1a",
+    "q1-key-algebra": "14cc9c5de0aa29ec10218a4450ee3d835da7d878",
+    "complete-terminal-facet": "d375925faac680ffcf0e005b7ce413d152e3ccce",
+    "terminal-root-discriminator": "86a38ddc429945b082373a1053352d095053d426",
+    "earlier-heavy-axis-lemma": "83d565d9cfc02c12ed175b1e185e43e6f33e47b9"
+  },
+  "files_sha256": {
+    "result.md": "f5cea80c35ce7b2c9ddd5ce51133de48a4962ee6eeff0fd2ba5a2f43198b464d",
+    "verify.py": "139902790b6a1990acd3ec69da2629ae9e85d3742ef047a1250870f4417b8893",
+    "checks.json": "83d96254baaa0b6957a6bdb91e76308ae3b78b7cfefd3c64a2171839fbd2607b"
+  },
+  "files_git_blob": {
+    "result.md": "3097355760b0f1c84330f7cbe9ec196dad076d92",
+    "verify.py": "55b55027afbd690ec43d774c597b83cf7e2022c6",
+    "checks.json": "c1dc44f6bc7a4d26f261277932a68a84c08c2cfe"
+  },
+  "verification": {
+    "command": "python verify.py --output checks.json",
+    "status": "PASS",
+    "exact_checks": 4319,
+    "byte_compile": "PASS",
+    "deterministic_replay": "PASS; second report byte-identical",
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "independent_mathematical_review": "NOT RUN",
+    "repository_wide_gate": "NOT RUN",
+    "development_note": "An initial structural-expression equality check was repaired to compare the normalized difference. No mathematical identity was changed."
+  },
+  "review_focus": [
+    "Divisorial two-form order and e_sigma=1 for the coordinate-infinity restriction",
+    "All three x-pole cases; strict root-multiplicity exclusion from the finite full-source residue",
+    "Critical polynomial for Psi rather than the final full-Phi key; exact degree_y coefficient",
+    "No leading-y cancellation in the full monic digit basis",
+    "Residue-field versus target-field distinction; full stabilizer k in the rational map degree",
+    "Complete DVR degree accounting, not an upper bound or a transfer to ordinary or finite-target valuations"
+  ],
+  "remaining": "Delta_high is not bounded or shown to vanish. No identification of individual ordinary-infinity places, no finite-target conductor sign, no q>=2 closure, and no unrestricted inverse.",
+  "nonclaims": [
+    "No independent agent or Sol review was run",
+    "No canonical graph or queue promotion",
+    "No assertion that F_edge(x) belongs to K",
+    "No global degree-one or JC2 conclusion",
+    "No erasure of prior evidence",
+    "No novelty priority claimed"
+  ]
+}
