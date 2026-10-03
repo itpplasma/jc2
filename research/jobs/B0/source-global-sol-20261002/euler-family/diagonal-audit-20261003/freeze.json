@@ -1,0 +1,19 @@
+{
+  "base_commit": "5c3bb93b93607e140cfd01f085c54f2943ba8b15",
+  "byte_identical_replay": "PASS",
+  "canonical_state_changed": false,
+  "compilation": "PASS",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "date": "2026-10-03",
+  "files_sha256": {
+    "checks.json": "062bb258786bcbb133b34ee0cdc2c9e8bc97965ad49ce242e7da6b934c6b5eea",
+    "result.md": "60959ddedfc6fa1f686f2eef249cd2b1a0e5c1d087787e47444e2ce5e8c5d0fa",
+    "sources.md": "ad98f17644849c39b92075878bb4cc1be113051d1ed85ae9e63daa1f8b24be55",
+    "verify.py": "f31e2f436bdc0e1293ebec68dacccf4efb2edc0acabffbdcab9fb43fa68f3ce1"
+  },
+  "independent_review": "NOT RUN",
+  "mathematical_status": "UNSUCCESSFUL UNIVERSAL-CLOSURE ATTEMPT; no new global obstruction",
+  "remote_write_performed": false,
+  "repository_wide_gate": "NOT RUN",
+  "supporting_checks": 420
+}
