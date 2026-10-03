@@ -1,0 +1,333 @@
+{
+  "arithmetic": "exact QQ polynomial, rational, Groebner and linear-rank operations",
+  "certificates": {
+    "formal_flow": "(x/(1-t*x), y*(1-t*x)^2); not polynomial at t != 0",
+    "generic_extension_cases": [
+      {
+        "a": 1,
+        "b": 1,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 1,
+        "b": 4,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 2,
+        "b": 1,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 2,
+        "b": 2,
+        "class_annihilator_power": 2
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "class_annihilator_power": 2
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "class_annihilator_power": 2
+      },
+      {
+        "a": 2,
+        "b": 5,
+        "class_annihilator_power": 2
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "class_annihilator_power": 2
+      },
+      {
+        "a": 3,
+        "b": 1,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "class_annihilator_power": 2
+      },
+      {
+        "a": 3,
+        "b": 3,
+        "class_annihilator_power": 3
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "class_annihilator_power": 3
+      },
+      {
+        "a": 3,
+        "b": 5,
+        "class_annihilator_power": 3
+      },
+      {
+        "a": 3,
+        "b": 6,
+        "class_annihilator_power": 3
+      },
+      {
+        "a": 4,
+        "b": 1,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 4,
+        "b": 2,
+        "class_annihilator_power": 2
+      },
+      {
+        "a": 4,
+        "b": 3,
+        "class_annihilator_power": 3
+      },
+      {
+        "a": 4,
+        "b": 4,
+        "class_annihilator_power": 4
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "class_annihilator_power": 4
+      },
+      {
+        "a": 4,
+        "b": 6,
+        "class_annihilator_power": 4
+      },
+      {
+        "a": 5,
+        "b": 1,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 5,
+        "b": 2,
+        "class_annihilator_power": 2
+      },
+      {
+        "a": 5,
+        "b": 3,
+        "class_annihilator_power": 3
+      },
+      {
+        "a": 5,
+        "b": 4,
+        "class_annihilator_power": 4
+      },
+      {
+        "a": 5,
+        "b": 5,
+        "class_annihilator_power": 5
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "class_annihilator_power": 5
+      },
+      {
+        "a": 6,
+        "b": 1,
+        "class_annihilator_power": 1
+      },
+      {
+        "a": 6,
+        "b": 2,
+        "class_annihilator_power": 2
+      },
+      {
+        "a": 6,
+        "b": 3,
+        "class_annihilator_power": 3
+      },
+      {
+        "a": 6,
+        "b": 4,
+        "class_annihilator_power": 4
+      },
+      {
+        "a": 6,
+        "b": 5,
+        "class_annihilator_power": 5
+      },
+      {
+        "a": 6,
+        "b": 6,
+        "class_annihilator_power": 6
+      }
+    ],
+    "r1_actual_automorphisms": [
+      {
+        "generic_ext_annihilator": 1,
+        "k": 2,
+        "m": 2,
+        "n": 4,
+        "nu": 3
+      },
+      {
+        "generic_ext_annihilator": 1,
+        "k": 3,
+        "m": 2,
+        "n": 6,
+        "nu": 5
+      },
+      {
+        "generic_ext_annihilator": 2,
+        "k": 2,
+        "m": 3,
+        "n": 7,
+        "nu": 5
+      },
+      {
+        "generic_ext_annihilator": 2,
+        "k": 3,
+        "m": 3,
+        "n": 10,
+        "nu": 8
+      }
+    ],
+    "whole_plane_point_defects": [
+      {
+        "coprime": false,
+        "degrees": [
+          2,
+          4,
+          6
+        ],
+        "groebner_basis": [
+          "Y**4 + 2*Y**2*Z",
+          "Z**2"
+        ],
+        "m": 2,
+        "nu": 2,
+        "point_length": 8,
+        "r": 2,
+        "s": 4
+      },
+      {
+        "coprime": false,
+        "degrees": [
+          3,
+          6,
+          9
+        ],
+        "groebner_basis": [
+          "Y**6 + 2*Y**3*Z**2",
+          "Z**3"
+        ],
+        "m": 3,
+        "nu": 3,
+        "point_length": 18,
+        "r": 2,
+        "s": 4
+      },
+      {
+        "coprime": false,
+        "degrees": [
+          4,
+          8,
+          12
+        ],
+        "groebner_basis": [
+          "Y**8 + 2*Y**4*Z**3",
+          "Z**4"
+        ],
+        "m": 4,
+        "nu": 4,
+        "point_length": 32,
+        "r": 2,
+        "s": 4
+      },
+      {
+        "coprime": false,
+        "degrees": [
+          5,
+          10,
+          15
+        ],
+        "groebner_basis": [
+          "Y**10 + 2*Y**5*Z**4",
+          "Z**5"
+        ],
+        "m": 5,
+        "nu": 5,
+        "point_length": 50,
+        "r": 2,
+        "s": 4
+      }
+    ]
+  },
+  "checks_by_group": {
+    "actual_J": 8,
+    "actual_degree_cancellation": 4,
+    "complete_reduced_factorization": 4,
+    "coprime_r1_point_defect_zero": 4,
+    "deformation_source_guard": 3,
+    "dvr_exact_sequence": 36,
+    "dvr_module_maps": 36,
+    "dvr_no_linear_section": 36,
+    "ext_class_annihilator_rank": 162,
+    "formal_flow_P_equation": 1,
+    "formal_flow_Q_equation": 1,
+    "formal_flow_exact_J": 1,
+    "formal_flow_has_pole": 1,
+    "full_cocycle_relation": 16,
+    "generic_class_nonzero": 4,
+    "hamiltonian_adapter_x": 12,
+    "hamiltonian_adapter_y": 12,
+    "homogeneous_determinant": 8,
+    "inverse_backward_x": 4,
+    "inverse_backward_y": 4,
+    "inverse_forward_P": 4,
+    "inverse_forward_Q": 4,
+    "jet_jacobian_exact": 11,
+    "jet_not_exact_keller": 11,
+    "jet_passes_only_declared_order": 11,
+    "linearized_keller": 12,
+    "noncoprime_scope_guard": 4,
+    "nonintegrable_determinant": 1,
+    "nonintegrable_rejected": 1,
+    "point_ideal_forward": 4,
+    "point_ideal_reverse": 4,
+    "polynomial_primitive_independence": 12,
+    "primitive_reconstruction": 12,
+    "pure_power_bounds": 4,
+    "standard_monomial_length": 4,
+    "target_squarefree": 4
+  },
+  "independent_mathematical_review": "NOT RUN",
+  "jc2_completed": false,
+  "scope": "Finite supporting controls for written all-degree author arguments; not a universal proof.",
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "total_checks": 460,
+  "verifier_sha256": "6383b65c7a6c2afb7be52b49c19456494beda7d61893a7dbba182fca167d860a"
+}

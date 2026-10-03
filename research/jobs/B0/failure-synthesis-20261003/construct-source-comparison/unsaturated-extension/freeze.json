@@ -1,0 +1,74 @@
+{
+  "independent_mathematical_review": "NOT RUN",
+  "inputs": {
+    "AGENTS.md": {
+      "git_blob": "f24f725d73ef14548f609f43ec18cc3912a0669e",
+      "sha256": "ee98667c81fa40269e971c0390cdc5bfca6c585f41d068ba1ab688dad56d06cd"
+    },
+    "docs/agent/mathematical-contract.md": {
+      "git_blob": "6c504ddd3d47b507d49915d98e439d44605e9594",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "docs/agent/repo-safety.md": {
+      "git_blob": "e4c71b29a81ce3ada9bd91e64f094443b9e1085a",
+      "sha256": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0"
+    },
+    "docs/agent/rules.md": {
+      "git_blob": "aa6dd0202d3850226635b36cd476327602bdc60f",
+      "sha256": "2cb56b94ab9181f8e3c2b5744cb582053886931486eebafe7b46d3c32182c2c2"
+    },
+    "docs/proof-graph.yaml": {
+      "git_blob": "ec1753881bb0de1a30d24cafd6c239856f9a6b01",
+      "sha256": "435a44612621b5d93c0bd138e60f684e34a8e45e0b9cba5c818508e51ae2cda2"
+    },
+    "docs/queue/b0.yaml": {
+      "git_blob": "c2bea7f477a6c2860415f2c09b3d9d347c7aac1c",
+      "sha256": "8762dfe19f21944e1c5256a40d714ed873231134db063ebd764921e87327dd70"
+    },
+    "docs/research-programme.md": {
+      "git_blob": "333f1ab84ac22df3bbe3ba4844160f00e931776e",
+      "sha256": "0492ae3c9335d4763065eec512c994111a49141071be318f2115c0f7d212daf5"
+    },
+    "docs/target.md": {
+      "git_blob": "de4fa08a07b74bb7659891830e1619e69a063f3c",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    "research/coord-20260922/unconventional/ideas.md": {
+      "git_blob": "7cb449819eb4e86516f3eac664d26e648c5cd78d",
+      "sha256": "7b4975e6475efe8b1da958220e8b5aebacc2203c0508a1dfe5f7f87061263c88"
+    },
+    "research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md": {
+      "git_blob": "f444e323727846c8c9938e824d1096a3ccec0888",
+      "sha256": "2ece5f4ce2835547508bf8dfe6894d5f3496536f06e3dfd62fbfcc05e8889683"
+    },
+    "research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/pivot.md": {
+      "git_blob": "6531dcdb664af80ff9028409861684e6345044f5",
+      "sha256": "39ac39a2c0fe2034830ef0c9189dc0697ea7422b7908d52e43e9620e540e9854"
+    },
+    "research/jobs/B0/failure-synthesis-20261003/result.md": {
+      "git_blob": "aece90750a8d57e02f3eb3a8c5320d53e3b67ce0",
+      "sha256": "e582d6e5bd75d29be5ce4d81b717eba0a78fd612a7ec3868a8f12afa5b2d0f91"
+    }
+  },
+  "jc2_completed": false,
+  "outputs": {
+    "checks.json": {
+      "bytes": 6590,
+      "sha256": "81757b689852b002b45052fe9c51319544975c9187dee263fc9da462410ec2e4"
+    },
+    "result.md": {
+      "bytes": 14280,
+      "sha256": "f6e5131bf5ff2eac4d92b6c179c00fa7f939b11386dc337d0b106b27e8665c05"
+    },
+    "sources.md": {
+      "bytes": 2769,
+      "sha256": "8710e5d51e391b9aa622578d358dc155c989fd5c99d1ff65e462cee24711288a"
+    },
+    "verify.py": {
+      "bytes": 7940,
+      "sha256": "6383b65c7a6c2afb7be52b49c19456494beda7d61893a7dbba182fca167d860a"
+    }
+  },
+  "read_base": "c281ada3562dfb934209986158fd9f0d1509e0e2",
+  "scope": "Author extension audit and explicitly noncoprime actual-source countercontrol; no marked upper law."
+}

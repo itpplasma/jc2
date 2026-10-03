@@ -3046,9 +3046,10 @@ nodes:
     sources have an actual smooth cyclic root carrier and a nonrational integral tail; the base-changed map keeps
     degree mu and is finite exactly when the original map is finite. None supplies the missing global contradiction
     or transports the generic marked center.
-  next_test: Consume the failure synthesis, residual-cover stop and filtered-gradient linear-lift computation.
-    A genuine new whole-source restriction is still required for the marked upper/vanishing/finite-structure alternatives.
-    Neither a normalized gradient lift nor the existing conductor equality supplies it.
+  next_test: 'Consume the failure synthesis and the residual, filtered-gradient and unsaturated-extension stops.
+    The latest actual automorphism control has noncoprime cusp exponents: keep that distinction explicit. No automatic
+    extension or finite-support vanishing repair is admitted. A new source-global mechanism and independent mathematical
+    review are still required.'
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3077,6 +3078,7 @@ nodes:
   - B0_FAILURE_SYNTHESIS_20261003
   - B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
   - B0_FILTERED_GRADIENT_LIFT_AUTHOR_20261003
+  - B0_UNSATURATED_EXTENSION_AUTHOR_20261003
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5291,14 +5293,15 @@ nodes:
     rather than providing an upper allocation. Its rank decrease loses plane-source admissibility. The sign-producing
     comparison remains unproved; no gate is accepted.
   source_ref: f12ca2283608031a6fab7bd7da6cd6bee6e42ccb
-  next_test: Read the filtered-gradient result. The linear preimage, annihilator and normalized image are now
-    explicit; do not rerun that test. A further same-source comparison must use additional information in the
-    unsaturated integrable extension and prove a new marked distribution bound, not rephrase the conductor identity.
-    No such bound is supplied.
+  next_test: Read the unsaturated-extension audit. Do not replay generic splitting, purity from Keller integrability
+    alone, or formal Hamiltonian deformation as a sign producer. Any new comparison must use the exact coprime
+    complete-cusp and original-source conditions, retain B_fin/B_infinity marks and construct an additional implication;
+    no such implication is currently supplied.
   result: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
   evidence_refs:
   - B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
   - B0_FILTERED_GRADIENT_LIFT_AUTHOR_20261003
+  - B0_UNSATURATED_EXTENSION_AUTHOR_20261003
 - id: B0_REVIEW_MAP_COUPLED_COMPARISON
   status: OPEN
   statement: Independently reconstruct a supplied concrete map-coupled comparison, with frozen domain, codomain,
@@ -5370,6 +5373,37 @@ nodes:
   files:
   - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md
   - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/freeze.json
+- id: B0_UNSATURATED_EXTENSION_AUTHOR_20261003
+  status: OPEN
+  kind: author-result
+  gate_accepted: false
+  review: pending
+  source_ref: c281ada3562dfb934209986158fd9f0d1509e0e2
+  statement: 'Author unsaturated-extension audit: explicit Yoneda representative and generic cyclic extension,
+    point-supported Ext^2 quotient, and an all-degree actual-automorphism countercontrol to purity from integrability
+    alone.'
+  boundary: The actual automorphism point defect has length 2m^2 for NONCOPRIME exponents (2,4); this does not
+    refute a coprime-cusp source theorem. Generic nonsplitting and formal Hamiltonian integrability supply no
+    marked upper bound. No universal source quantifier or mathematical gate is discharged.
+  files:
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/verify.py
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/checks.json
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/sources.md
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/freeze.json
+- id: B0_REVIEW_UNSATURATED_EXTENSION
+  status: OPEN
+  kind: review-gate
+  gate_accepted: false
+  review: pending
+  source_ref: c281ada3562dfb934209986158fd9f0d1509e0e2
+  statement: Independently reconstruct the unsaturated Yoneda class, generic normal form, second-Ext point scheme,
+    whole-plane noncoprime countercontrol and formal-versus-polynomial deformation distinction.
+  boundary: A scoped pass certifies only the written identities and controls, never coprime point-defect vanishing,
+    the marked conductor upper law, or JC2.
+  files:
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/freeze.json
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR

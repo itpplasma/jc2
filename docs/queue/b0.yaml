@@ -1183,8 +1183,13 @@ packages:
         changed or inferred. The subsequent controller-requested linear gradient test is completed in filtered-gradient/result.md.
         It supplies exact lifting/Tor interfaces but no opposite marked allocation. That linear mechanism is not
         to be replayed; a new unsaturated integrability consequence must be specified before fresh construction
-        is admitted.
+        is admitted. The controller-requested unsaturated extension is now computed in unsaturated-extension/result.md.
+        Splitting/purity from integrability alone fail on actual automorphisms; the point-defect control is noncoprime
+        (2,4), not an all-hypotheses counterexample to the intended cusp claim. Formal Hamiltonian completion
+        supplies no polynomial degree bound. Construction and sign consumers stay blocked pending a genuinely
+        new scoped comparison.
       filtered_gradient_result: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md
+      unsaturated_extension_result: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md
     independent-comparison-review:
       state: blocked
       task: After an actual comparison is supplied, freeze its exact inputs and independently reconstruct all
@@ -1232,3 +1237,21 @@ packages:
       candidate: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_FILTERED_GRADIENT_LIFT
+    unsaturated-extension-review:
+      state: open
+      task: Independently reconstruct the Yoneda cocycle, generic nonsplitting, exact point-supported second Ext
+        and the all-degree actual automorphism control; preserve the noncoprime scope and the boundary between
+        formal and polynomial integration.
+      structural_contract:
+        kind: review
+        claim: The unsaturated extension formulas and stated control-to-source distinctions hold at their exact
+          hypotheses.
+        quantifiers: Every characteristic-zero polynomial plane Keller pair in the stated graded setup; the explicit
+          point-defect family has m>=2 and exponents (2,4), not the coprime minimum-RNS cusp.
+        gain: Audit the extension computation and a precise failed purity repair; no sign or point-defect vanishing
+          gate is thereby enabled.
+        failure: The noncoprime control is silently treated as a coprime cusp, finite-support sheaf Ext is called
+          a finite-dimensional graded module, or formal source equivalence is promoted to polynomial automorphism.
+      candidate: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_UNSATURATED_EXTENSION

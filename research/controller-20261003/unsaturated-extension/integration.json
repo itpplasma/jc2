@@ -1,0 +1,9 @@
+{
+  "base": "c281ada3562dfb934209986158fd9f0d1509e0e2",
+  "disposition": "Unsaturated extension and actual-source purity control computed; coprime marked upper bound NOT obtained.",
+  "mathematical_gates_accepted": 0,
+  "mathematical_workers_launched": 0,
+  "old_statuses_preserved": 301,
+  "routes_target_plan_priors_preserved": true,
+  "runtime_observed": false
+}
