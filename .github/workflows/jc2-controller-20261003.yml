@@ -50,8 +50,10 @@ jobs:
           Path('/tmp/jc2-baseline-validation.json').write_text(json.dumps(result))
           print(json.dumps(result,indent=2))
           PY
-      - name: Apply surgical strategy migration
-        run: timeout 120s python research/controller-20261003/implement_strategy.py
+      - name: Apply reviewed controller code repairs and strategy migration
+        run: |
+          python .jc2-controller/amend.py
+          timeout 120s python research/controller-20261003/implement_strategy.py
       - name: Verify canonical logic and exact author controls
         run: |
           timeout 120s python research/controller-20261003/check_strategy.py
@@ -60,12 +62,18 @@ jobs:
       - name: Run scheduling and graph regression tests
         run: |
           python - <<'PY'
-          import subprocess, sys
+          import json, subprocess, sys
           from pathlib import Path
           wanted=['tests/test_structural_admission.py','tests/test_lane_queue.py','tests/test_proof_context.py','tests/test_w16_globality.py']
-          paths=[p for p in wanted if Path(p).is_file()]
-          print('Selected existing test files:',paths,flush=True)
-          subprocess.run([sys.executable,'-m','pytest','-q',*paths],check=True,timeout=120)
+          assert all(Path(p).is_file() for p in wanted)
+          print('Test files:',wanted,flush=True)
+          subprocess.run([sys.executable,'-m','pytest','-q',*wanted],check=True,timeout=120)
+          p=Path('research/controller-20261003/validation.json')
+          result=json.loads(p.read_text())
+          result['regression_test_files']=wanted
+          result['regression_tests']='PASS'
+          result['regression_scope']='Scheduling, graph interface, W16 globality and structural admission; not every repository test or mathematical review.'
+          p.write_text(json.dumps(result,indent=2)+'\n')
           PY
       - name: Commit explicit validated paths to staging only
         run: |
@@ -73,7 +81,7 @@ jobs:
           import json, subprocess
           from pathlib import Path
           payload=json.loads(__import__('gzip').decompress(b''.join(Path(f'.jc2-controller/part{i}.bin').read_bytes() for i in range(4))))
-          authority=['AGENTS.md','PLAN.md','docs/agent/rules.md','docs/lane-queue.yaml','docs/proof-graph.yaml','docs/queue/b0.yaml','scripts/lane_queue.py']
+          authority=['AGENTS.md','PLAN.md','docs/agent/rules.md','docs/lane-queue.yaml','docs/proof-graph.yaml','docs/queue/b0.yaml','scripts/lane_queue.py','tests/test_w16_globality.py']
           allowed=set(payload)|set(authority)|{'research/controller-20261003/validation.json'}
           changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
           untracked=set(subprocess.check_output(['git','ls-files','--others','--exclude-standard'],text=True).splitlines())
