@@ -90,12 +90,27 @@ class GlobalityTests(unittest.TestCase):
         j.update(candidate='huge-proof.md', review_policy='fresh')
         self.assertFalse(self.q.readiness(j)['runnable'])
 
-    def test_twenty_one_global_jobs_and_no_padding(self):
+    def test_complete_global_bundles_and_no_padding(self):
+        # This fixture imports live capsules. Completed jobs can legitimately
+        # reduce available bundles; the invariant is coherence, not an old count.
+        eligible = {}
+        for job in self.q.jobs.values():
+            consumer = self.q.consumer(job)
+            if self.q.readiness(job)['runnable'] and self.q.priors[consumer] > 0:
+                key = (consumer, self.q.globality.target(job))
+                eligible[key] = eligible.get(key, 0) + 1
+        size = self.q.workers_per_lead
+        expected = min(self.q.leads, sum(n // size for n in eligible.values())) * size
         d = self.q.dispatch()
-        self.assertEqual(d['proposed_count'], 21)
-        self.assertEqual(d['allocation_by_universal_target'], {'U3': 7, 'U1': 7, 'U2': 7})
-        self.assertEqual(d['unfilled_workers'], 28)
-        self.assertTrue(d['needs_replenishment'])
+        self.assertEqual(d['proposed_count'], expected)
+        self.assertEqual(d['unfilled_workers'], self.q.leads * size - expected)
+        self.assertEqual(d['needs_replenishment'], expected < self.q.leads * size)
+        self.assertEqual(len({p['job'] for p in d['proposed']}), expected)
+        for lead in d['leaders']:
+            rows = [p for p in d['proposed'] if p['lead'] == lead['lead']]
+            self.assertEqual(len(rows), size)
+            self.assertEqual(len({(p['consumer'], p['universal_target']) for p in rows}), 1)
+            self.assertTrue(all(self.q.readiness(self.q.jobs[p['job']])['runnable'] for p in rows))
         self.assertEqual(d['agents_launched'], 0)
 
     def test_leads_have_one_target_and_consumer(self):

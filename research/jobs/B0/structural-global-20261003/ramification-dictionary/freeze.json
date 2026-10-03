@@ -1,0 +1,15 @@
+{
+  "base_commit": "7dcd70f46911753896720f2d26113434ca90ac86",
+  "input_git_blob_shas": {
+    "research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-result.md": "6c0c98c9af3cce86912f59240b92527e1c3c2a36",
+    "research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/result.md": "92aa4cd7b89c5e2c212ed0508a90c96e73ba669f"
+  },
+  "author_files_sha256": {
+    "research/jobs/B0/structural-global-20261003/ramification-dictionary/verify.py": "89829f205f6d485dad7f3ca536f250072b2becefb87aa8afe1785a94ddefa74f",
+    "research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md": "5cf1689b0353b9e1ffb97f8eb57a3397cfacad9c07ccf7953b05bb22193eaa38",
+    "research/jobs/B0/structural-global-20261003/ramification-dictionary/checks.json": "5aa35eedf1ac6f511e288e9734a0ec0f9633c47df4d7e9bcd1a4ddf26a0809b3"
+  },
+  "independent_mathematical_review": "NOT RUN",
+  "canonical_promotion": false,
+  "verification": "421 finite exact identity/control checks; not a universal proof"
+}

@@ -1,0 +1,12 @@
+{
+  "categories": {
+    "commutator_defects": 24,
+    "inverse_identities": 24,
+    "laurent_jacobians": 9,
+    "local_lengths": 348,
+    "weighted_cycles": 16
+  },
+  "checks": 421,
+  "scope": "Finite identity/control checks only; independent review NOT RUN; JC2 OPEN",
+  "status": "PASS"
+}

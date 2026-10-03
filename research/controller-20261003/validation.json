@@ -1,0 +1,31 @@
+{
+  "base_commit": "7dcd70f46911753896720f2d26113434ca90ac86",
+  "graph_and_queue_errors": [],
+  "new_graph_and_queue_errors": [],
+  "baseline_errors": [],
+  "old_mathematical_statuses_preserved": true,
+  "old_target_unchanged": true,
+  "new_candidate_routes_checked": [
+    "B0_DIRECT_GLOBAL_UPPER_20261003",
+    "B0_RAMIFICATION_VANISHING_20261003",
+    "B0_FINITE_STRUCTURAL_COVER_20261003"
+  ],
+  "seven_review_gates_unaccepted": true,
+  "finite_author_control_checks": 421,
+  "source_hash_replay": "PASS",
+  "dispatch_proposed_count": 7,
+  "dispatch_unfilled_workers": 42,
+  "agents_launched": 0,
+  "synthetic_post_review_dispatch_count": 7,
+  "synthetic_acceptance_written_to_repository": false,
+  "independent_mathematical_review": "NOT RUN",
+  "unrestricted_proof_obtained": false,
+  "regression_test_files": [
+    "tests/test_structural_admission.py",
+    "tests/test_lane_queue.py",
+    "tests/test_proof_context.py",
+    "tests/test_w16_globality.py"
+  ],
+  "regression_tests": "PASS",
+  "regression_scope": "Scheduling, graph interface, W16 globality and structural admission; not every repository test or mathematical review."
+}

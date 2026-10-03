@@ -63,6 +63,8 @@ class LaneQueue:
 
     def readiness(self, job):
         why = self.globality.problems(job)
+        from structural_admission import problems as structural_problems
+        why += structural_problems(self, job)
         if job['_lane'].get('state', 'available') in {'closed', 'parked'}: why.append('lane:' + job['_lane']['state'])
         if job['state'] not in OPEN: why.append('job:' + job['state'])
         why += ['gate:' + g for g in self.gates(job) if not self.state.accepted(g)]
@@ -153,6 +155,8 @@ class LaneQueue:
             for dep in j.get('after',[]):
                 if dep not in self.jobs: errors.append(k+': unknown prerequisite '+dep)
         errors += self.globality.validate()
+        from structural_admission import validate_b0
+        errors += validate_b0(self)
         return {'errors':errors,'lanes':len(self.lanes),'packages':sum(len(x.get('packages',[])) for x in self.lanes.values()),'jobs':len(self.jobs)}
 
     def capsule(self, key):

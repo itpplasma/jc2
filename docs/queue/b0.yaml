@@ -5,138 +5,146 @@ parents:
 - RNS_SCOPE_ASSEMBLY
 goal: INVERSE_THEOREM
 scope: Prospective universal RNS route; new joint source input must precede global-sign application.
-baseline: Clean-point Delta=e/gcd(e,I)-1 and arbitrary-order local controls survive. No pointwise sign theorem or
-  complete RNS scope assembly is available.
+baseline: Clean-point Delta=e/gcd(e,I)-1 and arbitrary-order local controls survive. No pointwise sign theorem
+  or complete RNS scope assembly is available.
 boundary: Do not retry a factorwise adjunction sign, a Hamiltonian-every-layer assertion, or extrapolate bounded
-  expansions to every source. The independently reviewed literal RNS source adapter excludes g=1,2;
-  continue only complete g>=3 counterexample sources and preserve frozen packets. No parent is promoted.
+  expansions to every source. The independently reviewed literal RNS source adapter excludes g=1,2; continue
+  only complete g>=3 counterexample sources and preserve frozen packets. No parent is promoted.
 packages:
 - id: joint-factor-divisors
   target: Find a cross-factor divisor constraint absent from localized adjunction identities.
   consumer: B0_NEW_GLOBAL_INPUT
-  falsifier: Independent local factors realize the same candidate invariant without coming from one polynomial Keller
-    source.
+  falsifier: Independent local factors realize the same candidate invariant without coming from one polynomial
+    Keller source.
   jobs:
     shared-principal:
-      task: Compare the divisors of the two original outputs across all RNS factors and identify a relation lost by
-        factorwise localization.
+      task: Compare the divisors of the two original outputs across all RNS factors and identify a relation
+        lost by factorwise localization.
       state: done
-      next_test: Carrier polynomial lifting is componentwise and does not preserve ambient constant Jacobian; require
-        a same-source support/termination theorem.
+      next_test: Carrier polynomial lifting is componentwise and does not preserve ambient constant Jacobian;
+        require a same-source support/termination theorem.
       result: research/jobs/B0/joint-factor-divisors/shared-principal/astra-ultra-wave-20260926/result.md
     intersection-cross:
-      task: Derive cross-factor intersection contributions at shared boundary points, retaining each multiplicity rather
-        than adding separate sign formulas.
+      task: Derive cross-factor intersection contributions at shared boundary points, retaining each multiplicity
+        rather than adding separate sign formulas.
       state: blocked
-      next_test: Unstarted in this wave. Require a new same-source marked infinity/intersection constraint; the completed
-        pole and conductor controls rule out repeating unmarked total balances.
+      next_test: Unstarted in this wave. Require a new same-source marked infinity/intersection constraint;
+        the completed pole and conductor controls rule out repeating unmarked total balances.
     normalization-cross:
-      task: Compare the normalization of a product of factors with the product of their normalizations and locate an
-        actual-source conductor obstruction.
+      task: Compare the normalization of a product of factors with the product of their normalizations and
+        locate an actual-source conductor obstruction.
       state: done
-      next_test: Review the complete marked conductor correction Delta_target=(d-3)ell-c-v(a). Preserve every branch
-        and the original T; clearing denominators changes this defect.
+      next_test: Review the complete marked conductor correction Delta_target=(d-3)ell-c-v(a). Preserve every
+        branch and the original T; clearing denominators changes this defect.
       result: research/jobs/B0/joint-factor-divisors/normalization-cross/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/joint-factor-divisors/normalization-cross/astra-ultra-wave-20260926/result.md
-      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
-        the named global source discriminator.
-      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute
+        only the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and
+        no parent promotion.
     residue-cross:
-      task: Couple residue maps of different RNS factors through their common target coordinates and test whether ramification
-        assignments remain independent.
+      task: Couple residue maps of different RNS factors through their common target coordinates and test whether
+        ramification assignments remain independent.
       state: done
-      next_test: Fresh independent Luna review of the repaired control retaining the entire affine carrier, exact periods,
-        cusps and primitive field while R_fin=2. Then require a hypothesis using the original polynomial plane.
+      next_test: Fresh independent Luna review of the repaired control retaining the entire affine carrier,
+        exact periods, cusps and primitive field while R_fin=2. Then require a hypothesis using the original
+        polynomial plane.
       result: research/jobs/B0/joint-factor-divisors/residue-cross/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/joint-factor-divisors/residue-cross/astra-ultra-wave-20260926/result.md
-      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
-        the named global source discriminator.
-      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute
+        only the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and
+        no parent promotion.
     pole-cross:
-      task: Use the complete pole divisor of both original outputs to constrain simultaneous positive adjunction contributions
-        on different factors.
+      task: Use the complete pole divisor of both original outputs to constrain simultaneous positive adjunction
+        contributions on different factors.
       state: done
-      next_test: Review the complete resolution and uniform carrier-jet repair. The original affine x=0 pole is the
-        missing global condition; prove a source restriction that detects it before further lifting.
+      next_test: Review the complete resolution and uniform carrier-jet repair. The original affine x=0 pole
+        is the missing global condition; prove a source restriction that detects it before further lifting.
       result: research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/joint-factor-divisors/pole-cross/astra-ultra-wave-20260926/result.md
-      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
-        the named global source discriminator.
-      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute
+        only the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and
+        no parent promotion.
     unit-cross:
-      task: Test whether the trivial unit group of the original affine plane prevents a candidate factorwise assignment
-        from gluing globally.
+      task: Test whether the trivial unit group of the original affine plane prevents a candidate factorwise
+        assignment from gluing globally.
       state: done
-      next_test: Componentwise units do not imply ambient units; require an independently proved global extension constraint.
+      next_test: Componentwise units do not imply ambient units; require an independently proved global extension
+        constraint.
       result: research/jobs/B0/joint-factor-divisors/unit-cross/astra-ultra-wave-20260926/result.md
     source-cross:
-      task: Formulate the minimal joint-factor source theorem needed for the sign consumer and exhibit the first explicit
-        failure of the localized controls.
+      task: Formulate the minimal joint-factor source theorem needed for the sign consumer and exhibit the
+        first explicit failure of the localized controls.
       state: blocked
-      next_test: The complete same-centre lower bound R_fin>=(s-1)(mu-1)>0 now has a
-        fresh independent reconstruction, including the missing projection bridge.
-        Derive the opposite marked allocation from the polynomial source with every
-        branch retained; unmarked total balances and a repeat of monodromy are exhausted.
+      next_test: The complete same-centre lower bound R_fin>=(s-1)(mu-1)>0 now has a fresh independent reconstruction,
+        including the missing projection bridge. Derive the opposite marked allocation from the polynomial
+        source with every branch retained; unmarked total balances and a repeat of monodromy are exhausted.
       result: research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/result.md
       review: research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/review.md
 - id: global-differential-lattice
   target: Use a complete differential module rather than separate factor valuations.
   consumer: B0_NEW_GLOBAL_INPUT
-  falsifier: The proposed lattice condition reduces to the local determinant equation already satisfied by the controls.
+  falsifier: The proposed lattice condition reduces to the local determinant equation already satisfied by
+    the controls.
   jobs:
     log-lattice:
-      task: Construct the logarithmic differential lattice for the full RNS divisor and retain off-diagonal factor-gluing
-        data.
+      task: Construct the logarithmic differential lattice for the full RNS divisor and retain off-diagonal
+        factor-gluing data.
       state: done
-      next_test: The affine lattice calculation is complete; reduced untwisted boundary extension fails even for the
-        identity source. Supply the forced twists and a new source-specific restriction before reuse.
+      next_test: The affine lattice calculation is complete; reduced untwisted boundary extension fails even
+        for the identity source. Supply the forced twists and a new source-specific restriction before reuse.
       result: research/jobs/B0/global-differential-lattice/log-lattice/astra-ultra-wave-20260926/result.md
     fitting-global:
-      task: Determine whether a Fitting ideal of the complete source differential module records joint defects invisible
-        to individual valuations.
+      task: Determine whether a Fitting ideal of the complete source differential module records joint defects
+        invisible to individual valuations.
       state: done
-      next_test: The tested Fitting invariants only recover cusp data or miss the finite positive defects. A new marked
-        boundary invariant is needed.
+      next_test: The tested Fitting invariants only recover cusp data or miss the finite positive defects.
+        A new marked boundary invariant is needed.
       result: research/jobs/B0/global-differential-lattice/fitting-global/astra-ultra-wave-20260926/result.md
     residue-extension:
-      task: Compute extension classes between residue pieces on intersecting factors and test whether global polynomiality
-        restricts them.
+      task: Compute extension classes between residue pieces on intersecting factors and test whether global
+        polynomiality restricts them.
       state: done
-      next_test: The retained-cusp control and corrected volume identity are recorded as author evidence; no sign follows.
-        Reopen only with an original-source boundary-frame constraint that rejects this control.
+      next_test: The retained-cusp control and corrected volume identity are recorded as author evidence; no
+        sign follows. Reopen only with an original-source boundary-frame constraint that rejects this control.
       result: research/jobs/B0/global-differential-lattice/residue-extension/astra-ultra-wave-20260926/result.md
     dual-module:
-      task: Use duality on the same finite source module to compare different and conductor contributions without assuming
-        a perfect global pairing.
+      task: Use duality on the same finite source module to compare different and conductor contributions without
+        assuming a perfect global pairing.
       state: blocked
-      next_test: Fresh independent Luna review of Hom_R(S,R) nonzero iff S is finite, under the exact Noetherian finite-field-extension
-        hypotheses. Do not use existence of this dual as a new properness input.
+      next_test: Fresh independent Luna review of Hom_R(S,R) nonzero iff S is finite, under the exact Noetherian
+        finite-field-extension hypotheses. Do not use existence of this dual as a new properness input.
       result: research/jobs/B0/global-differential-lattice/dual-module/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/global-differential-lattice/dual-module/astra-ultra-wave-20260926/result.md
-      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
-        the named global source discriminator.
-      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute
+        only the named global source discriminator.
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional
+        review or local retry.
     connection-cross:
-      task: Test whether the two Keller Hamiltonian derivations preserve a finite cross-factor lattice, explicitly exposing
-        the missing denominator bound.
+      task: Test whether the two Keller Hamiltonian derivations preserve a finite cross-factor lattice, explicitly
+        exposing the missing denominator bound.
       state: done
       next_test: The tested target lattice encodes finiteness, while logarithmic source stability permits arbitrary
         poles. Reopen only with a new actual-source bound.
       result: research/jobs/B0/global-differential-lattice/connection-cross/astra-ultra-wave-20260926/result.md
     exact-forms:
-      task: Compare global exactness of source differential forms with factorwise exactness and identify any nonzero
-        obstruction class.
+      task: Compare global exactness of source differential forms with factorwise exactness and identify any
+        nonzero obstruction class.
       state: blocked
-      next_test: Fresh independent Luna review of the complete retained-cusp control after the symplectic shear. Exact
-        canonical form alone does not exclude the displayed positive defects; any repair must use original-plane polynomiality.
+      next_test: Fresh independent Luna review of the complete retained-cusp control after the symplectic shear.
+        Exact canonical form alone does not exclude the displayed positive defects; any repair must use original-plane
+        polynomiality.
       result: research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/global-differential-lattice/exact-forms/astra-ultra-wave-20260926/result.md
-      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
-        the named global source discriminator.
-      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute
+        only the named global source discriminator.
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional
+        review or local retry.
     module-falsifier:
-      task: Construct a complete algebraic module control with the proposed local data and determine the exact additional
-        source condition it violates.
+      task: Construct a complete algebraic module control with the proposed local data and determine the exact
+        additional source condition it violates.
       state: done
       next_test: Whole-source matrix admission is polynomiality itself; identify a new source-derived coefficient/support
         bound before repeating module membership.
@@ -147,27 +155,28 @@ packages:
   falsifier: Formal or rational full-J solutions are admitted without excluding affine poles.
   jobs:
     intersection-ring:
-      task: Compute a same-field intersection of the actual RNS source charts and determine explicit simultaneous membership
-        conditions for both outputs.
+      task: Compute a same-field intersection of the actual RNS source charts and determine explicit simultaneous
+        membership conditions for both outputs.
       state: done
       result: research/jobs/B0/rns-polynomial-extension/intersection-ring/low-first-20260926/result.md
-      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
-        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source,
+        every marked prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
       review: research/coord-20260926/low-first-integration/b0/review.md
     affine-poles:
       task: Track every possible affine pole introduced by factorwise reconstruction and test whether the two-output
         Jacobian equations force cancellation globally.
       state: done
       result: research/jobs/B0/rns-polynomial-extension/affine-poles/low-first-20260926/result.md
-      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
-        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source,
+        every marked prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
       review: research/coord-20260926/low-first-integration/b0/review.md
     transition-membership:
-      task: Derive exact transition conditions between overlapping RNS charts beyond any prescribed finite normal jet.
+      task: Derive exact transition conditions between overlapping RNS charts beyond any prescribed finite
+        normal jet.
       state: done
       result: research/jobs/B0/rns-polynomial-extension/transition-membership/low-first-20260926/result.md
-      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
-        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source,
+        every marked prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
       review: research/coord-20260926/low-first-integration/b0/review.md
     coefficient-coupling:
       task: Use the reviewed common-source Laurent gap and complete polynomial remainder equations to produce
@@ -175,52 +184,50 @@ packages:
         and edge cases.
       state: done
       result: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/result.md
-      next_test: >-
-        Fresh independent review passes the literal RNS source-degree adapter:
-        g=1,2 are inverse cases, including the entire primitive 2:3,g=1 endpoint.
-        Work on the complete g>=3 source without transferring the g=1 W,A,B system.
-        Preserve all frozen conditional proofs and running packets. The uniform heavy-axis exclusion
-        remains available; primitive-H N=1 does not imply g=1, and canonical N>1 remains.
-        Retain q=1/resonant and symmetric cases and all source/marked-center adapters.
-        In primitive-H N=1,p>q>=2, the fresh reviewed actual U,V cancellations yield
-        C(M,xy) inside the initial source field and e0*f0<=p-q at ordinary infinity.
-        Use both polynomials to constrain every other extension via the actual cyclic
-        source carrier; do not evaluate the formal root on those branches. The initial-field
-        inclusion is one-way and this is not a mu upper bound or source exclusion.
-        The reviewed weighted-Euler controls require a new implication using both full polynomial
-        eigenoutputs and whole-plane node structure. Polynomial E,H,PQ or regularity of a saturated
-        foliation alone cannot control the unsaturated field at finite missing marks. Test any
-        source-polynomial repair against the centered degree-n Laurent control; bare local finiteness
-        is only a conditional consumer, not an admitted producer.
-        The marked conductor upper bound and all parent conclusions are still open.
-      review_policy: Fresh Luna reviews certify the degree adapter and the all-g primitive-H necessary
-        constraints only; each new global contradiction or source reduction still needs independent review.
+      next_test: 'Fresh independent review passes the literal RNS source-degree adapter: g=1,2 are inverse
+        cases, including the entire primitive 2:3,g=1 endpoint. Work on the complete g>=3 source without transferring
+        the g=1 W,A,B system. Preserve all frozen conditional proofs and running packets. The uniform heavy-axis
+        exclusion remains available; primitive-H N=1 does not imply g=1, and canonical N>1 remains. Retain
+        q=1/resonant and symmetric cases and all source/marked-center adapters. In primitive-H N=1,p>q>=2,
+        the fresh reviewed actual U,V cancellations yield C(M,xy) inside the initial source field and e0*f0<=p-q
+        at ordinary infinity. Use both polynomials to constrain every other extension via the actual cyclic
+        source carrier; do not evaluate the formal root on those branches. The initial-field inclusion is one-way
+        and this is not a mu upper bound or source exclusion. The reviewed weighted-Euler controls require
+        a new implication using both full polynomial eigenoutputs and whole-plane node structure. Polynomial
+        E,H,PQ or regularity of a saturated foliation alone cannot control the unsaturated field at finite
+        missing marks. Test any source-polynomial repair against the centered degree-n Laurent control; bare
+        local finiteness is only a conditional consumer, not an admitted producer. The marked conductor upper
+        bound and all parent conclusions are still open.'
+      review_policy: Fresh Luna reviews certify the degree adapter and the all-g primitive-H necessary constraints
+        only; each new global contradiction or source reduction still needs independent review.
       review: research/jobs/B0/rns-polynomial-extension/coefficient-coupling/primitive-h-all-g-20261002/review.md
-      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and
+        no parent promotion.
     source-normal-form:
-      task: Test whether a legal source change can simplify the joint extension equations while preserving the full
-        factor and boundary marking.
+      task: Test whether a legal source change can simplify the joint extension equations while preserving
+        the full factor and boundary marking.
       state: blocked
       result: research/jobs/B0/rns-polynomial-extension/source-normal-form/low-first-20260926/result.md
       next_test: Compare different target recenterings on a common refinement, with a proved divisor and normalization
         transition law; same-fiber translation alone preserves the defect.
       review: research/coord-20260926/low-first-integration/b0/review.md
-      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional
+        review or local retry.
     normalizer-finite:
-      task: Determine the finite-normalizer criterion actually needed for the decoded source pair, distinguishing finite
-        normalization from finite polynomial map.
+      task: Determine the finite-normalizer criterion actually needed for the decoded source pair, distinguishing
+        finite normalization from finite polynomial map.
       state: done
       result: research/jobs/B0/rns-polynomial-extension/normalizer-finite/low-first-20260926/result.md
-      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
-        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source,
+        every marked prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
       review: research/coord-20260926/low-first-integration/b0/review.md
     whole-source-check:
-      task: Construct a symbolic whole-source membership checker for one fully specified mixed RNS family and state
-        its finite scope exactly.
+      task: Construct a symbolic whole-source membership checker for one fully specified mixed RNS family and
+        state its finite scope exactly.
       state: done
       result: research/jobs/B0/rns-polynomial-extension/whole-source-check/low-first-20260926/result.md
-      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source, every marked
-        prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
+      next_test: Scoped extension identity or fixed-family checker is complete. The complete actual source,
+        every marked prime and a new global defect relation are still required; no sign or JC2 conclusion follows.
       review: research/coord-20260926/low-first-integration/b0/review.md
 - id: nonlinear-sign-mechanisms
   target: Seek a genuinely new nonlinear or integral global constraint on the sign ledger.
@@ -228,127 +235,137 @@ packages:
   falsifier: The alleged constraint follows from the exhausted linear or pointwise equations alone.
   jobs:
     intersection-lattice:
-      task: Analyze integral realizability of the complete RNS boundary intersection lattice with all cross-factor incidence
-        constraints fixed.
+      task: Analyze integral realizability of the complete RNS boundary intersection lattice with all cross-factor
+        incidence constraints fixed.
       state: done
-      next_test: Review the complete local complementary-branch resolution and its precise partial-global scope. A new
-        global inequality must account for every remaining intersection on the original source.
+      next_test: Review the complete local complementary-branch resolution and its precise partial-global scope.
+        A new global inequality must account for every remaining intersection on the original source.
       result: research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/nonlinear-sign-mechanisms/intersection-lattice/astra-ultra-wave-20260926/result.md
-      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
-        the named global source discriminator.
-      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute
+        only the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and
+        no parent promotion.
     positive-cone:
-      task: Test whether an actual-source effective cone inequality rules out a positive sign profile that survives
-        numerical intersection equalities.
+      task: Test whether an actual-source effective cone inequality rules out a positive sign profile that
+        survives numerical intersection equalities.
       state: done
-      next_test: The tested nef/positivity inference is refuted at its stated control scope. Reopen only with a source-derived
-        marked canonical constraint that also excludes the rational constant-J control.
+      next_test: The tested nef/positivity inference is refuted at its stated control scope. Reopen only with
+        a source-derived marked canonical constraint that also excludes the rational constant-J control.
       result: research/jobs/B0/nonlinear-sign-mechanisms/positive-cone/astra-ultra-wave-20260926/result.md
     degree-tradeoff:
-      task: Derive a joint tradeoff between residue degrees and boundary discrepancies rather than an unsupported absolute
-        degree ceiling.
+      task: Derive a joint tradeoff between residue degrees and boundary discrepancies rather than an unsupported
+        absolute degree ceiling.
       state: blocked
-      next_test: Review the pointwise residual-branching/conductor identity, then isolate an original-plane polynomial
-        constraint not already equivalent to that identity.
+      next_test: Review the pointwise residual-branching/conductor identity, then isolate an original-plane
+        polynomial constraint not already equivalent to that identity.
       result: research/jobs/B0/nonlinear-sign-mechanisms/degree-tradeoff/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/nonlinear-sign-mechanisms/degree-tradeoff/astra-ultra-wave-20260926/result.md
-      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
-        the named global source discriminator.
-      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute
+        only the named global source discriminator.
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional
+        review or local retry.
     monodromy-sign:
-      task: Connect the full marked monodromy action to simultaneous sign contributions and test whether group data
-        adds a source-specific restriction.
+      task: Connect the full marked monodromy action to simultaneous sign contributions and test whether group
+        data adds a source-specific restriction.
       state: blocked
-      next_test: Supply actual retained-set invariance on the unchanged polynomial Keller source; abstract monodromy
-        permutations or scalar defect ledgers do not imply the sign.
+      next_test: Supply actual retained-set invariance on the unchanged polynomial Keller source; abstract
+        monodromy permutations or scalar defect ledgers do not imply the sign.
       result: research/jobs/B0/nonlinear-sign-mechanisms/monodromy-sign/astra-ultra-wave-20260926/result.md
     cycle-cost:
-      task: Bound a cycle of interacting factors by one actual source invariant, retaining costs at every shared attachment.
+      task: Bound a cycle of interacting factors by one actual source invariant, retaining costs at every shared
+        attachment.
       state: blocked
-      next_test: Unstarted in this wave. Require an explicit all-source cycle-cost inequality and a falsifier against
-        the repaired rational controls before dispatch; local positivity and degree balances already fail.
+      next_test: Unstarted in this wave. Require an explicit all-source cycle-cost inequality and a falsifier
+        against the repaired rational controls before dispatch; local positivity and degree balances already
+        fail.
     nonlinear-eliminate:
       task: Eliminate a finite exact cross-factor system and test whether a discovered identity extends structurally
         to arbitrary factor degree.
       state: done
-      next_test: Fresh independent Luna review of the uniform deg_y(P)=2, odd deg_y(Q) exclusion, including coefficient
-        polynomiality and exceptional degrees. It is not an unrestricted Keller-source theorem.
+      next_test: Fresh independent Luna review of the uniform deg_y(P)=2, odd deg_y(Q) exclusion, including
+        coefficient polynomiality and exceptional degrees. It is not an unrestricted Keller-source theorem.
       result: research/jobs/B0/nonlinear-sign-mechanisms/nonlinear-eliminate/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/nonlinear-sign-mechanisms/nonlinear-eliminate/astra-ultra-wave-20260926/result.md
-      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
-        the named global source discriminator.
-      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute
+        only the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and
+        no parent promotion.
     sign-countercontrol:
-      task: Seek an exact non-Keller global control for each proposed nonlinear sign mechanism and identify the missing
-        whole-plane assumption.
+      task: Seek an exact non-Keller global control for each proposed nonlinear sign mechanism and identify
+        the missing whole-plane assumption.
       state: done
-      next_test: Review the exact all-factor period detector and its repaired control. Then derive a restriction from
-        the same complete polynomial source beyond exact periods; residue cancellation alone is insufficient.
+      next_test: Review the exact all-factor period detector and its repaired control. Then derive a restriction
+        from the same complete polynomial source beyond exact periods; residue cancellation alone is insufficient.
       result: research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md
       candidate: research/jobs/B0/nonlinear-sign-mechanisms/sign-countercontrol/astra-ultra-wave-20260926/result.md
-      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute only
-        the named global source discriminator.
-      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and no parent promotion.
+      review_policy: Fresh independent Luna review of frozen author evidence before graph promotion; then execute
+        only the named global source discriminator.
+      strategy_note: Completed at exact reviewed scope in the previous wave; no source-global producer and
+        no parent promotion.
 - id: rns-new-input-comparison
-  target: Connect new cross-factor candidates to successful scoped mechanisms without silently transferring them.
+  target: Connect new cross-factor candidates to successful scoped mechanisms without silently transferring
+    them.
   consumer: B0_NEW_GLOBAL_INPUT
   falsifier: A cited theorem or neighbouring lane uses incompatible rings, primes, or source coordinates.
   jobs:
     ufc-compare:
-      task: Compare the RNS sign defect with the complete UFC source-volume identity and identify a literal same-source
-        map between their quantities.
+      task: Compare the RNS sign defect with the complete UFC source-volume identity and identify a literal
+        same-source map between their quantities.
       state: blocked
       result: research/jobs/B0/rns-new-input-comparison/ufc-compare/low-first-20260926/result.md
-      next_test: Construct the common-resolution contact and divisorial-valuation dictionary and a checked relation
-        between the UFC and RNS defects.
+      next_test: Construct the common-resolution contact and divisorial-valuation dictionary and a checked
+        relation between the UFC and RNS defects.
       review: research/coord-20260926/low-first-integration/b0/review.md
     normalizer-compare:
-      task: Test whether the row8c residue-conductor mechanism has an RNS analogue with identical source and target
-        normalization data.
+      task: Test whether the row8c residue-conductor mechanism has an RNS analogue with identical source and
+        target normalization data.
       state: blocked
       result: research/jobs/B0/rns-new-input-comparison/normalizer-compare/low-first-20260926/result.md
-      next_test: Supply common normalizations, target conductor and exact residue maps on the same carrier before applying
-        the row-8c mechanism.
+      next_test: Supply common normalizations, target conductor and exact residue maps on the same carrier
+        before applying the row-8c mechanism.
       review: research/coord-20260926/low-first-integration/b0/review.md
     w16-compare:
-      task: Compare exact RNS chart intersections with W16 membership equations and isolate a transferable algebraic
-        lemma rather than a chart analogy.
+      task: Compare exact RNS chart intersections with W16 membership equations and isolate a transferable
+        algebraic lemma rather than a chart analogy.
       state: blocked
       result: research/jobs/B0/rns-new-input-comparison/w16-compare/low-first-20260926/result.md
-      next_test: Construct the exact W16-to-RNS same-source chart map and retain every actual prime before transferring
-        membership constraints.
+      next_test: Construct the exact W16-to-RNS same-source chart map and retain every actual prime before
+        transferring membership constraints.
       review: research/coord-20260926/low-first-integration/b0/review.md
     source-change-compare:
-      task: Test protected source changes against the complete RNS marking and identify whether their degree reduction
-        preserves the sign consumer.
+      task: Test protected source changes against the complete RNS marking and identify whether their degree
+        reduction preserves the sign consumer.
       state: blocked
       result: research/jobs/B0/rns-new-input-comparison/source-change-compare/low-first-20260926/result.md
-      next_test: Transport every source factor and boundary marking under an explicit legal coordinate change, including
-        the sign consumer equations.
+      next_test: Transport every source factor and boundary marking under an explicit legal coordinate change,
+        including the sign consumer equations.
       review: research/coord-20260926/low-first-integration/b0/review.md
-      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional review or local retry.
+      strategy_note: Held during the source-global strategy pivot; no new premise authorizes another conditional
+        review or local retry.
     valuation-compare:
-      task: Relate cross-factor boundary valuations to the map's dynamical action, with explicit checks that the relevant
-        factors survive iteration.
+      task: Relate cross-factor boundary valuations to the map's dynamical action, with explicit checks that
+        the relevant factors survive iteration.
       state: blocked
       result: research/jobs/B0/rns-new-input-comparison/valuation-compare/low-first-20260926/result.md
-      next_test: Construct the full actual-source factor pullback and prove survival and a defect relation under iteration.
+      next_test: Construct the full actual-source factor pullback and prove survival and a defect relation
+        under iteration.
       review: research/coord-20260926/low-first-integration/b0/review.md
     topology-compare:
-      task: Determine whether a full marked complement relation supplies an integral obstruction to the RNS factor-gluing
-        data.
+      task: Determine whether a full marked complement relation supplies an integral obstruction to the RNS
+        factor-gluing data.
       state: blocked
       result: research/jobs/B0/rns-new-input-comparison/topology-compare/low-first-20260926/result.md
-      next_test: Construct the actual marked complement and covering/filling dictionary to the complete RNS defect.
+      next_test: Construct the actual marked complement and covering/filling dictionary to the complete RNS
+        defect.
       review: research/coord-20260926/low-first-integration/b0/review.md
     minimal-gate:
-      task: Reduce one surviving cross-route mechanism to an exact B0_NEW_GLOBAL_INPUT statement and define its hostile
-        control and independent review boundary.
+      task: Reduce one surviving cross-route mechanism to an exact B0_NEW_GLOBAL_INPUT statement and define
+        its hostile control and independent review boundary.
       state: blocked
       result: research/jobs/B0/rns-new-input-comparison/minimal-gate/low-first-20260926/result.md
-      next_test: Find an additional all-factor or full-boundary restriction on the literal Keller source; the existing
-        local sign identity is not such an input.
+      next_test: Find an additional all-factor or full-boundary restriction on the literal Keller source; the
+        existing local sign identity is not such an input.
       review: research/coord-20260926/low-first-integration/b0/review.md
 - id: rns-residual-classification
   target: Separate genuine remaining RNS source types before dispatching the global sign application.
@@ -361,21 +378,21 @@ packages:
         not already supplied by scoped evidence.
       result: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-source.md
       review: research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-review.md
-      note: Fresh independent PASS WITH SCOPE supplies the minimum-counterexample literal entrance,
-        exact closed rectangles, coprime exponents 1<r<s, fresh finite-etale centering and mu>1.
-        The B0 marked conductor allocation and full application prerequisites remain open.
-    multiple-factors: Classify the ways multiple active factors can share boundary components and mark which interactions
-      remain unrestricted.
-    resonance-boundary: Reconcile reviewed resonant-monomial exclusions with the remaining nontransverse cases without
-      reviving the false every-layer claim.
-    first-transition: Identify the exact first generator-transition invariant still needed after the reviewed angular-transition
-      results.
-    singular-factors: Determine how singular or nonreduced factor presentations alter the global sign consumer and
-      its normalization hypotheses.
+      note: Fresh independent PASS WITH SCOPE supplies the minimum-counterexample literal entrance, exact closed
+        rectangles, coprime exponents 1<r<s, fresh finite-etale centering and mu>1. The B0 marked conductor
+        allocation and full application prerequisites remain open.
+    multiple-factors: Classify the ways multiple active factors can share boundary components and mark which
+      interactions remain unrestricted.
+    resonance-boundary: Reconcile reviewed resonant-monomial exclusions with the remaining nontransverse cases
+      without reviving the false every-layer claim.
+    first-transition: Identify the exact first generator-transition invariant still needed after the reviewed
+      angular-transition results.
+    singular-factors: Determine how singular or nonreduced factor presentations alter the global sign consumer
+      and its normalization hypotheses.
     terminal-descent: Specify the legal descent and its well-founded measure that would follow from a correctly
       scoped sign theorem.
-    coverage-control: Test the proposed RNS coverage list against all archived positive and negative controls and
-      report any source type lacking a consumer.
+    coverage-control: Test the proposed RNS coverage list against all archived positive and negative controls
+      and report any source type lacking a consumer.
 - id: rns-application
   target: Consume an independently accepted global input through full RNS scope and descent.
   consumer: RNS_SCOPE_ASSEMBLY
@@ -384,20 +401,27 @@ packages:
   requires:
   - B0_NEW_GLOBAL_INPUT
   jobs:
-    global-sign-apply: Derive the complete cross-factor sign inequality from the accepted B0 global input, retaining
-      every factor and exceptional term.
-    ramification-apply: Check the sign theorem on each ramification and residue-degree case admitted by the original-source
-      reduction.
+    global-sign-apply: Derive the complete cross-factor sign inequality from the accepted B0 global input,
+      retaining every factor and exceptional term.
+    ramification-apply: Check the sign theorem on each ramification and residue-degree case admitted by the
+      original-source reduction.
     singular-apply: Verify the application across singular and intersecting RNS boundary factors with all normalization
       corrections retained.
-    descent-apply: Apply the sign result to the legal global descent and prove strict decrease at each allowed transformation.
-    termination-apply: Prove that the descent terminates on every covered source rather than only on finite tested
-      factor sequences.
-    inverse-apply: Transport the terminal source statement to all four polynomial inverse identities in the immutable
-      target.
-    rns-audit: Independently audit the complete source-to-inverse chain and reject any sign-to-JC2 implication missing
-      a scope bridge.
-
+    descent-apply:
+      task: Apply the sign result to the legal global descent and prove strict decrease at each allowed transformation.
+      state: blocked
+      note: 'Alternative-only: needed if a future closing argument transforms sources. Not an extra requirement
+        after a universal contradiction on a minimum counterexample.'
+    termination-apply:
+      task: Prove that the descent terminates on every covered source rather than only on finite tested factor
+        sequences.
+      state: blocked
+      note: 'Alternative-only: needed if a future closing argument transforms sources. Not an extra requirement
+        after a universal contradiction on a minimum counterexample.'
+    inverse-apply: Transport the terminal source statement to all four polynomial inverse identities in the
+      immutable target.
+    rns-audit: Independently audit the complete source-to-inverse chain and reject any sign-to-JC2 implication
+      missing a scope bridge.
 - id: source-global-sol-20261002
   target: Controller investigation of distinct full-source mechanisms after conditional-consumer exhaustion.
   consumer: B0_NEW_GLOBAL_INPUT
@@ -411,7 +435,8 @@ packages:
         multiplicative derivative-stable lattice.
       note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
         filler.
-      outcome: "No finiteness producer: ordinary acyclicity does not remove dual boundary torsion or compact-support obstruction."
+      outcome: 'No finiteness producer: ordinary acyclicity does not remove dual boundary torsion or compact-support
+        obstruction.'
     whole-pencil:
       state: done
       task: Determine the global relative de Rham obstruction to a polynomial mate over the complete two-parameter
@@ -420,7 +445,8 @@ packages:
         whole-plane extension.
       note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
         filler.
-      outcome: "No whole-source producer: coherent canonical exactness leaves finite-mate missing branches and relative module obstructions."
+      outcome: 'No whole-source producer: coherent canonical exactness leaves finite-mate missing branches
+        and relative module obstructions.'
     critical-fibre:
       state: done
       task: Test whether the complete all-center cusp critical scheme and infinity vanishing-cycle lattice
@@ -429,19 +455,24 @@ packages:
         cover.
       note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
         filler.
-      outcome: "No new allocation: critical-family coherence reproduces cover monodromy and complete contacts give degree conservation."
+      outcome: 'No new allocation: critical-family coherence reproduces cover monodromy and complete contacts
+        give degree conservation.'
     normalization-boundary:
       state: done
-      task: Derive a source-produced restriction on the complete missing-boundary lattice beyond the free
-        class group, using exact singular topological corrections and ramification support.
+      task: Derive a source-produced restriction on the complete missing-boundary lattice beyond the free class
+        group, using exact singular topological corrections and ramification support.
       first_falsifier: A smooth rational finite cover containing open A2 preserves the proposed lattice constraint
         but has retained ramification.
       note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
         filler.
-      outcome: "No Keller-specific ramification allocation: topology and Chern ledgers retain unresolved infinity contact flags."
+      outcome: 'No Keller-specific ramification allocation: topology and Chern ledgers retain unresolved infinity
+        contact flags.'
     euler-family:
       state: done
-      outcome: "Fresh Sol review proves actual Keller I=Q^r/P^s primitive with invariant field C(I). An exact whole-plane field for every positive r,s has all-positive finite zeros and rational integrability but cubic finite-time escape, refuting completeness and unramified-flow scopes. At-most-one-zero remains OPEN."
+      outcome: Fresh Sol review proves actual Keller I=Q^r/P^s primitive with invariant field C(I). An exact
+        whole-plane field for every positive r,s has all-positive finite zeros and rational integrability but
+        cubic finite-time escape, refuting completeness and unramified-flow scopes. At-most-one-zero remains
+        OPEN.
       result: research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control.md
       review: research/jobs/B0/sol-global-dmodule-20261002/sol-flow-20261002-control-review.md
       task: Test full polynomial rational-integrable constant-divergence fields with only identical positive
@@ -454,8 +485,8 @@ packages:
       state: done
       task: Prove the exact initial algebra of the primitive-H all-g source and locate every remaining extension
         of the ordinary-degree valuation, with mixed and N>1 residuals explicit.
-      first_falsifier: A claimed equality uses cancellation among equal initials, or a one-place identity
-        is summed as a bound on mu.
+      first_falsifier: A claimed equality uses cancellation among equal initials, or a one-place identity is
+        summed as a bound on mu.
       note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
         filler.
       result: research/jobs/B0/sol-global-descent-20261002/primitive-h-audit.md
@@ -467,169 +498,542 @@ packages:
       first_falsifier: A weakened rational or branched model is incorrectly reported as a Keller counterexample.
       note: Root-owned strategy investigation; worker subquestions are supporting obligations, not profile
         filler.
-      outcome: "Scoped controls preserve full pencil or differential data while exposing exactly the missing source-extension or multiplicative-lattice premise."
-
+      outcome: Scoped controls preserve full pencil or differential data while exposing exactly the missing
+        source-extension or multiplicative-lattice premise.
 - id: source-joint-global-sol-20261002
-  target: Actual-source joint field, aligned pencil and arbitrary canonical N mechanisms after the reviewed flow falsifier.
+  target: Actual-source joint field, aligned pencil and arbitrary canonical N mechanisms after the reviewed
+    flow falsifier.
   consumer: B0_NEW_GLOBAL_INPUT
-  falsifier: A full-quantifier implication is inferred from a compatible scalar budget, formal action, localized source or primitive pencil alone.
+  falsifier: A full-quantifier implication is inferred from a compatible scalar budget, formal action, localized
+    source or primitive pencil alone.
   jobs:
     joint-flow:
       state: done
-      outcome: "A fresh reviewed commuting whole-plane div-one algebraic-flow control still branches cubically. The full translation correspondence normalizer copies the original missing boundary; formal composition is not a global action."
+      outcome: A fresh reviewed commuting whole-plane div-one algebraic-flow control still branches cubically.
+        The full translation correspondence normalizer copies the original missing boundary; formal composition
+        is not a global action.
       result: research/jobs/B0/sol-global-dmodule-20261002/sol-joint-20261002-extension.md
       review: research/jobs/B0/sol-global-dmodule-20261002/sol-joint-20261002-reviewB.md
-      task: Determine whether common commuting dilation and translation lifts constrain the complete
-        two-parameter algebraic flow correspondence enough to exclude missing ramification.
+      task: Determine whether common commuting dilation and translation lifts constrain the complete two-parameter
+        algebraic flow correspondence enough to exclude missing ramification.
       first_falsifier: The diagonal retained identity sheet is substituted for a regular global group action.
       note: Root investigation; all source boundary primes retained, no finite-integrality assumption.
     joint-weights:
       state: done
-      outcome: "Irrational weights are transverse to every noncoordinate target divisor and force a pole of order e-1 at a ramified missing prime. All directions remain compatible in the same Kummer model; regularity on X does not extend to an omitted prime."
-      task: Test irrational weights and all rational directions on the same actual Keller source for a
-        uniform missing-prime obstruction; distinguish transversality from regular extension.
-      first_falsifier: A pole at an omitted normalization prime is declared incompatible with regularity on X.
+      outcome: Irrational weights are transverse to every noncoordinate target divisor and force a pole of
+        order e-1 at a ramified missing prime. All directions remain compatible in the same Kummer model; regularity
+        on X does not extend to an omitted prime.
+      task: Test irrational weights and all rational directions on the same actual Keller source for a uniform
+        missing-prime obstruction; distinguish transversality from regular extension.
+      first_falsifier: A pole at an omitted normalization prime is declared incompatible with regularity on
+        X.
       note: Root investigation; all centers, weights and actual common outputs retained.
     multiple-node-boundary:
       state: done
-      outcome: "Complete cusp-cluster identities give only mu(r-1)(s-1)+2genus<=(degree-1)(degree-2). Persistent cusps are marked sections, not smoothing Milnor handles. No source-produced infinity allocation or mu upper bound independent of degree."
-      task: Derive a complete-boundary inequality specific to multiple positive nodes of the actual
-        primitive cusp pencil, permitting the now-verified one-node ramified escape.
+      outcome: Complete cusp-cluster identities give only mu(r-1)(s-1)+2genus<=(degree-1)(degree-2). Persistent
+        cusps are marked sections, not smoothing Milnor handles. No source-produced infinity allocation or
+        mu upper bound independent of degree.
+      task: Derive a complete-boundary inequality specific to multiple positive nodes of the actual primitive
+        cusp pencil, permitting the now-verified one-node ramified escape.
       first_falsifier: Additive smoothing Milnor cycles are imported into a multiplicative pencil normalization.
       note: Root investigation; full two-parameter source and every infinity cluster retained.
     spectrum-source:
       state: done
-      outcome: "Primary saddle counting requires projective simplicity and excludes pure-power members. Actual polynomial automorphisms have arbitrarily degenerate infinity singularities and partial repeated projective components; the proposed source adapter fails."
-      task: Audit the primary saddle-spectrum theorem and supply or refute its exact adapter to the
-        actual centered Keller pencil, including homogeneous members and infinity degeneracies.
+      outcome: Primary saddle counting requires projective simplicity and excludes pure-power members. Actual
+        polynomial automorphisms have arbitrarily degenerate infinity singularities and partial repeated projective
+        components; the proposed source adapter fails.
+      task: Audit the primary saddle-spectrum theorem and supply or refute its exact adapter to the actual
+        centered Keller pencil, including homogeneous members and infinity degeneracies.
       first_falsifier: Affine absence of saddles or a modern citation replaces the original projective hypotheses.
       note: Root investigation; no genus or all-projective-singularities-distinct premise assumed.
     aligned-pencil:
       state: done
-      outcome: "Primitive branch-one polynomial-product control still lacks two whole multiple members. For the actual aligned pencil, all zero sheets are retained and unramified; the complete finite-nonzero infinity kernel must be transitive. Local Seifert and orbifold relations give no mu bound."
-      task: Use both whole multiple fibers, local branch degree one at every base point and the complete
-        vanishing-cycle or orbifold kernel to constrain the number of actual source sheets.
-      first_falsifier: Primitivity, local branch degree one or polynomial FG/d is substituted for whole-fiber alignment.
+      outcome: Primitive branch-one polynomial-product control still lacks two whole multiple members. For
+        the actual aligned pencil, all zero sheets are retained and unramified; the complete finite-nonzero
+        infinity kernel must be transitive. Local Seifert and orbifold relations give no mu bound.
+      task: Use both whole multiple fibers, local branch degree one at every base point and the complete vanishing-cycle
+        or orbifold kernel to constrain the number of actual source sheets.
+      first_falsifier: Primitivity, local branch degree one or polynomial FG/d is substituted for whole-fiber
+        alignment.
       note: Root investigation; rationality and absence of infinity bifurcations remain unassumed.
     joint-source-admission:
       state: done
-      outcome: "Polynomial primitive joint characters are equivalent to Keller-lift representation, not an inverse producer. Exact commuting div-one controls can lack rational primitive characters. No compliant multiple-common-zero control or uniqueness theorem."
-      task: Test multiple common zeros under joint commuting polynomial div-one fields and characterize
-        exactly which polynomial joint eigenfunctions supply the actual Keller source frame.
+      outcome: Polynomial primitive joint characters are equivalent to Keller-lift representation, not an inverse
+        producer. Exact commuting div-one controls can lack rational primitive characters. No compliant multiple-common-zero
+        control or uniqueness theorem.
+      task: Test multiple common zeros under joint commuting polynomial div-one fields and characterize exactly
+        which polynomial joint eigenfunctions supply the actual Keller source frame.
       first_falsifier: Commuting fields or logarithmic residues are used to infer rational or polynomial eigenoutputs.
       note: Root investigation; reconstruction of a Keller pair alone is not an inverse theorem.
     general-n-algebra:
       state: done
-      outcome: "Fresh independent Sol PASS and controller promotion: every finite coupled Phi has a terminating monic key construction, exact initial ring and field C(M^h,xy). Fresh reviewed strict key supports extend the complete infinity selector and unit-edge exclusion to all N: extra extensions are y-pole/x-zero. Final h>1 remains and only mu>=h(p-q) follows; q=1 stays outside the adapter."
+      outcome: 'Fresh independent Sol PASS and controller promotion: every finite coupled Phi has a terminating
+        monic key construction, exact initial ring and field C(M^h,xy). Fresh reviewed strict key supports
+        extend the complete infinity selector and unit-edge exclusion to all N: extra extensions are y-pole/x-zero.
+        Final h>1 remains and only mu>=h(p-q) follows; q=1 stays outside the adapter.'
       result: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra.md
       review: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-algebra-review.md
       support_result: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-support.md
       support_review: research/jobs/B0/sol-global-descent-20261002/sol-20261002-general-n-support-review.md
-      task: Produce a terminating characteristic subduction for every actual canonical N>1 source,
-        yielding a monic polynomial initial-algebra basis or an exact obstruction to that universal construction.
+      task: Produce a terminating characteristic subduction for every actual canonical N>1 source, yielding
+        a monic polynomial initial-algebra basis or an exact obstruction to that universal construction.
       first_falsifier: Laurent norm truncation discards terms above the claimed transverse initial degree.
       note: Root investigation; arbitrary g,q and actual polynomial support retained, no fixed degree cutoff.
-
 - id: q1-whole-source-sol-20261002
   target: Derive the actual q=1 source adapter without assuming a monomial y-edge or importing the q>=2 gap.
   consumer: B0_NEW_GLOBAL_INPUT
-  falsifier: A compatible algebraic primitive or one-coordinate expansion is substituted for the common actual-source gap.
+  falsifier: A compatible algebraic primitive or one-coordinate expansion is substituted for the common actual-source
+    gap.
   jobs:
     coupled-adapter:
       state: done
-      outcome: Fresh independent Sol PASS and controller promotion of the whole q=1 common root and finite Phi.
-        The resonant coefficient is b_infinity and the first strip S0(X) retains the complete edge polynomial,
+      outcome: Fresh independent Sol PASS and controller promotion of the whole q=1 common root and finite
+        Phi. The resonant coefficient is b_infinity and the first strip S0(X) retains the complete edge polynomial,
         every root and minimal cyclic degree. The q>=2 support theorem is not transferred unchanged.
       result: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-adapter.md
       review: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-audit.md
-      task: For every actual residual RNS Keller pair with coprime 1<r<s, g>=3,
-        corners (rgp,rg),(sgp,sg), p>=2 and unrestricted coefficients, derive the correct
-        common formal root and q=1 two-output gap, retaining the full leading y-edge polynomial
-        and every algebraic branch. Produce a source-faithful finite adapter or its exact obstruction;
-        do not assume a single edge root, primitive Hamiltonian N=1 or any degree cutoff.
-      first_falsifier: The q>=2 character/cutoff argument is applied where q divides p, or exactness
-        of dx/A^(1/g) is claimed to force A to be a single power without a theorem.
+      task: For every actual residual RNS Keller pair with coprime 1<r<s, g>=3, corners (rgp,rg),(sgp,sg),
+        p>=2 and unrestricted coefficients, derive the correct common formal root and q=1 two-output gap, retaining
+        the full leading y-edge polynomial and every algebraic branch. Produce a source-faithful finite adapter
+        or its exact obstruction; do not assume a single edge root, primitive Hamiltonian N=1 or any degree
+        cutoff.
+      first_falsifier: The q>=2 character/cutoff argument is applied where q divides p, or exactness of dx/A^(1/g)
+        is claimed to force A to be a single power without a theorem.
       note: Root-owned investigation. The source premise passed fresh independent Sol review and is frozen
         in controller-source-freeze.json. Downstream whole-source obligations are admitted separately.
-
 - id: whole-source-completion-sol-20261002
   target: Close the actual complete-boundary source obstruction, using the reviewed all-Phi and q=1 adapters.
   consumer: B0_NEW_GLOBAL_INPUT
-  falsifier: A lower degree bound, one edge primitive, formal action or finite coefficient prefix replaces the full source contradiction.
+  falsifier: A lower degree bound, one edge primitive, formal action or finite coefficient prefix replaces
+    the full source contradiction.
   jobs:
     q1-full-key-algebra:
       state: done
-      outcome: "Fresh independent Sol APPROVE and controller promotion of the whole q=1 all-Phi monic key algebra, x-strict/y-weak support and complete necessary finite-center selector. Only mu>=h*(p-1); no root-to-extension existence or upper bound."
+      outcome: Fresh independent Sol APPROVE and controller promotion of the whole q=1 all-Phi monic key algebra,
+        x-strict/y-weak support and complete necessary finite-center selector. Only mu>=h*(p-1); no root-to-extension
+        existence or upper bound.
       result: research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-algebra.md
       review: research/jobs/B0/sol-global-descent-20261002/sol-20261002-q1-key-review.md
-      task: For every actual q=1 residual source and every finite Phi, construct monic polynomial keys,
-        prove the exact initial algebra and weaker x-strict/y-weak support, and determine the complete
-        infinity-selector complement. Audit heavy-axis applicability and retain y-pole/x-unit places.
+      task: For every actual q=1 residual source and every finite Phi, construct monic polynomial keys, prove
+        the exact initial algebra and weaker x-strict/y-weak support, and determine the complete infinity-selector
+        complement. Audit heavy-axis applicability and retain y-pole/x-unit places.
       first_falsifier: A q>=2 pure-top-y or strict-double-support inference erases finite-unit roots.
       note: Newly admitted only after independent review of B0_Q1_COMMON_SOURCE_GAP; no N=1 restriction.
     q1-fullpair-endpoint:
       state: done
-      outcome: "Completed scoped investigation with independent ACCEPT of multiple-root h=1 narrowing and finite-tail countercontrols. The fullpair endpoint obstruction remains absent; polynomiality cannot be certified by any finite prefix."
+      outcome: Completed scoped investigation with independent ACCEPT of multiple-root h=1 narrowing and finite-tail
+        countercontrols. The fullpair endpoint obstruction remains absent; polynomiality cannot be certified
+        by any finite prefix.
       result: research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-fullpair-lead-synthesis.md
       review: research/jobs/B0/sol-global-critical-20261002/sol-20261002-q1-finite-independent-review.md
-      task: Derive a uniform finite-support recurrence and endpoint obstruction from both original q=1
-        polynomials, common Phi and exact B_edge. Seek a lawful source reduction or contradiction beyond
-        the compatible first row, preserving all edge roots and arbitrary source degree.
-      first_falsifier: First-row exactness, h=1 or finitely many vanishing tail slots is used as a fullpair exclusion.
+      task: Derive a uniform finite-support recurrence and endpoint obstruction from both original q=1 polynomials,
+        common Phi and exact B_edge. Seek a lawful source reduction or contradiction beyond the compatible
+        first row, preserving all edge roots and arbitrary source degree.
+      first_falsifier: First-row exactness, h=1 or finitely many vanishing tail slots is used as a fullpair
+        exclusion.
       note: No first-row classification repeat or bounded-degree emptiness search.
     q1-complete-terminal-facet:
       state: done
-      outcome: Fresh independent Sol PASS and controller integration of the complete polynomial terminal
-        facet, every critical phase block, exact root multiplicities and simple outside-A counts.
-        Facet roots do not yet give ordinary-target extension existence or a total marked e*f bound.
+      outcome: Fresh independent Sol PASS and controller integration of the complete polynomial terminal facet,
+        every critical phase block, exact root multiplicities and simple outside-A counts. Facet roots do not
+        yet give ordinary-target extension existence or a total marked e*f bound.
       result: research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-lead-result.md
       review: research/jobs/B0/whole-source-completion-sol-20261002/q1-complete-terminal-facet/sol-facet-review.md
-      task: Derive the full highest-y coefficient of the actual terminal polynomial key, retaining the
-        full characteristic stabilizer and all minimal-edge phase blocks. Use the complete facet gcd
-        to exclude or characterize every y-pole/x-unit cancellation in the actual source.
-      first_falsifier: Minimal edge degree is substituted for the larger characteristic stabilizer,
-        or a formal carrier series is evaluated at a finite root without a polynomial adapter.
+      task: Derive the full highest-y coefficient of the actual terminal polynomial key, retaining the full
+        characteristic stabilizer and all minimal-edge phase blocks. Use the complete facet gcd to exclude
+        or characterize every y-pole/x-unit cancellation in the actual source.
+      first_falsifier: Minimal edge degree is substituted for the larger characteristic stabilizer, or a formal
+        carrier series is evaluated at a finite root without a polynomial adapter.
       note: Coordinate with the actual all-Phi key producer; preserve negative-P deletion bounds.
     all-phi-axis-globality:
       state: done
-      outcome: "Completed with fresh reviewed axis-contact identity and an unbounded rational axis-only control. The control drops global polynomiality and all-Phi support; its higher jets vary. No actual-source mixed-extension upper budget."
+      outcome: Completed with fresh reviewed axis-contact identity and an unbounded rational axis-only control.
+        The control drops global polynomiality and all-Phi support; its higher jets vary. No actual-source
+        mixed-extension upper budget.
       result: research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-synthesis.md
       review: research/jobs/B0/sol-global-boundary-20261002/sol-20261002-axis-independent-review.md
-      task: Use both complete polynomial axis jets and the commuting dual frame to construct a global
-        allocation or contradiction for every remaining y-pole/x-zero extension in the reviewed q>=2
-        all-Phi source domain, including every residue degree and cancellation.
-      first_falsifier: Birationality of the finite axis image or formal jet solvability is treated as
-        polynomial termination at its infinity point.
+      task: Use both complete polynomial axis jets and the commuting dual frame to construct a global allocation
+        or contradiction for every remaining y-pole/x-zero extension in the reviewed q>=2 all-Phi source domain,
+        including every residue degree and cancellation.
+      first_falsifier: Birationality of the finite axis image or formal jet solvability is treated as polynomial
+        termination at its infinity point.
       note: The existing light-axis derivative inequality is compatible and cannot be repeated as a contradiction.
     full-weyl-module:
       state: done
-      outcome: "Fresh reviewed source-wide no-go for finite-dimensional invariant adjoint subspaces and quotients of the whole operator defect. Strict adjoint growth does not provide a growth upper bound or make the defect vanish."
+      outcome: Fresh reviewed source-wide no-go for finite-dimensional invariant adjoint subspaces and quotients
+        of the whole operator defect. Strict adjoint growth does not provide a growth upper bound or make the
+        defect vanish.
       result: research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-no-finite-defect.md
       review: research/jobs/B0/sol-global-dmodule-20261002/sol-weyl-20261002-review.md
-      task: Exploit the full actual polynomial dual frame and Keller-lift operator image inside D(S)
-        to produce a finite global defect or force integrality. Construct any proposed quotient and
-        growth bound from the source before applying traces or finite-dimensional representation arguments.
+      task: Exploit the full actual polynomial dual frame and Keller-lift operator image inside D(S) to produce
+        a finite global defect or force integrality. Construct any proposed quotient and growth bound from
+        the source before applying traces or finite-dimensional representation arguments.
       first_falsifier: The proper subalgebra quotient is called a D(S)-module, or a cutoff is assumed invariant.
-      note: Commuting dilation fields without primitive polynomial outputs are excluded controls, not source premises.
+      note: Commuting dilation fields without primitive polynomial outputs are excluded controls, not source
+        premises.
     complete-boundary-ideal:
       state: done
-      outcome: "Fresh independent ACCEPT and controller promotion of the finite complete-boundary defect with exact support and local length e, including unramified missing cycles. Automatic stability and finite-lattice repairs fail; global vanishing remains open."
+      outcome: Fresh independent ACCEPT and controller promotion of the finite complete-boundary defect with
+        exact support and local length e, including unramified missing cycles. Automatic stability and finite-lattice
+        repairs fail; global vanishing remains open.
       result: research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-result.md
       review: research/jobs/B0/whole-source-completion-sol-20261002/complete-boundary-ideal/sol-review.md
-      task: Build a canonical finite denominator module from A and the original coordinates x,y,
-        retaining every omitted prime, and derive or refute joint translation stability from actual
-        whole-plane polynomiality. Determine the exact stability defect including unramified missing cycles.
+      task: Build a canonical finite denominator module from A and the original coordinates x,y, retaining
+        every omitted prime, and derive or refute joint translation stability from actual whole-plane polynomiality.
+        Determine the exact stability defect including unramified missing cycles.
       first_falsifier: A conductor for the nonintegral extension is assumed nonzero or stability is inferred
         from derivation regularity only on the original plane.
       note: A stable-ideal consumer needs a source-produced stability theorem, not a formal ideal definition.
     source-faithful-reparametrization:
       state: done
-      outcome: "Fresh independent PASS and controller promotion of the actual-source no-go for every nontrivial constant-area unimodular monomial pole chart. Full Jacobian forces an uncancelled linear Taylor pole; nonmonomial source-faithful reductions remain outside this no-go."
+      outcome: Fresh independent PASS and controller promotion of the actual-source no-go for every nontrivial
+        constant-area unimodular monomial pole chart. Full Jacobian forces an uncancelled linear Taylor pole;
+        nonmonomial source-faithful reductions remain outside this no-go.
       result: research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-toric-source-no-go.md
       review: research/jobs/B0/sol-global-adversarial-20261002/sol-20261002-q1-reparam-independent-review.md
-      task: Seek a terminating source-faithful toric or projective reparametrization of the entire q=1
-        complement into an inverse or q>=2 class. Transport both output polynomiality, field degree,
-        noninverse behavior and inverse compositions; identify the exact full-support discriminator.
-      first_falsifier: A birational coordinate change with poles is passed off as a polynomial source
-        automorphism, or equality of initial fraction fields is treated as equality of full fraction fields.
+      task: Seek a terminating source-faithful toric or projective reparametrization of the entire q=1 complement
+        into an inverse or q>=2 class. Transport both output polynomiality, field degree, noninverse behavior
+        and inverse compositions; identify the exact full-support discriminator.
+      first_falsifier: A birational coordinate change with poles is passed off as a polynomial source automorphism,
+        or equality of initial fraction fields is treated as equality of full fraction fields.
       note: Whole-source mechanism test; no local character or commuting-field retry.
+- id: structural-global-20261003
+  target: Obtain a genuine original-source ramification upper law or a precisely scoped failed comparison.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: A finite object, scalar identity or selected sector replaces the missing universal upper law.
+  inputs:
+  - B0_COMPLETE_BOUNDARY_DEFECT
+  - B0_RAMIFICATION_DICTIONARY_AUTHOR_20261003
+  jobs:
+    ramification-dictionary:
+      state: done
+      task: Construct the actual module dictionary from the complete boundary defect to marked finite ramification,
+        preserving all omitted primes.
+      structural_contract:
+        kind: theorem
+        claim: I*T has the full (e-1)f cycle and the stated clean-centre and purity adapters.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Exact interface only; the universal vanishing obligation is unchanged.
+        failure: A hidden codimension-two submodule or unsupported clean specialization breaks the dictionary.
+      candidate: research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
+      result: research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
+      review: pending
+      outcome: Author construction, 421 exact finite controls. Independent mathematical review NOT RUN. No
+        canonical promotion.
+    trace-form-extension:
+      state: open
+      task: Test a whole-source extension constraint on the finite-normalizer trace pairing and multiplication
+        by the ORIGINAL x,y; construct the comparison map before applying duality.
+      structural_contract:
+        kind: theorem
+        claim: A checked comparison of the trace-dual lattice with both source-coordinate multiplications constrains
+          the ramification cycle beyond its known length identity.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Supply an actual global upper restriction, or return the precise extension obstruction; do not
+          rerun scalar Fitting or different identities.
+        failure: The proposed map is undefined at an omitted prime, or the conclusion is only the existing
+          positive discriminant cycle.
+      requires:
+      - B0_REVIEW_RAMIFICATION_DICTIONARY
+    complete-infinity-functional:
+      state: open
+      task: Construct and test an infinity-corrected functional on the complete same-centre cusp normalization
+        using both output equations; retain every singular and cross-factor term.
+      structural_contract:
+        kind: theorem
+        claim: A source-derived complete adjunction/residue functional bounds the marked finite ramification
+          from above uniformly.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Produce the missing sign after all infinity corrections, or an explicit whole-source obstruction
+          to the candidate functional.
+        failure: Dropping an infinity term predicts a false vanishing on a polynomial triangular automorphism.
+    whole-plane-extension-class:
+      state: open
+      task: Write the exact extension maps for A inside S and their boundary principal parts under BOTH target
+        translations; test whether polynomial source generators impose a new multiplicative constraint.
+      structural_contract:
+        kind: theorem
+        claim: A specific source-produced extension class constrains I*T without assuming stability of A, I,
+          or a finite quotient.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Identify a new original-plane condition absent from the Laurent controls; a compatible diagram
+          alone is no gain.
+        failure: A derivative is assigned to a quotient with unstable denominator, or the candidate repeats
+          ordinary de Rham acyclicity.
+      requires:
+      - B0_REVIEW_RAMIFICATION_DICTIONARY
+    trace-hostile-control:
+      state: blocked
+      task: Test the named trace-form comparison against the full-J Laurent normalization, unramified omissions
+        and genuine whole-plane automorphisms; list exactly which hypotheses each control lacks.
+      structural_contract:
+        kind: falsifier
+        claim: The trace-form comparison survives controls at its exact declared source premises.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Falsify one named global claim before further investment; no descendant profile searches.
+        failure: A punctured-plane control is falsely described as an all-hypotheses counterexample to JC2.
+      tests_claim: B0/structural-global-20261003/trace-form-extension
+      note: Unblock only after the named theorem owner freezes a concrete candidate map or formula; the queue
+        title is not a testable conjecture.
+    functional-hostile-control:
+      state: blocked
+      task: Test the named complete-infinity functional on triangular automorphisms with arbitrarily high degree
+        and on all retained finite and infinite residue terms.
+      structural_contract:
+        kind: falsifier
+        claim: The proposed infinity correction survives exact automorphism mutations in arbitrary degree.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Find a missing term or support premise in one specified global theorem, not enumerate sources.
+        failure: A finite successful sample is used to claim the uniform sign.
+      tests_claim: B0/structural-global-20261003/complete-infinity-functional
+      note: Unblock only after the named theorem owner freezes a concrete candidate map or formula; the queue
+        title is not a testable conjecture.
+    terminal-composition:
+      state: open
+      task: Independently reconstruct the three conditional source-to-inverse implication schemas from the
+        exact minimum RNS entrance, same-centre lower bound, purity adapter and four-identity terminal. Prove
+        the implications without assuming any missing upper or vanishing law true.
+      structural_contract:
+        kind: theorem
+        claim: Each of the three stated universal closing premises implies the immutable target at its exact
+          source scope.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: One-time conditional composition audit; no closure or independent review of the missing premises
+          is inferred.
+        failure: A narrower source scope, changed centre or unreviewed purity adapter is silently substituted;
+          a transformation route omits its own well-foundedness.
+      note: Audit the conditional consumer now. B0_DIRECT_TERMINAL_AUDIT can be accepted only after fresh independent
+        review; every closing-law node remains separately OPEN.
+- id: structural-reviews-20261003
+  target: Independently reconstruct seven exact author packets before any canonical consumption.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: An author proof is promoted because its job finished or its checks passed.
+  jobs:
+    q1-n1:
+      state: open
+      task: Reconstruct the projectable inverse and the full N=1 source adapter; check all four identities
+        and every resonance. Freeze the exact inputs and return an independent reconstruction, first gap, or
+        narrower corrected statement.
+      structural_contract:
+        kind: review
+        claim: The precise candidate is independently reconstructed at its stated hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
+          reconstruction.
+      candidate: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/projectable-euler-20261002/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_Q1_N1
+    coordinate-infinity:
+      state: open
+      task: Reconstruct the changed valuation, complete initial field, critical stabilizer and every high-root
+        extension contribution. Freeze the exact inputs and return an independent reconstruction, first gap,
+        or narrower corrected statement.
+      structural_contract:
+        kind: review
+        claim: The precise candidate is independently reconstructed at its stated hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
+          reconstruction.
+      candidate: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/edge-valuation-20261002/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_COORDINATE_INFINITY
+    q1-n2:
+      state: open
+      task: Separate the complete-fibre bound from its conditional high-root corollary; check the same full
+        retained centre and arbitrary coefficient degrees. Freeze the exact inputs and return an independent
+        reconstruction, first gap, or narrower corrected statement.
+      structural_contract:
+        kind: review
+        claim: The precise candidate is independently reconstructed at its stated hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
+          reconstruction.
+      candidate: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/linear-euler-fibre-20261003/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_Q1_N2
+    edge-passport:
+      state: open
+      task: Check the exact one-variable passport theorem and its primary-source adapter; do not assert sufficiency
+        for a Keller source. Freeze the exact inputs and return an independent reconstruction, first gap, or
+        narrower corrected statement.
+      structural_contract:
+        kind: review
+        claim: The precise candidate is independently reconstructed at its stated hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
+          reconstruction.
+      candidate: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/edge-monodromy-20261002/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_EDGE_PASSPORT
+    radial:
+      state: open
+      task: Reconstruct pole growth, reflexive exhaustion and locally finite part; preserve the failed stabilization
+        implication. Freeze the exact inputs and return an independent reconstruction, first gap, or narrower
+        corrected statement.
+      structural_contract:
+        kind: review
+        claim: The precise candidate is independently reconstructed at its stated hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
+          reconstruction.
+      candidate: research/jobs/B0/source-global-sol-20261002/euler-family/all-source-audit-20261003/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_RADIAL_AUDIT
+    diagonal:
+      state: open
+      task: Reconstruct the diagonal idempotent and every failed tensor/completion and residue inference at
+        its exact scope. Freeze the exact inputs and return an independent reconstruction, first gap, or narrower
+        corrected statement.
+      structural_contract:
+        kind: review
+        claim: The precise candidate is independently reconstructed at its stated hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
+          reconstruction.
+      candidate: research/jobs/B0/source-global-sol-20261002/euler-family/diagonal-audit-20261003/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_DIAGONAL_AUDIT
+    ramification-dictionary:
+      state: open
+      task: Reconstruct I*T, purity, the clean-centre length and the finite-normalizer purity adapter independently
+        from the frozen inputs. Freeze the exact inputs and return an independent reconstruction, first gap,
+        or narrower corrected statement.
+      structural_contract:
+        kind: review
+        claim: The precise candidate is independently reconstructed at its stated hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
+          reconstruction.
+      candidate: research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_RAMIFICATION_DICTIONARY
+- id: structural-extraction-20261003
+  target: Extract uniform theorems, an exhaustive finite cover or legal well-founded descent; never enumerate
+    parameter values.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: A source-dependent finite construction is passed off as a uniform finite terminal theorem.
+  inputs:
+  - B0_Q1_EXACT_INITIAL_RING
+  - B0_GENERAL_PHI_EXACT_INITIAL_RING
+  jobs:
+    q1-symbolic-recurrence:
+      state: open
+      task: Derive one source-faithful recurrence or termination theorem for arbitrary N from the complete
+        q=1 equations; isolate every numerical use in the reviewed N=1 and N=2 arguments.
+      structural_contract:
+        kind: theorem
+        claim: The whole q=1 family admits a uniform obstruction or an explicitly well-founded source reduction.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Discharge arbitrary N rather than append the next fixed-N exclusion.
+        failure: A recentering changes N, an unbounded exception is introduced, or only a finite prefix is
+          controlled.
+      requires:
+      - B0_REVIEW_Q1_N1
+      - B0_REVIEW_Q1_N2
+      - B0_REVIEW_COORDINATE_INFINITY
+    q1-n3-falsifier:
+      state: blocked
+      task: Use N=3 only to test the named symbolic recurrence against its complete coefficient and source-admission
+        conditions; report the symbolic failure step, not a standalone exclusion.
+      structural_contract:
+        kind: falsifier
+        claim: The proposed all-N recurrence survives its first structurally distinct test.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: One targeted falsifier for the arbitrary-N theorem; no N=4 descendants.
+        failure: The task grows into a fixed-N census without repairing the named theorem.
+      tests_claim: B0/structural-extraction-20261003/q1-symbolic-recurrence
+      requires:
+      - B0_REVIEW_Q1_N1
+      - B0_REVIEW_Q1_N2
+      - B0_REVIEW_COORDINATE_INFINITY
+      note: Unblock only after the named uniform theorem owner freezes a concrete recurrence/signature and
+        its source adapter; do not start an unguided profile search.
+    one-sided-signature:
+      state: open
+      task: Determine whether a finite labelled signature for every q>=2 y-pole/x-zero extension preserves
+        both-output source realizability and bounds its entire residue-weighted contribution.
+      structural_contract:
+        kind: theorem
+        claim: The all-Phi one-sided family admits a uniform structural reduction retaining every cancellation
+          and marking.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Remove q dependence by a theorem, or identify the exact unbounded parameter that obstructs compression.
+        failure: A tuple is encoded by one integer, or formal valuations are treated as actual source realizations.
+    one-sided-falsifier:
+      state: blocked
+      task: Test the named one-sided signature under changes of residue degree, root cancellation and common-image
+        attachment, retaining the complete polynomial source hypotheses.
+      structural_contract:
+        kind: falsifier
+        claim: The proposed signature neither loses source data nor hides an unbounded attachment parameter.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Falsify the named uniform signature claim; no isolated q=2 or q=3 exclusion campaign.
+        failure: Unrelated local controls are glued into a synthetic Keller source.
+      tests_claim: B0/structural-extraction-20261003/one-sided-signature
+      note: Unblock only after the named uniform theorem owner freezes a concrete recurrence/signature and
+        its source adapter; do not start an unguided profile search.
+    lawful-order:
+      state: open
+      task: Construct or refute an explicit well-founded order on proposed same-source reductions; verify polynomiality,
+        field maps and noninverse transport for every allowed move.
+      structural_contract:
+        kind: theorem
+        claim: Every admitted reduction strictly decreases a specified well-founded measure without losing
+          a source hypothesis.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Turn an infinite family into induction only with genuine legal reductions.
+        failure: A birational pole chart or field-changing move is asserted to preserve the counterexample
+          property.
+    exhaustive-cover:
+      state: open
+      task: After genuine uniform reduction theorems are reviewed, prove that their exact finite terminal templates
+        cover every minimum source; include all exceptional branches and overlaps.
+      structural_contract:
+        kind: theorem
+        claim: One fixed finite cover is exhaustive for the full minimum-source domain.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Supply unavoidability separately from the individual template exclusions.
+        failure: The finite list is inferred from tested examples or omits a remaining parameter.
+      requires:
+      - B0_Q1_UNIFORM_EXTRACTION
+      - B0_ONE_SIDED_UNIFORM_EXTRACTION
+    all-template-exclusions:
+      state: open
+      task: After an exhaustive finite cover is independently accepted, prove every terminal template impossible
+        uniformly in its internal unbounded parameters.
+      structural_contract:
+        kind: theorem
+        claim: All templates of the accepted cover are excluded at their exact source scopes.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Close the structural alternative without making it a prerequisite of the global sign route.
+        failure: A three-or-more label disguises infinitely many unproved component cases.
+      requires:
+      - B0_FINITE_TERMINAL_COVER

@@ -153,3 +153,26 @@ means execute the new discriminator. A checker, finite search, model agreement,
 or clean CI never promotes a theorem. A fresh reviewer reconstructs decisive
 mathematics or returns the first bad bridge. Only the controller changes
 mathematical status. Sharpness L0-L5 is descriptive and never feeds scheduling.
+
+## Whole-source structural extraction
+
+Follow `docs/research-programme.md` and its primary-source strategy audit. Every
+new runnable B0 discovery job must have a `structural_contract` with exactly `kind`,
+`claim`, `quantifiers`, `gain`, `failure`. Kinds are theorem, review or falsifier.
+The declaration is an admission safeguard, not a proof or another scheduler score.
+A finite probe names `tests_claim` in the same consumer; it cannot spawn another
+probe. Review consumption requires a mathematical gate, never merely `after`
+a completed review job. Preserve the independent reviewer and frozen-input rule.
+
+A universal marked upper law, ramification-module vanishing, and a finite
+exhaustive structural cover are alternative mechanisms. Do not make classification
+a mandatory prerequisite of a direct global contradiction. Cover exhaustiveness
+and all-template exclusion are separate obligations. Overlap is allowed. No
+number of green fixed sectors supplies either obligation. A source-dependent
+finite filtration and a smaller notation tuple are not quantifier removal.
+
+After a universal contradiction on a minimum counterexample, no additional
+descent or termination is required. Transformation-based alternatives must
+prove their own well-founded decrease and source/noninverse transport. Hold
+old discovery without deleting evidence or interrupting frozen running packets.
+Observe runtime before launching; deliberate underfill is preferable to filler.

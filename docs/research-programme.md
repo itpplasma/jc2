@@ -1,0 +1,140 @@
+# JC2: universal obstruction and structural extraction
+
+Controller strategy, 2026-10-03. Read base: `7dcd70f46911753896720f2d26113434ca90ac86`.
+This is a research contract, not a second proof-status registry. Mathematical
+status and candidate AND/OR logic remain in `docs/proof-graph.yaml`; runnable
+capsules and the single leverage input remain in `docs/lane-queue.yaml`.
+The two earlier external research launches are not evidence of a completed
+report, execution, independent review, or a repository change. This document
+uses the actual repository packets and the primary-source reading recorded
+in `docs/structural-methods-literature.md`.
+
+## Objective and logical alternatives
+
+Seek a contradiction on an arbitrary hypothetical minimum-total-degree
+noninverse polynomial Keller source. The reviewed RNS entrance is an existence
+reduction on that minimum, not an algorithm normalizing every input. Keep the
+full closed source rectangles, both outputs, all branches, and g>=3. The
+same-centre positive finite-ramification lower bound is already an input.
+Do not repeat its proof or reopen g=1,2 source exclusions without a concrete
+identified error.
+
+There are three candidate routes, not three conjunctive requirements:
+
+1. A universal upper law R_fin<=0 at the exact minimum-source scope, contradicting
+   the existing R_fin>=(s-1)(mu-1)>0 at the SAME centre.
+2. Vanishing of the ramification part of the complete boundary defect, followed
+   by a reviewed source dictionary/terminal adapter. The new author packet
+   distinguishes I*T, with length e-1, from T, with length e. No vanishing
+   theorem is available merely because either module is finite.
+3. An exhaustive finite structural cover, with a uniform exclusion of EVERY
+   template, or a source-faithful well-founded reduction to such templates.
+
+The third route is an alternative, not a prerequisite for either global route.
+A finite cover need not be disjoint. A finite number of names such as
+"three-or-more components" need not mean a finite mathematical problem: every
+unbounded parameter inside each template still needs a uniform argument.
+After a universal contradiction on a minimum counterexample, do not add an
+unnecessary separate descent or termination requirement. If a proposed law
+only constructs another source, however, prove preservation of the counterexample
+property and strict decrease in an explicitly well-founded order.
+
+## What is and is not structural progress
+
+The admission test is qualitative, not a scheduler score:
+
+- State the original quantified domain and the domain covered by the result.
+- Identify an actual implication, comparison map, invariant constraint, exhaustive
+  cover, or strict well-founded decrease. State the complement exactly.
+- Explain which unbounded quantifier is discharged, or which named missing
+  implication becomes available. A legitimate exact interface can be useful
+  without removing a quantifier; label it as an interface, not an exclusion.
+- State the first counterexample or unsupported step that would stop the claim.
+
+Counting free integer parameters is only a heuristic. Encoding a tuple by one
+integer does not reduce complexity. A source-dependent finite filtration,
+Noetherian finite generation of individual lattices, finitely many branches on
+one fixed source, or a terminating characteristic-key construction does not
+supply a UNIFORM bound, a finite exhaustive terminal list, or source descent.
+Counts of jobs, examples, exact checks, green auxiliary lemmas, or documents
+are not distance-to-proof measurements. Earlier conversational success
+percentages have no calibrated evidentiary basis and do not enter scheduling.
+
+## Current carrier and exact bottleneck
+
+Use the literal R=C[P,Q] inside S=C[x,y], its finite normalization A in Frac(S),
+and the intrinsic radical missing-boundary ideal I. The reviewed finite defect
+T=(I+A D_P(I)+A D_Q(I))/I records every missing ef. Its derivations live in the
+fraction field; they do not automatically descend to T or to a finite quotient.
+
+The new author dictionary constructs M_ram=I*T and T/(I*T), separates the
+(e-1)f and f cycles, and gives a clean-centre finite module whose dimension is
+R_fin. Its purity argument removes a possible codimension-two-only submodule.
+It also records the classical purity-of-branch-locus conditional terminal
+adapter. These are author claims requiring fresh independent reconstruction.
+They do not prove I*T=0 or justify a new completion percentage.
+
+A successful next theorem must explain why the ORIGINAL whole-plane polynomial
+source forbids the nonzero ramification module, or supply the equivalent marked
+upper constraint. It must use a premise absent from the exact Laurent and
+abstract-flow controls, not relabel their compatible module lengths. A global
+functional must include its infinity correction and prove its sign and equality
+case; an exact divisor identity by itself is not a sign theorem.
+
+## Parallel structural probes
+
+For q=1, first reconstruct the N=1 inverse, coordinate-infinity identity, N=2
+complete-fibre bound, and edge-passport packet independently. Preserve dependencies:
+the N=2 fibre theorem and its additional high-root budget are different claims;
+the latter uses the coordinate-infinity author identity. Neither a changed
+centre nor a birational pole chart may be assumed to preserve N or polynomiality.
+
+The only role of N=2 or N=3 experiments is to test a named all-N recurrence,
+recentring law, or terminal-complexity theorem. A probe returns the step that
+uses N numerically and either removes that dependence or supplies a concrete
+countercontrol. It cannot spawn N=4,5,... jobs. Reuse existing N=2 examples;
+no new fixed-N exclusion campaign is authorized.
+
+For q>=2, start from the reviewed all-Phi one-sided extension selector. Treat
+all y-pole/x-zero extensions as ONE quantified family. A proposed signature
+must retain source realizability, residue degree, stabilizers, cancellations,
+and global interactions. A finite combinatorial signature is useful only if
+its source transfer and its uniform exclusion are proved. The toy T1--T6 list
+from the conversation is not a proved cover and is not imported into the graph.
+
+## Allocation, review, and stopping
+
+This strategy reassesses the existing single prior: B0_NEW_GLOBAL_INPUT stays
+5; parked consumers stay 0. This does not assert B0 has a quantified probability
+of success. All new work uses the same consumer; W16, UFC, covering, Row8c and
+valuative packets remain lemma libraries unless a checked new bridge changes
+an actual terminal dependency. PLAN remains capacity-only. There are no manual
+60/25/15 allocations, per-lane quotas, or a second progress score.
+
+The replenished queue has one global-obstruction bundle, one independent-review
+bundle and structural extraction obligations. Dependent consumers are gated by
+mathematical review nodes, not by a review job merely being marked done.
+Existing open B0 discovery work is held without deleting its IDs or frozen
+packets. Current runtime is unobserved; proposals are NOT permission to duplicate
+a running owner. The controller must observe runtime before launching anything.
+Underfill is intentional rather than filled by low-leverage profile work.
+
+The radial ascending-filtration and diagonal-idempotent packets are diagnostic
+only until reviewed. Noetherianity does not stabilize lattices inside a module
+not known finite. Derivations kill all idempotents; horizontality cannot make
+the diagonal idempotent equal one. These exact failed inferences are not new
+assignments. A substantive new premise is required before reopening them.
+Two failed versions, including one substantive repair, stop a mechanism under
+the existing rules. Escalate the exact unsupported map rather than rename it.
+
+## Integration and completion gate
+
+Controller strategy edits do not promote mathematics. Every decisive packet
+must have fresh independent reconstruction with frozen actual inputs; finite
+checks and successful repository validation are not substitutes. Keep the
+immutable target, historical evidence and review provenance unchanged.
+
+Completion means a full unrestricted source-to-inverse chain (all four polynomial
+identities), or an exact characteristic-zero counterexample with a noninvertibility
+certificate. A universal upper theorem has not been obtained in this checkpoint.
+The remaining gate is stated explicitly, not replaced by a promise of future work.

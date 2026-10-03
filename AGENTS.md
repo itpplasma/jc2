@@ -25,7 +25,7 @@ controller investigates the first gap and admits the next concrete obligations.
 Do not appoint an Astra strategist or route escalations to Astra. See
 `docs/agent/rules.md#controller-strategy-and-escalation`.
 
-Each Luna lead owns exactly one proof consumer and manages seven workers. The
+Each Sol lead owns exactly one proof consumer and manages seven workers. The
 scheduler anchors them in one package when possible and may fill from another
 package only when it has the same consumer and universal target. A lead never
 mixes consumers or W16 targets.
@@ -40,7 +40,7 @@ Before assigning work and integrating results, leads must read
 dispatched consumer. Pass only the relevant hint to each worker.
 
 Return one exact proof, scoped no-go, genuine narrowing, or precise block.
-Decisive mathematics requires fresh independent Luna review before controller
+Decisive mathematics requires fresh independent Sol review before controller
 promotion. Repeating a completed mechanism is not progress. Detailed rules are
 in `docs/agent/rules.md`; source-transfer safeguards are in
 `docs/agent/mathematical-contract.md`.

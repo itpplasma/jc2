@@ -135,40 +135,17 @@ metadata:
     probes: tests/test_replenishment_probes.py reproduces pencil/discriminant/norm checks. They are symbolic calibrations, not full
       Keller-source realizations.
   last_strategy_round:
-    date: '2026-10-02'
-    base: 1c31b4fefc97e258b4545d3ac71fca91ccdaab61
-    path: research/jobs/B0/source-global-sol-20261002/euler-family/controller-primitive-flow-freeze.json
-    method: Current root controller redirected seven Sol teams from conditional consumers to distinct full polynomial-source
-      mechanisms; fresh independent Sol reconstruction precedes promotion.
-    outcome: The original centered Keller cusp pencil is primitive, with exact invariant field C(Q^r/P^s)
-      and geometrically integral generic fiber. A fresh reviewed whole-plane counterexample for every positive
-      weight pair disproves all-positive rational-integrable constant-divergence fields implying completeness,
-      local finiteness or unramified exponential flow, even for a commuting algebraic joint family. The exact
-      initial algebra now extends from N=1 to every finite coupled Phi through source-produced monic keys
-      and a terminating characteristic gcd chain. Strict coordinatewise support extends the complete infinity
-      selector to that entire admitted domain; extra extensions have y a pole and x a zero. The one-zero claim
-      and their total missing-extension allocation remain open; no inverse was proved.
-    admission: Existing conditional consumers are parked at leverage_prior zero; zero never supplies capacity
-      filler. Completed B0 reviews are done, stale retries blocked. Seven genuine source-global capsules replace
-      local repeats.
-    next: The separate q=1 common source adapter passed fresh independent review and is now promoted
-      at its exact scope in B0_Q1_COMMON_SOURCE_GAP. Seven distinct root-owned Sol investigations test
-      whole-q=1 keys, fullpair finite endpoints, complete terminal facets, all-Phi axis allocation,
-      the full Weyl quotient, the complete boundary denominator ideal and source-faithful reparametrization.
-      Attack the complete y-pole/x-zero family using both original outputs and preserve the weaker q=1
-      y-pole/x-unit complement until its full facet is proved. Retire the defeated single-field and commuting-family
-      completeness bridges. Neither primitivity nor polynomial FG/d alone supplies the missing implication.
-      A local derivative sign reversal or one ordinary-infinity summand cannot bound the full source degree.
-    conclusion: User requested concluding and pushing the complete current checkpoint. The q=1 common
-      source and all-Phi key theorems passed independent review. A finite unrestricted boundary defect
-      now records every omitted sheet, including unramified cycles, but its vanishing is unproved.
-      Source-wide toric pole-chart and finite adjoint extraction no-gos retire those exact mechanisms.
-      No percentage or time-to-proof estimate is justified; a substantive global contradiction is missing.
-    checkpoint_action: Preserve all current author packets, exact independent reviews, failed candidates
-      and frozen replay inputs; stop discovery and push the complete reviewed checkpoint as requested.
-    proof_status: JC2_RESOLUTION, INVERSE_THEOREM and B0_NEW_GLOBAL_INPUT remain OPEN.
-    path_audit: Independent Sol audit reconstructs exact all-g monic basis, residue field, degree floor and both-polar
-      selector; old evidence and review provenance preserved.
+    date: '2026-10-03'
+    base: 7dcd70f46911753896720f2d26113434ca90ac86
+    path: docs/research-programme.md
+    method: structural-extraction-20261003
+    outcome: Added an author-only ramification-cycle dictionary and independent review gates; no mathematical
+      promotion. Universal upper/vanishing and finite structural cover are alternatives.
+    admission: B0 prior stays 5; all other priors remain zero. Preserve old IDs and frozen ownership, hold stale
+      discovery and enforce structural contracts; underfill is allowed.
+    next: Independent reconstruction and source-global comparison/sign mechanisms; finite probes must test named
+      uniform claims.
+    proof_status: JC2_RESOLUTION and INVERSE_THEOREM remain OPEN; no universal vanishing or sign law proved.
   recent_archives:
   - commit: b775757ade3146f55419d91afece47b21883e3cf
     path: docs/proof-graph.yaml
@@ -2325,24 +2302,22 @@ nodes:
   evidence_refs: [W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY, W16_ARBITRARY_FRAME_SYMMETRY_BOUNDARY_ORBIT, W16_SOURCE_FAITHFUL_MONOMIAL_DESCENT, W16_RETAINED_LINE_JET_DEGREE_BOUND, W16_QUADRATIC_POWER_JACOBIAN_NONFINITE_COUNTERFAMILY, W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO, W16_POSITIVE_COORDINATE_SOURCE_FLOW, W16_MONOMIAL_PARAMETER_DESCENT_AND_FINITE_PRODUCER, W16_SOURCE_CHART_COVERAGE_PARTITION, W16_OMITTED_SINGULAR_POINTS_AND_SOURCE_MAPS, W16_ACTUAL_MULTI_PRIME_NORMALIZER_OVERLAP, W16_COMMON_SOURCE_FRAME_KUMMER_NORMALIZATION, W16_TWO_FRAME_KUMMER_FIBER_PRODUCT, W16_PAIR_STABILIZER_FAITHFUL_DESCENT, W16_RETAINED_POLE_DERIVATION_MODULE_NOGO, W16_MARKED_BETA_ORBIT, W16_SOURCE_VALUATION_DOES_NOT_FORCE_FIBRATION, W16_GENERAL_N_EXACT_J_REDUCTION, W16_MOSKOWICZ_SOURCE_DEGREE_FILTER, W16_Q1_SELECTED_CHART_ADMISSION_SCOPE, W16_Q_GREATER_ONE_INTERSECTION, W16_CHART_OVERLAP_Q1_SOURCE_OPEN, W16_ALL_CHARTS_NORMALIZATION_IDENTITY, W16_GLOBAL_EXACT_J_BOUNDARY_PRINCIPAL_PARTS, W16_EXACT_J_BETA_RESIDUE_RESTRICTION, W16_RAMIFICATION_FITTING_BOUNDARY_CLASS, W16_COORDINATE_NORM_DISCRIMINANT_LEDGER, W16_ACTUAL_CHART_SOURCE_DEGREE_TERMINAL_ADAPTER, W16_Q_GREATER_ONE_BETA_PROFILE_RESTRICTION, W16_WEIGHTED_EXACT_J_RESIDUE_TOWER_NOGO, W16_TRACE_DUAL_NO_NEW_CROSS_PRIME_RESTRICTION, W16_RESIDUE_REGULAR_VOLUME_PRIMITIVE_SUFFICIENCY, W16_Q2_PURE_BETA_EULER_BARRIER, W16_Q3_E1_T_NONZERO_SOURCE_INTERSECTION_EXCLUSION, W16_RAMIFIED_POLE_TERMINAL_REDUCTION, W16_ALL_RESIDUE_NORMAL_FORM, W16_SOURCE_END_MATE_CRITERION, W16_EXTREMAL_GCD_TERMINAL_EXCLUSION, W16_RAMIFICATION_GAP_LOCALIZATION, W16_LATE_BAND_FOUR_BRACKET_NO_LINEAR_SEPARATOR, W16_LATE_BAND_WITNESS_EXTRACTION_NO_PAIR, W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION]
 - id: RNS_SCOPE_ASSEMBLY
   status: OPEN
-  statement: Reconstruct the universal reduction to the exact B0/RNS carrier and terminal descent, including all boundary cases.
-  boundary: A fresh independent weighted-cofactor audit supplies the literal RNS source
-    entrance for a minimum-total-degree counterexample, including closed coefficient
-    rectangles, coprime exponents 1<r<s, a fresh finite-etale target center and mu>1.
-    The proof does not normalize every starting pair by an asserted algorithm.
-    The complete same-centre source-cross positive lower bound has also passed fresh
-    review after its projection-generation bridge was supplied. A fresh independent
-    RNS adapter review applies Moskowicz's source-degree criterion to the complete
-    closed rectangles and excludes g=gcd(u,v)=1,2. Every remaining minimum
-    counterexample has g>=3, including q=1 and closed-edge cases. The opposite
-    marked conductor allocation and full contradiction application remain open;
-    this consumer and JC2 are not promoted.
-  next_test: Produce the marked conductor allocation on the reviewed minimum RNS
-    source with g>=3. Use the exact both-output residue localization and remaining lower
-    coefficient rows; do not repeat source entrance, the positive lower bound, or
-    g<=2 counterexample profiles or unmarked total-conductor identities.
-    Hamiltonian N=1 does not imply g=1.
-  evidence_refs: [W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY, B0_RNS_SOURCE_DEGREE_FILTER]
+  statement: Audit the universal minimum-RNS source-to-inverse composition. A universal same-centre contradiction
+    requires no subsequent descent; a transformation-based alternative must prove its own termination.
+  boundary: A fresh independent weighted-cofactor audit supplies the literal RNS source entrance for a minimum-total-degree
+    counterexample, including closed coefficient rectangles, coprime exponents 1<r<s, a fresh finite-etale
+    target center and mu>1. The proof does not normalize every starting pair by an asserted algorithm. The
+    complete same-centre source-cross positive lower bound has also passed fresh review after its projection-generation
+    bridge was supplied. A fresh independent RNS adapter review applies Moskowicz's source-degree criterion
+    to the complete closed rectangles and excludes g=gcd(u,v)=1,2. Every remaining minimum counterexample has
+    g>=3, including q=1 and closed-edge cases. The opposite marked conductor allocation and full contradiction
+    application remain open; this consumer and JC2 are not promoted.
+  next_test: After a reviewed universal closing law, combine it with the same-centre positive lower bound and
+    minimum-counterexample entrance; audit all source hypotheses and inverse identities. Do not demand a separate
+    N-descent after this contradiction.
+  evidence_refs:
+  - W16_WEIGHTED_WRONSKIAN_SOURCE_RIGIDITY
+  - B0_RNS_SOURCE_DEGREE_FILTER
   files:
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-source.md
   - research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/rectangle-review.md
@@ -3018,40 +2993,28 @@ nodes:
   status: OPEN
   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
     controls.
-  boundary: The reviewed common Laurent gap and primitive 2:3 remainder equations retain the complete
-    polynomial source. A fresh reviewed characteristic construction now gives the exact initial algebra
-    for every finite coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q).
-    Strict key supports make ordinary infinity the unique both-polar extension and exclude both unit edges
-    throughout this domain. Every additional extension has y a pole and x a zero; its total contribution remains open.
-    The independently reviewed q=1 common source gap now retains the full boundary polynomial,
-    its generally nonconstant first strip S0(X), every root and the forced resonant coefficient
-    b_infinity. The independently reviewed q=1 all-Phi key algebra now supplies the exact initial
-    ring and complete weak-edge necessary selector; all finite A and full terminal-facet roots are
-    retained, including x-unit centers. The unrestricted finite boundary defect records every omitted
-    sheet with local length e, including unramified cycles, but its global vanishing remains open.
-    The odd-remainder and whole-edge bounds exclude p<5 and force deg A>4D/5 in every
-    surviving primitive endpoint. The exact initial target ring gives local ef=p-q and only mu>=p-q. A
-    fresh reviewed derivative inequality now excludes every x-pole/y-zero extension of the ordinary-target
-    valuation, uniformly for all actual rectangle components with m>n>0. In primitive 2:3, every extra
-    extension therefore has y a pole and x a zero. The henselian carrier retains every cancellation and
-    forcing tie there. Field-preserving Keller replacements cannot lower total degree below 5D; W, two-generator
-    constructions and affine combinations supply no replacement. General common-gap sources have an actual
-    smooth cyclic root carrier and a nonrational integral tail; the base-changed map keeps degree mu and
-    is finite exactly when the original map is finite. None supplies the missing global contradiction
-    or transports the generic marked center.
-  next_test: Apply the reviewed RNS source-degree filter and work on complete g>=3 sources;
-    primitive-H N=1 is distinct from g=1 and canonical N>1 remains. The historical
-    primitive 2:3,g=1 counterexample sector is already inverse. Attack the surviving
-    y-pole/x-zero family through the full actual polynomial source and retained
-    xy forcing, including principal-root transition ties; do not repeat the excluded family or single-function
-    adjunction with reversed sign. Any degree-lowering replacement must leave K and independently preserve
-    noninverse behavior; within W,A,B,Z3,Z5 it must use at least three generators collectively and a nonlinear
-    output. Use full joint P,Q polynomiality on the actual cyclic carrier for canonical N>1. Preserve
-    general r,s,g>=3, q=1/resonant and symmetric complements and the marked-center adapter.
-    Do not transfer the g=1 W,A,B equations to general g. A globalization repair must use both polynomial
-    eigenoutputs and constrain the unsaturated field at every missing boundary prime; polynomial E,H,PQ,
-    positive retained nodes and saturated-foliation regularity alone are insufficient. The whole-source
-    contradiction remains missing.
+  boundary: The reviewed common Laurent gap and primitive 2:3 remainder equations retain the complete polynomial
+    source. A fresh reviewed characteristic construction now gives the exact initial algebra for every finite
+    coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q). Strict key supports
+    make ordinary infinity the unique both-polar extension and exclude both unit edges throughout this domain.
+    Every additional extension has y a pole and x a zero; its total contribution remains open. The independently
+    reviewed q=1 common source gap now retains the full boundary polynomial, its generally nonconstant first
+    strip S0(X), every root and the forced resonant coefficient b_infinity. The independently reviewed q=1
+    all-Phi key algebra now supplies the exact initial ring and complete weak-edge necessary selector; all
+    finite A and full terminal-facet roots are retained, including x-unit centers. The unrestricted finite
+    boundary defect records every omitted sheet with local length e, including unramified cycles, but its global
+    vanishing remains open. The odd-remainder and whole-edge bounds exclude p<5 and force deg A>4D/5 in every
+    surviving primitive endpoint. The exact initial target ring gives local ef=p-q and only mu>=p-q. A fresh
+    reviewed derivative inequality now excludes every x-pole/y-zero extension of the ordinary-target valuation,
+    uniformly for all actual rectangle components with m>n>0. In primitive 2:3, every extra extension therefore
+    has y a pole and x a zero. The henselian carrier retains every cancellation and forcing tie there. Field-preserving
+    Keller replacements cannot lower total degree below 5D; W, two-generator constructions and affine combinations
+    supply no replacement. General common-gap sources have an actual smooth cyclic root carrier and a nonrational
+    integral tail; the base-changed map keeps degree mu and is finite exactly when the original map is finite.
+    None supplies the missing global contradiction or transports the generic marked center.
+  next_test: Follow docs/research-programme.md. Seek the universal marked upper law or an actual vanishing
+    mechanism for the ramification part I*T; keep finite structural coverage as an alternative. Review author
+    packets before consumption. Do not repeat fixed sectors or finite-lattice/idempotent shortcuts.
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3099,6 +3062,7 @@ nodes:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/root-review.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/review-input-freeze.json
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/freeze.json
+  - docs/research-programme.md
 - id: B0_COMMON_GAP_R2S3_PRIMITIVE_REDUCTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: For an actual literal-rectangle Keller pair with p>q>=2, both infinity
@@ -5050,6 +5014,148 @@ nodes:
   - research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/review-independent-wave8-20260926/review.md
   - research/jobs/W16_REFILL/d1-obstruction-operator/membership-end-row-rank/selected-profile-prefilter-20260926/review-independent-wave8-20260926/freeze.json
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
+- id: B0_MINIMUM_SOURCE_UPPER
+  status: OPEN
+  statement: Prove R_fin<=0 for every minimum RNS counterexample at the same complete clean centre used for
+    the reviewed positive lower bound.
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: Universal target, not an established inequality. Retain all factors, residue degrees, finite marks
+    and infinity corrections.
+  evidence_refs:
+  - B0_GLOBAL_SIGN
+  - B0_RNS_SOURCE_DEGREE_FILTER
+- id: B0_RAMIFICATION_MODULE_VANISHING
+  status: OPEN
+  statement: Force I*T=0 on every actual polynomial plane Keller source, or at the minimum RNS scope with its
+    explicit terminal adapter.
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: Finite generation, I-adic nilpotence and exact cycles do not prove vanishing. The new dictionary
+    is author-only.
+  evidence_refs:
+  - B0_COMPLETE_BOUNDARY_DEFECT
+- id: B0_FINITE_TERMINAL_COVER
+  status: OPEN
+  statement: Construct an exhaustive finite structural cover of all minimum RNS counterexamples, or a lawful
+    well-founded reduction into one fixed such cover.
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: An alternative to the global upper route, never its prerequisite. Overlap is allowed; all internal
+    unbounded parameters must remain quantified.
+- id: B0_UNIFORM_TERMINAL_EXCLUSION
+  status: OPEN
+  statement: Exclude every template of the exact finite cover uniformly in all remaining source parameters.
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: A list of fixed-N or bounded-degree certificates is not this theorem.
+- id: B0_Q1_UNIFORM_EXTRACTION
+  status: OPEN
+  statement: Extract an arbitrary-N source theorem, lawful descent or finite terminal cover from the full q=1
+    equations.
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: N=1/N=2 author packets require independent review; generic recentering does not preserve N automatically.
+  evidence_refs:
+  - B0_Q1_EXACT_INITIAL_RING
+- id: B0_ONE_SIDED_UNIFORM_EXTRACTION
+  status: OPEN
+  statement: Control the whole q>=2 y-pole/x-zero extension family, including all source-realizable cancellations
+    and residue degrees.
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: Exact all-Phi initial algebra supplies a necessary selector, not an aggregate upper bound.
+  evidence_refs:
+  - B0_GENERAL_PHI_EXACT_INITIAL_RING
+- id: B0_DIRECT_TERMINAL_AUDIT
+  status: OPEN
+  statement: Reconstruct each conditional source-to-inverse implication at the exact scope of its hypothetical
+    universal closing law; no additional descent follows a contradiction to minimality.
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: OPEN composition audit; the universal closing law is missing. Independent review is required before
+    a route is certified.
+  evidence_refs:
+  - RNS_SCOPE_ASSEMBLY
+  - UFC_MU_ONE_TERMINAL_INVERSE
+- id: B0_RAMIFICATION_DICTIONARY_AUTHOR_20261003
+  status: OPEN
+  statement: 'Author packet: M_ram=I*T has all missing (e-1)f lengths, a pure codimension-one cycle and a clean-centre
+    dictionary to R_fin.'
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: No vanishing theorem, no new source exclusion, no independent mathematical review. The purity terminal
+    adapter imports a classical theorem at stated hypotheses.
+  files:
+  - research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
+  - research/jobs/B0/structural-global-20261003/ramification-dictionary/verify.py
+  - research/jobs/B0/structural-global-20261003/ramification-dictionary/checks.json
+  - research/jobs/B0/structural-global-20261003/ramification-dictionary/freeze.json
+  review: pending
+  evidence_refs:
+  - B0_COMPLETE_BOUNDARY_DEFECT
+- id: B0_REVIEW_Q1_N1
+  status: OPEN
+  statement: Fresh independent mathematical reconstruction of research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/projectable-euler-20261002/result.md
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: A completed review job does not accept this gate. Only controller promotion after an actual independent
+    scoped pass can set gate_accepted.
+  gate_accepted: false
+  review: pending
+  files:
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/projectable-euler-20261002/result.md
+- id: B0_REVIEW_COORDINATE_INFINITY
+  status: OPEN
+  statement: Fresh independent mathematical reconstruction of research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/edge-valuation-20261002/result.md
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: A completed review job does not accept this gate. Only controller promotion after an actual independent
+    scoped pass can set gate_accepted.
+  gate_accepted: false
+  review: pending
+  files:
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/edge-valuation-20261002/result.md
+- id: B0_REVIEW_Q1_N2
+  status: OPEN
+  statement: Fresh independent mathematical reconstruction of research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/linear-euler-fibre-20261003/result.md
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: A completed review job does not accept this gate. Only controller promotion after an actual independent
+    scoped pass can set gate_accepted.
+  gate_accepted: false
+  review: pending
+  files:
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/linear-euler-fibre-20261003/result.md
+- id: B0_REVIEW_EDGE_PASSPORT
+  status: OPEN
+  statement: Fresh independent mathematical reconstruction of research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/edge-monodromy-20261002/result.md
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: A completed review job does not accept this gate. Only controller promotion after an actual independent
+    scoped pass can set gate_accepted.
+  gate_accepted: false
+  review: pending
+  files:
+  - research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/edge-monodromy-20261002/result.md
+- id: B0_REVIEW_RADIAL_AUDIT
+  status: OPEN
+  statement: Fresh independent mathematical reconstruction of research/jobs/B0/source-global-sol-20261002/euler-family/all-source-audit-20261003/result.md
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: A completed review job does not accept this gate. Only controller promotion after an actual independent
+    scoped pass can set gate_accepted.
+  gate_accepted: false
+  review: pending
+  files:
+  - research/jobs/B0/source-global-sol-20261002/euler-family/all-source-audit-20261003/result.md
+- id: B0_REVIEW_DIAGONAL_AUDIT
+  status: OPEN
+  statement: Fresh independent mathematical reconstruction of research/jobs/B0/source-global-sol-20261002/euler-family/diagonal-audit-20261003/result.md
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: A completed review job does not accept this gate. Only controller promotion after an actual independent
+    scoped pass can set gate_accepted.
+  gate_accepted: false
+  review: pending
+  files:
+  - research/jobs/B0/source-global-sol-20261002/euler-family/diagonal-audit-20261003/result.md
+- id: B0_REVIEW_RAMIFICATION_DICTIONARY
+  status: OPEN
+  statement: Fresh independent mathematical reconstruction of research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
+  source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
+  boundary: A completed review job does not accept this gate. Only controller promotion after an actual independent
+    scoped pass can set gate_accepted.
+  gate_accepted: false
+  review: pending
+  files:
+  - research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR
@@ -5076,27 +5182,42 @@ routes:
     goal: INVERSE_THEOREM
     scope: prospective universal proof
     logical_status: candidate-needs-scope-audit
-    requires: {all: [W16_INTEGRALITY, W16_SCOPE_ASSEMBLY]}
+    requires:
+      all:
+      - W16_INTEGRALITY
+      - W16_SCOPE_ASSEMBLY
   B0:
     goal: INVERSE_THEOREM
     scope: prospective universal proof through complete RNS reduction
     logical_status: candidate-needs-scope-audit
-    requires: {all: [B0_GLOBAL_SIGN, RNS_SCOPE_ASSEMBLY]}
+    requires:
+      all:
+      - B0_GLOBAL_SIGN
+      - RNS_SCOPE_ASSEMBLY
   UFC:
     goal: INVERSE_THEOREM
     scope: prospective global source obstruction
     logical_status: candidate-missing-terminal-consumer
-    requires: {all: [UFC_SIGN, UFC_CONSUMPTION]}
+    requires:
+      all:
+      - UFC_SIGN
+      - UFC_CONSUMPTION
   ROW8C_TOPOLOGY:
     goal: ROW8C_SECTOR
     scope: row-8c sector only
     logical_status: candidate
-    requires: {all: [ROW8C_CONNECTOR, ROW8C_TOPO_SCOPE]}
+    requires:
+      all:
+      - ROW8C_CONNECTOR
+      - ROW8C_TOPO_SCOPE
   ROW8C_GEOMETRY:
     goal: ROW8C_DISTINCT_IMAGE_SECTOR
     scope: distinct-image row-8c sector only
     logical_status: candidate
-    requires: {all: [ROW8C_CONTACT, ROW8C_GEOM_CONSUMPTION]}
+    requires:
+      all:
+      - ROW8C_CONTACT
+      - ROW8C_GEOM_CONSUMPTION
   ROW8C_GEOMETRY_COMPLETE:
     goal: ROW8C_SECTOR
     scope: full literal Row8c sector, NOT all historical central-fibre configurations
@@ -5109,12 +5230,18 @@ routes:
     goal: G14_SECTOR
     scope: singleton (4,5) sector only
     logical_status: candidate
-    requires: {all: [G14_ADMISSION, G14_SCOPE_ASSEMBLY]}
+    requires:
+      all:
+      - G14_ADMISSION
+      - G14_SCOPE_ASSEMBLY
   POISSON:
     goal: EXACT_COUNTEREXAMPLE
     scope: positive witness route only
     logical_status: candidate-needs-decoder-reconstruction
-    requires: {all: [POISSON_PAIR, POISSON_DECODE_VERIFY]}
+    requires:
+      all:
+      - POISSON_PAIR
+      - POISSON_DECODE_VERIFY
   KALIMAN:
     goal: INVERSE_THEOREM
     scope: terminal reformulation, not a softer producer
@@ -5124,7 +5251,36 @@ routes:
     goal: INVERSE_THEOREM
     scope: exhaustive actual-source covering programme
     logical_status: incomplete-map
-    requires: {all: [COVERING_SOURCE_COVERAGE, COVERING_CASE_ASSEMBLY]}
+    requires:
+      all:
+      - COVERING_SOURCE_COVERAGE
+      - COVERING_CASE_ASSEMBLY
+  B0_DIRECT_GLOBAL_UPPER_20261003:
+    goal: INVERSE_THEOREM
+    scope: Every minimum RNS counterexample; identical complete clean centre.
+    logical_status: candidate-unreviewed
+    requires:
+      all:
+      - B0_MINIMUM_SOURCE_UPPER
+      - B0_DIRECT_TERMINAL_AUDIT
+  B0_RAMIFICATION_VANISHING_20261003:
+    goal: INVERSE_THEOREM
+    scope: Original whole-plane source, or explicitly audited minimum-RNS scope.
+    logical_status: candidate-unreviewed
+    requires:
+      all:
+      - B0_RAMIFICATION_MODULE_VANISHING
+      - B0_REVIEW_RAMIFICATION_DICTIONARY
+      - B0_DIRECT_TERMINAL_AUDIT
+  B0_FINITE_STRUCTURAL_COVER_20261003:
+    goal: INVERSE_THEOREM
+    scope: One exhaustive finite cover and uniform exclusions of all its templates.
+    logical_status: candidate-unreviewed
+    requires:
+      all:
+      - B0_FINITE_TERMINAL_COVER
+      - B0_UNIFORM_TERMINAL_EXCLUSION
+      - B0_DIRECT_TERMINAL_AUDIT
 sources:
   MONDAL_KEYFORMS_2016:
     url: https://msp.org/ant/2016/10-8/ant-v10-n8-p02-p.pdf
