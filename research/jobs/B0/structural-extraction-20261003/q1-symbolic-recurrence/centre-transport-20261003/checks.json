@@ -1,0 +1,24 @@
+{
+  "categories": {
+    "Keller_W_translation": 12,
+    "N_is_not_translation_invariant": 4,
+    "actual_Euler_degree_jump": 12,
+    "canonical_coefficients": 528,
+    "center_covariance": 528,
+    "complete_center_stratification": 2112,
+    "four_inverse_controls": 12,
+    "full_characteristic_flag": 528,
+    "group_law": 528,
+    "independent_lie_oracle": 528,
+    "inverse_transport": 528,
+    "isolated_low_N_center": 2112,
+    "precritical_characteristic_flag": 528,
+    "reject_N_invariance": 1,
+    "reject_integral_binomial": 1,
+    "sympy_formal_series": 5,
+    "three_center_strata": 4
+  },
+  "checks": 7971,
+  "scope": "Finite identity and mutation controls; written theorem is author-only; independent mathematical review NOT RUN; JC2 OPEN",
+  "status": "PASS"
+}

@@ -138,3 +138,9 @@ Completion means a full unrestricted source-to-inverse chain (all four polynomia
 identities), or an exact characteristic-zero counterexample with a noninvertibility
 certificate. A universal upper theorem has not been obtained in this checkpoint.
 The remaining gate is stated explicitly, not replaced by a promise of future work.
+
+## Exact centre-transport continuation (author-only, 2026-10-03)
+
+The new packet under `research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/` derives the finite binomial action on every common-Phi coefficient. Target translations preserve the literal R, A, I, T and IT as well as the full and precritical gcd-breaking flags, but can change N. The author proof gives at most three centre strata: generic centres have N>=e, and N<d is possible at only one distinguished centre. This classifies centres of ONE source, not hypothetical sources.
+
+Do not combine an N=2 or N=3 result with a generic full-fibre recentering without the exact adapter. This does not refute a conditional N=2 theorem at its original full centre. The remaining low-N selector and full-fibre premise are separate obligations. Structural extraction targets the invariant characteristic data and fibre marking, not an N-descent under translations. The new packet and its review gate remain OPEN; no IT-vanishing or upper-law theorem was obtained.

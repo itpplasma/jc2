@@ -1,0 +1,15 @@
+{
+  "base_commit": "26c3682f2c71ec08bcfe08eae85e6bbc91eb9932",
+  "graph_and_queue_errors": [],
+  "existing_statuses_preserved": true,
+  "target_and_priors_preserved": true,
+  "existing_job_ids_preserved": true,
+  "new_author_result": "B0_CENTER_TRANSPORT_20261003",
+  "new_review_gate": "B0_REVIEW_CENTER_TRANSPORT",
+  "review_gate_accepted": false,
+  "independent_mathematical_review": "NOT RUN",
+  "unrestricted_proof_obtained": false,
+  "agents_launched": 0,
+  "regression_tests": "PASS",
+  "regression_scope": "Four named scheduling/graph/admission test files, not the full repository or mathematical review."
+}

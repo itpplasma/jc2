@@ -153,6 +153,40 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: B0_CENTER_TRANSPORT_20261003
+  status: OPEN
+  kind: author-result
+  gate_accepted: false
+  statement: 'Author all-N centre-transport theorem: the same-source target translations preserve R,A,I,T,IT,mu
+    and every gcd-breaking exponent/coefficient, while N has an exact at-most-three-stratum centre law
+    and N<d can occur only at one distinguished centre.'
+  boundary: Independent mathematical review NOT RUN. This classifies centres of one source, not all sources.
+    No low-N selector, full-fibre guarantee at the distinguished centre, IT vanishing, or JC2 closure
+    is proved.
+  next_test: Reconstruct the binomial cutoff, source-gap preservation, invariant full/precritical flags
+    and isolated low-N centre before using this to refine a universal source obstruction.
+  evidence_refs:
+  - B0_Q1_COMMON_SOURCE_GAP
+  - B0_GENERAL_PHI_EXACT_INITIAL_RING
+  review: pending
+  files:
+  - research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/result.md
+  - research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/transport.py
+  - research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/verify.py
+  - research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/freeze.json
+- id: B0_REVIEW_CENTER_TRANSPORT
+  status: OPEN
+  kind: review-gate
+  gate_accepted: false
+  statement: Fresh independent reconstruction of the all-N centre-transport packet, including actual-source
+    cutoff uniqueness and full-fibre scope.
+  boundary: Controller derivation, exact checks and a completed job do not accept this gate.
+  evidence_refs:
+  - B0_CENTER_TRANSPORT_20261003
+  review: pending
+  files:
+  - research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/result.md
+  - research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/freeze.json
 - id: W16_SOURCE_FLOW_RETAINED_LINE_EXTENSION_NOGO
   status: INDEPENDENT-PASS-WITH-SCOPE
   statement: The exact Laurent source C[x,y,y^(-1)] with x=u^(-2)+u*c, y=u and target
@@ -2993,28 +3027,29 @@ nodes:
   status: OPEN
   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
     controls.
-  boundary: The reviewed common Laurent gap and primitive 2:3 remainder equations retain the complete polynomial
-    source. A fresh reviewed characteristic construction now gives the exact initial algebra for every finite
-    coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q). Strict key supports
-    make ordinary infinity the unique both-polar extension and exclude both unit edges throughout this domain.
-    Every additional extension has y a pole and x a zero; its total contribution remains open. The independently
-    reviewed q=1 common source gap now retains the full boundary polynomial, its generally nonconstant first
-    strip S0(X), every root and the forced resonant coefficient b_infinity. The independently reviewed q=1
-    all-Phi key algebra now supplies the exact initial ring and complete weak-edge necessary selector; all
-    finite A and full terminal-facet roots are retained, including x-unit centers. The unrestricted finite
-    boundary defect records every omitted sheet with local length e, including unramified cycles, but its global
-    vanishing remains open. The odd-remainder and whole-edge bounds exclude p<5 and force deg A>4D/5 in every
-    surviving primitive endpoint. The exact initial target ring gives local ef=p-q and only mu>=p-q. A fresh
-    reviewed derivative inequality now excludes every x-pole/y-zero extension of the ordinary-target valuation,
-    uniformly for all actual rectangle components with m>n>0. In primitive 2:3, every extra extension therefore
-    has y a pole and x a zero. The henselian carrier retains every cancellation and forcing tie there. Field-preserving
-    Keller replacements cannot lower total degree below 5D; W, two-generator constructions and affine combinations
-    supply no replacement. General common-gap sources have an actual smooth cyclic root carrier and a nonrational
-    integral tail; the base-changed map keeps degree mu and is finite exactly when the original map is finite.
-    None supplies the missing global contradiction or transports the generic marked center.
+  boundary: The reviewed common Laurent gap and primitive 2:3 remainder equations retain the complete
+    polynomial source. A fresh reviewed characteristic construction now gives the exact initial algebra
+    for every finite coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q).
+    Strict key supports make ordinary infinity the unique both-polar extension and exclude both unit edges
+    throughout this domain. Every additional extension has y a pole and x a zero; its total contribution
+    remains open. The independently reviewed q=1 common source gap now retains the full boundary polynomial,
+    its generally nonconstant first strip S0(X), every root and the forced resonant coefficient b_infinity.
+    The independently reviewed q=1 all-Phi key algebra now supplies the exact initial ring and complete
+    weak-edge necessary selector; all finite A and full terminal-facet roots are retained, including x-unit
+    centers. The unrestricted finite boundary defect records every omitted sheet with local length e,
+    including unramified cycles, but its global vanishing remains open. The odd-remainder and whole-edge
+    bounds exclude p<5 and force deg A>4D/5 in every surviving primitive endpoint. The exact initial target
+    ring gives local ef=p-q and only mu>=p-q. A fresh reviewed derivative inequality now excludes every
+    x-pole/y-zero extension of the ordinary-target valuation, uniformly for all actual rectangle components
+    with m>n>0. In primitive 2:3, every extra extension therefore has y a pole and x a zero. The henselian
+    carrier retains every cancellation and forcing tie there. Field-preserving Keller replacements cannot
+    lower total degree below 5D; W, two-generator constructions and affine combinations supply no replacement.
+    General common-gap sources have an actual smooth cyclic root carrier and a nonrational integral tail;
+    the base-changed map keeps degree mu and is finite exactly when the original map is finite. None supplies
+    the missing global contradiction or transports the generic marked center.
   next_test: Follow docs/research-programme.md. Seek the universal marked upper law or an actual vanishing
-    mechanism for the ramification part I*T; keep finite structural coverage as an alternative. Review author
-    packets before consumption. Do not repeat fixed sectors or finite-lattice/idempotent shortcuts.
+    mechanism for the ramification part I*T; keep finite structural coverage as an alternative. Review
+    author packets before consumption. Do not repeat fixed sectors or finite-lattice/idempotent shortcuts.
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3038,6 +3073,7 @@ nodes:
   - B0_ORDINARY_TARGET_X_POLE_EXCLUSION
   - B0_PRIMITIVE_REPLACEMENT_OBSTRUCTION
   - B0_COMMON_GAP_CYCLIC_ROOT_CARRIER
+  - B0_CENTER_TRANSPORT_20261003
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md

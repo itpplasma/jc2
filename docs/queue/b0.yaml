@@ -812,110 +812,95 @@ packages:
       note: Audit the conditional consumer now. B0_DIRECT_TERMINAL_AUDIT can be accepted only after fresh independent
         review; every closing-law node remains separately OPEN.
 - id: structural-reviews-20261003
-  target: Independently reconstruct seven exact author packets before any canonical consumption.
+  target: Independently reconstruct exact author packets before any canonical consumption; finite tests
+    do not supply review.
   consumer: B0_NEW_GLOBAL_INPUT
   falsifier: An author proof is promoted because its job finished or its checks passed.
   jobs:
     q1-n1:
       state: open
       task: Reconstruct the projectable inverse and the full N=1 source adapter; check all four identities
-        and every resonance. Freeze the exact inputs and return an independent reconstruction, first gap, or
-        narrower corrected statement.
+        and every resonance. Freeze the exact inputs and return an independent reconstruction, first gap,
+        or narrower corrected statement.
       structural_contract:
         kind: review
         claim: The precise candidate is independently reconstructed at its stated hypotheses.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
         gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
-        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
-          reconstruction.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes
+          for reconstruction.
       candidate: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/projectable-euler-20261002/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_Q1_N1
     coordinate-infinity:
       state: open
       task: Reconstruct the changed valuation, complete initial field, critical stabilizer and every high-root
-        extension contribution. Freeze the exact inputs and return an independent reconstruction, first gap,
-        or narrower corrected statement.
+        extension contribution. Freeze the exact inputs and return an independent reconstruction, first
+        gap, or narrower corrected statement.
       structural_contract:
         kind: review
         claim: The precise candidate is independently reconstructed at its stated hypotheses.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
         gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
-        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
-          reconstruction.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes
+          for reconstruction.
       candidate: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/edge-valuation-20261002/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_COORDINATE_INFINITY
     q1-n2:
       state: open
-      task: Separate the complete-fibre bound from its conditional high-root corollary; check the same full
-        retained centre and arbitrary coefficient degrees. Freeze the exact inputs and return an independent
-        reconstruction, first gap, or narrower corrected statement.
+      task: Separate the complete-fibre bound from its conditional high-root corollary; check the same
+        full retained centre and arbitrary coefficient degrees. Freeze the exact inputs and return an
+        independent reconstruction, first gap, or narrower corrected statement.
       structural_contract:
         kind: review
         claim: The precise candidate is independently reconstructed at its stated hypotheses.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
         gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
-        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
-          reconstruction.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes
+          for reconstruction.
       candidate: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/linear-euler-fibre-20261003/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_Q1_N2
     edge-passport:
       state: open
-      task: Check the exact one-variable passport theorem and its primary-source adapter; do not assert sufficiency
-        for a Keller source. Freeze the exact inputs and return an independent reconstruction, first gap, or
-        narrower corrected statement.
+      task: Check the exact one-variable passport theorem and its primary-source adapter; do not assert
+        sufficiency for a Keller source. Freeze the exact inputs and return an independent reconstruction,
+        first gap, or narrower corrected statement.
       structural_contract:
         kind: review
         claim: The precise candidate is independently reconstructed at its stated hypotheses.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
         gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
-        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
-          reconstruction.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes
+          for reconstruction.
       candidate: research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/edge-monodromy-20261002/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_EDGE_PASSPORT
     radial:
       state: open
-      task: Reconstruct pole growth, reflexive exhaustion and locally finite part; preserve the failed stabilization
-        implication. Freeze the exact inputs and return an independent reconstruction, first gap, or narrower
-        corrected statement.
+      task: Reconstruct pole growth, reflexive exhaustion and locally finite part; preserve the failed
+        stabilization implication. Freeze the exact inputs and return an independent reconstruction, first
+        gap, or narrower corrected statement.
       structural_contract:
         kind: review
         claim: The precise candidate is independently reconstructed at its stated hypotheses.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
         gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
-        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
-          reconstruction.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes
+          for reconstruction.
       candidate: research/jobs/B0/source-global-sol-20261002/euler-family/all-source-audit-20261003/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_RADIAL_AUDIT
     diagonal:
       state: open
-      task: Reconstruct the diagonal idempotent and every failed tensor/completion and residue inference at
-        its exact scope. Freeze the exact inputs and return an independent reconstruction, first gap, or narrower
-        corrected statement.
-      structural_contract:
-        kind: review
-        claim: The precise candidate is independently reconstructed at its stated hypotheses.
-        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
-          source scope; no degree cutoff.
-        gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
-        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
-          reconstruction.
-      candidate: research/jobs/B0/source-global-sol-20261002/euler-family/diagonal-audit-20261003/result.md
-      review_policy: fresh-independent-Sol
-      review_gate: B0_REVIEW_DIAGONAL_AUDIT
-    ramification-dictionary:
-      state: open
-      task: Reconstruct I*T, purity, the clean-centre length and the finite-normalizer purity adapter independently
-        from the frozen inputs. Freeze the exact inputs and return an independent reconstruction, first gap,
+      task: Reconstruct the diagonal idempotent and every failed tensor/completion and residue inference
+        at its exact scope. Freeze the exact inputs and return an independent reconstruction, first gap,
         or narrower corrected statement.
       structural_contract:
         kind: review
@@ -923,11 +908,45 @@ packages:
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
         gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
-        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes for
-          reconstruction.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes
+          for reconstruction.
+      candidate: research/jobs/B0/source-global-sol-20261002/euler-family/diagonal-audit-20261003/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_DIAGONAL_AUDIT
+    ramification-dictionary:
+      state: open
+      task: Reconstruct I*T, purity, the clean-centre length and the finite-normalizer purity adapter
+        independently from the frozen inputs. Freeze the exact inputs and return an independent reconstruction,
+        first gap, or narrower corrected statement.
+      structural_contract:
+        kind: review
+        claim: The precise candidate is independently reconstructed at its stated hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
+          source scope; no degree cutoff.
+        gain: Enable only the corresponding reviewed consumer; job completion is not gate acceptance.
+        failure: Unreviewed sibling mathematics, finite tests or agreement with the author substitutes
+          for reconstruction.
       candidate: research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_RAMIFICATION_DICTIONARY
+    centre-transport:
+      state: open
+      task: Independently reconstruct the exact target-centre action, preservation of the actual common
+        gap, invariance of full and precritical characteristic flags, and the low-N single-centre theorem;
+        check the fibre guard and do not promote a source classification.
+      structural_contract:
+        kind: review
+        claim: The attached all-N theorem is independently reconstructed at its exact source and coefficient
+          hypotheses.
+        quantifiers: Every admitted common-gap polynomial Keller source, all d,e and all target translations;
+          formal controls are not source realizations.
+        gain: Certify one uniform centre-transport interface for the symbolic source programme, not another
+          isolated-N exclusion.
+        failure: A discarded tail reenters the cutoff, a characteristic coefficient changes, or a full
+          retained fibre at the distinguished centre is assumed.
+      candidate: research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_CENTER_TRANSPORT
 - id: structural-extraction-20261003
   target: Extract uniform theorems, an exhaustive finite cover or legal well-founded descent; never enumerate
     parameter values.
@@ -938,21 +957,30 @@ packages:
   - B0_GENERAL_PHI_EXACT_INITIAL_RING
   jobs:
     q1-symbolic-recurrence:
-      state: open
-      task: Derive one source-faithful recurrence or termination theorem for arbitrary N from the complete
-        q=1 equations; isolate every numerical use in the reviewed N=1 and N=2 arguments.
+      state: narrowed
+      task: After the exact centre-transport theorem is independently reconstructed, derive a uniform
+        source restriction on the unchanged characteristic flag and the full-fibre marking of the distinguished
+        centre; do not assume target translations lower that flag.
       structural_contract:
         kind: theorem
-        claim: The whole q=1 family admits a uniform obstruction or an explicitly well-founded source reduction.
+        claim: A source-specific restriction on centre-invariant characteristic data yields a uniform
+          q=1 obstruction or a lawful reduction outside mere target translations.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
-        gain: Discharge arbitrary N rather than append the next fixed-N exclusion.
-        failure: A recentering changes N, an unbounded exception is introduced, or only a finite prefix is
-          controlled.
+        gain: The centre-transport interface is explicit; discharge the remaining source selector or boundary
+          constraint rather than enumerate N.
+        failure: A finite partition of centres is called a finite source classification, or the distinguished
+          centre is assumed to contain all mu sheets.
       requires:
       - B0_REVIEW_Q1_N1
       - B0_REVIEW_Q1_N2
       - B0_REVIEW_COORDINATE_INFINITY
+      - B0_REVIEW_CENTER_TRANSPORT
+      candidate: research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/result.md
+      result: research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/result.md
+      review: pending
+      outcome: Author exact all-N centering action and characteristic-flag invariance obtained. No source
+        excluded; arbitrary-N obstruction and IT=0 remain unproved.
     q1-n3-falsifier:
       state: blocked
       task: Use N=3 only to test the named symbolic recurrence against its complete coefficient and source-admission
@@ -969,8 +997,9 @@ packages:
       - B0_REVIEW_Q1_N1
       - B0_REVIEW_Q1_N2
       - B0_REVIEW_COORDINATE_INFINITY
-      note: Unblock only after the named uniform theorem owner freezes a concrete recurrence/signature and
-        its source adapter; do not start an unguided profile search.
+      note: Unblock only after the named uniform theorem owner freezes a concrete recurrence/signature
+        and its source adapter; do not start an unguided profile search. The centre-transport author result
+        must be reviewed; changing centre cannot silently preserve N. No new fixed-N search is admitted.
     one-sided-signature:
       state: open
       task: Determine whether a finite labelled signature for every q>=2 y-pole/x-zero extension preserves
@@ -981,12 +1010,14 @@ packages:
           and marking.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
-        gain: Remove q dependence by a theorem, or identify the exact unbounded parameter that obstructs compression.
-        failure: A tuple is encoded by one integer, or formal valuations are treated as actual source realizations.
+        gain: Remove q dependence by a theorem, or identify the exact unbounded parameter that obstructs
+          compression.
+        failure: A tuple is encoded by one integer, or formal valuations are treated as actual source
+          realizations.
     one-sided-falsifier:
       state: blocked
-      task: Test the named one-sided signature under changes of residue degree, root cancellation and common-image
-        attachment, retaining the complete polynomial source hypotheses.
+      task: Test the named one-sided signature under changes of residue degree, root cancellation and
+        common-image attachment, retaining the complete polynomial source hypotheses.
       structural_contract:
         kind: falsifier
         claim: The proposed signature neither loses source data nor hides an unbounded attachment parameter.
@@ -995,12 +1026,12 @@ packages:
         gain: Falsify the named uniform signature claim; no isolated q=2 or q=3 exclusion campaign.
         failure: Unrelated local controls are glued into a synthetic Keller source.
       tests_claim: B0/structural-extraction-20261003/one-sided-signature
-      note: Unblock only after the named uniform theorem owner freezes a concrete recurrence/signature and
-        its source adapter; do not start an unguided profile search.
+      note: Unblock only after the named uniform theorem owner freezes a concrete recurrence/signature
+        and its source adapter; do not start an unguided profile search.
     lawful-order:
       state: open
-      task: Construct or refute an explicit well-founded order on proposed same-source reductions; verify polynomiality,
-        field maps and noninverse transport for every allowed move.
+      task: Construct or refute an explicit well-founded order on proposed same-source reductions; verify
+        polynomiality, field maps and noninverse transport for every allowed move.
       structural_contract:
         kind: theorem
         claim: Every admitted reduction strictly decreases a specified well-founded measure without losing
@@ -1012,8 +1043,8 @@ packages:
           property.
     exhaustive-cover:
       state: open
-      task: After genuine uniform reduction theorems are reviewed, prove that their exact finite terminal templates
-        cover every minimum source; include all exceptional branches and overlaps.
+      task: After genuine uniform reduction theorems are reviewed, prove that their exact finite terminal
+        templates cover every minimum source; include all exceptional branches and overlaps.
       structural_contract:
         kind: theorem
         claim: One fixed finite cover is exhaustive for the full minimum-source domain.
@@ -1026,8 +1057,8 @@ packages:
       - B0_ONE_SIDED_UNIFORM_EXTRACTION
     all-template-exclusions:
       state: open
-      task: After an exhaustive finite cover is independently accepted, prove every terminal template impossible
-        uniformly in its internal unbounded parameters.
+      task: After an exhaustive finite cover is independently accepted, prove every terminal template
+        impossible uniformly in its internal unbounded parameters.
       structural_contract:
         kind: theorem
         claim: All templates of the accepted cover are excluded at their exact source scopes.

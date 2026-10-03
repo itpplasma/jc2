@@ -1,0 +1,18 @@
+{
+  "base_commit": "26c3682f2c71ec08bcfe08eae85e6bbc91eb9932",
+  "input_sha256": {
+    "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-adapter.md": "6871ef5fea46377cbabae41584bbb486aa369f3d6b04d365cadd42db4c17e2e4",
+    "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/sol-source-audit.md": "d8014f429b44ec7b6b3e8d570d5c90f05b775355b357a570ad83dfa5557e3152",
+    "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/projectable-euler-20261002/result.md": "c86e96419104c8637082e1dcc8b157d3860eaa783a8f4bbef690c2f72b8c2211",
+    "research/jobs/B0/q1-whole-source-sol-20261002/coupled-adapter/linear-euler-fibre-20261003/result.md": "4f1da047d4eed513b2da81fb1389d493ff3a76930969a732e85774f5de924368",
+    "research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md": "5cf1689b0353b9e1ffb97f8eb57a3397cfacad9c07ccf7953b05bb22193eaa38"
+  },
+  "packet_sha256": {
+    "transport.py": "2ef46889f871eac93681ed1556ff3dd968392c470367ae367ae179f74a46b4b9",
+    "verify.py": "3a4b6c011c1b590aa355126deb76ab4dcaac74346699cb7de15193c4623451a9",
+    "integrate.py": "c4345c344ca5f8b868c3b57e5d1847f729f2dca4266346c9027f9111a2ede057"
+  },
+  "author_result_sha256": "f2c3a03c07835f24ef29e21ad69e9623a7bab691c03bfc05d23c14e74044c72d",
+  "independent_mathematical_review": "NOT RUN",
+  "JC2": "OPEN"
+}
