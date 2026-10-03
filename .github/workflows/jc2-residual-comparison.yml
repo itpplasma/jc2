@@ -1,0 +1,54 @@
+name: Validate residual comparison
+on:
+  push:
+    branches: [controller/jc2-residual-comparison-20261003]
+permissions:
+  contents: write
+jobs:
+  compare-and-integrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PACKET: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - name: Install pinned validation dependencies
+        run: python3 -m pip install --disable-pip-version-check PyYAML==6.0.2 sympy==1.14.0
+      - name: Exact checks and deterministic replay
+        run: |
+          set -euo pipefail
+          ulimit -v 4194304
+          python3 -m py_compile "$PACKET/verify.py" research/controller-20261003/residual-comparison/integrate.py
+          timeout 120 python3 "$PACKET/verify.py" --output "$RUNNER_TEMP/residual-checks.json"
+          timeout 120 python3 "$PACKET/verify.py" --output "$PACKET/checks.json"
+          cmp "$RUNNER_TEMP/residual-checks.json" "$PACKET/checks.json"
+      - name: Apply pinned integration
+        run: python3 research/controller-20261003/residual-comparison/integrate.py
+      - name: Graph queue and repository regression suite
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, unittest
+          from pathlib import Path
+          sys.path.insert(0,'scripts')
+          from proof_context import State
+          checks=State(Path.cwd(),Path('docs/proof-graph.yaml')).validate()
+          if checks['errors']: raise SystemExit(checks['errors'])
+          result=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('tests'))
+          report={'status':'PASS' if result.wasSuccessful() else 'FAIL','run_id':os.environ['GITHUB_RUN_ID'],'input_commit':os.environ['GITHUB_SHA'],'graph_queue':checks,'regression_suite':{'tests':result.testsRun,'failures':len(result.failures),'errors':len(result.errors),'skipped':len(result.skipped)},'exact_checks':json.loads(Path(os.environ['PACKET'],'checks.json').read_text())['total_checks'],'independent_mathematical_review':'NOT RUN','jc2_completed':False,'mathematical_workers_launched':0}
+          Path('research/controller-20261003/residual-comparison/validation.json').write_text(json.dumps(report,indent=2)+'\n')
+          if not result.wasSuccessful(): raise SystemExit(1)
+          PY
+          git diff --check
+      - name: Commit only validated integration
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/proof-graph.yaml docs/queue/b0.yaml docs/research-programme.md "$PACKET/checks.json" "$PACKET/freeze.json" research/controller-20261003/residual-comparison/integration.json research/controller-20261003/residual-comparison/validation.json
+          git commit -m 'Integrate residual comparison evidence without accepting a sign gate'
+          git push origin HEAD:${{ github.ref_name }}
