@@ -38,6 +38,9 @@ output_prefix: research/jobs
 # source theorem and full all-positive flow falsifier. The new joint-source
 # investigations replace the defeated completeness bridge; parked consumers
 # stay parked. No conditional consumer is revived to fill capacity.
+# Controller integration 2026-10-03: explicit GLOBAL_CLOSING_LEMMA and an author-only
+# affine-normalizer conditional theorem were added. B0_NEW_GLOBAL_INPUT stays 5; all parked priors stay 0.
+# No success probability or theorem promotion is implied.
 leverage_prior:
   W16_INTEGRALITY: 0
   W16_SCOPE_ASSEMBLY: 0

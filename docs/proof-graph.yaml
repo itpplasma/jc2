@@ -3047,9 +3047,10 @@ nodes:
     General common-gap sources have an actual smooth cyclic root carrier and a nonrational integral tail;
     the base-changed map keeps degree mu and is finite exactly when the original map is finite. None supplies
     the missing global contradiction or transports the generic marked center.
-  next_test: Follow docs/research-programme.md. Seek the universal marked upper law or an actual vanishing
-    mechanism for the ramification part I*T; keep finite structural coverage as an alternative. Review
-    author packets before consumption. Do not repeat fixed sectors or finite-lattice/idempotent shortcuts.
+  next_test: Follow GLOBAL_CLOSING_LEMMA and docs/research-programme.md. Seek the same-centre universal
+    marked upper law, an actual vanishing mechanism for I*T, or a proved exhaustive structural reduction.
+    The affine-normalizer theorem is author-only: use it only after independent review, and do not infer
+    existence of a preserving affine field from a finite selector, branch equation, or degeneration.
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3074,6 +3075,7 @@ nodes:
   - B0_PRIMITIVE_REPLACEMENT_OBSTRUCTION
   - B0_COMMON_GAP_CYCLIC_ROOT_CARRIER
   - B0_CENTER_TRANSPORT_20261003
+  - B0_AFFINE_NORMALIZER_RIGIDITY_AUTHOR_20261003
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5081,6 +5083,22 @@ nodes:
   statement: Exclude every template of the exact finite cover uniformly in all remaining source parameters.
   source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
   boundary: A list of fixed-N or bounded-degree certificates is not this theorem.
+- id: GLOBAL_CLOSING_LEMMA
+  status: OPEN
+  statement: Close at least one genuinely universal source-to-terminal mechanism: the same-centre marked upper
+    law R_fin<=0, ramification-module vanishing I*T=0 with its reviewed source dictionary, or an exhaustive
+    finite structural cover with uniform exclusion of every template.
+  boundary: This is an OR node, not a fourth theorem and not a progress score. Fixed-N sectors, Laurent controls,
+    finite modules, finite selectors, changed centres, and unreviewed sign interpretations do not discharge it.
+  requires:
+    any:
+    - B0_MINIMUM_SOURCE_UPPER
+    - all:
+      - B0_RAMIFICATION_MODULE_VANISHING
+      - B0_REVIEW_RAMIFICATION_DICTIONARY
+    - all:
+      - B0_FINITE_TERMINAL_COVER
+      - B0_UNIFORM_TERMINAL_EXCLUSION
 - id: B0_Q1_UNIFORM_EXTRACTION
   status: OPEN
   statement: Extract an arbitrary-N source theorem, lawful descent or finite terminal cover from the full q=1
@@ -5107,6 +5125,47 @@ nodes:
   evidence_refs:
   - RNS_SCOPE_ASSEMBLY
   - UFC_MU_ONE_TERMINAL_INVERSE
+- id: B0_AFFINE_NORMALIZER_RIGIDITY_AUTHOR_20261003
+  status: OPEN
+  kind: author-result
+  gate_accepted: false
+  statement: 'Author conditional theorem: if one nonzero affine target derivation, in a specified lawful polynomial
+    target frame, has field lift preserving the full finite normalization A, then R=A=S and all four inverse
+    identities follow.'
+  source_ref: debe4b683bfba57e71d47552e862a09ad2579dc2
+  boundary: Independent mathematical reconstruction NOT RUN. The theorem does not produce such a derivation for
+    an arbitrary Keller source; the finite seven-column affine selector can have full rank on abstract polynomial
+    branch curves. No IT vanishing, R_fin upper law, or JC2 completion is claimed.
+  files:
+  - research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003/result.md
+  - research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003/freeze.json
+  review: pending
+  evidence_refs:
+  - B0_COMPLETE_BOUNDARY_DEFECT
+- id: B0_REVIEW_AFFINE_NORMALIZER_RIGIDITY
+  status: OPEN
+  kind: review-gate
+  gate_accepted: false
+  statement: Fresh independent reconstruction of the affine-normalizer conditional inverse theorem, including
+    the branch-lift criterion, affine Jordan cases, imported nonproper-curve facts, positive-cone suffix and
+    transport of all four inverse identities.
+  source_ref: debe4b683bfba57e71d47552e862a09ad2579dc2
+  boundary: Job completion or finite checks do not accept this gate. Promotion requires an actual independent
+    scoped pass; no source-level affine-field producer is included in the review.
+  review: pending
+  files:
+  - research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003/result.md
+- id: B0_AFFINE_NORMALIZER_PRODUCER
+  status: OPEN
+  statement: Prove that every hypothetical minimum polynomial-plane Keller counterexample supplies a nonzero affine
+    target derivation preserving its full finite normalization in some explicitly transported polynomial target
+    frame, or derive an equivalent source-global contradiction from the universal absence of such fields.
+  source_ref: debe4b683bfba57e71d47552e862a09ad2579dc2
+  boundary: Candidate mechanism only. Polynomial parametrization, a finite affine selector, normalization data or
+    a graded degeneration do not force a kernel; abstract nodal/cuspidal controls can have full affine rank.
+    Any use of the conditional inverse suffix additionally requires B0_REVIEW_AFFINE_NORMALIZER_RIGIDITY.
+  evidence_refs:
+  - B0_AFFINE_NORMALIZER_RIGIDITY_AUTHOR_20261003
 - id: B0_RAMIFICATION_DICTIONARY_AUTHOR_20261003
   status: OPEN
   statement: 'Author packet: M_ram=I*T has all missing (e-1)f lengths, a pure codimension-one cycle and a clean-centre
@@ -5212,6 +5271,10 @@ research_links:
   to: COVERING_SOURCE_COVERAGE
   reason: The local N=7..11 exclusions can be consumed after the conditional complete-diagram entrance is matched to an actual source class; no universal admission is asserted.
 
+- from: B0_AFFINE_NORMALIZER_PRODUCER
+  to: B0_NEW_GLOBAL_INPUT
+  reason: Auxiliary whole-source mechanism. A proved source-derived affine symmetry plus the reviewed conditional
+    rigidity theorem would give a direct inverse route; absent that producer, it does not discharge GLOBAL_CLOSING_LEMMA.
 
 routes:
   W16:
@@ -5316,6 +5379,14 @@ routes:
       all:
       - B0_FINITE_TERMINAL_COVER
       - B0_UNIFORM_TERMINAL_EXCLUSION
+      - B0_DIRECT_TERMINAL_AUDIT
+  B0_GLOBAL_CLOSING_20261003:
+    goal: INVERSE_THEOREM
+    scope: Umbrella OR over the three accepted global closing mechanisms; terminal composition remains separately audited.
+    logical_status: candidate-unreviewed
+    requires:
+      all:
+      - GLOBAL_CLOSING_LEMMA
       - B0_DIRECT_TERMINAL_AUDIT
 sources:
   MONDAL_KEYFORMS_2016:

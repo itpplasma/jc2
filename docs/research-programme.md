@@ -144,3 +144,27 @@ The remaining gate is stated explicitly, not replaced by a promise of future wor
 The new packet under `research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/` derives the finite binomial action on every common-Phi coefficient. Target translations preserve the literal R, A, I, T and IT as well as the full and precritical gcd-breaking flags, but can change N. The author proof gives at most three centre strata: generic centres have N>=e, and N<d is possible at only one distinguished centre. This classifies centres of ONE source, not hypothetical sources.
 
 Do not combine an N=2 or N=3 result with a generic full-fibre recentering without the exact adapter. This does not refute a conditional N=2 theorem at its original full centre. The remaining low-N selector and full-fibre premise are separate obligations. Structural extraction targets the invariant characteristic data and fibre marking, not an N-descent under translations. The new packet and its review gate remain OPEN; no IT-vanishing or upper-law theorem was obtained.
+
+## Global closing node and affine-normalizer continuation (author-only, 2026-10-03)
+
+The live proof graph now names `GLOBAL_CLOSING_LEMMA` explicitly. It is an OR node over exactly the three
+structural endings already used by this programme: the same-centre upper law `R_fin<=0`, vanishing of
+`I*T` with the reviewed ramification dictionary, or a proved exhaustive finite structural cover plus
+uniform exclusions. This node is bookkeeping for the exact missing theorem, not a new mathematical result.
+
+A new author packet under
+`research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003/`
+extends the earlier positive-Euler conditional suffix. Its claim is: if any nonzero affine target derivation,
+in a specified lawful polynomial target frame, has field lift preserving the full finite normalization `A`,
+then `R=A=S` and all four inverse identities follow. The packet treats nilpotent, mixed-Jordan, zero-weight,
+negative-ratio, nonrational-ratio and positive-rational semisimple cases. Fresh independent mathematical review
+has NOT run, so the theorem is not promoted.
+
+Crucially, the packet does not prove that a hypothetical minimum counterexample supplies such a field. The
+finite seven-column branch-tangency selector may have full rank on abstract polynomial curve controls, and the
+finite-flat cone audit already shows that graded degeneration does not transfer the needed action to the actual
+normalization. Therefore `B0_AFFINE_NORMALIZER_PRODUCER` is a separate open candidate mechanism, not a hidden
+completion of `GLOBAL_CLOSING_LEMMA`. Work on it must use a whole-polynomial-source premise absent from the
+controls, or stop with the precise obstruction. The primary global upper/vanishing/finite-cover alternatives
+remain unchanged.
+

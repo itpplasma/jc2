@@ -794,6 +794,39 @@ packages:
       tests_claim: B0/structural-global-20261003/complete-infinity-functional
       note: Unblock only after the named theorem owner freezes a concrete candidate map or formula; the queue
         title is not a testable conjecture.
+    affine-normalizer-rigidity:
+      state: done
+      task: Extend the positive-Euler conditional inverse theorem to every nonzero affine target derivation whose
+        field lift preserves the full finite normalization, retaining the original polynomial source and all
+        omitted components.
+      structural_contract:
+        kind: theorem
+        claim: One normalization-preserving nonzero affine target derivation forces R=A=S and the four inverse identities.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; arbitrary degree, mu, branch
+          profile and affine Jordan type.
+        gain: Broad conditional terminal suffix and a finite affine-stabilizer restriction; no universal source
+          producer or closing law is inferred.
+        failure: A nilpotent/semisimple affine type survives the complete branch and nonproper-curve constraints, or
+          the positive-cone terminal suffix has an unreviewed invalid bridge.
+      candidate: research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003/result.md
+      result: research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003/result.md
+      review: pending
+      outcome: Author conditional inverse theorem only. Independent reconstruction NOT RUN; no JC2, IT=0 or R_fin<=0 claim.
+    affine-symmetry-producer:
+      state: open
+      task: Use genuinely whole-source polynomial information to prove a nonzero affine target field preserves A
+        in some lawful polynomial target frame, or return the exact source-level obstruction and stop this mechanism.
+      structural_contract:
+        kind: theorem
+        claim: Every hypothetical minimum noninverse polynomial Keller source has a normalization-preserving nonzero
+          affine target derivation in an explicitly transported polynomial frame.
+        quantifiers: Every minimum characteristic-zero polynomial plane Keller counterexample; no degree, N, q,
+          genericity, properness, Galois or fixed-branch assumptions.
+        gain: After B0_REVIEW_AFFINE_NORMALIZER_RIGIDITY, this would give a direct source-to-inverse contradiction.
+        failure: The proposed rank defect uses only coarse branch-curve data, a degeneration, finite-dimensionality,
+          or a selector whose kernel can be full rank on admissible abstract controls.
+      requires:
+      - B0_REVIEW_AFFINE_NORMALIZER_RIGIDITY
     terminal-composition:
       state: open
       task: Independently reconstruct the three conditional source-to-inverse implication schemas from the
@@ -929,6 +962,21 @@ packages:
       candidate: research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_RAMIFICATION_DICTIONARY
+    affine-normalizer-rigidity:
+      state: open
+      task: Independently reconstruct the complete affine-normalizer conditional inverse theorem from frozen inputs;
+        audit every affine Jordan case, the branch/nonproper-set adapter, the positive-cone suffix, and both inverse
+        compositions. Return PASS-WITH-SCOPE, first gap, or a narrower corrected theorem.
+      structural_contract:
+        kind: review
+        claim: The affine-normalizer conditional inverse theorem is independently reconstructed at its exact whole-source scope.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source and every nonzero affine target
+          derivation whose lift preserves A; no degree cutoff.
+        gain: Accept only the conditional suffix; it does not construct the missing source-level affine symmetry.
+        failure: Agreement with the author proof, finite checks, or an abstract curve control substitutes for reconstruction.
+      candidate: research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_AFFINE_NORMALIZER_RIGIDITY
     centre-transport:
       state: open
       task: Independently reconstruct the exact target-centre action, preservation of the actual common

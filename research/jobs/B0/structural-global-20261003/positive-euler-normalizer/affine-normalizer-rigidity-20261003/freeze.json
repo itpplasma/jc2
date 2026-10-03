@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-03",
+  "classification": "AUTHOR ARGUMENT / CONDITIONAL INVERSE THEOREM",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "read_base": "debe4b683bfba57e71d47552e862a09ad2579dc2",
+  "repository_path": "research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003",
+  "independent_mathematical_review": "NOT RUN",
+  "repository_wide_ci": "PENDING AFTER PUSH",
+  "jc2_completed": false,
+  "canonical_promotion": false,
+  "exact_residual": "No theorem produces a nonzero affine target derivation preserving A for an arbitrary or minimum Keller counterexample.",
+  "integration_note": "Canonical graph records the author result, a separate review gate, the open producer, and the GLOBAL_CLOSING_LEMMA OR node. No OPEN terminal node is promoted."
+}
