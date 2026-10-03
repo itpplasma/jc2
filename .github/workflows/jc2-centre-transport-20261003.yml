@@ -1,0 +1,64 @@
+name: JC2 centre transport author validation
+on:
+  push:
+    branches: [controller/jc2-centre-transport-20261003]
+    paths:
+      - 'research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/**'
+      - '.github/workflows/jc2-centre-transport-20261003.yml'
+permissions:
+  contents: write
+concurrency:
+  group: jc2-centre-transport-20261003
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      PACKET: research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          ref: ${{ github.sha }}
+      - name: Install bounded verification dependencies
+        run: python -m pip install pyyaml sympy pytest
+      - name: Integrate author evidence without accepting gates
+        run: timeout 120s python "$PACKET/integrate.py"
+      - name: Exact transport and mutation checks
+        run: |
+          set -o pipefail
+          timeout 120s python "$PACKET/verify.py" | tee "$PACKET/checks.json"
+      - name: Graph and scheduling regressions
+        run: |
+          timeout 120s python -m pytest -q tests/test_structural_admission.py tests/test_lane_queue.py tests/test_proof_context.py tests/test_w16_globality.py
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path(os.environ['PACKET'])/'integration-validation.json'
+          data=json.loads(p.read_text())
+          data['regression_tests']='PASS'
+          data['regression_scope']='Four named scheduling/graph/admission test files, not the full repository or mathematical review.'
+          p.write_text(json.dumps(data,indent=2)+'\n')
+          PY
+      - name: Commit only validated changes to staging
+        run: |
+          python - <<'PY'
+          import os,subprocess
+          from pathlib import Path
+          packet=Path(os.environ['PACKET'])
+          allowed={'docs/proof-graph.yaml','docs/queue/b0.yaml','docs/research-programme.md'}|{str(packet/name) for name in ['checks.json','freeze.json','integration-validation.json']}
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          untracked=set(subprocess.check_output(['git','ls-files','--others','--exclude-standard'],text=True).splitlines())
+          assert changed|untracked<=allowed,sorted((changed|untracked)-allowed)
+          subprocess.run(['git','add','--',*sorted(allowed)],check=True)
+          subprocess.run(['git','diff','--cached','--check'],check=True)
+          branch='controller/jc2-centre-transport-20261003'
+          remote=subprocess.check_output(['git','ls-remote','origin','refs/heads/'+branch],text=True).split()[0]
+          assert remote==os.environ['GITHUB_SHA'],'Staging branch advanced; reconcile instead of overwriting'
+          subprocess.run(['git','config','user.name','JC2 controller'],check=True)
+          subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
+          subprocess.run(['git','commit','-m','Integrate all-N centre-transport author theorem and guarded symbolic continuation\n\nExact identities and repository checks passed. No independent mathematical review, IT vanishing or JC2 proof is claimed.'],check=True)
+          subprocess.run(['git','push','origin','HEAD:refs/heads/'+branch],check=True)
+          print('VALIDATED_COMMIT='+subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip())
+          PY
