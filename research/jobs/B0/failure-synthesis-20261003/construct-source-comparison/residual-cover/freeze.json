@@ -1,0 +1,66 @@
+{
+  "independent_mathematical_review": "NOT RUN",
+  "inputs": {
+    "AGENTS.md": {
+      "git_blob": "f24f725d73ef14548f609f43ec18cc3912a0669e",
+      "sha256": "ee98667c81fa40269e971c0390cdc5bfca6c585f41d068ba1ab688dad56d06cd"
+    },
+    "docs/proof-graph.yaml": {
+      "git_blob": "5fe4c569d40ef0f42ca8e4e1df210f61224518ae",
+      "sha256": "e2fc420da15db655db6b5f137d76dcd7ba9c554ee8b2506d2bfaa6909b816f5e"
+    },
+    "docs/queue/b0.yaml": {
+      "git_blob": "eaf2b8ffda1e4a930cc8519cc571845748bfa875",
+      "sha256": "094e5725e1b2a541809e7ce0e1ede5bfb1d35504b1d1ddb2b4918d780c9f4e07"
+    },
+    "research/jobs/B0/failure-synthesis-20261003/result.md": {
+      "git_blob": "aece90750a8d57e02f3eb3a8c5320d53e3b67ce0",
+      "sha256": "e582d6e5bd75d29be5ce4d81b717eba0a78fd612a7ec3868a8f12afa5b2d0f91"
+    },
+    "research/jobs/B0/joint-factor-divisors/source-cross/astra-ultra-wave-20260926/result.md": {
+      "git_blob": "496eb3823f48aaa46159defb2211e9db9ec7b043",
+      "sha256": "16c5358ad1c005429723bfe0202a4658a4618a77e8924d3a8b6e49e768c1a0a7"
+    },
+    "research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/result.md": {
+      "git_blob": "92aa4cd7b89c5e2c212ed0508a90c96e73ba669f",
+      "sha256": "8416bcffac1c574fb131fd1c1a35114031f1b51199b615f420160696dcef440f"
+    },
+    "research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/review.md": {
+      "git_blob": "c98cb66764ac5370e09728cd2bad067c34d3dfcf",
+      "sha256": "8f68ad16e3a2110af210e4ad65b00576ef65b00cd6ba77dc771c5c4f5514b7b0"
+    },
+    "research/jobs/B0/nonlinear-sign-mechanisms/monodromy-sign/astra-ultra-wave-20260926/result.md": {
+      "git_blob": "0656d9daf556cb9d1f0e12fa0f2376fc576471ad",
+      "sha256": "39999d357772825ae5507e0923ab8b915457fe59a7b26985e223f7a28ac7eb86"
+    },
+    "research/jobs/B0/source-global-sol-20261002/euler-family/diagonal-audit-20261003/result.md": {
+      "git_blob": "e1686d0d9a313c2c2f68e2ce75efcea7193eec52",
+      "sha256": "60959ddedfc6fa1f686f2eef249cd2b1a0e5c1d087787e47444e2ce5e8c5d0fa"
+    }
+  },
+  "jc2_completed": false,
+  "outputs": {
+    "checks.json": {
+      "bytes": 1837,
+      "sha256": "a089a6ec51ba5196031f3937f73fc3b8bf59be08525c93ea62bb15102c7460e0"
+    },
+    "pivot.md": {
+      "bytes": 4932,
+      "sha256": "39ac39a2c0fe2034830ef0c9189dc0697ea7422b7908d52e43e9620e540e9854"
+    },
+    "result.md": {
+      "bytes": 15767,
+      "sha256": "0e4bbe652b49c27c82e0a3b359731aa9978609be986a7436d5b28871f0a3ef0d"
+    },
+    "sources.md": {
+      "bytes": 3268,
+      "sha256": "39020b39332e552215645689bf35d721eea78dd23cbd0d52c393c48f932102b3"
+    },
+    "verify.py": {
+      "bytes": 9181,
+      "sha256": "206a06af5b81f7439d3bf972116cdeb312e1f57a0f6ed1f16cbbee6d86b22cbc"
+    }
+  },
+  "read_base": "d697b931be574742f23a3859fc31cda8d452ae6f",
+  "scope": "Author necessary comparison, exact controls and proposed pivot; no closing-law promotion."
+}

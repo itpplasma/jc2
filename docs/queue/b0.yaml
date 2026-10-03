@@ -1157,7 +1157,7 @@ packages:
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_FAILURE_SYNTHESIS
     construct-source-comparison:
-      state: open
+      state: blocked
       task: Construct the explicit finite/infinity comparison described in result.md section 5 on the same minimum
         source and clean centre; identify its genuinely new finite-map dependence beyond the old full-cusp identity,
         or stop at the first missing map.
@@ -1173,6 +1173,14 @@ packages:
       requires:
       - B0_REVIEW_FAILURE_SYNTHESIS
       - B0_REVIEW_RAMIFICATION_DICTIONARY
+      result: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
+      review: pending
+      outcome: Controller-requested author attempt returned an exact finite residual comparison and a source-unit
+        obstruction. No opposite allocation or new exclusion was obtained. Do not replay the rank/discriminant
+        mechanism or treat this record as a dispatched worker or review pass.
+      note: All existing review requirements are retained. Pivot design in residual-cover/pivot.md is not a runnable
+        theorem until a new bounded source-filtered conductor map is specified. Frozen running ownership is not
+        changed or inferred.
     independent-comparison-review:
       state: blocked
       task: After an actual comparison is supplied, freeze its exact inputs and independently reconstruct all
@@ -1188,3 +1196,18 @@ packages:
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_MAP_COUPLED_COMPARISON
       note: No candidate yet. Attach its immutable path and freeze before changing state to open.
+    residual-cover-review:
+      state: open
+      task: Independently reconstruct the exact residual algebra, trace pairing and ramification formula, the
+        unit obstruction and cubic control; audit the stated failure to obtain a sign.
+      structural_contract:
+        kind: review
+        claim: The stated residual-cover comparison and source-scope obstruction hold at their exact hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; all degrees, residue degrees
+          and ramification indices, with the stated same-centre minimum-RNS premises only for the positive bound.
+        gain: Validate a comparison and its precise stop; no vanishing or sign consumer is thereby enabled.
+        failure: A ramified base change is declared normal, square units are discarded in polynomial rather than
+          ideal identities, or an off-diagonal source is assumed to be a plane.
+      candidate: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_RESIDUAL_COVER_COMPARISON

@@ -3076,6 +3076,7 @@ nodes:
   - B0_CENTER_TRANSPORT_20261003
   - B0_AFFINE_NORMALIZER_RIGIDITY_AUTHOR_20261003
   - B0_FAILURE_SYNTHESIS_20261003
+  - B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5286,11 +5287,16 @@ nodes:
   status: OPEN
   statement: Construct an explicit same-source comparison coupling the actual finite polynomial pair, absence
     of retained ramification, marked finite ramification and all infinity corrections.
-  boundary: No comparison is supplied by this synthesis. It must add a source-derived implication beyond the old
-    full-cusp primitive identity and generic normalizer identities; its construction alone is not a sign theorem.
+  boundary: The residual-cover attempt constructs a genuine finite comparison, but preserves/amplifies the ramification
+    rather than providing an upper allocation. Its rank decrease loses plane-source admissibility. The sign-producing
+    comparison remains unproved; no gate is accepted.
   source_ref: f12ca2283608031a6fab7bd7da6cd6bee6e42ccb
-  next_test: Follow the construct-source-comparison capsule only after the independent scope and required dictionary
-    gates pass; return an explicit map or the first unsupported bridge.
+  next_test: Read the residual-cover stop and pivot.md. A degree-filtered source-gradient/conductor design must
+    produce an actual bounded lifting map before admission; its saturated identities or determinant alone give
+    no sign. Alternative genuinely new comparisons remain allowed.
+  result: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
+  evidence_refs:
+  - B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
 - id: B0_REVIEW_MAP_COUPLED_COMPARISON
   status: OPEN
   statement: Independently reconstruct a supplied concrete map-coupled comparison, with frozen domain, codomain,
@@ -5301,6 +5307,36 @@ nodes:
   kind: review-gate
   gate_accepted: false
   review: pending
+- id: B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
+  status: OPEN
+  kind: author-result
+  gate_accepted: false
+  review: pending
+  source_ref: d697b931be574742f23a3859fc31cda8d452ae6f
+  statement: 'Author comparison: A tensor_R S splits as S times a finite normal rank-mu-minus-one algebra with
+    unchanged pulled-back trace defect and discriminant; ordered-pair ramification is nondecreasing and source
+    configurations can acquire nonconstant units.'
+  boundary: Necessary comparison and a scoped obstruction to descent, not an opposite allocation. No universal
+    JC2 quantifier is discharged, and no independent mathematical reconstruction has run.
+  files:
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/pivot.md
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/verify.py
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/checks.json
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/freeze.json
+- id: B0_REVIEW_RESIDUAL_COVER_COMPARISON
+  status: OPEN
+  kind: review-gate
+  gate_accepted: false
+  review: pending
+  source_ref: d697b931be574742f23a3859fc31cda8d452ae6f
+  statement: Independently reconstruct the finite residual splitting, exact trace-discriminant base change, all-index
+    finite/infinity comparison and source-configuration unit obstruction.
+  boundary: Acceptance concerns this comparison and its limits only. It cannot accept B0_REVIEW_MAP_COUPLED_COMPARISON
+    or any upper-law node automatically.
+  files:
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/freeze.json
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR
