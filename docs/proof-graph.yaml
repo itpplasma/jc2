@@ -3046,10 +3046,9 @@ nodes:
     sources have an actual smooth cyclic root carrier and a nonrational integral tail; the base-changed map keeps
     degree mu and is finite exactly when the original map is finite. None supplies the missing global contradiction
     or transports the generic marked center.
-  next_test: 'Consume research/jobs/B0/failure-synthesis-20261003/result.md. Use the full finite-map/source-open
-    pair: whole-plane exact volume alone and generic flatness already have controls. One map-coupled comparison
-    direction is selected for gated construction; no comparison or sign is assumed. Keep the global upper, ramification-vanishing
-    and structural-cover alternatives open.'
+  next_test: Consume the failure synthesis, residual-cover stop and filtered-gradient linear-lift computation.
+    A genuine new whole-source restriction is still required for the marked upper/vanishing/finite-structure alternatives.
+    Neither a normalized gradient lift nor the existing conductor equality supplies it.
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3077,6 +3076,7 @@ nodes:
   - B0_AFFINE_NORMALIZER_RIGIDITY_AUTHOR_20261003
   - B0_FAILURE_SYNTHESIS_20261003
   - B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
+  - B0_FILTERED_GRADIENT_LIFT_AUTHOR_20261003
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5291,12 +5291,14 @@ nodes:
     rather than providing an upper allocation. Its rank decrease loses plane-source admissibility. The sign-producing
     comparison remains unproved; no gate is accepted.
   source_ref: f12ca2283608031a6fab7bd7da6cd6bee6e42ccb
-  next_test: Read the residual-cover stop and pivot.md. A degree-filtered source-gradient/conductor design must
-    produce an actual bounded lifting map before admission; its saturated identities or determinant alone give
-    no sign. Alternative genuinely new comparisons remain allowed.
+  next_test: Read the filtered-gradient result. The linear preimage, annihilator and normalized image are now
+    explicit; do not rerun that test. A further same-source comparison must use additional information in the
+    unsaturated integrable extension and prove a new marked distribution bound, not rephrase the conductor identity.
+    No such bound is supplied.
   result: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
   evidence_refs:
   - B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
+  - B0_FILTERED_GRADIENT_LIFT_AUTHOR_20261003
 - id: B0_REVIEW_MAP_COUPLED_COMPARISON
   status: OPEN
   statement: Independently reconstruct a supplied concrete map-coupled comparison, with frozen domain, codomain,
@@ -5337,6 +5339,37 @@ nodes:
   files:
   - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
   - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/freeze.json
+- id: B0_FILTERED_GRADIENT_LIFT_AUTHOR_20261003
+  status: OPEN
+  kind: author-result
+  gate_accepted: false
+  review: pending
+  source_ref: 888a53d0c20c45166a1574e396a0077d9d284e61
+  statement: 'Author all-degree interface: the cusp-gradient class in the homogeneous source-Jacobian cokernel
+    has annihilator (Z^nu); its quotient resolution, normalized restriction/Tor kernel and primitive conormal
+    image lengths are explicit.'
+  boundary: The marked nonprimitive length is (max(p,q)-d)_+ ell and loses the ramification index. Saturation
+    restores only the existing conductor identity. No upper law, source exclusion or universal JC2 quantifier
+    is discharged; independent review NOT RUN.
+  files:
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/verify.py
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/checks.json
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/sources.md
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/freeze.json
+- id: B0_REVIEW_FILTERED_GRADIENT_LIFT
+  status: OPEN
+  kind: review-gate
+  gate_accepted: false
+  review: pending
+  source_ref: 888a53d0c20c45166a1574e396a0077d9d284e61
+  statement: Independently reconstruct the exact gradient lift, full annihilator, graded relation module, correct
+    Tor term and total-conductor primitive-gradient orders on every complete marked branch.
+  boundary: Accept only this interface and its exact scope. Neither completion of the author job nor a scoped
+    review accepts the separate map-coupled sign comparison or upper-law gate.
+  files:
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md
+  - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/freeze.json
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR

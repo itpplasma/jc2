@@ -1180,7 +1180,11 @@ packages:
         mechanism or treat this record as a dispatched worker or review pass.
       note: All existing review requirements are retained. Pivot design in residual-cover/pivot.md is not a runnable
         theorem until a new bounded source-filtered conductor map is specified. Frozen running ownership is not
-        changed or inferred.
+        changed or inferred. The subsequent controller-requested linear gradient test is completed in filtered-gradient/result.md.
+        It supplies exact lifting/Tor interfaces but no opposite marked allocation. That linear mechanism is not
+        to be replayed; a new unsaturated integrability consequence must be specified before fresh construction
+        is admitted.
+      filtered_gradient_result: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md
     independent-comparison-review:
       state: blocked
       task: After an actual comparison is supplied, freeze its exact inputs and independently reconstruct all
@@ -1211,3 +1215,20 @@ packages:
       candidate: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_RESIDUAL_COVER_COMPARISON
+    filtered-gradient-review:
+      state: open
+      task: Reconstruct the all-degree annihilator, quotient presentation, normalized Tor kernel and primitive
+        conormal formulas; retain both source columns, complete conductors, infinity terms and the explicit absence
+        of a sign theorem.
+      structural_contract:
+        kind: review
+        claim: The stated homogeneous lift and normalized conductor interfaces hold at their exact source hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller pair, all degrees and cancellations;
+          same clean-centre and reduced complete-cusp assumptions only in the marked sections.
+        gain: Certify a completed linear-lifting calculation and its scope, not a conductor upper bound or new
+          source exclusion.
+        failure: A nonzero quotient Tor kernel is discarded, a self-conductor replaces the total conductor, or
+          normalized lift vanishing is promoted to a ramification upper bound.
+      candidate: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_FILTERED_GRADIENT_LIFT
