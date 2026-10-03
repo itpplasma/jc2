@@ -1,0 +1,37 @@
+{
+  "actual_automorphism_examples": 20,
+  "base_commit": "e81725cb1d2657ffee18a23cdb36ce38a920056b",
+  "base_tree": "d76ae3fb59e646a7da40ad7e09e3a6bc2d6d52ad",
+  "canonical_graph_and_queue": "UNCHANGED",
+  "centre_guard": "mu may replace the retained fibre size only at the same already finite-etale target centre; otherwise epsilon0 must remain.",
+  "commands": [
+    "python verify.py --output checks.json",
+    "python -m py_compile verify.py",
+    "python verify.py --output replay.json",
+    "cmp checks.json replay.json"
+  ],
+  "compilation": "PASS",
+  "conditional_dependency": "Only Application C consumes the UNREVIEWED edge-valuation-20261002 degree identity.",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "date": "2026-10-03",
+  "deterministic_replay": "PASS",
+  "files_git_blob_sha1": {
+    "checks.json": "dc6eefdcc93862d1f3172a2d1b1f0237b36fcc9e",
+    "result.md": "827d3b6b62e38ab206bece29936e95120a8544f7",
+    "sources.md": "cdb27db6797a2a4589d2c1e3248f934011c15c05",
+    "verify.py": "4d2f1ddca44e5568d27b224cab62a68b682d722c"
+  },
+  "files_sha256": {
+    "checks.json": "b71758942e7f11a5eb2882e15764596912860981b2e3977112d2c241894dfd45",
+    "result.md": "4f1da047d4eed513b2da81fb1389d493ff3a76930969a732e85774f5de924368",
+    "sources.md": "918ecb461550024468322aa0b52946a1ae0a048ce21bdd85b86540c342440ca2",
+    "verify.py": "3a7e17f25b8942fa3e3b3d8d0920c9f659158aa54df58b3b9074abb5458b3a12"
+  },
+  "independent_mathematical_review": "NOT RUN",
+  "mode": "AUTHOR_PROOF_AND_CONDITIONAL_SOURCE_APPLICATION",
+  "package": "B0/q1-whole-source-sol-20261002/coupled-adapter",
+  "remaining": "q=1 N>=3; remaining N=2 allocations and missing-centre term; q>=2; global marked conductor sign; unrestricted JC2",
+  "repository": "itpplasma/jc2",
+  "repository_wide_gate": "NOT RUN",
+  "supporting_checks": 1256
+}

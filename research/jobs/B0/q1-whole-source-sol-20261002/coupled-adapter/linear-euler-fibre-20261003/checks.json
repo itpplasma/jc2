@@ -1,0 +1,40 @@
+{
+  "actual_automorphism_examples": 20,
+  "allocation_signatures": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "counts": {
+    "allocation": 889,
+    "automorphisms": 180,
+    "controls": 2,
+    "edge": 14,
+    "multiplicity": 96,
+    "mutations": 53,
+    "residue": 18,
+    "universal": 4
+  },
+  "independent_mathematical_review": "NOT RUN",
+  "integer_allocations_checked": 78,
+  "necessary_edge_profiles_checked": 238,
+  "python": "3.13.5",
+  "repository_wide_gate": "NOT RUN",
+  "scope": "Symbolic identities, actual automorphism controls, non-Keller falsifiers, and finite necessary-profile arithmetic. Not JC2 or a source-existence certificate.",
+  "status": "PASS",
+  "sympy": "1.14.0",
+  "total_supporting_checks": 1256
+}
