@@ -1,0 +1,45 @@
+{
+  "canonical_graph_queue_target_changed": false,
+  "classification": "AUTHOR ARGUMENT / SCOPED COUNTERMODEL",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "date": "2026-10-03",
+  "independent_mathematical_review": "NOT RUN",
+  "input_git_blobs": {
+    "AGENTS.md": "ee0e8d43e4e12cda39d254af51daccf8b3939c1c",
+    "docs/agent/repo-safety.md": "e4c71b29a81ce3ada9bd91e64f094443b9e1085a",
+    "docs/agent/rules.md": "1f0784b7b18bc53812d6cef17522949577f02e7f",
+    "docs/finite-boundary-carrier.md": "d7aa33a31d7a7898407b1ecd1797a8afd2f133b6",
+    "research/connector-20260923/y-normalizer-constraints/y_fibration_scope.md": "bce09c3ac54728e377c2a4b50ae38ebd9877c8a6",
+    "research/jobs/B0/structural-global-20261003/positive-euler-normalizer/result.md": "a30f38b1f41cfc627a33d094d6615cb354f20f68"
+  },
+  "jc2_completed": false,
+  "mathematical_scope": "Uniform n>=2 finite-free normalizations and their positive-cone degeneration; not constant-Jacobian sources. Finite branch selector reconstructs a condition, not a producer.",
+  "missing_theorem": "A source-derived positive Euler lift regular on A, or a different universal IT-vanishing/marked upper law.",
+  "outputs": {
+    "checks.json": {
+      "bytes": 1464,
+      "git_blob_sha": "812065387b5dfcfa95155b4ee8841d9aba69316a",
+      "sha256": "a14680e3cf9373594426441b562169196e2cf146547111c2f4123eab4bc7790e"
+    },
+    "result.md": {
+      "bytes": 18442,
+      "git_blob_sha": "f50384e55f6b3b780fa9fc4d5937da8bd5082f8c",
+      "sha256": "bfb97f30b176cd815c32d8ac2454afcfac43e445c07842e7fac5077b11b413a7"
+    },
+    "verify.py": {
+      "bytes": 8066,
+      "git_blob_sha": "9569eb48dde2dc98996c5815cab1be724656b938",
+      "sha256": "31a30bce5888e2437418a1d840622e4148f96a8cda82b444acd859731dd584ba"
+    }
+  },
+  "read_base": "379adb42d13cd6b705e71f27db7058a6fcdd465f",
+  "repository_path": "research/jobs/B0/structural-global-20261003/positive-euler-normalizer/transfer-audit-20261003",
+  "repository_wide_ci": "NOT RUN",
+  "validation": {
+    "compilation": "PASS: python3 -m py_compile verify.py",
+    "first_run": "PASS: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 timeout 120 python3 verify.py",
+    "interpretation": "Exact supporting identities only. Class-group and universal family proofs are written arguments, not certified by the finite tests.",
+    "replay": "PASS: second execution --output checks-replay.json; cmp identical bytes",
+    "total_checks": 1071
+  }
+}
