@@ -1,0 +1,26 @@
+{
+  "base": "f12ca2283608031a6fab7bd7da6cd6bee6e42ccb",
+  "independent_mathematical_review": "NOT RUN",
+  "jc2_completed": false,
+  "old_theorem_statuses_preserved": 293,
+  "old_routes_preserved": true,
+  "target_plan_priors_unchanged": true,
+  "agents_launched": 0,
+  "runtime_observed": false,
+  "baseline_yaml_error": "mapping values are not allowed here\n  in \"<unicode string>\", line 3052, column 49:\n     ... ormalizer theorem is author-only: use it only after independent  ... \n                                         ^",
+  "scalar_format_repairs": [
+    "B0_NEW_GLOBAL_INPUT.next_test",
+    "GLOBAL_CLOSING_LEMMA.statement"
+  ],
+  "held_fresh_variants": [
+    "trace-form-extension",
+    "whole-plane-extension-class",
+    "affine-symmetry-producer"
+  ],
+  "new_nodes": [
+    "B0_FAILURE_SYNTHESIS_20261003",
+    "B0_REVIEW_FAILURE_SYNTHESIS",
+    "B0_MAP_COUPLED_COMPARISON",
+    "B0_REVIEW_MAP_COUPLED_COMPARISON"
+  ]
+}

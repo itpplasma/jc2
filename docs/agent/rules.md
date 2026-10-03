@@ -157,10 +157,11 @@ same-family theorem job. The review must return all of the following:
    in the current representation.
 3. **Hypothesis-difference extraction.** Compare the genuine whole polynomial
    Keller source with the strongest surviving Laurent, rational, finite-cover,
-   degeneration, abstract-flow and fixed-sector controls. Isolate the smallest
-   one to three source-global properties present in the genuine source and
-   absent from all relevant controls. A countermodel is valuable only if it
-   sharpens this difference.
+   degeneration, abstract-flow and fixed-sector controls. Record each control
+   and its verified missing source hypotheses separately. Different controls
+   need not omit the same property; do not combine them into a synthetic
+   source or infer that a missing hypothesis is sufficient. A countermodel
+   can refute a claim without identifying a replacement theorem.
 4. **Distinct paradigm candidates.** Propose at least two genuinely different
    architectures, chosen as appropriate from:
    - a new global carrier or mathematical category;

@@ -219,3 +219,10 @@ completion of `GLOBAL_CLOSING_LEMMA`. Work on it must use a whole-polynomial-sou
 controls, or stop with the precise obstruction. The primary global upper/vanishing/finite-cover alternatives
 remain unchanged.
 
+## Applied architecture synthesis (2026-10-03)
+
+The completed controller synthesis is `research/jobs/B0/failure-synthesis-20261003/result.md`. It joins ten recurring failure families without claiming an exhaustive re-review of the repository. Controls have different missing hypotheses: some already contain the whole plane and its exact volume; others supply a finite map but retain source ramification. Do not infer a single sufficient missing axiom or combine controls into a synthetic source.
+
+Surface-only canonical/period retries and generic connection/flatness retries are not admitted as new architectures. The single retained design direction is an explicit comparison depending on the SAME finite-map/source-open pair, the lack of retained ramification, and all marked finite/infinity terms. No such comparison has been obtained in this synthesis. Its construction is gated behind independent scope and dictionary review; subsequent sign extraction additionally needs independent acceptance of the actual comparison. Neither gate proves the global upper law.
+
+Fresh trace-extension, whole-plane-extension-class and affine-symmetry-producer variants are held. Frozen running packets, historical evidence, independent reviews, uniform structural work and all leverage priors are preserved. This is execution of the architecture protocol, not another list of ideas, a mathematical promotion, or a worker launch.

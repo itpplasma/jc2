@@ -3027,30 +3027,29 @@ nodes:
   status: OPEN
   statement: A reviewed joint factor/boundary invariant absent from the localized and arbitrary-jet adjunction-sign
     controls.
-  boundary: The reviewed common Laurent gap and primitive 2:3 remainder equations retain the complete
-    polynomial source. A fresh reviewed characteristic construction now gives the exact initial algebra
-    for every finite coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q).
-    Strict key supports make ordinary infinity the unique both-polar extension and exclude both unit edges
-    throughout this domain. Every additional extension has y a pole and x a zero; its total contribution
-    remains open. The independently reviewed q=1 common source gap now retains the full boundary polynomial,
-    its generally nonconstant first strip S0(X), every root and the forced resonant coefficient b_infinity.
-    The independently reviewed q=1 all-Phi key algebra now supplies the exact initial ring and complete
-    weak-edge necessary selector; all finite A and full terminal-facet roots are retained, including x-unit
-    centers. The unrestricted finite boundary defect records every omitted sheet with local length e,
-    including unramified cycles, but its global vanishing remains open. The odd-remainder and whole-edge
-    bounds exclude p<5 and force deg A>4D/5 in every surviving primitive endpoint. The exact initial target
-    ring gives local ef=p-q and only mu>=p-q. A fresh reviewed derivative inequality now excludes every
-    x-pole/y-zero extension of the ordinary-target valuation, uniformly for all actual rectangle components
-    with m>n>0. In primitive 2:3, every extra extension therefore has y a pole and x a zero. The henselian
-    carrier retains every cancellation and forcing tie there. Field-preserving Keller replacements cannot
-    lower total degree below 5D; W, two-generator constructions and affine combinations supply no replacement.
-    General common-gap sources have an actual smooth cyclic root carrier and a nonrational integral tail;
-    the base-changed map keeps degree mu and is finite exactly when the original map is finite. None supplies
-    the missing global contradiction or transports the generic marked center.
-  next_test: Follow GLOBAL_CLOSING_LEMMA and docs/research-programme.md. Seek the same-centre universal
-    marked upper law, an actual vanishing mechanism for I*T, or a proved exhaustive structural reduction.
-    The affine-normalizer theorem is author-only: use it only after independent review, and do not infer
-    existence of a preserving affine field from a finite selector, branch equation, or degeneration.
+  boundary: The reviewed common Laurent gap and primitive 2:3 remainder equations retain the complete polynomial
+    source. A fresh reviewed characteristic construction now gives the exact initial algebra for every finite
+    coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q). Strict key supports make
+    ordinary infinity the unique both-polar extension and exclude both unit edges throughout this domain. Every
+    additional extension has y a pole and x a zero; its total contribution remains open. The independently reviewed
+    q=1 common source gap now retains the full boundary polynomial, its generally nonconstant first strip S0(X),
+    every root and the forced resonant coefficient b_infinity. The independently reviewed q=1 all-Phi key algebra
+    now supplies the exact initial ring and complete weak-edge necessary selector; all finite A and full terminal-facet
+    roots are retained, including x-unit centers. The unrestricted finite boundary defect records every omitted
+    sheet with local length e, including unramified cycles, but its global vanishing remains open. The odd-remainder
+    and whole-edge bounds exclude p<5 and force deg A>4D/5 in every surviving primitive endpoint. The exact initial
+    target ring gives local ef=p-q and only mu>=p-q. A fresh reviewed derivative inequality now excludes every
+    x-pole/y-zero extension of the ordinary-target valuation, uniformly for all actual rectangle components with
+    m>n>0. In primitive 2:3, every extra extension therefore has y a pole and x a zero. The henselian carrier
+    retains every cancellation and forcing tie there. Field-preserving Keller replacements cannot lower total
+    degree below 5D; W, two-generator constructions and affine combinations supply no replacement. General common-gap
+    sources have an actual smooth cyclic root carrier and a nonrational integral tail; the base-changed map keeps
+    degree mu and is finite exactly when the original map is finite. None supplies the missing global contradiction
+    or transports the generic marked center.
+  next_test: 'Consume research/jobs/B0/failure-synthesis-20261003/result.md. Use the full finite-map/source-open
+    pair: whole-plane exact volume alone and generic flatness already have controls. One map-coupled comparison
+    direction is selected for gated construction; no comparison or sign is assumed. Keep the global upper, ramification-vanishing
+    and structural-cover alternatives open.'
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3076,6 +3075,7 @@ nodes:
   - B0_COMMON_GAP_CYCLIC_ROOT_CARRIER
   - B0_CENTER_TRANSPORT_20261003
   - B0_AFFINE_NORMALIZER_RIGIDITY_AUTHOR_20261003
+  - B0_FAILURE_SYNTHESIS_20261003
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5054,14 +5054,16 @@ nodes:
 # Relevance only; these links NEVER enter Boolean closure or discharge a scope gate.
 - id: B0_MINIMUM_SOURCE_UPPER
   status: OPEN
-  statement: Prove R_fin<=0 for every minimum RNS counterexample at the same complete clean centre used for
-    the reviewed positive lower bound.
+  statement: Prove R_fin<=0 for every minimum RNS counterexample at the same complete clean centre used for the
+    reviewed positive lower bound.
   source_ref: 7dcd70f46911753896720f2d26113434ca90ac86
   boundary: Universal target, not an established inequality. Retain all factors, residue degrees, finite marks
     and infinity corrections.
   evidence_refs:
   - B0_GLOBAL_SIGN
   - B0_RNS_SOURCE_DEGREE_FILTER
+  next_test: The selected design direction first needs B0_MAP_COUPLED_COMPARISON and its scoped review; the universal
+    sign remains separately unproved and alternative valid proofs remain allowed.
 - id: B0_RAMIFICATION_MODULE_VANISHING
   status: OPEN
   statement: Force I*T=0 on every actual polynomial plane Keller source, or at the minimum RNS scope with its
@@ -5085,7 +5087,8 @@ nodes:
   boundary: A list of fixed-N or bounded-degree certificates is not this theorem.
 - id: GLOBAL_CLOSING_LEMMA
   status: OPEN
-  statement: Close at least one genuinely universal source-to-terminal mechanism: the same-centre marked upper
+  statement: >-
+    Close at least one genuinely universal source-to-terminal mechanism: the same-centre marked upper
     law R_fin<=0, ramification-module vanishing I*T=0 with its reviewed source dictionary, or an exhaustive
     finite structural cover with uniform exclusion of every template.
   boundary: This is an OR node, not a fourth theorem and not a progress score. Fixed-N sectors, Laurent controls,
@@ -5161,11 +5164,14 @@ nodes:
     target derivation preserving its full finite normalization in some explicitly transported polynomial target
     frame, or derive an equivalent source-global contradiction from the universal absence of such fields.
   source_ref: debe4b683bfba57e71d47552e862a09ad2579dc2
-  boundary: Candidate mechanism only. Polynomial parametrization, a finite affine selector, normalization data or
-    a graded degeneration do not force a kernel; abstract nodal/cuspidal controls can have full affine rank.
+  boundary: Candidate mechanism only. Polynomial parametrization, a finite affine selector, normalization data
+    or a graded degeneration do not force a kernel; abstract nodal/cuspidal controls can have full affine rank.
     Any use of the conditional inverse suffix additionally requires B0_REVIEW_AFFINE_NORMALIZER_RIGIDITY.
   evidence_refs:
   - B0_AFFINE_NORMALIZER_RIGIDITY_AUTHOR_20261003
+  lifecycle: parked
+  next_test: Reopen only with a new explicit whole-source symmetry mechanism; the finite selector and its conditional
+    inverse suffix do not produce that mechanism.
 - id: B0_RAMIFICATION_DICTIONARY_AUTHOR_20261003
   status: OPEN
   statement: 'Author packet: M_ram=I*T has all missing (e-1)f lengths, a pure codimension-one cycle and a clean-centre
@@ -5251,6 +5257,50 @@ nodes:
   review: pending
   files:
   - research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
+- id: B0_FAILURE_SYNTHESIS_20261003
+  status: OPEN
+  statement: Controller synthesis of recurring boundary-information and source-transfer failures; compare three
+    architectures and retain one map-coupled design direction.
+  boundary: Architecture evidence only; no new source exclusion, sign law, vanishing theorem or calibrated completion
+    estimate. Independent scope reconstruction has not run.
+  source_ref: f12ca2283608031a6fab7bd7da6cd6bee6e42ccb
+  kind: strategy-synthesis
+  gate_accepted: false
+  review: pending
+  files:
+  - research/jobs/B0/failure-synthesis-20261003/result.md
+  - research/jobs/B0/failure-synthesis-20261003/sources.json
+- id: B0_REVIEW_FAILURE_SYNTHESIS
+  status: OPEN
+  statement: Independently reconstruct the scope distinctions in the frozen failure synthesis and its control-to-source
+    comparison before admitting the new construction.
+  boundary: Acceptance certifies this scope audit only, not the existence of the comparison or a JC2 theorem.
+  source_ref: f12ca2283608031a6fab7bd7da6cd6bee6e42ccb
+  kind: review-gate
+  gate_accepted: false
+  review: pending
+  files:
+  - research/jobs/B0/failure-synthesis-20261003/result.md
+  - research/jobs/B0/failure-synthesis-20261003/sources.json
+- id: B0_MAP_COUPLED_COMPARISON
+  status: OPEN
+  statement: Construct an explicit same-source comparison coupling the actual finite polynomial pair, absence
+    of retained ramification, marked finite ramification and all infinity corrections.
+  boundary: No comparison is supplied by this synthesis. It must add a source-derived implication beyond the old
+    full-cusp primitive identity and generic normalizer identities; its construction alone is not a sign theorem.
+  source_ref: f12ca2283608031a6fab7bd7da6cd6bee6e42ccb
+  next_test: Follow the construct-source-comparison capsule only after the independent scope and required dictionary
+    gates pass; return an explicit map or the first unsupported bridge.
+- id: B0_REVIEW_MAP_COUPLED_COMPARISON
+  status: OPEN
+  statement: Independently reconstruct a supplied concrete map-coupled comparison, with frozen domain, codomain,
+    original-source adapter and all finite/infinity terms.
+  boundary: No candidate exists yet. A completed author job cannot accept this gate. A scoped comparison pass
+    cannot promote the separate upper-law or terminal nodes.
+  source_ref: f12ca2283608031a6fab7bd7da6cd6bee6e42ccb
+  kind: review-gate
+  gate_accepted: false
+  review: pending
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR

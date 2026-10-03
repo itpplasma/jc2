@@ -1,5 +1,9 @@
 # JC2 research instructions
 
+Current synthesis: read `research/jobs/B0/failure-synthesis-20261003/result.md`
+before reopening boundary-sign, surface-only, generic-connection or affine-selector work.
+Its scope audit and comparison gates do not prove the missing global theorem.
+
 `docs/target.md` is immutable. `docs/proof-graph.yaml` owns mathematical
 status and AND/OR logic; `docs/lane-queue.yaml` owns work capsules and the one
 manual scheduling input, `leverage_prior`; `PLAN.md` owns only fixed 7x7

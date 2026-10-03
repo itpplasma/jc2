@@ -719,10 +719,10 @@ packages:
       candidate: research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
       result: research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md
       review: pending
-      outcome: Author construction, 421 exact finite controls. Independent mathematical review NOT RUN. No
-        canonical promotion.
+      outcome: Author construction, 421 exact finite controls. Independent mathematical review NOT RUN. No canonical
+        promotion.
     trace-form-extension:
-      state: open
+      state: blocked
       task: Test a whole-source extension constraint on the finite-normalizer trace pairing and multiplication
         by the ORIGINAL x,y; construct the comparison map before applying duality.
       structural_contract:
@@ -731,41 +731,51 @@ packages:
           the ramification cycle beyond its known length identity.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
-        gain: Supply an actual global upper restriction, or return the precise extension obstruction; do not
-          rerun scalar Fitting or different identities.
-        failure: The proposed map is undefined at an omitted prime, or the conclusion is only the existing
-          positive discriminant cycle.
+        gain: Supply an actual global upper restriction, or return the precise extension obstruction; do not rerun
+          scalar Fitting or different identities.
+        failure: The proposed map is undefined at an omitted prime, or the conclusion is only the existing positive
+          discriminant cycle.
       requires:
       - B0_REVIEW_RAMIFICATION_DICTIONARY
+      note: Fresh continuation held by failure-synthesis-20261003 at the exhausted scope. Preserve all frozen/running
+        evidence and ownership. Reopen only with a concrete new source-dependent map; neither a valid conditional
+        suffix nor generic flatness/finite generation is that map.
     complete-infinity-functional:
       state: open
-      task: Construct and test an infinity-corrected functional on the complete same-centre cusp normalization
-        using both output equations; retain every singular and cross-factor term.
+      task: After independent acceptance of the explicit map-coupled comparison, derive its uniform same-centre
+        marked upper inequality and equality case, retaining every infinity and cross-factor term. The comparison
+        and old full-cusp identity alone do not supply the sign.
       structural_contract:
         kind: theorem
-        claim: A source-derived complete adjunction/residue functional bounds the marked finite ramification
-          from above uniformly.
+        claim: A source-derived complete adjunction/residue functional bounds the marked finite ramification from
+          above uniformly.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
         gain: Produce the missing sign after all infinity corrections, or an explicit whole-source obstruction
           to the candidate functional.
         failure: Dropping an infinity term predicts a false vanishing on a polynomial triangular automorphism.
+      requires:
+      - B0_REVIEW_MAP_COUPLED_COMPARISON
+      note: Gated sign consumer; no comparison candidate is supplied by the synthesis.
     whole-plane-extension-class:
-      state: open
+      state: blocked
       task: Write the exact extension maps for A inside S and their boundary principal parts under BOTH target
         translations; test whether polynomial source generators impose a new multiplicative constraint.
       structural_contract:
         kind: theorem
-        claim: A specific source-produced extension class constrains I*T without assuming stability of A, I,
-          or a finite quotient.
+        claim: A specific source-produced extension class constrains I*T without assuming stability of A, I, or
+          a finite quotient.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
-        gain: Identify a new original-plane condition absent from the Laurent controls; a compatible diagram
-          alone is no gain.
-        failure: A derivative is assigned to a quotient with unstable denominator, or the candidate repeats
-          ordinary de Rham acyclicity.
+        gain: Identify a new original-plane condition absent from the Laurent controls; a compatible diagram alone
+          is no gain.
+        failure: A derivative is assigned to a quotient with unstable denominator, or the candidate repeats ordinary
+          de Rham acyclicity.
       requires:
       - B0_REVIEW_RAMIFICATION_DICTIONARY
+      note: Fresh continuation held by failure-synthesis-20261003 at the exhausted scope. Preserve all frozen/running
+        evidence and ownership. Reopen only with a concrete new source-dependent map; neither a valid conditional
+        suffix nor generic flatness/finite generation is that map.
     trace-hostile-control:
       state: blocked
       task: Test the named trace-form comparison against the full-J Laurent normalization, unramified omissions
@@ -797,25 +807,27 @@ packages:
     affine-normalizer-rigidity:
       state: done
       task: Extend the positive-Euler conditional inverse theorem to every nonzero affine target derivation whose
-        field lift preserves the full finite normalization, retaining the original polynomial source and all
-        omitted components.
+        field lift preserves the full finite normalization, retaining the original polynomial source and all omitted
+        components.
       structural_contract:
         kind: theorem
-        claim: One normalization-preserving nonzero affine target derivation forces R=A=S and the four inverse identities.
+        claim: One normalization-preserving nonzero affine target derivation forces R=A=S and the four inverse
+          identities.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source; arbitrary degree, mu, branch
           profile and affine Jordan type.
         gain: Broad conditional terminal suffix and a finite affine-stabilizer restriction; no universal source
           producer or closing law is inferred.
-        failure: A nilpotent/semisimple affine type survives the complete branch and nonproper-curve constraints, or
-          the positive-cone terminal suffix has an unreviewed invalid bridge.
+        failure: A nilpotent/semisimple affine type survives the complete branch and nonproper-curve constraints,
+          or the positive-cone terminal suffix has an unreviewed invalid bridge.
       candidate: research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003/result.md
       result: research/jobs/B0/structural-global-20261003/positive-euler-normalizer/affine-normalizer-rigidity-20261003/result.md
       review: pending
-      outcome: Author conditional inverse theorem only. Independent reconstruction NOT RUN; no JC2, IT=0 or R_fin<=0 claim.
+      outcome: Author conditional inverse theorem only. Independent reconstruction NOT RUN; no JC2, IT=0 or R_fin<=0
+        claim.
     affine-symmetry-producer:
-      state: open
-      task: Use genuinely whole-source polynomial information to prove a nonzero affine target field preserves A
-        in some lawful polynomial target frame, or return the exact source-level obstruction and stop this mechanism.
+      state: blocked
+      task: Use genuinely whole-source polynomial information to prove a nonzero affine target field preserves
+        A in some lawful polynomial target frame, or return the exact source-level obstruction and stop this mechanism.
       structural_contract:
         kind: theorem
         claim: Every hypothetical minimum noninverse polynomial Keller source has a normalization-preserving nonzero
@@ -827,15 +839,18 @@ packages:
           or a selector whose kernel can be full rank on admissible abstract controls.
       requires:
       - B0_REVIEW_AFFINE_NORMALIZER_RIGIDITY
+      note: Fresh continuation held by failure-synthesis-20261003 at the exhausted scope. Preserve all frozen/running
+        evidence and ownership. Reopen only with a concrete new source-dependent map; neither a valid conditional
+        suffix nor generic flatness/finite generation is that map.
     terminal-composition:
       state: open
-      task: Independently reconstruct the three conditional source-to-inverse implication schemas from the
-        exact minimum RNS entrance, same-centre lower bound, purity adapter and four-identity terminal. Prove
-        the implications without assuming any missing upper or vanishing law true.
+      task: Independently reconstruct the three conditional source-to-inverse implication schemas from the exact
+        minimum RNS entrance, same-centre lower bound, purity adapter and four-identity terminal. Prove the implications
+        without assuming any missing upper or vanishing law true.
       structural_contract:
         kind: theorem
-        claim: Each of the three stated universal closing premises implies the immutable target at its exact
-          source scope.
+        claim: Each of the three stated universal closing premises implies the immutable target at its exact source
+          scope.
         quantifiers: Every actual characteristic-zero polynomial plane Keller source in the declared complete
           source scope; no degree cutoff.
         gain: One-time conditional composition audit; no closure or independent review of the missing premises
@@ -1116,3 +1131,60 @@ packages:
         failure: A three-or-more label disguises infinitely many unproved component cases.
       requires:
       - B0_FINITE_TERMINAL_COVER
+- id: failure-synthesis-20261003
+  consumer: B0_NEW_GLOBAL_INPUT
+  target: Turn the verified control/source distinctions into one explicit map-coupled comparison before any sign
+    extraction.
+  falsifier: A purported new comparison factors through already insufficient surface, generic-field, scalar-length
+    or selector data.
+  inputs:
+  - B0_FAILURE_SYNTHESIS_20261003
+  - B0_COMPLETE_BOUNDARY_DEFECT
+  jobs:
+    independent-scope-review:
+      state: open
+      task: Reconstruct each cited failure scope and the pairwise control/source differences; check that the selected
+        direction does not recycle the excluded surface or generic-connection mechanisms.
+      structural_contract:
+        kind: review
+        claim: The synthesis accurately preserves every source hypothesis and the limits of each cited no-go.
+        quantifiers: Every source at the explicitly declared original polynomial-plane scope; no degree, q, N
+          or branch cutoff.
+        gain: Certify the architecture audit, not a comparison or closing lemma.
+        failure: Different controls are fused into a fictitious source, or a conditional result is treated as
+          an actual producer.
+      candidate: research/jobs/B0/failure-synthesis-20261003/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_FAILURE_SYNTHESIS
+    construct-source-comparison:
+      state: open
+      task: Construct the explicit finite/infinity comparison described in result.md section 5 on the same minimum
+        source and clean centre; identify its genuinely new finite-map dependence beyond the old full-cusp identity,
+        or stop at the first missing map.
+      structural_contract:
+        kind: theorem
+        claim: An explicitly constructed comparison supplies a new whole-source constraint on the complete marked
+          ramification allocation, with every infinity correction defined.
+        quantifiers: Every source at the explicitly declared original polynomial-plane scope; no degree, q, N
+          or branch cutoff.
+        gain: Produce the missing comparison interface; a separate sign theorem is still required.
+        failure: Only total lengths, exact volume, generic flatness, a symmetry assumption or the existing full-cusp
+          identity is returned.
+      requires:
+      - B0_REVIEW_FAILURE_SYNTHESIS
+      - B0_REVIEW_RAMIFICATION_DICTIONARY
+    independent-comparison-review:
+      state: blocked
+      task: After an actual comparison is supplied, freeze its exact inputs and independently reconstruct all
+        source maps, finite terms, infinity corrections and the claimed new implication before enabling the sign
+        consumer.
+      structural_contract:
+        kind: review
+        claim: The supplied comparison has a valid original-source adapter and genuinely adds the stated constraint.
+        quantifiers: Every source at the explicitly declared original polynomial-plane scope; no degree, q, N
+          or branch cutoff.
+        gain: Accept only the comparison gate, never the upper law from job completion.
+        failure: The candidate has no defined map, assumes its own sign, or discards retained or infinity contributions.
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_MAP_COUPLED_COMPARISON
+      note: No candidate yet. Attach its immutable path and freeze before changing state to open.
