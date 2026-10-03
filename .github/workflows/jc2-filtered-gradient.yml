@@ -1,0 +1,60 @@
+name: Validate filtered gradient
+on:
+  push:
+    branches: [controller/jc2-filtered-gradient-20261003]
+permissions:
+  contents: write
+jobs:
+  lift-and-integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PACKET: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient
+      CONTROLLER: research/controller-20261003/filtered-gradient
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Install pinned validation dependencies
+        run: python3 -m pip install 'sympy==1.14.0' 'PyYAML==6.0.3'
+      - name: Exact checks, compilation, and deterministic replay
+        run: |
+          python3 -m py_compile "$PACKET/verify.py" "$CONTROLLER/integrate.py" tests/test_filtered_gradient.py
+          timeout 120 python3 "$PACKET/verify.py"
+          timeout 120 python3 "$PACKET/verify.py" --output /tmp/filtered-gradient-replay.json
+          cmp "$PACKET/checks.json" /tmp/filtered-gradient-replay.json
+      - name: Apply pinned integration
+        run: python3 "$CONTROLLER/integrate.py"
+      - name: Validate graph queue and repository regressions
+        run: |
+          python3 - <<'PY'
+          import io,json,os,sys,unittest
+          from pathlib import Path
+          sys.path.insert(0,'scripts')
+          from proof_context import State
+          graph=State().validate()
+          if graph['errors']:
+              raise RuntimeError(graph['errors'])
+          suite=unittest.defaultTestLoader.discover('tests')
+          stream=io.StringIO()
+          result=unittest.TextTestRunner(stream=stream,verbosity=2).run(suite)
+          print(stream.getvalue())
+          if not result.wasSuccessful():
+              raise SystemExit(1)
+          checks=json.loads((Path(os.environ['PACKET'])/'checks.json').read_text())
+          receipt=dict(status='PASS',run_id=os.environ['GITHUB_RUN_ID'],input_commit=os.environ['GITHUB_SHA'],
+              graph_queue=graph,regression_suite=dict(tests=result.testsRun,failures=len(result.failures),
+              errors=len(result.errors),skipped=len(result.skipped)),exact_checks=checks['total_checks'],
+              independent_mathematical_review='NOT RUN',jc2_completed=False,mathematical_workers_launched=0)
+          (Path(os.environ['CONTROLLER'])/'validation.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          PY
+      - name: Commit only validated integration
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/proof-graph.yaml docs/queue/b0.yaml docs/research-programme.md "$PACKET" "$CONTROLLER" tests/test_filtered_gradient.py
+          git diff --cached --check
+          git commit -m 'Integrate exact gradient-lift and Tor interfaces without a conductor sign promotion'
+          git push origin "HEAD:${GITHUB_REF_NAME}"
