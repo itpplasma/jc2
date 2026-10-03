@@ -1,0 +1,51 @@
+{
+  "additional_closing_hypothesis": "One positive weighted Euler lift preserves the full A",
+  "archived_input": {
+    "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+    "git_blob_sha": "eff23c6cb4a4d7e9bcf4d45ef6992171c713cef1",
+    "path": "research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md"
+  },
+  "canonical_promotions": [],
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "current_inputs": {
+    "docs/finite-boundary-carrier.md": {
+      "commit": "6eb206ffe6dd3b16a70633bacc9f1957e334ffdc",
+      "git_blob_sha": "d7aa33a31d7a7898407b1ecd1797a8afd2f133b6"
+    },
+    "docs/target.md": {
+      "commit": "6eb206ffe6dd3b16a70633bacc9f1957e334ffdc",
+      "git_blob_sha": "de4fa08a07b74bb7659891830e1619e69a063f3c"
+    },
+    "research/autonomous-20260922/a1-source-canonical/proof.md": {
+      "commit": "6eb206ffe6dd3b16a70633bacc9f1957e334ffdc",
+      "git_blob_sha": "996bce3fa8b86e860c4293c947282b850b7fa82a"
+    },
+    "research/jobs/B0/structural-extraction-20261003/q1-symbolic-recurrence/centre-transport-20261003/result.md": {
+      "commit": "6eb206ffe6dd3b16a70633bacc9f1957e334ffdc",
+      "git_blob_sha": "f5bb31af8450e9aeea9a36ccc0343e43a5b4d9ef"
+    },
+    "research/jobs/B0/structural-global-20261003/ramification-dictionary/result.md": {
+      "commit": "6eb206ffe6dd3b16a70633bacc9f1957e334ffdc",
+      "git_blob_sha": "216d2c83ca9007c6dcb3e53746fc459fc9649f0e"
+    }
+  },
+  "date": "2026-10-03",
+  "disposition": "Author conditional inverse theorem and exact finite obstruction-map construction",
+  "files": {
+    "checks.json": "dafa172ea2a6b64cbc3f78ec0db20213fc863261eb4107fbf5f8846182de1c71",
+    "result.md": "8ea2c373e793e4723c58da63e0e16c6b45f836ad8d7d60cd9a9ef3346e952578",
+    "sources.md": "8d7a3082b776f6a7aaab37eb3405804799144345100d697e946452843f8fe3d2",
+    "verify.py": "a57549928493aed5618390f6a78b79906a80fc819426ef73470186fe225146d6"
+  },
+  "guide_sha256": "0ff0f1926b368e44ec2f23ced6647c63cb749adbe40252263f08268d1d248588",
+  "independent_mathematical_review": "NOT RUN",
+  "missing_producer": "No normalizer-regular positive Euler direction is forced for an arbitrary or minimum RNS source",
+  "original_source": "R=C[P,Q] subset S=C[x,y], J(P,Q) in C*, A normalization in Frac(S)",
+  "read_base": "6eb206ffe6dd3b16a70633bacc9f1957e334ffdc",
+  "repository_wide_ci": "NOT RUN",
+  "verification": {
+    "command": "OPENBLAS_NUM_THREADS=1 timeout 90 python research/jobs/B0/structural-global-20261003/positive-euler-normalizer/verify.py --output research/jobs/B0/structural-global-20261003/positive-euler-normalizer/checks.json",
+    "exact_checks": 783,
+    "interpretation": "Finite corroborating controls; not a proof of the unbounded theorem"
+  }
+}
