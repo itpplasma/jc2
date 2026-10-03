@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "all_order_leading_samples": 140,
+    "all_order_pole_samples": 140,
+    "automorphism_jacobian": 4,
+    "codimension_one_gcd_control": 1,
+    "codimension_two_not_membership": 1,
+    "dropped_polynomiality_detected": 4,
+    "filtration_lengths": 140,
+    "inverse_identities": 16,
+    "rational_J_control": 4,
+    "rational_boundary_transport": 4,
+    "rational_control_divergence": 4,
+    "sl2_divergence": 3,
+    "sl2_nonfinite_orbit": 9,
+    "sl2_relations": 6,
+    "target_eigenspaces": 40,
+    "whole_source_identities": 24,
+    "wrong_sign_mutation": 1
+  },
+  "github_write": "NOT PERFORMED",
+  "independent_review": "NOT RUN",
+  "repository_wide_gate": "NOT RUN",
+  "scope": "Finite exact calibrations of identities and controls only; not universal proof certification.",
+  "status": "PASS",
+  "supporting_checks": 541,
+  "sympy": "1.14.0",
+  "universal_vanishing_obtained": false
+}

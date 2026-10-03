@@ -1,0 +1,21 @@
+{
+  "author_status": "All-source reconstruction and unsuccessful universal-closure audit; not a completed proof.",
+  "base_commit": "45ba555acc93a96ae3c4d0882166f331f1e53a4f",
+  "canonical_authority_changes": false,
+  "independent_mathematical_review": "NOT RUN",
+  "local_verification": {
+    "byte_identical_json_replay": "PASS",
+    "exact_supporting_checks": 541,
+    "py_compile": "PASS"
+  },
+  "remote_commit_created": false,
+  "remote_push_performed": false,
+  "repository_wide_gate": "NOT RUN",
+  "sha256": {
+    "checks.json": "269aa1a0522333e5476cf44d1ccd142965dd124624162675cd5ca718113756ae",
+    "result.md": "a70edc32fb1241ecd34f7ea8e3d103632f3c3fcd803f25e27069c1c7e6f7ba04",
+    "sources.md": "fad2e5164e1a85d6323e3927f016f963f3324ebfeb8cd31c3176a417270e9912",
+    "verify.py": "807f5a9adac938ca45ef216d42d53a7221f75fa5c782d7c16879b76fb2d72155"
+  },
+  "suggested_repository_subtree": "research/jobs/B0/source-global-sol-20261002/euler-family/all-source-audit-20261003/"
+}
