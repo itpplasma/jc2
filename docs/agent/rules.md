@@ -136,6 +136,70 @@ controller. Fresh independent Sol review still precedes decisive mathematical
 promotion. Escalation is not theorem evidence or approval to change a source
 hypothesis.
 
+## Paradigm-shift protocol
+
+Use this protocol when the same terminal bridge survives two substantively
+different attempts, including one real repair; when repeated results remove no
+unbounded quantifier and return the same unsupported map; or when many local
+advances leave the same `GLOBAL_CLOSING_LEMMA` edge unchanged. The trigger is
+architectural, not a count of failed jobs. Freeze the failed mechanism family
+at its proved scope before replenishing it.
+
+The controller must then perform an architecture review BEFORE admitting another
+same-family theorem job. The review must return all of the following:
+
+1. **Shared unsupported implication.** State the first exact missing implication
+   on the source-to-`GLOBAL_CLOSING_LEMMA` path. Do not summarize it as
+   "more global control is needed."
+2. **Representation audit.** State the carrier, category, invariant, coordinate
+   frame, compactification or algebraic language common to the failed attempts.
+   Ask explicitly whether the bridge is intrinsically hard or merely invisible
+   in the current representation.
+3. **Hypothesis-difference extraction.** Compare the genuine whole polynomial
+   Keller source with the strongest surviving Laurent, rational, finite-cover,
+   degeneration, abstract-flow and fixed-sector controls. Isolate the smallest
+   one to three source-global properties present in the genuine source and
+   absent from all relevant controls. A countermodel is valuable only if it
+   sharpens this difference.
+4. **Distinct paradigm candidates.** Propose at least two genuinely different
+   architectures, chosen as appropriate from:
+   - a new global carrier or mathematical category;
+   - a new coercive, monotone or signed invariant with its complete infinity
+     correction and equality case;
+   - a bridge to a mathematically distinct theory;
+   - a minimum-counterexample argument with an explicit well-founded decrease;
+   - a structure theorem yielding a proved finite signature or terminal cover;
+   - an equivalent problem transfer or dual formulation in which the obstruction
+     becomes structural rather than coefficientwise.
+5. **Terminal-edge contract.** For every candidate state the exact implication
+   it would add to `GLOBAL_CLOSING_LEMMA`, the original-source map or adapter,
+   the unbounded quantifier removed, and the first falsifier. A paradigm change
+   without a concrete terminal edge is exploratory background, not a runnable
+   closing mechanism.
+6. **Selection.** Admit at most one architecture from that review unless two
+   candidates discharge mathematically independent OR branches of the closing
+   node. If none creates a concrete terminal edge, park the family and accept
+   underfill.
+
+Apply the rule **change representation before improving the estimate** after a
+repeated bridge failure: a tighter constant, larger degree range, another fixed
+N, another local identity, another finite selector, or renamed notation in the
+same carrier is not a paradigm shift unless a proved threshold was already the
+only missing implication.
+
+Controls are a **hypothesis-difference machine**, not merely falsifiers. A scoped
+no-go should report
+`genuine polynomial source - strongest surviving control = minimal missing global property`
+whenever that difference can be isolated. The next mechanism should attack that
+property directly rather than generate descendants of the failed calculation.
+
+Historical analogies such as MRDP bridge lemmas, Taylor-Wiles patching,
+Perelman-style global monotonicity, Robertson-Seymour structure reduction,
+and finite-certificate programmes motivate this protocol only as research
+heuristics. They are not evidence for a JC2 theorem. Any admitted mechanism
+still needs the exact quantified scope, source-preserving adapters, falsifier,
+and independent mathematical reconstruction required elsewhere in these rules.
+
 ## Replenishment and evidence
 
 The controller replenishes autonomously when observed useful capacity cannot

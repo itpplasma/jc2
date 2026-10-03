@@ -102,6 +102,57 @@ and global interactions. A finite combinatorial signature is useful only if
 its source transfer and its uniform exclusion are proved. The toy T1--T6 list
 from the conversation is not a proved cover and is not imported into the graph.
 
+## Paradigm-shift research protocol
+
+The historical pattern used for this programme is not "great mathematicians
+guess better." The actionable pattern is architectural: a mature proof programme
+often closes only after a new bridge lemma, representation, global invariant,
+problem transfer, well-founded structure theorem, or certified finite reduction
+makes the old bottleneck visible in a different form. MRDP, Taylor-Wiles,
+Perelman-style monotonicity, Robertson-Seymour structure reduction and later
+finite-certificate proofs are methodological analogies, not mathematical
+evidence for JC2.
+
+For JC2 this becomes an explicit controller rule. If the same global bridge
+survives two substantive mechanisms, including one repaired mechanism, do not
+launch a third variant in the same representation merely because capacity is
+available. First run the paradigm-shift protocol in
+`docs/agent/rules.md#paradigm-shift-protocol`.
+
+The central question is:
+
+    Is the missing theorem hard in the current representation,
+    or is the current representation hiding the theorem?
+
+An architecture review must identify the shared unsupported implication and
+then use the existing controls as a hypothesis-difference machine. Compare the
+actual whole polynomial source with the strongest control that survives the
+failed mechanism and isolate the minimal missing global premise. The preferred
+next theorem attacks that premise, not another coefficient range.
+
+Permitted strategic jumps include a new global carrier/category, a genuinely
+signed or coercive invariant with complete infinity correction, a bridge to a
+different theory, a minimum-counterexample reduction with strict well-founded
+decrease, a proved structure theorem producing a finite signature, or an
+equivalent problem transfer in which the obstruction becomes structural.
+"New notation", a larger finite computation, another fixed-N case, another
+identity without sign, or a stronger bound inside the same failed interface is
+not such a jump.
+
+A paradigm candidate is admitted only when it provides a concrete proposed edge
+to `GLOBAL_CLOSING_LEMMA`, states the exact source-preserving adapter and
+unbounded quantifier removed, and has a named falsifier. If no candidate does
+so, the correct outcome is to park the family and leave capacity unused.
+
+This makes negative controls productive: whenever possible a no-go should end
+with the formula
+
+    genuine whole polynomial source
+      minus strongest surviving control
+      equals minimal missing global property,
+
+and the next architecture should target that difference directly.
+
 ## Allocation, review, and stopping
 
 This strategy reassesses the existing single prior: B0_NEW_GLOBAL_INPUT stays

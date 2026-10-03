@@ -25,6 +25,13 @@ controller investigates the first gap and admits the next concrete obligations.
 Do not appoint an Astra strategist or route escalations to Astra. See
 `docs/agent/rules.md#controller-strategy-and-escalation`.
 
+When the same terminal bridge survives two substantive mechanisms, including one
+real repair, the controller MUST run
+`docs/agent/rules.md#paradigm-shift-protocol` before admitting another
+same-family theorem job. Controls should isolate the minimal whole-source
+property absent from the surviving control model; a representation change is
+admitted only when it proposes a concrete edge to `GLOBAL_CLOSING_LEMMA`.
+
 Each Sol lead owns exactly one proof consumer and manages seven workers. The
 scheduler anchors them in one package when possible and may fill from another
 package only when it has the same consumer and universal target. A lead never
