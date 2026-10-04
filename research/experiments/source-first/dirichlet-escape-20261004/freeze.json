@@ -1,0 +1,14 @@
+{
+  "initial_read_base": "2ae79f08ea405fe662aca4b76b836760eee423f3",
+  "reconciled_main": "2d509df2c443ec76102abcb0648c159bdca54622",
+  "files_sha256": {
+    "result.md": "f4f9cff3a33703f31d7892d9ed962274012698a5708b56ede8f7d76a5e71dc69",
+    "verify.py": "3de247e674f8f789bcc2e3e662b23133747c97986ee472c6af2601f0496e2a2a",
+    "verification.json": "b9f821d40d34ccdcd7e665aa7518d17fa5f7a8e636e2b72b62688d0356edf823"
+  },
+  "author_claims": "normalizer energy converse and cofactor generalization; local quadratic escape law",
+  "overlap_credit": "gaussian-first-second-derivatives-20261004 supplies the concurrent forward Keller theorem and derivative-domain obstruction",
+  "independent_review": "NOT RUN for the added claims",
+  "acceptance_status": "UNCHANGED",
+  "remote_publication": "PUBLISHED to main through the GitHub connector after refreshing main at 2d509df2c443ec76102abcb0648c159bdca54622"
+}
