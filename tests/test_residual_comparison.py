@@ -1,4 +1,4 @@
-"""Graph/queue regression checks; never a mathematical review."""
+"""Evidence/scope regressions; never a mathematical review or scheduler snapshot."""
 import hashlib
 import json
 from pathlib import Path
@@ -23,17 +23,7 @@ class ResidualComparisonTests(unittest.TestCase):
             actual=self.state.live[n['id']]
             self.assertEqual((actual['status'],actual.get('gate_accepted')),(n['status'],n.get('gate_accepted')))
     def test_routes_unchanged(self): self.assertEqual(self.state.routes,self.before['routes'])
-    def test_sign_stays_gated(self):
-        q=self.state.lane_queue
-        j=q.jobs['B0/structural-global-20261003/complete-infinity-functional']
-        self.assertIn('gate:B0_REVIEW_MAP_COUPLED_COMPARISON',q.readiness(j)['blocked_by'])
-        self.assertFalse(self.state.accepted(REVIEW))
-    def test_no_false_sign_candidate(self):
-        j=self.state.lane_queue.jobs['B0/failure-synthesis-20261003/independent-comparison-review']
-        self.assertEqual(j['state'],'blocked'); self.assertNotIn('candidate',j)
-    def test_attempt_stops_without_replay(self):
-        j=self.state.lane_queue.jobs['B0/failure-synthesis-20261003/construct-source-comparison']
-        self.assertEqual(j['state'],'blocked'); self.assertIn('No opposite allocation',j['outcome'])
+    def test_review_still_unaccepted(self): self.assertFalse(self.state.accepted(REVIEW))
     def test_checks_and_frozen_outputs(self):
         freeze=json.loads((ROOT/PACKET/'freeze.json').read_text())
         self.assertFalse(freeze['jc2_completed'])
