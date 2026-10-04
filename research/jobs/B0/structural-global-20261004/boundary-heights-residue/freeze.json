@@ -1,0 +1,37 @@
+{
+  "read_base": "414e32f6d020d08594e2be64618d6c9ee7148840",
+  "date": "2026-10-04",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "status": "AUTHOR_DERIVATIONS_PENDING_INDEPENDENT_REVIEW",
+  "terminal_status": "OPEN",
+  "accepted_gates": [],
+  "scope": "Boundary-height construction, duality/adjunction calculation, explicit non-Keller nodal control, and actual secant-action discrimination. No universal source exclusion.",
+  "validation": "38 exact symbolic/linear-algebra checks; not independent review or full repository CI.",
+  "files": {
+    "result.md": "b648f0ff2e415e60cb9b88f8993c42374f3ab3a7daaf51e4411ffc35751e999c",
+    "verify.py": "c07befbf264523ba2335676b9727a9c144bff135c97dc75c2eaff6a109c40997",
+    "verification.json": "9ec86ab4d59efd99d12ef1061181253e0b0e35f6b21b7b94d84e6da1471e03d9"
+  },
+  "inputs": [
+    {
+      "path": "docs/generic-fiber-mordell-weil.md",
+      "blob_sha": "5905de6411074ae200e4d1662f77a3f6bd9e5845"
+    },
+    {
+      "path": "docs/irreducible-fiber-genus.md",
+      "blob_sha": "5268453436a5f9d886418342dfdcef9a8634d17c"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-coordinate-nodalization-20260927/result.md",
+      "blob_sha": "daef77d340ecadf13d871ac7dcdaaa427b7118e5"
+    },
+    {
+      "path": "research/jobs/B0/failure-synthesis-20261003/result.md",
+      "blob_sha": "aece90750a8d57e02f3eb3a8c5320d53e3b67ce0"
+    },
+    {
+      "path": "docs/research-reset-20261004.md",
+      "blob_sha": "c8924d321638c51262c0eb2ea137b0707f615df6"
+    }
+  ]
+}

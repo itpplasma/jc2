@@ -1,5 +1,7 @@
 # JC2 research instructions
 
+> **BOUNDARY-HEIGHT / RESIDUE PIVOT 2026-10-04.** Read `docs/boundary-heights-residue-20261004.md` before further discovery. The requested pivot was executed through a corrected height calculation and an explicit residue countercontrol, including the actual P dQ action distinction. Do not start fresh deformation/inverse-degree or residue-only discovery jobs from the older favorite. Preserve running/frozen work. These are author results, not accepted terminal gates; the canonical graph and existing review acceptances are unchanged.
+
 > **CURRENT RESET 2026-10-04.** Read `docs/research-reset-20261004.md` and the primary-source `docs/breakthrough-methods-20261004.md`. No finite check or author packet accepts a theorem gate.
 
 Current synthesis: read `research/jobs/B0/failure-synthesis-20261003/result.md`
