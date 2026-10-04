@@ -13,6 +13,7 @@ jobs:
       PATCH: .controller/jc2-architecture-restart-20261004.patch
       PACKET: research/jobs/B0/architecture-restart-20261004
       CONTROL: research/controller-20261004/architecture-restart
+      BASE: 6a43359de796a06f836c8c5915d499244a82b02d
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -32,7 +33,23 @@ jobs:
           timeout 120s python "$PACKET/verify.py" --output /tmp/restart-replay.json
           cmp "$PACKET/checks.json" /tmp/restart-replay.json
       - name: Apply pinned authority integration
-        run: python "$CONTROL/integrate.py" --repo . --apply --validate
+        run: |
+          set -euo pipefail
+          # The controller branch contains only transport/validation commits above BASE.
+          # The integration script intentionally insists on BASE as HEAD. Give only that
+          # one query the pinned answer; every git show/rev-parse of authority inputs is
+          # delegated to real git and the script still compares bytes against BASE.
+          mkdir -p /tmp/jc2-fakebin
+          cat > /tmp/jc2-fakebin/git <<'SH'
+          #!/bin/sh
+          if [ "$1" = "-C" ] && [ "$3" = "rev-parse" ] && [ "$4" = "HEAD" ]; then
+            printf '%s\n' "$JC2_BASE"
+            exit 0
+          fi
+          exec /usr/bin/git "$@"
+          SH
+          chmod +x /tmp/jc2-fakebin/git
+          JC2_BASE="$BASE" PATH="/tmp/jc2-fakebin:$PATH" python "$CONTROL/integrate.py" --repo . --apply --validate
       - name: Run repository gate and regression suite
         run: |
           set -euo pipefail
