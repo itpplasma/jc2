@@ -1,0 +1,64 @@
+{
+  "result": "PASS",
+  "base_commit": "2ae79f08ea405fe662aca4b76b836760eee423f3",
+  "integration_refreshed_to": "2d509df2c443ec76102abcb0648c159bdca54622",
+  "arithmetic": "exact characteristic-zero polynomial and rational identities",
+  "sympy_version": "1.14.0",
+  "checks": {
+    "adjugate_chain_rule": 4,
+    "affine_inverse_frame_pole": 12,
+    "affine_pole_not_L2": 6,
+    "automorphism_jacobian": 4,
+    "both_inverse_compositions": 16,
+    "constant_mode_has_no_log_divergence": 9,
+    "control_source_chart": 6,
+    "dimension_mutation": 2,
+    "energy_strictly_sharper": 56,
+    "energy_threshold": 81,
+    "escape_outer_product": 80,
+    "exact_gamma_energy": 112,
+    "exact_transverse_derivative": 81,
+    "finite_exact_automorphism_energy": 4,
+    "first_derivative_domain_jump": 7,
+    "integral_p_equation": 6,
+    "laurent_integral_generator": 7,
+    "laurent_keller": 7,
+    "local_volume": 20,
+    "mass_converges_at_infinity": 6,
+    "planar_adjugate_norm": 1,
+    "polynomial_control_jacobian": 6,
+    "quadratic_coefficient": 20,
+    "ramification_cancels": 81,
+    "three_dimensional_collision": 4,
+    "three_dimensional_determinant": 1,
+    "whole_plane_energy_escape": 24,
+    "zeroth_moment_threshold": 56
+  },
+  "total_checks": 719,
+  "automorphism_energy_samples": [
+    {
+      "m": 2,
+      "k": 2,
+      "inverse_energy_at_lambda_1_over_pi_squared": "130"
+    },
+    {
+      "m": 2,
+      "k": 3,
+      "inverse_energy_at_lambda_1_over_pi_squared": "4440"
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "inverse_energy_at_lambda_1_over_pi_squared": "5568"
+    },
+    {
+      "m": 3,
+      "k": 3,
+      "inverse_energy_at_lambda_1_over_pi_squared": "3311858"
+    }
+  ],
+  "analytic_theorems": "proved in result.md, not certified by these finite tests",
+  "independent_mathematical_review": "NOT RUN",
+  "formal_kernel": "NOT RUN",
+  "repository_CI": "NOT RUN"
+}
