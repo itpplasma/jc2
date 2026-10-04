@@ -1,0 +1,61 @@
+name: Validate source-global completion test
+on:
+  push:
+    branches: [controller/jc2-global-completion-20261004]
+permissions:
+  contents: write
+jobs:
+  audit-and-integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PACKET: research/jobs/B0/architecture-restart-20261004/global-completion
+      CONTROL: research/controller-20261004/global-completion
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Install pinned validation dependencies
+        run: python -m pip install sympy==1.14.0 PyYAML==6.0.2
+      - name: Exact supporting controls and deterministic replay
+        run: |
+          set -euo pipefail
+          python -m py_compile "$PACKET/verify.py" "$CONTROL/integrate.py" tests/test_global_completion.py
+          timeout 90s python "$PACKET/verify.py"
+          test "$(git hash-object "$PACKET/checks.json")" = a332e9090db89f288dfea9796d46d867c8ba2deb
+          timeout 90s python "$PACKET/verify.py" --output /tmp/global-completion-replay.json
+          cmp "$PACKET/checks.json" /tmp/global-completion-replay.json
+      - name: Apply integration with real ancestry and unchanged-authority checks
+        run: python "$CONTROL/integrate.py"
+      - name: Validate repository gate and full regression suite
+        run: |
+          set -euo pipefail
+          git add docs/proof-graph.yaml docs/queue/b0.yaml docs/research-programme.md "$PACKET" "$CONTROL" tests/test_global_completion.py
+          timeout 180s python scripts/gate.py
+          timeout 240s python - <<'PY'
+          import json, os, sys, unittest
+          from pathlib import Path
+          sys.path.insert(0,'scripts')
+          from proof_context import State
+          state=State(Path.cwd(),Path('docs/proof-graph.yaml'))
+          graph=state.validate()
+          if graph['errors']: raise SystemExit(json.dumps(graph,indent=2))
+          result=unittest.TextTestRunner(verbosity=1).run(unittest.defaultTestLoader.discover('tests'))
+          checks=json.loads(Path(os.environ['PACKET'],'checks.json').read_text())
+          data=dict(status='PASS' if result.wasSuccessful() else 'FAIL',run_id=os.environ['GITHUB_RUN_ID'],input_commit=os.environ['GITHUB_SHA'],graph_queue=graph,regression_suite=dict(tests=result.testsRun,failures=len(result.failures),errors=len(result.errors),skipped=len(result.skipped)),exact_checks=checks['total_checks'],repository_gate='PASS',independent_mathematical_review='NOT RUN',jc2_completed=False,mathematical_workers_launched=0)
+          Path(os.environ['CONTROL'],'validation.json').write_text(json.dumps(data,indent=2,sort_keys=True)+'\n')
+          if not result.wasSuccessful(): raise SystemExit(1)
+          PY
+      - name: Commit validated tree on controller branch only
+        run: |
+          set -euo pipefail
+          branch=controller/jc2-global-completion-20261004
+          current=$(git ls-remote origin "refs/heads/$branch" | cut -f1)
+          test "$current" = "$GITHUB_SHA"
+          rm .github/workflows/jc2-global-completion.yml
+          git add docs/proof-graph.yaml docs/queue/b0.yaml docs/research-programme.md "$PACKET" "$CONTROL" tests/test_global_completion.py
+          git add -u .github/workflows/jc2-global-completion.yml
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Integrate scoped two-layer inverse and source-global bridge audit'
+          git push origin "HEAD:refs/heads/$branch"
