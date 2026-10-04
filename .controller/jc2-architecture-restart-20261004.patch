@@ -997,7 +997,8 @@ index 0000000..96a96d2
 +      failure: The calculation produces only the known Bezout or Riemann-Hurwitz totals, or a non-nef
 +        marked divisor is put into a positivity theorem.
 +    inputs_note: AHK/Hodge-index analogy is heuristic only. The exact pairing and positivity claim must
-+      be supplied before a sign consumer is enabled.+  degree-budget-hostile-control:
++      be supplied before a sign consumer is enabled.
++  degree-budget-hostile-control:
 +    state: blocked
 +    task: After a concrete higher-order recurrence theorem is frozen, test it against exact composed polynomial
 +      shears and the rational Hamiltonian control with source degrees and parameter orders tracked separately.
