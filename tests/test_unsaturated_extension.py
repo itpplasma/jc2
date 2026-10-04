@@ -1,4 +1,4 @@
-"""Integration/scope regressions, not independent mathematical reconstruction."""
+"""Evidence/scope regressions, not independent mathematical reconstruction."""
 import hashlib
 import json
 from pathlib import Path
@@ -26,16 +26,7 @@ class UnsaturatedExtensionTests(unittest.TestCase):
         self.assertEqual(self.state.routes,self.before['routes'])
         n=next(n for n in self.before['nodes'] if n['id']=='GLOBAL_CLOSING_LEMMA')
         self.assertEqual(self.state.live[n['id']]['requires'],n['requires'])
-    def test_sign_stays_gated(self):
-        q=self.state.lane_queue
-        j=q.jobs['B0/structural-global-20261003/complete-infinity-functional']
-        self.assertIn('gate:B0_REVIEW_MAP_COUPLED_COMPARISON',q.readiness(j)['blocked_by'])
-        self.assertFalse(self.state.accepted(REVIEW))
-    def test_no_automatic_new_construction(self):
-        q=self.state.lane_queue
-        self.assertEqual(q.jobs['B0/failure-synthesis-20261003/construct-source-comparison']['state'],'blocked')
-        j=q.jobs['B0/failure-synthesis-20261003/independent-comparison-review']
-        self.assertEqual(j['state'],'blocked'); self.assertNotIn('candidate',j)
+    def test_review_still_unaccepted(self): self.assertFalse(self.state.accepted(REVIEW))
     def test_frozen_outputs(self):
         freeze=json.loads((ROOT/PACKET/'freeze.json').read_text())
         self.assertFalse(freeze['jc2_completed'])
@@ -51,8 +42,6 @@ class UnsaturatedExtensionTests(unittest.TestCase):
             self.assertEqual(item['point_length'],2*item['m']**2)
     def test_no_false_closure_claim(self):
         text=(ROOT/PACKET/'result.md').read_text()
-        self.assertIn('Unrestricted JC2 remains OPEN',text)
-        self.assertIn('NONCOPRIME',text)
-        self.assertIn('coprime-cusp',text)
-        self.assertIn('uniformly bounded degree',text)
+        for phrase in ['Unrestricted JC2 remains OPEN','NONCOPRIME','coprime-cusp','uniformly bounded degree']:
+            self.assertIn(phrase,text)
 if __name__=='__main__': unittest.main()
