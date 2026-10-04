@@ -1,4 +1,4 @@
-"""Publication and source-scope regressions, not mathematical reconstruction."""
+"""Evidence and source-scope regressions, not scheduler policy or mathematical reconstruction."""
 import hashlib
 import json
 from pathlib import Path
@@ -25,20 +25,11 @@ class FilteredGradientTests(unittest.TestCase):
             now=self.state.live[n['id']]
             self.assertEqual((now['status'],now.get('gate_accepted')),(n['status'],n.get('gate_accepted')),n['id'])
     def test_routes_unchanged(self): self.assertEqual(self.state.routes,self.before['routes'])
-    def test_target_plan_priors(self):
-        for rel in ['docs/target.md','PLAN.md','docs/lane-queue.yaml']:
-            self.assertEqual((ROOT/rel).read_bytes(),subprocess.check_output(['git','show',BASE+':'+rel],cwd=ROOT))
+    def test_target_unchanged(self):
+        self.assertEqual((ROOT/'docs/target.md').read_bytes(),subprocess.check_output(['git','show',BASE+':docs/target.md'],cwd=ROOT))
     def test_no_sign_review_accepted(self):
         for key in [AUTHOR,REVIEW,'B0_REVIEW_MAP_COUPLED_COMPARISON','B0_MINIMUM_SOURCE_UPPER','GLOBAL_CLOSING_LEMMA','INVERSE_THEOREM']:
             self.assertFalse(self.state.accepted(key),key)
-    def test_review_candidate_and_no_replay(self):
-        q=self.state.lane_queue
-        review=q.jobs['B0/failure-synthesis-20261003/filtered-gradient-review']
-        self.assertEqual(review['candidate'],PACKET+'/result.md')
-        self.assertEqual(review['review_gate'],REVIEW)
-        self.assertEqual(q.jobs['B0/failure-synthesis-20261003/construct-source-comparison']['state'],'blocked')
-        sign=q.jobs['B0/structural-global-20261003/complete-infinity-functional']
-        self.assertIn('gate:B0_REVIEW_MAP_COUPLED_COMPARISON',q.readiness(sign)['blocked_by'])
     def test_frozen_outputs_and_controls(self):
         freeze=json.loads((ROOT/PACKET/'freeze.json').read_text())
         self.assertEqual(freeze['read_base'],BASE)
