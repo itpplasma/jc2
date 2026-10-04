@@ -24,7 +24,7 @@ class FilteredGradientTests(unittest.TestCase):
         for n in self.before['nodes']:
             now=self.state.live[n['id']]
             self.assertEqual((now['status'],now.get('gate_accepted')),(n['status'],n.get('gate_accepted')),n['id'])
-    def test_routes_unchanged(self): self.assertEqual(self.state.routes,self.before['routes'])
+    def test_routes_unchanged(self): self.assertEqual({k: self.state.routes[k] for k in self.before['routes']}, self.before['routes'])
     def test_target_plan_priors(self):
         for rel in ['docs/target.md','PLAN.md','docs/lane-queue.yaml']:
             self.assertEqual((ROOT/rel).read_bytes(),subprocess.check_output(['git','show',BASE+':'+rel],cwd=ROOT))

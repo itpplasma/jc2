@@ -36,7 +36,7 @@ class FailureSynthesisTests(unittest.TestCase):
             self.assertEqual(new.get('gate_accepted'), old.get('gate_accepted'), old['id'])
 
     def test_closing_routes_are_unchanged(self):
-        self.assertEqual(self.state.routes, self.before['routes'])
+        self.assertEqual({k: self.state.routes[k] for k in self.before['routes']}, self.before['routes'])
         before = next(n for n in self.before['nodes'] if n['id'] == 'GLOBAL_CLOSING_LEMMA')
         self.assertEqual(self.state.live['GLOBAL_CLOSING_LEMMA']['requires'], before['requires'])
 

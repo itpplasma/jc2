@@ -3046,10 +3046,10 @@ nodes:
     sources have an actual smooth cyclic root carrier and a nonrational integral tail; the base-changed map keeps
     degree mu and is finite exactly when the original map is finite. None supplies the missing global contradiction
     or transports the generic marked center.
-  next_test: 'Consume the failure synthesis and the residual, filtered-gradient and unsaturated-extension stops.
-    The latest actual automorphism control has noncoprime cusp exponents: keep that distinction explicit. No automatic
-    extension or finite-support vanishing repair is admitted. A new source-global mechanism and independent mathematical
-    review are still required.'
+  next_test: Read docs/breakthrough-playbook.md and the geometric-refresh collision-line packet. Do not extend
+    the exhausted defect/lift/Ext chain by another generic object. A complete-pencil source properness or actual
+    missing-line theorem is a distinct direct candidate; the existing upper/vanishing/finite-cover alternatives
+    remain valid alternatives, not an exhaustive whitelist.
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3079,6 +3079,8 @@ nodes:
   - B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
   - B0_FILTERED_GRADIENT_LIFT_AUTHOR_20261003
   - B0_UNSATURATED_EXTENSION_AUTHOR_20261003
+  - B0_ARCHITECTURE_REFRESH_20261004
+  - B0_COLLISION_LINE_INCIDENCE_AUTHOR_20261004
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5293,10 +5295,9 @@ nodes:
     rather than providing an upper allocation. Its rank decrease loses plane-source admissibility. The sign-producing
     comparison remains unproved; no gate is accepted.
   source_ref: f12ca2283608031a6fab7bd7da6cd6bee6e42ccb
-  next_test: Read the unsaturated-extension audit. Do not replay generic splitting, purity from Keller integrability
-    alone, or formal Hamiltonian deformation as a sign producer. Any new comparison must use the exact coprime
-    complete-cusp and original-source conditions, retain B_fin/B_infinity marks and construct an additional implication;
-    no such implication is currently supplied.
+  next_test: Automatic descendants of the residual, filtered-gradient and unsaturated-extension family stop at
+    their proved scopes. A new source-dependent map must explain an independent restriction beyond those identities
+    before reopening. Direct source-line incidence is tracked separately and does not certify the marked sign.
   result: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md
   evidence_refs:
   - B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
@@ -5404,6 +5405,75 @@ nodes:
   files:
   - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md
   - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/freeze.json
+- status: OPEN
+  gate_accepted: false
+  review: pending
+  source_ref: 6a43359de796a06f836c8c5915d499244a82b02d
+  id: B0_ARCHITECTURE_REFRESH_20261004
+  kind: strategy-synthesis
+  statement: Source-grounded refresh of repeated failure families and primary-source breakthrough mechanisms;
+    expose category drift, conditional-suffix repetition and search-space lock-in.
+  boundary: Named-chain architecture audit, not exhaustive independent repository review or evidence of a JC2
+    solution.
+  files:
+  - docs/breakthrough-playbook.md
+  - docs/breakthrough-sources-20261004.md
+- status: OPEN
+  gate_accepted: false
+  review: pending
+  source_ref: 6a43359de796a06f836c8c5915d499244a82b02d
+  id: B0_REVIEW_ARCHITECTURE_REFRESH_20261004
+  kind: review-gate
+  statement: Independently audit failure scopes, cited theorem versions, read-depth labels and the conservative
+    new queue admission.
+  boundary: A scope audit cannot accept a mathematical producer or infer historical analogies are JC2 evidence.
+  files:
+  - docs/breakthrough-playbook.md
+  - docs/breakthrough-sources-20261004.md
+- status: OPEN
+  gate_accepted: false
+  review: pending
+  source_ref: 6a43359de796a06f836c8c5915d499244a82b02d
+  id: B0_COLLISION_LINE_INCIDENCE_AUTHOR_20261004
+  kind: author-result
+  statement: 'Author geometric interface: the joining-line map on the actual collision space is quasi-finite;
+    properness over one complete source-line pencil forces an inverse, while every hypothetical counterexample
+    must escape over every such pencil. Its differential and a hostile constructible-image calculation are explicit.'
+  boundary: Line normalization and root-of-unity escape are reused from existing reviews. No proper pencil, good
+    line, source exclusion, sign law or independent mathematical review has been obtained.
+  files:
+  - research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/result.md
+  - research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/verify.py
+  - research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/checks.json
+  - research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/freeze.json
+  - research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/sources.md
+- status: OPEN
+  gate_accepted: false
+  review: pending
+  source_ref: 6a43359de796a06f836c8c5915d499244a82b02d
+  id: B0_REVIEW_COLLISION_LINE_INCIDENCE
+  kind: review-gate
+  statement: Reconstruct the complete-pencil conditional inverse implication, actual-source joining-line geometry,
+    differential and constructible-image control; match the known one-line theorem with all four inverse identities.
+  boundary: Only the interface and conditional suffix may be accepted. The existence of a proper pencil is a separate
+    universal producer.
+  files:
+  - research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/result.md
+  - research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/freeze.json
+  - docs/breakthrough-sources-20261004.md
+- status: OPEN
+  gate_accepted: false
+  review: pending
+  source_ref: 6a43359de796a06f836c8c5915d499244a82b02d
+  id: B0_COMPLETE_PENCIL_PROPERNESS
+  statement: Prove that every polynomial plane Keller source admits a finite source centre o whose COMPLETE joining-line
+    collision pencil Gamma_o -> P1 is proper, or directly produce a collision-free complete source line and invoke
+    the reviewed equivalent terminal adapter.
+  boundary: OPEN source-level existence theorem, not a consequence of quasi-finiteness, affineness or the local
+    incidence differential. Retain all directions, actual constructible images and every escaping boundary branch.
+  next_test: After interface review, construct the projective graph of the complete pencil and use both original
+    outputs to exclude every escape for one centre, including vertical and degree-drop directions; the generic
+    common-root calculation alone is already known.
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR
@@ -5541,6 +5611,15 @@ routes:
       all:
       - GLOBAL_CLOSING_LEMMA
       - B0_DIRECT_TERMINAL_AUDIT
+  B0_COMPLETE_SOURCE_PENCIL_20261004:
+    goal: INVERSE_THEOREM
+    scope: Every characteristic-zero polynomial plane Keller source; complete source-line pencil or the explicitly
+      transported good-line criterion.
+    logical_status: candidate-unreviewed
+    requires:
+      all:
+      - B0_COMPLETE_PENCIL_PROPERNESS
+      - B0_REVIEW_COLLISION_LINE_INCIDENCE
 sources:
   MONDAL_KEYFORMS_2016:
     url: https://msp.org/ant/2016/10-8/ant-v10-n8-p02-p.pdf

@@ -1,0 +1,110 @@
+{
+  "independent_mathematical_review": "NOT RUN",
+  "inputs": {
+    "AGENTS.md": {
+      "git_blob": "f24f725d73ef14548f609f43ec18cc3912a0669e",
+      "sha256": "ee98667c81fa40269e971c0390cdc5bfca6c585f41d068ba1ab688dad56d06cd"
+    },
+    "PLAN.md": {
+      "git_blob": "4755796b934bcdd91a4b6f210d231437041a531a",
+      "sha256": "6b1881fdf0c8e6de4ab3d8f0a66752f068aeee6e0e6e9e0a42d5f513b93827c8"
+    },
+    "docs/agent/mathematical-contract.md": {
+      "git_blob": "6c504ddd3d47b507d49915d98e439d44605e9594",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "docs/agent/repo-safety.md": {
+      "git_blob": "e4c71b29a81ce3ada9bd91e64f094443b9e1085a",
+      "sha256": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0"
+    },
+    "docs/agent/rules.md": {
+      "git_blob": "aa6dd0202d3850226635b36cd476327602bdc60f",
+      "sha256": "2cb56b94ab9181f8e3c2b5744cb582053886931486eebafe7b46d3c32182c2c2"
+    },
+    "docs/lane-queue.yaml": {
+      "git_blob": "690f254a7dd1e35ada2a76d60f3aacd8a65ea6a8",
+      "sha256": "3b27d5e5ce77f8400b40ef4f5e00dc19bd4b1a4ba161c60ecd57d937553fa8f3"
+    },
+    "docs/proof-graph.yaml": {
+      "git_blob": "975f029130545cfc2701cfac1ba556c318df07c6",
+      "sha256": "e4e7aec4cf826553582572d4ffa18397ad178c1f3285f97a2ea25d5dfefa1691"
+    },
+    "docs/queue/b0.yaml": {
+      "git_blob": "0b8eb7216cc758aa1913e4f1e0708c77e4ce69ba",
+      "sha256": "19cb2bf96ef44b0bb3ca9bb9e735626a1d56d4e936a5f7fe242fba14d1bc75d6"
+    },
+    "docs/research-programme.md": {
+      "git_blob": "1384481dffbfba9dd2d260f8a170443ab13f9183",
+      "sha256": "9cefcff9926093c81c3ea843da8383d47d376c59c652a4bc9b1dc564e620d017"
+    },
+    "docs/structural-methods-literature.md": {
+      "git_blob": "f3a21ca9c20619651845f77ef26b11c3a2374a3c",
+      "sha256": "85dc9ec7283af0976498bd5d91eed6fe08b891fe72e3aa543e455d28e493cf6d"
+    },
+    "docs/target.md": {
+      "git_blob": "de4fa08a07b74bb7659891830e1619e69a063f3c",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    "research/coord-20260922/unconventional/ideas.md": {
+      "git_blob": "7cb449819eb4e86516f3eac664d26e648c5cd78d",
+      "sha256": "7b4975e6475efe8b1da958220e8b5aebacc2203c0508a1dfe5f7f87061263c88"
+    },
+    "research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md": {
+      "git_blob": "f444e323727846c8c9938e824d1096a3ccec0888",
+      "sha256": "2ece5f4ce2835547508bf8dfe6894d5f3496536f06e3dfd62fbfcc05e8889683"
+    },
+    "research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md": {
+      "git_blob": "8571039554d3bf2545c87a56846efd8b180690e4",
+      "sha256": "0e4bbe652b49c27c82e0a3b359731aa9978609be986a7436d5b28871f0a3ef0d"
+    },
+    "research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md": {
+      "git_blob": "61594173ae80ba686ee884e2ad21fcc1b0488b68",
+      "sha256": "f6e5131bf5ff2eac4d92b6c179c00fa7f939b11386dc337d0b106b27e8665c05"
+    },
+    "research/jobs/B0/failure-synthesis-20261003/result.md": {
+      "git_blob": "aece90750a8d57e02f3eb3a8c5320d53e3b67ce0",
+      "sha256": "e582d6e5bd75d29be5ce4d81b717eba0a78fd612a7ec3868a8f12afa5b2d0f91"
+    },
+    "research/jobs/B0/nonlinear-sign-mechanisms/monodromy-sign/astra-ultra-wave-20260926/result.md": {
+      "git_blob": "0656d9daf556cb9d1f0e12fa0f2376fc576471ad",
+      "sha256": "39999d357772825ae5507e0923ab8b915457fe59a7b26985e223f7a28ac7eb86"
+    },
+    "research/jobs/W16/delta-one-survivor-lifts/simple-root/injective-line-consumer-20260925/result.md": {
+      "git_blob": "a3b66bb257e97edeb9a0dafa240c8a3f36db9e69",
+      "sha256": "4c261b7f68df93ab2de876762dfce789eef0ce1ffa30f31c72502e578cd5a8a6"
+    },
+    "research/jobs/W16_REFILL/interior-cancellation-obstruction/source-line-norm-restriction/astra-xhigh-20260926T013522Z/review-independent-astra-xhigh-curves/review.md": {
+      "git_blob": "1416230f9238c2a82cc592549c6357e6b3403be3",
+      "sha256": "4b633aa8c0fe96ffe37af4d4f867197106cedc7dc67aa774d45ec35b5848cca1"
+    }
+  },
+  "jc2_completed": false,
+  "outputs": {
+    "docs/breakthrough-playbook.md": {
+      "bytes": 12634,
+      "sha256": "729de2117e0c09bc164e1f10c34e413aac105a1fcf237283a12cb6f6d1eb0b9a"
+    },
+    "docs/breakthrough-sources-20261004.md": {
+      "bytes": 7935,
+      "sha256": "ffd3ee1028c72c39228955b15e7eae294380f9cb2b199f9a932e7a0e7778af77"
+    },
+    "research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/checks.json": {
+      "bytes": 6343,
+      "sha256": "3716acae9daee4067db43cedf1eca9c26ba9edf79cfd74fe5b1aea9eb63aa9b9"
+    },
+    "research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/result.md": {
+      "bytes": 12910,
+      "sha256": "cc2313ab53d1daadb690881f52db86e82b0e7a5c68a059cb182cb32d325d63a7"
+    },
+    "research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/sources.md": {
+      "bytes": 249,
+      "sha256": "41cb5a46fefa3bfc910870cf285e93952f9d23b6b0d18d2b0336df9b5219d5f3"
+    },
+    "research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/verify.py": {
+      "bytes": 6966,
+      "sha256": "1e4ebb46c75bdb4b37f8b9567ab8d913f5ff03b15503fd3a1532634dc04e5078"
+    }
+  },
+  "read_base": "6a43359de796a06f836c8c5915d499244a82b02d",
+  "scope": "Named-chain audit and author geometric interface/control execution; no proper-pencil producer."
+}

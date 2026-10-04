@@ -1,5 +1,7 @@
 # Research execution rules
 
+Read `docs/breakthrough-playbook.md` before replenishment. Compare whole mechanism families, not only job titles. An Ext shift or stronger conditional suffix does not reset a failed source-to-sign implication. Design-only cards stay blocked until their explicit admission evidence exists.
+
 ## Scheduling
 
 Execution is 7 Sol leads x 7 worker obligations, following Chris's explicit
@@ -149,7 +151,7 @@ The controller must then perform an architecture review BEFORE admitting another
 same-family theorem job. The review must return all of the following:
 
 1. **Shared unsupported implication.** State the first exact missing implication
-   on the source-to-`GLOBAL_CLOSING_LEMMA` path. Do not summarize it as
+   on the source-to-target path, whether through a current global closing node or a different reviewed terminal criterion. Do not summarize it as
    "more global control is needed."
 2. **Representation audit.** State the carrier, category, invariant, coordinate
    frame, compactification or algebraic language common to the failed attempts.
@@ -173,13 +175,13 @@ same-family theorem job. The review must return all of the following:
    - an equivalent problem transfer or dual formulation in which the obstruction
      becomes structural rather than coefficientwise.
 5. **Terminal-edge contract.** For every candidate state the exact implication
-   it would add to `GLOBAL_CLOSING_LEMMA`, the original-source map or adapter,
+   it would add to the immutable target path, the original-source map or adapter,
    the unbounded quantifier removed, and the first falsifier. A paradigm change
    without a concrete terminal edge is exploratory background, not a runnable
    closing mechanism.
 6. **Selection.** Admit at most one architecture from that review unless two
-   candidates discharge mathematically independent OR branches of the closing
-   node. If none creates a concrete terminal edge, park the family and accept
+   candidates address mathematically independent source-to-target mechanisms.
+   The current closing-node alternatives are not an exhaustive list of possible proofs. If none creates a concrete terminal edge, park the family and accept
    underfill.
 
 Apply the rule **change representation before improving the estimate** after a

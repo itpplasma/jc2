@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "run_id": "37183139236",
+  "input_commit": "566fd45551e90e19adb71e1bebbd7ed499269105",
+  "graph_queue": {
+    "errors": [],
+    "live_nodes": 308,
+    "historical_nodes_loaded": 1211,
+    "proof_certificate": false,
+    "execution_queue": {
+      "errors": [],
+      "lanes": 17,
+      "packages": 144,
+      "jobs": 950
+    }
+  },
+  "regression_suite": {
+    "tests": 158,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "exact_checks": 241,
+  "independent_mathematical_review": "NOT RUN",
+  "jc2_completed": false,
+  "mathematical_workers_launched": 0
+}

@@ -1,0 +1,19 @@
+{
+  "base": "6a43359de796a06f836c8c5915d499244a82b02d",
+  "blocked_design_cards": 4,
+  "disposition": "Prominent pattern/literature audit and conservative queue refresh; geometric favorite executed, properness/good-line existence NOT proved.",
+  "mathematical_gates_accepted": 0,
+  "mathematical_workers_launched": 0,
+  "new_candidate_route": "B0_COMPLETE_SOURCE_PENCIL_20261004",
+  "new_jobs": 8,
+  "old_routes_preserved": true,
+  "old_statuses_preserved": 303,
+  "regression_scope_repairs": [
+    "test_failure_synthesis.py",
+    "test_residual_comparison.py",
+    "test_filtered_gradient.py",
+    "test_unsaturated_extension.py"
+  ],
+  "runtime_observed": false,
+  "target_plan_priors_preserved": true
+}

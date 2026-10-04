@@ -22,7 +22,7 @@ class ResidualComparisonTests(unittest.TestCase):
         for n in self.before['nodes']:
             actual=self.state.live[n['id']]
             self.assertEqual((actual['status'],actual.get('gate_accepted')),(n['status'],n.get('gate_accepted')))
-    def test_routes_unchanged(self): self.assertEqual(self.state.routes,self.before['routes'])
+    def test_routes_unchanged(self): self.assertEqual({k: self.state.routes[k] for k in self.before['routes']}, self.before['routes'])
     def test_sign_stays_gated(self):
         q=self.state.lane_queue
         j=q.jobs['B0/structural-global-20261003/complete-infinity-functional']

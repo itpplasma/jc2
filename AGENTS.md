@@ -1,5 +1,7 @@
 # JC2 research instructions
 
+**Read first:** `docs/breakthrough-playbook.md` and its pinned source audit `docs/breakthrough-sources-20261004.md`. Do not grow the exhausted defect/lift/Ext chain without a genuinely new source restriction. Current B0 alternatives are not a whitelist of all possible proofs.
+
 Current synthesis: read `research/jobs/B0/failure-synthesis-20261003/result.md`
 before reopening boundary-sign, surface-only, generic-connection or affine-selector work.
 Its scope audit and comparison gates do not prove the missing global theorem.
@@ -34,7 +36,7 @@ real repair, the controller MUST run
 `docs/agent/rules.md#paradigm-shift-protocol` before admitting another
 same-family theorem job. Controls should isolate the minimal whole-source
 property absent from the surviving control model; a representation change is
-admitted only when it proposes a concrete edge to `GLOBAL_CLOSING_LEMMA`.
+admitted only when it proposes a concrete source-to-target edge, through a current global closing mechanism or another explicitly reviewed terminal criterion.
 
 Each Sol lead owns exactly one proof consumer and manages seven workers. The
 scheduler anchors them in one package when possible and may fill from another

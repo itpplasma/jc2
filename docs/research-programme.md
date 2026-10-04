@@ -1,5 +1,7 @@
 # JC2: universal obstruction and structural extraction
 
+**Current architecture audit (2026-10-04):** read `docs/breakthrough-playbook.md` and `docs/breakthrough-sources-20261004.md`. The complete-pencil collision test is executed; its properness producer remains OPEN. Defect/lift/Ext interfaces do not themselves force the sign.
+
 Controller strategy, 2026-10-03. Read base: `7dcd70f46911753896720f2d26113434ca90ac86`.
 This is a research contract, not a second proof-status registry. Mathematical
 status and candidate AND/OR logic remain in `docs/proof-graph.yaml`; runnable
@@ -244,3 +246,9 @@ Do not repeat determinant, Hilbert-function or normalized linear-lift variants. 
 The continuation in `research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md` computes the actual Yoneda class before normalization. Generically it is the standard cyclic DVR extension; its closed-point second Ext is the sheaf associated to B/(Z^nu,w1,w2)(D-1). Generic nonsplitting is not a JC2 obstruction. The actual automorphisms P=x+y^m, Q=y+P^2, at centre (1,0), have a point defect of length 2m^2 for exponents (2,4). Those exponents are NONCOPRIME and the complete curve has retained cross-factor contacts: the control refutes purity from Keller integrability alone, not a theorem using the coprime irreducible cusp.
 
 The pre-existing Hamiltonian tangent-space observation and its formal all-orders extension do not give polynomial completion or a uniform degree bound. Do not start another generic extension, purity-by-integrability or finite-jet variant. A useful continuation must construct a new implication using the coprime complete-cusp/source hypotheses and the correct finite/infinity markings; no such implication has been obtained. The construction/sign consumers remain blocked, all three global closing alternatives stay open, and independent review of the new audit remains separate.
+
+## Complete source-line geometry and a conservative portfolio (2026-10-04)
+
+The executed packet `research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/result.md` reuses the reviewed source-line normalization and escape lemmas, constructs the all-line map, and observes that properness over one COMPLETE projective pencil would force a good source line: its preimage is affine and would also be proper, hence finite. No such properness has been proved. A localized cubic control has a dense but nonsurjective constructible bad-line image, so elimination of its closure loses good lines.
+
+A separate review-gated candidate route to INVERSE_THEOREM is added; the existing global-upper/vanishing/finite-cover expressions are preserved, not asserted to exhaust all proof architectures. One continuation tests actual escape; four mathematically distinct design cards remain blocked until explicit maps and hypotheses are supplied. Historical analogies are not evidence. No independent mathematical gate is accepted, and no worker is launched.

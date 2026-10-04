@@ -1,0 +1,328 @@
+{
+  "arithmetic": "Exact QQ identities, polynomial Groebner ideals and integer gcds",
+  "checks_by_group": {
+    "all_parameter_root_certificate": 4,
+    "automorphism_jacobian": 4,
+    "constructible_image_groebner": 49,
+    "cubic_divided_differences": 2,
+    "det_one_not_line_etale": 2,
+    "diagonal_leading_exclusion": 64,
+    "escape_roots": 64,
+    "four_inverse_identities": 16,
+    "good_line_strata": 4,
+    "incidence_differential": 1,
+    "joining_line": 2,
+    "joining_line_swap": 1,
+    "localized_full_jacobian": 1,
+    "mutated_bezout_rejected": 4,
+    "nonkeller_mutation": 1,
+    "punctured_line_fibre": 1,
+    "symmetric_elimination": 3,
+    "vertical_bezout_certificate": 4,
+    "vertical_complete_line_control": 10,
+    "whole_line_bezout_certificate": 4
+  },
+  "constructible_image_certificates": [
+    {
+      "a": -3,
+      "b": -3,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": -3,
+      "b": -2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -3,
+      "b": -1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -3,
+      "b": 0,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -3,
+      "b": 1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -3,
+      "b": 2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -3,
+      "b": 3,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": -2,
+      "b": -3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -2,
+      "b": -2,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": -2,
+      "b": -1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -2,
+      "b": 0,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -2,
+      "b": 1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -2,
+      "b": 2,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": -2,
+      "b": 3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -1,
+      "b": -3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -1,
+      "b": -2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -1,
+      "b": -1,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": -1,
+      "b": 0,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -1,
+      "b": 1,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": -1,
+      "b": 2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": -1,
+      "b": 3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 0,
+      "b": -3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 0,
+      "b": -2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 0,
+      "b": -1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 0,
+      "b": 0,
+      "collision_exists": true,
+      "zero_dimensional": false
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 1,
+      "b": -3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 1,
+      "b": -2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 1,
+      "b": -1,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 2,
+      "b": -3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 2,
+      "b": -2,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": 2,
+      "b": -1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 3,
+      "b": -3,
+      "collision_exists": false,
+      "zero_dimensional": false
+    },
+    {
+      "a": 3,
+      "b": -2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 3,
+      "b": -1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 3,
+      "b": 0,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "collision_exists": true,
+      "zero_dimensional": true
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "collision_exists": false,
+      "zero_dimensional": false
+    }
+  ],
+  "independent_mathematical_review": "NOT RUN",
+  "jc2_completed": false,
+  "scope": "Identity and hostile-control checks; not proof of properness, existence of a good source line, or JC2.",
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "total_checks": 241,
+  "verifier_sha256": "1e4ebb46c75bdb4b37f8b9567ab8d913f5ff03b15503fd3a1532634dc04e5078"
+}

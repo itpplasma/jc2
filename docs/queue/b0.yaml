@@ -1255,3 +1255,146 @@ packages:
       candidate: research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_UNSATURATED_EXTENSION
+- id: geometric-refresh-20261004
+  consumer: B0_NEW_GLOBAL_INPUT
+  target: Develop distinct source-faithful global mechanisms, executing the complete source-line incidence test
+    first; design-only alternatives require their named admission evidence.
+  falsifier: A new name hides a completed module identity, a properness assumption, a non-Keller control or an
+    unproved transfer to the actual polynomial source.
+  inputs:
+  - B0_ARCHITECTURE_REFRESH_20261004
+  - B0_COLLISION_LINE_INCIDENCE_AUTHOR_20261004
+  jobs:
+    collision-line-incidence:
+      state: done
+      task: Construct the full joining-line incidence, prove its complete-pencil compactness implication and compute
+        an exact constructible bad-line image, crediting the earlier line and escape lemmas.
+      structural_contract:
+        kind: theorem
+        claim: The exact source-line incidence and stated conditional compactness implication hold; the localized
+          cubic image has the described missing strata.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; no degree, q, N or branch
+          cutoff.
+        gain: An explicit geometric test and sharpened escape obligation, not a proper-pencil producer.
+        failure: Whole-line completeness is lost, image closure replaces the actual image, or properness is assumed.
+      result: research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/result.md
+      candidate: research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/result.md
+      review: pending
+      outcome: Controller investigation completed, 241 exact supporting controls locally; independent reconstruction
+        NOT RUN. No good line or proper pencil was produced.
+    collision-line-review:
+      state: open
+      task: Independently reconstruct the complete-pencil source-to-inverse implication and all joining-line/control
+        formulas; distinguish newly written arguments from the existing September 26 lemmas.
+      structural_contract:
+        kind: review
+        claim: The stated geometric interface and exact conditional suffix are correct at their declared source
+          hypotheses.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; no degree, q, N or branch
+          cutoff.
+        gain: Accept only the incidence interface and its conditional inverse adapter.
+        failure: An affine pencil is substituted for P1, a punctured line is treated as complete, or closure is
+          confused with image.
+      candidate: research/jobs/B0/geometric-refresh-20261004/collision-line-incidence/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_COLLISION_LINE_INCIDENCE
+    complete-pencil-escape:
+      state: open
+      task: After reviewing the incidence interface, construct the actual compactified graph of Gamma_o -> P1
+        for variable finite o and test a source-polynomial mechanism excluding every escape for one o, retaining
+        vertical and degree-drop directions.
+      structural_contract:
+        kind: theorem
+        claim: For an arbitrary actual Keller source, one complete source-line pencil has no escaping collision
+          branches; hence the reviewed compactness suffix applies.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; no degree, q, N or branch
+          cutoff.
+        gain: Would discharge the separate direct proper-pencil producer, bypassing marked-conductor bookkeeping.
+        failure: The argument assumes properness, treats a generic degree direction as the whole pencil, or only
+          repeats nontrivial common-root escape.
+      requires:
+      - B0_REVIEW_COLLISION_LINE_INCIDENCE
+      note: The existence statement is unproved; the complete-pencil graph and boundary estimate must actually
+        be constructed. No automatic worker launch.
+    marked-nef-certificate-design:
+      state: blocked
+      task: Specify a map from the marked finite/infinity ramification data to intersections of explicitly proved
+        nef or primitive classes on a common source-target graph, including every exceptional correction, before
+        testing a Hodge-type inequality.
+      structural_contract:
+        kind: theorem
+        claim: An actual marked comparison, with proved positivity hypotheses, yields a constraint beyond the
+          existing total degree and Riemann-Hurwitz identities.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; no degree, q, N or branch
+          cutoff.
+        gain: A possible dual-certificate architecture inspired by Huh-Katz, not a claim that an arbitrary boundary
+          class is nef.
+        failure: The proposed class is only formal, loses finite/missing marks or reproduces the known unsigned
+          total.
+      note: DESIGN ONLY. Supply the explicit classes, comparison map and positivity lemma before opening. Surface-only
+        host controls remain binding.
+    protected-polynomial-patching-design:
+      state: blocked
+      task: Specify finite-order polynomial correction operators that preserve the exact Jacobian and previously
+        imposed source constraints with a proved degree bound, rather than using formal Hamiltonian exponentials
+        or nonfinite modules.
+      structural_contract:
+        kind: theorem
+        claim: A source-faithful bounded correction or descent retains all old constraints and strictly improves
+          an explicitly well-founded obstruction.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; no degree, q, N or branch
+          cutoff.
+        gain: A local-global architecture with actual corrections, rather than invoking Quillen-Suslin or Stafford
+          outside their module hypotheses.
+        failure: The corrected source has a pole, the deformation is only formal, or no counterexample-preserving
+          strict decrease is proved.
+      note: DESIGN ONLY. Name the finite module and correction formula, degree budget and invariant old constraints
+        before admission. This does not reopen the defeated formal-deformation mechanism.
+    coexceptional-realization-design:
+      state: blocked
+      task: Translate a specified Borisov coexceptional-curve constraint into one source-polynomial realizability
+        obstruction on the same resolved finite map, retaining both projections and residue maps rather than enumerating
+        weighted trees.
+      structural_contract:
+        kind: theorem
+        claim: A new explicit source-coordinate relation rules out a declared global coexceptional configuration
+          uniformly, with its complement and terminal role stated.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; no degree, q, N or branch
+          cutoff.
+        gain: Targets realization of the actual pair, not another diagram satisfying necessary numerical conditions.
+        failure: The source adapter is absent, a graph contraction loses one output, or the claimed restriction
+          is already in the reviewed covering library.
+      note: DESIGN ONLY. Exact theorem version, maps and new polynomial relation are required before opening;
+        no tree/sector census.
+    sharp-dual-functional-design:
+      state: blocked
+      task: Define a source-dependent dual functional with a proved normalization, full boundary terms and equality
+        rigidity, specifying the certificate equations before any finite coefficient search.
+      structural_contract:
+        kind: theorem
+        claim: An explicit functional separates nonzero actual ramification from all genuine automorphisms at
+          its full stated source scope.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; no degree, q, N or branch
+          cutoff.
+        gain: A sharp certificate architecture analogous to optimizing equality constraints, not improved numerical
+          proximity.
+        failure: Positivity is assumed, automorphism infinity terms are dropped, or the functional factors through
+          already defeated scalar data.
+      note: DESIGN ONLY. Viazovska is methodological inspiration, not a positivity theorem for JC2. Supply the
+        functional and first falsifier before opening.
+    architecture-source-review:
+      state: open
+      task: Independently check the prominent failure-pattern audit, exact primary-source versions and read-depth
+        labels, and whether each new design card genuinely differs from the closest archived mechanism.
+      structural_contract:
+        kind: review
+        claim: The source-grounded architecture audit and admission distinctions accurately preserve the scope
+          of every cited result.
+        quantifiers: Every actual characteristic-zero polynomial plane Keller source; no degree, q, N or branch
+          cutoff.
+        gain: Validate a research decision only; no theorem or missing producer is accepted.
+        failure: A historical analogy is used as proof, an unread paper is described as reconstructed, or old
+          results are relabelled new.
+      candidate: docs/breakthrough-playbook.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_ARCHITECTURE_REFRESH_20261004

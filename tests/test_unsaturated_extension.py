@@ -23,7 +23,7 @@ class UnsaturatedExtensionTests(unittest.TestCase):
             actual=self.state.live[n['id']]
             self.assertEqual((actual['status'],actual.get('gate_accepted')),(n['status'],n.get('gate_accepted')))
     def test_routes_unchanged(self):
-        self.assertEqual(self.state.routes,self.before['routes'])
+        self.assertEqual({k: self.state.routes[k] for k in self.before['routes']}, self.before['routes'])
         n=next(n for n in self.before['nodes'] if n['id']=='GLOBAL_CLOSING_LEMMA')
         self.assertEqual(self.state.live[n['id']]['requires'],n['requires'])
     def test_sign_stays_gated(self):
