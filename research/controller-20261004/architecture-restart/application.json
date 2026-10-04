@@ -1,0 +1,26 @@
+{
+  "base": "6a43359de796a06f836c8c5915d499244a82b02d",
+  "applied_paths": [
+    "AGENTS.md",
+    "docs/agent/rules.md",
+    "docs/breakthrough-methods-20261004.md",
+    "docs/proof-graph.yaml",
+    "docs/queue/b0.yaml",
+    "docs/research-programme.md",
+    "docs/research-reset-20261004.md",
+    "docs/structural-methods-literature.md",
+    "research/controller-20261004/architecture-restart/integrate.py",
+    "research/jobs/B0/architecture-restart-20261004/checks.json",
+    "research/jobs/B0/architecture-restart-20261004/freeze.json",
+    "research/jobs/B0/architecture-restart-20261004/queue-package.yaml",
+    "research/jobs/B0/architecture-restart-20261004/result.md",
+    "research/jobs/B0/architecture-restart-20261004/sources.json",
+    "research/jobs/B0/architecture-restart-20261004/verify.py",
+    "tests/test_architecture_restart.py"
+  ],
+  "status_promotions": 0,
+  "push_performed": false,
+  "repository_graph_validation": "PASS",
+  "independent_mathematical_review": "NOT RUN",
+  "jc2_completed": false
+}

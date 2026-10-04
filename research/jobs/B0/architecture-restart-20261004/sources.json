@@ -1,0 +1,90 @@
+{
+  "base_commit": "6a43359de796a06f836c8c5915d499244a82b02d",
+  "scope": "Selective current-frontier and primary-literature audit; not an exhaustive re-review of the repo.",
+  "independent_mathematical_review": "NOT RUN",
+  "jc2_completed": false,
+  "repo_inputs": [
+    {
+      "path": "docs/structural-methods-literature.md",
+      "git_blob": "f3a21ca9c20619651845f77ef26b11c3a2374a3c",
+      "read_depth": "complete note"
+    },
+    {
+      "path": "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/rns-degree-filter-20261002/result.md",
+      "git_blob": "da1e625ab5bf1291e8a9d915a3613e2c5601357a",
+      "read_depth": "complete argument and scope"
+    },
+    {
+      "path": "research/jobs/B0/failure-synthesis-20261003/result.md",
+      "git_blob": "aece90750a8d57e02f3eb3a8c5320d53e3b67ce0",
+      "read_depth": "complete packet in this conversation; pinned provenance retained"
+    },
+    {
+      "path": "research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/residual-cover/result.md",
+      "git_blob": "8571039554d3bf2545c87a56846efd8b180690e4",
+      "read_depth": "complete prior packet in current conversation"
+    },
+    {
+      "path": "research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/filtered-gradient/result.md",
+      "git_blob": "f444e323727846c8c9938e824d1096a3ccec0888",
+      "read_depth": "complete prior packet in current conversation"
+    },
+    {
+      "path": "research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md",
+      "git_blob": "61594173ae80ba686ee884e2ad21fcc1b0488b68",
+      "read_depth": "complete prior packet in current conversation"
+    }
+  ],
+  "external_inputs": [
+    {
+      "id": "Wiles1995",
+      "url": "https://www.wstein.org/129/references/flt/flt.pdf",
+      "read_depth": "introduction; printed453 page image inspected",
+      "not_claimed": "Full Taylor-Wiles reconstruction"
+    },
+    {
+      "id": "Perelman2002",
+      "url": "https://arxiv.org/html/math/0211159v1",
+      "read_depth": "introduction and sections1-3; noncollapsing role selectively"
+    },
+    {
+      "id": "KenigMerle2006",
+      "url": "https://arxiv.org/html/math/0610266v1",
+      "read_depth": "introduction and critical-element/compactness/rigidity statements; radial scope"
+    },
+    {
+      "id": "AHK2018",
+      "url": "https://arxiv.org/html/1511.02888v2",
+      "read_depth": "introduction, Chow ring and main theorem, proof overview and section9 coefficient bridge"
+    },
+    {
+      "id": "Roitman1977",
+      "url": "https://www.researchgate.net/publication/243059853_A_note_on_D_Quillen's_paper_Projective_modules_over_polynomial_rings_Invent_Math_36_1976_167-171",
+      "read_depth": "both original pages as author-uploaded text; not original Quillen full proof"
+    },
+    {
+      "id": "ShestakovUmirbaev2004",
+      "url": "https://www.researchgate.net/publication/228873374_Poisson_brackets_and_two-generated_subalgebras_of_rings_of_polynomials",
+      "read_depth": "author-uploaded introduction, section4 theorem3, corollary10, examples"
+    },
+    {
+      "id": "NeumannWightwick1999",
+      "url": "https://arxiv.org/html/math/9911104v1",
+      "read_depth": "section1 normal form, section2 rooted distinction, section5 overview; PDFp2 inspected; later diagram screenshots failed"
+    },
+    {
+      "id": "Moskowicz2018",
+      "url": "https://arxiv.org/html/1810.08202v2",
+      "read_depth": "Theorems1.1,2.2,2.6 and source-shear argument; same repo prior art"
+    },
+    {
+      "id": "Sabatini2009",
+      "url": "https://arxiv.org/pdf/0905.2927",
+      "read_depth": "primary parsed PDF Theorem1 and Corollary1(i), relevant definitions; screenshot failed; real scope not silently extended"
+    }
+  ],
+  "no_pdf_bytes_claimed": true,
+  "no_remote_workers_launched": true,
+  "runtime_observed": false,
+  "push_status": "NOT PUSHED: current connector provides read actions only; delivery is an apply-ready integration package."
+}

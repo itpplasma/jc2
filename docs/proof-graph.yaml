@@ -3029,27 +3029,27 @@ nodes:
     controls.
   boundary: The reviewed common Laurent gap and primitive 2:3 remainder equations retain the complete polynomial
     source. A fresh reviewed characteristic construction now gives the exact initial algebra for every finite
-    coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q). Strict key supports make
-    ordinary infinity the unique both-polar extension and exclude both unit edges throughout this domain. Every
-    additional extension has y a pole and x a zero; its total contribution remains open. The independently reviewed
-    q=1 common source gap now retains the full boundary polynomial, its generally nonconstant first strip S0(X),
-    every root and the forced resonant coefficient b_infinity. The independently reviewed q=1 all-Phi key algebra
-    now supplies the exact initial ring and complete weak-edge necessary selector; all finite A and full terminal-facet
-    roots are retained, including x-unit centers. The unrestricted finite boundary defect records every omitted
-    sheet with local length e, including unramified cycles, but its global vanishing remains open. The odd-remainder
-    and whole-edge bounds exclude p<5 and force deg A>4D/5 in every surviving primitive endpoint. The exact initial
-    target ring gives local ef=p-q and only mu>=p-q. A fresh reviewed derivative inequality now excludes every
-    x-pole/y-zero extension of the ordinary-target valuation, uniformly for all actual rectangle components with
-    m>n>0. In primitive 2:3, every extra extension therefore has y a pole and x a zero. The henselian carrier
-    retains every cancellation and forcing tie there. Field-preserving Keller replacements cannot lower total
-    degree below 5D; W, two-generator constructions and affine combinations supply no replacement. General common-gap
-    sources have an actual smooth cyclic root carrier and a nonrational integral tail; the base-changed map keeps
-    degree mu and is finite exactly when the original map is finite. None supplies the missing global contradiction
-    or transports the generic marked center.
-  next_test: 'Consume the failure synthesis and the residual, filtered-gradient and unsaturated-extension stops.
-    The latest actual automorphism control has noncoprime cusp exponents: keep that distinction explicit. No automatic
-    extension or finite-support vanishing repair is admitted. A new source-global mechanism and independent mathematical
-    review are still required.'
+    coupled Phi, including canonical N>1, with Frac(gr R)=C(M^h,xy) and only mu>=h(p-q). Strict key supports
+    make ordinary infinity the unique both-polar extension and exclude both unit edges throughout this domain.
+    Every additional extension has y a pole and x a zero; its total contribution remains open. The independently
+    reviewed q=1 common source gap now retains the full boundary polynomial, its generally nonconstant first
+    strip S0(X), every root and the forced resonant coefficient b_infinity. The independently reviewed q=1 all-Phi
+    key algebra now supplies the exact initial ring and complete weak-edge necessary selector; all finite A
+    and full terminal-facet roots are retained, including x-unit centers. The unrestricted finite boundary defect
+    records every omitted sheet with local length e, including unramified cycles, but its global vanishing remains
+    open. The odd-remainder and whole-edge bounds exclude p<5 and force deg A>4D/5 in every surviving primitive
+    endpoint. The exact initial target ring gives local ef=p-q and only mu>=p-q. A fresh reviewed derivative
+    inequality now excludes every x-pole/y-zero extension of the ordinary-target valuation, uniformly for all
+    actual rectangle components with m>n>0. In primitive 2:3, every extra extension therefore has y a pole and
+    x a zero. The henselian carrier retains every cancellation and forcing tie there. Field-preserving Keller
+    replacements cannot lower total degree below 5D; W, two-generator constructions and affine combinations
+    supply no replacement. General common-gap sources have an actual smooth cyclic root carrier and a nonrational
+    integral tail; the base-changed map keeps degree mu and is finite exactly when the original map is finite.
+    None supplies the missing global contradiction or transports the generic marked center.
+  next_test: Read docs/research-reset-20261004.md before another interface or scalar-defect continuation. The
+    completed coordinate-orbit and fixed-degree quadratic tests are author-only. Review them separately; attack
+    a degree-controlled all-order, marked-nonescape or actual mixed-pairing discriminator. Do not infer an inverse
+    from a tangent, finite jet, normal form outside its scope or an unproved sign.
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3079,6 +3079,8 @@ nodes:
   - B0_RESIDUAL_COVER_COMPARISON_AUTHOR_20261003
   - B0_FILTERED_GRADIENT_LIFT_AUTHOR_20261003
   - B0_UNSATURATED_EXTENSION_AUTHOR_20261003
+  - B0_COORDINATE_ORBIT_AUTHOR_20261004
+  - B0_DEGREE_BUDGET_AUTHOR_20261004
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5404,6 +5406,63 @@ nodes:
   files:
   - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/result.md
   - research/jobs/B0/failure-synthesis-20261003/construct-source-comparison/unsaturated-extension/freeze.json
+- id: B0_COORDINATE_ORBIT_AUTHOR_20261004
+  status: OPEN
+  kind: author-result
+  source_ref: 6a43359de796a06f836c8c5915d499244a82b02d
+  gate_accepted: false
+  statement: 'Author application of plane normal form: complete two-sided coordinate-orbit degree barrier for
+    literal closed RNS rectangles, including temporary degree peaks and a scoped gcd-criterion reachability
+    audit.'
+  boundary: No new unrestricted source exclusion. The result blocks the specified coordinate-orbit degree descent,
+    not all source constructions or useful degree increases. Classical normal form and the existing gcd criterion
+    are credited.
+  review: pending
+  files:
+  - research/jobs/B0/architecture-restart-20261004/result.md
+  - research/jobs/B0/architecture-restart-20261004/verify.py
+  - research/jobs/B0/architecture-restart-20261004/checks.json
+  - research/jobs/B0/architecture-restart-20261004/freeze.json
+- id: B0_REVIEW_COORDINATE_ORBIT_20261004
+  status: OPEN
+  kind: review-gate
+  source_ref: 6a43359de796a06f836c8c5915d499244a82b02d
+  gate_accepted: false
+  statement: Independently reconstruct the exact scope and argument of B0_COORDINATE_ORBIT_AUTHOR_20261004.
+  boundary: A review may certify only the stated result; it cannot accept a global closing law or the all-order
+    factorization premise.
+  review: pending
+  files:
+  - research/jobs/B0/architecture-restart-20261004/result.md
+  - research/jobs/B0/architecture-restart-20261004/sources.json
+- id: B0_DEGREE_BUDGET_AUTHOR_20261004
+  status: OPEN
+  kind: author-result
+  source_ref: 6a43359de796a06f836c8c5915d499244a82b02d
+  gate_accepted: false
+  statement: 'Author degree-budget result: the exact quadratic second-order obstruction in a fixed polynomial
+    degree space, its high-degree homogeneous shear consequence, and known-type degree-gap calibration.'
+  boundary: Only order-two compatibility is computed generally; higher-order and arbitrary-source factorization
+    remain unproved. Identity-base image is not transported to arbitrary Keller sources. The gap endpoint has
+    prior art.
+  review: pending
+  files:
+  - research/jobs/B0/architecture-restart-20261004/result.md
+  - research/jobs/B0/architecture-restart-20261004/verify.py
+  - research/jobs/B0/architecture-restart-20261004/checks.json
+  - research/jobs/B0/architecture-restart-20261004/freeze.json
+- id: B0_REVIEW_DEGREE_BUDGET_20261004
+  status: OPEN
+  kind: review-gate
+  source_ref: 6a43359de796a06f836c8c5915d499244a82b02d
+  gate_accepted: false
+  statement: Independently reconstruct the exact scope and argument of B0_DEGREE_BUDGET_AUTHOR_20261004.
+  boundary: A review may certify only the stated result; it cannot accept a global closing law or the all-order
+    factorization premise.
+  review: pending
+  files:
+  - research/jobs/B0/architecture-restart-20261004/result.md
+  - research/jobs/B0/architecture-restart-20261004/sources.json
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR

@@ -1,0 +1,160 @@
+id: architecture-restart-20261004
+target: Replace repeated interface production by degree-budget, marked-nonescape, and actual pairing tests;
+  preserve all source scopes.
+consumer: B0_NEW_GLOBAL_INPUT
+falsifier: A claimed new restriction is a known identity, terminal-equivalent restatement, category-changing
+  move or unlabeled historical analogy.
+inputs:
+- B0_NEW_GLOBAL_INPUT
+jobs:
+  two-sided-orbit-barrier:
+    state: done
+    task: Use strict affine and triangular normal form to test the entire source and target coordinate
+      orbit, including temporary degree peaks, of the literal rectangular pair.
+    structural_contract:
+      kind: theorem
+      claim: The complete two-sided coordinate orbit obeys the stated degree lower bounds and gcd divisibility.
+      quantifiers: No degree cutoff on the written theorem; every source at the explicitly stated scope.
+        Finite verification loops are controls, not universal proofs.
+      gain: Exclude a specified peak-then-drop descent and audit reachability of the existing gcd-degree
+        criterion, not all global source reductions.
+      failure: A legal strict-normal-form step lowers a nondividing initial degree pair or the unique
+        rectangle corner is lost.
+    result: research/jobs/B0/architecture-restart-20261004/result.md
+    candidate: research/jobs/B0/architecture-restart-20261004/result.md
+    review: pending
+    outcome: Author derivation completed in section 1. No new unrestricted source exclusion, mathematical
+      acceptance or historical novelty is claimed.
+  degree-budget-obstruction:
+    state: done
+    task: Compute the exact quadratic obstruction to lifting polynomial Hamiltonian tangents through order
+      two while keeping one fixed source degree cap; derive the high-degree geometric constraint.
+    structural_contract:
+      kind: theorem
+      claim: At the identity, a degree-d tangent lifts through order two in the same budget exactly when
+        its Jacobian has degree at most d-1; the generic base has the stated cokernel obstruction.
+      quantifiers: No degree cutoff on the written theorem; every source at the explicitly stated scope.
+        Finite verification loops are controls, not universal proofs.
+      gain: A genuine degree-budget constraint absent from unrestricted formal-flow arguments; higher
+        orders and the arbitrary-source terminal adapter remain open.
+      failure: A coefficient-matrix solution violates the claimed degree threshold or a low-degree nonshear
+        exact arc is wrongly excluded.
+    result: research/jobs/B0/architecture-restart-20261004/result.md
+    candidate: research/jobs/B0/architecture-restart-20261004/result.md
+    review: pending
+    outcome: Author result in sections 2-3, including a sharp all-degree obstruction and known-type shear
+      calibrations. No all-order or universal JC2 claim.
+  independent-orbit-review:
+    state: open
+    task: Independently reconstruct section 1, including every affine endpoint in strict normal form,
+      source corner uniqueness, gcd divisibility, and exact scope of the imported arithmetic criterion.
+    structural_contract:
+      kind: review
+      claim: The entire orbit statement holds at the precise rectangular hypotheses; the arithmetic criterion
+        is correctly imported.
+      quantifiers: No degree cutoff on the written theorem; every source at the explicitly stated scope.
+        Finite verification loops are controls, not universal proofs.
+      gain: Accept only the scoped orbit interface and its failure of degree descent.
+      failure: A pair version is assumed from a single-polynomial theorem or coordinate-equivalence is
+        treated as exhaustive of all source constructions.
+    candidate: research/jobs/B0/architecture-restart-20261004/result.md
+    review_policy: fresh-independent-Sol
+    review_gate: B0_REVIEW_COORDINATE_ORBIT_20261004
+  independent-budget-review:
+    state: open
+    task: Independently reconstruct sections 2-3 from determinant coefficients, verify degree-cap sufficiency
+      and the homogeneous Hessian proof, and audit the separate complex proof and known shear prior art.
+    structural_contract:
+      kind: review
+      claim: The quadratic obstruction and its exact high-degree and gap scopes are correctly stated.
+      quantifiers: No degree cutoff on the written theorem; every source at the explicitly stated scope.
+        Finite verification loops are controls, not universal proofs.
+      gain: Certify the finite-order result, not an unrestricted degree-controlled factorization.
+      failure: Formal order is confused with source degree, real shear results are transferred without
+        proof, or identity-base image calculations are applied at an arbitrary source.
+    candidate: research/jobs/B0/architecture-restart-20261004/result.md
+    review_policy: fresh-independent-Sol
+    review_gate: B0_REVIEW_DEGREE_BUDGET_20261004
+  higher-order-degree-budget:
+    state: open
+    task: Derive an all-order compatibility or obstruction theorem for the explicit quadratic coefficient
+      recursion with one fixed source degree budget, retaining mixed homogeneous terms and testing which
+      shear corrections preserve that budget.
+    structural_contract:
+      kind: theorem
+      claim: A precise higher-order condition constrains degree-bounded coefficient arcs beyond the already
+        computed second-order tangent cone.
+      quantifiers: For every fixed d and all parameter orders, with every coefficient in the same S_d;
+        actual polynomial Keller bases only when the base adapter is supplied.
+      gain: Determine a new obstruction or a degree-controlled correction principle that could feed an
+        actual source factorization; no finite jet census.
+      failure: The only construction is an unrestricted Hamiltonian exponential, or the alleged factorization
+        raises degree without a global bound.
+    requires:
+    - B0_REVIEW_DEGREE_BUDGET_20261004
+    inputs_note: research/jobs/B0/architecture-restart-20261004/result.md sections 2 and 4; the all-order
+      conclusion remains a candidate, not a known theorem.
+  marked-nonescape-criterion:
+    state: open
+    task: On a common projective graph of a fixed-degree coefficient family, identify and prove an explicit
+      properness criterion for the marked source open and retained fibres to survive specialization; isolate
+      the horizontal escape term in the existing cone control.
+    structural_contract:
+      kind: theorem
+      claim: A stated valuative or properness condition preserves the specified source open and finite
+        retained marking in a lawful family.
+      quantifiers: All members of a stated algebraic one-parameter family of actual source maps, including
+        its special fibre; finite degree is not properness.
+      gain: Separate a genuine compactness premise from minimality and finite flatness before using a
+        limit in a rigidity argument.
+      failure: The special fibre loses the plane open, a horizontal point escapes, or normalizer flatness
+        is substituted for the missing properness condition.
+    inputs_note: Use residual-cover and finite-flat cone controls separately; defining a proper graph
+      alone supplies no JC2 theorem.
+  marked-intersection-pairing:
+    state: open
+    task: On a common smooth projective resolution of the actual map graph, retain both source and target
+      hyperplane pullbacks and the complete marked exceptional cycle; compute whether a mixed intersection
+      pairing yields information beyond total degrees.
+    structural_contract:
+      kind: theorem
+      claim: An explicit source-dependent pairing either constrains the marked finite allocation or is
+        proved to reduce to the old total identities.
+      quantifiers: Every actual source at the declared common-resolution scope, all branches, residue
+        degrees, retained terms and infinity corrections.
+      gain: Test a geometric positivity mechanism with its actual nefness and signature adapter rather
+        than calling a divisor identity a sign theorem.
+      failure: The calculation produces only the known Bezout or Riemann-Hurwitz totals, or a non-nef
+        marked divisor is put into a positivity theorem.
+    inputs_note: AHK/Hodge-index analogy is heuristic only. The exact pairing and positivity claim must
+      be supplied before a sign consumer is enabled.
+  degree-budget-hostile-control:
+    state: blocked
+    task: After a concrete higher-order recurrence theorem is frozen, test it against exact composed polynomial
+      shears and the rational Hamiltonian control with source degrees and parameter orders tracked separately.
+    structural_contract:
+      kind: falsifier
+      claim: The named higher-order degree-budget statement survives its first structurally different
+        positive and negative controls.
+      quantifiers: Only the explicitly frozen recurrence and its budgets; no growing degree or parameter-order
+        campaign.
+      gain: Find the first false coefficient or budget transfer, not generate more samples.
+      failure: The test silently enlarges S_d or treats a finite jet as an all-order polynomial arc.
+    tests_claim: B0/architecture-restart-20261004/higher-order-degree-budget
+    note: Attach the owner's exact new recurrence claim before unblocking; the order-two theorem is already
+      checked.
+  nonescape-hostile-control:
+    state: blocked
+    task: After a concrete marked properness criterion is frozen, compute exactly where the finite-free
+      cone degeneration satisfies or fails each hypothesis and test a genuinely trivial whole-plane family
+      as a positive control.
+    structural_contract:
+      kind: falsifier
+      claim: The named criterion distinguishes preservation of the source open from normalizer flatness.
+      quantifiers: No degree cutoff on the written theorem; every source at the explicitly stated scope.
+        Finite verification loops are controls, not universal proofs.
+      gain: Falsify one precise transfer claim before a compactness programme expands.
+      failure: Different controls are combined into a synthetic Keller family or a lost source line is
+        ignored.
+    tests_claim: B0/architecture-restart-20261004/marked-nonescape-criterion
+    note: No new remote or cluster job is authorized. Supply a concrete criterion before unblocking.

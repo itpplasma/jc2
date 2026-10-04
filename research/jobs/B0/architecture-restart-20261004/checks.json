@@ -1,0 +1,249 @@
+{
+  "arithmetic": "exact symbolic QQ; symbolic polynomial coefficients",
+  "check_groups": {
+    "binary_hessian_identity": 4,
+    "explicit_second_order_correction": 3,
+    "general_base_tangent": 1,
+    "hamiltonian_divergence": 3,
+    "independent_coefficient_solve": 8,
+    "known_type_gap_inverse": 3,
+    "known_type_gap_jacobian": 3,
+    "matrix_columns_not_gradients": 1,
+    "matrix_determinant_one": 1,
+    "nonidentity_base_admissible": 1,
+    "nonshear_arc_degree_cap": 1,
+    "nonshear_arc_inverse": 1,
+    "nonshear_arc_jacobian": 1,
+    "nonshear_tangent_survives": 1,
+    "orbit_hypothesis_mutation": 1,
+    "quadratic_error": 3,
+    "random_coefficient_crosscheck": 3,
+    "reachability_small_integer_control": 196,
+    "shear_degree_budget": 4,
+    "shear_first_inverse": 4,
+    "shear_jacobian": 4,
+    "shear_second_inverse": 4,
+    "target_orbit_bounds": 70,
+    "target_orbit_divisibility": 70,
+    "unique_corner_degree": 10
+  },
+  "checks": 401,
+  "independent_mathematical_review": "NOT RUN",
+  "interpretation": "Finite identity/mutation checks support the written arguments; no source is a claimed counterexample and no universal theorem follows from loop bounds.",
+  "jc2_completed": false,
+  "orbit_cases": [
+    {
+      "output_degrees": [
+        4,
+        6
+      ],
+      "rectangle": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_degrees": [
+        4,
+        6
+      ],
+      "rectangle": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_degrees": [
+        4,
+        6
+      ],
+      "rectangle": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_degrees": [
+        6,
+        9
+      ],
+      "rectangle": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        1,
+        2
+      ]
+    },
+    {
+      "output_degrees": [
+        6,
+        9
+      ],
+      "rectangle": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        2,
+        1
+      ]
+    },
+    {
+      "output_degrees": [
+        6,
+        9
+      ],
+      "rectangle": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_degrees": [
+        6,
+        9
+      ],
+      "rectangle": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_degrees": [
+        6,
+        9
+      ],
+      "rectangle": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        1,
+        1
+      ]
+    },
+    {
+      "output_degrees": [
+        8,
+        12
+      ],
+      "rectangle": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        1,
+        2
+      ]
+    },
+    {
+      "output_degrees": [
+        10,
+        15
+      ],
+      "rectangle": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "source_degrees": [
+        2,
+        1
+      ]
+    }
+  ],
+  "second_order_cases": [
+    {
+      "budget": 2,
+      "m": 2,
+      "second_order_exists": false
+    },
+    {
+      "budget": 3,
+      "m": 2,
+      "second_order_exists": true
+    },
+    {
+      "budget": 3,
+      "m": 3,
+      "second_order_exists": false
+    },
+    {
+      "budget": 4,
+      "m": 3,
+      "second_order_exists": false
+    },
+    {
+      "budget": 5,
+      "m": 3,
+      "second_order_exists": true
+    },
+    {
+      "budget": 4,
+      "m": 4,
+      "second_order_exists": false
+    },
+    {
+      "budget": 6,
+      "m": 4,
+      "second_order_exists": false
+    },
+    {
+      "budget": 7,
+      "m": 4,
+      "second_order_exists": true
+    },
+    {
+      "budgets": [
+        3,
+        2
+      ],
+      "nonidentity_base": true,
+      "second_order_exists": false
+    }
+  ],
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "verifier_sha256": "7aa94dacc92829ae39bc6c4303c6dcb7ac04c59737fa2490a3c6a4fae5056066"
+}
