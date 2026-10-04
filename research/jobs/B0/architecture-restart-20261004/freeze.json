@@ -1,0 +1,28 @@
+{
+  "base_commit": "6a43359de796a06f836c8c5915d499244a82b02d",
+  "classification": "AUTHOR DERIVATIONS AND RESEARCH RESET",
+  "independent_mathematical_review": "NOT RUN",
+  "jc2_completed": false,
+  "outputs": {
+    "result.md": {
+      "sha256": "d7bf6adb71d26841d1c817e90d4a023f290c6d3279b197fb26bc1ab8f4fbbd72",
+      "bytes": 16712
+    },
+    "verify.py": {
+      "sha256": "7aa94dacc92829ae39bc6c4303c6dcb7ac04c59737fa2490a3c6a4fae5056066",
+      "bytes": 7997
+    },
+    "checks.json": {
+      "sha256": "e6ee8f9d361b6ec028734e5e03ebc0a20a49757d0c6875305325f2b41f452ba7",
+      "bytes": 4158
+    },
+    "sources.json": {
+      "sha256": "7a475ce0d0ec0ff853a0bed865c0041d1bad0a4b4ffbcfe919bd2e0c32db0c40",
+      "bytes": 3996
+    },
+    "queue-package.yaml": {
+      "sha256": "621ecc23ed9c0c9476eed2c606bb37417ae608b244f57e4d30f0868e76177c0d",
+      "bytes": 10418
+    }
+  }
+}

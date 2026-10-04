@@ -1,5 +1,7 @@
 # Primary-source strategy audit
 
+> **CURRENT RESET 2026-10-04.** Read `docs/research-reset-20261004.md` and the primary-source `docs/breakthrough-methods-20261004.md`. No finite check or author packet accepts a theorem gate.
+
 2026-10-03. Purpose: choose proof mechanisms, not infer that JC2 is near completion.
 Read depth is stated below. These are transferable patterns and failure tests,
 not mathematical imports into JC2 unless an exact adapter is separately proved.

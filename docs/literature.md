@@ -551,3 +551,9 @@ orbit's finite-generation producer remains open.
 The PDFs were copied from the strategy-round packet into `literature/` without
 modification. SHA-256: Neumann--Norbury `2899e2545c11931eefa97cf102d0725dff318f7ef90890b16773860422571533`;
 Schütt--Shioda `eeac47d53b52e96a1d2457a131dcce474332dd6b226e4dcd944575e995aa44b1`.
+
+### Breakthrough-strategy source registered 4 October 2026
+
+| Work | Verified reference and read depth | Does not give |
+|---|---|---|
+| I. P. Shestakov and U. U. Umirbaev, *Poisson brackets and two-generated subalgebras of rings of polynomials*, J. Amer. Math. Soc. 17 (2004), no. 1, 181–196, [10.1090/S0894-0347-03-00438-7](https://doi.org/10.1090/S0894-0347-03-00438-7) | Bibliographic data cross-checked against AMS; introduction, Section 4 Theorem 3 and degree estimate, Corollary 10, and the explicit examples were read from the author-uploaded text for the 2026-10-04 breakthrough-methods note | The three-variable degree estimate is not a plane-source membership theorem and supplies no JC2 adapter by analogy |

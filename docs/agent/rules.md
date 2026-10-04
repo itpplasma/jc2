@@ -1,5 +1,7 @@
 # Research execution rules
 
+> **CURRENT RESET 2026-10-04.** Read `docs/research-reset-20261004.md` and the primary-source `docs/breakthrough-methods-20261004.md`. No finite check or author packet accepts a theorem gate.
+
 ## Scheduling
 
 Execution is 7 Sol leads x 7 worker obligations, following Chris's explicit
@@ -172,21 +174,20 @@ same-family theorem job. The review must return all of the following:
    - a structure theorem yielding a proved finite signature or terminal cover;
    - an equivalent problem transfer or dual formulation in which the obstruction
      becomes structural rather than coefficientwise.
-5. **Terminal-edge contract.** For every candidate state the exact implication
-   it would add to `GLOBAL_CLOSING_LEMMA`, the original-source map or adapter,
-   the unbounded quantifier removed, and the first falsifier. A paradigm change
-   without a concrete terminal edge is exploratory background, not a runnable
-   closing mechanism.
-6. **Selection.** Admit at most one architecture from that review unless two
-   candidates discharge mathematically independent OR branches of the closing
-   node. If none creates a concrete terminal edge, park the family and accept
-   underfill.
+5. **Two-stage contract.** Distinguish an explicit bounded design discriminator
+   from a proposed terminal theorem. A design must state its exact carrier,
+   source/degree budget, first new mathematical question, expected possible
+   consequence and falsifier. It need not assume that its final adapter already
+   exists. A terminal claim must supply that adapter and all its quantifiers.
+6. **Selection.** Choose one immediate mathematical mechanism. Keep genuinely
+   different alternatives as explicit designs or blocked fallbacks, not cosmetic
+   replicas or a quota of jobs. If none poses a new testable mathematical
+   question, record the precise block instead of manufacturing filler.
 
-Apply the rule **change representation before improving the estimate** after a
-repeated bridge failure: a tighter constant, larger degree range, another fixed
-N, another local identity, another finite selector, or renamed notation in the
-same carrier is not a paradigm shift unless a proved threshold was already the
-only missing implication.
+After repeated bridge failure, audit the representation BEFORE another
+estimate. A substantive repair using a newly verified premise can be preferable
+to a category change; historical precedent does not demand novelty of language.
+Larger cutoffs or a renamed object are insufficient without new information.
 
 Controls are a **hypothesis-difference machine**, not merely falsifiers. A scoped
 no-go should report
@@ -241,3 +242,19 @@ descent or termination is required. Transformation-based alternatives must
 prove their own well-founded decrease and source/noninverse transport. Hold
 old discovery without deleting evidence or interrupting frozen running packets.
 Observe runtime before launching; deliberate underfill is preferable to filler.
+
+## Scope of the restart protocol
+
+Treat two failures as a controller review checkpoint, not a theorem that a method
+is exhausted. A verified new premise can revive an old method. Conversely,
+changing functors or naming a new defect is not new mathematical information.
+Permit concrete exploratory discriminators with exact source/degree budgets and
+a stated potential terminal adapter; do not require discovery to assume its own
+closing theorem. Existing review, source-preservation and ownership rules remain
+in force. Current OR routes are not an exhaustive theorem about all possible
+proofs. Any genuinely new direct inverse route still requires its full adapter.
+
+The original unrestricted formal-Hamiltonian no-go does not cover a fixed
+polynomial degree budget. The new degree-budget theorem computes order two only,
+not a global inverse. Read the whole-orbit barrier before promising a degree
+descent by source and target automorphisms on a literal rectangular source.

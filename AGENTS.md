@@ -1,5 +1,7 @@
 # JC2 research instructions
 
+> **CURRENT RESET 2026-10-04.** Read `docs/research-reset-20261004.md` and the primary-source `docs/breakthrough-methods-20261004.md`. No finite check or author packet accepts a theorem gate.
+
 Current synthesis: read `research/jobs/B0/failure-synthesis-20261003/result.md`
 before reopening boundary-sign, surface-only, generic-connection or affine-selector work.
 Its scope audit and comparison gates do not prove the missing global theorem.
