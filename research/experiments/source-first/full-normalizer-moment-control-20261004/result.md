@@ -421,8 +421,7 @@ No global literature-priority claim follows from this duplicate screen.
 ## 8. Publication and acceptance boundary
 
 Only this focused research subtree is proposed. No shared instruction,
-strategy, queue, review status, or acceptance record is edited. The available
-GitHub connector was used for repository reads but exposed no commit/write
-action in this session. The files are supplied as an add-only repository
-patch; no remote commit or push is claimed. The check log is an author run,
+strategy, queue, review status, or acceptance record is edited. The GitHub connector was used for repository reads and the focused packet
+was subsequently published directly to main under this isolated research
+subtree. No shared mathematical acceptance or strategy file was changed. The check log is an author run,
 not independent mathematical acceptance. JC2 remains unproved by this packet.
