@@ -1,5 +1,7 @@
 # READ FIRST: stop interface escalation; preserve the mathematical category
 
+> **EXECUTED FOLLOW-THROUGH.** Read `docs/height-action-ideas-20261004.md`. The height matrix does not supply a new upper budget; all polynomial drift repairs of the moving source cover are now classified. Do not identify ramification of (t,P) with missing boundary ramification of (P,Q), or a one-point pole with a noncancelling endpoint difference.
+
 2026-10-04. Controller research reset for `itpplasma/jc2`, pinned to
 `6a43359de796a06f836c8c5915d499244a82b02d`.
 

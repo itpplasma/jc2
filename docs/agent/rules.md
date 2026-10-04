@@ -258,3 +258,23 @@ The original unrestricted formal-Hamiltonian no-go does not cover a fixed
 polynomial degree budget. The new degree-budget theorem computes order two only,
 not a global inverse. Read the whole-orbit barrier before promising a degree
 descent by source and target automorphisms on a literal rectangular source.
+
+## Height/action and moving-transport discipline
+
+Keep the auxiliary finite projection (t,P) distinct from the original Keller
+map (P,Q). Its source polar curve P_s=0 consists of retained points; its degree
+m is not the generic Keller degree mu. Polynomial transport with t-speed one
+and arbitrary polynomial target drift is completely classified by the current
+moving-cover-transport author packet. Do not launch larger drift-degree searches
+or assume that a lawful monic frame admits such a lift.
+
+The exact action primitive has a polynomial first horizontal derivative and a
+forced polar second derivative. All-iterate regularity has core C[t,P]. A new
+pairwise argument must track possible endpoint cancellations and every finite
+and infinite place; individual pole orders do not settle their difference.
+
+Height positivity is not an independent upper height budget. Keep integral
+degree normalization, the constant-trace hypothesis, vertical corrections and
+all markings. An N-free estimate must be quantitatively incompatible with N>0
+before it is called a terminal comparison. Preserve prior author packets and
+require fresh scoped reviews; tests and citations never accept theorem gates.

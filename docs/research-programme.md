@@ -270,3 +270,27 @@ The `global-completion/` packet under `research/jobs/B0/architecture-restart-202
 The mixed-hyperplane calculation gives exactly `(H.D)^2 <= (d^2-mu)(-D^2)`. A nonzero effective source-exceptional cycle is not nef. No additional bound on the correctly marked cycle, same-centre conductor sign, or universal exclusion follows. Keep the full marked-pairing task open, but do not repeat this classical norm identity as its missing positivity theorem.
 
 The September 9 `DIAGONAL.md`/`ATTEMPT.md` archive already proves the homotopy escape algebra. The new explicit fixed-target calculation on the inherited three-variable source has ring `C[t] x C[t,t^-1]^2`, source cap seven and constant Jacobian one. It reinforces the exact dimension boundary, not a new escape mechanism: formal vanishing and bounded forward degree do not by themselves give nonescape. An actual plane-specific marked constraint is still required. No canonical theorem status or review gate is promoted.
+
+## Height/action pivot and complete transport test (2026-10-04; author-only)
+
+The requested generic-fibre Jacobian/height pivot has already been executed at
+`research/jobs/B0/structural-global-20261004/boundary-heights-residue/`. Its
+corrected height rank equals the existing Picard rank, with no new upper budget.
+The complete-action fallback is in the adjacent `complete-collision-action/`
+packet. Its fixed-pair theorem does not freeze a general first-output cover.
+
+The new `moving-cover-transport/` packet finishes the polynomial-transport repair
+in every drift degree: P_t+b P_s=a(t,P) with polynomial a,b holds exactly for
+P=p(s-u(t))+v(t), and parametrizes all a,b. In the Keller case it constructs the
+polynomial inverse. The given-frame existence premise fails even on an explicit
+automorphism. The zero-drift all-iterate polynomial core is C[t,P]; source and
+actual-action primitive pole growth are computed exactly. These are author
+results, not a universal source exclusion or accepted mathematical gates.
+
+Use `docs/height-action-ideas-20261004.md` for the remaining design questions:
+a quantitatively sufficient Q-coupled height inequality, or a complete
+moving-pair action/pole comparison with a new filtration or inequality. Both
+are held until concrete new information is supplied. Do not run another drift
+or jet degree census. Three older open discovery capsules are held prospectively;
+their evidence and prerequisites remain, and no running process is stopped.
+The unrestricted target, current OR routes and all old acceptances are unchanged.

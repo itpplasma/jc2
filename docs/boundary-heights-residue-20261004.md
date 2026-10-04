@@ -126,3 +126,23 @@ a generic-flatness lane from this continuation. Preserve the existing height
 and action objects, but require genuinely new moving-cover or quantitative
 information before claiming another source exclusion. The unrestricted
 source-to-inverse edge in the diagram above remains unproved.
+
+## Complete polynomial-transport classification — 2026-10-04
+
+The requested height and residue work is not pending construction: its full
+matrix and fixed-cover action proof are in the preceding sections. The new
+moving-cover-transport packet finishes the next polynomial-lift test, with
+arbitrary drift degrees. The lift equation P_t+b P_s=a(t,P) is equivalent to
+P=p(s-u(t))+v(t). Its Keller specialization has the explicit polynomial inverse
+written in the proof. This does not produce the premise for every Keller pair;
+an actual automorphism forbids every such drift in its displayed monic frame.
+
+The zero-drift stable polynomial core and exact poles are also computed. A
+finite derivative prefix, a finite rational lattice, or naive repeated moment
+differentiation cannot replace the missing moving-pair comparison. The actual
+primitive survives once, not twice; endpoint cancellations remain separate.
+
+Canonical author and independent-review nodes now register all three packets.
+The strategy and idea documents distinguish completed constructions from the
+two still-unsupplied quantitative comparisons. No N=0, R_fin<=0, I*T=0 or
+unrestricted inverse is claimed. See `docs/height-action-ideas-20261004.md`.
