@@ -1,0 +1,20 @@
+{
+  "base_commit": "ab97b324e4a34c926708f6aa3fa5cbf4dfc32972",
+  "patch_scope": [
+    "result.md",
+    "verify.py"
+  ],
+  "patch_sha256": "7566b220094d7cbbe9ba0ff292c41e6f3cdb81042f0df7c2cb952ed202d3265a",
+  "files": {
+    "result.md": "01a1ee68b312d82824c9a3ed079e4588d66aa3c6594be11c039a70eb65cefebe",
+    "verify.py": "9d720f95aa4d7de620dd8f57d5db4d1a12ab641c5622b24210f0c98e6ddeda28"
+  },
+  "review_status": "independent final-input PASS; no mathematical promotion",
+  "scope": "whole-plane countercontrol for holomorphic multiplication density and fourth-moment division; not an actual Keller pair",
+  "verification": "23 bounded exact checks; no analytic or JC2 certification",
+  "initial_patch_sha256": "e92557c2db855619ef13252d962b952866743d640ff8c3097ecbd7c10c350c77",
+  "delta": "One wording correction: constant polynomial source units; no change to formulas, proofs, or code.",
+  "review_file": "review.md",
+  "review_sha256": "788bb8f721e1fab66aa0a279b90d74a7a693756919b4f424b718a7c86c604db3",
+  "integration_base": "ab97b324e4a34c926708f6aa3fa5cbf4dfc32972"
+}
