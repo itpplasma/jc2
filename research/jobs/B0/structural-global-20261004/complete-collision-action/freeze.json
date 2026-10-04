@@ -1,0 +1,40 @@
+{
+  "read_base": "a901a81cfc83096ae664dd82f368c7711d40d4ff",
+  "date": "2026-10-04",
+  "consumer": "B0_NEW_GLOBAL_INPUT",
+  "status": "AUTHOR_PROOFS_PENDING_INDEPENDENT_RECONSTRUCTION",
+  "terminal_status": "OPEN",
+  "accepted_gates": [],
+  "scope": "Complete-action rigidity for P=f(t)+p(s); all-component completeness countercontrol; moving-cover operator failure on a polynomial automorphism. No unrestricted source adapter or new JC2 exclusion.",
+  "validation": {
+    "command": "python3 verify.py --output verification.json",
+    "checks": 57,
+    "exit_code": 0,
+    "deterministic_replay": "byte-identical",
+    "independent_mathematical_review": "NOT_RUN",
+    "repository_wide_CI": "NOT_RUN"
+  },
+  "files_sha256": {
+    "result.md": "5a7a4f58fb219e4c56c6677ced8cfb3a17667eac695897bd46aa4e9fffe4727d",
+    "verify.py": "98aecf290e02d97d92f858d3300ff12fc86600c0362f5e92e65180e2e6e67f6c",
+    "verification.json": "35c500dac02be7f7d58773ade36afa2708bc8cfa3c6811d58aa339568ee79dad"
+  },
+  "inputs": [
+    {
+      "path": "docs/exact-chord-potential.md",
+      "blob_sha": "f134671f0968d9fa7b3dbd40dad0864bb91b712f"
+    },
+    {
+      "path": "research/jobs/B0/structural-global-20261004/boundary-heights-residue/result.md",
+      "blob_sha": "ec28478b698e11bf3128421f1c57abf88d5449a8"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/source-coordinate-nodalization-20260927/result.md",
+      "blob_sha": "daef77d340ecadf13d871ac7dcdaaa427b7118e5"
+    },
+    {
+      "path": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/coordinate-slice-node-amplification-20260930/result.md",
+      "blob_sha": "f88c90f0209f091d0aa4f4403dd168a02a906228"
+    }
+  ]
+}

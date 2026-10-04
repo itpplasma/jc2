@@ -1,5 +1,7 @@
 # Executed boundary-height / conductor-residue pivot
 
+> **COMPLETE-ACTION CONTINUATION.** Read the final section below and `research/jobs/B0/structural-global-20261004/complete-collision-action/result.md`. The continuation proves an all-degree fixed-pair-cover theorem, not an unrestricted Keller-source reduction. Checking the actual action on only the inherited conductor component is insufficient. No mathematical acceptance gate changes.
+
 2026-10-04. Read base `414e32f6d020d08594e2be64618d6c9ee7148840`.
 This records the user's requested replacement for the deformation/inverse-degree
 favorite. It contains author calculations, not independent mathematical acceptance.
@@ -83,3 +85,44 @@ accepted in the canonical graph. Even acceptance of all identities in this
 packet would leave the quantitative/exclusion edge above open. No JC2 proof,
 new terminal dependency, changed success percentage, or completed global
 vanishing theorem is recorded here.
+
+## Complete-action continuation — 2026-10-04
+
+Continuation read base: `a901a81cfc83096ae664dd82f368c7711d40d4ff`.
+The author proof and 57 exact supporting checks are in
+`research/jobs/B0/structural-global-20261004/complete-collision-action/`.
+Independent mathematical reconstruction and repository-wide CI have not run.
+
+**Proved at stated scope:** for `P=f(t)+p(s)`, a finite birational,
+everywhere-unramified primitive projection with transverse double gluing
+must be normal if its ACTUAL action satisfies `da=kappa(s2-s1)dt` on every
+collision component. The all-degree argument uses polynomial common-right
+factors, a noncancellation lemma and strict t-degree lowering. The separate
+quadratic formula excludes every polynomial repair in that entire projection
+family, not just finitely many tested degrees. The conclusion is B=S, not
+invertibility of an arbitrary target map.
+
+This is not a new unrestricted Keller exclusion: separated first components
+already reduce to a coordinate under the full Keller identity. No general
+source-preserving reduction to this representation is proved.
+
+**The selected-component shortcut fails:** a stronger explicit polynomial
+control retains finite, everywhere-unramified nodal normalization and the full
+Jacobian-ideal/conductor equality. It satisfies both j=1 and the actual action
+law on the ENTIRE old conductor component. Its full conductor also has new
+components; on those the packet calculates the nonzero action defect
+`da-2s dt=-(500/11979)s dt` at genuine smooth collision points. Do not discard
+them, and do not claim that this control satisfies the COMPLETE Keller law.
+
+**The general adapter is still missing:** on an explicit polynomial
+automorphism, the first-output pair relation moves with t, and partial_t does
+not preserve an equality on that relation. The correct horizontal derivative
+introduces P_s denominators. The proof does not provide a degree-lowering law
+for that moving pair field. This failure occurs already on a valid Keller
+source, so it cannot be repaired by merely invoking the constant Jacobian.
+
+Do not replenish fixed-degree examples, inherited-component-only repairs, or
+a generic-flatness lane from this continuation. Preserve the existing height
+and action objects, but require genuinely new moving-cover or quantitative
+information before claiming another source exclusion. The unrestricted
+source-to-inverse edge in the diagram above remains unproved.
