@@ -1351,6 +1351,11 @@ packages:
       - B0_REVIEW_DEGREE_BUDGET_20261004
       inputs_note: research/jobs/B0/architecture-restart-20261004/result.md sections 2 and 4; the all-order
         conclusion remains a candidate, not a known theorem.
+      order_four_result: research/jobs/B0/architecture-restart-20261004/order-four/result.md
+      note: The controller has computed a uniform order-four obstruction to one tangent in cap 2m-1. This does
+        not finish the general all-order claim. BGV Section 26 already contains the parent monomial second-order
+        mechanism. Finite tame approximations and known connectedness do not supply a uniform inverse-degree
+        bound. Do not generate t^5,t^6 profile descendants.
     marked-nonescape-criterion:
       state: open
       task: On a common projective graph of a fixed-degree coefficient family, identify and prove an explicit
@@ -1414,3 +1419,39 @@ packages:
         failure: Different controls are combined into a synthetic Keller family or a lost source line is ignored.
       tests_claim: B0/architecture-restart-20261004/marked-nonescape-criterion
       note: No new remote or cluster job is authorized. Supply a concrete criterion before unblocking.
+    order-four-controller-investigation:
+      state: done
+      task: Test whether the monomial Hamiltonian tangent that first becomes order-two admissible in cap 2m-1
+        can remain within that cap at higher orders; retain all correction coefficients and lawful larger-cap
+        controls.
+      structural_contract:
+        kind: theorem
+        claim: For every m>=2 this tangent admits an order-three lift in cap 2m-1 and has no order-four lift
+          in that same cap.
+        quantifiers: All integers m>=2, all polynomial correction pairs through order four in one fixed S_(2m-1);
+          no assertion about arbitrary Keller sources or other degree budgets.
+        gain: A real higher-order obstruction beyond the parent quadratic condition, with the exact general
+          all-order and terminal residual left open.
+        failure: A neglected free homogeneous coefficient or mixed term cancels the forced degree-(4m-4) coefficient;
+          or a ramified/larger-cap positive control is incorrectly ruled out.
+      result: research/jobs/B0/architecture-restart-20261004/order-four/result.md
+      candidate: research/jobs/B0/architecture-restart-20261004/order-four/result.md
+      review: pending
+      outcome: Controller author investigation only; parent and new mathematical reviews NOT RUN. No old gate
+        accepted and no worker launched.
+    independent-order-four-review:
+      state: open
+      task: Reconstruct the coefficient projection for arbitrary m, including all free corrections, and audit
+        the larger-degree shear controls, finite-jet approximation and canonical scaling scope.
+      structural_contract:
+        kind: review
+        claim: The all-m fourth-order obstruction and positive controls hold at exactly their stated caps and
+          parameter orders.
+        quantifiers: Every m>=2 for the written coefficient theorem; the general arc statements use their expressly
+          stated hypotheses and budgets.
+        gain: Accept a scoped obstruction only, not an all-order source factorization or uniform inverse bound.
+        failure: The selected witness is substituted for arbitrary corrections, degrees or parameter orders
+          are conflated, or prior art is represented as a new source theorem.
+      candidate: research/jobs/B0/architecture-restart-20261004/order-four/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_DEGREE_BUDGET_ORDER4_20261004
