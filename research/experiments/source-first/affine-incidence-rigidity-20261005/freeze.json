@@ -1,0 +1,12 @@
+{
+  "base_commit": "32abfece27bc222552b4f9fc567094151c0575ca",
+  "files_sha256": {
+    "result.md": "d0f541122870db8130c87d6d6ede29eecc9e25e6bb738301a769cacbd495d034",
+    "verify.py": "e0c890330eca47377964c8d821fc812f06be96b9b728cc0706b75fda42e5c8e9",
+    "verification.json": "e0b4a025105939bdfb4a74e028206399648b5187739c88ac5b7210b19cbf08bc"
+  },
+  "author_claims": "affine-incidence rigidity; monic rational-root obstruction; rationally reparametrized planar tangent-sweep exclusion",
+  "independent_review": "NOT RUN",
+  "acceptance": "UNCHANGED",
+  "scope": "No unrestricted source reduction, polynomial inverse, or JC2 conclusion."
+}
