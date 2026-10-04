@@ -1,0 +1,12 @@
+{
+  "read_base": "16e62513c4cccd5d903b1fb7259afa1c739ab0f4",
+  "files_sha256": {
+    "result.md": "1131b221e7cd914f70d072bd8718e2bf4a15d0ffee958bdf78088ae0ea790a89",
+    "verify.py": "ee471e4bec4d6f529e6586e520737d623912a169b71deefac59a1f8162c90e39",
+    "verification.json": "f621fa244895b53939e2389a095c024182f70c60b10a0816b989905eda91fbb9"
+  },
+  "author_claims": "universal quadratic slicing bound; exact normalized polynomial-automorphism family with Gaussian mass escape and nonuniform critical Dirichlet energy; scope-limited falsification",
+  "independent_review": "NOT RUN",
+  "mathematical_acceptance": "UNCHANGED",
+  "scope_warning": "does not refute the pointwise upper law for a fixed polynomial Keller map or prove JC2"
+}

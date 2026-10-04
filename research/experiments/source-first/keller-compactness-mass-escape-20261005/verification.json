@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "total_checks": 284,
+  "checks": {
+    "both_generator_inverse_compositions": 8,
+    "deliberate_mutation": 1,
+    "escaping_ball": 1,
+    "factorial_energy_lower_bound": 12,
+    "first_member_exact_energy": 4,
+    "fixed_finite_jet": 24,
+    "full_inverse_compositions": 48,
+    "gaussian_coefficient_identity": 12,
+    "gaussian_mass_deficit_constants": 2,
+    "higher_jet_contraction": 4,
+    "inverse_degree": 12,
+    "inverse_jacobian": 12,
+    "keller_jacobian": 12,
+    "linear_control": 2,
+    "local_contraction_constants": 3,
+    "normalized_first_jet": 48,
+    "normalized_origin": 24,
+    "polynomial_degree_not_field_degree": 12,
+    "small_order_exponents": 16,
+    "symbolic_determinants": 3,
+    "top_inverse_monomial": 24
+  },
+  "samples": [
+    {
+      "m": 2,
+      "s": "1/4",
+      "n": 1,
+      "fixed_jet_order": 1,
+      "polynomial_degree": 2,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "66",
+      "proved_lower_bound_over_pi2": "64"
+    },
+    {
+      "m": 2,
+      "s": "1/4",
+      "n": 2,
+      "fixed_jet_order": 1,
+      "polynomial_degree": 4,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "25030",
+      "proved_lower_bound_over_pi2": "24576"
+    },
+    {
+      "m": 2,
+      "s": "1/4",
+      "n": 3,
+      "fixed_jet_order": 1,
+      "polynomial_degree": 8,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "5368321111/4",
+      "proved_lower_bound_over_pi2": "1321205760"
+    },
+    {
+      "m": 2,
+      "s": "1/4",
+      "n": 4,
+      "fixed_jet_order": 1,
+      "polynomial_degree": 16,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "45639631879468012769081/2048",
+      "proved_lower_bound_over_pi2": "21939135329599488000"
+    },
+    {
+      "m": 2,
+      "s": "1/8",
+      "n": 1,
+      "fixed_jet_order": 1,
+      "polynomial_degree": 2,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "258",
+      "proved_lower_bound_over_pi2": "256"
+    },
+    {
+      "m": 2,
+      "s": "1/8",
+      "n": 2,
+      "fixed_jet_order": 1,
+      "polynomial_degree": 4,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "395014",
+      "proved_lower_bound_over_pi2": "393216"
+    },
+    {
+      "m": 2,
+      "s": "1/8",
+      "n": 3,
+      "fixed_jet_order": 1,
+      "polynomial_degree": 8,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "1358218937599/16",
+      "proved_lower_bound_over_pi2": "84557168640"
+    },
+    {
+      "m": 3,
+      "s": "1/4",
+      "n": 1,
+      "fixed_jet_order": 2,
+      "polynomial_degree": 3,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "290",
+      "proved_lower_bound_over_pi2": "288"
+    },
+    {
+      "m": 3,
+      "s": "1/4",
+      "n": 2,
+      "fixed_jet_order": 2,
+      "polynomial_degree": 9,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "6694416889/8",
+      "proved_lower_bound_over_pi2": "836075520"
+    },
+    {
+      "m": 3,
+      "s": "1/4",
+      "n": 3,
+      "fixed_jet_order": 2,
+      "polynomial_degree": 27,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "157881930802993856038084081037895118249/131072",
+      "proved_lower_bound_over_pi2": "1204221850260666402163654656000000"
+    },
+    {
+      "m": 4,
+      "s": "1/4",
+      "n": 1,
+      "fixed_jet_order": 3,
+      "polynomial_degree": 4,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "1538",
+      "proved_lower_bound_over_pi2": "1536"
+    },
+    {
+      "m": 4,
+      "s": "1/4",
+      "n": 2,
+      "fixed_jet_order": 3,
+      "polynomial_degree": 16,
+      "field_degree": 1,
+      "energy_at_lambda_1_over_pi2": "685610732220845971/8",
+      "proved_lower_bound_over_pi2": "85699747381248000"
+    }
+  ],
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "arithmetic": "exact characteristic-zero rational/polynomial identities",
+  "verification_scope": "finite samples only; no numerical assertion of basin convergence or tail limits",
+  "independent_review": "NOT RUN",
+  "formal_kernel": "NOT RUN",
+  "repository_ci": "NOT RUN",
+  "verify_py_sha256": "ee471e4bec4d6f529e6586e520737d623912a169b71deefac59a1f8162c90e39"
+}
