@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "selection_reason": "Open two small complementary discovery questions; do not require a preferred representation or fill capacity. Revise after their actual results.",
+  "selection_reason": "Screen the first hard implication before building its machinery. Keep two complementary discovery questions; park repeated analytic closure variants and record the completed frame/Rees screen without making it the new route.",
   "execution": {
     "model": "Sol",
     "max_leads": 7,
@@ -11,12 +11,13 @@
       "id": "source-first",
       "kind": "explore",
       "state": "ready",
-      "question": "Which consequence of the full polynomial Keller hypotheses has been lost in our preferred reductions, and can it be tested directly?",
-      "next_step": "Read the target and strongest relevant control. Choose one source property or interaction not imposed by that control, state one testable relation, and execute its first exact derivation or falsifier. Select the representation during the work.",
-      "stop_when": "Return one worked relation or explicit failure and the changed next question; stop before inventing a downstream framework or case census.",
+      "question": "Which genuinely additional consequence of the full polynomial Keller hypotheses can be derived beyond the detectors and automatic frame identities already banked?",
+      "next_step": "Apply docs/agent/rules.md: state the first hard arrow, check equivalences and redundancy, retrieve its nearest control, and run one cheap discriminating calculation. Choose the representation from the mathematics; do not automatically continue Gaussian or frame/Rees machinery.",
+      "stop_when": "Stop immediately on an exact falsifier; bank an automatic or known identity; park a repeated unsupported bridge. Continue only with a named new relation or input and one concrete next calculation.",
       "context": [
         "docs/target.md",
         "docs/agent/mathematical-contract.md",
+        "docs/early-rejection-20261005.md",
         "research/jobs/B0/failure-synthesis-20261003/result.md"
       ],
       "output": "research/experiments/source-first",
@@ -26,14 +27,45 @@
       "id": "cross-library",
       "kind": "explore",
       "state": "ready",
-      "question": "Does an idea outside the currently preferred route connect two existing facts in a way that produces new mathematical information?",
-      "next_step": "Search the original idea reservoir and evidence across former lanes. Select one neglected connection, state the exact combined hypotheses, and execute a small construction or countertest. Positive and counterexample directions are both allowed.",
-      "stop_when": "One executed connection with explicit input scopes and result, or a precise unsupported implication. Do not generate a mandatory list of further jobs.",
+      "question": "Can two independently banked facts be connected by a new actual-source implication rather than another representation of the same defect?",
+      "next_step": "Search the original idea reservoir and primary evidence. Select one concrete proposed connection, audit source maps and quantifiers, and test its first nonautomatic implication before building a consumer. Positive and counterexample directions remain allowed.",
+      "stop_when": "One executed connection, exact falsifier or identified unsupported bridge. No automatic successor lane, case census or capacity-filling list.",
       "context": [
         "docs/idea-sources.json",
+        "docs/early-rejection-20261005.md",
         "docs/breakthrough-methods-20261004.md"
       ],
       "output": "research/experiments/cross-library",
+      "workers": 1
+    },
+    {
+      "id": "analytic-closure-reconsideration",
+      "kind": "explore",
+      "state": "parked",
+      "question": "Is there new source-specific input repairing a precisely identified Gaussian, energy, compactness or operator-domain gap?",
+      "next_step": "Reopen only by naming the new estimate/theorem and its original-source adapter. The fixed-map and bounded-degree claims are not refuted; generic positivity, extra moments and a renamed endpoint do not supply them.",
+      "stop_when": "Keep parked without a concrete new input. This work decision neither stops unobserved processes nor declares analytic approaches impossible.",
+      "context": [
+        "docs/early-rejection-20261005.md",
+        "research/experiments/source-first/dirichlet-escape-20261004/result.md",
+        "research/experiments/source-first/keller-compactness-mass-escape-20261005/result.md",
+        "research/experiments/source-first/whole-plane-holomorphic-density-20261005/result.md"
+      ],
+      "output": "research/experiments/analytic-closure-reconsideration",
+      "workers": 1
+    },
+    {
+      "id": "frame-rees-screen",
+      "kind": "explore",
+      "state": "done",
+      "question": "Does retaining the exact commuting frame produce a new constraint, a nonzero commutator symbol or forbidden Rees torsion?",
+      "next_step": "Read the completed screen. The frame reconstructs a Keller pair, the exact Rees commutator is zero, and frame-cokernel parameter torsion occurs on automorphisms. Reopen only for a different source-specific relation at an actual marked missing prime.",
+      "stop_when": "The automatic commutator/torsion continuation is stopped. Done means the experiment was executed; no JC2 theorem or independent mathematical acceptance follows.",
+      "context": [
+        "research/experiments/source-first/frame-rees-screen-20261005/result.md",
+        "research/jobs/UFC/astra-idea-bank-20260926/worker-1/ideas.jsonl"
+      ],
+      "output": "research/experiments/source-first/frame-rees-screen-20261005",
       "workers": 1
     }
   ]

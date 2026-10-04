@@ -1,0 +1,13 @@
+{
+  "base_commit": "e910a70421ffdf5b0b92beb0a92b134647008c9d",
+  "files_sha256": {
+    "result.md": "01fd55859a82515acc4c9059807fd0135d609e6a369de52a0482d68dbf679f87",
+    "verify.py": "08bef9cc20a99735cbe19dbe5ad1ad4b1f34a7a8a230e7dcba43da646fed6834",
+    "verification.json": "0cc76d28437a46d0abad67c671f7f2617e07b091676c68b1b3d619b683b5eef1"
+  },
+  "scope": "Executed early screen: commuting-frame reconstruction, exact Rees commutator, and arbitrary frame-cokernel torsion on automorphisms. Not a marked missing-prime exclusion or JC2 proof.",
+  "independent_review": "NOT RUN",
+  "mathematical_acceptance": "UNCHANGED",
+  "verification": "195 exact identity checks; no universal-proof certification",
+  "literature_read_depth": "Petravchuk arXiv:0911.2073 and publisher abstracts only; no external theorem used as an unproved premise"
+}

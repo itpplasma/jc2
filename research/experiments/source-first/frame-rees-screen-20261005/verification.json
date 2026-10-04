@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "checks": {
+    "both_inverse_compositions": 28,
+    "cokernel_diagonalization": 16,
+    "delayed_determinant": 4,
+    "exact_rees_commutator": 8,
+    "fixed_jet_falsifier": 4,
+    "frame_determinant": 7,
+    "full_polynomial_recovery": 4,
+    "homogenized_slice_identity": 16,
+    "localized_dual_frame": 16,
+    "nonclosed_dual_detected": 1,
+    "noncommuting_control_detected": 1,
+    "noncommuting_unit_determinant_control": 1,
+    "polynomial_dual_primitive": 14,
+    "punctured_exact_commutator": 6,
+    "punctured_exact_jacobian": 3,
+    "punctured_source_loss": 3,
+    "slice_identity": 28,
+    "source_commutator": 14,
+    "source_jacobian": 7,
+    "special_fiber_rank_loss": 4,
+    "special_fiber_rank_one": 4,
+    "unimodular_column_change": 4,
+    "unrestricted_commutator_identity": 2
+  },
+  "total_checks": 195,
+  "samples": [
+    {
+      "m": 2,
+      "first_nonzero_determinant_parameter_order": 1,
+      "cokernel": "C[h,X,Y]/(h^(m-1))"
+    },
+    {
+      "m": 3,
+      "first_nonzero_determinant_parameter_order": 2,
+      "cokernel": "C[h,X,Y]/(h^(m-1))"
+    },
+    {
+      "m": 5,
+      "first_nonzero_determinant_parameter_order": 4,
+      "cokernel": "C[h,X,Y]/(h^(m-1))"
+    },
+    {
+      "m": 11,
+      "first_nonzero_determinant_parameter_order": 10,
+      "cokernel": "C[h,X,Y]/(h^(m-1))"
+    }
+  ],
+  "scope": "Exact finite identity checks; general proofs in result.md. No JC2 claim.",
+  "independent_review": "NOT RUN",
+  "formal_kernel": "NOT RUN",
+  "repository_ci": "NOT RUN"
+}

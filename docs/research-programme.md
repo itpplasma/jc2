@@ -1,101 +1,87 @@
-# Goal-driven discovery and a reusable mathematical library
+# Discover new information; do not grow another proof architecture
 
-The repository now treats proof architecture as an emergent result of research,
-not as an input that every future idea must satisfy. We keep the target, actual
-polynomial source, quantified hypotheses, proof standards and evidence history
-fixed; we keep representations and routes replaceable.
+The goal is the unrestricted target in `target.md`. The literal polynomial
+source, exact hypotheses, correctness, source transfer and independent review
+are fixed. Representations, routes, auxiliary objects, teams and algorithms are
+replaceable. A small new sequence of papers can overcommit just as the old
+large B0/W16 architecture did.
 
-This change follows a simple software-development analogy with an important
-mathematical strengthening: stable requirements should not depend on volatile
-implementation choices. In JC2, the stable requirement is the unrestricted
-target. RNS, W16, conductor modules, heights, Poisson models, Gauss--Manin,
-normal forms and other machinery are libraries of mathematics, not framework
-interfaces through which every proof must pass.
+## What the recent attempts changed
 
-## What the repository history taught us
+The October 4--5 sequence found useful integrality detectors and countercontrols.
+It did not establish a source-forced global estimate eliminating every missing
+boundary. Passing from moments to derivatives, energy, compactness and operator
+density repeatedly changed the object while leaving that bridge unsupported.
+The evidence and exact counterexample scopes are in `early-rejection-20261005.md`.
+This is not an independent certification of every author theorem there.
 
-The project accumulated real results, but several generations of execution
-machinery gradually converted research choices into software invariants:
-consumer IDs, fixed lane boundaries, leverage scores, mandatory bundles and
-route-specific admission tests. This made agents very effective at completing
-the selected architecture while making it harder to ask a question that did
-not already fit that architecture.
+The failure is not 'scalar invariants are bad' or 'the raw equations must be the
+final architecture'. An exact scalar determinant IS the original coupled Keller
+condition. A signed scalar invariant can be decisive; a matrix or two commuting
+derivations can merely repackage the same input. The relevant question is what
+new mathematical information a transformation makes accessible, and whether the
+next inference still has the source hypotheses it needs.
 
-The lesson is not that dependency graphs or plans are bad. The proof graph is
-valuable as a record of claims, scopes, reviews and conditional logic. The
-mistake was coupling work admission to it. A current OR-node is a description of
-known candidate proofs, not a theorem that all future proofs factor through it.
+Likewise, requiring all first derivatives, commutation, polynomial slices and no
+common invariant ideal need not add independent constraints: some follow from a
+unimodular commuting frame. The next proof must audit that redundancy before
+calling the conjunction a new rigidity mechanism. The frame/Rees screen records
+an explicit example of stopping our own preferred next idea early.
 
-Likewise, repeated interface escalation -- conductor to module to Tor to Ext,
-or one fixed-cover mechanism to another representation of the same defect --
-can produce useful mathematics without adding the missing information. New
-objects earn architectural importance only after use demonstrates that every
-relevant counterexample must satisfy a genuinely new constraint.
+## Operational change: test the hard arrow first
 
-## Current operating model
+Use the brief screen and outcome rules in `agent/rules.md`. Before expensive
+construction, write the actual first unproved implication, the closest earlier
+attempt, relevant controls, the information lost, and the cheapest falsifier.
+A short exploration need not promise a complete architecture. It does need a
+specific learning goal and a stopping point.
 
-Current work is the small question board in `docs/discovery-queue.json`.
-Historical lane queues stay intact as retrieval libraries. A worker may combine
-facts from any former lane or introduce a new representation without first
-creating a consumer or route node.
+Stop immediately at a counterexample to the claimed arrow. Bank an automatic
+identity or an equivalent detector without pretending it proves its own premise.
+Park a repeated unsupported bridge when no new input has emerged. A concrete
+new relation or repair can justify continued work, including a long sustained
+attempt. Do not use fixed failure counts or label a whole mathematical subject
+hopeless. Reopening requires new mathematical input, not a new wrapper or model.
 
-The default loop is:
+Useful equivalent formulations remain allowed: the objection is unsupported
+premise production, not logical equivalence itself. Source-specific use can occur
+through a rigorously proved adapter; it need not visibly repeat the determinant
+in every line. Counterexamples outside the Keller hypotheses restrict only the
+weakened inference they actually satisfy. Tests on automorphisms can disprove
+necessary intermediates but cannot certify an unrestricted inverse theorem.
 
-1. state the mathematical question;
-2. retrieve the strongest relevant facts, controls and ideas;
-3. choose the smallest discriminating derivation or construction;
-4. execute it on the actual hypotheses;
-5. record exactly what changed;
-6. revise the next question;
-7. only then refactor shared proof architecture if repeated use justifies it.
+## Work, truth and scientific value
 
-Independent review remains separate from discovery. A scoped result can be
-published as an author result without pretending it is accepted. Review is
-prioritized when a result is about to carry decisive weight, or when reviewing
-it is itself high-value research.
+`discovery-queue.json` selects current work. `proof-graph.yaml` records claims,
+scopes, reviews and candidate logic, not all possible proofs. Historical queues
+and consumer IDs are retrieval libraries, not admission requirements. Completing
+an experiment, publishing a packet or passing CI does not accept its mathematics.
+Independent reconstruction is required before decisive promotion.
 
-## Large idea reservoir
+A diagnostic or no-go theorem can be scientifically valuable even when it
+excludes no genuine Keller source. Report that distinction explicitly. Do not
+measure proximity to JC2 by numbers of checks, commits, red nodes or new modules.
+Do not spend most of a breakthrough request reorganizing the repository.
 
-Do not throw away the exploratory history. Search:
-- existing JSONL idea banks and worker idea files;
-- unconventional-method notes;
-- legacy lane queues and their outcomes;
-- the route ledger and proof graph/history;
-- `docs/breakthrough-methods-20261004.md`;
-- `docs/structural-methods-literature.md`;
-- scoped positive theorems and hostile controls across all former lanes.
+Keep `idea-sources.json`, old proof/result packets, controls, literature receipts,
+`breakthrough-methods-20261004.md` and `structural-methods-literature.md` available.
+Search earlier ideas before claiming novelty; preserve original paths and review
+provenance. A failed technique can be reopened with an actual new premise.
 
-Original locations and provenance are retained. Search results do not become
-accepted facts. An old failed technique may be reopened when a new premise or a
-different use changes the mathematical question.
+## Historical mechanisms, not mandatory templates
 
-## Lessons from major breakthroughs
+The retained historical reading distinguishes new auxiliary input from brute
+force continuation; an actual signed formula from a hoped-for sign; construction
+of a critical object from its rigidity; and an object-preserving normal form
+from an unjustified change of source. These are useful questions, not a recipe,
+a success probability or a mandate for one field of mathematics.
 
-The historical study remains useful as mechanisms rather than mythology.
-Wiles/Taylor--Wiles illustrates returning to old machinery only after genuinely
-new auxiliary information appears. Perelman illustrates an actually signed
-quantity plus independent control of degeneration. Kenig--Merle separates
-construction of a critical object from its rigidity theorem.
-Adiprasito--Huh--Katz constructs the structure that makes the desired
-inequality true. Normal-form and patching results show that a legal change of
-representation can be decisive even when it temporarily increases complexity.
+The same distinction applies to this policy change: a better stopping rule does
+not discover the missing theorem. Its test is whether the next unsuitable
+inference is discarded BEFORE growing another lane, and whether a useful idea
+can continue without first predicting the final proof architecture.
 
-These examples do not prescribe a route, success probability or number of
-failed attempts. Their common message is to search for new mathematical
-information, not to optimize completion of a preconceived diagram.
-
-## Pruning boundary
-
-The old active scheduler is retired. Its queue files, mathematical packets,
-reviews, literature and idea records remain in Git and are readable through
-legacy retrieval. Obsolete scheduler code should not remain as a second active
-execution model.
-
-Tests should preserve evidence integrity and execution safety, not historic
-strategy choices. Exact mathematical checkers and frozen review inputs remain
-valuable. Policy snapshots that permanently require old PLAN text, old
-priorities or old OPEN statuses do not.
-
-The success criterion for this method change is not a prettier queue. It is
-that the next genuinely useful mathematical question can be asked and executed
-without first predicting the final proof architecture.
+Execution and resource safeguards are unchanged. Use observed ownership, never
+fixed capacity quotas; retain stopped cluster campaigns. Keep software and tests
+small, preserve evidence integrity and do not freeze current wording or current
+OPEN statuses as mathematical truths. Git history remains the archive.

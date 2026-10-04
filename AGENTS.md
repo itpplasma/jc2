@@ -13,6 +13,20 @@ Read `PLAN.md`, then the selected question from
 with `python3 scripts/proof_context.py ideas 'terms'`; ideas are not accepted facts.
 A missing route or consumer ID does not prohibit an exploratory calculation.
 
+Before a long proof or fan-out, state the FIRST unproved implication, audit
+redundant hypotheses and information lost, retrieve the nearest failure, and run
+the cheapest relevant falsifier. Stop an exactly refuted arrow immediately.
+Bank an automatic identity/detector; park a repeated unsupported bridge unless
+there is concrete new input. Reopening needs a changed premise or inference,
+not more machinery. See `docs/agent/rules.md` and `docs/early-rejection-20261005.md`.
+Parking is not a theorem that a difficult idea or JC2 is hopeless.
+
+Do not turn Gaussian energy, raw polynomial frames, Rees algebras, or any other
+fresh representation into the next mandatory architecture. Scalar invariants
+and equivalent formulations are allowed when an actual argument gives leverage;
+coefficient-level notation alone is not extra source information. One good
+lemma does not automatically authorize its natural successor or a larger team.
+
 `docs/discovery-queue.json` owns current work, not mathematical truth.
 `docs/proof-graph.yaml` owns recorded claims, scopes, reviews and candidate logic;
 its `metadata.archive` locates older evidence. A candidate edge is neither a
