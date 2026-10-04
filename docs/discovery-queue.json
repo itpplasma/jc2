@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "selection_reason": "Open two small complementary discovery questions; do not require a preferred representation or fill capacity. Revise after their actual results.",
+  "execution": {
+    "model": "Sol",
+    "max_leads": 7,
+    "max_workers": 49
+  },
+  "items": [
+    {
+      "id": "source-first",
+      "kind": "explore",
+      "state": "ready",
+      "question": "Which consequence of the full polynomial Keller hypotheses has been lost in our preferred reductions, and can it be tested directly?",
+      "next_step": "Read the target and strongest relevant control. Choose one source property or interaction not imposed by that control, state one testable relation, and execute its first exact derivation or falsifier. Select the representation during the work.",
+      "stop_when": "Return one worked relation or explicit failure and the changed next question; stop before inventing a downstream framework or case census.",
+      "context": [
+        "docs/target.md",
+        "docs/agent/mathematical-contract.md",
+        "research/jobs/B0/failure-synthesis-20261003/result.md"
+      ],
+      "output": "research/experiments/source-first",
+      "workers": 1
+    },
+    {
+      "id": "cross-library",
+      "kind": "explore",
+      "state": "ready",
+      "question": "Does an idea outside the currently preferred route connect two existing facts in a way that produces new mathematical information?",
+      "next_step": "Search the original idea reservoir and evidence across former lanes. Select one neglected connection, state the exact combined hypotheses, and execute a small construction or countertest. Positive and counterexample directions are both allowed.",
+      "stop_when": "One executed connection with explicit input scopes and result, or a precise unsupported implication. Do not generate a mandatory list of further jobs.",
+      "context": [
+        "docs/idea-sources.json",
+        "docs/breakthrough-methods-20261004.md"
+      ],
+      "output": "research/experiments/cross-library",
+      "workers": 1
+    }
+  ]
+}
