@@ -1,0 +1,59 @@
+name: Validate degree-budget order four
+on:
+  push:
+    branches: [controller/jc2-order4-20261004]
+permissions:
+  contents: write
+jobs:
+  integrate-and-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PACKET: research/jobs/B0/architecture-restart-20261004/order-four
+      CONTROL: research/controller-20261004/degree-budget-order4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Install pinned validation dependencies
+        run: python -m pip install sympy==1.14.0 PyYAML==6.0.2
+      - name: Exact coefficient checks and replay
+        run: |
+          set -euo pipefail
+          python -m py_compile "$PACKET/verify.py" "$CONTROL/integrate.py" tests/test_degree_budget_order4.py
+          timeout 90s python "$PACKET/verify.py"
+          timeout 90s python "$PACKET/verify.py" --output /tmp/order4-replay.json
+          cmp "$PACKET/checks.json" /tmp/order4-replay.json
+      - name: Integrate with real ancestry and unchanged-authority guards
+        run: python "$CONTROL/integrate.py"
+      - name: Repository gate and complete regression suite
+        run: |
+          set -euo pipefail
+          git add docs/proof-graph.yaml docs/queue/b0.yaml docs/research-programme.md docs/literature.md "$PACKET" "$CONTROL" tests/test_degree_budget_order4.py
+          timeout 180s python scripts/gate.py
+          timeout 240s python - <<'PY'
+          import json, os, sys, unittest
+          from pathlib import Path
+          sys.path.insert(0,'scripts')
+          from proof_context import State
+          report=State(Path.cwd(),Path('docs/proof-graph.yaml')).validate()
+          if report['errors']: raise SystemExit(json.dumps(report,indent=2))
+          suite=unittest.defaultTestLoader.discover('tests')
+          result=unittest.TextTestRunner(verbosity=1).run(suite)
+          checks=json.loads(Path(os.environ['PACKET'],'checks.json').read_text())
+          receipt=dict(status='PASS' if result.wasSuccessful() else 'FAIL',run_id=os.environ['GITHUB_RUN_ID'],input_commit=os.environ['GITHUB_SHA'],graph_queue=report,repository_gate='PASS',regression_suite=dict(tests=result.testsRun,failures=len(result.failures),errors=len(result.errors),skipped=len(result.skipped)),exact_checks=checks['total_checks'],independent_mathematical_review='NOT RUN',jc2_completed=False,mathematical_workers_launched=0)
+          Path(os.environ['CONTROL'],'validation.json').write_text(json.dumps(receipt,indent=2,sort_keys=True)+'\n')
+          if not result.wasSuccessful(): raise SystemExit(1)
+          PY
+      - name: Commit validated integration on controller branch only
+        run: |
+          set -euo pipefail
+          branch=controller/jc2-order4-20261004
+          current=$(git ls-remote origin "refs/heads/$branch" | cut -f1)
+          test "$current" = "$GITHUB_SHA"
+          git rm .github/workflows/jc2-order4.yml
+          git add docs/proof-graph.yaml docs/queue/b0.yaml docs/research-programme.md docs/literature.md "$PACKET" "$CONTROL" tests/test_degree_budget_order4.py
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Validate order-four obstruction and preserve all global proof gates'
+          git push origin "HEAD:refs/heads/$branch"
