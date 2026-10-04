@@ -3046,10 +3046,11 @@ nodes:
     supply no replacement. General common-gap sources have an actual smooth cyclic root carrier and a nonrational
     integral tail; the base-changed map keeps degree mu and is finite exactly when the original map is finite.
     None supplies the missing global contradiction or transports the generic marked center.
-  next_test: Read docs/research-reset-20261004.md before another interface or scalar-defect continuation. The
-    completed coordinate-orbit and fixed-degree quadratic tests are author-only. Review them separately; attack
-    a degree-controlled all-order, marked-nonescape or actual mixed-pairing discriminator. Do not infer an inverse
-    from a tangent, finite jet, normal form outside its scope or an unproved sign.
+  next_test: Read the order-four continuation of architecture-restart-20261004. A genuine higher-order cap obstruction
+    is proved at author level, but every polynomial Hamiltonian tangent can be integrated after increasing the
+    cap. Canonical scaling already gives a bounded-degree exact arc for any Keller map. Do not infer inversion
+    from connectedness, finite jets, or tame approximation; a uniform inverse-degree/nonescape mechanism is
+    still missing. Keep the marked geometric alternatives and independent reviews.
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3081,6 +3082,7 @@ nodes:
   - B0_UNSATURATED_EXTENSION_AUTHOR_20261003
   - B0_COORDINATE_ORBIT_AUTHOR_20261004
   - B0_DEGREE_BUDGET_AUTHOR_20261004
+  - B0_DEGREE_BUDGET_ORDER4_AUTHOR_20261004
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5463,6 +5465,37 @@ nodes:
   files:
   - research/jobs/B0/architecture-restart-20261004/result.md
   - research/jobs/B0/architecture-restart-20261004/sources.json
+- id: B0_DEGREE_BUDGET_ORDER4_AUTHOR_20261004
+  status: OPEN
+  kind: author-result
+  source_ref: e90a7c31dc7a1cfb6c04061e6eca586ea87c3199
+  gate_accepted: false
+  review: pending
+  statement: For every m>=2 the tangent (x^m,-m*x^(m-1)*y) lifts through order three in source cap 2m-1 but
+    no choice of corrections lifts it through order four in that cap; the forced coefficient is m^4/4.
+  boundary: A scoped coefficient-arc obstruction, not a noninverse Keller source or a global source exclusion.
+    Larger-degree exact shear curves exist. General all-order compatibility, uniform inverse-degree bounds and
+    JC2 remain unproved. Independent reconstruction NOT RUN.
+  files:
+  - research/jobs/B0/architecture-restart-20261004/order-four/result.md
+  - research/jobs/B0/architecture-restart-20261004/order-four/verify.py
+  - research/jobs/B0/architecture-restart-20261004/order-four/checks.json
+  - research/jobs/B0/architecture-restart-20261004/order-four/freeze.json
+  - research/jobs/B0/architecture-restart-20261004/order-four/sources.md
+- id: B0_REVIEW_DEGREE_BUDGET_ORDER4_20261004
+  status: OPEN
+  kind: review-gate
+  source_ref: e90a7c31dc7a1cfb6c04061e6eca586ea87c3199
+  gate_accepted: false
+  review: pending
+  statement: Independently reconstruct the all-m fourth-order obstruction with every correction coefficient
+    retained, the positive polynomial shear integrations, and the precise missing uniform inverse-degree step.
+  boundary: Certify only the stated arc scopes and prior-art adapters. Neither an author completion nor a scoped
+    review accepts the general all-order job, a marked upper law, or JC2.
+  files:
+  - research/jobs/B0/architecture-restart-20261004/order-four/result.md
+  - research/jobs/B0/architecture-restart-20261004/order-four/sources.md
+  - research/jobs/B0/architecture-restart-20261004/order-four/freeze.json
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR

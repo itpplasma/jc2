@@ -256,3 +256,9 @@ second distinguishes degree-bounded two-jets from unrestricted formal flows.
 Neither supplies the missing marked sign or all-order source factorization.
 The replenished queue has exact reviews and three distinct follow-up designs,
 not a fixed-N campaign, a new probability score, or a worker launch.
+
+## Degree cap beyond order two (2026-10-04; author-only)
+
+The order-four continuation under `research/jobs/B0/architecture-restart-20261004/order-four/` proves a uniform coefficient obstruction: the tangent `(x^m,-m*x^(m-1)*y)` passes orders two and three in cap `2m-1` but necessarily fails order four. It is not a Keller counterexample or a new unrestricted source exclusion. Exact polynomial shear curves with larger degree budgets exist, even with this prescribed tangent. Do not confuse failure of the autonomous exponential with failure of every integrating curve.
+
+The primary BGV Section 26 already supplies scaling/connectedness and the related monomial order-two obstruction; Anick supplies tame approximation in the spatial formal topology. These are prior art, not fresh inverse criteria. Canonical scaling starts at the identity for every normalized Keller map in its own fixed degree cap. A bound on the inverse degrees of all approximants, uniform in matching order, would close the limit argument, but no such bound is proved. Keep the general all-order job and global closing gates open; do not replenish a t^5,t^6 finite-jet census.
