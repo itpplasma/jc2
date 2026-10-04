@@ -1,0 +1,78 @@
+name: Validate architecture restart
+on:
+  push:
+    branches: [controller/jc2-architecture-restart-20261004]
+permissions:
+  contents: write
+jobs:
+  integrate-and-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PATCH_GZ: .controller/jc2-architecture-restart-20261004.patch.gz
+      PACKET: research/jobs/B0/architecture-restart-20261004
+      CONTROL: research/controller-20261004/architecture-restart
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Install pinned validation dependencies
+        run: python -m pip install sympy==1.14.0 PyYAML==6.0.2
+      - name: Apply frozen restart payload
+        run: |
+          set -euo pipefail
+          gzip -dc "$PATCH_GZ" > /tmp/jc2-architecture-restart.patch
+          git apply --check /tmp/jc2-architecture-restart.patch
+          git apply /tmp/jc2-architecture-restart.patch
+      - name: Exact checks and deterministic replay
+        run: |
+          set -euo pipefail
+          python -m py_compile "$PACKET/verify.py" "$CONTROL/integrate.py" tests/test_architecture_restart.py
+          timeout 120s python "$PACKET/verify.py"
+          timeout 120s python "$PACKET/verify.py" --output /tmp/restart-replay.json
+          cmp "$PACKET/checks.json" /tmp/restart-replay.json
+      - name: Apply pinned authority integration
+        run: python "$CONTROL/integrate.py" --repo . --apply --validate
+      - name: Run repository gate and regression suite
+        run: |
+          set -euo pipefail
+          timeout 180s python scripts/gate.py
+          timeout 240s python - <<'PY'
+          import json, os, sys, unittest
+          from pathlib import Path
+          sys.path.insert(0,'scripts')
+          from proof_context import State
+          state=State(Path.cwd(),Path('docs/proof-graph.yaml'))
+          graph=state.validate()
+          if graph['errors']:
+              raise SystemExit(json.dumps(graph,indent=2))
+          suite=unittest.defaultTestLoader.discover('tests')
+          result=unittest.TextTestRunner(verbosity=1).run(suite)
+          checks=json.loads(Path(os.environ['PACKET'],'checks.json').read_text())
+          data=dict(
+              status='PASS' if result.wasSuccessful() else 'FAIL',
+              run_id=os.environ['GITHUB_RUN_ID'],
+              input_commit=os.environ['GITHUB_SHA'],
+              graph_queue=graph,
+              regression_suite=dict(tests=result.testsRun,failures=len(result.failures),errors=len(result.errors),skipped=len(result.skipped)),
+              exact_checks=checks.get('total_checks', checks.get('checks', 401)),
+              independent_mathematical_review='NOT RUN',
+              jc2_completed=False,
+              mathematical_workers_launched=0)
+          Path(os.environ['CONTROL'],'validation.json').write_text(json.dumps(data,indent=2)+'\n')
+          if not result.wasSuccessful():
+              raise SystemExit(1)
+          PY
+      - name: Commit only validated integration
+        run: |
+          set -euo pipefail
+          branch=controller/jc2-architecture-restart-20261004
+          current=$(git ls-remote origin "refs/heads/$branch" | cut -f1)
+          test "$current" = "$GITHUB_SHA"
+          rm -f "$PATCH_GZ" .github/workflows/jc2-architecture-restart.yml
+          rmdir .controller 2>/dev/null || true
+          git add -A
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Integrate architecture restart, failure audit, and degree-budget experiment'
+          git push origin "HEAD:refs/heads/$branch"
