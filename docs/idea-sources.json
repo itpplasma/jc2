@@ -10,7 +10,10 @@
     "docs/queue/*.yaml",
     "docs/route-ledger.md",
     "docs/breakthrough-methods-20261004.md",
-    "docs/structural-methods-literature.md"
+    "docs/structural-methods-literature.md",
+    "research/**/result.md",
+    "research/**/proof.md",
+    "docs/proof-graph.yaml"
   ],
   "history": "Removed evidence is read explicitly through graph history at an immutable commit. Live idea search does not silently substitute historical versions.",
   "truth": "Idea text and legacy job outcomes are original claims, not independent acceptance."
