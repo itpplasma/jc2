@@ -1,5 +1,7 @@
 # Primary-source strategy audit
 
+> **Current quantitative boundary:** `docs/height-action-ideas-20261004.md` separates the completed height/action/transport calculations from the still-unproved global comparison. A named positivity theorem or analogy does not supply that comparison.
+
 > **CURRENT RESET 2026-10-04.** Read `docs/research-reset-20261004.md` and the primary-source `docs/breakthrough-methods-20261004.md`. No finite check or author packet accepts a theorem gate.
 
 2026-10-03. Purpose: choose proof mechanisms, not infer that JC2 is near completion.

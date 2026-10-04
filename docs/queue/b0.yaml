@@ -1333,7 +1333,7 @@ packages:
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_DEGREE_BUDGET_20261004
     higher-order-degree-budget:
-      state: open
+      state: blocked
       task: Derive an all-order compatibility or obstruction theorem for the explicit quadratic coefficient
         recursion with one fixed source degree budget, retaining mixed homogeneous terms and testing which shear
         corrections preserve that budget.
@@ -1356,8 +1356,11 @@ packages:
         not finish the general all-order claim. BGV Section 26 already contains the parent monomial second-order
         mechanism. Finite tame approximations and known connectedness do not supply a uniform inverse-degree
         bound. Do not generate t^5,t^6 profile descendants.
+      pivot_hold: Prospective discovery hold after the executed height/action/transport tests. Preserve all
+        evidence and prerequisites; runtime ownership is unobserved and no process is stopped. Reopen with a
+        concrete new source-dependent comparison, not more parameter orders or unmarked identities.
     marked-nonescape-criterion:
-      state: open
+      state: blocked
       task: On a common projective graph of a fixed-degree coefficient family, identify and prove an explicit
         properness criterion for the marked source open and retained fibres to survive specialization; isolate
         the horizontal escape term in the existing cone control.
@@ -1378,8 +1381,11 @@ packages:
         three-variable fixed-target fibre has ring C[t] x C[t,t^-1]^2 and cap seven. This blocks dimension-free
         nonescape from forward bounds, not a new plane-specific theorem. Keep source dimension and every marking
         explicit.
+      pivot_hold: Prospective discovery hold after the executed height/action/transport tests. Preserve all
+        evidence and prerequisites; runtime ownership is unobserved and no process is stopped. Reopen with a
+        concrete new source-dependent comparison, not more parameter orders or unmarked identities.
     marked-intersection-pairing:
-      state: open
+      state: blocked
       task: On a common smooth projective resolution of the actual map graph, retain both source and target
         hyperplane pullbacks and the complete marked exceptional cycle; compute whether a mixed intersection
         pairing yields information beyond total degrees.
@@ -1400,6 +1406,9 @@ packages:
         quadratic norm bound, without a bound on the marked exceptional norm or a ramification sign. Effectivity
         of a nonzero source-exceptional cycle does not imply nefness. This does not close or refute an additional
         genuinely marked pairing.'
+      pivot_hold: Prospective discovery hold after the executed height/action/transport tests. Preserve all
+        evidence and prerequisites; runtime ownership is unobserved and no process is stopped. Reopen with a
+        concrete new source-dependent comparison, not more parameter orders or unmarked identities.
     degree-budget-hostile-control:
       state: blocked
       task: After a concrete higher-order recurrence theorem is frozen, test it against exact composed polynomial
@@ -1518,3 +1527,152 @@ packages:
       review: pending
       outcome: Scoped controller audit only. General marked-nonescape and marked-intersection jobs stay open.
         No further finite-jet or layer census admitted.
+- id: height-action-transport-20261004
+  target: Integrate the executed height/action pivot and complete the polynomial-transport classification; retain
+    only explicit quantitative or moving-pair reopening tests.
+  consumer: B0_NEW_GLOBAL_INPUT
+  falsifier: A new carrier, unproved existence assumption or restricted inverse is passed off as an unrestricted
+    source exclusion.
+  inputs:
+  - B0_NEW_GLOBAL_INPUT
+  jobs:
+    boundary-height-matrix:
+      state: done
+      task: The degree-normalized corrected height matrix is defined without a degree-one point and has the
+        exact recorded kernel and rank.
+      structural_contract:
+        kind: theorem
+        claim: The degree-normalized corrected height matrix is defined without a degree-one point and has the
+          exact recorded kernel and rank.
+        quantifiers: All actual boundary multisections and vertical corrections, including infinity and nontrivial
+          residue degrees.
+        gain: The completed matrix is available for review; no independent upper bound was obtained.
+        failure: A degree-one point or wrong correction sign is assumed, a fibre is omitted, or rank equality
+          is treated as an upper budget.
+      candidate: research/jobs/B0/structural-global-20261004/boundary-heights-residue/result.md
+      result: research/jobs/B0/structural-global-20261004/boundary-heights-residue/result.md
+      review: pending
+      outcome: Author execution recorded; independent mathematical reconstruction NOT RUN. No theorem gate accepted
+        or worker launched.
+    review-boundary-height-matrix:
+      state: open
+      task: Fresh independent reconstruction of boundary-height-matrix with its exact original-source and control
+        hypotheses.
+      structural_contract:
+        kind: review
+        claim: The degree-normalized corrected height matrix is defined without a degree-one point and has the
+          exact recorded kernel and rank.
+        quantifiers: All actual boundary multisections and vertical corrections, including infinity and nontrivial
+          residue degrees.
+        gain: Certify only this scoped author argument.
+        failure: A degree-one point or wrong correction sign is assumed, a fibre is omitted, or rank equality
+          is treated as an upper budget.
+      candidate: research/jobs/B0/structural-global-20261004/boundary-heights-residue/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_BOUNDARY_HEIGHT_MATRIX_20261004
+    complete-fixed-pair-action:
+      state: done
+      task: The full actual action law excludes nontrivial nodal gluing for the separated first-output pair
+        cover.
+      structural_contract:
+        kind: theorem
+        claim: The full actual action law excludes nontrivial nodal gluing for the separated first-output pair
+          cover.
+        quantifiers: All polynomial degrees and every collision component at the stated fixed-cover, finite,
+          unramified nodal scope.
+        gain: Review the complete fixed-cover argument, not an unproved source transformation.
+        failure: A selected component substitutes for the full conductor or frozen differentiation is used on
+          a moving relation.
+      candidate: research/jobs/B0/structural-global-20261004/complete-collision-action/result.md
+      result: research/jobs/B0/structural-global-20261004/complete-collision-action/result.md
+      review: pending
+      outcome: Author execution recorded; independent mathematical reconstruction NOT RUN. No theorem gate accepted
+        or worker launched.
+    review-complete-fixed-pair-action:
+      state: open
+      task: Fresh independent reconstruction of complete-fixed-pair-action with its exact original-source and
+        control hypotheses.
+      structural_contract:
+        kind: review
+        claim: The full actual action law excludes nontrivial nodal gluing for the separated first-output pair
+          cover.
+        quantifiers: All polynomial degrees and every collision component at the stated fixed-cover, finite,
+          unramified nodal scope.
+        gain: Certify only this scoped author argument.
+        failure: A selected component substitutes for the full conductor or frozen differentiation is used on
+          a moving relation.
+      candidate: research/jobs/B0/structural-global-20261004/complete-collision-action/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_COMPLETE_ACTION_FIXED_COVER_20261004
+    moving-polynomial-transport:
+      state: done
+      task: All polynomial regularizing drifts exist precisely for a translated fixed monic polynomial plus
+        a base polynomial; the Keller inverse and zero-drift polynomial core are explicit.
+      structural_contract:
+        kind: theorem
+        claim: All polynomial regularizing drifts exist precisely for a translated fixed monic polynomial plus
+          a base polynomial; the Keller inverse and zero-drift polynomial core are explicit.
+        quantifiers: Every monic P in C[t,s] of s-degree at least two and every polynomial drift degree; the
+          core additionally uses the proved generic-fibre constant-field hypothesis.
+        gain: Finish the entire regular-polynomial transport repair, including a genuine no-drift automorphism
+          control and exact moment poles.
+        failure: Monicity, critical multiplicities, finite ramification, descent or endpoint cancellation is
+          omitted, or a given-frame obstruction is called noninvertibility.
+      candidate: research/jobs/B0/structural-global-20261004/moving-cover-transport/result.md
+      result: research/jobs/B0/structural-global-20261004/moving-cover-transport/result.md
+      review: pending
+      outcome: Author execution recorded; independent mathematical reconstruction NOT RUN. No theorem gate accepted
+        or worker launched.
+    review-moving-polynomial-transport:
+      state: open
+      task: Fresh independent reconstruction of moving-polynomial-transport with its exact original-source and
+        control hypotheses.
+      structural_contract:
+        kind: review
+        claim: All polynomial regularizing drifts exist precisely for a translated fixed monic polynomial plus
+          a base polynomial; the Keller inverse and zero-drift polynomial core are explicit.
+        quantifiers: Every monic P in C[t,s] of s-degree at least two and every polynomial drift degree; the
+          core additionally uses the proved generic-fibre constant-field hypothesis.
+        gain: Certify only this scoped author argument.
+        failure: Monicity, critical multiplicities, finite ramification, descent or endpoint cancellation is
+          omitted, or a given-frame obstruction is called noninvertibility.
+      candidate: research/jobs/B0/structural-global-20261004/moving-cover-transport/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_MOVING_HORIZONTAL_CORE_20261004
+    q-coupled-height-budget:
+      state: blocked
+      task: Supply an independent inequality for the corrected height of the explicit degree-zero Q-canonical
+        boundary class mu*K_C-(2g-2)*Q^*(infinity), or a named mixed pairing, and test whether its actual numerical
+        strength excludes N>0.
+      structural_contract:
+        kind: theorem
+        claim: A new same-map inequality strictly improves on the existing boundary-height rank, slope and Riemann-Hurwitz
+          identities.
+        quantifiers: Every actual Keller source within its expressly declared generic-fibre scope; all multisections,
+          residue degrees, polar indices and fibre corrections retained.
+        gain: A quantitatively sufficient bound, not positivity or an N-free expression alone.
+        failure: The proposed bound is the same corrected intersection identity, omits a constant trace or vertical
+          correction, or still allows the entire N>0 range.
+      requires:
+      - B0_REVIEW_BOUNDARY_HEIGHT_MATRIX_20261004
+      note: A concrete new inequality and its source adapter must be supplied before admission. No bound is
+        claimed by this queue title.
+    moving-pair-action-comparison:
+      state: blocked
+      task: On the complete moving P-pair field, compare divisors of nabla_pair(Delta L)=-kappa*(v-u), retaining
+        every finite polar and infinity contribution and all endpoint cancellations; supply a lawful filtration
+        or independent inequality.
+      structural_contract:
+        kind: theorem
+        claim: A new moving-cover comparison constrains the complete Q-collision divisor beyond the already
+          known exact action identity.
+        quantifiers: Actual monic polynomial Keller first components and their full pair covers; no fixed-cover
+          or regular polynomial-lift assumption.
+        gain: A source-derived exclusion or numerical restriction not supplied by one-point pole growth.
+        failure: Endpoint poles are declared noncancelling without proof, source polar degree is confused with
+          Keller degree, or the classified regularizing drift is assumed to exist.
+      requires:
+      - B0_REVIEW_COMPLETE_ACTION_FIXED_COVER_20261004
+      - B0_REVIEW_MOVING_HORIZONTAL_CORE_20261004
+      note: Held until an explicit comparison is frozen; existing action identities and generic flatness do
+        not unblock it.

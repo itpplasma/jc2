@@ -1,5 +1,7 @@
 # JC2 research instructions
 
+> **MOVING-COVER TRANSPORT 2026-10-04.** The height/action pivot has been executed; read `docs/height-action-ideas-20261004.md` and the `moving-cover-transport/` packet. All polynomial drift repairs in a specified monic frame are classified, not assumed to exist. The auxiliary polar curve is not the original Keller boundary. Preserve prior results and pending reviews; no new degree census or undefined sign job.
+
 > **BOUNDARY-HEIGHT / RESIDUE PIVOT 2026-10-04.** Read `docs/boundary-heights-residue-20261004.md` before further discovery. The requested pivot was executed through a corrected height calculation and an explicit residue countercontrol, including the actual P dQ action distinction. Do not start fresh deformation/inverse-degree or residue-only discovery jobs from the older favorite. Preserve running/frozen work. These are author results, not accepted terminal gates; the canonical graph and existing review acceptances are unchanged.
 
 > **CURRENT RESET 2026-10-04.** Read `docs/research-reset-20261004.md` and the primary-source `docs/breakthrough-methods-20261004.md`. No finite check or author packet accepts a theorem gate.

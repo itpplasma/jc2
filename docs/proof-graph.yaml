@@ -3046,12 +3046,12 @@ nodes:
     supply no replacement. General common-gap sources have an actual smooth cyclic root carrier and a nonrational
     integral tail; the base-changed map keeps degree mu and is finite exactly when the original map is finite.
     None supplies the missing global contradiction or transports the generic marked center.
-  next_test: 'The two-layer inverse is author-only and supplies no arbitrary-source support reduction. Read
-    the global-completion audit before consuming nonescape or mixed-intersection claims: the hyperplane-only
-    calculation gives (H.D)^2 <= (d^2-mu)(-D^2), not a marked sign, and nonzero effective source-exceptional
-    cycles are not nef. Homotopy escape was already proved in the September 9 archive; the fixed-target three-variable
-    control is a refinement, not a new mechanism. Require a new plane-specific marked constraint; retain general
-    degree-budget and geometric alternatives and all review gates.'
+  next_test: Read the executed boundary-height, complete-action and moving-cover-transport packets and docs/height-action-ideas-20261004.md.
+    The height rank is not an independent upper budget. Every polynomial drift repair is now classified and
+    fails automatically in some actual automorphism frames; the zero-drift core is C[t,P] with forced source-polar
+    poles. Obtain a genuinely Q-coupled quantitative inequality or a complete moving-pair comparison with every
+    polar/infinity correction. Do not reopen derivative, drift-degree, jet, or fixed-cover censuses. Independent
+    review is required; unrestricted JC2 remains open.
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3085,6 +3085,9 @@ nodes:
   - B0_DEGREE_BUDGET_AUTHOR_20261004
   - B0_DEGREE_BUDGET_ORDER4_AUTHOR_20261004
   - B0_TWO_LAYER_INVERSE_AUTHOR_20261004
+  - B0_BOUNDARY_HEIGHT_MATRIX_AUTHOR_20261004
+  - B0_COMPLETE_ACTION_FIXED_COVER_AUTHOR_20261004
+  - B0_MOVING_HORIZONTAL_CORE_AUTHOR_20261004
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5528,6 +5531,85 @@ nodes:
   files:
   - research/jobs/B0/architecture-restart-20261004/global-completion/result.md
   - research/jobs/B0/architecture-restart-20261004/global-completion/freeze.json
+- id: B0_BOUNDARY_HEIGHT_MATRIX_AUTHOR_20261004
+  status: OPEN
+  kind: author-result
+  source_ref: 1aa4ef597de017ab06c362603581bb6e4cd3eca5
+  gate_accepted: false
+  review: pending
+  statement: Construct the integral boundary height matrix with every vertical correction; its rational kernel
+    is torsion and its rank is N+n_inf-nu_P-1.
+  boundary: No independent height upper budget, N=0 or terminal inequality is supplied. The existing residue
+    control is non-Keller; preserve its full hypotheses.
+  files:
+  - research/jobs/B0/structural-global-20261004/boundary-heights-residue/result.md
+  - research/jobs/B0/structural-global-20261004/boundary-heights-residue/verify.py
+  - research/jobs/B0/structural-global-20261004/boundary-heights-residue/freeze.json
+- id: B0_REVIEW_BOUNDARY_HEIGHT_MATRIX_20261004
+  status: OPEN
+  kind: review-gate
+  source_ref: 1aa4ef597de017ab06c362603581bb6e4cd3eca5
+  gate_accepted: false
+  review: pending
+  statement: Independently reconstruct the complete scope and proof of B0_BOUNDARY_HEIGHT_MATRIX_AUTHOR_20261004.
+  boundary: Accept only the stated scoped result after fresh reconstruction. No automatic global gate, existence
+    premise or independent numerical budget is supplied.
+  files:
+  - research/jobs/B0/structural-global-20261004/boundary-heights-residue/result.md
+  - research/jobs/B0/structural-global-20261004/boundary-heights-residue/freeze.json
+- id: B0_COMPLETE_ACTION_FIXED_COVER_AUTHOR_20261004
+  status: OPEN
+  kind: author-result
+  source_ref: 1aa4ef597de017ab06c362603581bb6e4cd3eca5
+  gate_accepted: false
+  review: pending
+  statement: For P=f(t)+p(s), a finite birational everywhere-unramified nodal primitive projection satisfying
+    the complete nonzero actual action law is normal.
+  boundary: The separated-P source condition is substantive. All added conductor components remain; the moving-cover
+    derivative is not the frozen partial_t.
+  files:
+  - research/jobs/B0/structural-global-20261004/complete-collision-action/result.md
+  - research/jobs/B0/structural-global-20261004/complete-collision-action/verify.py
+  - research/jobs/B0/structural-global-20261004/complete-collision-action/freeze.json
+- id: B0_REVIEW_COMPLETE_ACTION_FIXED_COVER_20261004
+  status: OPEN
+  kind: review-gate
+  source_ref: 1aa4ef597de017ab06c362603581bb6e4cd3eca5
+  gate_accepted: false
+  review: pending
+  statement: Independently reconstruct the complete scope and proof of B0_COMPLETE_ACTION_FIXED_COVER_AUTHOR_20261004.
+  boundary: Accept only the stated scoped result after fresh reconstruction. No automatic global gate, existence
+    premise or independent numerical budget is supplied.
+  files:
+  - research/jobs/B0/structural-global-20261004/complete-collision-action/result.md
+  - research/jobs/B0/structural-global-20261004/complete-collision-action/freeze.json
+- id: B0_MOVING_HORIZONTAL_CORE_AUTHOR_20261004
+  status: OPEN
+  kind: author-result
+  source_ref: 1aa4ef597de017ab06c362603581bb6e4cd3eca5
+  gate_accepted: false
+  review: pending
+  statement: 'Classify every polynomial drift with a regular lift through a monic P: P_t+b P_s=a(t,P) holds
+    exactly for P=p(s-u(t))+v(t). Give its explicit Keller inverse, the core S_infty=C[t,P], and exact iterated
+    polar orders.'
+  boundary: No arbitrary-source regularizing drift exists in every frame, as an actual automorphism shows. No
+    global height bound, complete gluing exclusion or unrestricted JC2 consequence is obtained.
+  files:
+  - research/jobs/B0/structural-global-20261004/moving-cover-transport/result.md
+  - research/jobs/B0/structural-global-20261004/moving-cover-transport/verify.py
+  - research/jobs/B0/structural-global-20261004/moving-cover-transport/freeze.json
+- id: B0_REVIEW_MOVING_HORIZONTAL_CORE_20261004
+  status: OPEN
+  kind: review-gate
+  source_ref: 1aa4ef597de017ab06c362603581bb6e4cd3eca5
+  gate_accepted: false
+  review: pending
+  statement: Independently reconstruct the complete scope and proof of B0_MOVING_HORIZONTAL_CORE_AUTHOR_20261004.
+  boundary: Accept only the stated scoped result after fresh reconstruction. No automatic global gate, existence
+    premise or independent numerical budget is supplied.
+  files:
+  - research/jobs/B0/structural-global-20261004/moving-cover-transport/result.md
+  - research/jobs/B0/structural-global-20261004/moving-cover-transport/freeze.json
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR

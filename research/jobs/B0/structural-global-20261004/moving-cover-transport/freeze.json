@@ -1,0 +1,106 @@
+{
+  "files": {
+    "checks.json": {
+      "bytes": 7859,
+      "sha256": "b326312cb3a8b9d428b8c217a085b1bda369f2be3dfd7ecc58f8d19d8c1265ec"
+    },
+    "result.md": {
+      "bytes": 18197,
+      "sha256": "da17ca14a8e8884f5f760f99b57bbeb427c8fc84216664e124dbc59a76faeeff"
+    },
+    "verify.py": {
+      "bytes": 9682,
+      "sha256": "ef11283ee6c6a9468114466e3c1402710e29cedbe2565f07f2e430ba5cdfba81"
+    }
+  },
+  "independent_mathematical_review": "NOT RUN",
+  "jc2_completed": false,
+  "read_base": "1aa4ef597de017ab06c362603581bb6e4cd3eca5",
+  "sources": {
+    "AGENTS.md": {
+      "blob": "383ecfea2b83b36e151c6819fd029f55e5ea568e",
+      "sha256": "b4ffa0756ff2b80fadc5d36cc5edf4cffb2b830e5effe4f63d257e140c6618bf"
+    },
+    "PLAN.md": {
+      "blob": "4755796b934bcdd91a4b6f210d231437041a531a",
+      "sha256": "6b1881fdf0c8e6de4ab3d8f0a66752f068aeee6e0e6e9e0a42d5f513b93827c8"
+    },
+    "docs/agent/rules.md": {
+      "blob": "b6de52847a885cc5fcd0d4f5216d5487091caff9",
+      "sha256": "d89cb5a5b106399fc49e98a6fe49d2bc22ba4cb85f592135d72120ee8d3c6d4c"
+    },
+    "docs/boundary-heights-residue-20261004.md": {
+      "blob": "c9469ffb45bc4f3c78b42e5b8ebc565d90c4a0e0",
+      "sha256": "0cefdd25989fdea6d61d3e9bb5479253a1c12693e6245ba1ae833844ddb2efbf"
+    },
+    "docs/generic-fiber-mordell-weil.md": {
+      "blob": "5905de6411074ae200e4d1662f77a3f6bd9e5845",
+      "sha256": "786f5e3a584595c9b2686b08ba2f2c13b439748aa5cc83369a4f3d1fd3d51ae7"
+    },
+    "docs/lane-queue.yaml": {
+      "blob": "690f254a7dd1e35ada2a76d60f3aacd8a65ea6a8",
+      "sha256": "3b27d5e5ce77f8400b40ef4f5e00dc19bd4b1a4ba161c60ecd57d937553fa8f3"
+    },
+    "docs/literature.md": {
+      "blob": "4402a488fea97107f5f6b3c96f8203e10cef767d",
+      "sha256": "3e06eefca1c08c357036b227f75cfc4430d8db66d21cafe5acff2e3677dcd6ef"
+    },
+    "docs/proof-graph.yaml": {
+      "blob": "bdb3c153af08af40c82e1c2d8542f1140c72aedd",
+      "sha256": "b1383c0af7c53dc56f2ded7b3d9fa0b3de5f93eccb6f3a0f61d6d7ae2b348ea6"
+    },
+    "docs/queue/b0.yaml": {
+      "blob": "e1f9f4466d37e98a6519a1e27f10bbf802c55cdc",
+      "sha256": "f7a3bc0ec8fd44e39edf72b9129733d123e77cab482fee71ecd4da58db147da0"
+    },
+    "docs/research-programme.md": {
+      "blob": "6c59864e8e7b87f9cd404cdfaedd7475ece611af",
+      "sha256": "19abc00427ab19d7d7ff5dd934637933077d885a8555713b656cce42da1d9610"
+    },
+    "docs/research-reset-20261004.md": {
+      "blob": "c8924d321638c51262c0eb2ea137b0707f615df6",
+      "sha256": "016ad4eeff39cb11941071cca6fd263ff7da75572e39b29487c4231c8722a335"
+    },
+    "docs/structural-methods-literature.md": {
+      "blob": "fabf12d2f696b00e21a11996464205e474699d1a",
+      "sha256": "e470f45cc2a5616984a9ce3027e135588ebaea8577a5b70b41946731f5536625"
+    },
+    "docs/target.md": {
+      "blob": "de4fa08a07b74bb7659891830e1619e69a063f3c",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    "research/jobs/B0/structural-global-20261004/boundary-heights-residue/freeze.json": {
+      "blob": "18c88c98d7588c0adec7e59f71e47162f994dad3",
+      "sha256": "da8792e5de1cbd631560d566dc39cf134a08c290762dca2711238764b05706e2"
+    },
+    "research/jobs/B0/structural-global-20261004/boundary-heights-residue/result.md": {
+      "blob": "ec28478b698e11bf3128421f1c57abf88d5449a8",
+      "sha256": "b648f0ff2e415e60cb9b88f8993c42374f3ab3a7daaf51e4411ffc35751e999c"
+    },
+    "research/jobs/B0/structural-global-20261004/boundary-heights-residue/verification.json": {
+      "blob": "3e5c2af8bd7d356c0c76034a6951394f2aeffede",
+      "sha256": "9ec86ab4d59efd99d12ef1061181253e0b0e35f6b21b7b94d84e6da1471e03d9"
+    },
+    "research/jobs/B0/structural-global-20261004/boundary-heights-residue/verify.py": {
+      "blob": "8b7ce72784e48d6de0c807af7a531e56778b704e",
+      "sha256": "c07befbf264523ba2335676b9727a9c144bff135c97dc75c2eaff6a109c40997"
+    },
+    "research/jobs/B0/structural-global-20261004/complete-collision-action/freeze.json": {
+      "blob": "8bdfff87f5200684adba6392a040d0043f1b7c64",
+      "sha256": "e0613c02e525050ed2ea7aa7f7fd746fecc864931340e0edf07e49f44d930df2"
+    },
+    "research/jobs/B0/structural-global-20261004/complete-collision-action/result.md": {
+      "blob": "d6965b6a6a9ab2a0daea6795f47036bf4e8003fb",
+      "sha256": "5a7a4f58fb219e4c56c6677ced8cfb3a17667eac695897bd46aa4e9fffe4727d"
+    },
+    "research/jobs/B0/structural-global-20261004/complete-collision-action/verification.json": {
+      "blob": "2b280f95eb4d6949448c23ca60559b44db05765f",
+      "sha256": "35c500dac02be7f7d58773ade36afa2708bc8cfa3c6811d58aa339568ee79dad"
+    },
+    "research/jobs/B0/structural-global-20261004/complete-collision-action/verify.py": {
+      "blob": "5f1d68e320275f5ab5e227d90cba13bcfbe6cfce",
+      "sha256": "98aecf290e02d97d92f858d3300ff12fc86600c0362f5e92e65180e2e6e67f6c"
+    }
+  },
+  "staged_input_commit": "9c54964968dfe0101e26098dc74e7b41c0e8ca13"
+}

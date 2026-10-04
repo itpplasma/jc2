@@ -1,0 +1,18 @@
+{
+  "base": "1aa4ef597de017ab06c362603581bb6e4cd3eca5",
+  "discovery_jobs_held": [
+    "higher-order-degree-budget",
+    "marked-nonescape-criterion",
+    "marked-intersection-pairing"
+  ],
+  "jc2_completed": false,
+  "mathematical_gates_accepted": 0,
+  "mathematical_workers_launched": 0,
+  "new_author_nodes": 3,
+  "new_queue_jobs": 8,
+  "new_review_gates": 3,
+  "old_job_evidence_and_prerequisites_preserved": true,
+  "old_routes_and_metadata_preserved": true,
+  "old_statuses_preserved": 311,
+  "runtime_ownership": "UNOBSERVED"
+}
