@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "globs": [
+    "research/**/idea-bank/*.jsonl",
+    "research/**/ideas.jsonl",
+    "research/**/ideas.md",
+    "research/**/ideas-*.jsonl",
+    "research/ideas/*.jsonl",
+    "docs/*ideas*.md",
+    "docs/queue/*.yaml",
+    "docs/route-ledger.md",
+    "docs/breakthrough-methods-20261004.md",
+    "docs/structural-methods-literature.md"
+  ],
+  "history": "Removed evidence is read explicitly through graph history at an immutable commit. Live idea search does not silently substitute historical versions.",
+  "truth": "Idea text and legacy job outcomes are original claims, not independent acceptance."
+}
