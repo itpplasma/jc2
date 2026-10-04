@@ -1,0 +1,32 @@
+name: Validate architecture restart
+on:
+  push:
+    branches:
+      - controller/jc2-restart-publish-20261004
+permissions:
+  contents: write
+concurrency:
+  group: jc2-restart-publish-20261004
+  cancel-in-progress: false
+jobs:
+  integrate-and-validate:
+    if: github.repository == 'itpplasma/jc2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Install pinned validation dependencies
+        run: python -m pip install sympy==1.14.0 PyYAML==6.0.3
+      - name: Apply pinned package and replay exact checks
+        run: python research/controller-20261004/architecture-restart/transport/stage.py prepare
+      - name: Validate graph queue and full repository regressions
+        run: python research/controller-20261004/architecture-restart/transport/stage.py validate
+      - name: Run full repository push gate
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/jc2-restart-validation"
+          python scripts/gate.py --jobs 2 --cap 120
+      - name: Publish validated tree to controller branch only
+        run: python research/controller-20261004/architecture-restart/transport/stage.py publish
