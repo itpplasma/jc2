@@ -7,7 +7,7 @@ metadata:
   archive:
     commit: c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7
     path: docs/proof-graph.yaml
-  rule: Candidate route expressions support scheduling, not mathematical certification.
+  rule: Candidate routes describe conditional mathematics; they do not constrain discovery scheduling.
   relation_model: candidate-goals-with-typed-relevance-v1
   relation_rule: Routes targeting the same goal are candidate OR branches; requires owns AND/OR. Research links, evidence and start
     gates are not proof implications.
