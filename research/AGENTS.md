@@ -1,15 +1,15 @@
-# Research-directory instructions
+# Research work
 
-Follow root `AGENTS.md`. Read only the assigned capsule with
-`python3 scripts/proof_context.py job JOB_ID`.
+Follow root `AGENTS.md` and the selected question's frozen inputs and owned output
+path. Read beyond its context when the mathematics requires it; lane boundaries
+are not epistemic boundaries. Change the mechanism without silently changing the
+claim's hypotheses.
 
-A lead owns one proof consumer; every worker under it has that same consumer.
-Do not self-select another job, consumer or lane. Children and independent
-reviewers return artifacts to the lead and never push. The lead may
-fast-forward push only its assigned `research/jobs/LANE/PACKAGE/**` subtree.
-The controller owns shared queue/proof state and promotion. Preserve provenance,
-notation, concurrent work and the same mathematical source.
-Workers send exact blocks to their lead. Leads send strategic blocks, exhausted
-mechanisms and underfill directly to the current root/controller, who owns
-strategy replenishment and escalated investigations under
-`docs/agent/rules.md#controller-strategy-and-escalation`.
+Children and fresh independent reviewers return artifacts to the assigned lead;
+they do not push or promote claims. Leads preserve assigned paths and running
+ownership. Historical job instructions are execution records, not permission to
+resume stopped jobs or overwrite their evidence.
+
+Return the exact question, argument or experiment, outcome, residual, evidence
+and review status. A useful failure may change the next experiment. No obligation
+to fill a worker bundle, finish a historical case tree, or instantiate B0/W16.
