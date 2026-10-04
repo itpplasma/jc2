@@ -1,6 +1,9 @@
-# 2026-10-03 structural replenishment: priors reassessed and unchanged.
-# See docs/research-programme.md; no percentages, quotas or capacity filler.
-version: consumer-bundles-v1
+# HISTORICAL EXECUTION DIRECTORY. Not an active scheduler or current priority list.
+# Read through scripts/proof_context.py legacy-job; re-admit work explicitly on
+# docs/discovery-queue.json before execution. Historical priorities below are
+# preserved as evidence of the decisions that produced the recorded work.
+version: legacy-consumer-bundles-v1
+legacy_only: true
 output_prefix: research/jobs
 
 # Only manual scheduling input. Reassess at strategy review / replenishment.
