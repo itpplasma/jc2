@@ -1,0 +1,19 @@
+{
+  "base_commit": "2ae79f08ea405fe662aca4b76b836760eee423f3",
+  "patch_scope": [
+    "result.md",
+    "verify.py"
+  ],
+  "patch_sha256": "b01d8af3720374eb7882d005f2668f5ba01638b23666c5ee0d3a03755f8c3c21",
+  "files": {
+    "result.md": "6d27923a6fb09ac4850048832b7d56b934f1f07596495f5e9f5a884079681ec5",
+    "verify.py": "47f56b3c45435b0f698a8662965c6c84d1f94006c489c889eccb6fa161537b67"
+  },
+  "review_status": "independent PASS at the frozen author scope; no mathematical promotion",
+  "scope": "universal first-order theorem, conditional second-order obstruction, and scoped curvature countercontrols; no mathematical promotion",
+  "verification": "96 exact identities; SymPy 1.14.0",
+  "initial_patch_sha256": "11a40710721f29ab1403dc8a4afcb4016d87c436cb795ac469ab21514b24ae98",
+  "delta": "Verification prose explicitly names three sampled degree choices and four sampled derivative orders; mathematical formulas and code unchanged.",
+  "review_file": "review.md",
+  "review_sha256": "51dd409d7323bab00f68508dff775ee9f02144a0adfe6d50a38c590e44fbe9e1"
+}
