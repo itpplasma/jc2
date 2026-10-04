@@ -1,0 +1,16 @@
+{
+  "base_commit": "6f154b66737ba13be80ae573367fdab66d1a9f23",
+  "patch_scope": [
+    "result.md",
+    "verify.py"
+  ],
+  "patch_sha256": "3fda08c3d7ce45ce457781690090bdc02951712dd2bc62bab9445ddaa8e0d22e",
+  "files": {
+    "result.md": "56be41bc214b40ec7246dae65ef7a6faa61659df720b937c8ff002d60be38a44",
+    "verify.py": "ea0d3da6b919de28cc942baf933ee616f04714f260d3cf2c0f956be31843aa0f"
+  },
+  "review_status": "independent PASS at the frozen author scope; no mathematical promotion",
+  "scope": "author candidate and separate scoped review; mathematical acceptance unchanged",
+  "review_file": "review.md",
+  "review_sha256": "b9573bcd69d1250b3e9fb6ab2b99dee7efb9491b8810a8d514044344884f9949"
+}
