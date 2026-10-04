@@ -30,18 +30,82 @@
   },
   "total_checks": 745,
   "family_samples": [
-    {"n":2,"field_degree":6,"boundary_e":2,"boundary_residue_degree":2,"canonical_coefficient":1,"resonant_residue":"-1/2","x_positive_moment_cutoff":2},
-    {"n":3,"field_degree":12,"boundary_e":3,"boundary_residue_degree":3,"canonical_coefficient":2,"resonant_residue":"-1/3","x_positive_moment_cutoff":3},
-    {"n":4,"field_degree":20,"boundary_e":4,"boundary_residue_degree":4,"canonical_coefficient":3,"resonant_residue":"-1/4","x_positive_moment_cutoff":4},
-    {"n":5,"field_degree":30,"boundary_e":5,"boundary_residue_degree":5,"canonical_coefficient":4,"resonant_residue":"-1/5","x_positive_moment_cutoff":5},
-    {"n":6,"field_degree":42,"boundary_e":6,"boundary_residue_degree":6,"canonical_coefficient":5,"resonant_residue":"-1/6","x_positive_moment_cutoff":6},
-    {"n":7,"field_degree":56,"boundary_e":7,"boundary_residue_degree":7,"canonical_coefficient":6,"resonant_residue":"-1/7","x_positive_moment_cutoff":7},
-    {"n":8,"field_degree":72,"boundary_e":8,"boundary_residue_degree":8,"canonical_coefficient":7,"resonant_residue":"-1/8","x_positive_moment_cutoff":8},
-    {"n":9,"field_degree":90,"boundary_e":9,"boundary_residue_degree":9,"canonical_coefficient":8,"resonant_residue":"-1/9","x_positive_moment_cutoff":9}
+    {
+      "n": 2,
+      "field_degree": 6,
+      "boundary_e": 2,
+      "boundary_residue_degree": 2,
+      "canonical_coefficient": 1,
+      "resonant_residue": "-1/2",
+      "x_positive_moment_cutoff": 2
+    },
+    {
+      "n": 3,
+      "field_degree": 12,
+      "boundary_e": 3,
+      "boundary_residue_degree": 3,
+      "canonical_coefficient": 2,
+      "resonant_residue": "-1/3",
+      "x_positive_moment_cutoff": 3
+    },
+    {
+      "n": 4,
+      "field_degree": 20,
+      "boundary_e": 4,
+      "boundary_residue_degree": 4,
+      "canonical_coefficient": 3,
+      "resonant_residue": "-1/4",
+      "x_positive_moment_cutoff": 4
+    },
+    {
+      "n": 5,
+      "field_degree": 30,
+      "boundary_e": 5,
+      "boundary_residue_degree": 5,
+      "canonical_coefficient": 4,
+      "resonant_residue": "-1/5",
+      "x_positive_moment_cutoff": 5
+    },
+    {
+      "n": 6,
+      "field_degree": 42,
+      "boundary_e": 6,
+      "boundary_residue_degree": 6,
+      "canonical_coefficient": 5,
+      "resonant_residue": "-1/6",
+      "x_positive_moment_cutoff": 6
+    },
+    {
+      "n": 7,
+      "field_degree": 56,
+      "boundary_e": 7,
+      "boundary_residue_degree": 7,
+      "canonical_coefficient": 6,
+      "resonant_residue": "-1/7",
+      "x_positive_moment_cutoff": 7
+    },
+    {
+      "n": 8,
+      "field_degree": 72,
+      "boundary_e": 8,
+      "boundary_residue_degree": 8,
+      "canonical_coefficient": 7,
+      "resonant_residue": "-1/8",
+      "x_positive_moment_cutoff": 8
+    },
+    {
+      "n": 9,
+      "field_degree": 90,
+      "boundary_e": 9,
+      "boundary_residue_degree": 9,
+      "canonical_coefficient": 8,
+      "resonant_residue": "-1/9",
+      "x_positive_moment_cutoff": 9
+    }
   ],
   "independent_mathematical_review": "NOT RUN",
   "formal_kernel": "NOT RUN",
   "repository_ci": "NOT RUN",
-  "remote_write": "NOT PERFORMED; add-only patch supplied",
+  "remote_write": "PERFORMED after verification; focused packet published to main",
   "scope": "Finite exact checks support identities; result.md contains the all-parameter proofs."
 }
