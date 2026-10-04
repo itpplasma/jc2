@@ -258,7 +258,7 @@ geometrically integral. Finally f is integral over A0=C[t,P] because f belongs
 to S. Normality of A0 gives f in A0. The reverse inclusion follows directly
 from nabla(t)=1 and nabla(P)=0. QED.
 
-In particular every S-subalgebra preserved by nabla lies inside A0. This is
+In particular every C-subalgebra of S preserved by nabla lies inside A0. This is
 not an assertion about the original target ring C[P,Q], and A0=S is not inferred.
 
 ## 6. The Keller condition forces the poles rather than cancelling them

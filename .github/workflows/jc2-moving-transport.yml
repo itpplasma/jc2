@@ -1,0 +1,126 @@
+name: Validate moving-cover transport and strategy
+on:
+  push:
+    branches: [controller/jc2-moving-transport-20261004]
+permissions:
+  contents: write
+jobs:
+  validate-and-integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PACKET: research/jobs/B0/structural-global-20261004/moving-cover-transport
+      CONTROL: research/controller-20261004/moving-transport
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Install pinned checker dependencies
+        run: python -m pip install sympy==1.14.0 PyYAML==6.0.2
+      - name: Exact new proof checks and deterministic replay
+        run: |
+          set -euo pipefail
+          python -m py_compile "$PACKET/verify.py" "$CONTROL/integrate.py" tests/test_moving_transport.py
+          timeout 120s python "$PACKET/verify.py"
+          timeout 120s python "$PACKET/verify.py" --output /tmp/moving-transport-replay.json
+          cmp "$PACKET/checks.json" /tmp/moving-transport-replay.json
+      - name: Replay the two inherited pivot verifiers without modifying their evidence
+        run: |
+          set -euo pipefail
+          for name in boundary-heights-residue complete-collision-action; do
+            path="research/jobs/B0/structural-global-20261004/$name"
+            timeout 120s python "$path/verify.py" --output "/tmp/$name.json"
+            timeout 120s python "$path/verify.py" --output "/tmp/$name-replay.json"
+            cmp "/tmp/$name.json" "/tmp/$name-replay.json"
+          done
+      - name: Recheck integrated authority and refresh corrected proof hash
+        run: |
+          set -euo pipefail
+          python - <<'PYCODE'
+          import hashlib, importlib.util, json, subprocess
+          from pathlib import Path
+          p=Path('research/controller-20261004/moving-transport/integrate.py')
+          spec=importlib.util.spec_from_file_location('integration',p)
+          mod=importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(mod)
+          subprocess.check_call(['git','merge-base','--is-ancestor',mod.BASE,'HEAD'])
+          get=lambda path: subprocess.check_output(['git','show',mod.BASE+':'+path])
+          inputs={path:get(path).decode() for path in mod.AUTHORITY}
+          outputs,receipt=mod.transform(inputs)
+          for path,text in outputs.items():
+              if Path(path).read_text()!=text:
+                  raise SystemExit('Integrated authority differs from exact transform: '+path)
+          for path in mod.PROTECTED:
+              if Path(path).read_bytes()!=get(path):
+                  raise SystemExit('Protected evidence changed: '+path)
+          proof=Path(mod.PACKET,'result.md')
+          old=subprocess.check_output(['git','show','6489400c8ef25e54b119355b44ae06075af6dd77:'+str(proof)]).decode()
+          expected=old.replace('every S-subalgebra preserved by nabla','every C-subalgebra of S preserved by nabla')
+          if proof.read_text()!=expected:
+              raise SystemExit('Unexpected proof edit beyond ground-field clarification')
+          fp=Path(mod.PACKET,'freeze.json')
+          freeze=json.loads(fp.read_text())
+          for name in ['result.md','verify.py','checks.json']:
+              raw=Path(mod.PACKET,name).read_bytes()
+              freeze['files'][name]={'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest()}
+          freeze['staged_input_commit']=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          fp.write_text(json.dumps(freeze,indent=2,sort_keys=True)+'\n')
+          PYCODE
+      - name: Repository gate and regression suite
+        run: |
+          set -euo pipefail
+          git add AGENTS.md docs "$PACKET" "$CONTROL" tests/test_moving_transport.py
+          timeout 180s python scripts/gate.py
+          timeout 240s python - <<'PY'
+          import json, os, sys, unittest
+          from pathlib import Path
+          sys.path.insert(0, 'scripts')
+          from proof_context import State
+          state = State(Path.cwd(), Path('docs/proof-graph.yaml'))
+          graph = state.validate()
+          if graph['errors'] or graph.get('execution_queue', {}).get('errors'):
+              raise SystemExit(json.dumps(graph, indent=2))
+          result = unittest.TextTestRunner(verbosity=1).run(unittest.defaultTestLoader.discover('tests'))
+          checks = json.loads(Path(os.environ['PACKET'], 'checks.json').read_text())
+          inherited = {}
+          for name in ['boundary-heights-residue', 'complete-collision-action']:
+              item = json.loads(Path('/tmp', name+'.json').read_text())
+              inherited[name] = item
+          receipt = dict(status='PASS' if result.wasSuccessful() else 'FAIL',
+                         input_commit=os.environ['GITHUB_SHA'], run_id=os.environ['GITHUB_RUN_ID'],
+                         exact_checks=checks['checks'], deterministic_replay='byte-identical',
+                         inherited_verifier_replays=inherited, graph_queue=graph,
+                         repository_gate='PASS',
+                         regression_suite=dict(tests=result.testsRun, errors=len(result.errors),
+                             failures=len(result.failures), skipped=len(result.skipped)),
+                         independent_mathematical_review='NOT RUN', jc2_completed=False,
+                         mathematical_workers_launched=0)
+          Path(os.environ['CONTROL'], 'validation.json').write_text(json.dumps(receipt, indent=2, sort_keys=True)+'\n')
+          if not result.wasSuccessful():
+              raise SystemExit(1)
+          PY
+      - name: Commit only the validated integrated tree
+        run: |
+          set -euo pipefail
+          branch=controller/jc2-moving-transport-20261004
+          current=$(git ls-remote origin "refs/heads/$branch" | cut -f1)
+          test "$current" = "$GITHUB_SHA"
+          rm .github/workflows/jc2-moving-transport.yml
+          git add -A
+          git diff --cached --check
+          python - <<'PY'
+          import importlib.util, subprocess
+          from pathlib import Path
+          file = Path('research/controller-20261004/moving-transport/integrate.py')
+          spec = importlib.util.spec_from_file_location('integration', file)
+          mod = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(mod)
+          exact = set(mod.AUTHORITY + [mod.IDEAS, 'tests/test_moving_transport.py', '.github/workflows/jc2-moving-transport.yml'])
+          paths = subprocess.check_output(['git', 'diff', '--cached', '--name-only'], text=True).splitlines()
+          for p in paths:
+              if p not in exact and not p.startswith(mod.PACKET+'/') and not p.startswith(mod.CONTROL+'/'):
+                  raise SystemExit('Unexpected staged path: '+p)
+          PY
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Integrate polynomial transport rigidity and height-action strategy'
+          git push origin "HEAD:refs/heads/$branch"
