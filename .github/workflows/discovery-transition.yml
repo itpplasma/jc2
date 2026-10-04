@@ -1,0 +1,58 @@
+name: Discovery transition audit
+on:
+  push:
+    branches: [controller/discovery-first-20261004]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install bounded audit dependencies
+        run: python3 -m pip install pyyaml sympy
+      - name: Audit actual history and maintained method surface
+        run: |
+          python3 - <<'PY'
+          import collections,json,pathlib,re,subprocess,yaml
+          R=pathlib.Path('.'); base='1caaffae8e4e28a6ef08b1810555e30c1c801b6f'
+          def git(*a): return subprocess.check_output(['git',*a],text=True,timeout=90)
+          files=git('ls-tree','-r','--name-only',base).splitlines()
+          print('BASE',base,'TRACKED_FILES',len(files),'COMMITS',git('rev-list','--count',base).strip())
+          for prefix in ('scripts/','tests/','docs/queue/','prompts/','docs/agent/'):
+              ps=[p for p in files if p.startswith(prefix)]
+              print('SURFACE',prefix,len(ps),sum(len((R/p).read_text(errors='replace').splitlines()) for p in ps if (R/p).is_file()))
+              for p in ps: print('FILE',p)
+          print('INSTRUCTION_FILES',json.dumps([p for p in files if pathlib.Path(p).name in ('AGENTS.md','CLAUDE.md','PLAN.md')]))
+          bank=yaml.safe_load((R/'docs/lane-queue.yaml').read_text()); graph=yaml.safe_load((R/'docs/proof-graph.yaml').read_text())
+          print('GRAPH',len(graph['nodes']),dict(collections.Counter(n.get('status') for n in graph['nodes'])))
+          print('GRAPH_METADATA',json.dumps(graph['metadata']))
+          for lane,path in bank['lanes'].items():
+              d=yaml.safe_load((R/path).read_text()); jobs=[j for p in d.get('packages',[]) for j in p.get('jobs',{}).values()]
+              print('LANE',lane,len(jobs),dict(collections.Counter(j.get('state','open') if isinstance(j,dict) else 'open' for j in jobs)))
+          ideas=[p for p in files if 'idea' in p.lower() and p.endswith(('.jsonl','.json','.md'))]
+          print('IDEA_FILES',len(ideas))
+          for p in ideas:
+              if p.endswith('.jsonl'):
+                  lines=(R/p).read_text().splitlines(); valid=bad=0
+                  for i,line in enumerate(lines,1):
+                      if not line.strip(): continue
+                      try: json.loads(line); valid+=1
+                      except Exception: bad+=1
+                  print('IDEA_JSONL',p,valid,'malformed',bad)
+          log=git('log',base,'--format=%H %cs %s','--','AGENTS.md','PLAN.md','docs/agent','scripts/proof_context.py','scripts/lane_queue.py','docs/lane-queue.yaml','docs/research-programme.md').splitlines()
+          print('METHOD_COMMITS',len(log))
+          for line in log: print('METHOD_HISTORY',line)
+          for p in files:
+              if p.startswith(('scripts/','tests/','prompts/','docs/agent/')) and (R/p).is_file():
+                  txt=(R/p).read_text(errors='replace')
+                  if any(s in txt for s in ('LaneQueue','lane_queue','w16_globality','structural_admission')):
+                      print('COUPLING',p)
+          PY
+      - name: Baseline repository tests
+        run: |
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          python3 -m unittest discover -s scripts -p 'test_*.py'
