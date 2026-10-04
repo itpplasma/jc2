@@ -1,0 +1,17 @@
+{
+  "base_commit": "dce50504982d5a9c357e3130e1418327c9684cb2",
+  "patch_scope": [
+    "result.md",
+    "verify.py"
+  ],
+  "patch_sha256": "c4107911a5c71d639029e0f4e5395a18398dab73596e9ce5d5758bbd4f22094e",
+  "files": {
+    "result.md": "895cef2eee807cd4d290bd2d36ace9fce73bf95b6c36bc6ef55be19fdf81dfce",
+    "verify.py": "9147f7399204497935ef496be2b8189dd10efea65038a6c3759a1ad38a19fe85"
+  },
+  "review_status": "independent PASS at the frozen author scope; no mathematical promotion",
+  "scope": "author theorem; no mathematical acceptance or strategy change",
+  "verification": "98 exact identities; SymPy 1.14.0",
+  "review_file": "review.md",
+  "review_sha256": "b22130c27d3967d92d9f991759b41fc1f16aa66e5e55ee38a11a6b17362cc7a7"
+}
