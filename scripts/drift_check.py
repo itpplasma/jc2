@@ -30,6 +30,8 @@ CANONICAL = [
     "docs/route-ledger.md",
     "docs/literature.md",
     "docs/proof-graph.yaml",
+    "docs/discovery-queue.json",
+    "docs/idea-sources.json",
 ]
 NOTE_PATH_RE = re.compile(r"`((?:r\d\d-[a-z0-9-]+)/\d\d-[a-z0-9-]+\.md)`")
 # A node above OPEN must name the record of a review by someone other than its
@@ -269,6 +271,24 @@ def check_instruction_files(problems: list[str]) -> None:
             fail(problems, f"active instruction file missing: {rel}")
 
 
+def check_discovery_work(problems: list[str]) -> None:
+    """Validate current work selection without turning it into mathematical truth."""
+    try:
+        scripts = str(REPO / "scripts")
+        if scripts not in sys.path:
+            sys.path.insert(0, scripts)
+        from discovery_queue import DiscoveryQueue, load_json
+        from _proof_context_graph import State
+        state = State(REPO, REPO / "docs" / "proof-graph.yaml")
+        DiscoveryQueue(REPO, state.accepted).status()
+        sources = load_json(REPO / "docs" / "idea-sources.json")
+        globs = sources.get("globs") if isinstance(sources, dict) else None
+        if not isinstance(globs, list) or not globs or any(not isinstance(x, str) or not x for x in globs):
+            raise ValueError("idea-sources.json requires a nonempty string globs list")
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        fail(problems, "discovery work configuration: " + str(exc))
+
+
 def check_graph_frontier(problems: list[str]) -> None:
     """The graph's explicit terminal target must name an existing node."""
     graph = load_graph(problems)
@@ -333,6 +353,7 @@ def main() -> int:
     check_citations(problems)
     check_agent_surface(problems)
     check_instruction_files(problems)
+    check_discovery_work(problems)
     # Vocabulary is editorial policy, not evidence or structural integrity.
     # In particular, never reject terminology explicitly used by AGENTS.md.
     check_graph_frontier(problems)
