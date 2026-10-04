@@ -1,0 +1,72 @@
+name: Validate geometric refresh
+on:
+  push:
+    branches: [controller/jc2-geometric-refresh-20261004]
+permissions:
+  contents: write
+jobs:
+  audit-and-integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PACKET: research/jobs/B0/geometric-refresh-20261004/collision-line-incidence
+      CONTROL: research/controller-20261004/architecture-refresh
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Install pinned validation dependencies
+        run: python -m pip install 'sympy==1.14.0' 'PyYAML==6.0.2'
+      - name: Exact identities and independent control oracle
+        run: |
+          python -m py_compile "$PACKET/verify.py" "$CONTROL/integrate.py" tests/test_geometric_refresh.py
+          timeout 120 python "$PACKET/verify.py" --output "$PACKET/checks.json"
+          cp "$PACKET/checks.json" /tmp/geometric-first.json
+          timeout 120 python "$PACKET/verify.py" --output "$PACKET/checks.json"
+          cmp /tmp/geometric-first.json "$PACKET/checks.json"
+      - name: Apply pinned conservative integration
+        run: python "$CONTROL/integrate.py"
+      - name: Validate canonical graph and queue
+        run: |
+          python - <<'PY'
+          import json, sys
+          from pathlib import Path
+          sys.path.insert(0,'scripts')
+          from proof_context import State
+          result=State().validate()
+          Path('/tmp/geometric-graph.json').write_text(json.dumps(result,indent=2))
+          print(json.dumps(result,indent=2))
+          if result['errors']: raise SystemExit(1)
+          PY
+      - name: Run all repository regression tests
+        run: |
+          python - <<'PY'
+          import json, unittest
+          from pathlib import Path
+          result=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('tests'))
+          record={'tests':result.testsRun,'failures':len(result.failures),'errors':len(result.errors),'skipped':len(result.skipped)}
+          Path('/tmp/geometric-tests.json').write_text(json.dumps(record,indent=2))
+          if not result.wasSuccessful(): raise SystemExit(1)
+          PY
+      - name: Record checks and publish only controller branch
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          record={'status':'PASS','run_id':os.environ['GITHUB_RUN_ID'],'input_commit':os.environ['GITHUB_SHA'],
+                  'graph_queue':json.loads(Path('/tmp/geometric-graph.json').read_text()),
+                  'regression_suite':json.loads(Path('/tmp/geometric-tests.json').read_text()),
+                  'exact_checks':json.loads((Path(os.environ['PACKET'])/'checks.json').read_text())['total_checks'],
+                  'independent_mathematical_review':'NOT RUN','jc2_completed':False,'mathematical_workers_launched':0}
+          (Path(os.environ['CONTROL'])/'validation.json').write_text(json.dumps(record,indent=2)+'\n')
+          PY
+          git diff --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md AGENTS.md docs/agent/rules.md docs/research-programme.md docs/proof-graph.yaml docs/queue/b0.yaml
+          git add -- "$PACKET" "$CONTROL/integration.json" "$CONTROL/validation.json"
+          git add -- tests/test_geometric_refresh.py tests/test_failure_synthesis.py tests/test_residual_comparison.py tests/test_filtered_gradient.py tests/test_unsaturated_extension.py
+          git commit -m 'Integrate geometric refresh and validate conservative direct-route extension'
+          git push origin HEAD:controller/jc2-geometric-refresh-20261004
