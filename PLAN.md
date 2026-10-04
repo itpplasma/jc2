@@ -1,24 +1,27 @@
 ---
+active: []
+reserve: []
 execution:
-  bank: docs/lane-queue.yaml
-  model: Sol
-  leads: 7
-  workers_per_lead: 7
+  board: docs/discovery-queue.json
 ---
-# JC2 execution
+# Current research, not a predetermined proof
 
-Execution is fixed: seven Sol leads with seven worker obligations each. The scheduler
-chooses coherent consumer bundles automatically; lanes are namespaces only.
+Resolve `docs/target.md`. The ordered questions in `docs/discovery-queue.json`
+are the current work selection. They may be replaced when results warrant it;
+no old consumer, route or notation is an admission requirement.
 
-The only manual scheduling input is `leverage_prior` in
-`docs/lane-queue.yaml`: one integer 0-5 per proof consumer, reassessed during
-strategy review or queue replenishment. It is leverage, not a success
-probability. No other priority, rank, score, lane order or quota is allowed.
+Use `python3 scripts/proof_context.py status` to see work and blocks. Use
+`dispatch --runtime /path/to/fresh-runtime.json` only for proposals; observe and
+reserve actual ownership separately before launching. Capacity is a ceiling,
+not a target. The existing upper envelope is seven leads and 49 workers, with
+variable teams and Sol as the current default. No agents are started by this plan.
 
-Use `python3 scripts/proof_context.py status`, `dispatch`, or `job JOB_ID`.
-One lead manages one consumer. Its seven workers come from one anchor package
-when possible and otherwise only from other packages with that same consumer.
+The initial questions execute small discovery increments, not an architecture
+migration prerequisite for doing mathematics. The full historical idea reservoir,
+scoped theorem library and pending reviews remain available. Review a packet
+when its proposed use or scientific value warrants it, not to empty a backlog.
 
-Proof strategy: `docs/research-programme.md`. Capacity is a ceiling, not a
-requirement to invent work. Dispatch launches nothing; observe runtime ownership
-before assigning any proposed capsule.
+Method: `docs/agent/rules.md`. Rationale: `docs/research-programme.md`.
+Mathematical acceptance stays in `docs/proof-graph.yaml`; work marked done is not
+a proof. The empty legacy active/reserve fields prevent the old graph views from
+being mistaken for the current execution plan.
