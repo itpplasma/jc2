@@ -1,77 +1,76 @@
 #!/usr/bin/env python3
-"""Small public entry point for JC2 research execution.
-
-Commands:
-  status                 show bundle health and leverage priors
-  dispatch [--runtime]   propose seven coherent 7-worker consumer bundles
-  job JOB_ID             print one complete execution capsule
-"""
+"""Question-led work, original ideas, and the separate mathematical evidence reader."""
 from __future__ import annotations
 import argparse
+import json
 from pathlib import Path
+import subprocess
 import sys
+from yaml import YAMLError
 
-SCRIPTS = str(Path(__file__).resolve().parent)
+SCRIPTS=str(Path(__file__).resolve().parent)
 if SCRIPTS not in sys.path:
-    sys.path.insert(0, SCRIPTS)
+    sys.path.insert(0,SCRIPTS)
 
-import _proof_context_graph as graph_engine
-from lane_queue import LaneQueue
+from discovery_queue import DiscoveryQueue
+from idea_bank import legacy_job, search
 
+REPO=Path(__file__).resolve().parent.parent
 
-class State(graph_engine.State):
-    def __init__(self, repo=graph_engine.REPO, graph=graph_engine.GRAPH_PATH):
-        super().__init__(repo, graph)
-        self.lane_queue = LaneQueue(self)
-
-    def validate(self):
-        out = super().validate()
-        q = self.lane_queue.validate()
-        out['errors'] += q['errors']
-        out['execution_queue'] = q
-        return out
-
+def __getattr__(name):
+    if name=="State":
+        from _proof_context_graph import State
+        return State
+    raise AttributeError(name)
 
 def main(argv=None):
-    args = list(sys.argv[1:] if argv is None else argv)
-    selector = argparse.ArgumentParser(add_help=False)
-    selector.add_argument('--repo', type=Path, default=graph_engine.REPO)
-    selector.add_argument('--graph', type=Path)
-    known, _ = selector.parse_known_args(args)
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repo",type=Path,default=REPO)
+    sub=parser.add_subparsers(dest="command",required=True)
+    sub.add_parser("status")
+    p=sub.add_parser("dispatch"); p.add_argument("--runtime",type=Path)
+    p=sub.add_parser("job"); p.add_argument("id")
+    p=sub.add_parser("legacy-job"); p.add_argument("id")
+    p=sub.add_parser("ideas"); p.add_argument("query",nargs="?",default=""); p.add_argument("--limit",type=int,default=20)
+    sub.add_parser("validate")
+    sub.add_parser("graph",add_help=False)
+    args,rest=parser.parse_known_args(argv)
     try:
-        state = State(known.repo, known.graph or known.repo / 'docs/proof-graph.yaml')
-        stripped=[]; skip=False
-        for token in args:
-            if skip: skip=False; continue
-            if token in {'--repo','--graph'}: skip=True; continue
-            if token.startswith('--repo=') or token.startswith('--graph='): continue
-            stripped.append(token)
-        parser = argparse.ArgumentParser(description=__doc__)
-        parser.add_argument('command', choices=('status','dispatch','job'))
-        parser.add_argument('job_id', nargs='?')
-        parser.add_argument('--runtime', type=Path)
-        a = parser.parse_args(stripped)
-        checks = state.lane_queue.validate()
-        if checks['errors']:
-            import yaml
-            print(yaml.safe_dump({'errors':checks['errors']}, sort_keys=False))
-            return 2
-        if a.command == 'job':
-            if not a.job_id: raise ValueError('job requires JOB_ID')
-            out = state.lane_queue.capsule(a.job_id)
-        elif a.command == 'dispatch':
-            if a.job_id: raise ValueError('dispatch takes no JOB_ID')
-            out = state.lane_queue.dispatch(state.lane_queue.runtime(a.runtime))
+        if args.command=="graph":
+            from _proof_context_graph import main as graph_main
+            return graph_main(["--repo",str(args.repo),*rest])
+        if rest:
+            parser.error("unrecognized arguments: "+" ".join(rest))
+        if args.command=="ideas":
+            out=search(args.repo,args.query,args.limit)
+        elif args.command=="legacy-job":
+            out=legacy_job(args.repo,args.id)
         else:
-            if a.job_id: raise ValueError('status takes no JOB_ID')
-            out = state.lane_queue.health(state.lane_queue.runtime(a.runtime))
-        import yaml
-        print(yaml.safe_dump(out, sort_keys=False, allow_unicode=True))
-        return 0
-    except (ValueError,OSError,KeyError,TypeError) as exc:
-        print('proof_context: '+str(exc), file=sys.stderr)
+            state=None
+            def accepted(key):
+                nonlocal state
+                if state is None:
+                    from _proof_context_graph import State
+                    state=State(args.repo,args.repo/"docs/proof-graph.yaml")
+                return state.accepted(key)
+            queue=DiscoveryQueue(args.repo,accepted)
+            if args.command=="status":
+                out=queue.status()
+            elif args.command=="job":
+                out=queue.capsule(args.id)
+            elif args.command=="dispatch":
+                out=queue.dispatch(queue.observe(args.runtime))
+            else:
+                if state is None:
+                    from _proof_context_graph import State
+                    state=State(args.repo,args.repo/"docs/proof-graph.yaml")
+                out=state.validate()
+                out["discovery"]=queue.status()
+        print(json.dumps(out,indent=2,ensure_ascii=False))
+        return 2 if isinstance(out,dict) and out.get("errors") else 0
+    except (ValueError,KeyError,TypeError,OSError,YAMLError,subprocess.SubprocessError) as exc:
+        print("proof_context: "+str(exc),file=sys.stderr)
         return 2
 
-
-if __name__ == '__main__':
+if __name__=="__main__":
     raise SystemExit(main())
