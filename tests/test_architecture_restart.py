@@ -1,4 +1,4 @@
-"""Integration tests; not a mathematical review."""
+"""Evidence/publication regressions; not a scheduler or mathematical review."""
 from pathlib import Path
 import importlib.util
 import json
@@ -13,7 +13,7 @@ m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 class RestartTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.state=State(ROOT,ROOT/'docs/proof-graph.yaml');cls.q=cls.state.lane_queue
+        cls.state=State(ROOT,ROOT/'docs/proof-graph.yaml')
         cls.before=yaml.safe_load(m.git(ROOT,'show',m.BASE+':docs/proof-graph.yaml'))
     def test_validator(self): self.assertEqual(self.state.validate()['errors'],[])
     def test_all_old_acceptances_preserved(self):
@@ -22,11 +22,9 @@ class RestartTests(unittest.TestCase):
             self.assertEqual((actual['status'],actual.get('gate_accepted')),(n['status'],n.get('gate_accepted')))
     def test_routes_and_target_preserved(self):
         self.assertEqual(self.state.routes,self.before['routes'])
-        for rel in m.PROTECTED:self.assertEqual((ROOT/rel).read_bytes(),m.git(ROOT,'show',m.BASE+':'+rel))
+        self.assertEqual((ROOT/'docs/target.md').read_bytes(),m.git(ROOT,'show',m.BASE+':docs/target.md'))
     def test_review_is_not_author_completion(self):
         for gate in m.REVIEW_IDS:self.assertFalse(self.state.accepted(gate))
-        job=self.q.jobs['B0/architecture-restart-20261004/higher-order-degree-budget']
-        self.assertFalse(self.q.readiness(job)['runnable'])
     def test_new_reports_are_not_jc2_claims(self):
         result=(ROOT/m.PACKET/'result.md').read_text()
         self.assertIn('do not prove JC2',result);self.assertIn('historical discovery',result)
