@@ -1,0 +1,92 @@
+{
+  "independent_mathematical_review": "NOT RUN",
+  "inputs": {
+    "AGENTS.md": {
+      "git_blob": "932d0e04a4b411b9479ca9d69c94250b1a364e46",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "2a0628cadaa08d62b6b068faedf910bb25c982006485878afec428cb4c056119"
+    },
+    "PLAN.md": {
+      "git_blob": "4755796b934bcdd91a4b6f210d231437041a531a",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "6b1881fdf0c8e6de4ab3d8f0a66752f068aeee6e0e6e9e0a42d5f513b93827c8"
+    },
+    "docs/agent/rules.md": {
+      "git_blob": "b6de52847a885cc5fcd0d4f5216d5487091caff9",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "d89cb5a5b106399fc49e98a6fe49d2bc22ba4cb85f592135d72120ee8d3c6d4c"
+    },
+    "docs/control-normalization.md": {
+      "git_blob": "2e7ca8cbaeb78daf2ee75763272b9ac87f7ecda1",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+    },
+    "docs/full-normalization-ruling.md": {
+      "git_blob": "c67c86365ff51a288228cd87dbde9335fa734610",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c"
+    },
+    "docs/lane-queue.yaml": {
+      "git_blob": "690f254a7dd1e35ada2a76d60f3aacd8a65ea6a8",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "3b27d5e5ce77f8400b40ef4f5e00dc19bd4b1a4ba161c60ecd57d937553fa8f3"
+    },
+    "docs/literature.md": {
+      "git_blob": "4402a488fea97107f5f6b3c96f8203e10cef767d",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "3e06eefca1c08c357036b227f75cfc4430d8db66d21cafe5acff2e3677dcd6ef"
+    },
+    "docs/proof-graph.yaml": {
+      "git_blob": "e72efcafa188dde9d98f906e54a2c81d5d5c8ba1",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "640b40c09994bba3ab3acc6a11b7c495f2e47fd1c2ab8b84fba022701425e2f5"
+    },
+    "docs/queue/b0.yaml": {
+      "git_blob": "7f199af9254a4daf1413216e3a9a9c04143a9f26",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "c686eaf6191b2a42848d4d4ca3ed77d8214f8c89852d83551f70f36e5451261f"
+    },
+    "docs/research-programme.md": {
+      "git_blob": "1c01798682d5ad856980425b3bfba33ab3cb65b6",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "3ec9788c3fb025f6b276567519d418f08072c28678a1e515519e2f5da02cfbf4"
+    },
+    "docs/research-reset-20261004.md": {
+      "git_blob": "c8924d321638c51262c0eb2ea137b0707f615df6",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "016ad4eeff39cb11941071cca6fd263ff7da75572e39b29487c4231c8722a335"
+    },
+    "docs/target.md": {
+      "git_blob": "de4fa08a07b74bb7659891830e1619e69a063f3c",
+      "ref": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    "research/stafford-generalization-20260909/ATTEMPT.md": {
+      "git_blob": "c08b794a0e387c0ca8a5bc0ad1d82abba44c58fb",
+      "ref": "4bf6992e6c5577dfd34301ce336bffeda775a045",
+      "sha256": "8b3aa6317ce5818b02f504abc44c3ee29a544b8447c8ba31cae7028e622daebd"
+    },
+    "research/stafford-generalization-20260909/DIAGONAL.md": {
+      "git_blob": "498f59ac696a0f5c9880b7db992f37af7ffdae84",
+      "ref": "4bf6992e6c5577dfd34301ce336bffeda775a045",
+      "sha256": "fbec55e7caf543c385e177a293b20ddef2e4797c9a0829c6a760ca55c8c08ceb"
+    }
+  },
+  "jc2_completed": false,
+  "outputs": {
+    "checks.json": {
+      "bytes": 2978,
+      "sha256": "1b5114d2e6b8fa92ba4e8de67a9a0495c65296d82452d61e0ee3ceaa76a0a4f4"
+    },
+    "result.md": {
+      "bytes": 14286,
+      "sha256": "c9366f272a6e957a1e972d9d3ac21dcf40b9ef46ff907cefd731366c3f976965"
+    },
+    "verify.py": {
+      "bytes": 6885,
+      "sha256": "e92dbaf1c90bc14027d62406c9f6b0693f37fba61b739ba91ad1455ad772f556"
+    }
+  },
+  "read_base": "2677a2a100519a17d92bae41c77fc40dfc3516f5",
+  "staged_input_commit": "273820d060776e96070bda7134120b1fdd8c58c7"
+}

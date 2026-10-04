@@ -3046,11 +3046,12 @@ nodes:
     supply no replacement. General common-gap sources have an actual smooth cyclic root carrier and a nonrational
     integral tail; the base-changed map keeps degree mu and is finite exactly when the original map is finite.
     None supplies the missing global contradiction or transports the generic marked center.
-  next_test: Read the order-four continuation of architecture-restart-20261004. A genuine higher-order cap obstruction
-    is proved at author level, but every polynomial Hamiltonian tangent can be integrated after increasing the
-    cap. Canonical scaling already gives a bounded-degree exact arc for any Keller map. Do not infer inversion
-    from connectedness, finite jets, or tame approximation; a uniform inverse-degree/nonescape mechanism is
-    still missing. Keep the marked geometric alternatives and independent reviews.
+  next_test: 'The two-layer inverse is author-only and supplies no arbitrary-source support reduction. Read
+    the global-completion audit before consuming nonescape or mixed-intersection claims: the hyperplane-only
+    calculation gives (H.D)^2 <= (d^2-mu)(-D^2), not a marked sign, and nonzero effective source-exceptional
+    cycles are not nef. Homotopy escape was already proved in the September 9 archive; the fixed-target three-variable
+    control is a refinement, not a new mechanism. Require a new plane-specific marked constraint; retain general
+    degree-budget and geometric alternatives and all review gates.'
   evidence_refs:
   - B0_Q1_EXACT_INITIAL_RING
   - B0_COMPLETE_BOUNDARY_DEFECT
@@ -3083,6 +3084,7 @@ nodes:
   - B0_COORDINATE_ORBIT_AUTHOR_20261004
   - B0_DEGREE_BUDGET_AUTHOR_20261004
   - B0_DEGREE_BUDGET_ORDER4_AUTHOR_20261004
+  - B0_TWO_LAYER_INVERSE_AUTHOR_20261004
   files:
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/result.md
   - research/jobs/B0/rns-polynomial-extension/coefficient-coupling/leading-edge-residue-20261001/review.md
@@ -5496,6 +5498,36 @@ nodes:
   - research/jobs/B0/architecture-restart-20261004/order-four/result.md
   - research/jobs/B0/architecture-restart-20261004/order-four/sources.md
   - research/jobs/B0/architecture-restart-20261004/order-four/freeze.json
+- id: B0_TWO_LAYER_INVERSE_AUTHOR_20261004
+  status: OPEN
+  kind: author-result
+  source_ref: 2677a2a100519a17d92bae41c77fc40dfc3516f5
+  gate_accepted: false
+  review: pending
+  statement: An actual normalized polynomial plane Keller map with at most two nonlinear homogeneous layers
+    of arbitrary degrees is a single shear. The proof includes n=2m-1 and gives both polynomial inverse compositions
+    with the original affine adapter.
+  boundary: Restricted support theorem only, reconstructed from the preceding conversation artifact. No reduction
+    of an arbitrary Keller source to two layers and no new unrestricted source exclusion are proved. Independent
+    reconstruction NOT RUN; no historical priority claim.
+  files:
+  - research/jobs/B0/architecture-restart-20261004/global-completion/result.md
+  - research/jobs/B0/architecture-restart-20261004/global-completion/verify.py
+  - research/jobs/B0/architecture-restart-20261004/global-completion/checks.json
+  - research/jobs/B0/architecture-restart-20261004/global-completion/freeze.json
+- id: B0_REVIEW_TWO_LAYER_INVERSE_20261004
+  status: OPEN
+  kind: review-gate
+  source_ref: 2677a2a100519a17d92bae41c77fc40dfc3516f5
+  gate_accepted: false
+  review: pending
+  statement: Independently reconstruct the complete two-layer theorem, including homogeneous dependence, the
+    n=2m-1 resonance, affine normalization, both inverse compositions and the three-layer automorphism control.
+  boundary: A scoped pass accepts only the two-layer inverse theorem, not a universal producer of its support
+    condition, a marked sign or the JC2 target.
+  files:
+  - research/jobs/B0/architecture-restart-20261004/global-completion/result.md
+  - research/jobs/B0/architecture-restart-20261004/global-completion/freeze.json
 research_links:
 - from: SOURCE_AUTOMORPHISM
   to: ROW8C_SECTOR

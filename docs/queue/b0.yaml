@@ -1373,6 +1373,11 @@ packages:
           is substituted for the missing properness condition.
       inputs_note: Use residual-cover and finite-flat cone controls separately; defining a proper graph alone
         supplies no JC2 theorem.
+      fixed_target_control: research/jobs/B0/architecture-restart-20261004/global-completion/result.md#3-whole-polynomial-families-a-fixed-target-can-lose-inverse-branches
+      archive_warning: The September 9 archive already proves the full homotopy escape identity. The exact whole-polynomial
+        three-variable fixed-target fibre has ring C[t] x C[t,t^-1]^2 and cap seven. This blocks dimension-free
+        nonescape from forward bounds, not a new plane-specific theorem. Keep source dimension and every marking
+        explicit.
     marked-intersection-pairing:
       state: open
       task: On a common smooth projective resolution of the actual map graph, retain both source and target
@@ -1390,6 +1395,11 @@ packages:
           divisor is put into a positivity theorem.
       inputs_note: AHK/Hodge-index analogy is heuristic only. The exact pairing and positivity claim must be
         supplied before a sign consumer is enabled.
+      hyperplane_only_result: research/jobs/B0/architecture-restart-20261004/global-completion/result.md#2-the-mixed-hyperplane-test-on-the-actual-resolved-map
+      scope_audit: 'The source/target hyperplane calculation is complete at author level: it yields the classical
+        quadratic norm bound, without a bound on the marked exceptional norm or a ramification sign. Effectivity
+        of a nonzero source-exceptional cycle does not imply nefness. This does not close or refute an additional
+        genuinely marked pairing.'
     degree-budget-hostile-control:
       state: blocked
       task: After a concrete higher-order recurrence theorem is frozen, test it against exact composed polynomial
@@ -1455,3 +1465,56 @@ packages:
       candidate: research/jobs/B0/architecture-restart-20261004/order-four/result.md
       review_policy: fresh-independent-Sol
       review_gate: B0_REVIEW_DEGREE_BUDGET_ORDER4_20261004
+    two-layer-controller-result:
+      state: done
+      task: Reconstruct the two-homogeneous-layer polynomial inverse theorem including resonance, and preserve
+        its exact support scope.
+      structural_contract:
+        kind: theorem
+        claim: Every normalized plane Keller map with at most two nonlinear ordinary homogeneous degrees is
+          a single shear with explicit polynomial inverse.
+        quantifiers: All integers 2<=m<n, including n=2m-1, over C; original affine source and target; no claim
+          to produce this support for arbitrary sources.
+        gain: A complete inverse on the stated infinite support class, not a new exclusion of the entire minimum-RNS
+          domain.
+        failure: A resonant coefficient survives, the original affine adapter fails, or the third nonlinear
+          layer of a genuine automorphism is silently discarded.
+      result: research/jobs/B0/architecture-restart-20261004/global-completion/result.md
+      candidate: research/jobs/B0/architecture-restart-20261004/global-completion/result.md
+      review: pending
+      outcome: Author reconstruction only; no independent review or universal closing lemma claimed.
+    independent-two-layer-review:
+      state: open
+      task: Reconstruct the two-layer proof from the original homogeneous equations and audit all scopes without
+        accepting a source reduction.
+      structural_contract:
+        kind: review
+        claim: The two-layer inverse and both affine-transported inverse compositions are valid at exactly the
+          written support hypothesis.
+        quantifiers: Every complex polynomial plane pair at the stated arbitrary-degree two-layer scope.
+        gain: Certify only a scoped inverse theorem; leave JC2 and support-production unproved.
+        failure: An algebraic dependence or resonant case is assumed, or a scoped pass is used to accept the
+          unrestricted target.
+      candidate: research/jobs/B0/architecture-restart-20261004/global-completion/result.md
+      review_policy: fresh-independent-Sol
+      review_gate: B0_REVIEW_TWO_LAYER_INVERSE_20261004
+    global-completion-controller-test:
+      state: done
+      task: Execute the actual two-hyperplane comparison and a complete fixed-target polynomial escape control
+        before using them in a global proof.
+      structural_contract:
+        kind: falsifier
+        claim: The tested nonescape and positivity inferences require additional hypotheses beyond bounded forward
+          degree or an effective exceptional cycle.
+        quantifiers: All common plane resolutions for the explicit intersection identity; one exact whole three-variable
+          polynomial family for the complete fixed-target fibre. These are separate scopes.
+        gain: Expose the exact missing sign and nonescape bridges and recover archive provenance; no new general
+          carrier or terminal claim.
+        failure: The three-variable control is called a plane counterexample, classical homotopy escape is presented
+          as new, or hyperplane totals are used as a ramification inequality.
+      tests_claim: B0/architecture-restart-20261004/marked-nonescape-criterion
+      result: research/jobs/B0/architecture-restart-20261004/global-completion/result.md
+      candidate: research/jobs/B0/architecture-restart-20261004/global-completion/result.md
+      review: pending
+      outcome: Scoped controller audit only. General marked-nonescape and marked-intersection jobs stay open.
+        No further finite-jet or layer census admitted.
