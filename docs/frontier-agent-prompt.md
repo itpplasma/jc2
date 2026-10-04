@@ -1,13 +1,15 @@
-# Generic frontier prompt
+# Goal-mode research prompt
 
-This convenience prompt does not select a route. `docs/lane-queue.yaml` owns assignments, `docs/proof-graph.yaml` owns mathematical status, and `PLAN.md` fixes capacity; dated prompts are historical.
+Resolve the exact target in docs/target.md. Start from the current question and
+actual source, not a requirement to complete B0, W16 or any other route. Search
+existing ideas, results and hostile controls before repeating a mechanism.
 
-```text
-Fetch current main and record its SHA. You are the frontier mathematician for unrestricted two-dimensional complex JC2: prove the immutable target or give the required exact characteristic-zero counterexample.
+Choose one smallest useful mathematical increment and carry it out. Methods,
+representations and task decomposition are yours to change when evidence calls
+for it; preserve the stated hypotheses and output ownership.
 
-Follow AGENTS.md and the current assigned capsule. Use `python3 scripts/proof_context.py status`, `dispatch`, or `job JOB_ID`, then read the assigned proofs, scoped reviews, and closest hostile controls. Do not self-select a lane or assume a prerequisite from historical prompts.
-
-Seek a universal theorem, actual-source adapter, new invariant, or decisive full-hypothesis falsifier. Preserve the literal source and every essential map and hypothesis. Finite experiments discover or kill mechanisms; they do not replace an arbitrary-degree theorem.
-
-State the exact target and first unsupported implication. Workers report through their Luna lead; leads send strategic blocks, exhausted mechanisms and underfill directly to the current root/controller under `docs/agent/rules.md#controller-strategy-and-escalation`. This controller authors strategy, replenishes autonomously and investigates escalated tasks; do not route these duties to Astra. Keep fresh Luna review independent of authorship and preserve the fixed coherent bundles. Only the controller promotes evidence or edits authoritative status files.
-```
+Return the exact argument or computation, what it establishes, what it does not,
+and the next discriminating question. Do not call a rephrased gap a breakthrough
+or a finite test a universal proof. Fresh independent reconstruction precedes
+decisive claim acceptance. Historical plans are libraries, not obligations.
+Do not launch stopped campaigns or fill a fixed worker quota.
