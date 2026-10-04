@@ -23,6 +23,21 @@ jobs:
         run: python research/controller-20261004/architecture-restart/transport/stage.py prepare
       - name: Validate graph queue and full repository regressions
         run: python research/controller-20261004/architecture-restart/transport/stage.py validate
+      - name: Stage exact publication paths for tracked-evidence gate
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          temp=Path(os.environ['RUNNER_TEMP'])
+          work=temp/'jc2-restart-validation'
+          controller='research/controller-20261004/architecture-restart'
+          paths=json.loads((temp/'jc2-restart-paths.json').read_text())
+          paths+=['AGENTS.md','README.md','docs/agent/rules.md','docs/research-programme.md',
+                  'docs/structural-methods-literature.md','docs/proof-graph.yaml','docs/queue/b0.yaml',
+                  controller+'/application.json',controller+'/continuation.json']
+          paths=sorted(set(p for p in paths if (work/p).exists()))
+          subprocess.run(['git','add','--',*paths],cwd=work,check=True)
+          PY
       - name: Run full repository push gate
         run: |
           set -euo pipefail
