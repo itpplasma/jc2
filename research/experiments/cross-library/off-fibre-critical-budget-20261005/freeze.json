@@ -1,0 +1,56 @@
+{
+  "read_base": "e67aeef48bde8d3c359a44572355a68515beaf49",
+  "candidate_patch_method": "Concatenate git diff --no-index --binary /dev/null PATH, in candidate_files order, before integration.",
+  "candidate_patch_sha256": "5c16c1de8b909dcebf99664c43a23232ed5fd30145f587b7418bd49eae2529fa",
+  "candidate_files": [
+    {
+      "path": "research/experiments/cross-library/off-fibre-critical-budget-20261005/result.md",
+      "sha256": "842a1eb2b9fab58fd1ad7ea33a14e326e86ed7bec7eeb52aaaaa04c74af05d12"
+    },
+    {
+      "path": "research/experiments/cross-library/off-fibre-critical-budget-20261005/verify.py",
+      "sha256": "7cc418fc3a6cd798d9352ccc7352045c0c8b275a3c70cbc42a8e7c26c9cdd0b2"
+    },
+    {
+      "path": "research/experiments/cross-library/off-fibre-critical-budget-20261005/verification.json",
+      "sha256": "a6ad2afafd9ad5165ccd11d0724879114cbb692fd02d6f07a8057874bdbb0e39"
+    }
+  ],
+  "sources": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/experiments/cross-library/marked-conductor-budget-20261005/result.md",
+      "sha256": "a3dc7270b9b5d437b9160f0d03a4c2805037963ac32ae930557fec531ef49612"
+    },
+    {
+      "path": "research/experiments/cross-library/marked-conductor-budget-20261005/review.md",
+      "sha256": "473bbc0ea2dd065d634c9bbb409d7147e5af59a0e630fa802a04e9e6690e9fa2"
+    },
+    {
+      "path": "research/jobs/B0/sol-global-critical-20261002/sol-20261002-critical-scheme.md",
+      "sha256": "8482617ecde86eb5e5dc6ef626eef57c4dd0e5c8d386c1c4957bf01d828be6b0"
+    },
+    {
+      "path": "research/jobs/B0/joint-factor-divisors/source-cross/consumer-lower-bound-20261001/review.md",
+      "sha256": "8f68ad16e3a2110af210e4ad65b00576ef65b00cd6ba77dc771c5c4f5514b7b0"
+    }
+  ],
+  "external_sources": [
+    {
+      "url": "https://stacks.math.columbia.edu/tag/02LS",
+      "retrieved_on": "2026-10-05",
+      "read_depth": "Lemma 37.44.1, full statement and proof.",
+      "adapter": "The displayed relative P1 hypersurface is projective and each fibre is the zero scheme of a nonzero homogeneous degree-seven polynomial; hence it is finite."
+    }
+  ],
+  "review_status": "See review.md; no mathematical status is promoted by this manifest.",
+  "claim_scope": "Failure of the coefficient-one finite off-fibre critical correction on one non-Keller polynomial RNS source; original Keller bound remains open.",
+  "execution": "Local exact arithmetic, one source construction; no remote compute or cluster campaign."
+}
