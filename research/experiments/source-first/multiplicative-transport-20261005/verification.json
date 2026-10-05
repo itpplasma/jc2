@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "checks": {
+    "adjoint_conjugation_terminates": 2,
+    "finite_time_pole": 1,
+    "frozen_non_nilpotence": 7,
+    "frozen_rational_flow": 1,
+    "hamiltonian_x": 4,
+    "hamiltonian_y": 4,
+    "homothety": 8,
+    "invariant_diagonal": 1,
+    "inverse_transport": 8,
+    "noncommuting_factors": 1,
+    "normalization_x": 4,
+    "normalization_y": 4,
+    "ordered_coefficient": 16,
+    "right_logarithmic_derivative": 2,
+    "source_inverse": 8,
+    "target_inverse": 8,
+    "unit_jacobian": 4,
+    "zero_divergence": 4
+  },
+  "total_checks": 87,
+  "sympy_version": "1.14.0",
+  "scope": "Four polynomial-family samples; ordered recursion through order seven; exact controls. General formulas are proved in result.md.",
+  "independent_review": "NOT RUN",
+  "repository_ci": "NOT RUN",
+  "ordered_x_coefficients": [
+    "x",
+    "-y**2",
+    "2*x**2*y",
+    "-x**4",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "ordered_y_coefficients": [
+    "y",
+    "-x**2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ]
+}

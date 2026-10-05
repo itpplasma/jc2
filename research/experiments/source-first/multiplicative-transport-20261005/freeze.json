@@ -1,0 +1,11 @@
+{
+  "read_base": "82164965f1dcf4c23ed7766c27a0f6f119e55391",
+  "scope": "Classical ordered transport on the exact Keller source and a polynomial inverse with noncomplete frozen generator; not a new JC2 proof or exclusion.",
+  "files_sha256": {
+    "result.md": "4a28a192d8247bb106a2bcee9b83d226f0ce54c84e9a015fa8a6b496fe229d19",
+    "verify.py": "cb0b65353146a4de3687803c3f08ef8eb92bff5ffb184223383020f3852046c8",
+    "verification.json": "3ae2bfab79fc75e58864288ff2aee9443f1f40a3da17e0f9d8d43f11a23145b1"
+  },
+  "independent_review": "NOT RUN",
+  "mathematical_acceptance": "UNCHANGED"
+}
