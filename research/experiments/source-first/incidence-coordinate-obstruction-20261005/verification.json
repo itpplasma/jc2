@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "checks": {
+    "all_degree_gap": 1,
+    "changed_coordinate_tjurina": 2,
+    "coprime_branch_exponents": 3,
+    "critical_image": 3,
+    "cubic_coefficient_degree": 1,
+    "forbidden_target_jacobian": 1,
+    "forbidden_target_not_unimodular": 1,
+    "full_discriminant": 3,
+    "gradient_chain_u": 2,
+    "gradient_chain_v": 2,
+    "positive_discriminant": 1,
+    "positive_incidence": 1,
+    "positive_tjurina": 1,
+    "presentation_bound_violated": 3,
+    "source_equation": 3,
+    "source_jacobian": 3,
+    "target_shear_inverse_1": 2,
+    "target_shear_inverse_2": 2,
+    "target_shear_jacobian": 2,
+    "tjurina_dimension": 3,
+    "tjurina_weighted_euler": 3,
+    "universal_cubic_discriminant": 1,
+    "zero_dimensional_tjurina_ideal": 6
+  },
+  "total_checks": 50,
+  "samples": [
+    {
+      "field_degree": 3,
+      "source_exponent": 5,
+      "branch_exponents": [
+        2,
+        15
+      ],
+      "tjurina_number": 14,
+      "incidence_bound": 12
+    },
+    {
+      "field_degree": 5,
+      "source_exponent": 9,
+      "branch_exponents": [
+        4,
+        45
+      ],
+      "tjurina_number": 132,
+      "incidence_bound": 56
+    },
+    {
+      "field_degree": 7,
+      "source_exponent": 13,
+      "branch_exponents": [
+        6,
+        91
+      ],
+      "tjurina_number": 450,
+      "incidence_bound": 132
+    }
+  ],
+  "scope": "Finite exact samples support formulas. Quantified proofs are in result.md.",
+  "independent_review": "NOT RUN",
+  "formal_kernel": "NOT RUN",
+  "repository_ci": "NOT RUN"
+}

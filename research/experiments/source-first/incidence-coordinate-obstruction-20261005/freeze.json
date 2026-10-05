@@ -1,0 +1,11 @@
+{
+  "base_commit": "8e972910f2abcd6c358fd32dbd1217781224a97a",
+  "files_sha256": {
+    "result.md": "427b3d2f935ac58eca00e9d4957b29a01727d65cdedc17830bcbe9ee3c127f6e",
+    "verify.py": "28a3f1150b8bf3d4348ab64de266fc922854adbd05f1e81cb66dfdf44b22b57b",
+    "verification.json": "2ad2a840e0e65c58f6615cbb07145a1b3e9675399e09b6b5e06c6631102501a3"
+  },
+  "scope": "Branch singularity obstruction to all-coordinate bounded target-coefficient presentations of finite rational plane covers; not a Keller theorem.",
+  "independent_review": "NOT RUN",
+  "acceptance_status": "UNCHANGED"
+}
