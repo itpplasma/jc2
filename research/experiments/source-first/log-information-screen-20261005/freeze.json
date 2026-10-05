@@ -1,0 +1,12 @@
+{
+  "read_base": "1f9ef167db4141de44fbee05932937304f3b8e12",
+  "author_claim": "Gaussian logarithmic integrability of all nonzero rational source functions; exact information-geometric adapters and their failure to force JC2",
+  "files_sha256": {
+    "result.md": "5aacba137dece771a138e6b775db8de62a7b8add2e28ac2c593c5cc840470ac9",
+    "verify.py": "1a6fa371901e385b0061a750582285e55b3fdb7c4cf69a9fdc25ff99d8c45980",
+    "verification.json": "7e0a53917efc11b579a820bc363b33e226057fdbbe26d49e49c4a44befefecd4"
+  },
+  "independent_review": "NOT RUN",
+  "acceptance": "UNCHANGED",
+  "repository_ci": "NOT RUN"
+}
