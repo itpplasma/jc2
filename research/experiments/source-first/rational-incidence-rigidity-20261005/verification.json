@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "sympy_version": "1.14.0",
+  "checks": {
+    "affine_quadratic_discriminant_degree": 1,
+    "allowed_constant_W_first": 3,
+    "allowed_constant_W_second": 3,
+    "allowed_rational_parameter": 3,
+    "allowed_source_bracket": 3,
+    "automorphism_jacobian": 3,
+    "branch_degree_six": 1,
+    "coprime_binary_pair": 9,
+    "critical_multiplicity_bound": 8,
+    "degree_two_degeneracy": 2,
+    "differentiated_incidence_u": 9,
+    "differentiated_incidence_v": 9,
+    "direct_rational_jacobian": 9,
+    "finite_double_cover_discriminant": 1,
+    "finite_double_cover_nonconstant_jacobian": 1,
+    "finite_double_cover_relation": 1,
+    "first_homogeneous_derivative": 9,
+    "fractional_linear_polynomial_case": 1,
+    "incidence": 9,
+    "nonkeller_W_first": 3,
+    "nonkeller_W_not_constant": 3,
+    "nonkeller_W_second": 3,
+    "nonkeller_rational_incidence": 3,
+    "nonkeller_source_jacobian": 3,
+    "nonzero_binary_jacobian": 9,
+    "quadratic_squareclass_odd_valuation": 1,
+    "radial_reconstruction_p": 9,
+    "radial_reconstruction_q": 9,
+    "second_homogeneous_derivative": 9,
+    "source_inverse_x": 3,
+    "source_inverse_y": 3,
+    "target_inverse_P": 3,
+    "target_inverse_Q": 3,
+    "three_dimensional_collision": 9,
+    "three_dimensional_constant_W_first": 1,
+    "three_dimensional_constant_W_second": 1,
+    "three_dimensional_incidence": 1,
+    "three_dimensional_keller_jacobian": 1,
+    "torus_W_first": 1,
+    "torus_W_second": 1,
+    "torus_constant_jacobian": 1,
+    "torus_global_polynomiality_lost": 1,
+    "torus_nonlinear_incidence": 1,
+    "two_distinct_projective_critical_values": 8,
+    "wrong_parameter_mutation_detected": 1,
+    "wronskian_identity": 8
+  },
+  "total_checks": 184,
+  "reconstruction_samples": [
+    {
+      "degree": 1,
+      "binary_jacobian": "1"
+    },
+    {
+      "degree": 2,
+      "binary_jacobian": "4*u*v"
+    },
+    {
+      "degree": 3,
+      "binary_jacobian": "9*u**2*v**2"
+    },
+    {
+      "degree": 4,
+      "binary_jacobian": "16*u**3*v**3"
+    },
+    {
+      "degree": 5,
+      "binary_jacobian": "25*u**4*v**4"
+    },
+    {
+      "degree": 7,
+      "binary_jacobian": "49*u**6*v**6"
+    },
+    {
+      "degree": 2,
+      "binary_jacobian": "2*(u**2 + 4*u*v - v**2)"
+    },
+    {
+      "degree": 3,
+      "binary_jacobian": "3*u*(u**3 + 6*u*v**2 - 2*v**3)"
+    },
+    {
+      "degree": 4,
+      "binary_jacobian": "4*u**2*(u**4 + 8*u*v**3 - 3*v**4)"
+    }
+  ],
+  "scope": "Exact rational identities and finite controls; universal proof in result.md.",
+  "independent_review": "NOT RUN",
+  "repository_ci": "NOT RUN",
+  "formal_kernel": "NOT RUN"
+}

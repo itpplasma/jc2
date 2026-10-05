@@ -1,0 +1,13 @@
+{
+  "base_commit": "414fba1f0dff9100bfa4b7b507876117f4048ef3",
+  "files_sha256": {
+    "result.md": "6cef9e97f58f9ae43ea2c3c0125b0fd176633832a7888aee86dbfd578361b14f",
+    "verify.py": "119e31d24ba588ef72ceb0ef925c3a67fbac3730fec08bfd4e8e946d40544beb",
+    "verification.json": "697c2f409c8c9fd95963d5868cbcf48547121a2dfcc0d90e4e4a26e6c3ac17d1"
+  },
+  "author_claim": "rational affine-incidence rigidity without monicity; planar rational reconstruction and degree obstruction",
+  "unproved": "existence of a nontrivial affine-incidence parameter for every noninvertible Keller pair",
+  "independent_review": "NOT RUN",
+  "mathematical_acceptance": "UNCHANGED",
+  "remote_publication": "NOT PERFORMED: this turn exposes GitHub read actions but no file/commit/ref writes; local Git DNS lookup failed"
+}
