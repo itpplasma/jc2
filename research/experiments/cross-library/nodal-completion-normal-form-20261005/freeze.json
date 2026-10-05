@@ -1,0 +1,41 @@
+{
+  "read_base": "5db784d8a6fe12232fb4f5dfb0a0d60d6f49de09",
+  "candidate_patch_method": "Concatenate git diff --no-index --binary /dev/null PATH in candidate_files order.",
+  "candidate_patch_sha256": "6eefe310a262784f027564a060a3f89b90bd3e50ee5b7fb98cc5844226def56e",
+  "candidate_files": [
+    {
+      "path": "research/experiments/cross-library/nodal-completion-normal-form-20261005/result.md",
+      "sha256": "19618877f562bce96d93352d592d3463a4b1312200cfff4eb22996b20e6749ce"
+    },
+    {
+      "path": "research/experiments/cross-library/nodal-completion-normal-form-20261005/verify.py",
+      "sha256": "3a86bd7ea5184aeccc1089329ba68190cb52baba33ed4ad0c90d1788f3354f72"
+    },
+    {
+      "path": "research/experiments/cross-library/nodal-completion-normal-form-20261005/verification.json",
+      "sha256": "67186b974c6ce89b02baa195fab71e5330f9700746ebb852a963ce750b6b005f"
+    }
+  ],
+  "sources": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/coord-20260922/bm1-r8c-b1-degree-two-line/proof.md",
+      "sha256": "f8ff4f2ed42f189da44afc1e0623d974bd003381ce74de3f13e4eb4f2bd55799"
+    },
+    {
+      "path": "docs/exact-chord-potential.md",
+      "sha256": "241b2357b623eb9c04f5b4304d8744dd274471abc3325d2b6c5744f60ed03ce9"
+    }
+  ],
+  "source_use": "Prior author packets are nearest-failure provenance, not imported proof premises. The new claims have direct algebraic proofs.",
+  "claim_scope": "All formal nodal corrections, a rational unbranched completion with genuine finite poles, and a polynomial-source irreducibility constraint. Unrestricted polynomial completion and JC2 remain open.",
+  "execution": "One local exact screen and bounded formal reconstruction checks; no remote compute or degree census.",
+  "review_status": "See independent review.md; no theorem status is promoted."
+}
