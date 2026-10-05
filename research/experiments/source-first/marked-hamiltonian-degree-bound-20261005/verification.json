@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "coefficient_field": "QQ",
+  "sympy": "1.14.0",
+  "checks": 656,
+  "host_a_range": [
+    2,
+    6
+  ],
+  "iterate_range": [
+    0,
+    6
+  ],
+  "oracle": "generic field polynomial reduction and coefficient reconstruction; direct chart differentiation",
+  "scope": "Finite supporting checks; universal claims use the proofs in result.md.",
+  "non_claims": [
+    "JC2",
+    "a polynomial Keller counterexample",
+    "e=1 from the degree inequality"
+  ]
+}

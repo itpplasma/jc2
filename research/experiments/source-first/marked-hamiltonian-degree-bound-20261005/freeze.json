@@ -1,0 +1,45 @@
+{
+  "read_base": "7c76643bcb148429e947f08e734544de4d11a15a",
+  "candidate_patch_method": "Concatenate git diff --no-index --binary /dev/null PATH in candidate_files order.",
+  "candidate_patch_sha256": "2323697e73cad7b6f456c0dc60a5e2eb1fa869776de6a31e129a9c095a945901",
+  "candidate_files": [
+    {
+      "path": "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/result.md",
+      "sha256": "56b55d57fee88c7d01847fb5b1dba67fb9cb178069802666b310a15c2010c5a7"
+    },
+    {
+      "path": "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/verify.py",
+      "sha256": "972e6ad74b3b2fe284db52d12fbc7f31fe63d3c77f58e42e243968906d9a594b"
+    },
+    {
+      "path": "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/verification.json",
+      "sha256": "452a07c7b7c5e28c246055cf08444a9ef83e8ad75590bbd074a235e3caac4da7"
+    }
+  ],
+  "sources": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md",
+      "sha256": "1049853fb4941e486af7fda0b81120e060ecdf11f8782b2b25b35cd5661c718a"
+    },
+    {
+      "path": "research/jobs/B0/source-global-sol-20261002/euler-family/all-source-audit-20261003/result.md",
+      "sha256": "a70edc32fb1241ecd34f7ea8e3d103632f3c3fcd803f25e27069c1c7e6f7ba04"
+    },
+    {
+      "path": "research/connector-20260923/y-normalizer-constraints/y_fibration_scope.md",
+      "sha256": "a7695aadadc3a261420f42a89ec47430d0f3480631cfec0ed838358dc874e3e5"
+    }
+  ],
+  "source_use": "The prior lattice and host are credited. The degree inequality and explicit finite normalization have direct proofs; no canonical status is imported.",
+  "claim_scope": "A source-degree inequality at a marked prime and a sharp whole-plane host with explicit full finite free normalization. No Keller counterexample or missing-prime exclusion.",
+  "execution": "One local exact screen; no remote compute, degree census or shared-state edit.",
+  "review_status": "See independent review.md; no theorem status is promoted."
+}
