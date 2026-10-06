@@ -1,0 +1,14 @@
+{
+  "read_base": "19bfd38753a24e31e3db7d84091c9644c451c92b",
+  "files_sha256": {
+    "result.md": "ce925fc3e56f19013d89c9fd4ba80931263496591d761b12c9186637e13d37e4",
+    "verify.py": "c1a73061a62bc72f8a3d51523f4827a86c1a610a0c6b9ae1b4749a69b7731ca8",
+    "verification.json": "4c5cdbfc54e33c3977e3d97af94dc40827ab78fd3ef29fcf4b4f9961e1957f45"
+  },
+  "claim_scope": "For every normalized plane Keller map, its canonical transport coefficient Lie algebra is finite-dimensional exactly when it is linearly conjugate to a shear. Same-family word obstruction on an explicit automorphism.",
+  "jc2_proved": false,
+  "independent_review": "NOT RUN",
+  "formal_kernel": "NOT RUN",
+  "repository_ci": "NOT RUN",
+  "mathematical_acceptance": "UNCHANGED"
+}
