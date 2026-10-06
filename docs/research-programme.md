@@ -28,6 +28,23 @@ unimodular commuting frame. The next proof must audit that redundancy before
 calling the conjunction a new rigidity mechanism. The frame/Rees screen records
 an explicit example of stopping our own preferred next idea early.
 
+## Operational change: optimize for counterexample elimination
+
+The unit of progress is no longer 'a strong theorem near an inverse consumer'.
+It is a proven reduction of the hypothetical noninvertible Keller class. Record
+what profiles existed before the theorem and which are impossible afterwards.
+A beautiful condition sufficient for invertibility is an endpoint, not a
+producer, until an independent Keller argument forces it. The same standard
+applies to formal termination, symmetry, compactness, positivity and normalizer
+stability.
+
+Whenever nonproperness is under discussion, start from the full normalization
+and an actual missing prime. Preserve the literal source, both outputs, retained
+sheets and the no-affine-ramification condition together. Non-Keller controls are
+used to identify which member of this conjunction the proof must consume next;
+they are not excuses to weaken the theorem. Genuine automorphisms are mandatory
+early falsifiers for purported necessary intermediates.
+
 ## Operational change: test the hard arrow first
 
 Use the brief screen and outcome rules in `agent/rules.md`. Before expensive

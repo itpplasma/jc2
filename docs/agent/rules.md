@@ -14,6 +14,38 @@ W16, Gaussian, energy, raw-frame, Rees, covering or other route owns JC2.
 Do not replace the old architecture with mandatory coefficient manipulations,
 a ban on scalar invariants, or a mandatory derivation-classification programme.
 
+## Win gate: shrink the counterexample class
+
+Every substantial continuation must name the surviving hypothetical class before
+and after the result. It counts as forward progress only if at least one holds:
+
+- the unrestricted target is completed, including all four inverse identities;
+- an exact noninvertible Keller pair is constructed;
+- an unconditional theorem removes a nonempty class of hypothetical noninvertible
+  Keller sources or strengthens a constraint at every actual missing prime in a
+  way that excludes at least one previously surviving profile;
+- a serious proposed producer/bridge is exactly falsified, preventing further
+  investment in that implication.
+
+A theorem of the form `X => inverse` is a CONSUMER, not progress toward JC2,
+unless the same work proves genuinely new Keller information forcing `X` on the
+surviving class. The same applies to equivalent criteria, integrability tests,
+formal inverses, finite-energy tests, symmetry criteria, termination criteria,
+and normal-form assumptions. Do not reward a longer conditional suffix.
+
+Default carrier for a proof attempt: assume an actual noninvertible Keller pair
+and, when the argument concerns nonproperness, fix an actual missing prime of its
+full normalization. Derive a contradiction or a strictly stronger invariant on
+that carrier. A route not using an unavoidable counterexample feature must state
+why it can still shrink the hypothetical class.
+
+Before developing a claimed NECESSARY condition, test it on genuine polynomial
+Keller automorphisms of unrestricted degree, including compositions of shears.
+Failure there stops the condition immediately. A non-Keller or localized control
+cannot refute an actual-Keller theorem; instead it identifies the exact Keller
+hypothesis that the next hard arrow must consume. If the continuation still does
+not use that missing hypothesis at its first hard step, stop it.
+
 ## Before a long derivation or fan-out
 
 Use a few lines in the working packet, not a new registry or framework:
@@ -62,8 +94,10 @@ allocation. This is NOT a mathematical impossibility theorem or an assertion
 that a difficult or longstanding problem is hopeless.
 
 CONTINUE: the test yields an actual new constraint, construction, repaired
-hypothesis or quantitative gain. State the changed next calculation. One useful
-result does not automatically authorize a successor lane or larger team.
+hypothesis or quantitative gain that passes the win gate above. State the
+counterexample profiles removed and the changed next calculation. A result that
+only gives a sharper detector or sufficient condition is banked but does not
+authorize a successor lane or larger team.
 
 Reopen a parked/refuted formulation only with a named new premise, a corrected
 scope, an identified defect in the control, or a genuinely different inference.

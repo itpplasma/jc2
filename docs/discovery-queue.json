@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "selection_reason": "Screen the first hard implication before building its machinery. Keep two complementary discovery questions; park repeated analytic closure variants and record the completed frame/Rees screen without making it the new route.",
+  "selection_reason": "Prioritize unavoidable counterexample geometry. A forward result must shrink the hypothetical noninvertible Keller class; conditional inverse criteria and representation changes are banked unless they come with a source-forced producer.",
   "execution": {
     "model": "Sol",
     "max_leads": 7,
@@ -11,13 +11,15 @@
       "id": "source-first",
       "kind": "explore",
       "state": "ready",
-      "question": "Which genuinely additional consequence of the full polynomial Keller hypotheses can be derived beyond the detectors and automatic frame identities already banked?",
-      "next_step": "Apply docs/agent/rules.md: state the first hard arrow, check equivalences and redundancy, retrieve its nearest control, and run one cheap discriminating calculation. Choose the representation from the mathematics; do not automatically continue Gaussian or frame/Rees machinery.",
-      "stop_when": "Stop immediately on an exact falsifier; bank an automatic or known identity; park a repeated unsupported bridge. Continue only with a named new relation or input and one concrete next calculation.",
+      "question": "Assume an actual noninvertible polynomial Keller pair and an actual missing prime of its full normalization. Which coupled source/target constraint rules out at least one surviving missing-prime profile?",
+      "next_step": "Start from the full actual carrier. Use both polynomial outputs, no affine ramification, the source-plane UFD/unit structure, and the complete missing-prime marking together. First test the coupled two-derivation valuation matrix; if it reduces to the known volume identity, stop that local route and move to a global same-source object such as the generic source projection or collision/conductor normalization. Return a theorem that removes a stated profile, or an exact falsifier.",
+      "stop_when": "Stop any continuation that only produces X=>inverse, another detector, or an equivalent termination/properness criterion. A win must finish/counterexample, exclude a nonempty hypothetical class, strengthen every actual missing-prime profile enough to remove one, or decisively kill a serious bridge.",
       "context": [
         "docs/target.md",
         "docs/agent/mathematical-contract.md",
-        "docs/early-rejection-20261005.md",
+        "docs/full-normalization-ruling.md",
+        "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md",
+        "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/result.md",
         "research/jobs/B0/failure-synthesis-20261003/result.md"
       ],
       "output": "research/experiments/source-first",
@@ -27,8 +29,8 @@
       "id": "cross-library",
       "kind": "explore",
       "state": "ready",
-      "question": "Can two independently banked facts be connected by a new actual-source implication rather than another representation of the same defect?",
-      "next_step": "Search the original idea reservoir and primary evidence. Select one concrete proposed connection, audit source maps and quantifiers, and test its first nonautomatic implication before building a consumer. Positive and counterexample directions remain allowed.",
+      "question": "Can two independently proved same-source facts combine to exclude a concrete hypothetical Keller boundary/collision profile?",
+      "next_step": "Prefer combinations that keep one actual missing prime or the full same-source collision/conductor object. State the surviving profile first, then prove a relation that removes it. Do not build a consumer whose premise is essentially properness, integrality or inverse termination.",
       "stop_when": "One executed connection, exact falsifier or identified unsupported bridge. No automatic successor lane, case census or capacity-filling list.",
       "context": [
         "docs/idea-sources.json",

@@ -7,8 +7,15 @@ execution:
 # Current research, not a predetermined proof
 
 Resolve `docs/target.md`. Current questions are in `docs/discovery-queue.json`;
-no consumer, route or notation owns the theorem. Start with the earliest
-unproved implication, not the last packet's natural sequel.
+no consumer, route or notation owns the theorem. Start with an unavoidable
+feature of a hypothetical noninvertible Keller source and prove something that
+strictly shrinks that class. Do not start from the last packet's natural sequel.
+
+A mathematical checkpoint is a forward win only if it completes JC2, gives an
+exact counterexample, excludes a nonempty class of hypothetical counterexamples,
+or kills a serious bridge cheaply. Conditional inverse criteria and equivalent
+reformulations are library endpoints unless a new source-forced producer is
+proved in the same line of work.
 
 Apply `docs/agent/rules.md` BEFORE a long proof or fan-out: retrieve the nearest
 failure, audit redundant premises and quantifiers, and run the cheapest exact

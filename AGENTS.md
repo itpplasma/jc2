@@ -21,6 +21,17 @@ there is concrete new input. Reopening needs a changed premise or inference,
 not more machinery. See `docs/agent/rules.md` and `docs/early-rejection-20261005.md`.
 Parking is not a theorem that a difficult idea or JC2 is hopeless.
 
+**Win gate.** Forward progress must do at least one of: complete the target;
+construct an exact counterexample; prove a new unconditional restriction that
+strictly removes a nonempty class of hypothetical noninvertible Keller sources;
+or decisively refute a serious proposed bridge. A new criterion of the form
+`X => inverse`, a detector, a conditional suffix, or a new representation does
+not count as progress unless the same packet also proves new Keller input forcing
+`X` on a smaller surviving counterexample class. Prefer statements about an
+actual missing prime or another unavoidable feature of every hypothetical
+counterexample. Test claimed necessary conditions on unrestricted-degree genuine
+automorphisms before investing in them.
+
 Do not turn Gaussian energy, raw polynomial frames, Rees algebras, or any other
 fresh representation into the next mandatory architecture. Scalar invariants
 and equivalent formulations are allowed when an actual argument gives leverage;

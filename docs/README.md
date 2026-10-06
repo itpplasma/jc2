@@ -5,8 +5,9 @@ Start with `../AGENTS.md` and `../PLAN.md`.
 - `target.md` fixes the unrestricted mathematical question and four inverse identities.
 - `agent/mathematical-contract.md` and `agent/repo-safety.md` fix correctness,
   provenance, ownership and resource safeguards.
-- `agent/rules.md` defines early claim screening, exact rejection scope,
-  parking/reopening, and the separate discovery/review loop.
+- `agent/rules.md` defines the win gate: substantial work must shrink the
+  hypothetical counterexample class (or finish/refute decisively), plus early
+  screening, exact rejection scope, parking/reopening and review separation.
 - `early-rejection-20261005.md` gives recent failure receipts and corrects the
   temptation to replace Gaussian architecture with mandatory raw-frame analysis.
 - `discovery-queue.json` selects current questions, not mathematical truth.
