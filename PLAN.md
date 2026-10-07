@@ -51,7 +51,7 @@ geometry or mixing incompatible E-dependent source frames.
 ## Current increment and stopping point: weighted pole descent
 
 `research/experiments/source-first/weighted-pole-descent-20261007/result.md`
-contains an author continuation of the polynomial-mate gap. It proves the
+contains an independently reconstructed continuation of the polynomial-mate gap. It proves the
 stronger fixed-frame bound `e_E <= M_E(deg G-3)` for a varying output at an
 actual missing prime. With two positive pole orders M>n it gives the sharper
 `e_E <= M_E(deg G-3)-n-1` and `2M/gcd(M,n) <= deg G`.
@@ -65,8 +65,10 @@ can depend on E; it is not asserted to adapt all missing primes simultaneously.
 
 The original `coupled-mate-gap-20261007/result.md` remains intact. Its
 reconstruction here is AUTHOR SELF-CHECK, not independent review. The new
-bounds and actual-source adapter also await fresh independent reconstruction;
-no test log, completed packet, or this plan promotes them.
+bounds, actual-source adapter and finite descent now have an independent PASS
+at f98d308de, recorded in `independent-review-20261007.md`. Sections 3–6 are
+accepted at that scope. The separate global geometry and section 6a handoff
+retain their pending/conditional status.
 
 The numerical/positive-weight continuation stops at the mixed-sign residual.
 There the cofactor space contains `XY*(X^q Y^p)^j` for arbitrarily large j,
@@ -102,7 +104,8 @@ JC2 remains open. A second filtration can be reconsidered with a faithful
 operation and preserved relations, or a concrete new whole-source producer.
 Family-039 row interpolation is banked until actual branch/jet data and its
 row bounds are produced. No mandatory successor architecture follows.
-The preceding author degree/slack/descent claims retain their pending reviews.
+The preceding global degree/slack claims retain their pending reviews; the
+weighted-pole source bounds and descent have the separate scoped PASS above.
 The proof-design habits in `docs/agent/rules.md` now specify exact loss,
 the construction's job, coupled defects, separate closure, choice order,
 equality tests and common-failure diagnosis.

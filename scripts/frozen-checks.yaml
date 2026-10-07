@@ -4229,3 +4229,17 @@ POLAR_SECOND_GRADING_SCREEN_20261007:
     research/experiments/source-first/polar-second-grading-screen-20261007/review.md: f10eb02a2d2c3716cca51b4161e9248eb3918fc48d96eb6550d8a001ad6b6679
   provenance: independent-reconstruction-and-controller-replay
   result: PASS
+
+WEIGHTED_POLE_SOURCE_DESCENT_20261007:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/weighted-pole-descent-20261007/check.py
+  cwd: .
+  date: '2026-10-07'
+  expect: 'Checks: 435; all exact regressions passed.'
+  files:
+    research/experiments/source-first/weighted-pole-descent-20261007/result.md: 4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be
+    research/experiments/source-first/weighted-pole-descent-20261007/check.py: 2c713896a5789b2c4b3444ac6a417d132438da9678c691ae1043b0e68af580d6
+    research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md: 9211ca9a850636e64a87c0071bc6a32803b5f04d41b9724feaa29c82339f7572
+  provenance: independent-reconstruction-and-controller-regression-replay
+  result: PASS

@@ -153,6 +153,24 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: WEIGHTED_POLE_SOURCE_DESCENT_20261007
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  kind: source-restriction-and-normalization
+  gate_accepted: true
+  statement: At an actual missing prime, including e=1, e<=M(deg G-3). Two positive poles satisfy n|M; explicit
+    polynomial shears strictly lower both output degrees and max pole order, terminating in an E-dependent mixed-sign
+    frame.
+  boundary: "Sections 3\u20136 independently reconstructed. Section 6a global geometric handoff stays conditional.\
+    \ This normalizes an actual source and excludes positive-pole profiles in a minimal frame; it does not close\
+    \ the mixed-sign residual or JC2."
+  proof_depends_on: []
+  review: research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md
+  source_ref: f98d308de0b668407e0e1146de8da3b29ee33974
+  checker: research/experiments/source-first/weighted-pole-descent-20261007/check.py
+  files:
+  - research/experiments/source-first/weighted-pole-descent-20261007/result.md
+  - research/experiments/source-first/weighted-pole-descent-20261007/check.py
+  - research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md
 - id: OPENAI_MATH_INGREDIENTS_20261007
   status: INDEPENDENT-PASS-WITH-SCOPE
   kind: scoped-library
