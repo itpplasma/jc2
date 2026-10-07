@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "total_checks": 119859,
+  "total_checks": 1430656,
   "scope": "Integer rearrangements only; the same-source geometric identities are proved in result.md.",
   "independent_review": "NOT RUN",
   "repository_ci": "NOT RUN"
