@@ -264,3 +264,62 @@ papers:
   access: free (arXiv)
   why: Exact Briancon polynomial and scoped all-fibres smoothness, irreducibility and generic Betti-number comparison for the full adjoint-lattice calibration.
   priority: 2
+
+- key: openai-math-stable-coordinate-20261005
+  cite: OpenAI, A stable coordinate that is not a coordinate in four variables (2026-10-05)
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-stable-coordinate-that-is-not-a-coordinate-in-four-variables-October-5-2026/stable-coordinate-four-variables.pdf
+  access: public repository PDF at pinned revision
+  why: '049: actual LND, graded domain, bundle lift and compatible second grading; tested adapter, not
+    an imported JC2 theorem'
+  priority: 2
+  sha256: 52d49d150cf01ef08c0eb878d1fde75b17125437a276a9616b4df7f1adeedcaa
+  scope_report: docs/openai-math-methods-20261007.md
+- key: openai-math-nagata-20260923
+  cite: OpenAI, Nagata's conjecture for plane curves (2026-09-23)
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Nagatas-Conjecture-for-Plane-Curves-September-23-2026/main.pdf
+  access: public repository PDF at pinned revision
+  why: '039: constructive row interpolation; missing actual Keller jet and row-bound producer'
+  priority: 2
+  sha256: 42a8897d121e2fc0bff7fe5582ea60b4b2304d706658293fb380166f46c56879
+  scope_report: docs/openai-math-methods-20261007.md
+- key: openai-math-cancellation-20260923
+  cite: OpenAI, An explicit failure of complex affine-space cancellation (2026-09-23)
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-explicit-failure-of-complex-affine-space-cancellation-September-23-2026/paper.pdf
+  access: public repository PDF at pinned revision
+  why: '047: filtration and bundle predecessor; stabilization does not supply an original-plane adapter'
+  priority: 2
+  sha256: 91a1a2f28c960cba25dd268e0f5515f0cff31463e4342098bbd89f857dd82023
+  scope_report: docs/openai-math-methods-20261007.md
+- key: openai-math-lipman-zariski-20260923
+  cite: OpenAI, A singular normal affine surface with free tangent sheaf (2026-09-23)
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-singular-normal-affine-surface-with-free-tangent-sheaf-September-23-2026/paper.pdf
+  access: public repository PDF at pinned revision
+  why: '048: free derivations versus an actual commuting frame; normalization extension remains unproved'
+  priority: 2
+  sha256: 48b1a74d3131e97b2cb8ed8f5c1d29458e8f2e92b6446d5d9d0161c4ab3612db
+  scope_report: docs/openai-math-methods-20261007.md
+- key: openai-math-exterior-sheet-20260924
+  cite: OpenAI, Etale covers with a prescribed exterior sheet (2026-09-24)
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Etale-covers-with-a-prescribed-exterior-sheet-September-24-2026/main.pdf
+  access: public repository PDF at pinned revision
+  why: '019: simultaneous sheet construction is p-adic/Berkovich; no complex-plane covering adapter'
+  priority: 2
+  sha256: 713430a73f1530f5d89cd38050c45a6bc2ccc458878a191917bb37b451b2f26a
+  scope_report: docs/openai-math-methods-20261007.md
+- key: openai-math-kaplansky-reasoning-20261006
+  cite: 'OpenAI, Kaplansky direct finiteness in characteristic two: released reasoning summary (accessed 2026-10-07)'
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/reasoning_traces/kaplansky-direct-finiteness-characteristic-two.pdf
+  access: public repository PDF at pinned revision
+  why: '197: exact forward identity and retained reverse defect; retrospective method evidence only'
+  priority: 2
+  sha256: b10deeca5a022bec37a177da8b5ab9205814c6cdbd1d45ae93553dbc1fa83a24
+  scope_report: docs/openai-math-methods-20261007.md
+
+repositories:
+- key: openai-math-20261007
+  url: https://github.com/openai/math
+  revision: adc7f1241b42e322a6451854ab7e4b4c146bf78a
+  local_checkout: /home/ert/proj/openai-math
+  license: Apache-2.0
+  scope_report: docs/openai-math-methods-20261007.md
+  acceptance: No unrestricted JC2 theorem imported; formalization coverage is manuscript-specific.

@@ -4198,3 +4198,34 @@ W16_COORDINATE_FIBRE_CONDUCTOR_AMPLIFICATION:
   provenance: gate-run
   result: PASS
   seconds: 0.47
+
+POLAR_UNIT_REALIZABILITY_20261007:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/cross-library/polar-unit-realizability-20261007/verify.py
+  cwd: .
+  date: '2026-10-07'
+  expect: '"status": "PASS"'
+  files:
+    research/experiments/cross-library/polar-unit-realizability-20261007/result.md: 69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859
+    research/experiments/cross-library/polar-unit-realizability-20261007/verify.py: 5c6064692343b22b6356e14fffc25e206ecf0995ba9e2d0d1aca8502ec188bed
+    research/experiments/cross-library/polar-unit-realizability-20261007/verification.json: aa12e09fc6834b02aed9b9f3fe031b116dd4876f404a6a07f39f2d9ec19b0f9a
+    research/experiments/cross-library/polar-unit-realizability-20261007/freeze.json: e50ae435d74f357519f50bac1e9f961dd1d56dfb812935bdf0e5ea62bf4ada72
+    research/experiments/cross-library/polar-unit-realizability-20261007/review.md: 15c98a49ff5a6e2558dc2bfebce6599e4b0f67059a8497bed615b79f9208ec39
+  provenance: independent-reconstruction-and-controller-replay
+  result: PASS
+POLAR_SECOND_GRADING_SCREEN_20261007:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/polar-second-grading-screen-20261007/verify.py
+  cwd: .
+  date: '2026-10-07'
+  expect: '"status": "PASS"'
+  files:
+    research/experiments/source-first/polar-second-grading-screen-20261007/result.md: 43fb18647bd27f595602452a1f9a8c2869466eb5be1cffdda1f90313cf78a9aa
+    research/experiments/source-first/polar-second-grading-screen-20261007/verify.py: 6b7acc17d3f43e778f9ab98046c29a288fccf5e971fdceadafa973d944b2ec40
+    research/experiments/source-first/polar-second-grading-screen-20261007/verification.json: d4d2f76c63cc6c5a898dc511a541e32c6e01c8dbcc95503a0e622cd36daa515a
+    research/experiments/source-first/polar-second-grading-screen-20261007/freeze.json: 2d1c348e5d4afc102a5702066b77d2c8b31d1afb94c3d7117e9962ba04a58649
+    research/experiments/source-first/polar-second-grading-screen-20261007/review.md: f10eb02a2d2c3716cca51b4161e9248eb3918fc48d96eb6550d8a001ad6b6679
+  provenance: independent-reconstruction-and-controller-replay
+  result: PASS

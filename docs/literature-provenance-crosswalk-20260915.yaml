@@ -111,3 +111,33 @@ high_risk_overlap_to_recheck_before_submission:
   - Arzhantsev-Petravchuk-2006
   - MacLane-Vaquie-key-polynomial-literature
   - PalomarArchive-dcposch-jc2-lean
+
+openai_math_intake_20261007:
+  project_author: controlling Codex session
+  independent_reviewer: /root/polar_realizability_audit
+  reviewer_model: gpt-6.1-sol
+  reviewer_reasoning_effort: high
+  revision: adc7f1241b42e322a6451854ab7e4b4c146bf78a
+  source: https://github.com/openai/math
+  report: docs/openai-math-methods-20261007.md
+  external_methods:
+  - OPENAI049-RIGIDITY-INTERFACE
+  - OPENAI039-ROW-INTERPOLATION
+  project_contribution: Independent scoped falsifiers and faithful source adapters; no claim of global
+    novelty or JC2 completion.
+  formalization: Read exact family scope files; no local Lean build; 049 September-24 and October-5 statements
+    are distinct.
+  strategy: Inferences from abridged public summaries; no private reasoning or model comparison inferred.
+  packets:
+  - id: POLAR_UNIT_REALIZABILITY_20261007
+    result: research/experiments/cross-library/polar-unit-realizability-20261007/result.md
+    review: research/experiments/cross-library/polar-unit-realizability-20261007/review.md
+    freeze: research/experiments/cross-library/polar-unit-realizability-20261007/freeze.json
+    scope: Refutes polar-unit sufficiency on the weakened host; does not refute any full constant-Jacobian
+      theorem or exclude Keller profiles.
+  - id: POLAR_SECOND_GRADING_SCREEN_20261007
+    result: research/experiments/source-first/polar-second-grading-screen-20261007/result.md
+    review: research/experiments/source-first/polar-second-grading-screen-20261007/review.md
+    freeze: research/experiments/source-first/polar-second-grading-screen-20261007/freeze.json
+    scope: Refutes these specified quotient and factor-closure adapters. It does not refute all second
+      filtrations or an operator constructed using additional actual missing-prime input.

@@ -129,3 +129,10 @@ Moskowicz source-degree filter. Their scope is not broadened by this historical
 comparison. Formal inverse expansions or degree reductions also need their own
 source/dimension adapters; a reduction using more variables cannot silently be
 used as a polynomial change of coordinates in the plane.
+
+## OpenAI math: constructed operation before grading
+
+Family 049 requires an actual LND, a graded domain, a proved lift and a compatible second grading. Our reviewed polar screen rejects the natural quotient operation even on automorphisms. Family 039 offers constructive row interpolation once its actual sample and row-bound inputs are proved. Families 048/047 locate extension and original-source recovery gaps.
+
+See [the source and method audit](openai-math-methods-20261007.md), the statement
+ledger and `literature-provenance-crosswalk-20260915.yaml`.

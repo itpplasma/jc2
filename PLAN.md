@@ -83,6 +83,30 @@ The missing theorem is a global incompatibility forced by the mixed-sign escape;
 none is supplied. Section 7 states its control and stop conditions and distinguishes
 it from the already refuted unsigned off-fibre critical-budget repair.
 
+## OpenAI math intake and executed transfer
+
+The [source and method audit](docs/openai-math-methods-20261007.md) records the
+local clone, pinned primary references, formalization scopes and strategy
+inferences. Two packets passed fresh independent reconstruction:
+
+- [Polar unit realizability](research/experiments/cross-library/polar-unit-realizability-20261007/result.md):
+  a non-Keller degree-eight pair has the complete polar unit identity and an
+  actual mixed-sign unramified missing prime on its full normalization.
+- [Second-grading screen](research/experiments/source-first/polar-second-grading-screen-20261007/result.md):
+  the natural Hamiltonians need not act on the polar quotient even for
+  arbitrary-degree two-shear automorphisms. The specified ordinary-degree
+  degeneration loses its domain; compatible weights do not supply LND closure.
+
+These reject serious weakened bridges and exclude no full Keller profiles.
+JC2 remains open. A second filtration can be reconsidered with a faithful
+operation and preserved relations, or a concrete new whole-source producer.
+Family-039 row interpolation is banked until actual branch/jet data and its
+row bounds are produced. No mandatory successor architecture follows.
+The preceding author degree/slack/descent claims retain their pending reviews.
+The proof-design habits in `docs/agent/rules.md` now specify exact loss,
+the construction's job, coupled defects, separate closure, choice order,
+equality tests and common-failure diagnosis.
+
 Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
 `--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve
 ownership separately. Capacity is a ceiling, not a target. Seven leads and 49

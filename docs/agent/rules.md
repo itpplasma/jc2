@@ -120,6 +120,41 @@ statement whose premise includes an actual missing prime. Passing either test
 is not proof. Retain the distinction between local/formal compatibility and
 global polynomial realization; neither is a substitute for the other.
 
+## Design the construction around the exact loss
+
+The [OpenAI math source audit](../openai-math-methods-20261007.md) motivates
+these proof-design habits. They supplement the gates above; they prescribe no
+particular representation, scalar invariant or number of failed attempts.
+
+- Write the deficit precisely. For mixed weights, multiplication by
+  `Z=X^q Y^p` costs zero weight, leaving an infinite same-weight tower. A
+  proposed second filtration needs to give Z positive cost while preserving
+  the actual ring, relations and operation used in the argument.
+- Give temporary structure a specific job. An elaborate construction is
+  justified when it supplies a comparison, cancellation or constraint that
+  survives on the original source. Its size alone neither justifies nor
+  disqualifies it. Prove the transport before using its leading component.
+- Seek exact defects when useful, and keep their signed or coupled information
+  until its loss is justified. A determinant, unit identity or norm may be
+  automatic; name the additional full-Keller input that forces the contradiction.
+- Separate construction from closure. Producing a filtered object is one
+  theorem; forcing its defect to vanish, have an impossible sign, or satisfy
+  rigidity is another. Keep the first missing producer visible.
+- Record choice order and dependence. A prime-dependent source frame, target
+  combination, compactification and filtration cannot be optimized later as
+  though chosen independently. Transport the fixed pair and prime explicitly.
+- Examine equality profiles when a sharp bound offers structural leverage.
+  Test them against arbitrary-degree source automorphisms and the nearest
+  non-Keller sharp host before calling them forbidden.
+- When different variants fail at the same loss, retrieve that common failure
+  before improving the estimate again. Reopening needs a new premise or an
+  inference that repairs the loss; no fixed failure quota requires a redesign.
+
+These are inferences from released summaries and specified proof sections.
+They do not certify external headline theorems or establish a model comparison.
+The reviewed polar transfer screens also show that adding a degree cannot
+supply a missing quotient operation, local nilpotence or a graded domain.
+
 ## Before a long derivation or fan-out
 
 Use a few lines in the working packet, not a new registry or framework:

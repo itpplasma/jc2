@@ -568,3 +568,19 @@ Schütt--Shioda `eeac47d53b52e96a1d2457a131dcce474332dd6b226e4dcd944575e995aa44b
 Primary Stacks HTML for Section 53.12 (tag 0C1B) and Lemma 53.12.4 (tag 0C1F) was read for the tame differential/Riemann-Hurwitz calculation used in the moving-cover-transport proof. The finite-etale affine-line consequence is reconstructed there; no new Keller theorem is imported from it.
 
 T. Shioda, *Mordell-Weil lattices for higher genus fibration*, Proc. Japan Acad. Ser. A 68 (1992), 247-250, [DOI](https://doi.org/10.3792/pjaa.68.247). Author-uploaded primary text: introduction (rational-point and trivial-trace hypotheses), height construction and Theorem 2.4 read selectively; not a full reconstruction of every statement. The attempted direct PDF fetch did not succeed in this pass. The existing integral multisection normalization is retained, not replaced by an assumed rational point. No independent upper budget follows merely by citing the pairing.
+
+## OpenAI math intake, 2026-10-07
+
+The [source and method audit](openai-math-methods-20261007.md) pins the local
+clone to `adc7f1241b42e322a6451854ab7e4b4c146bf78a` and separates read statements,
+reconstructed mechanisms, formalization catalogue scope and actual JC2 adapters.
+The six primary PDF records are in `literature-manifest.yaml`; the statement
+interfaces are `OPENAI039-ROW-INTERPOLATION`, `OPENAI049-RIGIDITY-INTERFACE`,
+`OPENAI048-FREE-TANGENT-CLAIM`, `OPENAI047-CANCELLATION-SCOPE` and
+`OPENAI019-EXTERIOR-SHEET-SCOPE` in `literature-statements.yaml`.
+
+Family 049 supplied a concrete two-grading experiment, family 039 supplied
+constructive interpolation, and 048/047 supplied extension/stabilization warnings.
+The two executed transfer screens have pinned independent reviews in the proof
+graph. No classical JC2 result was found; no external whole theorem is accepted
+merely from the catalogue or a neighboring Lean formalization.

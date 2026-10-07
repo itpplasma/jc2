@@ -232,3 +232,10 @@ literature-statements entries. The uploaded critique's 25-item bibliography
 was not exhaustively reverified by this session, and an identifier match is
 not a theorem import.
 <!-- END JC2-CRITICAL-REVIEW-20260920 -->
+
+## OpenAI math source screen, 2026-10-07
+
+The pinned collection screen found no manuscript claiming classical JC2. Two independently reconstructed project packets decisively reject specified polar-unit and Hamiltonian-quotient bridges. They exclude no full Keller counterexample class. External mechanisms are attributed, formalization scopes are separated and no global novelty claim is made.
+
+See [the source and method audit](openai-math-methods-20261007.md), the statement
+ledger and `literature-provenance-crosswalk-20260915.yaml`.

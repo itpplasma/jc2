@@ -12,7 +12,7 @@
       "kind": "explore",
       "state": "ready",
       "question": "Which new same-source relation excludes a profile surviving the global degree-field slack and the author mixed-sign source reduction?",
-      "next_step": "Preserve and independently reconstruct the concurrent global-degree-field-slack packet, which gives mu<=d-3 with explicit boundary corrections. Freshly reconstruct weighted-pole-descent-20261007 before using its stronger local bounds or cofactor adapter; author self-check is not independent review. Its section 6a supplies an algebraic handoff, not acceptance of the global geometry. The positive-weight/degree continuation stops at a mixed-sign source frame, which can depend on E. Proposed pivot: retain all components and infinity branches of G_Y=0 and the actual restrictions of H,H_X,H_Y; ask whether the mixed-sign escape forces an incompatible global unit divisor or a retained critical point. The unit identity and initial control calibration are starting data, not a producer. Retrieve nearest polar/unit failures first; do not revive an unsigned conductor/critical-length bound.",
+      "next_step": "Preserve and independently reconstruct the concurrent global-degree-field-slack packet, which gives mu<=d-3 with explicit boundary corrections. Freshly reconstruct weighted-pole-descent-20261007 before using its stronger local bounds or cofactor adapter; author self-check is not independent review. Its section 6a supplies an algebraic handoff, not acceptance of the global geometry. The positive-weight/degree continuation stops at a mixed-sign source frame, which can depend on E. Proposed pivot: retain all components and infinity branches of G_Y=0 and the actual restrictions of H,H_X,H_Y; ask whether the mixed-sign escape forces an incompatible global unit divisor or a retained critical point. The unit identity and initial control calibration are starting data, not a producer. Retrieve nearest polar/unit failures first; do not revive an unsigned conductor/critical-length bound. The independently reviewed polar-unit-realizability control shows that the complete polar unit identity can already be realized by a polynomial non-Keller mate on its full degree-eight normalization. The reviewed family-049 screen rejects the natural Hamiltonian quotient adapter and the specified ordinary-degree degeneration. Reopen a second-filtration attempt only with a defined faithful operation and preserved relations, or another concrete whole-J producer; do not polish an unproduced coefficient contradiction.",
       "stop_when": "The current numerical and positive-weight refinement is parked at its explicit mixed-sign gap. Reopen it only with new source-forced input. Stop the proposed global pivot if it yields only a unit/norm identity, total divisor degree zero, an unproduced sign/vanishing condition, or X=>inverse. No automatic case tree, new lane, worker fan-out or mandatory polar-curve architecture follows.",
       "context": [
         "docs/target.md",
@@ -27,7 +27,12 @@
         "research/experiments/source-first/weighted-pole-descent-20261007/result.md",
         "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-review.md",
         "research/experiments/cross-library/off-fibre-critical-budget-20261005/result.md",
-        "research/jobs/B0/failure-synthesis-20261003/result.md"
+        "research/jobs/B0/failure-synthesis-20261003/result.md",
+        "docs/openai-math-methods-20261007.md",
+        "research/experiments/cross-library/polar-unit-realizability-20261007/result.md",
+        "research/experiments/cross-library/polar-unit-realizability-20261007/review.md",
+        "research/experiments/source-first/polar-second-grading-screen-20261007/result.md",
+        "research/experiments/source-first/polar-second-grading-screen-20261007/review.md"
       ],
       "output": "research/experiments/source-first",
       "workers": 1
@@ -37,12 +42,15 @@
       "kind": "explore",
       "state": "ready",
       "question": "Can two independently proved same-source facts combine to exclude a concrete hypothetical Keller boundary/collision profile?",
-      "next_step": "Prefer combinations that keep one actual missing prime or the full same-source collision/conductor object. State the surviving profile first, then prove a relation that removes it. Do not build a consumer whose premise is essentially properness, integrality or inverse termination.",
+      "next_step": "Prefer combinations that keep one actual missing prime or the full same-source collision/conductor object. State the surviving profile first, then prove a relation that removes it. Do not build a consumer whose premise is essentially properness, integrality or inverse termination. Family-039 row interpolation is banked at its exact scope; apply only after constructing the actual coupled branch/jet data and proving its row-tail bound. Strategy lessons are optional tools, not a successor campaign.",
       "stop_when": "One executed connection, exact falsifier or identified unsupported bridge. No automatic successor lane, case census or capacity-filling list.",
       "context": [
         "docs/idea-sources.json",
         "docs/early-rejection-20261005.md",
-        "docs/breakthrough-methods-20261004.md"
+        "docs/breakthrough-methods-20261004.md",
+        "docs/openai-math-methods-20261007.md",
+        "research/experiments/cross-library/polar-unit-realizability-20261007/result.md",
+        "research/experiments/source-first/polar-second-grading-screen-20261007/result.md"
       ],
       "output": "research/experiments/cross-library",
       "workers": 1

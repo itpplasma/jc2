@@ -1179,3 +1179,71 @@ statements:
   hypotheses: "A field k of characteristic zero; a k-algebra endomorphism f=(p,q) with Jac(p,q) in k*; n=deg_y(p), r=deg_y(q), u=deg_x(lc_y(p)), v=deg_x(lc_y(q)), A=gcd(n,u), C=gcd(r,v), uv!=0; writing n=A*n_tilde, u=A*u_tilde, r=C*r_tilde, v=C*v_tilde, assume u_tilde=v_tilde and n_tilde=r_tilde."
   statement: "If at least one of A,C belongs to {1,4} union the prime numbers, or gcd(A,C) belongs to {1,2}, then f is an automorphism of k[x,y]."
   caveats: "The normalized matching and uv!=0 hypotheses are essential to this stated result. Apply it to the actual polynomial pair in one fixed source coordinate frame; chart or normalization degrees alone do not establish these hypotheses."
+
+- id: OPENAI039-ROW-INTERPOLATION
+  paper: openai-math-nagata-20260923
+  cite: build/sections/04-interpolation.tex, Lemma lem:interpolation
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Nagatas-Conjecture-for-Plane-Curves-September-23-2026/main.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: 'A finite set of distinct points (j,K); integers m,q>=1; row sizes N_K<=m and #{K:N_K>=t}<=q(m-t+1)
+    for every 1<=t<=m.'
+  statement: Evaluation of K^ell j^b with 0<=b<m and 0<=ell<q(m-b) spans all functions on the set.
+  caveats: Abstract lemma reconstructed locally; whole Nagata theorem not audited. Keller branches require
+    actual sampling/jet data and proved row-tail bounds; very-general-point hypotheses are not available.
+  scope_report: docs/openai-math-methods-20261007.md
+  uses: []
+- id: OPENAI049-RIGIDITY-INTERFACE
+  paper: openai-math-stable-coordinate-20261005
+  cite: build/source/sections/03-filtration.tex, 04-bundle.tex, 05-rigidity.tex, Proposition prop:rigidity
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-stable-coordinate-that-is-not-a-coordinate-in-four-variables-October-5-2026/stable-coordinate-four-variables.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: A constructed LND; the specified separated filtration with graded domain; the proved line-bundle
+    lift preserving fiber weights; the compatible auxiliary grading on the specified host.
+  statement: The attributed rigidity argument uses factorial closure of the LND kernel and a two-chart
+    intersection to exclude the required negative-weight coefficient.
+  caveats: This is an external mechanism interface, not acceptance of the whole stable-coordinate counterexample.
+    September-24 Lean scope does not cover October-5. Natural JC2 Hamiltonians need not descend to the
+    polar quotient or be locally nilpotent.
+  scope_report: docs/openai-math-methods-20261007.md
+  uses: []
+- id: OPENAI048-FREE-TANGENT-CLAIM
+  paper: openai-math-lipman-zariski-20260923
+  cite: Introduction and proof overview
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-singular-normal-affine-surface-with-free-tangent-sheaf-September-23-2026/paper.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: The paper constructs a normal affine complex surface with singular points.
+  statement: The paper claims its rank-two derivation module is free, while distinguishing the stronger
+    locally commuting-frame hypothesis.
+  caveats: Whole construction and cited commuting-frame smoothness theorem are not independently imported.
+    JC2 derivations on S and L have not been shown to preserve full A.
+  scope_report: docs/openai-math-methods-20261007.md
+  uses: []
+- id: OPENAI047-CANCELLATION-SCOPE
+  paper: openai-math-cancellation-20260923
+  cite: Introduction; lean/docs/047.md
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-explicit-failure-of-complex-affine-space-cancellation-September-23-2026/paper.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: The specified constructed affine fourfold over C.
+  statement: The paper claims the specified fourfold is not affine four-space although its product with
+    affine one-space is affine five-space.
+  caveats: Formalization catalogue scope was read, not built locally; stable-coordinate and general lifting
+    consequences are excluded. No theorem about plane Keller sources is imported.
+  scope_report: docs/openai-math-methods-20261007.md
+  uses: []
+- id: OPENAI019-EXTERIOR-SHEET-SCOPE
+  paper: openai-math-exterior-sheet-20260924
+  cite: build/sections/01-statement.tex, Theorem thm:exterior
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Etale-covers-with-a-prescribed-exterior-sheet-September-24-2026/main.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: The specified p-adic/Berkovich base with deleted disks and p-divisible covering components.
+  statement: The paper constructs an etale cover with its specified exterior sheet and simultaneous disk
+    conditions.
+  caveats: Statement screen only. The base and disk hypotheses cannot be replaced by a complex polynomial
+    plane.
+  scope_report: docs/openai-math-methods-20261007.md
+  uses: []

@@ -1,70 +1,84 @@
 #!/usr/bin/env python3
-"""Author regression tests, not an independent mathematics review."""
+"""Run current query regressions and independent malformed-graph fixtures.
+
+The former runner imported removed diagnostics/tree APIs and failed before any
+check ran. Graph structure now belongs to proof_graph_integrity.inspect; query
+behavior belongs to the temporary-Git suite in tests/test_proof_context.py.
+These checks certify tool behavior, not mathematics.
+"""
+import importlib.util
+from pathlib import Path
 import unittest
-from _proof_context_graph import index_nodes, diagnostics, dependency_closure, render_tree
+
+from _proof_context_graph import index_nodes
+from proof_graph_integrity import inspect, load
+
+# Retain the standalone entry point while running the authoritative query suite.
+QUERY_TESTS = Path(__file__).resolve().parents[1] / 'tests/test_proof_context.py'
+SPEC = importlib.util.spec_from_file_location('current_query_tests', QUERY_TESTS)
+MODULE = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+QueryTests = MODULE.QueryTests
+
 
 class Integrity(unittest.TestCase):
-    def node(self,name,status='OPEN',deps=None):
-        return {'id':name,'status':status,'statement':name,'depends_on':deps or []}
-    def test_misplaced_visible_without_promotion(self):
-        b=self.node('B','INDEPENDENT-PASS-WITH-SCOPE')
-        data={'nodes':[self.node('A',deps=['B'])],'blocked_inferences':[b,{'inference':'noetherian => bounded poles'}]}
-        nodes=index_nodes(data)
-        self.assertEqual(dependency_closure({'A'},nodes,-1),{'A','B'})
-        self.assertEqual(nodes['B']['status'],'INDEPENDENT-PASS-WITH-SCOPE')
-        self.assertEqual(diagnostics(data,nodes)['misplaced_node_records'],['B'])
-        self.assertFalse(diagnostics(data,nodes)['dependency_certificate'])
-    def test_unknown_dependency_fails(self):
-        data={'nodes':[self.node('A',deps=['MISSING'])]}
-        nodes=index_nodes(data)
-        self.assertEqual(len(diagnostics(data,nodes)['unknown_dependencies']),1)
-        with self.assertRaisesRegex(ValueError,'unknown dependency'):
-            dependency_closure({'A'},nodes,1)
-    def test_duplicate_fails(self):
-        with self.assertRaisesRegex(ValueError,'duplicate'):
-            index_nodes({'nodes':[self.node('A'),self.node('A')]})
-    def test_cross_container_duplicate_fails(self):
-        with self.assertRaisesRegex(ValueError,'duplicate'):
-            index_nodes({'nodes':[self.node('A')],'blocked_inferences':[self.node('A')]})
-    def test_missing_root_reported(self):
-        data={'nodes':[self.node('A')],'metadata':{'primary_frontier':'ABSENT'}}
-        self.assertEqual(diagnostics(data,index_nodes(data))['unknown_metadata_roots'],{'primary_frontier':'ABSENT'})
-    def test_transitive_missing_not_silently_lost(self):
-        nodes=index_nodes({'nodes':[self.node('A',deps=['B']),self.node('B',deps=['MISSING'])]})
-        with self.assertRaisesRegex(ValueError,'MISSING'):
-            dependency_closure({'A'},nodes,-1)
-    def test_typed_dependencies_and_cycle_terminate(self):
-        a=self.node('A'); a['applicability_depends_on']=['B']
-        nodes=index_nodes({'nodes':[a,self.node('B',deps=['A'])]})
-        self.assertEqual(dependency_closure({'A'},nodes,-1),{'A','B'})
-    def test_bad_dependency_shape_rejected(self):
-        a=self.node('A'); a['depends_on']='B'
-        with self.assertRaisesRegex(ValueError,'list'):
-            diagnostics({'nodes':[a]},index_nodes({'nodes':[a]}))
-    def test_tree_marks_shared_subtree_and_depth_limit(self):
-        # Hand-built DAG oracle: A has two routes to the same scoped source D.
-        data={'nodes':[self.node('A','OPEN',['B','C']),
-                       self.node('B','AUTHOR-PROOF',['D']),
-                       self.node('C','CONDITIONAL',['D']),
-                       self.node('D','INDEPENDENT-PASS-WITH-SCOPE')]}
-        text=render_tree({'A'},index_nodes(data),2)
-        self.assertIn('`D` [INDEPENDENT-PASS-WITH-SCOPE]',text)
-        self.assertIn('↩ see `D`',text)
-        shallow=render_tree({'A'},index_nodes(data),0)
-        self.assertIn('2 direct / 3 total dependency node(s) omitted at depth limit',shallow)
-    def test_tree_marks_cycles_and_rejects_hidden_unknown_dependency(self):
-        cyclic=index_nodes({'nodes':[self.node('A',deps=['B']),self.node('B',deps=['A'])]})
-        self.assertIn('↻ cycle to `A`',render_tree({'A'},cyclic,-1))
-        self_cycle=index_nodes({'nodes':[self.node('A',deps=['A'])]})
-        self.assertIn('↻ cycle to `A`',render_tree({'A'},self_cycle,-1))
-        unknown=index_nodes({'nodes':[self.node('A',deps=['B']),self.node('B',deps=['MISSING'])]})
-        with self.assertRaisesRegex(ValueError,'MISSING'):
-            render_tree({'A'},unknown,0)
-    def test_tree_prints_recorded_source_and_review(self):
-        node=self.node('A')
-        node.update(file='research/proof.md',review='research/review.md')
-        text=render_tree({'A'},index_nodes({'nodes':[node]}),0)
-        self.assertIn('source: `research/proof.md`',text)
-        self.assertIn('review: `research/review.md`',text)
+    def node(self, name, deps=None):
+        return {'id': name, 'status': 'OPEN', 'statement': name,
+                'depends_on': deps or [], 'files': []}
 
-if __name__=='__main__': unittest.main()
+    def test_misplaced_record_visible_but_rejected(self):
+        data = {'nodes': [self.node('A', ['B'])],
+                'blocked_inferences': [self.node('B')]}
+        self.assertIn('B', index_nodes(data))
+        audit = inspect(data)
+        self.assertEqual(audit['misplaced_nodes'], ['B'])
+        self.assertTrue(any('unresolved dependency' in e for e in audit['errors']))
+        self.assertFalse(audit['mathematical_certification'])
+
+    def test_unknown_dependency_rejected(self):
+        audit = inspect({'nodes': [self.node('A', ['MISSING'])]})
+        self.assertEqual(audit['errors'], ["A: unresolved dependency 'MISSING'"])
+
+    def test_duplicate_node_rejected(self):
+        data = {'nodes': [self.node('A'), self.node('A')]}
+        with self.assertRaisesRegex(ValueError, '[Dd]uplicate'):
+            index_nodes(data)
+        self.assertIn('duplicate node id: A', inspect(data)['errors'])
+
+    def test_cross_container_duplicate_rejected(self):
+        data = {'nodes': [self.node('A')],
+                'blocked_inferences': [self.node('A')]}
+        with self.assertRaisesRegex(ValueError, '[Dd]uplicate'):
+            index_nodes(data)
+        self.assertIn('id in both nodes and blocked_inferences: A',
+                      inspect(data)['errors'])
+
+    def test_missing_root_rejected(self):
+        data = {'nodes': [self.node('A')],
+                'metadata': {'primary_frontier': 'ABSENT'}}
+        self.assertIn('declared root is not a node: ABSENT', inspect(data)['errors'])
+
+    def test_cycle_rejected(self):
+        data = {'nodes': [self.node('A', ['B']), self.node('B', ['A'])]}
+        self.assertTrue(any('dependency cycle' in e for e in inspect(data)['errors']))
+
+    def test_bad_dependency_shape_rejected(self):
+        node = self.node('A'); node['depends_on'] = 'B'
+        self.assertIn('A: depends_on is not a list', inspect({'nodes': [node]})['errors'])
+
+    def test_duplicate_yaml_key_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'duplicate YAML mapping key'):
+            load('nodes: []\nnodes: []\n')
+
+    def test_acyclic_shared_dependency_has_no_error(self):
+        # A has two routes to D: this is a DAG, not a cycle or AND-proof claim.
+        data = {'nodes': [self.node('A', ['B', 'C']), self.node('B', ['D']),
+                          self.node('C', ['D']), self.node('D')]}
+        audit = inspect(data)
+        self.assertEqual(audit['errors'], [])
+        self.assertEqual(audit['nodes'], 4)
+        self.assertFalse(audit['mathematical_certification'])
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,21 @@
+{
+  "read_base": "c9dcfb11dc3c7db1e3db028f6c02400ac98fe47f",
+  "candidate_patch_method": "Concatenate git diff --no-index --binary /dev/null PATH in candidate_files order.",
+  "candidate_patch_sha256": "ef0a9aec200a52d5432178234db77adccfbfd3b52f999aec4a81f4ef6dee0c19",
+  "candidate_files": [
+    {
+      "path": "research/experiments/source-first/polar-second-grading-screen-20261007/result.md",
+      "sha256": "43fb18647bd27f595602452a1f9a8c2869466eb5be1cffdda1f90313cf78a9aa"
+    },
+    {
+      "path": "research/experiments/source-first/polar-second-grading-screen-20261007/verify.py",
+      "sha256": "6b7acc17d3f43e778f9ab98046c29a288fccf5e971fdceadafa973d944b2ec40"
+    },
+    {
+      "path": "research/experiments/source-first/polar-second-grading-screen-20261007/verification.json",
+      "sha256": "d4d2f76c63cc6c5a898dc511a541e32c6e01c8dbcc95503a0e622cd36daa515a"
+    }
+  ],
+  "external_commit": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "claim_scope": "Exact rejection of the Hamiltonian polar-quotient adapter and a scoped secondary-filtration loss test; no Keller exclusion."
+}

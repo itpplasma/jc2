@@ -153,6 +153,48 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: POLAR_UNIT_REALIZABILITY_20261007
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  kind: scoped-falsifier
+  gate_accepted: true
+  statement: Nonsingularity of G is equivalent to existence of a polynomial H with J(G,H)=1 mod G_Y. An
+    explicit degree-eight non-Keller pair retains the complete polar unit identity, polynomial derivatives
+    and an actual mixed-sign unramified missing prime on its full normalization.
+  boundary: Refutes polar-unit sufficiency on the weakened host; does not refute any full constant-Jacobian
+    theorem or exclude Keller profiles. JC2 remains OPEN.
+  proof_depends_on: []
+  review: research/experiments/cross-library/polar-unit-realizability-20261007/review.md
+  source_ref: c9dcfb11dc3c7db1e3db028f6c02400ac98fe47f
+  source_patch_sha256: f95b0d0ab164a88fa7ad72c09d2ea6df250d5f83e635cc3d628f3ac77140eaeb
+  checker: research/experiments/cross-library/polar-unit-realizability-20261007/verify.py
+  method_reference: docs/openai-math-methods-20261007.md
+  files:
+  - research/experiments/cross-library/polar-unit-realizability-20261007/result.md
+  - research/experiments/cross-library/polar-unit-realizability-20261007/verify.py
+  - research/experiments/cross-library/polar-unit-realizability-20261007/verification.json
+  - research/experiments/cross-library/polar-unit-realizability-20261007/freeze.json
+  - research/experiments/cross-library/polar-unit-realizability-20261007/review.md
+- id: POLAR_SECOND_GRADING_SCREEN_20261007
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  kind: scoped-falsifier
+  gate_accepted: true
+  statement: For nonsingular G, its Hamiltonian preserves (G_Y) iff G_Y divides G_YY. Both natural Hamiltonians
+    fail on unbounded two-shear automorphisms. The specified ordinary-degree degeneration loses the domain,
+    and general homogeneous Hamiltonians lack LND factorial closure.
+  boundary: Refutes these specified quotient and factor-closure adapters. It does not refute all second
+    filtrations or an operator constructed using additional actual missing-prime input. JC2 remains OPEN.
+  proof_depends_on: []
+  review: research/experiments/source-first/polar-second-grading-screen-20261007/review.md
+  source_ref: c9dcfb11dc3c7db1e3db028f6c02400ac98fe47f
+  source_patch_sha256: ef0a9aec200a52d5432178234db77adccfbfd3b52f999aec4a81f4ef6dee0c19
+  checker: research/experiments/source-first/polar-second-grading-screen-20261007/verify.py
+  method_reference: docs/openai-math-methods-20261007.md
+  files:
+  - research/experiments/source-first/polar-second-grading-screen-20261007/result.md
+  - research/experiments/source-first/polar-second-grading-screen-20261007/verify.py
+  - research/experiments/source-first/polar-second-grading-screen-20261007/verification.json
+  - research/experiments/source-first/polar-second-grading-screen-20261007/freeze.json
+  - research/experiments/source-first/polar-second-grading-screen-20261007/review.md
 - id: B0_CENTER_TRANSPORT_20261003
   status: OPEN
   kind: author-result

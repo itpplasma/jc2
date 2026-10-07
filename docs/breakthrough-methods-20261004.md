@@ -160,3 +160,10 @@ sometimes it is a sharpened old method, an exact order, a missing compactness
 lemma, or a better choice of auxiliary data. For this repo, replace categorical
 novelty requirements by a test of NEW MATHEMATICAL INFORMATION, and keep source
 adapters, scope, review and proof completion separate.
+
+## OpenAI math: exact loss and a construction that pays for it
+
+The public summaries suggest identifying a precise deficit, building an object that compensates for it, extracting an exact defect and then proving closure separately. Treat repeated common failure as evidence about the representation. These are source-scoped inferences, not proof that headline claims are correct or a mandatory architecture. The executed family-049 transfer and its rejected adapters are independently reviewed.
+
+See [the source and method audit](openai-math-methods-20261007.md), the statement
+ledger and `literature-provenance-crosswalk-20260915.yaml`.
