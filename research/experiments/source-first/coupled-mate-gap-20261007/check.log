@@ -1,0 +1,8 @@
+Python 3.13.5; SymPy 1.14.0
+check.py sha256=e87b547e1456a72c5515a96a8817842d3207458e59bd21b7f6c3d50a5663c9ae
+PASS: local coupled determinant/commutator controls; exactly one nonpolynomial entry
+PASS: two-shear automorphisms, four inverse identities and mate subtraction
+PASS: sharp whole-plane non-Keller hosts and their retained-Jacobian defect
+PASS: exact coefficient oracle rejects a mate of degree <=6; positive control passes
+PASS: multiplicity-sensitive support bound; strict gain is always positive
+All exact regression controls passed. Universal proof is in result.md; review remains pending.

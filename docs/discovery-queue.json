@@ -12,7 +12,7 @@
       "kind": "explore",
       "state": "ready",
       "question": "Assume an actual noninvertible polynomial Keller pair and an actual missing prime of its full normalization. Which coupled source/target constraint rules out at least one surviving missing-prime profile?",
-      "next_step": "Start from the full actual carrier. Use both polynomial outputs, no affine ramification, the source-plane UFD/unit structure, and the complete missing-prime marking together. First test the coupled two-derivation valuation matrix; if it reduces to the known volume identity, stop that local route and move to a global same-source object such as the generic source projection or collision/conductor normalization. Return a theorem that removes a stated profile, or an exact falsifier.",
+      "next_step": "The coupled-mate-gap packet reconstructs the local determinant tautology and gives an author proof of e_E <= M_E(deg G-2)-1, with a multiplicity-sensitive refinement. Independently reconstruct sections 3--5 before using it downstream. Then seek new same-source polynomial-mate information that removes a profile still allowed by the refined bound. Do not repeat determinant cancellation alone, assume proper-power tops are impossible, or substitute an inverse criterion for its producer.",
       "stop_when": "Stop any continuation that only produces X=>inverse, another detector, or an equivalent termination/properness criterion. A win must finish/counterexample, exclude a nonempty hypothetical class, strengthen every actual missing-prime profile enough to remove one, or decisively kill a serious bridge.",
       "context": [
         "docs/target.md",
@@ -20,6 +20,8 @@
         "docs/full-normalization-ruling.md",
         "research/jobs/W16/normalization-exact-j-defect/derivation-boundary-lattice/result.md",
         "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/result.md",
+        "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/review.md",
+        "research/experiments/source-first/coupled-mate-gap-20261007/result.md",
         "research/jobs/B0/failure-synthesis-20261003/result.md"
       ],
       "output": "research/experiments/source-first",

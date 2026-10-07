@@ -32,6 +32,15 @@ actual missing prime or another unavoidable feature of every hypothetical
 counterexample. Test claimed necessary conditions on unrestricted-degree genuine
 automorphisms before investing in them.
 
+**Full-conjunction gate.** Keep the whole source S=C[x,y], both polynomial
+outputs, the SAME constant Jacobian, and the actual full normalization together.
+At a missing prime do not silently assume e>1. A non-Keller sharp host must be
+met by a new step using precisely its absent Keller hypothesis. A unit matrix
+determinant and its differentiated cancellations may just be the volume
+identity; all four entries being polynomials in the same x,y cannot be dropped.
+Stop at the first missing producer, not after polishing its conditional suffix.
+See the full-conjunction and local-coupling tests in `docs/agent/rules.md`.
+
 Do not turn Gaussian energy, raw polynomial frames, Rees algebras, or any other
 fresh representation into the next mandatory architecture. Scalar invariants
 and equivalent formulations are allowed when an actual argument gives leverage;

@@ -33,6 +33,14 @@ surviving class. The same applies to equivalent criteria, integrability tests,
 formal inverses, finite-energy tests, symmetry criteria, termination criteria,
 and normal-form assumptions. Do not reward a longer conditional suffix.
 
+Progress labels, when used, describe research value rather than acceptance:
+GREEN is a proved source-forced exclusion or stronger universal missing-prime
+constraint with a stated excluded profile; YELLOW is a decisive scoped falsifier;
+RED is an unproduced `X => inverse` objective. Author-only results remain pending
+independent review regardless of a proposed progress label. Identify the exact
+prior bound improved; numerical profiles allowed by that bound need not have
+survived every theorem elsewhere or have a known Keller realization.
+
 Default carrier for a proof attempt: assume an actual noninvertible Keller pair
 and, when the argument concerns nonproperness, fix an actual missing prime of its
 full normalization. Derive a contradiction or a strictly stronger invariant on
@@ -45,6 +53,48 @@ Failure there stops the condition immediately. A non-Keller or localized control
 cannot refute an actual-Keller theorem; instead it identifies the exact Keller
 hypothesis that the next hard arrow must consume. If the continuation still does
 not use that missing hypothesis at its first hard step, stop it.
+
+## Full conjunction and local-coupling admission
+
+Use ONE carrier throughout:
+
+    S=C[x,y], S*=C*, P,Q in S, J(P,Q)=kappa in C*,
+    R=C[P,Q] subset A subset S,
+    X=Spec S open in Y=Spec A, A the FULL normalization of R in Frac S.
+
+The UFD and constant units belong to this literal S, not to an arbitrary smooth
+affine surface. When nonproperness is assumed, keep the actual missing primes,
+their target images and retained unramified primes on this same Y. Missing is
+not synonymous with ramified: keep e_E=1 unless a theorem excludes it. Use
+`v_E(dx wedge dy)=e_E-1` only with the SAME constant source Jacobian; on a
+non-Keller control the Jacobian valuation must be included.
+
+A whole-plane/non-Keller host identifies the missing use of no retained
+ramification. A localized exact-J control identifies missing global polynomial
+membership and units. State the particular failed premise and the line of the
+next argument that consumes it. A preliminary appeal to J=1 merely to obtain a
+volume form is not enough when that same volume identity survives the control.
+Do not merge the two controls into a fictitious polynomial Keller source.
+
+For the proposed two-row valuation approach, first write the exact chain rule:
+
+    B=[[D_P x,D_Q x],[D_P y,D_Q y]],
+    det B=(x_t*y_z-x_z*y_t)/(P_t*Q_z-P_z*Q_t).
+
+Its constant value, leading cancellations and their differentiated versions may
+just restate the volume identity. Arbitrarily deep local cancellation is not by
+itself impossible. A useful continuation must identify extra information from
+all four entries being GLOBAL polynomials in the SAME generators, or another
+proved same-source restriction. Local normal forms do not provide that
+membership. Do not assert that a target branch is globally a coordinate line
+because it can be straightened in a completed generic chart.
+
+Apply automorphism controls to the actual quantifiers. In particular use
+`(x+y^m, y+(x+y^m)^k)` for arbitrary m,k>=2. An automorphism can refute a claimed
+universal necessary intermediate; its absence of missing primes cannot test a
+statement whose premise includes an actual missing prime. Passing either test
+is not proof. Retain the distinction between local/formal compatibility and
+global polynomial realization; neither is a substitute for the other.
 
 ## Before a long derivation or fan-out
 
@@ -78,6 +128,12 @@ invariants and sustained work remain allowed when an explicit calculation or
 new premise gives leverage. No syntactic form of a proof is compulsory.
 
 ## Stop at the first decisive outcome
+
+At the first unproved producer `A => B`, do not invest in polishing
+`B => C => inverse` without concrete new input for `A => B`. Bank an already
+proved suffix. In particular formal transport termination and finite Lie closure
+are not default objectives: reopening needs a new source-forcing mechanism,
+not another proof that their assumed finiteness would imply invertibility.
 
 REFUTED: an exact counterexample satisfies the hypotheses of the tested arrow
 and violates its conclusion. Stop that arrow immediately and record its scope.
@@ -144,6 +200,12 @@ workers, with Sol the default worker profile. Dispatch proposes work only.
 Without fresh complete runtime/ownership observation it launches/reserves
 nothing. A change to the board does not stop or seize an unobserved worker.
 Children/reviewers never push; refresh and reconcile main before publication.
+
+As an attention guideline, not a staffing quota, favor roughly 70% direct
+actual-missing-prime/same-source work, 20% cheap adversarial controls, and 10%
+exotic connections that produce a concrete source constraint. Change the split
+when evidence warrants it. It authorizes no jobs, fixed teams, extra registries,
+or a mandatory tropical, Hamiltonian or other replacement architecture.
 
 Keep software small. Refactor shared definitions only after actual repeated use
 shows a problem. Tests protect stale-input rejection, ownership, archive
