@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": 37,
+  "scope": "Exact inverse, normalizer, norm, infinity and parameter controls; universal proof requires independent reconstruction.",
+  "check_sha256": "2467833b8e8be29ac7120436782c87f9632e9b4a99bc8df2b661912c64569c83",
+  "sympy": "1.14.0"
+}

@@ -251,3 +251,12 @@ novelty is asserted. Rational-system multiplicity, weighted multiplicity and
 formal section counts retain their external provenance. Further source matches
 and automatic candidates have separate reading/acceptance status. No new
 Keller exclusion or completed proof follows from this intake.
+
+## Scoped checkpoint, 7 October 2026
+
+The independently reviewed [nonproper degree budget](../research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md)
+excludes hypothetical counterexample profiles with `mu>d-1-r*tau*ceil(3/tau)`.
+Its inputs are norm divisor accounting, the full literal polynomial Keller source,
+and Chau's 2004 parametrization theorem with covering degree retained. This is
+a scoped combination of classical ingredients; priority has not been researched.
+It neither proves unrestricted JC2 nor accepts the sibling pending Euler formula.

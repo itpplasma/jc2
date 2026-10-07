@@ -153,6 +153,26 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: NONPROPER_DEGREE_FIELD_BUDGET_20261007
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  kind: source-restriction
+  gate_accepted: true
+  statement: For a hypothetical noninvertible literal plane Keller map, mu<=d-1-r*tau*ceil(3/tau), with tau=d/gcd(deg
+    P,deg Q) and r the number of distinct nonproper target components. In particular mu<=d-4.
+  boundary: All affine missing primes and target-infinity primes retained, including unramified indices. Norm budget
+    and component degrees reconstructed independently; no sibling Euler formula, target-coordinate minimum or JC2
+    conclusion assumed.
+  proof_depends_on: []
+  review: research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md
+  source_ref: 0da238d97c98ecc2e3e5763202e9ee30556367f6
+  source_patch_sha256: 26f497f4a467b8418ad0efc4207997e989566d423164dc6c66dd99f79ec57f1a
+  checker: research/experiments/source-first/nonproper-degree-field-budget-20261007/check.py
+  files:
+  - research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md
+  - research/experiments/source-first/nonproper-degree-field-budget-20261007/check.py
+  - research/experiments/source-first/nonproper-degree-field-budget-20261007/checks.json
+  - research/experiments/source-first/nonproper-degree-field-budget-20261007/freeze.json
+  - research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md
 - id: WEIGHTED_POLE_SOURCE_DESCENT_20261007
   status: INDEPENDENT-PASS-WITH-SCOPE
   kind: source-restriction-and-normalization

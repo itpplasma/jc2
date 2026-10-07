@@ -607,3 +607,14 @@ squares differential multiplicity, elliptic two-converse Fourier intersections,
 and entropy/simplex transport energy. The corpus report links exact pinned
 primary sections and states each missing hypothesis. Their source-only status
 does not accept the headline theorems.
+
+## Actual-source degree budget checkpoint, 7 October 2026
+
+[The reviewed norm-budget packet](../research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md)
+combines full normalization norm divisors and Chau 2004 Theorem 1 to give
+`mu<=d-1-r*tau*ceil(3/tau)`, in particular `mu<=d-4`. The polynomial parameter
+may cover its image more than once; the proof divides its projective degree
+by the actual field degree. The local primary PDF and exact candidate are
+hashed in the packet; independent reconstruction is in its `review.md`.
+No claim of novelty or of full JC2 closure is made. This argument does not
+consume the separate pending global Euler-characteristic calculation.

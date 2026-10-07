@@ -48,6 +48,21 @@ The weighted continuation below provides a stronger local restriction; its
 section 6a records the algebraic global handoff without accepting the sibling
 geometry or mixing incompatible E-dependent source frames.
 
+## Reviewed checkpoint: nonproper component degree budget
+
+The independently reconstructed
+`research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md`
+proves `mu<=d-1-r*tau*ceil(3/tau)`, where `tau=d/gcd(deg P,deg Q)` and r counts
+distinct nonproper target components. In particular `mu<=d-4`. Its norm identity
+`d=mu+eta+S` keeps all primes and proves `eta>=1` directly. Chau's actual-source
+parameter degrees yield each component degree in `tau*Z`, with covering degree
+retained; coordinate fibers and quadratic components are excluded separately.
+This checkpoint does not rely on the sibling pending Euler-characteristic
+argument. The frozen result keeps its original author label; its PASS is in
+`review.md` and the proof graph. JC2 remains open on smaller-mu/larger-d profiles.
+A next question must exclude some of these surviving profiles using actual
+source information, rather than polish a consumer.
+
 ## Current increment and stopping point: weighted pole descent
 
 `research/experiments/source-first/weighted-pole-descent-20261007/result.md`

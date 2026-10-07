@@ -1,0 +1,17 @@
+{
+  "read_base": "0da238d97c98ecc2e3e5763202e9ee30556367f6",
+  "candidate_files": [
+    {
+      "path": "research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md",
+      "sha256": "b3fb57166ef81649184ce26310bb0890cd9cfd0eaf2468cb0ee5021eef5786d9"
+    }
+  ],
+  "candidate_patch_sha256": "26f497f4a467b8418ad0efc4207997e989566d423164dc6c66dd99f79ec57f1a",
+  "candidate_patch_method": "git diff --no-index --binary /dev/null PATH",
+  "classical_primary": {
+    "path": "literature/chau-2004.pdf",
+    "sha256": "68b968f0fd7e69946a10e1dfb5033e56a89e38f9e6eaba9861de0ef7fe9150af",
+    "read": "Theorem 1, pp.203\u2013204; no printed Corollary 1 coefficient formula"
+  },
+  "scope": "Whole-source norm budget, positive infinity excess, nonproper component degree quantization and low-degree exclusions. No JC2 completion."
+}

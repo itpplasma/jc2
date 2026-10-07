@@ -4243,3 +4243,19 @@ WEIGHTED_POLE_SOURCE_DESCENT_20261007:
     research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md: 9211ca9a850636e64a87c0071bc6a32803b5f04d41b9724feaa29c82339f7572
   provenance: independent-reconstruction-and-controller-regression-replay
   result: PASS
+
+NONPROPER_DEGREE_FIELD_BUDGET_20261007:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/nonproper-degree-field-budget-20261007/check.py
+  cwd: .
+  date: '2026-10-07'
+  expect: '"status": "PASS"'
+  files:
+    research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md: b3fb57166ef81649184ce26310bb0890cd9cfd0eaf2468cb0ee5021eef5786d9
+    research/experiments/source-first/nonproper-degree-field-budget-20261007/check.py: 2467833b8e8be29ac7120436782c87f9632e9b4a99bc8df2b661912c64569c83
+    research/experiments/source-first/nonproper-degree-field-budget-20261007/checks.json: 9409b6774492ec49821d049d4446e650c3a8095846ea6cc5c43b56caea4d71bd
+    research/experiments/source-first/nonproper-degree-field-budget-20261007/freeze.json: 6683aff107dbe7c9056875d4ff30cbe09c693b07852b37e0775c257eb9660ac2
+    research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md: d6e6b0a2cabf815bafcfeefe355b0491afc95b8c339cf1e87255282b0064ccad
+  provenance: independent-reconstruction-and-controller-replay
+  result: PASS

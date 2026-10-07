@@ -263,7 +263,7 @@ statements:
   hypotheses: "J(P,Q)=const!=0, deg P = deg_y P = Kd, deg Q = deg_y Q = Ke, gcd(d,e)=1"
   statement: "If A_f is non-empty then every irreducible component of A_f is parameterized by xi -> (A xi^{md} + lower, B xi^{me} + lower) for some m in N."
   our_notation: "With K=g and (d,e)=(r,s): every component of A_f admits a polynomial parameterization whose two coordinate degrees are exactly (m r, m s) for one integer m>=1."
-  uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION, NONPROPER_DEGREE_FIELD_BUDGET_20261007]
   caveats: "Stated in a frame with deg = deg_y; Chau notes A_f, d, e, B^d/A^e and R_0 are invariant under right automorphisms, so the conclusion is coordinate-free, but the frame change must be carried explicitly for the RNS monomial leading form."
 
 - id: CHAU04-C1
