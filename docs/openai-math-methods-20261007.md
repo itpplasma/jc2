@@ -256,3 +256,14 @@ mathematical tools with independent reconstruction at frozen input. Further
 proof-context matches and raw retrieval candidates have separate status.
 Catalogue completeness, automated matching and mathematical acceptance remain
 distinct.
+
+## Source-forced second cost after the earlier polar screen
+
+The independently reviewed [mixed cofactor calculation](../research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md)
+uses a faithful operation on the literal C[X,Y] and an exact scalar polynomial
+identity. In positive-sum mixed weights it forces the zero-weight tower's
+coefficient degree instead of postulating a useful second filtration. Some
+weighted-top profiles are excluded; exact surviving rows remain. The argument
+uses the project's Euler/cofactor mathematics and a new source adapter. Family
+049 informed the compatibility question; its LND and headline theorem are not
+premises. The earlier polar quotient and degeneration failures remain valid.

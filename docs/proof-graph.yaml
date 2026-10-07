@@ -153,6 +153,30 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: MIXED_COFACTOR_POLYNOMIAL_COST_20261007
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  kind: source-restriction
+  gate_accepted: true
+  statement: In every actual mixed target-infinity frame (p,-q), p>q>0, the primitive common weighted top h=X^uY^v
+    phi(Z), Z=X^qY^p, D=pu-qv>0, phi(0)!=0, has u!=v and j=(B-A)/D a positive integer. The cofactor is XYR(Z), deg
+    R=j, with simple nonzero roots containing all phi roots. Its forced ordinary cost excludes nonempty weighted-top
+    classes.
+  boundary: Positive-sum mixed rational completion and pole removal independently reconstructed. A,B are exponents
+    of the highest ordinary monomial of the weighted top h, not necessarily of the full outputs. Surviving cofactor
+    rows are nonempty; no universal source reduction, bounded degree or JC2 closure.
+  proof_depends_on:
+  - TARGET_INFINITY_SOURCE_GAP_20261007
+  review: research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md
+  source_ref: 7ca090d55ef9ad88706c5df307a8fa90d4e32b67
+  source_patch_sha256: 8734c40f69d71ee1173fac83f68afa405e5d460d7078127abf84ecb13e140666
+  checker: research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/check.py
+  method_reference: docs/openai-math-methods-20261007.md
+  files:
+  - research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md
+  - research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/check.py
+  - research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/checks.json
+  - research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/freeze.json
+  - research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md
 - id: TARGET_INFINITY_SOURCE_GAP_20261007
   status: INDEPENDENT-PASS-WITH-SCOPE
   kind: source-restriction

@@ -1,0 +1,18 @@
+{
+  "read_base": "7ca090d55ef9ad88706c5df307a8fa90d4e32b67",
+  "candidate_files": [
+    {
+      "path": "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md",
+      "sha256": "949d7600ca41ea08d91f19af44fd021ac675b585d715ce1825205373f32e0d1a"
+    }
+  ],
+  "candidate_patch_sha256": "8734c40f69d71ee1173fac83f68afa405e5d460d7078127abf84ecb13e140666",
+  "candidate_patch_method": "git diff --no-index --binary /dev/null PATH",
+  "dependency_files": {
+    "research/experiments/source-first/target-infinity-source-gap-20261007/result.md": "d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b",
+    "research/experiments/source-first/target-infinity-source-gap-20261007/review.md": "d5b3e73dff690b726909ff365b4f60040b14914af82bdad9a711be4d694beacf",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-descent.md": "d0b2d75c2e0e2df58518b4877a811dcbd0dba437a70d5f8e2b4157a3b860d753",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-review.md": "32bb72774e4fe50fd5c1a212657e7fa10d941d031ebacdb6ea5db83257952290"
+  },
+  "scope": "Actual mixed-sign frame at any target-infinity prime of a mu>1 literal Keller source. Mixed positive-sum completion/cofactor adapter, exact finite ordinary cost, and excluded weighted-top profiles. No uniform global degree bound or inverse."
+}

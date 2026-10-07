@@ -267,3 +267,9 @@ and degree ratios of the nonproper components in its sharper bound. Its new
 source adapter and equality-case argument have frozen independent reconstruction.
 This is a scoped restriction on hypothetical profiles, with priority unresolved;
 strict mixed-cancellation profiles and unrestricted JC2 remain open.
+
+The independently reviewed [mixed cofactor cost](../research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md)
+removes weighted-top profile classes by a new positive-sum mixed adapter to
+the project Euler/cofactor mechanism. Its fixed ordinary coefficient degree
+is an actual necessary source condition. It is not a uniform degree cutoff,
+a complete mixed-sign classification or a JC2 proof; priority is unresolved.

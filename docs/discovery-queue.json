@@ -11,8 +11,8 @@
       "id": "source-first",
       "kind": "explore",
       "state": "ready",
-      "question": "Which same-source relation excludes a strict mixed-cancellation profile surviving d>=2mu+5 and the reviewed component-sensitive degree bound?",
-      "next_step": "The target-infinity source-gap packet has independent PASS: m_W>=2e_W+2 in every original source frame, giving eta>=mu+2 and mu<=floor((d-2-r*B_tau)/2). Retain all primes and a common degree frame. A concrete new mixed-cofactor question is whether positive sum p-q allows the exact rational forced row and pole removal, followed by an ordinary-degree balance that bounds the zero-weight tower on the actual top. Recheck both changed hypotheses and the source producer; neither the positive-weight classification nor a bare second degree may be imported. The sibling Euler-characteristic formula remains pending. Polar/unit screens and full mining interfaces remain retrieval evidence, not mandatory successors.",
+      "question": "Which new same-source relation excludes profiles surviving the reviewed global degree gap and exact mixed-top cofactor cost?",
+      "next_step": "The target-infinity gap and positive-sum mixed cofactor packet have independent PASS. The latter fixes a finite ordinary coefficient degree and excludes actual weighted-top profiles, but explicit rows survive. Keep full polynomial outputs and their lower weighted parts. A concrete new question is the affine missing-prime balanced frame v(X)=-M,v(Y)=M: its weight sum is zero, so derive the rational forced row without division by p-q, recheck pole orders against the differentiated right side, and test whether regularity of both outputs forces an impossible residue. No positive-sum result or regular finite-jet bound may be imported there. The sibling Euler-characteristic formula remains pending. Other corpus interfaces are retrieval evidence, not successors.",
       "stop_when": "The current numerical and positive-weight refinement is parked at its explicit mixed-sign gap. Reopen it only with new source-forced input. Stop the proposed global pivot if it yields only a unit/norm identity, total divisor degree zero, an unproduced sign/vanishing condition, or X=>inverse. No automatic case tree, new lane, worker fan-out or mandatory polar-curve architecture follows.",
       "context": [
         "docs/target.md",
@@ -40,7 +40,9 @@
         "research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md",
         "research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md",
         "research/experiments/source-first/target-infinity-source-gap-20261007/result.md",
-        "research/experiments/source-first/target-infinity-source-gap-20261007/review.md"
+        "research/experiments/source-first/target-infinity-source-gap-20261007/review.md",
+        "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md",
+        "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md"
       ],
       "output": "research/experiments/source-first",
       "workers": 1

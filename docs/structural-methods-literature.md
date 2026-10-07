@@ -148,3 +148,11 @@ Their missing source constructions remain explicit. Positive centered lifting,
 normalization excision and tensor divergence estimates are additional
 proof-context matches with source-only status. No new mandatory framework is
 selected.
+
+The [reviewed mixed polynomial cost](../research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md)
+now supplies an executed second-degree mechanism on the actual source. Positive
+sum and Hamiltonian degree permit pole removal; the resulting equation fixes
+the finite ordinary degree of its zero-weight coefficient. This is a project
+cofactor extension, inspired by family 049's compatibility question, with no
+external LND or headline theorem transfer. Larger ordinary lower-weight output
+parts are retained. Exact surviving rows prevent a JC2 conclusion.

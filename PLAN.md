@@ -78,6 +78,20 @@ degree-three automorphisms violate the local conclusion. The proof retains
 all source transports and does not sum separately optimized degrees.
 Strict-cancellation mixed profiles and unrestricted JC2 remain open.
 
+## Reviewed checkpoint: exact cost in the mixed tower
+
+The [mixed cofactor packet](research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md)
+has independent PASS. At an actual target-infinity mixed frame, positive sum
+p-q permits a rational cofactor-row construction and complete pole removal.
+The actual polynomial identity forces `T=XY R(Z)`, with exact finite degree
+`deg R=(B-A)/D>0`. It also excludes u=v and imposes simple-root and multiplicity
+conditions. This is source-forced second-degree information, not a bare extra
+filtration. A,B describe the weighted top h; larger ordinary lower-weight parts
+are retained. The infinite weight space itself is not declared finite.
+Some exact row models survive. No source descent or inverse follows for them.
+A distinct zero-sum affine-prime question must derive its own row and pole test;
+the accepted positive-sum calculation does not cover it.
+
 ## Current increment and stopping point: weighted pole descent
 
 `research/experiments/source-first/weighted-pole-descent-20261007/result.md`

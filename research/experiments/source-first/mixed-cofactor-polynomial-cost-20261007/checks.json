@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 100,
+  "sympy": "1.14.0",
+  "scope": "Exact mixed source brackets, surviving nonzero rows, complete rejected row systems, zero-weight versus ordinary degree, and pole-sign controls. These computations do not certify the source adapter."
+}

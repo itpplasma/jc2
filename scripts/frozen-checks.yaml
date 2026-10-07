@@ -4275,3 +4275,19 @@ TARGET_INFINITY_SOURCE_GAP_20261007:
     research/experiments/source-first/target-infinity-source-gap-20261007/review.md: d5b3e73dff690b726909ff365b4f60040b14914af82bdad9a711be4d694beacf
   provenance: independent-reconstruction-and-controller-replay
   result: PASS
+
+MIXED_COFACTOR_POLYNOMIAL_COST_20261007:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/check.py
+  cwd: .
+  date: '2026-10-07'
+  expect: '"status": "PASS"'
+  files:
+    research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md: 949d7600ca41ea08d91f19af44fd021ac675b585d715ce1825205373f32e0d1a
+    research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/check.py: c8cf68abc5b097dcf9a805e0e7f9d59d5533d04d79157f47cc44fdb2680e619b
+    research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/checks.json: a82a648177f4be9ef59fe7e7f0c79da99a6124158b54fff258c98f4a34cd1932
+    research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/freeze.json: 7417f263bb58dfc6d1217897eee963dc550a77f0dade5928f421d9761e5d58fd
+    research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md: d656087d3e38b04201e33f5f1e105b83683f2eed38f6c4c6863048ad6db416e8
+  provenance: independent-reconstruction-and-controller-replay
+  result: PASS

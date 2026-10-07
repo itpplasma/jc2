@@ -159,3 +159,27 @@ openai_math_full_content_intake_20261007:
   provenance: Exact sources and original attribution retained; theorem interfaces independently reconstructed, all-content
     matching is lexical retrieval only.
   acceptance: Scoped library acceptance only; no external headline theorem or Keller exclusion.
+
+source_cofactor_continuation_20261007:
+  project_author: controlling Codex session
+  independent_reviewer: /root/polar_realizability_audit
+  reviewer_model: gpt-6.1-sol
+  reviewer_reasoning_effort: high
+  external_primary: CHAU04-T1 for the component degree budget only
+  method_inspiration: OpenAI family 049 compatible gradings and released exact-defect/equality-case summaries
+  project_mathematics: Full norm budget, target-infinity source adapter, mixed positive-sum cofactor completion and ordinary degree balance
+  scope: Independently reviewed restrictions on actual hypothetical Keller source profiles; no JC2 completion or priority claim
+  packets:
+  - id: NONPROPER_DEGREE_FIELD_BUDGET_20261007
+    result: research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md
+    review: research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md
+    freeze: research/experiments/source-first/nonproper-degree-field-budget-20261007/freeze.json
+  - id: TARGET_INFINITY_SOURCE_GAP_20261007
+    result: research/experiments/source-first/target-infinity-source-gap-20261007/result.md
+    review: research/experiments/source-first/target-infinity-source-gap-20261007/review.md
+    freeze: research/experiments/source-first/target-infinity-source-gap-20261007/freeze.json
+  - id: MIXED_COFACTOR_POLYNOMIAL_COST_20261007
+    result: research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md
+    review: research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md
+    freeze: research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/freeze.json
+  caveats: No family-049 LND or external headline theorem is a premise. Positive-sum mixed rows remain nonempty; lower weighted parts can have larger ordinary degree.
