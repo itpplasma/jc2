@@ -1,0 +1,27 @@
+{
+  "base_commit": "36865a4f0b0f098f57dd7537ef8ee08257852726",
+  "status": "AUTHOR-PROOF; independent reconstruction pending",
+  "prior_packet_reconstruction": "author self-check only",
+  "sources_git_blob_sha1": {
+    "research/experiments/source-first/coupled-mate-gap-20261007/result.md": "da6009cfb8dc2d4415457b0da24fc813eca31804",
+    "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/result.md": "740be8e8a8dd11822c1c272744f17613926c9e65",
+    "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/review.md": "c349128d6ca6cb5253f5f13f12ea734bcf7f5af7",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/result.md": "4bf555c94715bd1fa2101b19085a41ac2acaf321",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-descent.md": "fb6305e0555e6bfd05ecc2bbb0a3cc1685aecef5",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-review.md": "01cd96c8fb405c57006113c0466ac2cc4023f474",
+    "research/experiments/cross-library/off-fibre-critical-budget-20261005/result.md": "3dfad735fa2f23a40a106f369816d5319bf645d8",
+    "research/jobs/B0/failure-synthesis-20261003/result.md": "aece90750a8d57e02f3eb3a8c5320d53e3b67ce0"
+  },
+  "candidate_sha256": {
+    "result.md": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+    "check.py": "2c713896a5789b2c4b3444ac6a417d132438da9678c691ae1043b0e68af580d6",
+    "check.log": "dc2f56cd331938cdcc6171e131aa7001402ee1876e1d1533706944b4e3c44cb7"
+  },
+  "execution": "python3 check.py; bounded exact regressions in working container; no repository-wide CI claimed",
+  "pivot_status": "proposed; initial quotient control only; no global forcing theorem",
+  "integration_base": "61bdb1a24a326e216714bb3282cde28a5374ca4d",
+  "integration_sources_git_blob_sha1": {
+    "research/experiments/source-first/minimal-source-multiplicity-20261007/result.md": "79ffa86a657cda037ac54a75e1d5dd85e6104cfd",
+    "research/experiments/source-first/global-degree-field-slack-20261007/result.md": "3a604dcbc40065f552c5329eb8f47baaf5ec1021"
+  }
+}

@@ -30,7 +30,7 @@ Neither the fixed-map energy question nor a bounded-degree theorem was refuted.
 Raw polynomial frames and Rees algebras are not the replacement architecture.
 The current frame/Rees screen is completed work, not an accepted JC2 theorem.
 
-## Current mathematical increment: global degree-field slack
+## Concurrent current evidence: global degree-field slack
 
 `research/experiments/source-first/global-degree-field-slack-20261007/result.md`
 combines the actual-source infinity degree identity, the generic-line Euler
@@ -43,6 +43,45 @@ This strictly shrinks the surviving class but does not prove JC2.
 Independent reconstruction is pending. A continuation must enlarge the right
 side of this slack inequality or add another same-source restriction on the
 profiles that satisfy it. Consumer-only criteria do not authorize a successor.
+The sibling minimal-source-multiplicity packet and its evidence remain intact.
+The weighted continuation below provides a stronger local restriction; its
+section 6a records the algebraic global handoff without accepting the sibling
+geometry or mixing incompatible E-dependent source frames.
+
+## Current increment and stopping point: weighted pole descent
+
+`research/experiments/source-first/weighted-pole-descent-20261007/result.md`
+contains an author continuation of the polynomial-mate gap. It proves the
+stronger fixed-frame bound `e_E <= M_E(deg G-3)` for a varying output at an
+actual missing prime. With two positive pole orders M>n it gives the sharper
+`e_E <= M_E(deg G-3)-n-1` and `2M/gcd(M,n) <= deg G`.
+
+An explicit adapter to the reviewed positive-weight cofactor lemma additionally
+forces `n | M`. The resulting genuine polynomial source shear lowers BOTH
+output degrees and the maximum pole order. A finite sequence, with all source
+and inverse transports retained, puts the chosen E into a mixed-sign frame:
+one coordinate has a pole and the other has positive valuation. This frame
+can depend on E; it is not asserted to adapt all missing primes simultaneously.
+
+The original `coupled-mate-gap-20261007/result.md` remains intact. Its
+reconstruction here is AUTHOR SELF-CHECK, not independent review. The new
+bounds and actual-source adapter also await fresh independent reconstruction;
+no test log, completed packet, or this plan promotes them.
+
+The numerical/positive-weight continuation stops at the mixed-sign residual.
+There the cofactor space contains `XY*(X^q Y^p)^j` for arbitrarily large j,
+and the improved bound still allows positive e. Finite source-shear termination
+is not polynomial inverse termination. Do not add another derivative bound,
+root-removal cascade, or mixed-weight analogue without a new source producer.
+
+The proposed pivot is the complete retained polar curve of the SAME normalized
+pair, with every component and infinity branch and the actual polynomial mate.
+Start from `G_X H_Y = kappa mod G_Y`, but count neither this automatic identity
+nor a total unit-divisor degree as progress. A cheap quotient calibration rejects
+a nonsingular non-Keller control that looks etale along an entire retained line.
+The missing theorem is a global incompatibility forced by the mixed-sign escape;
+none is supplied. Section 7 states its control and stop conditions and distinguishes
+it from the already refuted unsigned off-fibre critical-budget repair.
 
 Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
 `--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve

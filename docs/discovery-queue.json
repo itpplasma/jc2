@@ -11,9 +11,9 @@
       "id": "source-first",
       "kind": "explore",
       "state": "ready",
-      "question": "Assume an actual noninvertible polynomial Keller pair and an actual missing prime of its full normalization. Which coupled source/target constraint rules out at least one surviving missing-prime profile?",
-      "next_step": "Use the global degree-field slack packet: every hypothetical noninvertible Keller map satisfies (d-1)(d-2-mu)>=(d-2)(eta-1)+C and hence mu<=d-3, with C built from actual missing-prime mate corrections. Independently reconstruct it before downstream use. Next remove profiles satisfying this inequality by proving a new same-source lower bound on eta or C, or another unavoidable boundary constraint. Do not switch to an inverse criterion.",
-      "stop_when": "Stop any continuation that only produces X=>inverse, another detector, or an equivalent termination/properness criterion. A win must finish/counterexample, exclude a nonempty hypothetical class, strengthen every actual missing-prime profile enough to remove one, or decisively kill a serious bridge.",
+      "question": "Which new same-source relation excludes a profile surviving the global degree-field slack and the author mixed-sign source reduction?",
+      "next_step": "Preserve and independently reconstruct the concurrent global-degree-field-slack packet, which gives mu<=d-3 with explicit boundary corrections. Freshly reconstruct weighted-pole-descent-20261007 before using its stronger local bounds or cofactor adapter; author self-check is not independent review. Its section 6a supplies an algebraic handoff, not acceptance of the global geometry. The positive-weight/degree continuation stops at a mixed-sign source frame, which can depend on E. Proposed pivot: retain all components and infinity branches of G_Y=0 and the actual restrictions of H,H_X,H_Y; ask whether the mixed-sign escape forces an incompatible global unit divisor or a retained critical point. The unit identity and initial control calibration are starting data, not a producer. Retrieve nearest polar/unit failures first; do not revive an unsigned conductor/critical-length bound.",
+      "stop_when": "The current numerical and positive-weight refinement is parked at its explicit mixed-sign gap. Reopen it only with new source-forced input. Stop the proposed global pivot if it yields only a unit/norm identity, total divisor degree zero, an unproduced sign/vanishing condition, or X=>inverse. No automatic case tree, new lane, worker fan-out or mandatory polar-curve architecture follows.",
       "context": [
         "docs/target.md",
         "docs/agent/mathematical-contract.md",
@@ -24,6 +24,9 @@
         "research/experiments/source-first/coupled-mate-gap-20261007/result.md",
         "research/experiments/source-first/minimal-source-multiplicity-20261007/result.md",
         "research/experiments/source-first/global-degree-field-slack-20261007/result.md",
+        "research/experiments/source-first/weighted-pole-descent-20261007/result.md",
+        "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-review.md",
+        "research/experiments/cross-library/off-fibre-critical-budget-20261005/result.md",
         "research/jobs/B0/failure-synthesis-20261003/result.md"
       ],
       "output": "research/experiments/source-first",

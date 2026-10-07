@@ -1,0 +1,13 @@
+PASS: genuine automorphisms, four inverse identities, weighted mate sanity controls
+PASS: arbitrary-positive-Euler adapter, polynomial Hamiltonian, integer-slope source descent
+PASS: exact nonintegral-binomial cofactor equations
+PASS: repeated-binomial support cost and strict derivative-order gain
+PASS: full-host controls, nonsingular component, retained-line test, off-line critical point
+PASS: old/new numerical separation and nonempty mixed-sign residual
+PASS: mixed-weight cofactor space has arbitrarily high ordinary-degree monomials
+PASS: full-polar quotient identity distinguishes the clean-retained-line control
+PASS: concurrent global-slack rearrangement; geometric inputs not re-certified
+Checks: 435; all exact regressions passed.
+Python 3.13.5; SymPy 1.14.0
+check.py sha256=2c713896a5789b2c4b3444ac6a417d132438da9678c691ae1043b0e68af580d6
+Universal statements require result.md; author continuation, independent review pending.
