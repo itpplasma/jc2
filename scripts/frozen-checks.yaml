@@ -4291,3 +4291,34 @@ MIXED_COFACTOR_POLYNOMIAL_COST_20261007:
     research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md: d656087d3e38b04201e33f5f1e105b83683f2eed38f6c4c6863048ad6db416e8
   provenance: independent-reconstruction-and-controller-replay
   result: PASS
+
+BALANCED_MISSING_PRIME_EXCLUSION_20261007:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/balanced-missing-prime-exclusion-20261007/check.py
+  cwd: .
+  date: '2026-10-07'
+  expect: '"status": "PASS"'
+  files:
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md: 79c8fa5bf5277b6a325c3b2ee487e52b3dac54fa4f1a189dad4ba5d37d30f844
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/check.py: 012cece8fc3fc3161b627fa5325e2ffb0c9adcbedce77d506ae1596c4aa533b4
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/checks.json: 5328f257b9ef9231ce1269b3db67c1909350a940910515e0371181a53912ec37
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/freeze.json: d187f42efb60bb010cf5243d65632668e53d6dd775b55fd3fc6df2e20af50725
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md: 034dcd611215b7bf501baf834de778f8db1b62e9d9758c0c1d79b7ef4ab0f5a0
+  provenance: independent-reconstruction-and-controller-replay
+  result: PASS
+NEGATIVE_SUM_COFACTOR_POLE_CONTROL_20261007:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/balanced-missing-prime-exclusion-20261007/negative-sum-control.py
+  cwd: .
+  date: '2026-10-07'
+  expect: '"status": "PASS"'
+  files:
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md: 3ca330f82930ee650cfee6a272b930ca95cc1e8c77c5fbb87c722e42f38f564b
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/negative-sum-control.py: 4cb1f28930b3a2d31e65fc9a0d59485281ee97eaca21687509dfc1982d49aaad
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/negative-sum-checks.json: 5e401c82db7772c1945bf7c57b68cfc988d0bacf066fc9527174c8a3bd540db4
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/control-freeze.json: c2c6306d795cf53747bdeccbb57bbe37334dc35a2430d089156ec816f65b5187
+    research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md: 034dcd611215b7bf501baf834de778f8db1b62e9d9758c0c1d79b7ef4ab0f5a0
+  provenance: independent-reconstruction-and-controller-replay
+  result: PASS

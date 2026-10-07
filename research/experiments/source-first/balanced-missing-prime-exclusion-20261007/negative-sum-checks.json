@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 4,
+  "sympy": "1.14.0",
+  "scope": "Abstract rational cofactor row with an uncanceled pole when L0=-1,D=1. No actual Keller or missing-prime adapter is asserted."
+}

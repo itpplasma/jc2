@@ -1,0 +1,18 @@
+{
+  "read_base": "03f1651c0461bf1f214a6fe8c642dbfc35d661f1",
+  "candidate_files": [
+    {
+      "path": "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md",
+      "sha256": "79c8fa5bf5277b6a325c3b2ee487e52b3dac54fa4f1a189dad4ba5d37d30f844"
+    }
+  ],
+  "candidate_patch_sha256": "1d11de2f0d0e114bbac5e23d23dcfaefda7f6a13bf33f02f17d0559f679dd39f",
+  "candidate_patch_method": "git diff --no-index --binary /dev/null PATH",
+  "dependency_files": {
+    "research/experiments/source-first/weighted-pole-descent-20261007/result.md": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+    "research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md": "9211ca9a850636e64a87c0071bc6a32803b5f04d41b9724feaa29c82339f7572",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-descent.md": "d0b2d75c2e0e2df58518b4877a811dcbd0dba437a70d5f8e2b4157a3b860d753",
+    "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-review.md": "32bb72774e4fe50fd5c1a212657e7fa10d941d031ebacdb6ea5db83257952290"
+  },
+  "scope": "Every actual affine missing prime of the literal polynomial Keller source, e>=1, in every polynomial source frame. Equal opposite source values are impossible. Weight-zero forced row and pole comparison rebuilt; no positive-sum division, Chau premise or inverse."
+}

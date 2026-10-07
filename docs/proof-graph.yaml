@@ -153,6 +153,48 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: BALANCED_MISSING_PRIME_EXCLUSION_20261007
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  kind: source-restriction
+  gate_accepted: true
+  statement: At every actual affine missing prime of the full normalization of a literal polynomial Keller source,
+    equal opposite source coordinate valuations v(X)=-M and v(Y)=M are impossible in every polynomial source frame;
+    e=1 included.
+  boundary: All output-weight cases covered without requiring nonconstant residues of both outputs. New weight-zero
+    forced row removes poles against RHS order l-1, then an impossible simple residue gives the contradiction. Strict
+    unequal mixed values remain open; no inverse or JC2 closure.
+  proof_depends_on:
+  - WEIGHTED_POLE_SOURCE_DESCENT_20261007
+  review: research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md
+  source_ref: 03f1651c0461bf1f214a6fe8c642dbfc35d661f1
+  source_patch_sha256: 1d11de2f0d0e114bbac5e23d23dcfaefda7f6a13bf33f02f17d0559f679dd39f
+  checker: research/experiments/source-first/balanced-missing-prime-exclusion-20261007/check.py
+  files:
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/check.py
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/checks.json
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/freeze.json
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md
+- id: NEGATIVE_SUM_COFACTOR_POLE_CONTROL_20261007
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  kind: scoped-falsifier
+  gate_accepted: true
+  statement: For weights (1,-2), h=X(X^2Y-1) has positive weight D=1, but T=XY(1-X^2Y/2)/(X^2Y-1) satisfies H_h(T)=h
+    with an uncanceled pole. The local pole coefficient lL0+mD vanishes.
+  boundary: Exact abstract rational row refutes extending the pole-removal implication using positive Hamiltonian
+    degree alone when weight sum is negative. No actual Keller pair, full normalizer or missing-prime producer is
+    asserted; no Keller profiles are excluded by this control.
+  proof_depends_on: []
+  review: research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md
+  source_ref: 03f1651c0461bf1f214a6fe8c642dbfc35d661f1
+  source_patch_sha256: d9f9a90aaeeb23e0a4a511a752538b49b9457b69fd721bf1826dd1348d1d54b6
+  checker: research/experiments/source-first/balanced-missing-prime-exclusion-20261007/negative-sum-control.py
+  files:
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/negative-sum-control.py
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/negative-sum-checks.json
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/control-freeze.json
+  - research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md
 - id: MIXED_COFACTOR_POLYNOMIAL_COST_20261007
   status: INDEPENDENT-PASS-WITH-SCOPE
   kind: source-restriction

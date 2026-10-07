@@ -273,3 +273,11 @@ removes weighted-top profile classes by a new positive-sum mixed adapter to
 the project Euler/cofactor mechanism. Its fixed ordinary coefficient degree
 is an actual necessary source condition. It is not a uniform degree cutoff,
 a complete mixed-sign classification or a JC2 proof; priority is unresolved.
+
+The reviewed [balanced affine-prime exclusion](../research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md)
+removes equal opposite coordinate valuations without a residue-variation or
+ramification assumption. Its weight-zero rational row has an impossible
+simple residue after the new pole-order comparison. The separate negative-sum
+rational control refutes a broader pole-removal inference, with no Keller
+source constructed. Unequal mixed cases and full JC2 remain open; priority
+has not been researched.

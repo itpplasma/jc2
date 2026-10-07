@@ -11,9 +11,9 @@
       "id": "source-first",
       "kind": "explore",
       "state": "ready",
-      "question": "Which new same-source relation excludes profiles surviving the reviewed global degree gap and exact mixed-top cofactor cost?",
-      "next_step": "The target-infinity gap and positive-sum mixed cofactor packet have independent PASS. The latter fixes a finite ordinary coefficient degree and excludes actual weighted-top profiles, but explicit rows survive. Keep full polynomial outputs and their lower weighted parts. A concrete new question is the affine missing-prime balanced frame v(X)=-M,v(Y)=M: its weight sum is zero, so derive the rational forced row without division by p-q, recheck pole orders against the differentiated right side, and test whether regularity of both outputs forces an impossible residue. No positive-sum result or regular finite-jet bound may be imported there. The sibling Euler-characteristic formula remains pending. Other corpus interfaces are retrieval evidence, not successors.",
-      "stop_when": "The current numerical and positive-weight refinement is parked at its explicit mixed-sign gap. Reopen it only with new source-forced input. Stop the proposed global pivot if it yields only a unit/norm identity, total divisor degree zero, an unproduced sign/vanishing condition, or X=>inverse. No automatic case tree, new lane, worker fan-out or mandatory polar-curve architecture follows.",
+      "question": "Which new simultaneous Keller input excludes a strict unequal mixed profile surviving the reviewed global degree gap and exact cofactor restrictions?",
+      "next_step": "Reviewed source input now includes d>=2mu+5 (and the component-sensitive bound), target-infinity positive-sum mixed tops with exact finite cofactor degree, and exclusion of equal opposite source values at every affine missing prime. Exact polynomial rows still survive. The separately reviewed negative-sum rational row has a genuine resonant pole, so positive Hamiltonian degree alone does not extend pole removal. Start with one surviving actual-source profile and a new producer using the whole constant polynomial Jacobian, both outputs, their lower weighted parts and full normalization. Do not infer inverse termination from source shear termination, treat full output ordinary tops as weighted tops, or repeat a finite row search as a universal proof. The sibling Euler-characteristic calculation stays pending; other corpus interfaces remain retrieval tools.",
+      "stop_when": "One source-forced exclusion, exact serious bridge refutation, checked construction or precisely located obstruction. Do not publish another consumer, coefficient equation or derivative bound without new Keller input excluding a surviving profile. Unequal mixed and negative-sum cases remain open; this is not a claim of impossibility or an automatic successor architecture.",
       "context": [
         "docs/target.md",
         "docs/agent/mathematical-contract.md",
@@ -42,7 +42,10 @@
         "research/experiments/source-first/target-infinity-source-gap-20261007/result.md",
         "research/experiments/source-first/target-infinity-source-gap-20261007/review.md",
         "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md",
-        "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md"
+        "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md",
+        "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md",
+        "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md",
+        "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md"
       ],
       "output": "research/experiments/source-first",
       "workers": 1

@@ -156,3 +156,11 @@ the finite ordinary degree of its zero-weight coefficient. This is a project
 cofactor extension, inspired by family 049's compatibility question, with no
 external LND or headline theorem transfer. Larger ordinary lower-weight output
 parts are retained. Exact surviving rows prevent a JC2 conclusion.
+
+The [balanced-prime exclusion](../research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md)
+uses an exact derivative-residue obstruction at weight sum zero. It derives
+its row and pole comparison separately, without a regular finite-jet theorem
+at a singular boundary. Its [negative-sum control](../research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md)
+retains a rational pole through an exact resonance. The source cofactor
+extensions therefore have explicit different scopes; no general mixed-sign
+closure is claimed.

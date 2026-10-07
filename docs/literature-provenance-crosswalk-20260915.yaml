@@ -183,3 +183,17 @@ source_cofactor_continuation_20261007:
     review: research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md
     freeze: research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/freeze.json
   caveats: No family-049 LND or external headline theorem is a premise. Positive-sum mixed rows remain nonempty; lower weighted parts can have larger ordinary degree.
+
+zero_sum_source_cofactor_20261007:
+  project_author: controlling Codex session
+  independent_reviewer: /root/polar_realizability_audit
+  reviewer_model: gpt-6.1-sol
+  reviewer_reasoning_effort: high
+  result: research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md
+  review: research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md
+  freeze: research/experiments/source-first/balanced-missing-prime-exclusion-20261007/freeze.json
+  contribution: Reconstructs the zero-sum formal cofactor row and changed pole-order comparison; excludes equal opposite valuations at every actual affine missing prime
+  source_control: Full normal degree-four polynomial host with a balanced unramified missing cusp prime; generic boundary Jacobian is a unit but global Jacobian is nonconstant
+  separate_falsifier: research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md
+  separate_freeze: research/experiments/source-first/balanced-missing-prime-exclusion-20261007/control-freeze.json
+  caveats: No external headline theorem, regular-boundary jet bound, priority claim, or JC2 completion. Negative-sum rational poles survive the abstract row.

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 48,
+  "sympy": "1.14.0",
+  "scope": "Actual complete normalizer and unramified balanced cusp control; nonconstant determinant exposed; zero-sum row pole residues; opposite-top brackets and genuine arbitrary-degree auto transports. Universal exclusion needs independent reconstruction."
+}

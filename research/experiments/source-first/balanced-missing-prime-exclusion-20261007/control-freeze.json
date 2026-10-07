@@ -1,0 +1,20 @@
+{
+  "read_base": "03f1651c0461bf1f214a6fe8c642dbfc35d661f1",
+  "candidate_files": [
+    {
+      "path": "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md",
+      "sha256": "3ca330f82930ee650cfee6a272b930ca95cc1e8c77c5fbb87c722e42f38f564b"
+    },
+    {
+      "path": "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/negative-sum-control.py",
+      "sha256": "4cb1f28930b3a2d31e65fc9a0d59485281ee97eaca21687509dfc1982d49aaad"
+    },
+    {
+      "path": "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/negative-sum-checks.json",
+      "sha256": "5e401c82db7772c1945bf7c57b68cfc988d0bacf066fc9527174c8a3bd540db4"
+    }
+  ],
+  "candidate_patch_sha256": "d9f9a90aaeeb23e0a4a511a752538b49b9457b69fd721bf1826dd1348d1d54b6",
+  "candidate_patch_method": "concatenated git diff --no-index --binary /dev/null PATH in listed order",
+  "scope": "Separate exact negative-sum rational row falsifier, no actual Keller-source producer or additional JC2 theorem."
+}

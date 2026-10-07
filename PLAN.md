@@ -92,6 +92,25 @@ Some exact row models survive. No source descent or inverse follows for them.
 A distinct zero-sum affine-prime question must derive its own row and pole test;
 the accepted positive-sum calculation does not cover it.
 
+## Reviewed checkpoint: balanced affine missing primes excluded
+
+The [balanced-prime packet](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md)
+has independent PASS at every actual affine missing prime, in every polynomial
+source frame, including e=1: `v(X)=-M` and `v(Y)=M` cannot occur. All output
+weight cases are covered without assuming both residues vary. The zero-sum
+forced row and its changed pole comparison make a polynomial derivative equal
+a rational function with a nonzero simple pole. The explicit full degree-four
+non-Keller cusp control shows that generic boundary units do not replace the
+same constant global Jacobian.
+
+The separate reviewed [negative-sum control](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md)
+has an uncanceled rational cofactor pole because `l*L0+m*D=0`. This rejects an
+extension based only on positive Hamiltonian degree. It constructs no Keller
+source and excludes no Keller profile by itself. The current frontier is new
+same-source information on surviving positive-sum polynomial rows and unequal
+mixed affine profiles, including resonant negative-sum poles. No estimate,
+quotient operation, or second filtration is automatically selected next.
+
 ## Current increment and stopping point: weighted pole descent
 
 `research/experiments/source-first/weighted-pole-descent-20261007/result.md`
@@ -114,10 +133,11 @@ at f98d308de, recorded in `independent-review-20261007.md`. Sections 3–6 are
 accepted at that scope. The separate global geometry and section 6a handoff
 retain their pending/conditional status.
 
-The numerical/positive-weight continuation stops at the mixed-sign residual.
+The original numerical/positive-weight continuation stops at the mixed-sign residual.
 There the cofactor space contains `XY*(X^q Y^p)^j` for arbitrarily large j,
 and the improved bound still allows positive e. Finite source-shear termination
-is not polynomial inverse termination. Do not add another derivative bound,
+is not polynomial inverse termination. The later mixed cofactor cost and balanced
+exclusion above add scoped source input; they do not close the remaining residual. Do not add another derivative bound,
 root-removal cascade, or mixed-weight analogue without a new source producer.
 
 The proposed pivot is the complete retained polar curve of the SAME normalized
