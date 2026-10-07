@@ -1,0 +1,19 @@
+{
+  "read_base": "b0cff7f5d137e4a28d98352b42fe715719d43ddb",
+  "candidate_files": [
+    {
+      "path": "research/experiments/source-first/target-infinity-source-gap-20261007/result.md",
+      "sha256": "d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b"
+    }
+  ],
+  "candidate_patch_sha256": "7c4f207c666b722f542e25d4fdb041ba8b870042b22034814efa51c03c342dbc",
+  "candidate_patch_method": "git diff --no-index --binary /dev/null PATH",
+  "review_dependencies": {
+    "weighted_source": "research/experiments/source-first/weighted-pole-descent-20261007/result.md",
+    "weighted_review": "research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md",
+    "cofactor_review": "research/jobs/W16_GLOBAL/algebra/global-obstruction-descent/global-leading-cofactor-20261001/weighted-review.md",
+    "norm_result": "research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md",
+    "norm_review": "research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md"
+  },
+  "scope": "Every actual target-infinity prime, mu>1, all original polynomial source frames. New cofactor coefficient adapter plus mixed equality obstruction; no JC2 closure."
+}

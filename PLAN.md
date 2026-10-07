@@ -63,6 +63,21 @@ argument. The frozen result keeps its original author label; its PASS is in
 A next question must exclude some of these surviving profiles using actual
 source information, rather than polish a consumer.
 
+## Reviewed checkpoint: target-infinity polynomial-source gap
+
+`research/experiments/source-first/target-infinity-source-gap-20261007/result.md`
+now has independent PASS. For every target-infinity W in every original source
+frame, `m_W>=2e_W+2`, including e=1. A new adapter to the positive-weight
+cofactor row lowers actual source poles until a regular coordinate appears;
+its mixed noncancelling equality case contradicts the same Jacobian at the
+literal source origin. This does not classify the mixed-sign cofactor tower.
+The common-frame norm sum gives `eta>=mu+2 sum f_W>=mu+2`, and therefore
+`mu<=floor((d-2-r*tau*ceil(3/tau))/2)`, in particular `d>=2mu+5`.
+The noninvertibility assumption is essential: triangular degree-two and
+degree-three automorphisms violate the local conclusion. The proof retains
+all source transports and does not sum separately optimized degrees.
+Strict-cancellation mixed profiles and unrestricted JC2 remain open.
+
 ## Current increment and stopping point: weighted pole descent
 
 `research/experiments/source-first/weighted-pole-descent-20261007/result.md`

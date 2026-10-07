@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 176,
+  "sympy": "1.14.0",
+  "scope": "Exact automorphism transports, necessary noninvertibility scope, non-Keller mixed equality host, finite origin tests and changed cofactor coefficient. Universal proof requires independent reconstruction."
+}

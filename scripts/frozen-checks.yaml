@@ -4259,3 +4259,19 @@ NONPROPER_DEGREE_FIELD_BUDGET_20261007:
     research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md: d6e6b0a2cabf815bafcfeefe355b0491afc95b8c339cf1e87255282b0064ccad
   provenance: independent-reconstruction-and-controller-replay
   result: PASS
+
+TARGET_INFINITY_SOURCE_GAP_20261007:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/target-infinity-source-gap-20261007/check.py
+  cwd: .
+  date: '2026-10-07'
+  expect: '"status": "PASS"'
+  files:
+    research/experiments/source-first/target-infinity-source-gap-20261007/result.md: d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b
+    research/experiments/source-first/target-infinity-source-gap-20261007/check.py: caf38c136ba2296f84884aa957aaade717a51c45b534830053e66888102194c6
+    research/experiments/source-first/target-infinity-source-gap-20261007/checks.json: 827ba95d969a78e4a56181dae6d9edcd9347b61969fda2ee213d0bc443a65cd9
+    research/experiments/source-first/target-infinity-source-gap-20261007/freeze.json: 8904edba1efca00ce4f556e6c054c59c72aa2d23f3e749217348a52832c4b3fd
+    research/experiments/source-first/target-infinity-source-gap-20261007/review.md: d5b3e73dff690b726909ff365b4f60040b14914af82bdad9a711be4d694beacf
+  provenance: independent-reconstruction-and-controller-replay
+  result: PASS

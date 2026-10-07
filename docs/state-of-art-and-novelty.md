@@ -260,3 +260,10 @@ Its inputs are norm divisor accounting, the full literal polynomial Keller sourc
 and Chau's 2004 parametrization theorem with covering degree retained. This is
 a scoped combination of classical ingredients; priority has not been researched.
 It neither proves unrestricted JC2 nor accepts the sibling pending Euler formula.
+
+The separately reviewed [target-infinity source gap](../research/experiments/source-first/target-infinity-source-gap-20261007/result.md)
+strengthens the common-frame conclusion to `d>=2mu+5`, and retains the number
+and degree ratios of the nonproper components in its sharper bound. Its new
+source adapter and equality-case argument have frozen independent reconstruction.
+This is a scoped restriction on hypothetical profiles, with priority unresolved;
+strict mixed-cancellation profiles and unrestricted JC2 remain open.

@@ -153,6 +153,29 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: TARGET_INFINITY_SOURCE_GAP_20261007
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  kind: source-restriction
+  gate_accepted: true
+  statement: For mu>1, every target-infinity prime and every original polynomial source frame has m>=2e+2, including
+    e=1. Hence eta>=mu+2 sum f_W and mu<=floor((d-2-r*tau*ceil(3/tau))/2); in particular d>=2mu+5.
+  boundary: The positive-weight adapter uses total Hamiltonian threshold and a new nonzero coefficient argument.
+    The mixed step treats only noncancelling equality, not the infinite cofactor space. Independent W-dependent
+    source descents prove original-frame inequalities; no optimized degrees from different frames are summed. No
+    full JC2 conclusion.
+  proof_depends_on:
+  - WEIGHTED_POLE_SOURCE_DESCENT_20261007
+  - NONPROPER_DEGREE_FIELD_BUDGET_20261007
+  review: research/experiments/source-first/target-infinity-source-gap-20261007/review.md
+  source_ref: b0cff7f5d137e4a28d98352b42fe715719d43ddb
+  source_patch_sha256: 7c4f207c666b722f542e25d4fdb041ba8b870042b22034814efa51c03c342dbc
+  checker: research/experiments/source-first/target-infinity-source-gap-20261007/check.py
+  files:
+  - research/experiments/source-first/target-infinity-source-gap-20261007/result.md
+  - research/experiments/source-first/target-infinity-source-gap-20261007/check.py
+  - research/experiments/source-first/target-infinity-source-gap-20261007/checks.json
+  - research/experiments/source-first/target-infinity-source-gap-20261007/freeze.json
+  - research/experiments/source-first/target-infinity-source-gap-20261007/review.md
 - id: NONPROPER_DEGREE_FIELD_BUDGET_20261007
   status: INDEPENDENT-PASS-WITH-SCOPE
   kind: source-restriction
