@@ -12,7 +12,7 @@
       "kind": "explore",
       "state": "ready",
       "question": "Assume an actual noninvertible polynomial Keller pair and an actual missing prime of its full normalization. Which coupled source/target constraint rules out at least one surviving missing-prime profile?",
-      "next_step": "Use the minimal-source multiplicity packet: in source coordinates minimizing M at the actual missing prime, every varying output satisfies r(M-n)>=M, the r=2,n=M/2 profile is impossible, and e<=M(deg G-2)-floor(M/2)-1. Independently reconstruct it before downstream use. Then remove a profile still allowed by this bound using another same-source theorem. Do not publish consumer-only criteria or build a second unsupported bridge.",
+      "next_step": "Use the global degree-field slack packet: every hypothetical noninvertible Keller map satisfies (d-1)(d-2-mu)>=(d-2)(eta-1)+C and hence mu<=d-3, with C built from actual missing-prime mate corrections. Independently reconstruct it before downstream use. Next remove profiles satisfying this inequality by proving a new same-source lower bound on eta or C, or another unavoidable boundary constraint. Do not switch to an inverse criterion.",
       "stop_when": "Stop any continuation that only produces X=>inverse, another detector, or an equivalent termination/properness criterion. A win must finish/counterexample, exclude a nonempty hypothetical class, strengthen every actual missing-prime profile enough to remove one, or decisively kill a serious bridge.",
       "context": [
         "docs/target.md",
@@ -23,6 +23,7 @@
         "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/review.md",
         "research/experiments/source-first/coupled-mate-gap-20261007/result.md",
         "research/experiments/source-first/minimal-source-multiplicity-20261007/result.md",
+        "research/experiments/source-first/global-degree-field-slack-20261007/result.md",
         "research/jobs/B0/failure-synthesis-20261003/result.md"
       ],
       "output": "research/experiments/source-first",

@@ -30,20 +30,19 @@ Neither the fixed-map energy question nor a bounded-degree theorem was refuted.
 Raw polynomial frames and Rees algebras are not the replacement architecture.
 The current frame/Rees screen is completed work, not an accepted JC2 theorem.
 
-## Current mathematical increment: minimal-source multiplicity gap
+## Current mathematical increment: global degree-field slack
 
-`research/experiments/source-first/minimal-source-multiplicity-20261007/result.md`
-adds a lawful source-normalization step to the coupled-mate bound. In source
-coordinates minimizing the pole order M at the actual missing prime, a varying
-output with top multiplicity r and delta=M-n satisfies r*delta>=M; the borderline
-r=2, n=M/2 profile is impossible by an explicit triangular source automorphism.
-Combining this with the coupled-mate estimate gives the author bound
-`e_E <= M_E(deg G-2)-floor(M_E/2)-1`. This strictly removes further profiles;
-it still does not exclude all missing primes or prove JC2.
+`research/experiments/source-first/global-degree-field-slack-20261007/result.md`
+combines the actual-source infinity degree identity, the generic-line Euler
+identity, and the local polynomial-mate gap. Its author proof gives
+`(d-1)(d-2-mu) >= (d-2)(eta-1)+C`, with explicit positive boundary corrections,
+and therefore `mu <= d-3` for every hypothetical noninvertible Keller map.
+Profiles with larger infinity excess or local corrections lose further units.
+This strictly shrinks the surviving class but does not prove JC2.
 
-Independent reconstruction is pending. A continuation must remove a profile
-still permitted by this new bound. Consumer-only theorems, detectors and inverse
-criteria do not authorize another packet.
+Independent reconstruction is pending. A continuation must enlarge the right
+side of this slack inequality or add another same-source restriction on the
+profiles that satisfy it. Consumer-only criteria do not authorize a successor.
 
 Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
 `--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve
