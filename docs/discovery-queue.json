@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "selection_reason": "Prioritize unavoidable counterexample geometry. A forward result must shrink the hypothetical noninvertible Keller class; conditional inverse criteria and representation changes are banked unless they come with a source-forced producer.",
+  "selection_reason": "Publish and continue only mathematics that shrinks the actual hypothetical Keller counterexample class or decisively kills a serious bridge. Normalize source coordinates lawfully before treating numerical missing-prime profiles as viable.",
   "execution": {
     "model": "Sol",
     "max_leads": 7,
@@ -12,7 +12,7 @@
       "kind": "explore",
       "state": "ready",
       "question": "Assume an actual noninvertible polynomial Keller pair and an actual missing prime of its full normalization. Which coupled source/target constraint rules out at least one surviving missing-prime profile?",
-      "next_step": "The coupled-mate-gap packet reconstructs the local determinant tautology and gives an author proof of e_E <= M_E(deg G-2)-1, with a multiplicity-sensitive refinement. Independently reconstruct sections 3--5 before using it downstream. Then seek new same-source polynomial-mate information that removes a profile still allowed by the refined bound. Do not repeat determinant cancellation alone, assume proper-power tops are impossible, or substitute an inverse criterion for its producer.",
+      "next_step": "Use the minimal-source multiplicity packet: in source coordinates minimizing M at the actual missing prime, every varying output satisfies r(M-n)>=M, the r=2,n=M/2 profile is impossible, and e<=M(deg G-2)-floor(M/2)-1. Independently reconstruct it before downstream use. Then remove a profile still allowed by this bound using another same-source theorem. Do not publish consumer-only criteria or build a second unsupported bridge.",
       "stop_when": "Stop any continuation that only produces X=>inverse, another detector, or an equivalent termination/properness criterion. A win must finish/counterexample, exclude a nonempty hypothetical class, strengthen every actual missing-prime profile enough to remove one, or decisively kill a serious bridge.",
       "context": [
         "docs/target.md",
@@ -22,6 +22,7 @@
         "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/result.md",
         "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/review.md",
         "research/experiments/source-first/coupled-mate-gap-20261007/result.md",
+        "research/experiments/source-first/minimal-source-multiplicity-20261007/result.md",
         "research/jobs/B0/failure-synthesis-20261003/result.md"
       ],
       "output": "research/experiments/source-first",

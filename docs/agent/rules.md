@@ -54,6 +54,30 @@ cannot refute an actual-Keller theorem; instead it identifies the exact Keller
 hypothesis that the next hard arrow must consume. If the continuation still does
 not use that missing hypothesis at its first hard step, stop it.
 
+
+## Publication and continuation gate
+
+Do not publish a new research packet merely because a derivation is correct.
+Before publication, write a one-line BEFORE/AFTER statement for the surviving
+hypothetical counterexample class. A packet earns continuation only when it
+passes the win gate: it removes a surviving profile, strengthens a universal
+actual-missing-prime constraint enough to remove one, completes/counterexamples
+the target, or decisively kills a serious bridge. Consumer-only theorems,
+detectors, equivalent inverse criteria and prettier representations stay as
+scratch/library notes unless explicitly requested for archival value.
+
+Keep at most ONE unsupported hard arrow in an active proof attempt. If a proposed
+argument reaches a second unproved producer, stop and attack the first one
+instead of building the suffix. Do not spend a new commit proving consequences
+of an assumption whose production is still the open problem.
+
+For every actual-missing-prime calculation, normalize lawful source coordinates
+as aggressively as the polynomial automorphism group permits before declaring a
+numerical profile viable. Source-coordinate reductions must be explicit
+polynomial automorphisms with explicit inverses; formal or rational changes do
+not count. When a profile survives only because coordinates were not minimized,
+remove it before opening another representation.
+
 ## Full conjunction and local-coupling admission
 
 Use ONE carrier throughout:

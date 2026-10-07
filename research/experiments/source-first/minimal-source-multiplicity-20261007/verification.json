@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "total_checks": 279560,
+  "scope": "Integer consequences and pole-order inequalities only; universal algebraic proofs are in result.md.",
+  "independent_review": "NOT RUN",
+  "repository_ci": "NOT RUN"
+}

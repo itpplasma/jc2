@@ -30,21 +30,20 @@ Neither the fixed-map energy question nor a bounded-degree theorem was refuted.
 Raw polynomial frames and Rees algebras are not the replacement architecture.
 The current frame/Rees screen is completed work, not an accepted JC2 theorem.
 
-## Current mathematical increment: polynomial-mate gap
+## Current mathematical increment: minimal-source multiplicity gap
 
-`research/experiments/source-first/coupled-mate-gap-20261007/result.md`
-reconstructs why local two-row determinant cancellation alone adds no new
-constraint, then combines the reviewed marked derivative bound with global
-polynomial-mate degree reduction. Its author proof gives
-`e_E <= M_E(deg G-2)-1`, and a stronger multiplicity-sensitive bound, for each
-varying output at an actual missing prime, including e_E=1. This removes the
-old equality profiles; it does not exclude all missing primes or prove JC2.
+`research/experiments/source-first/minimal-source-multiplicity-20261007/result.md`
+adds a lawful source-normalization step to the coupled-mate bound. In source
+coordinates minimizing the pole order M at the actual missing prime, a varying
+output with top multiplicity r and delta=M-n satisfies r*delta>=M; the borderline
+r=2, n=M/2 profile is impossible by an explicit triangular source automorphism.
+Combining this with the coupled-mate estimate gives the author bound
+`e_E <= M_E(deg G-2)-floor(M_E/2)-1`. This strictly removes further profiles;
+it still does not exclude all missing primes or prove JC2.
 
-The proof and exact controls are published, but independent reconstruction is
-pending. Reconstruct sections 3--5 before using the refinement downstream; do
-not promote it from the test log or this plan. A new continuation must remove
-a profile still permitted by the refined bound, not repeat determinant
-cancellation or assume proper-power leading forms are impossible.
+Independent reconstruction is pending. A continuation must remove a profile
+still permitted by this new bound. Consumer-only theorems, detectors and inverse
+criteria do not authorize another packet.
 
 Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
 `--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve

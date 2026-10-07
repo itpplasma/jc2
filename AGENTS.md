@@ -32,6 +32,14 @@ actual missing prime or another unavoidable feature of every hypothetical
 counterexample. Test claimed necessary conditions on unrestricted-degree genuine
 automorphisms before investing in them.
 
+
+**Publication gate.** Do not turn a correct consumer/detector into a new packet
+or successor task unless it shrinks the surviving Keller counterexample class or
+decisively falsifies a serious bridge. Keep at most one unsupported producer in
+an active proof attempt. State BEFORE/AFTER surviving profiles, and use explicit
+polynomial source automorphisms to minimize avoidable missing-prime pole data
+before treating a profile as real. See docs/agent/rules.md.
+
 **Full-conjunction gate.** Keep the whole source S=C[x,y], both polynomial
 outputs, the SAME constant Jacobian, and the actual full normalization together.
 At a missing prime do not silently assume e>1. A non-Keller sharp host must be
