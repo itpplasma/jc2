@@ -32,7 +32,10 @@
         "research/experiments/cross-library/polar-unit-realizability-20261007/result.md",
         "research/experiments/cross-library/polar-unit-realizability-20261007/review.md",
         "research/experiments/source-first/polar-second-grading-screen-20261007/result.md",
-        "research/experiments/source-first/polar-second-grading-screen-20261007/review.md"
+        "research/experiments/source-first/polar-second-grading-screen-20261007/review.md",
+        "docs/openai-math-ingredients-20261007.md",
+        "docs/openai-math-corpus-mining-20261007.md",
+        "research/experiments/cross-library/openai-math-ingredients-20261007/review.md"
       ],
       "output": "research/experiments/source-first",
       "workers": 1
@@ -42,7 +45,7 @@
       "kind": "explore",
       "state": "ready",
       "question": "Can two independently proved same-source facts combine to exclude a concrete hypothetical Keller boundary/collision profile?",
-      "next_step": "Prefer combinations that keep one actual missing prime or the full same-source collision/conductor object. State the surviving profile first, then prove a relation that removes it. Do not build a consumer whose premise is essentially properness, integrality or inverse termination. Family-039 row interpolation is banked at its exact scope; apply only after constructing the actual coupled branch/jet data and proving its row-tail bound. Strategy lessons are optional tools, not a successor campaign.",
+      "next_step": "Prefer combinations that keep one actual missing prime or the full same-source collision/conductor object. State the surviving profile first, then prove a relation that removes it. Do not build a consumer whose premise is essentially properness, integrality or inverse termination. Family-039 row interpolation is banked at its exact scope; apply only after constructing the actual coupled branch/jet data and proving its row-tail bound. Strategy lessons are optional tools, not a successor campaign. The complete content-mining matrix covers current and declared archived JC2 material against all manuscripts, Lean source and public summaries. The independently reviewed ingredient note gives rational-system jet bounds, weighted multiplicity, shared-packet determinant defects, formal section counts and confluent interpolation. Use exact hypotheses and retrieve matching original packets; scores are not proof or a mandatory route.",
       "stop_when": "One executed connection, exact falsifier or identified unsupported bridge. No automatic successor lane, case census or capacity-filling list.",
       "context": [
         "docs/idea-sources.json",
@@ -50,7 +53,10 @@
         "docs/breakthrough-methods-20261004.md",
         "docs/openai-math-methods-20261007.md",
         "research/experiments/cross-library/polar-unit-realizability-20261007/result.md",
-        "research/experiments/source-first/polar-second-grading-screen-20261007/result.md"
+        "research/experiments/source-first/polar-second-grading-screen-20261007/result.md",
+        "docs/openai-math-ingredients-20261007.md",
+        "docs/openai-math-corpus-mining-20261007.md",
+        "research/experiments/cross-library/openai-math-ingredients-20261007/review.md"
       ],
       "output": "research/experiments/cross-library",
       "workers": 1

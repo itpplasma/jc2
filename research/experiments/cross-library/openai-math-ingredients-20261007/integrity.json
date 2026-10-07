@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "source_file_origins_hash_checked": 148888,
+  "source_units": 4011015,
+  "query_units": 38673,
+  "manuscript_groups": 722,
+  "matrix_shape": [
+    38673,
+    1956
+  ],
+  "retrieval_rows_provenance_checked": 541259,
+  "independent_group_score_comparisons": 40,
+  "largest_float16_score_error": 5.5824174549717887e-05,
+  "mathematical_certification": false
+}

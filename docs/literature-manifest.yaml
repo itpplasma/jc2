@@ -315,6 +315,34 @@ papers:
   sha256: b10deeca5a022bec37a177da8b5ab9205814c6cdbd1d45ae93553dbc1fa83a24
   scope_report: docs/openai-math-methods-20261007.md
 
+- key: openai-math-rational-hitting-20260924
+  cite: OpenAI, One rational matrix hitting point for noncommutative formulas (2026)
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/One-Rational-Matrix-Hitting-Point-for-Noncommutative-Formulas-September-24-2026/One-Rational-Matrix-Hitting-Point-for-Noncommutative-Formulas-September-24-2026.pdf
+  access: public repository PDF at pinned revision
+  why: Exact mathematical interfaces in the independently reconstructed ingredient note; no acceptance of the headline
+    theorem
+  priority: 2
+  sha256: 984d0d4287bc29fc4772a2254aabafb9ee8886c56eeafeef0a746c7fc06869ed
+  scope_report: docs/openai-math-ingredients-20261007.md
+- key: openai-math-pi-20260924
+  cite: OpenAI, The irrationality exponent of pi is 2 (2026)
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf
+  access: public repository PDF at pinned revision
+  why: Exact mathematical interfaces in the independently reconstructed ingredient note; no acceptance of the headline
+    theorem
+  priority: 2
+  sha256: 26eec5de7ac9dc49d28183fdea458e0858bc3323b5ba93c3d41bb105d8e3eab6
+  scope_report: docs/openai-math-ingredients-20261007.md
+- key: openai-math-split-tangent-20260923
+  cite: OpenAI, Integrability of split tangent bundles on rationally connected manifolds (2026)
+  url: https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Integrability-of-split-tangent-bundles-on-rationally-connected-manifolds-September-23-2026/main.pdf
+  access: public repository PDF at pinned revision
+  why: Exact mathematical interfaces in the independently reconstructed ingredient note; no acceptance of the headline
+    theorem
+  priority: 2
+  sha256: cb23bde917710f73321f4342b88dba8135aeb84b4c553f57df7d5532de73c01d
+  scope_report: docs/openai-math-ingredients-20261007.md
+
 repositories:
 - key: openai-math-20261007
   url: https://github.com/openai/math

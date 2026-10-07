@@ -1,0 +1,27 @@
+{
+  "openai_revision": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "jc2_revision": "c2ef1f7b250b85e00a15eba040525307cf1eda06",
+  "archives": [
+    "b775757ade3146f55419d91afece47b21883e3cf",
+    "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7"
+  ],
+  "units": {
+    "jc2": 38673,
+    "openai": 4011015
+  },
+  "files": {
+    "openai": {
+      "indexed": 130513,
+      "no informative textual unit": 104
+    },
+    "jc2": {
+      "indexed": 12885,
+      "no informative textual unit": 166,
+      "same path and bytes already indexed": 5220
+    }
+  },
+  "tokenizer": "content-only words and explicit 26 concept synonym families; no metadata title/path features",
+  "pdf_line_ranges": "pdftotext -layout output in extracted-traces, pinned original PDF SHA256 retained",
+  "mathematical_acceptance": false,
+  "external_manuscripts": 722
+}

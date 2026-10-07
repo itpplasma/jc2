@@ -239,3 +239,15 @@ The pinned collection screen found no manuscript claiming classical JC2. Two ind
 
 See [the source and method audit](openai-math-methods-20261007.md), the statement
 ledger and `literature-provenance-crosswalk-20260915.yaml`.
+
+## Full OpenAI content mining and mathematical interfaces
+
+The [corpus report](openai-math-corpus-mining-20261007.md) records all-content
+matching against the declared JC2 snapshots. Five exact interfaces in the
+[ingredient note](openai-math-ingredients-20261007.md) passed independent
+reconstruction. The determinant valuation abstraction and confluent Hermite
+interpolation are project derivations from attributed mechanisms; no global
+novelty is asserted. Rational-system multiplicity, weighted multiplicity and
+formal section counts retain their external provenance. Further source matches
+and automatic candidates have separate reading/acceptance status. No new
+Keller exclusion or completed proof follows from this intake.

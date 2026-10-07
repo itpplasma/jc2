@@ -1,0 +1,57 @@
+{
+  "artifact_root": "/home/ert/proj/jc2-mining/openai-math-20261007",
+  "external_revision": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "jc2_input_revision": "c2ef1f7b250b85e00a15eba040525307cf1eda06",
+  "bulk_files_outside_git": [
+    {
+      "name": "corpus.sqlite",
+      "bytes": 5125382144,
+      "sha256": "ab0669398663bc6fe8f6d8cfcaf64ed301c0f5d89f50b35067f68b2de34bf8ab"
+    },
+    {
+      "name": "matches.csv",
+      "bytes": 207953991,
+      "sha256": "f07f61cdad2ca416ac0b0c4a6a5b0e48ebcd9c5c2f40f04347b92d498b3b08d0"
+    },
+    {
+      "name": "idea-by-source-group.npy",
+      "bytes": 151288904,
+      "sha256": "39352a5791e549efea788c19421ea588aaf1ad3985377473afafcfafa56c832b"
+    },
+    {
+      "name": "unique-idea-by-source-group.npy",
+      "bytes": 122375312,
+      "sha256": "b6943ddfcfd543d75a45f59f1f5cfdff429cbe6f54785a930cc5d937db42f568"
+    },
+    {
+      "name": "matrix-axes.json",
+      "bytes": 5949003,
+      "sha256": "16c1b1eddc5de5bdc2c169612aadea42f627ecf9491868af94dfd563b03ac2e8"
+    },
+    {
+      "name": "features.json",
+      "bytes": 23478716,
+      "sha256": "1262869b9804db46e6453e0ab0f1e58026f7ac7fbb7e5fa0d04d6e114f01db8f"
+    },
+    {
+      "name": "external-features.npz",
+      "bytes": 151456511,
+      "sha256": "156ff2800d0f7d98060b893b71890fc51c010423baf413c2ffc4bf3d78f71334"
+    }
+  ],
+  "implementation": [
+    {
+      "path": "scripts/mine_math_corpus.py",
+      "sha256": "99f46c9995a8245c02d7f82b9392852e49ea729e830977bde1dc9c9b476d4b1c"
+    },
+    {
+      "path": "scripts/math_corpus_match.py",
+      "sha256": "6fedd633e6f981e980b91f3e8eb3e7c02c951c8ca32ae0e09107689246a2fc5f"
+    },
+    {
+      "path": "scripts/audit_math_corpus.py",
+      "sha256": "4331bde4209ab32f2cf4d00cc9acab67e55bc5152f78594930e3e630c70cb110"
+    }
+  ],
+  "mathematical_certification": false
+}

@@ -141,3 +141,21 @@ openai_math_intake_20261007:
     freeze: research/experiments/source-first/polar-second-grading-screen-20261007/freeze.json
     scope: Refutes these specified quotient and factor-closure adapters. It does not refute all second
       filtrations or an operator constructed using additional actual missing-prime input.
+
+openai_math_full_content_intake_20261007:
+  revision: adc7f1241b42e322a6451854ab7e4b4c146bf78a
+  jc2_input_revision: c2ef1f7b250b85e00a15eba040525307cf1eda06
+  report: docs/openai-math-corpus-mining-20261007.md
+  ingredients: docs/openai-math-ingredients-20261007.md
+  independent_review: research/experiments/cross-library/openai-math-ingredients-20261007/review.md
+  freeze: research/experiments/cross-library/openai-math-ingredients-20261007/freeze.json
+  external_methods:
+  - OPENAI-RATIONAL-SYSTEM-MULTIPLICITY
+  - OPENAI-WEIGHTED-TRANSVERSE-MULTIPLICITY
+  - OPENAI-FORMAL-DIAGONAL-SECTION-COUNT
+  project_derivations:
+  - algebraic shared-packet determinant order
+  - confluent row interpolation for repeated jets
+  provenance: Exact sources and original attribution retained; theorem interfaces independently reconstructed, all-content
+    matching is lexical retrieval only.
+  acceptance: Scoped library acceptance only; no external headline theorem or Keller exclusion.

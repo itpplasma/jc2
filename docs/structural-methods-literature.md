@@ -136,3 +136,15 @@ Family 049 requires an actual LND, a graded domain, a proved lift and a compatib
 
 See [the source and method audit](openai-math-methods-20261007.md), the statement
 ledger and `literature-provenance-crosswalk-20260915.yaml`.
+
+## Mathematical interfaces from the full OpenAI corpus
+
+See the [content-mining report](openai-math-corpus-mining-20261007.md) and
+[independently reviewed ingredient note](openai-math-ingredients-20261007.md).
+The concrete tools are rational-connection jet cutoffs, weighted derivative
+multiplicity, shared-packet determinant cancellation, whole-curve formal
+algebraization counts, and interpolation of repeated jets at special centers.
+Their missing source constructions remain explicit. Positive centered lifting,
+normalization excision and tensor divergence estimates are additional
+proof-context matches with source-only status. No new mandatory framework is
+selected.

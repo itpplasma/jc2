@@ -107,6 +107,12 @@ The proof-design habits in `docs/agent/rules.md` now specify exact loss,
 the construction's job, coupled defects, separate closure, choice order,
 equality tests and common-failure diagnosis.
 
+The [full content-mining report](docs/openai-math-corpus-mining-20261007.md)
+and [reviewed mathematical interfaces](docs/openai-math-ingredients-20261007.md)
+now cover the broader requested intake. Five reusable tools are accepted at
+exact library scope; the matrix is retrieval evidence. No Keller profile is
+excluded by this intake and no automatic successor is selected.
+
 Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
 `--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve
 ownership separately. Capacity is a ceiling, not a target. Seven leads and 49

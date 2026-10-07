@@ -584,3 +584,26 @@ constructive interpolation, and 048/047 supplied extension/stabilization warning
 The two executed transfer screens have pinned independent reviews in the proof
 graph. No classical JC2 result was found; no external whole theorem is accepted
 merely from the catalogue or a neighboring Lean formalization.
+
+## Full OpenAI proof-content intake, 7 October 2026
+
+The [full corpus report](openai-math-corpus-mining-20261007.md) replaces title-led
+selection with matches from all manuscript, formalization and released summary
+content against current and declared archived JC2 evidence. The
+[ingredient note](openai-math-ingredients-20261007.md) supplies independently
+reconstructed rational-system multiplicity (Moura/Bostan--Dumas mechanism),
+weighted transverse multiplicity versus Bezout, shared-packet determinant
+orders, global formal section counts, and a project Hermite extension of
+Nagata row interpolation. Exact primary locations and hypotheses are in that
+note and the statement ledger; review and source hashes are in its packet.
+These tools need the specified actual source adapters; no headline theorem or
+new Keller exclusion is imported. Further content matches retain source-only
+status until reconstruction.
+
+Additional proof-context reads are the ordinary-double-point lifting lemma,
+bounded-klt-complement adapted presentations, log-concave sampling tensor
+divergence, fourfold termination normalization/conductor relations, elliptic
+squares differential multiplicity, elliptic two-converse Fourier intersections,
+and entropy/simplex transport energy. The corpus report links exact pinned
+primary sections and states each missing hypothesis. Their source-only status
+does not accept the headline theorems.

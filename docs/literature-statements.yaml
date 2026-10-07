@@ -1247,3 +1247,45 @@ statements:
     plane.
   scope_report: docs/openai-math-methods-20261007.md
   uses: []
+
+- id: OPENAI-RATIONAL-SYSTEM-MULTIPLICITY
+  paper: openai-math-rational-hitting-20260924
+  url: https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/One-Rational-Matrix-Hitting-Point-for-Noncommutative-Formulas-September-24-2026/build/multiplicity.tex
+  cite: build/multiplicity.tex, thm:multiplicity
+  hypotheses: Characteristic zero; q of degree n>=1 with q(0)!=0; deg P entries<=n-1; G invertible over F[[z]],
+    G'=P G/q; constant u,v; uGv nonzero.
+  statement: ord_0(uGv)<=(n-1)*binom(m,2)+m-1 for an m-dimensional system.
+  caveats: Regular center and invertible lattice required. No such rational connection at a JC2 missing prime is
+    produced.
+  read: primary-text
+  status: QUOTED-CHECKED
+  scope_report: docs/openai-math-ingredients-20261007.md
+  independent_review: research/experiments/cross-library/openai-math-ingredients-20261007/review.md
+  uses: []
+- id: OPENAI-WEIGHTED-TRANSVERSE-MULTIPLICITY
+  paper: openai-math-pi-20260924
+  url: https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/build/sections/interpolation.tex
+  cite: build/sections/interpolation.tex, geom:multiplicity
+  hypotheses: Polynomial coordinate weights rho_a>0; commuting analytic frame of costs kappa_b>0; degree<=N equations;
+    codimension-k component; all derivatives of cost<epsilon N vanish on it.
+  statement: For transverse coordinate and field bases A,B, product rho_A<=2*k!*epsilon^(-k)*product kappa_B.
+  caveats: Requires actual persistent derivative vanishing and transverse fields. Boundary extension is separate.
+  read: primary-text
+  status: QUOTED-CHECKED
+  scope_report: docs/openai-math-ingredients-20261007.md
+  independent_review: research/experiments/cross-library/openai-math-ingredients-20261007/review.md
+  uses: []
+- id: OPENAI-FORMAL-DIAGONAL-SECTION-COUNT
+  paper: openai-math-split-tangent-20260923
+  url: https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Integrability-of-split-tangent-bundles-on-rationally-connected-manifolds-September-23-2026/build/sections/boxes.tex
+  cite: build/sections/boxes.tex, lem:rational and proof
+  hypotheses: Formal line bundle L along the entire diagonal Delta in P1 times P1, of restriction degree d>=0; nonnegative
+    integer m.
+  statement: dim H0(formal Delta,L tensor O(m,m))<=sum_k max(d+2m-2k+1,0)=m^2+O(m).
+  caveats: Rational ratios require a coordinate section nonzero on Delta. Global regularity and polynomiality do
+    not follow from the count alone.
+  read: primary-text
+  status: QUOTED-CHECKED
+  scope_report: docs/openai-math-ingredients-20261007.md
+  independent_review: research/experiments/cross-library/openai-math-ingredients-20261007/review.md
+  uses: []

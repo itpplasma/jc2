@@ -153,6 +153,23 @@ metadata:
     commit: b775757ade3146f55419d91afece47b21883e3cf
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
+- id: OPENAI_MATH_INGREDIENTS_20261007
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  kind: scoped-library
+  gate_accepted: true
+  statement: Rational-system finite jet bound; weighted transverse multiplicity; algebraic shared-packet determinant
+    order; formal diagonal section count; project confluent row interpolation at prescribed special centers.
+  boundary: Reusable mathematical interfaces at their frozen hypotheses. No source-forced Keller input, new excluded
+    Keller profile, headline theorem acceptance or JC2 proof.
+  proof_depends_on: []
+  review: research/experiments/cross-library/openai-math-ingredients-20261007/review.md
+  source_ref: c2ef1f7b250b85e00a15eba040525307cf1eda06
+  source_patch_sha256: 043a8126f3319eb6a94037df3c3cc540c63ebe64fb9e69dc5505e6e187518083
+  method_reference: docs/openai-math-corpus-mining-20261007.md
+  files:
+  - docs/openai-math-ingredients-20261007.md
+  - research/experiments/cross-library/openai-math-ingredients-20261007/freeze.json
+  - research/experiments/cross-library/openai-math-ingredients-20261007/review.md
 - id: POLAR_UNIT_REALIZABILITY_20261007
   status: INDEPENDENT-PASS-WITH-SCOPE
   kind: scoped-falsifier

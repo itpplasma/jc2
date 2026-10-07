@@ -1,0 +1,24 @@
+{
+  "idea_units": 38673,
+  "source_units": 4011015,
+  "unique_query_features": 31282,
+  "unique_source_features": 1294611,
+  "source_groups": 1956,
+  "matrix_shape": [
+    38673,
+    1956
+  ],
+  "retrieval_rows": 541259,
+  "zero_unique_query_matches": 0,
+  "matrix_nnz": 31841933,
+  "vocabulary": 42709,
+  "method": "Sublinear TF-IDF plus explicit concept tags; feature-equivalent units compressed with all aliases retained; exact sparse all-query/all-source multiplication and group maxima.",
+  "limitations": [
+    "No learned semantic embeddings",
+    "No mathematical acceptance",
+    "Scores can miss remote or notation-only analogies",
+    "Feature-equivalent statements may have different parameters and scopes; inspect exact sources",
+    "Archived ideas remain historical"
+  ],
+  "script_sha256": "6fedd633e6f981e980b91f3e8eb3e7c02c951c8ca32ae0e09107689246a2fc5f"
+}

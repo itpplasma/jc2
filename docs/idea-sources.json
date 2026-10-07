@@ -14,7 +14,9 @@
     "docs/openai-math-methods-20261007.md",
     "research/**/result.md",
     "research/**/proof.md",
-    "docs/proof-graph.yaml"
+    "docs/proof-graph.yaml",
+    "docs/openai-math-ingredients-20261007.md",
+    "docs/openai-math-corpus-mining-20261007.md"
   ],
   "history": "Removed evidence is read explicitly through graph history at an immutable commit. Live idea search does not silently substitute historical versions.",
   "truth": "Idea text and legacy job outcomes are original claims, not independent acceptance."

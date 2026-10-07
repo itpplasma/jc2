@@ -245,3 +245,14 @@ malformed/shared-graph fixtures, with all 38 tests passing. This is a local tool
 repair, separate from mathematical acceptance. The prose checker passed the
 new report and both frozen packets; four findings in previously existing prose
 remain outside this change.
+
+## Complete content mining and mathematical extraction
+
+The earlier reading-depth table is a selective audit, not the full search. The
+[corpus report](openai-math-corpus-mining-20261007.md) records an all-content
+index and matrix against live and declared archived JC2 material. The
+[ingredient note](openai-math-ingredients-20261007.md) now supplies five actual
+mathematical tools with independent reconstruction at frozen input. Further
+proof-context matches and raw retrieval candidates have separate status.
+Catalogue completeness, automated matching and mathematical acceptance remain
+distinct.
