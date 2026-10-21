@@ -1,12 +1,17 @@
 # Historical evidence preserved at the final strategy checkpoint
 
 **21 October 2026:** the archive branch `archive/main-before-text-only-20260926`
-(archived main b775757ade3146f55419d91afece47b21883e3cf) was deleted. The 139
-compressed payloads below are therefore no longer retrievable and `restore.py`
-no longer works for them. They were raw outputs of the September bounded
-`massive-specialized` counterexample search (finite-scope evidence; no current
-claim depends on them). Their receipts, status lines and SHA-256 hashes remain
-on main in `payload-manifest.json` and the per-run `*.receipt.json` files.
+(archived main b775757ade3146f55419d91afece47b21883e3cf) was deleted, then
+restored the same day without its payloads at tip
+90a90ecc6b61d19e34c011b9fe86f10e1bb9d038. The deleted branch also carried the
+pre-26-September history that `docs/proof-graph.yaml` uses as its archive
+(c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7 and ancestors, unchanged SHAs). Only
+`research/coord-20260926/historical-payloads/` was dropped: its 139 compressed
+payloads are no longer retrievable and `restore.py` no longer works for them.
+They were raw outputs of the September bounded `massive-specialized`
+counterexample search (finite-scope evidence; no current claim depends on
+them). Their receipts, status lines and SHA-256 hashes remain on main in
+`payload-manifest.json` and the per-run `*.receipt.json` files.
 
 The cleanup preserves original evidence; it does not promote any mathematical
 claim. Current mathematical status and executable work remain in the proof

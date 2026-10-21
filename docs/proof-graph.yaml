@@ -147,10 +147,10 @@ metadata:
       uniform claims.
     proof_status: JC2_RESOLUTION and INVERSE_THEOREM remain OPEN; no universal vanishing or sign law proved.
   recent_archives:
-  - commit: b775757ade3146f55419d91afece47b21883e3cf
+  - commit: 90a90ecc6b61d19e34c011b9fe86f10e1bb9d038
     path: docs/proof-graph.yaml
   file_archive:
-    commit: b775757ade3146f55419d91afece47b21883e3cf
+    commit: 90a90ecc6b61d19e34c011b9fe86f10e1bb9d038
     manifest: research/coord-20260926/main-repair/removed-artifacts.json
 nodes:
 - id: BALANCED_MISSING_PRIME_EXCLUSION_20261007
