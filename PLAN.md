@@ -198,7 +198,9 @@ uses the recorded GGHV22 degree filter: below degree 125 only `(72,108)`
 survives, with `4<=mu<=50` after the reviewed inputs; it lists minimal exact
 local rows but no simultaneous source realization (`census.json` regenerates
 from `check.py`, sha256 3632b49f...). The [idea rescreen](research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md)
-admits nothing from the live banks; archived BP23/Grok banks were not screened.
+admits nothing from the live banks. The [archived-bank rescreen](research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md)
+covers all 84 BP23 and 84 external proposals plus 34 later entries (202
+formulations, 47 missing-implication groups) and also admits none.
 
 Correction (same day, [degree packet](research/experiments/source-first/degree-72-108-attack-20261021/result.md)):
 the census missed HELALI26-72-108, already recorded in the archived R26 note

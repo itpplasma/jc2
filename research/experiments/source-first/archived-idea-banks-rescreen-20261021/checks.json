@@ -1,0 +1,381 @@
+{
+  "status": "VERIFIED",
+  "count": 75,
+  "checks": [
+    {
+      "name": "auto J 2,3",
+      "status": "VERIFIED",
+      "scope": "genuine polynomial plane automorphism"
+    },
+    {
+      "name": "auto inverse x 2,3",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto inverse y 2,3",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto forward P 2,3",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto forward Q 2,3",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto mutation 2,3",
+      "status": "VERIFIED",
+      "scope": "deliberate extra y loses J=1"
+    },
+    {
+      "name": "auto J 3,2",
+      "status": "VERIFIED",
+      "scope": "genuine polynomial plane automorphism"
+    },
+    {
+      "name": "auto inverse x 3,2",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto inverse y 3,2",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto forward P 3,2",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto forward Q 3,2",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto mutation 3,2",
+      "status": "VERIFIED",
+      "scope": "deliberate extra y loses J=1"
+    },
+    {
+      "name": "auto J 5,2",
+      "status": "VERIFIED",
+      "scope": "genuine polynomial plane automorphism"
+    },
+    {
+      "name": "auto inverse x 5,2",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto inverse y 5,2",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto forward P 5,2",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto forward Q 5,2",
+      "status": "VERIFIED",
+      "scope": "four transported inverse identities"
+    },
+    {
+      "name": "auto mutation 5,2",
+      "status": "VERIFIED",
+      "scope": "deliberate extra y loses J=1"
+    },
+    {
+      "name": "C3 determinant",
+      "status": "VERIFIED",
+      "scope": "dimension three only"
+    },
+    {
+      "name": "C3 collision 0",
+      "status": "VERIFIED",
+      "scope": "not a plane counterexample"
+    },
+    {
+      "name": "C3 collision 1",
+      "status": "VERIFIED",
+      "scope": "not a plane counterexample"
+    },
+    {
+      "name": "RK J",
+      "status": "VERIFIED",
+      "scope": "rational J=1 control on its domain"
+    },
+    {
+      "name": "RK nonpolynomial",
+      "status": "VERIFIED",
+      "scope": "global polynomial extension absent"
+    },
+    {
+      "name": "RK mutation",
+      "status": "VERIFIED",
+      "scope": "reject fixed-J mutation"
+    },
+    {
+      "name": "common semigroup integer 6",
+      "status": "VERIFIED",
+      "scope": "<2,3> and <3,4>"
+    },
+    {
+      "name": "common semigroup integer 7",
+      "status": "VERIFIED",
+      "scope": "<2,3> and <3,4>"
+    },
+    {
+      "name": "common coprime pair",
+      "status": "VERIFIED",
+      "scope": "refutes arithmetic, not an embedding theorem"
+    },
+    {
+      "name": "semigroup negative gap",
+      "status": "VERIFIED",
+      "scope": "positive integers cannot sum to 1 here"
+    },
+    {
+      "name": "pole slice 1",
+      "status": "VERIFIED",
+      "scope": "local meromorphic fibre derivation"
+    },
+    {
+      "name": "time residue zero 1",
+      "status": "VERIFIED",
+      "scope": "residue is not pole order n"
+    },
+    {
+      "name": "time primitive 1",
+      "status": "VERIFIED",
+      "scope": "time form equals -dQ locally"
+    },
+    {
+      "name": "wrong lowering mutation 1",
+      "status": "VERIFIED",
+      "scope": "degree-one lowering fails for n>1"
+    },
+    {
+      "name": "pole slice 2",
+      "status": "VERIFIED",
+      "scope": "local meromorphic fibre derivation"
+    },
+    {
+      "name": "time residue zero 2",
+      "status": "VERIFIED",
+      "scope": "residue is not pole order n"
+    },
+    {
+      "name": "time primitive 2",
+      "status": "VERIFIED",
+      "scope": "time form equals -dQ locally"
+    },
+    {
+      "name": "wrong lowering mutation 2",
+      "status": "VERIFIED",
+      "scope": "degree-one lowering fails for n>1"
+    },
+    {
+      "name": "pole slice 5",
+      "status": "VERIFIED",
+      "scope": "local meromorphic fibre derivation"
+    },
+    {
+      "name": "time residue zero 5",
+      "status": "VERIFIED",
+      "scope": "residue is not pole order n"
+    },
+    {
+      "name": "time primitive 5",
+      "status": "VERIFIED",
+      "scope": "time form equals -dQ locally"
+    },
+    {
+      "name": "wrong lowering mutation 5",
+      "status": "VERIFIED",
+      "scope": "degree-one lowering fails for n>1"
+    },
+    {
+      "name": "log form positive residue",
+      "status": "VERIFIED",
+      "scope": "residue oracle detects a genuine simple pole"
+    },
+    {
+      "name": "finite-map rank zero",
+      "status": "VERIFIED",
+      "scope": "finite map of smooth planes at the origin"
+    },
+    {
+      "name": "curve smooth",
+      "status": "VERIFIED",
+      "scope": "curve x=0 has free rank-one conormal (x)/(x^2)"
+    },
+    {
+      "name": "rank-zero control nonKeller",
+      "status": "VERIFIED",
+      "scope": "no actual missing prime or Keller claim"
+    },
+    {
+      "name": "both coordinates have poles",
+      "status": "VERIFIED",
+      "scope": "rational chart only"
+    },
+    {
+      "name": "unit wedge despite both poles",
+      "status": "VERIFIED",
+      "scope": "e=1 local volume order retained"
+    },
+    {
+      "name": "chart mutation changes wedge order",
+      "status": "VERIFIED",
+      "scope": "deliberate e=2 mutation"
+    },
+    {
+      "name": "finite different",
+      "status": "VERIFIED",
+      "scope": "C[x,y] is full normalization of C[x^3,y] in C(x,y)"
+    },
+    {
+      "name": "unramified positive control",
+      "status": "VERIFIED",
+      "scope": "index-one control"
+    },
+    {
+      "name": "contact matrix unimodular",
+      "status": "VERIFIED",
+      "scope": "bare arithmetic claim only"
+    },
+    {
+      "name": "contact matrix sums",
+      "status": "VERIFIED",
+      "scope": "total 5 lies in frontier mu range"
+    },
+    {
+      "name": "contact matrix not permutation",
+      "status": "VERIFIED",
+      "scope": "no geometric realization asserted"
+    },
+    {
+      "name": "matrix positive permutation",
+      "status": "VERIFIED",
+      "scope": "positive control"
+    },
+    {
+      "name": "matrix mutation loses unit determinant",
+      "status": "VERIFIED",
+      "scope": "deliberate mutation"
+    },
+    {
+      "name": "unimodular nongradient frame",
+      "status": "VERIFIED",
+      "scope": "AT-11 distinguishes an exact gradient from a polynomial row"
+    },
+    {
+      "name": "closed positive frame",
+      "status": "VERIFIED",
+      "scope": "gradient of x"
+    },
+    {
+      "name": "frontier coefficient counts",
+      "status": "VERIFIED",
+      "scope": "raw degree-(72,108) coefficient system, not an independence assertion"
+    },
+    {
+      "name": "torsion module annihilator 1",
+      "status": "VERIFIED",
+      "scope": "C[t,t^-1]/C[t], non-finitely-generated C[t]-module"
+    },
+    {
+      "name": "connection commutator 1",
+      "status": "VERIFIED",
+      "scope": "[d/dt,t]=1 survives quotient"
+    },
+    {
+      "name": "torsion class nonzero 1",
+      "status": "VERIFIED",
+      "scope": "does not assert this module is coker H_P of a Keller source"
+    },
+    {
+      "name": "torsion module annihilator 2",
+      "status": "VERIFIED",
+      "scope": "C[t,t^-1]/C[t], non-finitely-generated C[t]-module"
+    },
+    {
+      "name": "connection commutator 2",
+      "status": "VERIFIED",
+      "scope": "[d/dt,t]=1 survives quotient"
+    },
+    {
+      "name": "torsion class nonzero 2",
+      "status": "VERIFIED",
+      "scope": "does not assert this module is coker H_P of a Keller source"
+    },
+    {
+      "name": "torsion module annihilator 5",
+      "status": "VERIFIED",
+      "scope": "C[t,t^-1]/C[t], non-finitely-generated C[t]-module"
+    },
+    {
+      "name": "connection commutator 5",
+      "status": "VERIFIED",
+      "scope": "[d/dt,t]=1 survives quotient"
+    },
+    {
+      "name": "torsion class nonzero 5",
+      "status": "VERIFIED",
+      "scope": "does not assert this module is coker H_P of a Keller source"
+    },
+    {
+      "name": "torsion quotient positive",
+      "status": "VERIFIED",
+      "scope": "regular polynomial vanishes in quotient"
+    },
+    {
+      "name": "zero-connection mutation",
+      "status": "VERIFIED",
+      "scope": "zero connection cannot satisfy commutator identity"
+    },
+    {
+      "name": "foreign-generator invariant",
+      "status": "VERIFIED",
+      "scope": "abstract five-sheet action only"
+    },
+    {
+      "name": "not a block",
+      "status": "VERIFIED",
+      "scope": "one group translate intersects without equality"
+    },
+    {
+      "name": "transitive action",
+      "status": "VERIFIED",
+      "scope": "five-cycle alone is transitive"
+    },
+    {
+      "name": "block positive control",
+      "status": "VERIFIED",
+      "scope": "whole set is a block"
+    },
+    {
+      "name": "resonant row",
+      "status": "VERIFIED",
+      "scope": "H_h=h_y*d_x-h_x*d_y, as in prior screen"
+    },
+    {
+      "name": "resonant pole genuine",
+      "status": "VERIFIED",
+      "scope": "negative-sum row is rational"
+    },
+    {
+      "name": "row mutation",
+      "status": "VERIFIED",
+      "scope": "reject wrong sign"
+    }
+  ]
+}
