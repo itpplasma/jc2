@@ -165,12 +165,12 @@ the non-Keller controls (J=kappa already does that); it must FAIL for the
 three-variable Keller map, which has constant Jacobian, missing boundary and
 satisfies every dimension-uniform identity, including generic-line Hurwitz.
 
-Global mechanisms from other fields (strategy; status of prior use in brackets):
+Global mechanisms from other fields (strategy; status of prior use in brackets; full inventory with literature to verify in [global mechanism ideas](docs/global-mechanism-ideas-20261021.md)):
 
 | Mechanism | JC2 reading | Plane-specific? |
 |---|---|---|
 | Monodromy / Riemann existence | `C^2\F^-1(S_F) -> C^2\S_F` is a connected degree-mu etale cover; a meridian of S_F fixes retained sheets and has cycles of length e_E on missing ones, and meridians generate pi1, so some e_E>=2 (census input) | braid relations of S_F only through a plane section; Zariski-Lefschetz makes them dimension-reducible |
-| Open-surface theory: log Bogomolov-Miyaoka-Yau, Kawamata, Lin-Zaidenberg, Abhyankar-Moh | S_F is a union of polynomial curves (Jelonek), each rational with one place at infinity; the etale cover above preserves log Kodaira dimension | yes: surface-only Chern inequality [target-side orbifold BMY stalled before the plane entered: `research/coord-20260922/w4r1-bmy-target-slack-oracle/`] |
+| Open-surface theory: log Bogomolov-Miyaoka-Yau, Kawamata, Lin-Zaidenberg, Abhyankar-Moh | S_F has rational components (JEL93-T15; one place at infinity each is recalled, to verify); the etale cover above preserves log Kodaira dimension | yes: surface-only Chern inequality [target-side orbifold BMY stalled before the plane entered: `research/coord-20260922/w4r1-bmy-target-slack-oracle/`] |
 | Plane-curve genus and places at infinity of level curves aP+bQ=c | the slack `L_local-chi(C)` of the transport packet | yes (plane curves of degree d) [running: reciprocity ledger] |
 | Fibres of P (Suzuki formula, rational generic fibre implies invertible) | all topology change of P is at infinity | yes [Kaliman-direction work, archived] |
 | Arithmetic local-global (mod p bijectivity, Chebotarev) | invertibility as a statement over almost all primes | no: dimension-uniform, fails the three-variable test |
@@ -203,6 +203,10 @@ step 4 is not admitted before step 3 exits.
    Exit: a reviewed restriction removing a nonempty profile class, or a precise
    statement of the balancing term. Stop: the term is realized by an exact
    construction compatible with all reviewed restrictions.
+   Candidate formalisms in order: plane-curve genus (running), Parshin
+   two-dimensional residues on a compactification of Spec A (queued), log BMY
+   at the step where the source plane enters (after the Jelonek one-place
+   statement is verified).
 4. **Only then producers.** A producer is a source-forced proof of the missing
    relation from step 3. At most one unsupported producer per attempt.
 

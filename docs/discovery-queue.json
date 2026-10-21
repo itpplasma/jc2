@@ -68,6 +68,27 @@
       "workers": 1
     },
     {
+      "id": "parshin-residue-ledger",
+      "kind": "explore",
+      "state": "blocked",
+      "after": [
+        "reciprocity-ledger"
+      ],
+      "question": "On one compactification of Spec A over P^2 with all affine missing primes E and all curves W over target infinity, do Parshin's two-dimensional reciprocity laws for the forms g dx^dy (g monomials in x,y, so all residues lie on boundary flags) give a relation between E-data and W-data at the points where E meets W that a surviving mixed-sign profile violates?",
+      "next_step": "After the reciprocity ledger: write both laws exactly; include the Euler-Jacobi residue at infinity as a column; verify on the G0 a=1 and degree-eight polar-unit controls; check the three-variable Keller map, which the law must not exclude.",
+      "stop_when": "A reviewed restriction removing a nonempty profile class, an exact located balancing term, or the laws reduce to the transport/Riemann-Hurwitz identity, in which case park. Strategy is hypothesis, not evidence.",
+      "context": [
+        "PLAN.md",
+        "docs/global-mechanism-ideas-20261021.md",
+        "research/experiments/source-first/boundary-defect-transport-20261021/result.md",
+        "research/experiments/source-first/local-realization-nogo-20261021/result.md",
+        "research/experiments/cross-library/polar-unit-realizability-20261007/result.md",
+        "research/experiments/source-first/weighted-pole-descent-20261007/result.md"
+      ],
+      "output": "research/experiments/source-first/parshin-residue-ledger",
+      "workers": 1
+    },
+    {
       "id": "source-first",
       "kind": "explore",
       "state": "parked",
