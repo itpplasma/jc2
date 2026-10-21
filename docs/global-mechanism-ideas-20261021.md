@@ -58,6 +58,9 @@ memory, not yet read in the primary source (must be verified and entered in
 | GM-09 | Potential theory: maximum principle, psh exhaustions, volume | max of log-norms of inverse branches is psh off S_F with logarithmic growth along it; volume and energy versions reduce to the unit-determinant volume identity | no new input so far | KNOWN (Gaussian packets, [early rejection](early-rejection-20261005.md)) |
 | GM-10 | Hartogs extension | needs codimension two; S_F is a curve | no | not applicable |
 | GM-11 | Lojasiewicz exponent at infinity | positivity of the exponent is properness, hence equivalent to JC2; plane maps have a branch formula | yes, but a reformulation | RECALLED (Chadzynski-Krasinski) |
+| GM-13 | Conformal maps, one variable | in one variable a polynomial with nonvanishing derivative is a finite covering of the simply connected plane, hence of degree one; JC2 lives exactly where finiteness (properness) is lost. Each fibre map `Q: {P=c} -> C` is etale, and JC2 holds as soon as one fibre is a line (Abhyankar-Moh) | yes, through the fibres of P | KNOWN in substance (GM-07); univalence criteria of Noshiro-Warschawski type need positivity of DF, which constant J does not supply |
+| GM-14 | Planar foliation topology (Poincare-Bendixson, half-Reeb components) | real plane injectivity theorems (Gutierrez; Fernandes-Gutierrez-Rabanal) use topology of the level-curve foliation of R^2, a 2-dimensional-only argument; Pinchuk's real polynomial map (nonvanishing, nonconstant Jacobian, not injective) is the control showing the real Keller-type condition alone is insufficient | yes: Poincare-Bendixson fails in dimension three | NEW; RECALLED literature |
+| GM-15 | Conformal rigidity (Liouville) | conformal maps are flexible in real dimension two and rigid (Mobius) in dimension at least three; the dimension pattern is opposite to JC, and Keller maps are not conformal in R^4 | no | analogy rejected |
 | GM-12 | Anomaly inflow (physics analogy) | a boundary defect must be cancelled by a bulk term; Keller maps have no bulk (no Jacobian zeros) | analogy | strategy only |
 
 ## Literature to verify before use
@@ -75,6 +78,8 @@ primary location and entered in `docs/literature-statements.yaml`:
 - Parshin reciprocity laws for two-dimensional residues on surfaces.
 - Maubach (2001): JC equivalent to mod-p bijectivity statements.
 - Chadzynski-Krasinski: Lojasiewicz exponent at infinity of plane maps.
+- Gutierrez (1995) and Fernandes-Gutierrez-Rabanal: spectral injectivity
+  theorems for real plane maps; Pinchuk (1994) real counterexample.
 
 ## Next jobs implied
 
