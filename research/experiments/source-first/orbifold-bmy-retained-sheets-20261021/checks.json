@@ -1,0 +1,613 @@
+{
+  "status": "VERIFIED exact scoped checks; no Keller exclusion",
+  "checks": 113,
+  "rejected_mutations": 12,
+  "mutations": [
+    "archived cubic T_2/3 is Q-effective",
+    "retained sheets have zero crepant coefficient at m=2",
+    "index-one missing prime forbidden",
+    "raw square equals positive square on B4 at a=2/3",
+    "G0 globally Keller",
+    "polar globally Keller",
+    "G_a 2 retained unramified",
+    "G_a 3 retained unramified",
+    "fold a=2/3 raised-boundary lc",
+    "archived fold local slack strictly negative",
+    "positive cover wrong scaling",
+    "positive square suffices without pseudoeffectivity"
+  ],
+  "infinity_models": {
+    "cubic": {
+      "degree": 3,
+      "rows": [
+        {
+          "exponents": [
+            1,
+            3
+          ],
+          "k": 1,
+          "multiplicity": 1,
+          "correction": "1 - a",
+          "center": [
+            "L"
+          ]
+        },
+        {
+          "exponents": [
+            1,
+            2
+          ],
+          "k": 2,
+          "multiplicity": 1,
+          "correction": "-a",
+          "center": [
+            "E1",
+            "L"
+          ]
+        },
+        {
+          "exponents": [
+            1,
+            1
+          ],
+          "k": 2,
+          "multiplicity": 1,
+          "correction": "-a",
+          "center": [
+            "E2",
+            "L"
+          ]
+        }
+      ],
+      "T": [
+        "3*a - 2",
+        "1 - a",
+        "-a",
+        "-a"
+      ],
+      "square": "6*a**2 - 10*a + 3",
+      "strict_primes": {
+        "L": [
+          "1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "E1": [
+          "0",
+          "1",
+          "-1",
+          "0"
+        ],
+        "E2": [
+          "0",
+          "0",
+          "1",
+          "-1"
+        ],
+        "E3": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      }
+    },
+    "B4": {
+      "degree": 4,
+      "rows": [
+        {
+          "exponents": [
+            1,
+            4
+          ],
+          "k": 1,
+          "multiplicity": 1,
+          "correction": "1 - a",
+          "center": [
+            "L"
+          ]
+        },
+        {
+          "exponents": [
+            1,
+            3
+          ],
+          "k": 2,
+          "multiplicity": 1,
+          "correction": "-a",
+          "center": [
+            "E1",
+            "L"
+          ]
+        },
+        {
+          "exponents": [
+            1,
+            2
+          ],
+          "k": 2,
+          "multiplicity": 1,
+          "correction": "-a",
+          "center": [
+            "E2",
+            "L"
+          ]
+        },
+        {
+          "exponents": [
+            1,
+            1
+          ],
+          "k": 2,
+          "multiplicity": 1,
+          "correction": "-a",
+          "center": [
+            "E3",
+            "L"
+          ]
+        }
+      ],
+      "T": [
+        "4*a - 2",
+        "1 - a",
+        "-a",
+        "-a",
+        "-a"
+      ],
+      "square": "12*a**2 - 14*a + 3",
+      "strict_primes": {
+        "L": [
+          "1",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "E1": [
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0"
+        ],
+        "E2": [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0"
+        ],
+        "E3": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "-1"
+        ],
+        "E4": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      }
+    },
+    "L5": {
+      "degree": 5,
+      "rows": [
+        {
+          "exponents": [
+            2,
+            5
+          ],
+          "k": 1,
+          "multiplicity": 2,
+          "correction": "1 - 2*a",
+          "center": [
+            "L"
+          ]
+        },
+        {
+          "exponents": [
+            2,
+            3
+          ],
+          "k": 2,
+          "multiplicity": 2,
+          "correction": "-2*a",
+          "center": [
+            "E1",
+            "L"
+          ]
+        },
+        {
+          "exponents": [
+            2,
+            1
+          ],
+          "k": 2,
+          "multiplicity": 1,
+          "correction": "-a",
+          "center": [
+            "E2",
+            "L"
+          ]
+        },
+        {
+          "exponents": [
+            1,
+            1
+          ],
+          "k": 2,
+          "multiplicity": 1,
+          "correction": "-a",
+          "center": [
+            "E2",
+            "E3"
+          ]
+        }
+      ],
+      "T": [
+        "5*a - 2",
+        "1 - 2*a",
+        "-2*a",
+        "-a",
+        "-a"
+      ],
+      "square": "15*a**2 - 16*a + 3",
+      "strict_primes": {
+        "L": [
+          "1",
+          "-1",
+          "-1",
+          "-1",
+          "0"
+        ],
+        "E1": [
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0"
+        ],
+        "E2": [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "-1"
+        ],
+        "E3": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "-1"
+        ],
+        "E4": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      }
+    }
+  },
+  "cubic_2over3_exceptional_coefficients": [
+    "1/3",
+    "-1/3",
+    "-1"
+  ],
+  "cubic_2over3_nef_certificate": {
+    "status": "not pseudoeffective",
+    "nef_witness": [
+      "3",
+      "-1",
+      "-1",
+      "-1"
+    ],
+    "T_dot_nef": "-1",
+    "witness_intersections": {
+      "L": "0",
+      "E1": "0",
+      "E2": "0",
+      "E3": "1",
+      "U": "2",
+      "H0": "3"
+    }
+  },
+  "profiles": [
+    {
+      "profile": "B4",
+      "m": 2,
+      "a": "1/2",
+      "T_square": "-1",
+      "E_target": "1/12",
+      "target_slack": "5/4",
+      "zariski": {
+        "status": "not pseudoeffective",
+        "nef_witness": [
+          "4",
+          "-1",
+          "-1",
+          "-1",
+          "-1"
+        ],
+        "T_dot_nef": "-1",
+        "witness_intersections": {
+          "L": "0",
+          "E1": "0",
+          "E2": "0",
+          "E3": "0",
+          "E4": "1",
+          "U": "3",
+          "H0": "4"
+        }
+      },
+      "epsilon": [
+        "1/4",
+        "1/6",
+        "1/6"
+      ],
+      "source_slack_lower": "1/2*mu + 1/2"
+    },
+    {
+      "profile": "B4",
+      "m": 3,
+      "a": "2/3",
+      "T_square": "-1",
+      "E_target": "7/36",
+      "target_slack": "19/12",
+      "zariski": {
+        "status": "pseudoeffective",
+        "P": [
+          "1/3",
+          "-1/12",
+          "-1/12",
+          "-1/12",
+          "-1/12"
+        ],
+        "N_coefficients": {
+          "L": "1/3",
+          "E1": "3/4",
+          "E2": "1/2",
+          "E3": "1/4"
+        },
+        "P_square": "1/12",
+        "N_square": "-13/12",
+        "P_intersections": {
+          "L": "0",
+          "E1": "0",
+          "E2": "0",
+          "E3": "0",
+          "E4": "1/12",
+          "U": "1/4",
+          "H0": "1/3"
+        }
+      },
+      "epsilon": [
+        "1/9",
+        "1/24",
+        "1/24"
+      ],
+      "source_slack_lower": "5/4*mu + 1/8"
+    },
+    {
+      "profile": "B4",
+      "m": 4,
+      "a": "3/4",
+      "T_square": "-3/4",
+      "E_target": "1/3",
+      "target_slack": "7/4",
+      "zariski": {
+        "status": "pseudoeffective",
+        "P": [
+          "2/3",
+          "-1/6",
+          "-1/6",
+          "-1/6",
+          "-1/6"
+        ],
+        "N_coefficients": {
+          "L": "1/3",
+          "E1": "3/4",
+          "E2": "1/2",
+          "E3": "1/4"
+        },
+        "P_square": "1/3",
+        "N_square": "-13/12",
+        "P_intersections": {
+          "L": "0",
+          "E1": "0",
+          "E2": "0",
+          "E3": "0",
+          "E4": "1/6",
+          "U": "1/2",
+          "H0": "2/3"
+        }
+      },
+      "epsilon": [
+        "1/16",
+        "1/96",
+        "1/96"
+      ],
+      "source_slack_lower": "25/16*mu + 1/32"
+    },
+    {
+      "profile": "B4",
+      "m": 5,
+      "a": "4/5",
+      "T_square": "-13/25",
+      "E_target": "133/300",
+      "target_slack": "37/20",
+      "zariski": {
+        "status": "pseudoeffective",
+        "P": [
+          "13/15",
+          "-13/60",
+          "-13/60",
+          "-13/60",
+          "-13/60"
+        ],
+        "N_coefficients": {
+          "L": "1/3",
+          "E1": "3/4",
+          "E2": "1/2",
+          "E3": "1/4"
+        },
+        "P_square": "169/300",
+        "N_square": "-13/12",
+        "P_intersections": {
+          "L": "0",
+          "E1": "0",
+          "E2": "0",
+          "E3": "0",
+          "E4": "13/60",
+          "U": "13/20",
+          "H0": "13/15"
+        }
+      },
+      "epsilon": [
+        "1/25",
+        "1/600",
+        "1/600"
+      ],
+      "source_slack_lower": "173/100*mu + 1/200"
+    },
+    {
+      "profile": "B4",
+      "m": 6,
+      "a": "5/6",
+      "T_square": "-1/3",
+      "E_target": "19/36",
+      "target_slack": "23/12",
+      "zariski": {
+        "status": "pseudoeffective",
+        "P": [
+          "1",
+          "-1/4",
+          "-1/4",
+          "-1/4",
+          "-1/4"
+        ],
+        "N_coefficients": {
+          "L": "1/3",
+          "E1": "3/4",
+          "E2": "1/2",
+          "E3": "1/4"
+        },
+        "P_square": "3/4",
+        "N_square": "-13/12",
+        "P_intersections": {
+          "L": "0",
+          "E1": "0",
+          "E2": "0",
+          "E3": "0",
+          "E4": "1/4",
+          "U": "3/4",
+          "H0": "1"
+        }
+      },
+      "epsilon": [
+        "1/36",
+        "0",
+        "0"
+      ],
+      "source_slack_lower": "11/6*mu + 0"
+    },
+    {
+      "profile": "L5",
+      "m": 2,
+      "a": "1/2",
+      "T_square": "-5/4",
+      "E_target": "1/60",
+      "target_slack": "13/10",
+      "zariski": {
+        "status": "not pseudoeffective",
+        "nef_witness": [
+          "5",
+          "-2",
+          "-2",
+          "-1",
+          "-1"
+        ],
+        "T_dot_nef": "-1/2",
+        "witness_intersections": {
+          "L": "0",
+          "E1": "0",
+          "E2": "0",
+          "E3": "0",
+          "E4": "1",
+          "U": "3",
+          "H0": "5"
+        }
+      },
+      "epsilon": [
+        "1/4",
+        "1/6",
+        "1/10"
+      ],
+      "source_slack_lower": "7/20*mu + 3/10"
+    },
+    {
+      "profile": "L5",
+      "m": 3,
+      "a": "2/3",
+      "T_square": "-1",
+      "E_target": "7/45",
+      "target_slack": "22/15",
+      "zariski": {
+        "status": "pseudoeffective",
+        "P": [
+          "2/3",
+          "-4/15",
+          "-4/15",
+          "-2/15",
+          "-2/15"
+        ],
+        "N_coefficients": {
+          "L": "2/3",
+          "E1": "3/5",
+          "E2": "1/5",
+          "E3": "1/3"
+        },
+        "P_square": "4/15",
+        "N_square": "-19/15",
+        "P_intersections": {
+          "L": "0",
+          "E1": "0",
+          "E2": "0",
+          "E3": "0",
+          "E4": "2/15",
+          "U": "2/5",
+          "H0": "2/3"
+        }
+      },
+      "epsilon": [
+        "1/9",
+        "1/24",
+        "1/360"
+      ],
+      "source_slack_lower": "119/120*mu + 1/120"
+    }
+  ],
+  "controls": [
+    {
+      "map": "G0",
+      "J": "2*y*z + 1",
+      "missing_e": 1,
+      "m": 1,
+      "a": 0
+    },
+    {
+      "map": "polar",
+      "J": "12*y**4*z + 6*y**3 - 3*y**2*z**2 + 1",
+      "missing_e": 1,
+      "m": 1,
+      "a": 0
+    }
+  ]
+}

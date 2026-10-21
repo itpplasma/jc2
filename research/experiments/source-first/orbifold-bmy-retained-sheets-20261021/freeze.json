@@ -1,0 +1,19 @@
+{
+  "read_base": "3d36234b3e951ed398cc4c7fac2bf6577b51497f",
+  "observed_head_at_freeze": "2aca8979490e1a4f2873178edea1a82c62de3c80",
+  "status": "OPEN; unchanged surviving Keller class; author-only",
+  "files": {
+    "check.py": "08023a6f5c8a46656df7e23532c043ad4b1d7e8b404cf9547f4385a0eaf3fe0a",
+    "zariski.py": "3e6a51b2aa0c673cf208aed699abc8800b4ee4327d059b7d8e956bcb17472560",
+    "freeze.py": "18e6c16ef16b82575d2999f062a1fbb11974c2309ce5ca2b9c3255ca6541f26e",
+    "checks.json": "9bb3ed63d09cc7683287c2cecdfe85e1c89f606016953c856f6ef408be4f477e",
+    "archive-audit.json": "2db511a34c8b67d380db453ffe6edd7b3bfc5660a46a6cfef523449086edf79b",
+    "literature.md": "8eb9f3bc06b045c33c022fc109f38f56593235ed4ea4a4c86034d73fde3ac3e5",
+    "result.md": "e32fbc79945bb29bc10f6e701200b3543b9c509829d5c63a6ecd82db66184a53"
+  },
+  "primary_sources": {
+    "literature/langer-2000-math0012180v1.pdf": "62d37a5aff9f052cce57a7d758cb1c2f46ac4c97b4308d344707c76e522b55bc",
+    "literature/external/bmy/langer-math0012180v1.txt": "80562e28eaa3afe8d2beb7afffc162d50241b7d730f15308fb3cc704b1c5d848"
+  },
+  "self_hash_policy": "freeze.json and handoff.md excluded to avoid circular hashes"
+}

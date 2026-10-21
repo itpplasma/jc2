@@ -1,0 +1,169 @@
+{
+  "base_revision": "3d36234b3e951ed398cc4c7fac2bf6577b51497f",
+  "archive_revision": "c63b7036",
+  "inputs": [
+    {
+      "revision": "c63b7036",
+      "path": "docs/proof-graph.yaml",
+      "sha256": "0c8de1b8eb02dd96272d3a63caa409a7f8d2bb04cef6791d7926afd7aaee4645"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "docs/zero-correction-cyclic-germs.md",
+      "sha256": "3b8452189a68878f8ea5bc0593e8bac913e15ba31bd7800ec7da5a20345ab8da"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md",
+      "sha256": "3a728e01923758c4388c21cb2f2780fea219f4d05feff0b605f5ac1157173c62"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md",
+      "sha256": "682a4c755bc84979519606284b4b710658f530e06bfc1834f8651b4f91ab5fa5"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/autonomous-20260923/r4-zero-correction-review-luna/review.md",
+      "sha256": "f2ed0ac6ac8588a3eca0a7a7b84e44fbcdd529e5bc413617f61f8c439be1419b"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/r30-general-polar-rules/frontier-essential-jets-20260920/maximal-cyclic-boundary-and-index-four-budget.md",
+      "sha256": "80a9ce9f8bdcc1e7c6a5c889ca4919fe88c67b0c8ddc4014dc9bab2cb19bb64b"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/a1-20260923/cyclic-chart-local-surplus/proof.md",
+      "sha256": "383781ecb9ef1bcbb0fa6c4bda8346675d2860d36309441a125dff5dd7a5e6bb"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/181-m2-node-sheet-cost.md",
+      "sha256": "30bb571ba4a6f01d23947bc978f71ff31b4d192700705ea0767c6109bcb5b6f4"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/183-m2-boundary-map-rigidity.md",
+      "sha256": "75f4f983c545318f7e45ef1639772e581064907c94d59c3ee53c650b0e5efb2b"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "docs/proof-graph.yaml",
+      "sha256": "5cf0a1929ad22bdfa11d5584f34d548bd2e701de4e259d388d6c3c41b4772027"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "docs/agent/rules.md",
+      "sha256": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "PLAN.md",
+      "sha256": "4900f9b6bee908352174f49e79109463a8df214b50070d26d2da9ce423d5d5c8"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "research/experiments/source-first/noncoprime-sharp-index-singularity-20261021/result.md",
+      "sha256": "556e75afc40ae39128574255ebc3b334748ff0f288bf48ece27318b4c174b9eb"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "research/experiments/source-first/residue-curve-function-field-20261021/result.md",
+      "sha256": "e5166ba6d6757efcfae239f6e6ed9f0d4b55333081913c87ad56684cec10c0fe"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "research/experiments/source-first/residue-curve-function-field-20261021/check.py",
+      "sha256": "84722269b35ae0ab392df7f13a02782369ea53395d459d6005c81b058507b2af"
+    }
+  ],
+  "archive_searches": {
+    "live": {
+      "OREVKOV_52_SMOOTH_BRANCH_ADAPTER": [],
+      "ZERO_CORRECTION_CYCLIC_GERM": [],
+      "MAXIMAL_CYCLIC_INDEX_BOUND": [],
+      "CYCLIC_CHART_LOCAL_SURPLUS": [
+        "BORISOV_K3_RESIDUAL_N8_N10"
+      ],
+      "M2_NODE_SHEET_COST": [],
+      "BOUNDARY_MAP_RIGIDITY": [],
+      "selected branch": [],
+      "selected image branch": [],
+      "singular image branch": [],
+      "marked point": [
+        "ROW8C_FULL_NORMALIZER_TRACE_EXTENSION",
+        "ROW8C_M7_DUALIZING_CONDUCTOR_SCOPE_NOGO"
+      ],
+      "support cone": [],
+      "polynomial uniformizer": [],
+      "cyclic quotient": []
+    },
+    "archive": {
+      "OREVKOV_52_SMOOTH_BRANCH_ADAPTER": [
+        "C_20260923_R4_OREVKOV_52_SMOOTH_BRANCH_ADAPTER"
+      ],
+      "ZERO_CORRECTION_CYCLIC_GERM": [
+        "C_20260923_ZERO_CORRECTION_CYCLIC_GERM"
+      ],
+      "MAXIMAL_CYCLIC_INDEX_BOUND": [
+        "R30_Y2_MAXIMAL_CYCLIC_INDEX_BOUND"
+      ],
+      "CYCLIC_CHART_LOCAL_SURPLUS": [
+        "A_20260923_CYCLIC_CHART_LOCAL_SURPLUS",
+        "C_20260923_R5_ONE_PRIME_SINGULAR_SOLID_TORUS_EXCLUSION",
+        "C_20260923_R5_TWO_PRIME_ONE_SINGULAR_EXCLUSION"
+      ],
+      "M2_NODE_SHEET_COST": [
+        "R30_Y2_M2_NODE_SHEET_COST",
+        "R30_Y2_M2_NODAL_CUBIC_MONODROMY",
+        "R30_Y2_BOUNDARY_MAP_RIGIDITY",
+        "R30_Y2_NODAL_CONDUCTOR_SATURATION"
+      ],
+      "BOUNDARY_MAP_RIGIDITY": [
+        "R30_Y2_BOUNDARY_MAP_RIGIDITY",
+        "R30_Y2_NODAL_CONDUCTOR_SATURATION"
+      ],
+      "selected branch": [
+        "R25_SIX_SHEET_BUDGET_COLLAPSE",
+        "R30_Y2_MAXIMAL_CYCLIC_INDEX_BOUND",
+        "C_20260923_ZERO_CORRECTION_CYCLIC_GERM"
+      ],
+      "selected image branch": [
+        "R30_SMOOTH_COMPANION_RIGIDITY_FILTER",
+        "C_20260923_R4_OREVKOV_52_SMOOTH_BRANCH_ADAPTER"
+      ],
+      "singular image branch": [
+        "R30_SMOOTH_COMPANION_RIGIDITY_FILTER"
+      ],
+      "marked point": [
+        "R30_E_LOGARITHMIC_LIFT_OBSTRUCTION"
+      ],
+      "support cone": [],
+      "polynomial uniformizer": [],
+      "cyclic quotient": [
+        "T123_20260921_ARBITRARY_CAP_POLAR_COERCIVITY",
+        "T123_20260921_FIXED_BRANCH_GROWING_LOSS_CONTROL",
+        "A_20260923_CYCLIC_CHART_LOCAL_SURPLUS",
+        "R30_Y2_MAXIMAL_CYCLIC_INDEX_BOUND",
+        "R30_Y2_BOUNDARY_MAP_RIGIDITY",
+        "R30_E_GLOBAL_HAMILTONIAN_ENDPOINT",
+        "C_20260923_R5_TWO_PRIME_ONE_SINGULAR_EXCLUSION",
+        "C_20260923_R5_MULTIPRIME_SMOOTH_CAP_EXCLUSION",
+        "C_20260923_R5_TWO_SINGULAR_LSPACE_EXCLUSION",
+        "C_20260923_R5_ALL_SINGULAR_MULTIPRIME_LSPACE_EXCLUSION",
+        "C_20260924_R6_SPECIAL_46_NONEVEN_FAMILY_EXCLUSION"
+      ]
+    }
+  }
+}

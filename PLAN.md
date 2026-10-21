@@ -115,6 +115,22 @@ number both scale by mu), so it bounds neither the adjacent pole sum nor Theta.
 Parked. Open: fractional-boundary (orbifold) versions, where retained sheets
 over S_F, which the meridian fixes, break proportionality.
 
+Orbifold BMY ([packet](research/experiments/source-first/orbifold-bmy-retained-sheets-20261021/result.md),
+author-only): crepant fractional pullback is still proportional; raising
+missing coefficients to one gives a nonproportional inequality with
+retained-sheet and marked-intersection corrections, but every affine-lc
+standard weight leaves positive slack for all sheet counts allowed by the
+plane Euler relation. No profile excluded. It also found that archived
+`w4r2/proof.md:57` wrongly asserts cubic T_(2/3) effectivity (a nef divisor
+has intersection -1 there); that packet's local fold identity stands.
+
+Marked branch ([packet](research/experiments/source-first/marked-singularity-fibre-length-20261021/result.md),
+author-only, review pending): strengthens PR #38 from the curve to the selected
+branch: the branch through gamma(0) is singular, the normalizer germ there is
+A_(d-1) (zs=t^d), and the local fibre length satisfies ell>=e*k+1>e. Removes
+for example (M,a,e)=(2,6,5) with a marked node. The case (a-M)/d=1 was already
+archived (R30_Y2_MAXIMAL_CYCLIC_INDEX_BOUND) and is credited.
+
 No-go kill audit ([classification](research/experiments/source-first/nogo-kill-classification-20261021/result.md),
 author-only, 350 exact checks): of 107 items (PLAN rows, 36 live formulations,
 47 archived groups covering 202 IDs, early-rejection and Stafford entries), the

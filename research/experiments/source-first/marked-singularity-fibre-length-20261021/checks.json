@@ -1,0 +1,626 @@
+{
+  "scope": "exact controls; universal proofs are in result.md",
+  "count": 82,
+  "checks": [
+    {
+      "status": "VERIFIED",
+      "name": "independent Groebner fibre length four"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "smooth cyclic cover full Jacobian"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nodal image equation"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "singular whole curve with smooth selected branch"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "smooth nodal branch derivative is unit"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "node violates C=1 branch pole allowance"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "global gradient permits node and misses the stronger obstruction"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "coprime mutation removes one-power mismatch"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "genuine composed-shear Keller automorphism"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "source inverse compositions"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "target inverse compositions"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "double-cover negative control ell=e=2,b=0,cusp"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial scale",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "exact rational chart Jacobian",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual target normal equation order",
+      "d": 2,
+      "C": 1,
+      "p": 2,
+      "e": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "selected branch singular",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "primitive branch orders",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated final binomial term rejected",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative z powers are source polynomials",
+      "d": 2,
+      "C": 1,
+      "p": 2,
+      "j": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "same literal C[x,y] for both outputs",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization errors",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit Jacobian residue for polynomial host",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated Jacobian sign rejected",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "independent x,y differentiation residue",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomial host is non-Keller",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero second-branch intersection coefficient",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "local fibre and correction consistent",
+      "d": 2,
+      "C": 1,
+      "p": 2,
+      "ell": 4,
+      "b": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "archived maximal-cyclic formula",
+      "d": 2,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial scale",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "exact rational chart Jacobian",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual target normal equation order",
+      "d": 3,
+      "C": 1,
+      "p": 2,
+      "e": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "selected branch singular",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "primitive branch orders",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated final binomial term rejected",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative z powers are source polynomials",
+      "d": 3,
+      "C": 1,
+      "p": 2,
+      "j": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "same literal C[x,y] for both outputs",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization errors",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit Jacobian residue for polynomial host",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated Jacobian sign rejected",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero second-branch intersection coefficient",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "local fibre and correction consistent",
+      "d": 3,
+      "C": 1,
+      "p": 2,
+      "ell": 6,
+      "b": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "archived maximal-cyclic formula",
+      "d": 3,
+      "C": 1,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial scale",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "exact rational chart Jacobian",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual target normal equation order",
+      "d": 2,
+      "C": 1,
+      "p": 5,
+      "e": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "selected branch singular",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "primitive branch orders",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated final binomial term rejected",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative z powers are source polynomials",
+      "d": 2,
+      "C": 1,
+      "p": 5,
+      "j": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "same literal C[x,y] for both outputs",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization errors",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit Jacobian residue for polynomial host",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated Jacobian sign rejected",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero second-branch intersection coefficient",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "local fibre and correction consistent",
+      "d": 2,
+      "C": 1,
+      "p": 5,
+      "ell": 10,
+      "b": 7
+    },
+    {
+      "status": "VERIFIED",
+      "name": "archived maximal-cyclic formula",
+      "d": 2,
+      "C": 1,
+      "p": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial scale",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "exact rational chart Jacobian",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual target normal equation order",
+      "d": 2,
+      "C": 2,
+      "p": 4,
+      "e": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "selected branch singular",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "primitive branch orders",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated final binomial term rejected",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative z powers are source polynomials",
+      "d": 2,
+      "C": 2,
+      "p": 4,
+      "j": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "same literal C[x,y] for both outputs",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization errors",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit Jacobian residue for polynomial host",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated Jacobian sign rejected",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero second-branch intersection coefficient",
+      "d": 2,
+      "C": 2,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "local fibre and correction consistent",
+      "d": 2,
+      "C": 2,
+      "p": 4,
+      "ell": 16,
+      "b": 6
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial scale",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "exact rational chart Jacobian",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual target normal equation order",
+      "d": 2,
+      "C": 2,
+      "p": 3,
+      "e": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "selected branch singular",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "primitive branch orders",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated final binomial term rejected",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative z powers are source polynomials",
+      "d": 2,
+      "C": 2,
+      "p": 3,
+      "j": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "same literal C[x,y] for both outputs",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization errors",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit Jacobian residue for polynomial host",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated Jacobian sign rejected",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero second-branch intersection coefficient",
+      "d": 2,
+      "C": 2,
+      "p": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "local fibre and correction consistent",
+      "d": 2,
+      "C": 2,
+      "p": 3,
+      "ell": 12,
+      "b": 7
+    }
+  ],
+  "cusp_controls": [
+    {
+      "d": 2,
+      "C": 1,
+      "p": 2,
+      "q": 3,
+      "e": 3,
+      "k": 1,
+      "branch_multiplicity": 2,
+      "ell": 4,
+      "correction": 1,
+      "status": "VERIFIED non-Keller control"
+    },
+    {
+      "d": 3,
+      "C": 1,
+      "p": 2,
+      "q": 5,
+      "e": 4,
+      "k": 1,
+      "branch_multiplicity": 2,
+      "ell": 6,
+      "correction": 2,
+      "status": "VERIFIED non-Keller control"
+    },
+    {
+      "d": 2,
+      "C": 1,
+      "p": 5,
+      "q": 9,
+      "e": 3,
+      "k": 1,
+      "branch_multiplicity": 5,
+      "ell": 10,
+      "correction": 7,
+      "status": "VERIFIED non-Keller control"
+    },
+    {
+      "d": 2,
+      "C": 2,
+      "p": 4,
+      "q": 14,
+      "e": 5,
+      "k": 2,
+      "branch_multiplicity": 2,
+      "ell": 16,
+      "correction": 6,
+      "status": "VERIFIED non-Keller control"
+    },
+    {
+      "d": 2,
+      "C": 2,
+      "p": 3,
+      "q": 10,
+      "e": 5,
+      "k": 1,
+      "branch_multiplicity": 3,
+      "ell": 12,
+      "correction": 7,
+      "status": "VERIFIED non-Keller control"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "status": "VERIFIED author-only; independent review and promotion pending",
+  "base_revision": "3d36234b3e951ed398cc4c7fac2bf6577b51497f",
+  "archive_revision": "c63b7036",
+  "checks": 82,
+  "files": {
+    "result.md": "5506e1ad4a98fd1937de0fd55c7966db993c682bf5c1409cfcdd92c7367d9fae",
+    "check.py": "dc3386973a83687b08c54e496d9ad8c4d051797710da8e61c2673deb57d95ff1",
+    "checks.json": "f4bdf25dac3f0cbf0c558ec55b46d6652ed0a82659f9f6f6efd59d147da8d231",
+    "sources.json": "dcfb7883309314ec4cc126aa763232b0eb3f0c1d9ce2c794635e6c149bc88960"
+  },
+  "inputs": [
+    {
+      "revision": "c63b7036",
+      "path": "docs/proof-graph.yaml",
+      "sha256": "0c8de1b8eb02dd96272d3a63caa409a7f8d2bb04cef6791d7926afd7aaee4645"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "docs/zero-correction-cyclic-germs.md",
+      "sha256": "3b8452189a68878f8ea5bc0593e8bac913e15ba31bd7800ec7da5a20345ab8da"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md",
+      "sha256": "3a728e01923758c4388c21cb2f2780fea219f4d05feff0b605f5ac1157173c62"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/autonomous-20260923/r4-orevkov-l52-adapter-low/review-luna/review.md",
+      "sha256": "682a4c755bc84979519606284b4b710658f530e06bfc1834f8651b4f91ab5fa5"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/autonomous-20260923/r4-zero-correction-review-luna/review.md",
+      "sha256": "f2ed0ac6ac8588a3eca0a7a7b84e44fbcdd529e5bc413617f61f8c439be1419b"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/r30-general-polar-rules/frontier-essential-jets-20260920/maximal-cyclic-boundary-and-index-four-budget.md",
+      "sha256": "80a9ce9f8bdcc1e7c6a5c889ca4919fe88c67b0c8ddc4014dc9bab2cb19bb64b"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/a1-20260923/cyclic-chart-local-surplus/proof.md",
+      "sha256": "383781ecb9ef1bcbb0fa6c4bda8346675d2860d36309441a125dff5dd7a5e6bb"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/181-m2-node-sheet-cost.md",
+      "sha256": "30bb571ba4a6f01d23947bc978f71ff31b4d192700705ea0767c6109bcb5b6f4"
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/183-m2-boundary-map-rigidity.md",
+      "sha256": "75f4f983c545318f7e45ef1639772e581064907c94d59c3ee53c650b0e5efb2b"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "docs/proof-graph.yaml",
+      "sha256": "5cf0a1929ad22bdfa11d5584f34d548bd2e701de4e259d388d6c3c41b4772027"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "docs/agent/rules.md",
+      "sha256": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "PLAN.md",
+      "sha256": "4900f9b6bee908352174f49e79109463a8df214b50070d26d2da9ce423d5d5c8"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "research/experiments/source-first/noncoprime-sharp-index-singularity-20261021/result.md",
+      "sha256": "556e75afc40ae39128574255ebc3b334748ff0f288bf48ece27318b4c174b9eb"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "research/experiments/source-first/residue-curve-function-field-20261021/result.md",
+      "sha256": "e5166ba6d6757efcfae239f6e6ed9f0d4b55333081913c87ad56684cec10c0fe"
+    },
+    {
+      "revision": "working-tree-at-check",
+      "path": "research/experiments/source-first/residue-curve-function-field-20261021/check.py",
+      "sha256": "84722269b35ae0ab392df7f13a02782369ea53395d459d6005c81b058507b2af"
+    }
+  ],
+  "command": "/Users/ert/proj/jc2/.venv/bin/python research/experiments/source-first/marked-singularity-fibre-length-20261021/check.py",
+  "scope": "Exact controls and complete author proofs; no numerical search universalization. Manifest and handoff are excluded from self-hashing."
+}
