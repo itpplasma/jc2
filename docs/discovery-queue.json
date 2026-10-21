@@ -25,9 +25,9 @@
     {
       "id": "boundary-defect-transport",
       "kind": "explore",
-      "state": "active",
+      "state": "done",
       "question": "Which global identity for arbitrary polynomial maps (generic-line Euler characteristic, discriminant degree, norm identities) keeps the Jacobian-zero contribution explicitly, where does the reviewed Keller inequality lose it, and does a sharpened version exclude a surviving profile?",
-      "next_step": "Running. Collect output; record BEFORE/AFTER; check the identity on controls, automorphisms and the three-variable analogue.",
+      "next_step": "Done: slack located at L_local-chi(C); generic-line Hurwitz is dimension-uniform (author-only).",
       "stop_when": "Result labelled; an OOM, timeout or missing output is reported as such, not as emptiness.",
       "context": [
         "PLAN.md",
@@ -41,12 +41,12 @@
     {
       "id": "reciprocity-ledger",
       "kind": "explore",
-      "state": "blocked",
+      "state": "ready",
       "after": [
         "local-realization-nogo",
         "boundary-defect-transport"
       ],
-      "question": "In ONE compactification of Spec A over P^2 with the full boundary (all affine missing primes and all curves over target infinity) and one common frame, which sum-over-all-places identity (log Riemann-Hurwitz for dP^dQ=kappa dx^dy, boundary residues, 1=mu(1-chi(S_F))+chi(F^-1(S_F)), Riemann-Hurwitz on boundary and nonproper curves) contains a term that a mixed-sign missing prime without Jacobian zeros cannot balance?",
+      "question": "In ONE compactification of Spec A over P^2 with the full boundary (all affine missing primes and all curves over target infinity) and one common frame, which sum-over-all-places identity (log Riemann-Hurwitz for dP^dQ=kappa dx^dy, boundary residues, 1=mu(1-chi(S_F))+chi(F^-1(S_F)), Riemann-Hurwitz on boundary and nonproper curves) contains a term that a mixed-sign missing prime without Jacobian zeros cannot balance? The generic-line identity chi(C)=mu-R_aff-B is already exact and dimension-uniform (boundary-defect-transport-20261021); the new term must use that C is one plane curve aP+bQ=c of degree d (genus-degree, punctures at infinity, Abhyankar-Moh/Zaidenberg-Lin type), which fails for space curves in dimension three.",
       "next_step": "Write the ledger exactly; verify it on the a=1 G0 control and the degree-eight polar-unit control (defect must appear as Jacobian zeros), on unrestricted-degree automorphisms, and on the three-variable control analogue, which it must not exclude. Do not mix E-dependent descent frames.",
       "stop_when": "A reviewed restriction removing a nonempty profile class; or the exact balancing term located; or the ledger reduces to known identities with no Jacobian-zero-sensitive term, in which case park. Producers only after this item exits. The strategy is hypothesis, not evidence.",
       "context": [
@@ -60,7 +60,9 @@
         "research/experiments/cross-library/polar-unit-realizability-20261007/result.md",
         "research/experiments/source-first/pole-ratio-compatibility-20261021/result.md",
         "research/experiments/cross-library/helali-72-108-intake-20261021/transfer.md",
-        "docs/control-normalization.md"
+        "docs/control-normalization.md",
+        "research/experiments/source-first/boundary-defect-transport-20261021/result.md",
+        "research/experiments/source-first/local-realization-nogo-20261021/result.md"
       ],
       "output": "research/experiments/source-first/reciprocity-ledger",
       "workers": 1

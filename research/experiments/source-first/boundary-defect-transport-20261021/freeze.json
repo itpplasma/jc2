@@ -1,0 +1,28 @@
+{
+  "read_base": "d26d5ec4cb0b194738af9b0b58b77c49ef8e3187",
+  "verdict": "SLACK LOCATED: exact residual L_local-chi(C); class unchanged",
+  "status": "AUTHOR VERIFIED; independent review not run",
+  "files": {
+    "result.md": "07d17c399aada6752416f40e70085d6302be6b7343e90853b8cd8d86b476b437",
+    "check.py": "cbcfd83d1f6405592535b5e5f9192994b147d95690c59787ad9ca71ca817e7f7",
+    "checks.json": "99f2f16688c8e501623bc3f818269a5455458872c185a6963239cbb7c81ab956",
+    "identities.json": "63b1cad86351b7830acc9836fca697dfd903a3c4211e26147c78583db99d980f"
+  },
+  "read_sources": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+    "docs/plane-boundary-and-fibers.md": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "research/experiments/source-first/global-degree-field-slack-20261007/result.md": "fbd273f6c69698f1febe38961aca5ce9bb0a3873868f6b81580841f6bfbb5238",
+    "research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md": "b3fb57166ef81649184ce26310bb0890cd9cfd0eaf2468cb0ee5021eef5786d9",
+    "research/experiments/source-first/target-infinity-source-gap-20261007/result.md": "d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b",
+    "research/experiments/source-first/weighted-pole-descent-20261007/result.md": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+    "research/experiments/cross-library/polar-unit-realizability-20261007/result.md": "69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859"
+  },
+  "command": "/Users/ert/proj/jc2/.venv/bin/python research/experiments/source-first/boundary-defect-transport-20261021/check.py",
+  "exact_check_count": 346,
+  "python": "3.14.6",
+  "sympy": "1.14.0",
+  "hash_policy": "freeze excludes itself and handoff to avoid a recursive hash dependency"
+}

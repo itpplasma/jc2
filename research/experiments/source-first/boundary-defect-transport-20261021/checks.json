@@ -1,0 +1,598 @@
+{
+  "status": "VERIFIED exact controls; universal proofs are in result.md",
+  "python": "3.14.6",
+  "sympy": "1.14.0",
+  "checks": 346,
+  "controls": [
+    {
+      "control": "G0 a=1,m=2",
+      "d": 5,
+      "mu": 2,
+      "missing_count": 1,
+      "B": 1,
+      "R_aff": 2,
+      "genus": 0,
+      "punctures": 3,
+      "chi": -1,
+      "S": 1,
+      "eta": 2,
+      "W": [
+        {
+          "e": 1,
+          "f": 2,
+          "m": 2,
+          "j": -1,
+          "volume": -2,
+          "lambda": 3
+        }
+      ],
+      "E": [
+        {
+          "e": 1,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": 0,
+          "volume": 0
+        }
+      ],
+      "discriminant_degree": 2,
+      "C_local": 1,
+      "L_local": 1,
+      "slack_residual": 0,
+      "norm_J_net_finite_degree": 2
+    },
+    {
+      "control": "G0 a=1,m=3",
+      "d": 7,
+      "mu": 2,
+      "missing_count": 1,
+      "B": 1,
+      "R_aff": 2,
+      "genus": 0,
+      "punctures": 3,
+      "chi": -1,
+      "S": 1,
+      "eta": 4,
+      "W": [
+        {
+          "e": 1,
+          "f": 2,
+          "m": 3,
+          "j": -1,
+          "volume": -2,
+          "lambda": 5
+        }
+      ],
+      "E": [
+        {
+          "e": 1,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": 0,
+          "volume": 0
+        }
+      ],
+      "discriminant_degree": 2,
+      "C_local": 1,
+      "L_local": 3,
+      "slack_residual": 2,
+      "norm_J_net_finite_degree": 2
+    },
+    {
+      "control": "G0 a=2,m=2",
+      "d": 9,
+      "mu": 4,
+      "missing_count": 1,
+      "B": 2,
+      "R_aff": 5,
+      "genus": 0,
+      "punctures": 5,
+      "chi": -3,
+      "S": 1,
+      "eta": 4,
+      "W": [
+        {
+          "e": 1,
+          "f": 4,
+          "m": 2,
+          "j": -1,
+          "volume": -2,
+          "lambda": 3
+        }
+      ],
+      "E": [
+        {
+          "e": 2,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": -1,
+          "volume": 2
+        }
+      ],
+      "discriminant_degree": 6,
+      "C_local": 1,
+      "L_local": 4,
+      "slack_residual": 2,
+      "norm_J_net_finite_degree": 4
+    },
+    {
+      "control": "G0 a=2,m=3",
+      "d": 13,
+      "mu": 4,
+      "missing_count": 1,
+      "B": 2,
+      "R_aff": 5,
+      "genus": 0,
+      "punctures": 5,
+      "chi": -3,
+      "S": 1,
+      "eta": 8,
+      "W": [
+        {
+          "e": 1,
+          "f": 4,
+          "m": 3,
+          "j": -1,
+          "volume": -2,
+          "lambda": 5
+        }
+      ],
+      "E": [
+        {
+          "e": 2,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": -1,
+          "volume": 2
+        }
+      ],
+      "discriminant_degree": 6,
+      "C_local": 1,
+      "L_local": 8,
+      "slack_residual": 6,
+      "norm_J_net_finite_degree": 4
+    },
+    {
+      "control": "G0 a=3,m=2",
+      "d": 13,
+      "mu": 6,
+      "missing_count": 1,
+      "B": 3,
+      "R_aff": 8,
+      "genus": 0,
+      "punctures": 7,
+      "chi": -5,
+      "S": 1,
+      "eta": 6,
+      "W": [
+        {
+          "e": 1,
+          "f": 6,
+          "m": 2,
+          "j": -1,
+          "volume": -2,
+          "lambda": 3
+        }
+      ],
+      "E": [
+        {
+          "e": 3,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": -2,
+          "volume": 4
+        }
+      ],
+      "discriminant_degree": 10,
+      "C_local": 1,
+      "L_local": 7,
+      "slack_residual": 4,
+      "norm_J_net_finite_degree": 6
+    },
+    {
+      "control": "G0 a=3,m=3",
+      "d": 19,
+      "mu": 6,
+      "missing_count": 1,
+      "B": 3,
+      "R_aff": 8,
+      "genus": 0,
+      "punctures": 7,
+      "chi": -5,
+      "S": 1,
+      "eta": 12,
+      "W": [
+        {
+          "e": 1,
+          "f": 6,
+          "m": 3,
+          "j": -1,
+          "volume": -2,
+          "lambda": 5
+        }
+      ],
+      "E": [
+        {
+          "e": 3,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": -2,
+          "volume": 4
+        }
+      ],
+      "discriminant_degree": 10,
+      "C_local": 1,
+      "L_local": 13,
+      "slack_residual": 10,
+      "norm_J_net_finite_degree": 6
+    },
+    {
+      "control": "G0 a=4,m=2",
+      "d": 17,
+      "mu": 8,
+      "missing_count": 1,
+      "B": 4,
+      "R_aff": 11,
+      "genus": 0,
+      "punctures": 9,
+      "chi": -7,
+      "S": 1,
+      "eta": 8,
+      "W": [
+        {
+          "e": 1,
+          "f": 8,
+          "m": 2,
+          "j": -1,
+          "volume": -2,
+          "lambda": 3
+        }
+      ],
+      "E": [
+        {
+          "e": 4,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": -3,
+          "volume": 6
+        }
+      ],
+      "discriminant_degree": 14,
+      "C_local": 1,
+      "L_local": 10,
+      "slack_residual": 6,
+      "norm_J_net_finite_degree": 8
+    },
+    {
+      "control": "G0 a=4,m=3",
+      "d": 25,
+      "mu": 8,
+      "missing_count": 1,
+      "B": 4,
+      "R_aff": 11,
+      "genus": 0,
+      "punctures": 9,
+      "chi": -7,
+      "S": 1,
+      "eta": 16,
+      "W": [
+        {
+          "e": 1,
+          "f": 8,
+          "m": 3,
+          "j": -1,
+          "volume": -2,
+          "lambda": 5
+        }
+      ],
+      "E": [
+        {
+          "e": 4,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": -3,
+          "volume": 6
+        }
+      ],
+      "discriminant_degree": 14,
+      "C_local": 1,
+      "L_local": 18,
+      "slack_residual": 14,
+      "norm_J_net_finite_degree": 8
+    },
+    {
+      "control": "polar-unit",
+      "d": 5,
+      "mu": 8,
+      "missing_count": 1,
+      "B": 1,
+      "R_aff": 11,
+      "genus": 2,
+      "punctures": 2,
+      "chi": -4,
+      "S": 1,
+      "eta": -4,
+      "discriminant_degree": 11,
+      "W": [
+        {
+          "e": 8,
+          "f": 1,
+          "m": 4,
+          "j": -11,
+          "volume": -6,
+          "lambda": 3
+        }
+      ],
+      "E": [
+        {
+          "e": 1,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": 0,
+          "volume": 0
+        }
+      ],
+      "C_local": 1,
+      "L_local": 1,
+      "slack_residual": -6,
+      "norm_J_net_finite_degree": 11
+    },
+    {
+      "control": "proper mutation a=2",
+      "mu": 2,
+      "d": 2,
+      "B": 0,
+      "R_aff": 1,
+      "genus": 0,
+      "punctures": 1,
+      "chi": 1,
+      "S": 0,
+      "eta": 0,
+      "discriminant_degree": 1,
+      "W": [
+        {
+          "e": 2,
+          "f": 1,
+          "m": 2,
+          "j": -1,
+          "volume": -4,
+          "lambda": 1
+        }
+      ],
+      "E": [],
+      "C_local": 0,
+      "L_local": 0,
+      "slack_residual": -2,
+      "norm_J_net_finite_degree": 1
+    },
+    {
+      "control": "proper mutation a=3",
+      "mu": 3,
+      "d": 3,
+      "B": 0,
+      "R_aff": 2,
+      "genus": 0,
+      "punctures": 1,
+      "chi": 1,
+      "S": 0,
+      "eta": 0,
+      "discriminant_degree": 2,
+      "W": [
+        {
+          "e": 3,
+          "f": 1,
+          "m": 3,
+          "j": -2,
+          "volume": -5,
+          "lambda": 2
+        }
+      ],
+      "E": [],
+      "C_local": 0,
+      "L_local": 0,
+      "slack_residual": -3,
+      "norm_J_net_finite_degree": 2
+    },
+    {
+      "control": "proper mutation a=4",
+      "mu": 4,
+      "d": 4,
+      "B": 0,
+      "R_aff": 3,
+      "genus": 0,
+      "punctures": 1,
+      "chi": 1,
+      "S": 0,
+      "eta": 0,
+      "discriminant_degree": 3,
+      "W": [
+        {
+          "e": 4,
+          "f": 1,
+          "m": 4,
+          "j": -3,
+          "volume": -6,
+          "lambda": 3
+        }
+      ],
+      "E": [],
+      "C_local": 0,
+      "L_local": 0,
+      "slack_residual": -4,
+      "norm_J_net_finite_degree": 3
+    },
+    {
+      "control": "two-shear m=2,k=2",
+      "mu": 1,
+      "d": 4,
+      "B": 0,
+      "R_aff": 0,
+      "genus": 0,
+      "punctures": 1,
+      "chi": 1,
+      "S": 0,
+      "eta": 3,
+      "discriminant_degree": 0,
+      "W": [
+        {
+          "e": 1,
+          "f": 1,
+          "m": 4,
+          "j": 0,
+          "volume": -3,
+          "lambda": 6
+        }
+      ],
+      "E": [],
+      "C_local": 0,
+      "L_local": 0,
+      "slack_residual": -1,
+      "norm_J_net_finite_degree": 0
+    },
+    {
+      "control": "two-shear m=2,k=3",
+      "mu": 1,
+      "d": 6,
+      "B": 0,
+      "R_aff": 0,
+      "genus": 0,
+      "punctures": 1,
+      "chi": 1,
+      "S": 0,
+      "eta": 5,
+      "discriminant_degree": 0,
+      "W": [
+        {
+          "e": 1,
+          "f": 1,
+          "m": 6,
+          "j": 0,
+          "volume": -3,
+          "lambda": 10
+        }
+      ],
+      "E": [],
+      "C_local": 0,
+      "L_local": 0,
+      "slack_residual": -1,
+      "norm_J_net_finite_degree": 0
+    },
+    {
+      "control": "two-shear m=3,k=2",
+      "mu": 1,
+      "d": 6,
+      "B": 0,
+      "R_aff": 0,
+      "genus": 0,
+      "punctures": 1,
+      "chi": 1,
+      "S": 0,
+      "eta": 5,
+      "discriminant_degree": 0,
+      "W": [
+        {
+          "e": 1,
+          "f": 1,
+          "m": 6,
+          "j": 0,
+          "volume": -3,
+          "lambda": 10
+        }
+      ],
+      "E": [],
+      "C_local": 0,
+      "L_local": 0,
+      "slack_residual": -1,
+      "norm_J_net_finite_degree": 0
+    },
+    {
+      "control": "two-shear m=3,k=4",
+      "mu": 1,
+      "d": 12,
+      "B": 0,
+      "R_aff": 0,
+      "genus": 0,
+      "punctures": 1,
+      "chi": 1,
+      "S": 0,
+      "eta": 11,
+      "discriminant_degree": 0,
+      "W": [
+        {
+          "e": 1,
+          "f": 1,
+          "m": 12,
+          "j": 0,
+          "volume": -3,
+          "lambda": 22
+        }
+      ],
+      "E": [],
+      "C_local": 0,
+      "L_local": 0,
+      "slack_residual": -1,
+      "norm_J_net_finite_degree": 0
+    },
+    {
+      "control": "non-quasi-finite (s,sy)",
+      "mu": 1,
+      "d": 2,
+      "B": 1,
+      "R_aff": 0,
+      "genus": 0,
+      "punctures": 2,
+      "chi": 0,
+      "S": 1,
+      "eta": 0,
+      "discriminant_degree": 0,
+      "C_local": 0,
+      "W": [
+        {
+          "e": 1,
+          "f": 1,
+          "m": 1,
+          "j": -1,
+          "volume": -2,
+          "lambda": 1
+        }
+      ],
+      "E": [
+        {
+          "e": 1,
+          "f": 1,
+          "gamma_degree": 1,
+          "M": 1,
+          "j": 1,
+          "volume": -1
+        }
+      ],
+      "L_local": -1,
+      "slack_residual": -1,
+      "norm_J_net_finite_degree": 1
+    }
+  ],
+  "three_dimensional": {
+    "mu": 3,
+    "R_aff": 0,
+    "missing_count": 4,
+    "B": 8,
+    "genus": 0,
+    "punctures": 7,
+    "chi": -5
+  },
+  "expected_rejections": [
+    "exceptional cheap line beta=1",
+    "polar resultant y^2 is a leading-coefficient artifact",
+    "polar monogenic discriminant has conductor factor h^2",
+    "mutated polar mate fails old quotient identity"
+  ]
+}

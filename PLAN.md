@@ -93,18 +93,31 @@ relation that the local data do not already contain. Precisely:
 - JC2 is equivalent to "no missing prime" (section 2, first row). So the gap is
   the whole problem localized, not a side case.
 
-Running jobs on exactly this gap (no accepted output yet):
+Results on exactly this gap (21 Oct):
 
 - [Local realization no-go](research/experiments/source-first/local-realization-nogo-20261021/result.md)
-  (author-only; construction checked by the controller): for a hypothetical
-  Keller pair with missing prime E over the boundary curve f=0, the non-Keller
-  map `(P+P f(P,Q)^N, Q)` keeps the same completed DVR, residue map and index at
-  E and agrees with (P,Q) to order N there. Every finite-order observation at a
-  missing prime is therefore shared by a non-Keller map; exact local data (J=kappa
-  on a nonempty open set) is already the global hypothesis. Abstract
-  realization of data without a polynomial source stays open.
-- `research/experiments/source-first/boundary-defect-transport-20261021/`: no
-  output yet.
+  (author-only; constructions checked by the controller). (i) Conditional:
+  from a hypothetical Keller pair with missing prime E over the boundary curve
+  f=0, `(P+P f(P,Q)^N, Q)` is non-Keller, keeps the completed DVR, residue map
+  and index at E, and agrees to order N there. This alone refutes nothing, since
+  both maps exist only together. (ii) Unconditional, section 5: explicit
+  polynomial non-Keller maps realize every coprime mixed value pair (-M,a),
+  residue degree one, line boundary image, e=a+(n-1)M, to any finite Keller
+  order (e.g. `g=s+s^2y`, `H_N=-y(1+U+...+U^N)`, `J=1-(N+2)U^(N+1)`, U=1+sy).
+  Hence an argument whose only Keller input is finite-order data at affine
+  missing primes, with no degree bound, exact identity, infinity data or
+  coupling of places, cannot exclude those profiles. Other profiles need a
+  non-realizability lemma for all polynomial maps. Exact local data (J=kappa on
+  any nonempty open set) is already the global hypothesis.
+- [Boundary-defect transport](research/experiments/source-first/boundary-defect-transport-20261021/result.md)
+  (author-only): for a generic line preimage C, `chi(C)=mu-R_aff-B` exactly,
+  with R_aff the affine critical contribution (zero for Keller maps). Non-Keller
+  controls pay for missing boundary with critical points (G0: R_aff=3a-1; polar
+  pair: R_aff=11). The SAME identity holds for the three-variable Keller map
+  (chi=-5=3-8, missing boundary, no critical points), so generic-line Hurwitz
+  alone is dimension-uniform and cannot exclude anything. The reviewed slack is
+  exactly `L_local-chi(C)`. The plane-specific input must bound the genus and
+  punctures of C using that C is ONE plane curve aP+bQ=c of degree d.
 
 ## 5. Diagnosis and vision (strategy, hypothesis; not evidence)
 
