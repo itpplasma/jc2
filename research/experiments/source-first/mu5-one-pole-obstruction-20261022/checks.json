@@ -1,0 +1,320 @@
+{
+  "scope": "VERIFIED exact controls; no plane polynomial Keller exclusion",
+  "rows": [
+    {
+      "h": 2,
+      "s": 1,
+      "K": 5,
+      "gamma": "2/5",
+      "p": "1",
+      "q_res": "-2/5",
+      "delta": "-2/5",
+      "C0": "-897*lam**6/78125",
+      "B": "-1/2",
+      "mu_D": 1,
+      "residue_degree": 2,
+      "approximation": [
+        {
+          "power": "4/5",
+          "coefficient": "-1/4"
+        },
+        {
+          "power": "3/5",
+          "coefficient": "lam/5"
+        },
+        {
+          "power": "2/5",
+          "coefficient": "-7*lam**2/50"
+        },
+        {
+          "power": "1/5",
+          "coefficient": "11*lam**3/125"
+        },
+        {
+          "power": "0",
+          "coefficient": "-lam**4/20"
+        },
+        {
+          "power": "-1/5",
+          "coefficient": "399*lam**5/15625"
+        }
+      ],
+      "exact_J": 1,
+      "rational_field_degree": 5,
+      "actual_Keller_realization": false
+    },
+    {
+      "h": 2,
+      "s": 2,
+      "K": 6,
+      "gamma": "1/3",
+      "p": "5/3",
+      "q_res": "-1",
+      "delta": "-3/5",
+      "C0": "10098*lam**7/1953125",
+      "B": "-3/5",
+      "mu_D": 2,
+      "residue_degree": 1,
+      "approximation": [
+        {
+          "power": "4/5",
+          "coefficient": "-3/10"
+        },
+        {
+          "power": "3/5",
+          "coefficient": "6*lam/25"
+        },
+        {
+          "power": "2/5",
+          "coefficient": "-21*lam**2/125"
+        },
+        {
+          "power": "1/5",
+          "coefficient": "66*lam**3/625"
+        },
+        {
+          "power": "0",
+          "coefficient": "-3*lam**4/50"
+        },
+        {
+          "power": "-1/5",
+          "coefficient": "2394*lam**5/78125"
+        },
+        {
+          "power": "-2/5",
+          "coefficient": "-5382*lam**6/390625"
+        }
+      ],
+      "exact_J": 1,
+      "rational_field_degree": 5,
+      "actual_Keller_realization": false
+    },
+    {
+      "h": 3,
+      "s": 1,
+      "K": 6,
+      "gamma": "1/3",
+      "p": "5/6",
+      "q_res": "-1/6",
+      "delta": "-1/5",
+      "C0": "4*lam/25",
+      "B": "-2/5",
+      "mu_D": 1,
+      "residue_degree": 3,
+      "approximation": [
+        {
+          "power": "2/5",
+          "coefficient": "-2/5"
+        }
+      ],
+      "exact_J": 1,
+      "rational_field_degree": 5,
+      "actual_Keller_realization": false
+    },
+    {
+      "h": 3,
+      "s": 3,
+      "K": 8,
+      "gamma": "1/4",
+      "p": "15/8",
+      "q_res": "-9/8",
+      "delta": "-3/5",
+      "C0": "16*lam/75",
+      "B": "-8/15",
+      "mu_D": 3,
+      "residue_degree": 1,
+      "approximation": [
+        {
+          "power": "2/5",
+          "coefficient": "-8/15"
+        }
+      ],
+      "exact_J": 1,
+      "rational_field_degree": 5,
+      "actual_Keller_realization": false
+    }
+  ],
+  "normalizers": [
+    {
+      "h": 2,
+      "unscaled_J": "20*t",
+      "P_in_v_R": "-v*(-5*R + v**4)/4",
+      "quintic_discriminant": "-800000*(R**5 - target_P**4)",
+      "generic_missing_index_on_localized_source": 2,
+      "local_fibre_length_at_origin": 5,
+      "Orevkov_sum": 5,
+      "plane_budget": 4
+    },
+    {
+      "h": 3,
+      "unscaled_J": "15*t**2",
+      "P_in_v_R": "v*(15*R**2 - 10*R*v**2 + 3*v**4)/8",
+      "quintic_discriminant": "1036800000*(R**5 - target_P**2)**2",
+      "generic_missing_index_on_localized_source": 3,
+      "local_fibre_length_at_origin": 5,
+      "Orevkov_sum": 5,
+      "plane_budget": 4
+    }
+  ],
+  "zero_limit_sample_checks": [
+    {
+      "h": 2,
+      "s": 1,
+      "eta": 1,
+      "mu_D": 1,
+      "residue_degree": 2
+    },
+    {
+      "h": 2,
+      "s": 2,
+      "eta": 1,
+      "mu_D": 2,
+      "residue_degree": 1
+    },
+    {
+      "h": 2,
+      "s": 3,
+      "eta": 3,
+      "mu_D": 1,
+      "residue_degree": 2
+    },
+    {
+      "h": 2,
+      "s": 4,
+      "eta": 2,
+      "mu_D": 2,
+      "residue_degree": 1
+    },
+    {
+      "h": 2,
+      "s": 5,
+      "eta": 5,
+      "mu_D": 1,
+      "residue_degree": 2
+    },
+    {
+      "h": 2,
+      "s": 6,
+      "eta": 3,
+      "mu_D": 2,
+      "residue_degree": 1
+    },
+    {
+      "h": 2,
+      "s": 7,
+      "eta": 7,
+      "mu_D": 1,
+      "residue_degree": 2
+    },
+    {
+      "h": 2,
+      "s": 8,
+      "eta": 4,
+      "mu_D": 2,
+      "residue_degree": 1
+    },
+    {
+      "h": 2,
+      "s": 13,
+      "eta": 13,
+      "mu_D": 1,
+      "residue_degree": 2
+    },
+    {
+      "h": 2,
+      "s": 20,
+      "eta": 10,
+      "mu_D": 2,
+      "residue_degree": 1
+    },
+    {
+      "h": 3,
+      "s": 1,
+      "eta": 1,
+      "mu_D": 1,
+      "residue_degree": 3
+    },
+    {
+      "h": 3,
+      "s": 2,
+      "eta": 2,
+      "mu_D": 1,
+      "residue_degree": 3
+    },
+    {
+      "h": 3,
+      "s": 3,
+      "eta": 1,
+      "mu_D": 3,
+      "residue_degree": 1
+    },
+    {
+      "h": 3,
+      "s": 4,
+      "eta": 4,
+      "mu_D": 1,
+      "residue_degree": 3
+    },
+    {
+      "h": 3,
+      "s": 5,
+      "eta": 5,
+      "mu_D": 1,
+      "residue_degree": 3
+    },
+    {
+      "h": 3,
+      "s": 6,
+      "eta": 2,
+      "mu_D": 3,
+      "residue_degree": 1
+    },
+    {
+      "h": 3,
+      "s": 7,
+      "eta": 7,
+      "mu_D": 1,
+      "residue_degree": 3
+    },
+    {
+      "h": 3,
+      "s": 8,
+      "eta": 8,
+      "mu_D": 1,
+      "residue_degree": 3
+    },
+    {
+      "h": 3,
+      "s": 13,
+      "eta": 13,
+      "mu_D": 1,
+      "residue_degree": 3
+    },
+    {
+      "h": 3,
+      "s": 20,
+      "eta": 20,
+      "mu_D": 1,
+      "residue_degree": 3
+    }
+  ],
+  "positive_automorphism": "all four identities checked for m=2,n=3; universal proof in result.md",
+  "negative_polynomial_J": "5*x**4*y**5 - 25*x**4*y**4 + 50*x**4*y**3 - 50*x**4*y**2 + 25*x**4*y - 5*x**4",
+  "mutations": "all four doubled residual coefficients and altered rational mates rejected",
+  "all_S5_subgroups": 156,
+  "transitive_group_order_counts": {
+    "5": 6,
+    "10": 6,
+    "20": 6,
+    "60": 1,
+    "120": 1
+  },
+  "fixed_point_generated_counts": {
+    "10": 6,
+    "20": 6,
+    "60": 1,
+    "120": 1
+  },
+  "A5_S5_inertia_and_stabilizer_generation": true,
+  "BEFORE_AFTER": "unchanged"
+}

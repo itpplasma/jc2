@@ -12,7 +12,7 @@
       "kind": "explore",
       "state": "ready",
       "question": "mu<=4 is excluded (Orevkov 1987, Domrina 2000). Zoladek 2008 Thm 6.12 (mu<=5) has a one-pole scope gap (zoladek-612-audit-20261021/full-text-20261022). Can the one-pole Abhyankar-chart case be repaired (Heitmann 1990 Prop 1.10, the repository's reviewed restrictions), closing mu=5, and is the killing mechanism uniform in mu?",
-      "next_step": "Heitmann Prop. 1.10 does not repair Zoladek's one-pole gap (zoladek-one-pole-repair-20261022). Derive a polynomiality obstruction at the first unremovable one-pole chart after a ramified prefix, using birational generators and the actual approximation constant, for the four nonzero-limit rows and the zero-limit family.",
+      "next_step": "Prove or refute the uniform candidate: an unremovable one-pole infinity chart of an actual polynomial Keller source forces affine missing-boundary cost >= mu (contradicting Orevkov's sum <= mu-1 on C^2). The mu=5 controls realize the chart with chi(U)=0 and cost exactly mu (mu5-one-pole-obstruction-20261022).",
       "stop_when": "mu=4 known or excluded with review, or reduced to an explicit list with first gaps; a uniform-in-mu mechanism is the real target.",
       "context": [
         "PLAN.md",

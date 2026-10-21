@@ -298,7 +298,14 @@ step 4 is not admitted before step 3 exits.
    (3,1,4,1,3), (3,3,2,3,1) plus a zero-limit family
    ([repair attempt](research/experiments/source-first/zoladek-one-pole-repair-20261022/result.md),
    author-only). Closing mu=5 needs a polynomiality obstruction at the first
-   unremovable one-pole chart. mu has no
+   unremovable one-pole chart. All four rows and the zero-limit family are
+   realized by rational exact-J degree-five maps with S5/A5 monodromy
+   ([mu=5 packet](research/experiments/source-first/mu5-one-pole-obstruction-20261022/result.md),
+   author-only); they fail only the plane: their source U has chi(U)=0, and
+   Orevkov's identity mu = chi(source) + affine boundary cost gives cost
+   h+(5-h)=5 > mu-1=4. Uniform candidate (hypothesis): an unremovable one-pole
+   infinity chart forces affine missing-boundary cost >= mu, which Orevkov's
+   identity forbids on C^2 for every mu. mu has no
    degree-free bound (4<=mu<=(d-5)/2), so the ladder alone cannot finish JC2;
    the aim is an exclusion mechanism that is uniform in mu.
 4. **Only then producers.** A producer is a source-forced proof of the missing
