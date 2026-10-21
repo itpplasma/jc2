@@ -302,3 +302,8 @@ its lower-weight output parts. For the negative-sum target, first consume the
 resonance and e>=2 distinction rather than copying positive-sum pole removal.
 Do not promote a row or a scalar survivor as a source profile. No JC2 claim,
 new exclusion, independent-review promotion, or successor producer is made.
+
+**Controller correction (21 Oct):** the census missed HELALI26-72-108. Its
+exact certificates, conditional on GGHV22 Prop. 4.3, exclude (72,108), so the
+class enumerated here is empty at that scope
+([degree packet](../degree-72-108-attack-20261021/result.md)).

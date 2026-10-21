@@ -35,8 +35,8 @@ REPO = Path(__file__).resolve().parent.parent
 GRAPH_PATH = REPO / "docs" / "proof-graph.yaml"
 FROZEN_PATH = REPO / "scripts" / "frozen-checks.yaml"
 
-# The one named seed for the "active proof dependency" class (see PLAN.md P1
-# and scripts/README.md). Nodes reachable from here via depends_on edges are
+# The one named seed for the "active proof dependency" class (see
+# scripts/README.md). Nodes reachable from here via depends_on edges are
 # on the critical path to the terminal q=3 consumer.
 ACTIVE_CLOSURE_ROOT = "R27_Q3_SUBMERSION_COUPLED"
 

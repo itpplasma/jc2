@@ -1,5 +1,13 @@
 # JC2 idea index — Lane A and retained poles
 
+**21 October 2026:** historical. Directories linked below that are absent from
+main live on branch `archive/main-before-text-only-20260926` (commit c63b7036;
+read with `git show c63b7036:PATH`). Every bank here was rescreened against the
+current frontier with zero admissions
+([live](../research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md),
+[archived](../research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md));
+PLAN.md no longer has an F section. Current strategy is in [PLAN.md](../PLAN.md).
+
 22 September 2026. This is an inventory, **not a second queue**. `PLAN.md`
 selects work; `idea-triage.md` governs admission. The current rationale is
 [the Lane A strategy](strategy-review-20260922-lane-a.md). Mathematical

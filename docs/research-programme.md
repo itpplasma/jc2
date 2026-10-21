@@ -8,6 +8,9 @@ large B0/W16 architecture did.
 
 ## What the recent attempts changed
 
+(Historical to 5 Oct. The current diagnosis, the shared gap and the
+reciprocity-ledger plan are in [PLAN.md](../PLAN.md) sections 4-6.)
+
 The October 4--5 sequence found useful integrality detectors and countercontrols.
 It did not establish a source-forced global estimate eliminating every missing
 boundary. Passing from moments to derivatives, energy, compactness and operator

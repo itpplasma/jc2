@@ -55,3 +55,9 @@ the constant-Jacobian identity forces compatible cancellation parameters,
 realized by one polynomial source transformation. Incompatibility on an
 exact configuration parks this transfer; compatibility is a new restriction
 candidate needing review.
+
+Outcome (21 Oct): the falsifier was run and returned VACUOUS-OR-IMPRECISE; in a
+mixed frame `v(X-F(Y))=v(X)<0` for every polynomial F, so the leading-ratio
+test has no cancellation parameter
+([pole-ratio test](../research/experiments/source-first/pole-ratio-compatibility-20261021/result.md)).
+This transfer is parked.
