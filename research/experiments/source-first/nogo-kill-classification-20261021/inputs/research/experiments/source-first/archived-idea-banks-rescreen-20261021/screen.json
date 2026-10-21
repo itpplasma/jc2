@@ -1,0 +1,1665 @@
+{
+  "status": "VERIFIED source audit",
+  "coverage": {
+    "BP23": 84,
+    "external": 84,
+    "BP22": 12,
+    "BP21": 7,
+    "U21_index_only": 15
+  },
+  "admissions": [],
+  "rows": [
+    {
+      "id": "S01",
+      "mechanism": "Existing budgets, equality routing and coordinate detector",
+      "ids": [
+        "B22-01",
+        "B22-02",
+        "B22-03",
+        "B22-11",
+        "B21-01",
+        "B21-03",
+        "B21-05"
+      ],
+      "first_failed_test": "K1",
+      "reason": "Already recorded scoped restrictions/detectors; no new row or block bound. Their existing exclusions stay in BEFORE.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S02",
+      "mechanism": "Produce a stronger source-capacity row",
+      "ids": [
+        "CR-01",
+        "CC-01",
+        "CV-03"
+      ],
+      "first_failed_test": "K6",
+      "reason": "Primal/dual certificates test supplied rows; no actual new branch-count row on the present degree pair. BP23 controls \u00a716.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S03",
+      "mechanism": "Use the two polynomial derivations / exact-gradient completion",
+      "ids": [
+        "CR-02",
+        "AT-02",
+        "AT-11",
+        "U21-14"
+      ],
+      "first_failed_test": "K6",
+      "reason": "Most direct full-conjunction proposal, but no coefficient relation beyond determinant and integrability is given; detail A below.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S04",
+      "mechanism": "Minimal-coordinate pole/degree descent",
+      "ids": [
+        "CR-03",
+        "CI-05",
+        "CV-02",
+        "CV-11",
+        "G-M06",
+        "G-U02",
+        "G-U08",
+        "U21-09"
+      ],
+      "first_failed_test": "K5",
+      "reason": "No lawful mixed-sign decreasing move. Extracting an n-th root is not a polynomial automorphism; reviewed descent already stops at mixed signs.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S05",
+      "mechanism": "Two source fibrations on one completion",
+      "ids": [
+        "CR-04",
+        "AT-03"
+      ],
+      "first_failed_test": "K6",
+      "reason": "No simultaneous intersection/effectivity inequality excluding a residual profile; separate pencils cannot supply their coupling.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S06",
+      "mechanism": "Trace complex, duality and cross-prime regularity",
+      "ids": [
+        "CR-05",
+        "AT-01",
+        "AT-06",
+        "AT-08",
+        "AT-09",
+        "B22-04",
+        "B22-09",
+        "G-R10",
+        "G-M05",
+        "G-M12"
+      ],
+      "first_failed_test": "K6",
+      "reason": "Still missing an actual map/kernel or source-forced vanishing. Detection and exact mates are already available; SYN F-TRACE/F-MARKED add no producer.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S07",
+      "mechanism": "Singular normalizer and classification adapters",
+      "ids": [
+        "CR-06",
+        "CV-01",
+        "CV-07",
+        "EN-07",
+        "EN-09",
+        "G-R07"
+      ],
+      "first_failed_test": "K6",
+      "reason": "Index-cover descent and exact classification hypotheses remain missing for these consumers; repaired A1 entrance is already banked. BP23 controls \u00a7\u00a71,12,13.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S08",
+      "mechanism": "Finiteness from bounded boundary labels/data",
+      "ids": [
+        "CR-07",
+        "CI-09",
+        "CV-06",
+        "G-R08",
+        "G-S05",
+        "G-C06",
+        "G-C07",
+        "G-U11"
+      ],
+      "first_failed_test": "K5",
+      "reason": "The mu<=50 bound supplies none of the boundary/jet caps used by these searches; no bound adapted to (72,108) is derived. Controls \u00a714 and joint-section review.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S09",
+      "mechanism": "Same-action wall specialization",
+      "ids": [
+        "CR-08",
+        "CI-11",
+        "CT-05",
+        "CT-10",
+        "B22-05",
+        "B21-06",
+        "U21-07"
+      ],
+      "first_failed_test": "K5",
+      "reason": "The specialization kernel is not proved killed by the original action; equal numerical labels do not repair the known transport loss.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S10",
+      "mechanism": "Full-germ equality and no-singleton producer",
+      "ids": [
+        "CR-09",
+        "CI-01",
+        "CI-08",
+        "CI-10",
+        "B21-02",
+        "U21-12",
+        "U21-13"
+      ],
+      "first_failed_test": "K6",
+      "reason": "New source orbit constraint absent. Existing germ capacities are sharp locally; a missing singleton can be unramified. Controls \u00a7\u00a75,6.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S11",
+      "mechanism": "Complete adjunction, polar/infinity and growing-loss budget",
+      "ids": [
+        "CR-10",
+        "CI-02",
+        "CI-07",
+        "EN-03",
+        "EN-12",
+        "G-I04",
+        "G-I09",
+        "G-S06",
+        "G-U07"
+      ],
+      "first_failed_test": "K5",
+      "reason": "No new bounded global term beyond complete degree/ramification identities; cannot discard infinity or append an unsupported cokernel length. Controls \u00a7\u00a76,13.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S12",
+      "mechanism": "Produce a rational source pencil / fibre period constraint",
+      "ids": [
+        "CR-11",
+        "CI-03",
+        "AT-07"
+      ],
+      "first_failed_test": "K6",
+      "reason": "Neither generic genus zero nor a new obstructing period is forced. A polynomial vector field is not automatically complete.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S13",
+      "mechanism": "Exact changed-source construction",
+      "ids": [
+        "CR-12",
+        "CV-10",
+        "G-U12"
+      ],
+      "first_failed_test": "K6",
+      "reason": "No actual polynomial pair or new all-parameter obstruction. SYN F-SURFACE keeps arbitrary mixed bracket-one coordinates open; old degree lower bounds supply no upper bound.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S14",
+      "mechanism": "Actual infinity/discriminant versus chosen projection",
+      "ids": [
+        "CI-04",
+        "CC-11",
+        "U21-06",
+        "G-T02"
+      ],
+      "first_failed_test": "K5",
+      "reason": "No complete labelled infinity invariant or clean based certificate is produced. Constant J does not supply equisingularity of an arbitrary deformation. Controls \u00a7\u00a73,4.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S15",
+      "mechanism": "Newton-nondegenerate sufficient region",
+      "ids": [
+        "CI-06"
+      ],
+      "first_failed_test": "K6",
+      "reason": "Need a lawful source-dependent change proving every relevant face hypothesis, or a new obstruction on its failed face; neither appears.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S16",
+      "mechanism": "Full-source realization dossier",
+      "ids": [
+        "CI-12",
+        "CC-12",
+        "B22-08"
+      ],
+      "first_failed_test": "K6",
+      "reason": "Faithful contract, without a new realization obstruction. Unrelated controls remain separate; a dossier is not a Keller source.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S17",
+      "mechanism": "Common boundary, cocycle and covering maps",
+      "ids": [
+        "CT-01",
+        "CT-02",
+        "CT-03",
+        "CT-04",
+        "CT-06",
+        "CT-09",
+        "CT-11",
+        "CT-12",
+        "G-T01",
+        "G-T03",
+        "G-T05",
+        "G-T06",
+        "G-T07",
+        "G-T08",
+        "G-T09",
+        "G-T10",
+        "G-T11",
+        "G-T12",
+        "G-S07",
+        "G-S11",
+        "U21-01",
+        "U21-03",
+        "U21-15"
+      ],
+      "first_failed_test": "K5",
+      "reason": "No new common labelled boundary/edge maps. Tree topology cannot construct those maps. The 84-row intake PROMISING label is superseded by the explicit SYN/controls \u00a74 gap.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S18",
+      "mechanism": "Peripheral/cycle words and shared connector budgets",
+      "ids": [
+        "CT-07",
+        "CC-02",
+        "CC-03",
+        "CC-04",
+        "CC-07",
+        "CC-08",
+        "B21-04",
+        "U21-04",
+        "U21-05",
+        "U21-10",
+        "U21-11",
+        "G-C01",
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C08",
+        "G-C09",
+        "G-C10",
+        "G-C11",
+        "G-C12"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Actual common-frame word/overlap not supplied. Archived CW review \u00a7\u00a73,6 says even mu=7 lacks the needed line passport; detail B.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S19",
+      "mechanism": "Uniform tail separation at cancellation walls",
+      "ids": [
+        "CT-08"
+      ],
+      "first_failed_test": "K6",
+      "reason": "No leading-difference and velocity estimates on the exceptional wall; the degree frontier supplies no such estimates.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S20",
+      "mechanism": "Weighted Nori margin and neighbourhood indices",
+      "ids": [
+        "CC-05",
+        "CC-06",
+        "B22-12"
+      ],
+      "first_failed_test": "K6",
+      "reason": "Existing sufficient geometric margin remains scoped; no new effective divisor or source-conditioned index exclusion at weak margin.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S21",
+      "mechanism": "Actual filling, linking and surviving homology",
+      "ids": [
+        "CC-09",
+        "CC-10",
+        "EN-01",
+        "EN-02",
+        "EN-04",
+        "EN-05",
+        "EN-06",
+        "EN-08",
+        "EN-10",
+        "EN-11",
+        "B22-10",
+        "B21-07",
+        "G-S04",
+        "G-S10",
+        "G-C02"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Attaching maps, source slopes or full vanishing-cycle form missing. No subcomplex class is shown to survive all attachments; controls \u00a713.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S22",
+      "mechanism": "Characteristic cycle / strict D-module chain",
+      "ids": [
+        "AT-04",
+        "AT-05",
+        "G-M08",
+        "G-M09"
+      ],
+      "first_failed_test": "K6",
+      "reason": "No actual obstruction subquotient, valid pairing, filtration or strict-chain relation. Holonomicity and a symbol alone do not force its class to vanish. Controls \u00a714.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S23",
+      "mechanism": "Characteristic-p return certificate",
+      "ids": [
+        "AT-12"
+      ],
+      "first_failed_test": "K6",
+      "reason": "No integral model/certificate that lifts a new restriction over C; characteristic-p etaleness alone is not that input.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S24",
+      "mechanism": "Coverage, controls and proof-management principles",
+      "ids": [
+        "CV-04",
+        "CV-08",
+        "CV-09",
+        "CV-12",
+        "B22-06",
+        "B22-07",
+        "U21-02",
+        "U21-08",
+        "G-R12",
+        "G-U03"
+      ],
+      "first_failed_test": "K1",
+      "reason": "Useful methodology, existing control or conditional interface; no new source theorem. Dimension-free weakening is independently killed by C3, not the plane-specific CV-09 gate itself.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S25",
+      "mechanism": "Differential rank versus smooth curve/graph modules",
+      "ids": [
+        "G-R01",
+        "G-R06",
+        "G-R09",
+        "G-R11"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Confuses ranks/completions on different carriers. Smooth curve conormal does not constrain rank of pi; exact smooth finite-map control below.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S26",
+      "mechanism": "Conductor parity / cyclicity / Newton premise",
+      "ids": [
+        "G-R02",
+        "G-I03",
+        "G-I07",
+        "G-I08"
+      ],
+      "first_failed_test": "K5",
+      "reason": "No identity equates these conductor, parity, Newton or cyclic-cover data to the actual missing-prime index. The original intake already isolates each false premise.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S27",
+      "mechanism": "Both source-coordinate poles force wedge vanishing",
+      "ids": [
+        "G-R03"
+      ],
+      "first_failed_test": "K4",
+      "reason": "The asserted purely local implication fails in an exact rational J=1 chart with unit wedge and both poles; global polynomial outputs are the absent premise, not a contradiction.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S28",
+      "mechanism": "Deform rank-zero / I=2 patterns through Keller sources",
+      "ids": [
+        "G-R04",
+        "G-I01"
+      ],
+      "first_failed_test": "K5",
+      "reason": "No source-faithful family, proper specialization or action-extension map. Flatness alone does not carry the claimed exclusion.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S29",
+      "mechanism": "Nilpotent associated graded / flatness forces exactness",
+      "ids": [
+        "G-R05",
+        "G-I10"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Derivation preservation/nilpotence and coboundary/exactness have not been proved on the actual module; commuting does not supply them.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S30",
+      "mechanism": "Actual valuation semigroup obstruction",
+      "ids": [
+        "G-I02"
+      ],
+      "first_failed_test": "K6",
+      "reason": "No semigroup or specified gap bound for the actual meromorphic source coordinates. Existing mixed unequal minima allow coprime orders; arithmetic version is refuted separately.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S31",
+      "mechanism": "Free dualizing module forces a unit different",
+      "ids": [
+        "G-I06"
+      ],
+      "first_failed_test": "K5",
+      "reason": "False finite-map implication: C[u,z] over C[u^3,z] has free canonical module and nonunit different 3u^2; it is not Keller.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S32",
+      "mechanism": "Two branch semigroups intersect only in multiples of 6",
+      "ids": [
+        "G-I11"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Exact refutation: <2,3> and <3,4> both contain consecutive coprime integers 6 and 7. No plane-source claim follows.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S33",
+      "mechanism": "I=2 collapses to e=2 and one small chart",
+      "ids": [
+        "G-I12"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Depends on unproved/refuted semigroup, parity and residue reductions. e is not forced to 2 by the actual hypotheses.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S34",
+      "mechanism": "Same tube / centrality forces cyclic action",
+      "ids": [
+        "G-S01",
+        "G-S03",
+        "G-S09"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Foreign-meridian triviality and a central peripheral element do not make the singular branch image cyclic; controls \u00a7\u00a73,5 and intake \u00a7Same-tube.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S35",
+      "mechanism": "Splice/log/linking scalars force geometric action",
+      "ids": [
+        "G-S02",
+        "G-S08",
+        "G-S12"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Source log-etaleness, monomial degree identity and action/linking-matrix identification are absent. Scalar graph data cannot replace a based source representation.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S36",
+      "mechanism": "Connection alone kills cokernel torsion",
+      "ids": [
+        "G-M01"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Bare module bridge false: C[t,t^-1]/C[t] has torsion and [d/dt,t]=1. Finite generation and the actual Keller-cokernel adapter are separate; detail C.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S37",
+      "mechanism": "Pole filtration lowers by one / residues equal orders",
+      "ids": [
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-U05"
+      ],
+      "first_failed_test": "K5",
+      "reason": "At Q=t^-n and H_P(Q)=-1, H_P=t^(n+1)/n d/dt, with exact time form n t^(-n-1)dt and zero residue. The original intake already warns of the shift.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S38",
+      "mechanism": "Jacobian unit ideal equals differential-operator image",
+      "ids": [
+        "G-M07"
+      ],
+      "first_failed_test": "K5",
+      "reason": "An ideal membership certificate does not solve H_P(g)=f with integrable polynomial g; the missing mate-cokernel producer is unchanged.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S39",
+      "mechanism": "Constant end limits force all fibre periods constant",
+      "ids": [
+        "G-M10"
+      ],
+      "first_failed_test": "K5",
+      "reason": "No global growth/removable-singularity theorem for the base-period function; the original intake rejects this analytic inference.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S40",
+      "mechanism": "Identify two cokernels over different base rings",
+      "ids": [
+        "G-M11"
+      ],
+      "first_failed_test": "K5",
+      "reason": "No common module/identification or finiteness proof. Finiteness over C[P] and C[Q] cannot be asserted for an unidentified shared object.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S41",
+      "mechanism": "Zero writhe or contractible interval kills braid",
+      "ids": [
+        "G-T04"
+      ],
+      "first_failed_test": "K5",
+      "reason": "A braid is not determined by writhe, and an integral along an interval need not vanish. Full boundary maps still required.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S42",
+      "mechanism": "Missing orbits imply blocks / primitive contradiction",
+      "ids": [
+        "G-U01",
+        "G-U06",
+        "G-U09"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Foreign-generator invariance is not a block condition for the full group; degree-five exact control below. Neither intermediate field nor Galois closure gives a polynomial plane factor.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S43",
+      "mechanism": "Joint pole-section contact matrix forces permutation",
+      "ids": [
+        "G-U04"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Bare arithmetic false even at total mu=5; the actual reviewed boundary discriminant formula is different and its universal exclusion remains open. Detail D.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S44",
+      "mechanism": "Galois closure is another polynomial plane source",
+      "ids": [
+        "G-U10"
+      ],
+      "first_failed_test": "K5",
+      "reason": "Conjugate functions do not produce two global polynomial generators of a plane. Carrier loss occurs before the constant-J identity can be used.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S45",
+      "mechanism": "Descend actual source action to literal target generators",
+      "ids": [
+        "AT-10"
+      ],
+      "first_failed_test": "K6",
+      "reason": "No new equation annihilates the trace-zero transport defect on P,Q; normalizer stability and a Hamiltonian average do not imply R preservation. Controls \u00a710.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S46",
+      "mechanism": "Force small prime/component counts from the full source",
+      "ids": [
+        "CV-05"
+      ],
+      "first_failed_test": "K6",
+      "reason": "No source-global compression beyond the present degree budgets; a bound on mu or one e does not determine prime/residue counts.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    },
+    {
+      "id": "S47",
+      "mechanism": "Ratio of contractions is a unit on the missing line",
+      "ids": [
+        "G-I05"
+      ],
+      "first_failed_test": "K5",
+      "reason": "No implication from the source Keller identity to the asserted regular unit ratio at the missing boundary. The original intake explicitly isolates this failed inference.",
+      "status": "VERIFIED screen; unproduced mathematical premise HYPOTHESIS"
+    }
+  ],
+  "entries": {
+    "CR-01": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 5,
+      "row": "S02"
+    },
+    "CR-02": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 10,
+      "row": "S03"
+    },
+    "CR-03": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 15,
+      "row": "S04"
+    },
+    "CR-04": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 20,
+      "row": "S05"
+    },
+    "CR-05": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 25,
+      "row": "S06"
+    },
+    "CR-06": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 30,
+      "row": "S07"
+    },
+    "CR-07": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 35,
+      "row": "S08"
+    },
+    "CR-08": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 40,
+      "row": "S09"
+    },
+    "CR-09": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 45,
+      "row": "S10"
+    },
+    "CR-10": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 50,
+      "row": "S11"
+    },
+    "CR-11": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 55,
+      "row": "S12"
+    },
+    "CR-12": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "line": 60,
+      "row": "S13"
+    },
+    "CI-01": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 5,
+      "row": "S10"
+    },
+    "CI-02": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 9,
+      "row": "S11"
+    },
+    "CI-03": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 13,
+      "row": "S12"
+    },
+    "CI-04": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 17,
+      "row": "S14"
+    },
+    "CI-05": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 21,
+      "row": "S04"
+    },
+    "CI-06": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 25,
+      "row": "S15"
+    },
+    "CI-07": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 29,
+      "row": "S11"
+    },
+    "CI-08": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 33,
+      "row": "S10"
+    },
+    "CI-09": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 37,
+      "row": "S08"
+    },
+    "CI-10": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 41,
+      "row": "S10"
+    },
+    "CI-11": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 45,
+      "row": "S09"
+    },
+    "CI-12": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "line": 49,
+      "row": "S16"
+    },
+    "CT-01": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 5,
+      "row": "S17"
+    },
+    "CT-02": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 9,
+      "row": "S17"
+    },
+    "CT-03": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 13,
+      "row": "S17"
+    },
+    "CT-04": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 17,
+      "row": "S17"
+    },
+    "CT-05": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 21,
+      "row": "S09"
+    },
+    "CT-06": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 25,
+      "row": "S17"
+    },
+    "CT-07": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 29,
+      "row": "S18"
+    },
+    "CT-08": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 33,
+      "row": "S19"
+    },
+    "CT-09": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 37,
+      "row": "S17"
+    },
+    "CT-10": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 41,
+      "row": "S09"
+    },
+    "CT-11": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 45,
+      "row": "S17"
+    },
+    "CT-12": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "line": 49,
+      "row": "S17"
+    },
+    "CC-01": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 5,
+      "row": "S02"
+    },
+    "CC-02": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 9,
+      "row": "S18"
+    },
+    "CC-03": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 13,
+      "row": "S18"
+    },
+    "CC-04": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 17,
+      "row": "S18"
+    },
+    "CC-05": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 21,
+      "row": "S20"
+    },
+    "CC-06": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 25,
+      "row": "S20"
+    },
+    "CC-07": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 29,
+      "row": "S18"
+    },
+    "CC-08": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 33,
+      "row": "S18"
+    },
+    "CC-09": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 37,
+      "row": "S21"
+    },
+    "CC-10": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 41,
+      "row": "S21"
+    },
+    "CC-11": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 45,
+      "row": "S14"
+    },
+    "CC-12": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "line": 49,
+      "row": "S16"
+    },
+    "AT-01": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 5,
+      "row": "S06"
+    },
+    "AT-02": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 9,
+      "row": "S03"
+    },
+    "AT-03": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 13,
+      "row": "S05"
+    },
+    "AT-04": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 17,
+      "row": "S22"
+    },
+    "AT-05": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 21,
+      "row": "S22"
+    },
+    "AT-06": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 25,
+      "row": "S06"
+    },
+    "AT-07": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 29,
+      "row": "S12"
+    },
+    "AT-08": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 33,
+      "row": "S06"
+    },
+    "AT-09": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 37,
+      "row": "S06"
+    },
+    "AT-10": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 41,
+      "row": "S45"
+    },
+    "AT-11": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 45,
+      "row": "S03"
+    },
+    "AT-12": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "line": 49,
+      "row": "S23"
+    },
+    "CV-01": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 5,
+      "row": "S07"
+    },
+    "CV-02": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 9,
+      "row": "S04"
+    },
+    "CV-03": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 13,
+      "row": "S02"
+    },
+    "CV-04": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 17,
+      "row": "S24"
+    },
+    "CV-05": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 21,
+      "row": "S46"
+    },
+    "CV-06": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 25,
+      "row": "S08"
+    },
+    "CV-07": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 29,
+      "row": "S07"
+    },
+    "CV-08": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 33,
+      "row": "S24"
+    },
+    "CV-09": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 37,
+      "row": "S24"
+    },
+    "CV-10": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 41,
+      "row": "S13"
+    },
+    "CV-11": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 45,
+      "row": "S04"
+    },
+    "CV-12": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "line": 49,
+      "row": "S24"
+    },
+    "EN-01": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 5,
+      "row": "S21"
+    },
+    "EN-02": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 9,
+      "row": "S21"
+    },
+    "EN-03": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 13,
+      "row": "S11"
+    },
+    "EN-04": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 17,
+      "row": "S21"
+    },
+    "EN-05": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 21,
+      "row": "S21"
+    },
+    "EN-06": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 25,
+      "row": "S21"
+    },
+    "EN-07": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 29,
+      "row": "S07"
+    },
+    "EN-08": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 33,
+      "row": "S21"
+    },
+    "EN-09": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 37,
+      "row": "S07"
+    },
+    "EN-10": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 41,
+      "row": "S21"
+    },
+    "EN-11": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 45,
+      "row": "S21"
+    },
+    "EN-12": {
+      "source": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "line": 49,
+      "row": "S11"
+    },
+    "G-R01": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 33,
+      "row": "S25"
+    },
+    "G-R02": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 35,
+      "row": "S26"
+    },
+    "G-R03": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 37,
+      "row": "S27"
+    },
+    "G-R04": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 39,
+      "row": "S28"
+    },
+    "G-R05": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 41,
+      "row": "S29"
+    },
+    "G-R06": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 43,
+      "row": "S25"
+    },
+    "G-R07": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 45,
+      "row": "S07"
+    },
+    "G-R08": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 47,
+      "row": "S08"
+    },
+    "G-R09": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 49,
+      "row": "S25"
+    },
+    "G-R10": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 51,
+      "row": "S06"
+    },
+    "G-R11": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 53,
+      "row": "S25"
+    },
+    "G-R12": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 55,
+      "row": "S24"
+    },
+    "G-I01": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 63,
+      "row": "S28"
+    },
+    "G-I02": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 65,
+      "row": "S30"
+    },
+    "G-I03": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 67,
+      "row": "S26"
+    },
+    "G-I04": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 69,
+      "row": "S11"
+    },
+    "G-I05": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 71,
+      "row": "S47"
+    },
+    "G-I06": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 73,
+      "row": "S31"
+    },
+    "G-I07": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 75,
+      "row": "S26"
+    },
+    "G-I08": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 77,
+      "row": "S26"
+    },
+    "G-I09": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 79,
+      "row": "S11"
+    },
+    "G-I10": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 81,
+      "row": "S29"
+    },
+    "G-I11": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 83,
+      "row": "S32"
+    },
+    "G-I12": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 85,
+      "row": "S33"
+    },
+    "G-S01": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 93,
+      "row": "S34"
+    },
+    "G-S02": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 95,
+      "row": "S35"
+    },
+    "G-S03": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 97,
+      "row": "S34"
+    },
+    "G-S04": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 99,
+      "row": "S21"
+    },
+    "G-S05": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 101,
+      "row": "S08"
+    },
+    "G-S06": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 103,
+      "row": "S11"
+    },
+    "G-S07": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 105,
+      "row": "S17"
+    },
+    "G-S08": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 107,
+      "row": "S35"
+    },
+    "G-S09": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 109,
+      "row": "S34"
+    },
+    "G-S10": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 111,
+      "row": "S21"
+    },
+    "G-S11": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 113,
+      "row": "S17"
+    },
+    "G-S12": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 115,
+      "row": "S35"
+    },
+    "G-M01": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 123,
+      "row": "S36"
+    },
+    "G-M02": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 125,
+      "row": "S37"
+    },
+    "G-M03": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 127,
+      "row": "S37"
+    },
+    "G-M04": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 129,
+      "row": "S37"
+    },
+    "G-M05": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 131,
+      "row": "S06"
+    },
+    "G-M06": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 133,
+      "row": "S04"
+    },
+    "G-M07": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 135,
+      "row": "S38"
+    },
+    "G-M08": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 137,
+      "row": "S22"
+    },
+    "G-M09": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 139,
+      "row": "S22"
+    },
+    "G-M10": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 141,
+      "row": "S39"
+    },
+    "G-M11": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 143,
+      "row": "S40"
+    },
+    "G-M12": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 145,
+      "row": "S06"
+    },
+    "G-T01": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 153,
+      "row": "S17"
+    },
+    "G-T02": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 155,
+      "row": "S14"
+    },
+    "G-T03": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 157,
+      "row": "S17"
+    },
+    "G-T04": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 159,
+      "row": "S41"
+    },
+    "G-T05": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 161,
+      "row": "S17"
+    },
+    "G-T06": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 163,
+      "row": "S17"
+    },
+    "G-T07": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 165,
+      "row": "S17"
+    },
+    "G-T08": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 167,
+      "row": "S17"
+    },
+    "G-T09": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 169,
+      "row": "S17"
+    },
+    "G-T10": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 171,
+      "row": "S17"
+    },
+    "G-T11": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 173,
+      "row": "S17"
+    },
+    "G-T12": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 175,
+      "row": "S17"
+    },
+    "G-C01": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 183,
+      "row": "S18"
+    },
+    "G-C02": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 185,
+      "row": "S21"
+    },
+    "G-C03": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 187,
+      "row": "S18"
+    },
+    "G-C04": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 189,
+      "row": "S18"
+    },
+    "G-C05": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 191,
+      "row": "S18"
+    },
+    "G-C06": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 193,
+      "row": "S08"
+    },
+    "G-C07": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 195,
+      "row": "S08"
+    },
+    "G-C08": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 197,
+      "row": "S18"
+    },
+    "G-C09": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 199,
+      "row": "S18"
+    },
+    "G-C10": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 201,
+      "row": "S18"
+    },
+    "G-C11": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 203,
+      "row": "S18"
+    },
+    "G-C12": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 205,
+      "row": "S18"
+    },
+    "G-U01": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 213,
+      "row": "S42"
+    },
+    "G-U02": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 215,
+      "row": "S04"
+    },
+    "G-U03": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 217,
+      "row": "S24"
+    },
+    "G-U04": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 219,
+      "row": "S43"
+    },
+    "G-U05": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 221,
+      "row": "S37"
+    },
+    "G-U06": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 223,
+      "row": "S42"
+    },
+    "G-U07": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 225,
+      "row": "S11"
+    },
+    "G-U08": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 227,
+      "row": "S04"
+    },
+    "G-U09": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 229,
+      "row": "S42"
+    },
+    "G-U10": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 231,
+      "row": "S44"
+    },
+    "G-U11": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 233,
+      "row": "S08"
+    },
+    "G-U12": {
+      "source": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "line": 235,
+      "row": "S13"
+    },
+    "B22-01": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 11,
+      "row": "S01"
+    },
+    "B22-02": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 26,
+      "row": "S01"
+    },
+    "B22-03": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 34,
+      "row": "S01"
+    },
+    "B22-04": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 38,
+      "row": "S06"
+    },
+    "B22-05": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 42,
+      "row": "S09"
+    },
+    "B22-06": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 46,
+      "row": "S24"
+    },
+    "B22-07": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 50,
+      "row": "S24"
+    },
+    "B22-08": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 63,
+      "row": "S16"
+    },
+    "B22-09": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 86,
+      "row": "S06"
+    },
+    "B22-10": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 120,
+      "row": "S21"
+    },
+    "B22-11": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 139,
+      "row": "S01"
+    },
+    "B22-12": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 150,
+      "row": "S20"
+    },
+    "B21-01": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 171,
+      "row": "S01"
+    },
+    "B21-02": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 182,
+      "row": "S10"
+    },
+    "B21-03": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 193,
+      "row": "S01"
+    },
+    "B21-04": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 215,
+      "row": "S18"
+    },
+    "B21-05": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 240,
+      "row": "S01"
+    },
+    "B21-06": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 251,
+      "row": "S09"
+    },
+    "B21-07": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 260,
+      "row": "S21"
+    },
+    "U21-01": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 275,
+      "scope": "index formulation only",
+      "row": "S17"
+    },
+    "U21-02": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 276,
+      "scope": "index formulation only",
+      "row": "S24"
+    },
+    "U21-03": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 277,
+      "scope": "index formulation only",
+      "row": "S17"
+    },
+    "U21-04": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 278,
+      "scope": "index formulation only",
+      "row": "S18"
+    },
+    "U21-05": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 279,
+      "scope": "index formulation only",
+      "row": "S18"
+    },
+    "U21-06": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 280,
+      "scope": "index formulation only",
+      "row": "S14"
+    },
+    "U21-07": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 281,
+      "scope": "index formulation only",
+      "row": "S09"
+    },
+    "U21-08": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 282,
+      "scope": "index formulation only",
+      "row": "S24"
+    },
+    "U21-09": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 283,
+      "scope": "index formulation only",
+      "row": "S04"
+    },
+    "U21-10": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 284,
+      "scope": "index formulation only",
+      "row": "S18"
+    },
+    "U21-11": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 285,
+      "scope": "index formulation only",
+      "row": "S18"
+    },
+    "U21-12": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 286,
+      "scope": "index formulation only",
+      "row": "S10"
+    },
+    "U21-13": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 287,
+      "scope": "index formulation only",
+      "row": "S10"
+    },
+    "U21-14": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 288,
+      "scope": "index formulation only",
+      "row": "S03"
+    },
+    "U21-15": {
+      "source": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "line": 289,
+      "scope": "index formulation only",
+      "row": "S17"
+    }
+  }
+}

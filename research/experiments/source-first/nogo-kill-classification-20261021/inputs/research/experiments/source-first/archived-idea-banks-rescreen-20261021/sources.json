@@ -1,0 +1,103 @@
+{
+  "ref": "refs/rescue/c63b7036",
+  "ref_commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "read_base": "6e8a7e5ecdbdf45956d9a2a689fa23077ff9eff3",
+  "sources": [
+    {
+      "path": "research/big-picture-20260921/BP23-2cfa527e/CR-ideas.md",
+      "snapshot": "inputs/00-CR-ideas.md",
+      "sha256": "b5a28c01b90cbe42066f15238da8da6321338ef0f33ba7fd581544871f4acbbf",
+      "lines": 63
+    },
+    {
+      "path": "research/big-picture-20260921/BP23-2cfa527e/CI-ideas.md",
+      "snapshot": "inputs/01-CI-ideas.md",
+      "sha256": "2a2fff97382001e7a549129c02999115c463fd748c14fd3406e04c629a5d58be",
+      "lines": 51
+    },
+    {
+      "path": "research/big-picture-20260921/BP23-2cfa527e/CT-ideas.md",
+      "snapshot": "inputs/02-CT-ideas.md",
+      "sha256": "bbff5675949d05e4cad363a0cf4e896684a1c1534fdf035ba4d47625d17f81ac",
+      "lines": 51
+    },
+    {
+      "path": "research/big-picture-20260921/BP23-2cfa527e/CC-ideas.md",
+      "snapshot": "inputs/03-CC-ideas.md",
+      "sha256": "4d6da1617f3fbbd9d74b7aca28291fb83072cc6d83fb5afae8c2b12001c4ac99",
+      "lines": 51
+    },
+    {
+      "path": "research/big-picture-20260921/BP23-2cfa527e/AT-ideas.md",
+      "snapshot": "inputs/04-AT-ideas.md",
+      "sha256": "ec8f8b8aa4f7f3bc6f4d7570133ce6973499fbdb3d9819131fb1002ec82bad41",
+      "lines": 51
+    },
+    {
+      "path": "research/big-picture-20260921/BP23-2cfa527e/CV-ideas.md",
+      "snapshot": "inputs/05-CV-ideas.md",
+      "sha256": "fafb84174fd73c9113996b662ee66012fbdeeef65c9a89e6934564225c8ad314",
+      "lines": 51
+    },
+    {
+      "path": "research/big-picture-20260921/BP23-2cfa527e/EN-ideas.md",
+      "snapshot": "inputs/06-EN-ideas.md",
+      "sha256": "ea36329389613d656bda912e50495ce53e9091c308dc43c53634a22db27d8c13",
+      "lines": 51
+    },
+    {
+      "path": "research/external-intake/grok-ideas-20260921/grok-ideas.md",
+      "snapshot": "inputs/07-grok-ideas.md",
+      "sha256": "7a7a0af3b741d7314926aee86385a42a047a6bd1239463a74897e17b2980224b",
+      "lines": 235
+    },
+    {
+      "path": "research/external-intake/grok-ideas-20260921/README.md",
+      "snapshot": "inputs/08-README.md",
+      "sha256": "aa44c2d6b91020ef35eb63c12bce5324edda88df619a0121c7ba31a6ddd9f18f",
+      "lines": 161
+    },
+    {
+      "path": "docs/history/BP23-2cfa527e/unorthodox-ideas.md",
+      "snapshot": "inputs/09-unorthodox-ideas.md",
+      "sha256": "14a6b3507939a3b0ee1fb18006327b56017a504f3bf6260cb0bd88db74f5f880",
+      "lines": 295
+    },
+    {
+      "path": "research/idea-synthesis-20260922/README.md",
+      "snapshot": "inputs/10-README.md",
+      "sha256": "c932f3bb64f610ea6c7be15635ffbb84ce02d834f6249a5cc145e77eb5d017c8",
+      "lines": 309
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/02-result.md",
+      "snapshot": "inputs/11-CI-04b-joint-pole-sections-02-result.md",
+      "sha256": "87545dc6c8671f77b3de47c0ca5f2979efbf04e55cde0f919a5dfc0449f2b6ac",
+      "lines": 467
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CI-04b-joint-pole-sections/review-luna-repair-20260921/review.md",
+      "snapshot": "inputs/12-review-luna-repair-20260921-review.md",
+      "sha256": "9933f8c0878736c8a32f35145c9470228e849819792cbfe8e12933a8966adea0",
+      "lines": 73
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CW-two-writings/review-luna-20260921/review.md",
+      "snapshot": "inputs/13-review-luna-20260921-review.md",
+      "sha256": "c293b6e01aa9fcb79a1f217370fb0daa5abff512b4eb545ad2787390ede4fc8c",
+      "lines": 282
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/CW-two-writings/review-luna-20260921/ci04b-scope-followup.md",
+      "snapshot": "inputs/14-review-luna-20260921-ci04b-scope-followup.md",
+      "sha256": "d292a9045cdb6b1a17ea55cff431f4617377217895a67cf51310470386e07016",
+      "lines": 67
+    },
+    {
+      "path": "research/unblock-round-20260920/torsion/workers-20260921/R1-embedding-E-in-Y/02-result.md",
+      "snapshot": "inputs/15-R1-embedding-E-in-Y-02-result.md",
+      "sha256": "20d9249730f411112a5afefe917acf1edb8ee282520618ef781d75acbdf5250f",
+      "lines": 294
+    }
+  ]
+}

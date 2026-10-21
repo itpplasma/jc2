@@ -1,0 +1,3451 @@
+{
+  "read_base": "51a3e9ba6a17e36e4298e8ab1b5230da1d2fa5c3",
+  "status": "VERIFIED scope audit; not theorem acceptance",
+  "clauses": {
+    "A": "ALREADY DEAD: recorded refutation/parking; no new section-5 kill claimed.",
+    "X": "NOT COVERED: exact global J, exact polynomial membership/mate, or an exact identity/germ is retained.",
+    "D": "NOT COVERED: an actual polynomial degree, degree bound or termination datum is retained.",
+    "I": "NOT COVERED: target-infinity or complete compactification/end data are retained.",
+    "C": "NOT COVERED: several places, branches, endpoints or covering maps are coupled beyond the certified section-5 packet.",
+    "N": "NOT COVERED: detector/control/methodology, with no finite affine-prime contradiction proposed."
+  },
+  "rows": [
+    {
+      "id": "P01",
+      "item": "Stafford certificates as surjectivity producer",
+      "source": "PLAN.md:62",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Automatic inside every Keller image; prior refutation at GS:13-22.",
+      "members": [
+        "P01"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "P02",
+      "item": "Cyclicity of the vacuum defect",
+      "source": "PLAN.md:63",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Cyclic for every mu; prior refutation at GS:24-27.",
+      "members": [
+        "P02"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "P03",
+      "item": "Fixed-anchor cancellation compatibility",
+      "source": "PLAN.md:64",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Parked: no cancellation parameter in a mixed frame; GS:59-63, pole-ratio test.",
+      "members": [
+        "P03"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "P04",
+      "item": "Polar identity plus nonsingularity",
+      "source": "PLAN.md:65",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Prior degree-eight exact-polar control; section 5 does not certify its exact polar ideal.",
+      "members": [
+        "P04"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "P05",
+      "item": "Second grading on polar quotient",
+      "source": "PLAN.md:66",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Prior genuine-automorphism failure of ideal preservation; L31.",
+      "members": [
+        "P05"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "P06",
+      "item": "Unsigned off-fibre critical budget",
+      "source": "PLAN.md:67",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Prior non-Keller refutation cited in PLAN:67; this is not finite affine-prime data.",
+      "members": [
+        "P06"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "P07",
+      "item": "Positive Hamiltonian degree removes poles",
+      "source": "PLAN.md:68",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Prior exact negative-sum resonant pole; PLAN:68.",
+      "members": [
+        "P07"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "P08",
+      "item": "Degree-frontier casework beyond 125",
+      "source": "PLAN.md:69",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Explicitly parked as finite-only; degree dependence is excluded from the kill criterion.",
+      "members": [
+        "P08"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "P09",
+      "item": "Gaussian/frame/Rees shortcuts",
+      "source": "PLAN.md:70",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Explicit parking at E:14-20,33-48; global domains and exact frames are not finite affine jets.",
+      "members": [
+        "P09"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "P10",
+      "item": "Reservoirs: aggregate zero-admission report",
+      "source": "PLAN.md:71",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Index to the 36 live and 47 archived groups below, not an additional proposed contradiction.",
+      "members": [
+        "P10"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "L01",
+      "item": "A1-EXACT",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:89",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact literal-ring monicity/descent is retained, not just its finite boundary truncation.",
+      "members": [
+        "L01"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "I:19,51-54"
+    },
+    {
+      "id": "L02",
+      "item": "F-SURFACE / D0-CHANGE, using 7 Oct bounds",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:90",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact bracket-one pair in the surface ring and decoded plane source; no section-5 map is such a pair.",
+      "members": [
+        "L02"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "I:20,37-49"
+    },
+    {
+      "id": "L03",
+      "item": "F-MARKED",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:91",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact rational mate regular near the ENTIRE boundary; exact-germ premise excluded by the criterion.",
+      "members": [
+        "L03"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "I:21,29-35"
+    },
+    {
+      "id": "L04",
+      "item": "F-TRACE",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:92",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "An actual trace map/kernel and exact regularity class are sought, not finite jets alone.",
+      "members": [
+        "L04"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "I:22,11-12"
+    },
+    {
+      "id": "L05",
+      "item": "C-BASED / C-SIGN",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:93",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Actual based words and a source-global sign require a common cover/frame, not one local control.",
+      "members": [
+        "L05"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "I:24,85-89; `docs/bp23-controls.md` \u00a7\u00a73-6,8"
+    },
+    {
+      "id": "L06",
+      "item": "T123-GLUE / BP23 CT index formulation",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:94",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking for the absent labelled boundary/cocycle; no independent section-5 gluing control.",
+      "members": [
+        "L06"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "I:25,88; `docs/bp23-controls.md` \u00a74"
+    },
+    {
+      "id": "L07",
+      "item": "E-BOUND / E-SYMMETRY",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:95",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "A globally bounded polarized solution or exact affine-fibre symmetry is additional global input.",
+      "members": [
+        "L07"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "I:26"
+    },
+    {
+      "id": "L08",
+      "item": "Hamiltonian semicompleteness / globalization",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:96",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "U:items 1-2, section 2 already reject the completeness/univalence restatement.",
+      "members": [
+        "L08"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U:\u00a71 items 1-2,\u00a72"
+    },
+    {
+      "id": "L09",
+      "item": "Valuative dynamical-degree inequality",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:97",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "U:item 3 already parks the inequality; RK satisfies it without polynomial extension.",
+      "members": [
+        "L09"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U:\u00a71 item 3"
+    },
+    {
+      "id": "L10",
+      "item": "Lagrangian sieve",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:98",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "U:item 9 explicitly parks this global symplectic sieve; section 5 carries no required Lagrangian data.",
+      "members": [
+        "L10"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U:\u00a71 item 9"
+    },
+    {
+      "id": "L11",
+      "item": "RK control factory",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:99",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "RK is deliberately a control factory, not a proposed finite-boundary contradiction.",
+      "members": [
+        "L11"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U:\u00a71 item 13,\u00a73"
+    },
+    {
+      "id": "L12",
+      "item": "Translation-surface absolute periods / source action exactness",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:100",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "U:items 6-7 proves the displayed periods/exactness automatic; not a new section-5 kill.",
+      "members": [
+        "L12"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U:\u00a71 items 6-7,\u00a72"
+    },
+    {
+      "id": "L13",
+      "item": "Regularizing polynomial drift in a fixed monic frame",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:101",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "H fixed-monic-frame automorphism control already refutes the universal drift repair.",
+      "members": [
+        "L13"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "H:\u00a7\u201cexecuted new discriminator\u201d"
+    },
+    {
+      "id": "L14",
+      "item": "Q-coupled height budget",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:102",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Complete Q-ramification and height lattice, including fibre/infinity corrections, are retained.",
+      "members": [
+        "L14"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "H:\u00a7\u201cIdeas retained\u201d"
+    },
+    {
+      "id": "L15",
+      "item": "Moving-pair action comparison",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:103",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Exact pair action compares BOTH endpoints and their complete divisors, including infinity.",
+      "members": [
+        "L15"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "H:same section"
+    },
+    {
+      "id": "L16",
+      "item": "Minimal-degree compactness/rigidity analogy",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:104",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 compactness parking; E:19 concerns uniform tails, not local affine missing-prime data.",
+      "members": [
+        "L16"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "M:Kenig--Merle; E:compactness row"
+    },
+    {
+      "id": "L17",
+      "item": "Normal/CM/free normalization plus source lifts implies connection extension (weakened mechanism)",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:105",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded C3 countercontrol refutes only the dimension-uniform connection-extension weakening.",
+      "members": [
+        "L17"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "`docs/control-normalization.md` \u00a7\u00a73-6"
+    },
+    {
+      "id": "L18",
+      "item": "UFC-G1-006, first nonzero Rees commutator",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:106",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "E:39-48 already refutes a first nonzero exact Rees commutator/torsion producer.",
+      "members": [
+        "L18"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U1:6; E:frame/Rees paragraphs"
+    },
+    {
+      "id": "L19",
+      "item": "Ordinary finite generation in VALUATIVE_DYNAMICS-G1-007",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:107",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Ordinary coefficient algebra equals S at order zero; the recorded automatic-generation producer fails.",
+      "members": [
+        "L19"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "V:7"
+    },
+    {
+      "id": "L20",
+      "item": "VALUATIVE_DYNAMICS-G1-003, full cotangent cocycle",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:108",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full iterated cotangent/adjugate cocycle uses the same global polynomial map, not finite rows alone.",
+      "members": [
+        "L20"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "V:3"
+    },
+    {
+      "id": "L21",
+      "item": "VALUATIVE_DYNAMICS-G1-005 / G1-006",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:109",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Simultaneous trace tower/Koszul complex on the COMPLETE boundary and actual polynomial lifts.",
+      "members": [
+        "L21"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "V:5-6"
+    },
+    {
+      "id": "L22",
+      "item": "UFC-G3-003, plane-specific connection extension",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:110",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact preservation of the actual finite normalization by BOTH polynomial derivations is the target.",
+      "members": [
+        "L22"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U3:3"
+    },
+    {
+      "id": "L23",
+      "item": "UFC-G3-006, two-time Painlev\u00e9 compatibility",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:111",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K4 rational commuting-flow resonance failure; it concerns both-pole balances, not section-5 mixed controls.",
+      "members": [
+        "L23"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U3:6"
+    },
+    {
+      "id": "L24",
+      "item": "UFC-G3-018, original-derivative staircase",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:112",
+      "classification": "NOT COVERED",
+      "criterion_clause": "D",
+      "reason": "Original differentiation must terminate at an actual finite polynomial degree; no uniform degree-free finite r is proposed.",
+      "members": [
+        "L24"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U3:18"
+    },
+    {
+      "id": "L25",
+      "item": "UFC-G1-004 / OPEN_SURFACE-G1-004",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:113",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact monic equation over S or global keyform-denominator syzygy retains source membership.",
+      "members": [
+        "L25"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U1:4; O:4"
+    },
+    {
+      "id": "L26",
+      "item": "UFC-G1-009, full marked polar incidence",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:114",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full scheme-theoretic polar incidence and affine/projective closures, not finite polar jets.",
+      "members": [
+        "L26"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U1:9"
+    },
+    {
+      "id": "L27",
+      "item": "UFC-G2-002 / G2-003 / G2-009",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:115",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Joint global gradient ideals, exact integrability and multi-Rees syzygies retain complete polynomial input.",
+      "members": [
+        "L27"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U2:2,3,9"
+    },
+    {
+      "id": "L28",
+      "item": "UFC-G2-006, endpoint-complete primitive",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:116",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "One polynomial primitive on the WHOLE compactification, with every endpoint, is retained.",
+      "members": [
+        "L28"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "U2:6; H:moving-pair comparison"
+    },
+    {
+      "id": "L29",
+      "item": "W16-G2-003, joint valuation volume",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:117",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "All actual boundary valuations are simultaneous; per-prime section-5 models cannot be stitched.",
+      "members": [
+        "L29"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "W:3"
+    },
+    {
+      "id": "L30",
+      "item": "W16_REFILL-G3-007 / G3-009",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:118",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "All-order symbol ranks and exact multiplication/connection matrices retain source identities and field data.",
+      "members": [
+        "L30"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "WR3:7,9"
+    },
+    {
+      "id": "L31",
+      "item": "Polar quotient Hamiltonian as second grading",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:119",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded automorphism refutation of polar-ideal preservation; section 5 does not add that exact premise.",
+      "members": [
+        "L31"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "`polar-second-grading-screen-20261007/result.md` \u00a7\u00a72-3 under `research/experiments/source-first/`"
+    },
+    {
+      "id": "L32",
+      "item": "Full polar unit identity as sufficient source input",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:120",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact-polar unit countercontrol; finite polar jets do not reproduce its exact polar quotient.",
+      "members": [
+        "L32"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "`research/experiments/cross-library/polar-unit-realizability-20261007/result.md` \u00a7\u00a72-4"
+    },
+    {
+      "id": "L33",
+      "item": "Extend positive-Hamiltonian-weight pole removal to negative sum",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:121",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact resonant pole refutes the negative-sum extension; no independent no-go transfer asserted.",
+      "members": [
+        "L33"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "`research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md`"
+    },
+    {
+      "id": "L34",
+      "item": "Stafford certificates / holonomic cyclicity",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:122",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "GS section 1 already makes certificates and cyclicity automatic inside the image algebra.",
+      "members": [
+        "L34"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "GS:\u00a71"
+    },
+    {
+      "id": "L35",
+      "item": "Stafford generic scalar selection as boundary elimination",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:123",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "GS section 2 already rejects generic avoidance as prescribed residue cancellation.",
+      "members": [
+        "L35"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "GS:\u00a72"
+    },
+    {
+      "id": "L36",
+      "item": "Stafford fixed-anchor cancellation, with marked source",
+      "source": "research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md:124",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Updated GS:59-63 explicitly parks the proposed transfer; the earlier live K6 predates this outcome.",
+      "members": [
+        "L36"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "original_locator": "GS:\u00a73"
+    },
+    {
+      "id": "S01",
+      "item": "Existing budgets, equality routing and coordinate detector",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:73",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Reviewed whole-source budgets and complete action restrictions are facts/detectors, not a finite-jet contradiction.",
+      "members": [
+        "B22-01",
+        "B22-02",
+        "B22-03",
+        "B22-11",
+        "B21-01",
+        "B21-03",
+        "B21-05"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K1",
+      "prior_reason": "Already recorded scoped restrictions/detectors; no new row or block bound. Their existing exclusions stay in BEFORE."
+    },
+    {
+      "id": "S02",
+      "item": "Produce a stronger source-capacity row",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:74",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "New branch-count/source-capacity rows require the original global point ledger; the LP is only a consumer.",
+      "members": [
+        "CR-01",
+        "CC-01",
+        "CV-03"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "Primal/dual certificates test supplied rows; no actual new branch-count row on the present degree pair. BP23 controls \u00a716."
+    },
+    {
+      "id": "S03",
+      "item": "Use the two polynomial derivations / exact-gradient completion",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:75",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact dual polynomial derivations/SECOND gradient completion are explicit premises; finite rows are a weakening.",
+      "members": [
+        "CR-02",
+        "AT-02",
+        "AT-11",
+        "U21-14"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "Most direct full-conjunction proposal, but no coefficient relation beyond determinant and integrability is given; detail A below."
+    },
+    {
+      "id": "S04",
+      "item": "Minimal-coordinate pole/degree descent",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:76",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: lawful mixed descent missing and n-th-root move nonpolynomial; proposed repairs not disproved.",
+      "members": [
+        "CR-03",
+        "CI-05",
+        "CV-02",
+        "CV-11",
+        "G-M06",
+        "G-U02",
+        "G-U08",
+        "U21-09"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "No lawful mixed-sign decreasing move. Extracting an n-th root is not a polynomial automorphism; reviewed descent already stops at mixed signs."
+    },
+    {
+      "id": "S05",
+      "item": "Two source fibrations on one completion",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:77",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Two source fibrations on ONE completion retain complete intersection/effectivity and infinity data.",
+      "members": [
+        "CR-04",
+        "AT-03"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "No simultaneous intersection/effectivity inequality excluding a residual profile; separate pencils cannot supply their coupling."
+    },
+    {
+      "id": "S06",
+      "item": "Trace complex, duality and cross-prime regularity",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:78",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary.",
+      "members": [
+        "CR-05",
+        "AT-01",
+        "AT-06",
+        "AT-08",
+        "AT-09",
+        "B22-04",
+        "B22-09",
+        "G-R10",
+        "G-M05",
+        "G-M12"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "Still missing an actual map/kernel or source-forced vanishing. Detection and exact mates are already available; SYN F-TRACE/F-MARKED add no producer."
+    },
+    {
+      "id": "S07",
+      "item": "Singular normalizer and classification adapters",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:79",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual singular/index-cover descent and exact classification adapters exceed finite generic-prime observations.",
+      "members": [
+        "CR-06",
+        "CV-01",
+        "CV-07",
+        "EN-07",
+        "EN-09",
+        "G-R07"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "Index-cover descent and exact classification hypotheses remain missing for these consumers; repaired A1 entrance is already banked. BP23 controls \u00a7\u00a71,12,13."
+    },
+    {
+      "id": "S08",
+      "item": "Finiteness from bounded boundary labels/data",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:80",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: boundary/jet caps unproved; bounded-degree Artin and complexity variants also escape the no-go.",
+      "members": [
+        "CR-07",
+        "CI-09",
+        "CV-06",
+        "G-R08",
+        "G-S05",
+        "G-C06",
+        "G-C07",
+        "G-U11"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "The mu<=50 bound supplies none of the boundary/jet caps used by these searches; no bound adapted to (72,108) is derived. Controls \u00a714 and joint-section review."
+    },
+    {
+      "id": "S09",
+      "item": "Same-action wall specialization",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:81",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of the absent SAME-action specialization/kernel; no independent family realized in section 5.",
+      "members": [
+        "CR-08",
+        "CI-11",
+        "CT-05",
+        "CT-10",
+        "B22-05",
+        "B21-06",
+        "U21-07"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "The specialization kernel is not proved killed by the original action; equal numerical labels do not repair the known transport loss."
+    },
+    {
+      "id": "S10",
+      "item": "Full-germ equality and no-singleton producer",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:82",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full germs, intrinsic-excess ideals and actual source orbits/retained singleton markings are retained.",
+      "members": [
+        "CR-09",
+        "CI-01",
+        "CI-08",
+        "CI-10",
+        "B21-02",
+        "U21-12",
+        "U21-13"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "New source orbit constraint absent. Existing germ capacities are sharp locally; a missing singleton can be unramified. Controls \u00a7\u00a75,6."
+    },
+    {
+      "id": "S11",
+      "item": "Complete adjunction, polar/infinity and growing-loss budget",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:83",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go.",
+      "members": [
+        "CR-10",
+        "CI-02",
+        "CI-07",
+        "EN-03",
+        "EN-12",
+        "G-I04",
+        "G-I09",
+        "G-S06",
+        "G-U07"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "No new bounded global term beyond complete degree/ramification identities; cannot discard infinity or append an unsupported cokernel length. Controls \u00a7\u00a76,13."
+    },
+    {
+      "id": "S12",
+      "item": "Produce a rational source pencil / fibre period constraint",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:84",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Actual genus/fibre periods/vanishing cycles with every infinity end, not finite generic boundary coefficients.",
+      "members": [
+        "CR-11",
+        "CI-03",
+        "AT-07"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "Neither generic genus zero nor a new obstructing period is forced. A polynomial vector field is not automatically complete."
+    },
+    {
+      "id": "S13",
+      "item": "Exact changed-source construction",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:85",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact polynomial counterexample/bracket-one construction requires J=kappa identically.",
+      "members": [
+        "CR-12",
+        "CV-10",
+        "G-U12"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "No actual polynomial pair or new all-parameter obstruction. SYN F-SURFACE keeps arbitrary mixed bracket-one coordinates open; old degree lower bounds supply no upper bound."
+    },
+    {
+      "id": "S14",
+      "item": "Actual infinity/discriminant versus chosen projection",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:86",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 dirty-projection/equisingularity failures; complete discriminant and infinity geometry exceed section 5.",
+      "members": [
+        "CI-04",
+        "CC-11",
+        "U21-06",
+        "G-T02"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "No complete labelled infinity invariant or clean based certificate is produced. Constant J does not supply equisingularity of an arbitrary deformation. Controls \u00a7\u00a73,4."
+    },
+    {
+      "id": "S15",
+      "item": "Newton-nondegenerate sufficient region",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:87",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Newton nondegeneracy of the actual polynomial faces and lawful source change are exact global hypotheses.",
+      "members": [
+        "CI-06"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "Need a lawful source-dependent change proving every relevant face hypothesis, or a new obstruction on its failed face; neither appears."
+    },
+    {
+      "id": "S16",
+      "item": "Full-source realization dossier",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:88",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Full-source dossier includes all residue maps, infinity and the SAME global representation; not independent local models.",
+      "members": [
+        "CI-12",
+        "CC-12",
+        "B22-08"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "Faithful contract, without a new realization obstruction. Unrelated controls remain separate; a dossier is not a Keller source."
+    },
+    {
+      "id": "S17",
+      "item": "Common boundary, cocycle and covering maps",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:89",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction.",
+      "members": [
+        "CT-01",
+        "CT-02",
+        "CT-03",
+        "CT-04",
+        "CT-06",
+        "CT-09",
+        "CT-11",
+        "CT-12",
+        "G-T01",
+        "G-T03",
+        "G-T05",
+        "G-T06",
+        "G-T07",
+        "G-T08",
+        "G-T09",
+        "G-T10",
+        "G-T11",
+        "G-T12",
+        "G-S07",
+        "G-S11",
+        "U21-01",
+        "U21-03",
+        "U21-15"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "No new common labelled boundary/edge maps. Tree topology cannot construct those maps. The 84-row intake PROMISING label is superseded by the explicit SYN/controls \u00a74 gap."
+    },
+    {
+      "id": "S18",
+      "item": "Peripheral/cycle words and shared connector budgets",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:90",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets.",
+      "members": [
+        "CT-07",
+        "CC-02",
+        "CC-03",
+        "CC-04",
+        "CC-07",
+        "CC-08",
+        "B21-04",
+        "U21-04",
+        "U21-05",
+        "U21-10",
+        "U21-11",
+        "G-C01",
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C08",
+        "G-C09",
+        "G-C10",
+        "G-C11",
+        "G-C12"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Actual common-frame word/overlap not supplied. Archived CW review \u00a7\u00a73,6 says even mu=7 lacks the needed line passport; detail B."
+    },
+    {
+      "id": "S19",
+      "item": "Uniform tail separation at cancellation walls",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:91",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Uniform proper tail flow at target/source infinity requires parameter-dependent tail bounds, not affine D_(K,r).",
+      "members": [
+        "CT-08"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "No leading-difference and velocity estimates on the exceptional wall; the degree frontier supplies no such estimates."
+    },
+    {
+      "id": "S20",
+      "item": "Weighted Nori margin and neighbourhood indices",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:92",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Effective Nori divisor, intersections and source-conditioned neighbourhood index are global completion input.",
+      "members": [
+        "CC-05",
+        "CC-06",
+        "B22-12"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "Existing sufficient geometric margin remains scoped; no new effective divisor or source-conditioned index exclusion at weak margin."
+    },
+    {
+      "id": "S21",
+      "item": "Actual filling, linking and surviving homology",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:93",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied.",
+      "members": [
+        "CC-09",
+        "CC-10",
+        "EN-01",
+        "EN-02",
+        "EN-04",
+        "EN-05",
+        "EN-06",
+        "EN-08",
+        "EN-10",
+        "EN-11",
+        "B22-10",
+        "B21-07",
+        "G-S04",
+        "G-S10",
+        "G-C02"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Attaching maps, source slopes or full vanishing-cycle form missing. No subcomplex class is shown to survive all attachments; controls \u00a713."
+    },
+    {
+      "id": "S22",
+      "item": "Characteristic cycle / strict D-module chain",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:94",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact D-module, filtration, pairing or strict infinite chain is retained, not finitely many Hamiltonian iterates.",
+      "members": [
+        "AT-04",
+        "AT-05",
+        "G-M08",
+        "G-M09"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "No actual obstruction subquotient, valid pairing, filtration or strict-chain relation. Holonomicity and a symbol alone do not force its class to vanish. Controls \u00a714."
+    },
+    {
+      "id": "S23",
+      "item": "Characteristic-p return certificate",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:95",
+      "classification": "NOT COVERED",
+      "criterion_clause": "D",
+      "reason": "An integral fixed-degree model and a return certificate to characteristic zero are explicit requirements.",
+      "members": [
+        "AT-12"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "No integral model/certificate that lifts a new restriction over C; characteristic-p etaleness alone is not that input."
+    },
+    {
+      "id": "S24",
+      "item": "Coverage, controls and proof-management principles",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:96",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims.",
+      "members": [
+        "CV-04",
+        "CV-08",
+        "CV-09",
+        "CV-12",
+        "B22-06",
+        "B22-07",
+        "U21-02",
+        "U21-08",
+        "G-R12",
+        "G-U03"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K1",
+      "prior_reason": "Useful methodology, existing control or conditional interface; no new source theorem. Dimension-free weakening is independently killed by C3, not the plane-specific CV-09 gate itself."
+    },
+    {
+      "id": "S25",
+      "item": "Differential rank versus smooth curve/graph modules",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:97",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 carrier/module confusion at a CLOSED rank-zero point; section 5 does not realize that marked singular-point profile.",
+      "members": [
+        "G-R01",
+        "G-R06",
+        "G-R09",
+        "G-R11"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Confuses ranks/completions on different carriers. Smooth curve conormal does not constrain rank of pi; exact smooth finite-map control below."
+    },
+    {
+      "id": "S26",
+      "item": "Conductor parity / cyclicity / Newton premise",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:98",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 false/unproduced parity, Newton and cyclic-cover premises; no independent matching section-5 profile certified.",
+      "members": [
+        "G-R02",
+        "G-I03",
+        "G-I07",
+        "G-I08"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "No identity equates these conductor, parity, Newton or cyclic-cover data to the actual missing-prime index. The original intake already isolates each false premise."
+    },
+    {
+      "id": "S27",
+      "item": "Both source-coordinate poles force wedge vanishing",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:99",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded rational both-poles unit-wedge control already refutes the local implication; section-5 mixed values do not match it.",
+      "members": [
+        "G-R03"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K4",
+      "prior_reason": "The asserted purely local implication fails in an exact rational J=1 chart with unit wedge and both poles; global polynomial outputs are the absent premise, not a contradiction."
+    },
+    {
+      "id": "S28",
+      "item": "Deform rank-zero / I=2 patterns through Keller sources",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:100",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 unsupported deformation/proper-specialization bridge; section 5 supplies no such Keller family.",
+      "members": [
+        "G-R04",
+        "G-I01"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "No source-faithful family, proper specialization or action-extension map. Flatness alone does not carry the claimed exclusion."
+    },
+    {
+      "id": "S29",
+      "item": "Nilpotent associated graded / flatness forces exactness",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:101",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 unsupported preservation/nilpotence/exactness at a closed point; finite generic approximations do not establish them.",
+      "members": [
+        "G-R05",
+        "G-I10"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Derivation preservation/nilpotence and coboundary/exactness have not been proved on the actual module; commuting does not supply them."
+    },
+    {
+      "id": "S30",
+      "item": "Actual valuation semigroup obstruction",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:102",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "G-I02 explicitly uses the value semigroup at the unique point at INFINITY of M and actual function membership; not affine D_(K,r).",
+      "members": [
+        "G-I02"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "No semigroup or specified gap bound for the actual meromorphic source coordinates. Existing mixed unequal minima allow coprime orders; arithmetic version is refuted separately."
+    },
+    {
+      "id": "S31",
+      "item": "Free dualizing module forces a unit different",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:103",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact finite-map duality control with nonunit different; no additional section-5 reason needed.",
+      "members": [
+        "G-I06"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "False finite-map implication: C[u,z] over C[u^3,z] has free canonical module and nonunit different 3u^2; it is not Keller."
+    },
+    {
+      "id": "S32",
+      "item": "Two branch semigroups intersect only in multiples of 6",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:104",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact arithmetic refutation: both semigroups contain coprime 6 and 7.",
+      "members": [
+        "G-I11"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Exact refutation: <2,3> and <3,4> both contain consecutive coprime integers 6 and 7. No plane-source claim follows."
+    },
+    {
+      "id": "S33",
+      "item": "I=2 collapses to e=2 and one small chart",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:105",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: e=2 reduction depends on failed/unproved semigroup/parity/residue assertions.",
+      "members": [
+        "G-I12"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Depends on unproved/refuted semigroup, parity and residue reductions. e is not forced to 2 by the actual hypotheses."
+    },
+    {
+      "id": "S34",
+      "item": "Same tube / centrality forces cyclic action",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:106",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 noncyclic singular-branch action/centrality failure; section 5 does not carry the tube representation.",
+      "members": [
+        "G-S01",
+        "G-S03",
+        "G-S09"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Foreign-meridian triviality and a central peripheral element do not make the singular branch image cyclic; controls \u00a7\u00a73,5 and intake \u00a7Same-tube."
+    },
+    {
+      "id": "S35",
+      "item": "Splice/log/linking scalars force geometric action",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:107",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing log-etaleness, false monomial/action-linking premises; no section-5 action identification.",
+      "members": [
+        "G-S02",
+        "G-S08",
+        "G-S12"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Source log-etaleness, monomial degree identity and action/linking-matrix identification are absent. Scalar graph data cannot replace a based source representation."
+    },
+    {
+      "id": "S36",
+      "item": "Connection alone kills cokernel torsion",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:108",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact torsion connection counterexample; it is a module implication, not finite affine-prime data.",
+      "members": [
+        "G-M01"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Bare module bridge false: C[t,t^-1]/C[t] has torsion and [d/dt,t]=1. Finite generation and the actual Keller-cokernel adapter are separate; detail C."
+    },
+    {
+      "id": "S37",
+      "item": "Pole filtration lowers by one / residues equal orders",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:109",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact time form has zero residue and pole reduction n; it concerns fibre pole ends, not section-5 finite images.",
+      "members": [
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-U05"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "At Q=t^-n and H_P(Q)=-1, H_P=t^(n+1)/n d/dt, with exact time form n t^(-n-1)dt and zero residue. The original intake already warns of the shift."
+    },
+    {
+      "id": "S38",
+      "item": "Jacobian unit ideal equals differential-operator image",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:110",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 distinction between a Jacobian ideal and a differential-operator image; exact polynomial mate remains additional input.",
+      "members": [
+        "G-M07"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "An ideal membership certificate does not solve H_P(g)=f with integrable polynomial g; the missing mate-cokernel producer is unchanged."
+    },
+    {
+      "id": "S39",
+      "item": "Constant end limits force all fibre periods constant",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:111",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 analytic growth/removability gap for periods on the base; not a finite affine-prime obstruction.",
+      "members": [
+        "G-M10"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "No global growth/removable-singularity theorem for the base-period function; the original intake rejects this analytic inference."
+    },
+    {
+      "id": "S40",
+      "item": "Identify two cokernels over different base rings",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:112",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 unidentified modules over DIFFERENT base rings; no common finite section-5 carrier certified.",
+      "members": [
+        "G-M11"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "No common module/identification or finiteness proof. Finiteness over C[P] and C[Q] cannot be asserted for an unidentified shared object."
+    },
+    {
+      "id": "S41",
+      "item": "Zero writhe or contractible interval kills braid",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:113",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 zero-writhe/interval inference is false; full braid words are additional global data.",
+      "members": [
+        "G-T04"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "A braid is not determined by writhe, and an integral along an interval need not vanish. Full boundary maps still required."
+    },
+    {
+      "id": "S42",
+      "item": "Missing orbits imply blocks / primitive contradiction",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:114",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded degree-five abstract action refutes the block implication; no polynomial source claimed for that action.",
+      "members": [
+        "G-U01",
+        "G-U06",
+        "G-U09"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Foreign-generator invariance is not a block condition for the full group; degree-five exact control below. Neither intermediate field nor Galois closure gives a polynomial plane factor."
+    },
+    {
+      "id": "S43",
+      "item": "Joint pole-section contact matrix forces permutation",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:115",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded matrix [[1,1],[1,2]] refutes bare determinant arithmetic; exact boundary lattice repair remains outside scope.",
+      "members": [
+        "G-U04"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Bare arithmetic false even at total mu=5; the actual reviewed boundary discriminant formula is different and its universal exclusion remains open. Detail D."
+    },
+    {
+      "id": "S44",
+      "item": "Galois closure is another polynomial plane source",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:116",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 failure of the plane-polynomial carrier in the Galois closure.",
+      "members": [
+        "G-U10"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "Conjugate functions do not produce two global polynomial generators of a plane. Carrier loss occurs before the constant-J identity can be used."
+    },
+    {
+      "id": "S45",
+      "item": "Descend actual source action to literal target generators",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:117",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact action on literal target generators and trace-zero transport defect retain actual global target-ring membership.",
+      "members": [
+        "AT-10"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "No new equation annihilates the trace-zero transport defect on P,Q; normalizer stability and a Hamiltonian average do not imply R preservation. Controls \u00a710."
+    },
+    {
+      "id": "S46",
+      "item": "Force small prime/component counts from the full source",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:118",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Complete boundary/residue/degree data constrain PRIME COUNTS together; one-prime section-5 realization does not suffice.",
+      "members": [
+        "CV-05"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K6",
+      "prior_reason": "No source-global compression beyond the present degree budgets; a bound on mu or one e does not determine prime/residue counts."
+    },
+    {
+      "id": "S47",
+      "item": "Ratio of contractions is a unit on the missing line",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md:119",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 cofactor-unit inference absent at the exact affine line; section 5 does not certify that full ratio/compactification.",
+      "members": [
+        "G-I05"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS",
+      "prior_first_failed_test": "K5",
+      "prior_reason": "No implication from the source Keller identity to the asserted regular unit ratio at the missing boundary. The original intake explicitly isolates this failed inference."
+    },
+    {
+      "id": "E01",
+      "item": "Euler coefficient properness",
+      "source": "docs/early-rejection-20261005.md:14",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Automorphism escaping sheets refute the omitted-sheet closure; no-go adds no independent affine-prime reason.",
+      "members": [
+        "E01"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "E02",
+      "item": "Gaussian moment integrality producer",
+      "source": "docs/early-rejection-20261005.md:15",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Detector parked: critical moments of x,y missing; finite Gaussian mass is global, not D_(K,r).",
+      "members": [
+        "E02"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "E03",
+      "item": "Full-normalizer classes plus moments",
+      "source": "docs/early-rejection-20261005.md:16",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded retained-critical-divisor/weight control; exact pointwise Keller repair explicitly remains open.",
+      "members": [
+        "E03"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "E04",
+      "item": "First derivatives imply second-order domain",
+      "source": "docs/early-rejection-20261005.md:17",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Global operator-domain/spectral-gap producer parked; finite local derivatives do not establish its analytic premises.",
+      "members": [
+        "E04"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "E05",
+      "item": "Dirichlet escape implies finite energy",
+      "source": "docs/early-rejection-20261005.md:18",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Parked producer: cT^2 and O(T^2) compatible; fixed-map Keller o(T^2) explicitly NOT refuted.",
+      "members": [
+        "E05"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "E06",
+      "item": "Uniform unbounded-degree compactness",
+      "source": "docs/early-rejection-20261005.md:19",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded lost-tail/automorphism refutation; bounded-degree and fixed-map claims explicitly preserved.",
+      "members": [
+        "E06"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "E07",
+      "item": "Generic weighted holomorphic density",
+      "source": "docs/early-rejection-20261005.md:20",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded four-component-weight control refutes only weaker density hypotheses, not an exact two-output Keller domain theorem.",
+      "members": [
+        "E07"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "E08",
+      "item": "Completeness/LND of polynomial frames",
+      "source": "docs/early-rejection-20261005.md:33",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded inverse-strength reformulation; no new producer. Exact global reconstruction remains valid.",
+      "members": [
+        "E08"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "E09",
+      "item": "First Rees commutator/torsion producer",
+      "source": "docs/early-rejection-20261005.md:39",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact zero commutator and thick automorphism torsion; all filtrations are not refuted.",
+      "members": [
+        "E09"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "GS01",
+      "item": "Stafford image certificates",
+      "source": "docs/generalized-stafford-intake-20261021.md:13",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded automatic certificate in every image; no independent section-5 differential-operator claim.",
+      "members": [
+        "GS01"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "GS02",
+      "item": "Vacuum-defect cyclicity",
+      "source": "docs/generalized-stafford-intake-20261021.md:24",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded cyclicity for all mu; marked multiplicity is different and exact.",
+      "members": [
+        "GS02"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "GS03",
+      "item": "Generic scalar selection cancels boundary poles",
+      "source": "docs/generalized-stafford-intake-20261021.md:31",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded generic-open versus prescribed-closed cancellation mismatch; multiple divisors also require simultaneous ratios.",
+      "members": [
+        "GS03"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "GS04",
+      "item": "Fixed-anchor gluing as an exact-colon technique",
+      "source": "docs/generalized-stafford-intake-20261021.md:45",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact colon identities with an anchor fixed are NOT finite Laurent observations; no transfer theorem is asserted.",
+      "members": [
+        "GS04"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    },
+    {
+      "id": "GS05",
+      "item": "Multi-divisor cancellation compatibility transfer",
+      "source": "docs/generalized-stafford-intake-20261021.md:52",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Explicitly parked at GS:59-63 and pole-ratio packet; shared polynomial transformation is beyond one local control.",
+      "members": [
+        "GS05"
+      ],
+      "realizing_family": null,
+      "independent_section5_reason": "None certified at the stated scope.",
+      "status": "VERIFIED source/scope audit; missing mathematical producers remain HYPOTHESIS"
+    }
+  ],
+  "archived_formulations": [
+    {
+      "row_id": "S01",
+      "member_id": "B22-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:11",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Reviewed whole-source budgets and complete action restrictions are facts/detectors, not a finite-jet contradiction."
+    },
+    {
+      "row_id": "S01",
+      "member_id": "B22-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:26",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Reviewed whole-source budgets and complete action restrictions are facts/detectors, not a finite-jet contradiction."
+    },
+    {
+      "row_id": "S01",
+      "member_id": "B22-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:34",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Reviewed whole-source budgets and complete action restrictions are facts/detectors, not a finite-jet contradiction."
+    },
+    {
+      "row_id": "S01",
+      "member_id": "B22-11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:139",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Reviewed whole-source budgets and complete action restrictions are facts/detectors, not a finite-jet contradiction."
+    },
+    {
+      "row_id": "S01",
+      "member_id": "B21-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:171",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Reviewed whole-source budgets and complete action restrictions are facts/detectors, not a finite-jet contradiction."
+    },
+    {
+      "row_id": "S01",
+      "member_id": "B21-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:193",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Reviewed whole-source budgets and complete action restrictions are facts/detectors, not a finite-jet contradiction."
+    },
+    {
+      "row_id": "S01",
+      "member_id": "B21-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:240",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Reviewed whole-source budgets and complete action restrictions are facts/detectors, not a finite-jet contradiction."
+    },
+    {
+      "row_id": "S02",
+      "member_id": "CR-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:5",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "New branch-count/source-capacity rows require the original global point ledger; the LP is only a consumer."
+    },
+    {
+      "row_id": "S02",
+      "member_id": "CC-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:5",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "New branch-count/source-capacity rows require the original global point ledger; the LP is only a consumer."
+    },
+    {
+      "row_id": "S02",
+      "member_id": "CV-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:13",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "New branch-count/source-capacity rows require the original global point ledger; the LP is only a consumer."
+    },
+    {
+      "row_id": "S03",
+      "member_id": "CR-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:10",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact dual polynomial derivations/SECOND gradient completion are explicit premises; finite rows are a weakening."
+    },
+    {
+      "row_id": "S03",
+      "member_id": "AT-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:9",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact dual polynomial derivations/SECOND gradient completion are explicit premises; finite rows are a weakening."
+    },
+    {
+      "row_id": "S03",
+      "member_id": "AT-11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:45",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact dual polynomial derivations/SECOND gradient completion are explicit premises; finite rows are a weakening."
+    },
+    {
+      "row_id": "S03",
+      "member_id": "U21-14",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:288",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact dual polynomial derivations/SECOND gradient completion are explicit premises; finite rows are a weakening."
+    },
+    {
+      "row_id": "S04",
+      "member_id": "CR-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:15",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: lawful mixed descent missing and n-th-root move nonpolynomial; proposed repairs not disproved."
+    },
+    {
+      "row_id": "S04",
+      "member_id": "CI-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:21",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: lawful mixed descent missing and n-th-root move nonpolynomial; proposed repairs not disproved."
+    },
+    {
+      "row_id": "S04",
+      "member_id": "CV-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:9",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: lawful mixed descent missing and n-th-root move nonpolynomial; proposed repairs not disproved."
+    },
+    {
+      "row_id": "S04",
+      "member_id": "CV-11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:45",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: lawful mixed descent missing and n-th-root move nonpolynomial; proposed repairs not disproved."
+    },
+    {
+      "row_id": "S04",
+      "member_id": "G-M06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:133",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: lawful mixed descent missing and n-th-root move nonpolynomial; proposed repairs not disproved."
+    },
+    {
+      "row_id": "S04",
+      "member_id": "G-U02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:215",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: lawful mixed descent missing and n-th-root move nonpolynomial; proposed repairs not disproved."
+    },
+    {
+      "row_id": "S04",
+      "member_id": "G-U08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:227",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: lawful mixed descent missing and n-th-root move nonpolynomial; proposed repairs not disproved."
+    },
+    {
+      "row_id": "S04",
+      "member_id": "U21-09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:283",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: lawful mixed descent missing and n-th-root move nonpolynomial; proposed repairs not disproved."
+    },
+    {
+      "row_id": "S05",
+      "member_id": "CR-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:20",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Two source fibrations on ONE completion retain complete intersection/effectivity and infinity data."
+    },
+    {
+      "row_id": "S05",
+      "member_id": "AT-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:13",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Two source fibrations on ONE completion retain complete intersection/effectivity and infinity data."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "CR-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:25",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "AT-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:5",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "AT-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:25",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "AT-08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:33",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "AT-09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:37",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "B22-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:38",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "B22-09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:86",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "G-R10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:51",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "G-M05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:131",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S06",
+      "member_id": "G-M12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:145",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual trace/dual complexes and exact cross-prime regularity retain exact global coframe and whole boundary."
+    },
+    {
+      "row_id": "S07",
+      "member_id": "CR-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:30",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual singular/index-cover descent and exact classification adapters exceed finite generic-prime observations."
+    },
+    {
+      "row_id": "S07",
+      "member_id": "CV-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:5",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual singular/index-cover descent and exact classification adapters exceed finite generic-prime observations."
+    },
+    {
+      "row_id": "S07",
+      "member_id": "CV-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:29",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual singular/index-cover descent and exact classification adapters exceed finite generic-prime observations."
+    },
+    {
+      "row_id": "S07",
+      "member_id": "EN-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:29",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual singular/index-cover descent and exact classification adapters exceed finite generic-prime observations."
+    },
+    {
+      "row_id": "S07",
+      "member_id": "EN-09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:37",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual singular/index-cover descent and exact classification adapters exceed finite generic-prime observations."
+    },
+    {
+      "row_id": "S07",
+      "member_id": "G-R07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:45",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Actual singular/index-cover descent and exact classification adapters exceed finite generic-prime observations."
+    },
+    {
+      "row_id": "S08",
+      "member_id": "CR-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:35",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: boundary/jet caps unproved; bounded-degree Artin and complexity variants also escape the no-go."
+    },
+    {
+      "row_id": "S08",
+      "member_id": "CI-09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:37",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: boundary/jet caps unproved; bounded-degree Artin and complexity variants also escape the no-go."
+    },
+    {
+      "row_id": "S08",
+      "member_id": "CV-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:25",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: boundary/jet caps unproved; bounded-degree Artin and complexity variants also escape the no-go."
+    },
+    {
+      "row_id": "S08",
+      "member_id": "G-R08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:47",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: boundary/jet caps unproved; bounded-degree Artin and complexity variants also escape the no-go."
+    },
+    {
+      "row_id": "S08",
+      "member_id": "G-S05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:101",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: boundary/jet caps unproved; bounded-degree Artin and complexity variants also escape the no-go."
+    },
+    {
+      "row_id": "S08",
+      "member_id": "G-C06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:193",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: boundary/jet caps unproved; bounded-degree Artin and complexity variants also escape the no-go."
+    },
+    {
+      "row_id": "S08",
+      "member_id": "G-C07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:195",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: boundary/jet caps unproved; bounded-degree Artin and complexity variants also escape the no-go."
+    },
+    {
+      "row_id": "S08",
+      "member_id": "G-U11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:233",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: boundary/jet caps unproved; bounded-degree Artin and complexity variants also escape the no-go."
+    },
+    {
+      "row_id": "S09",
+      "member_id": "CR-08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:40",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of the absent SAME-action specialization/kernel; no independent family realized in section 5."
+    },
+    {
+      "row_id": "S09",
+      "member_id": "CI-11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:45",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of the absent SAME-action specialization/kernel; no independent family realized in section 5."
+    },
+    {
+      "row_id": "S09",
+      "member_id": "CT-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:21",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of the absent SAME-action specialization/kernel; no independent family realized in section 5."
+    },
+    {
+      "row_id": "S09",
+      "member_id": "CT-10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:41",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of the absent SAME-action specialization/kernel; no independent family realized in section 5."
+    },
+    {
+      "row_id": "S09",
+      "member_id": "B22-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:42",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of the absent SAME-action specialization/kernel; no independent family realized in section 5."
+    },
+    {
+      "row_id": "S09",
+      "member_id": "B21-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:251",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of the absent SAME-action specialization/kernel; no independent family realized in section 5."
+    },
+    {
+      "row_id": "S09",
+      "member_id": "U21-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:281",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of the absent SAME-action specialization/kernel; no independent family realized in section 5."
+    },
+    {
+      "row_id": "S10",
+      "member_id": "CR-09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:45",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full germs, intrinsic-excess ideals and actual source orbits/retained singleton markings are retained."
+    },
+    {
+      "row_id": "S10",
+      "member_id": "CI-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:5",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full germs, intrinsic-excess ideals and actual source orbits/retained singleton markings are retained."
+    },
+    {
+      "row_id": "S10",
+      "member_id": "CI-08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:33",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full germs, intrinsic-excess ideals and actual source orbits/retained singleton markings are retained."
+    },
+    {
+      "row_id": "S10",
+      "member_id": "CI-10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:41",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full germs, intrinsic-excess ideals and actual source orbits/retained singleton markings are retained."
+    },
+    {
+      "row_id": "S10",
+      "member_id": "B21-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:182",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full germs, intrinsic-excess ideals and actual source orbits/retained singleton markings are retained."
+    },
+    {
+      "row_id": "S10",
+      "member_id": "U21-12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:286",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full germs, intrinsic-excess ideals and actual source orbits/retained singleton markings are retained."
+    },
+    {
+      "row_id": "S10",
+      "member_id": "U21-13",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:287",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Full germs, intrinsic-excess ideals and actual source orbits/retained singleton markings are retained."
+    },
+    {
+      "row_id": "S11",
+      "member_id": "CR-10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:50",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go."
+    },
+    {
+      "row_id": "S11",
+      "member_id": "CI-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:9",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go."
+    },
+    {
+      "row_id": "S11",
+      "member_id": "CI-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:29",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go."
+    },
+    {
+      "row_id": "S11",
+      "member_id": "EN-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:13",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go."
+    },
+    {
+      "row_id": "S11",
+      "member_id": "EN-12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:49",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go."
+    },
+    {
+      "row_id": "S11",
+      "member_id": "G-I04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:69",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go."
+    },
+    {
+      "row_id": "S11",
+      "member_id": "G-I09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:79",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go."
+    },
+    {
+      "row_id": "S11",
+      "member_id": "G-S06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:103",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go."
+    },
+    {
+      "row_id": "S11",
+      "member_id": "G-U07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:225",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking of budget shortcuts; complete adjunction, polar/infinity and all loss terms are outside the no-go."
+    },
+    {
+      "row_id": "S12",
+      "member_id": "CR-11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:55",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Actual genus/fibre periods/vanishing cycles with every infinity end, not finite generic boundary coefficients."
+    },
+    {
+      "row_id": "S12",
+      "member_id": "CI-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:13",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Actual genus/fibre periods/vanishing cycles with every infinity end, not finite generic boundary coefficients."
+    },
+    {
+      "row_id": "S12",
+      "member_id": "AT-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:29",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Actual genus/fibre periods/vanishing cycles with every infinity end, not finite generic boundary coefficients."
+    },
+    {
+      "row_id": "S13",
+      "member_id": "CR-12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md:60",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact polynomial counterexample/bracket-one construction requires J=kappa identically."
+    },
+    {
+      "row_id": "S13",
+      "member_id": "CV-10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:41",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact polynomial counterexample/bracket-one construction requires J=kappa identically."
+    },
+    {
+      "row_id": "S13",
+      "member_id": "G-U12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:235",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact polynomial counterexample/bracket-one construction requires J=kappa identically."
+    },
+    {
+      "row_id": "S14",
+      "member_id": "CI-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:17",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 dirty-projection/equisingularity failures; complete discriminant and infinity geometry exceed section 5."
+    },
+    {
+      "row_id": "S14",
+      "member_id": "CC-11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:45",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 dirty-projection/equisingularity failures; complete discriminant and infinity geometry exceed section 5."
+    },
+    {
+      "row_id": "S14",
+      "member_id": "U21-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:280",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 dirty-projection/equisingularity failures; complete discriminant and infinity geometry exceed section 5."
+    },
+    {
+      "row_id": "S14",
+      "member_id": "G-T02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:155",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 dirty-projection/equisingularity failures; complete discriminant and infinity geometry exceed section 5."
+    },
+    {
+      "row_id": "S15",
+      "member_id": "CI-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:25",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Newton nondegeneracy of the actual polynomial faces and lawful source change are exact global hypotheses."
+    },
+    {
+      "row_id": "S16",
+      "member_id": "CI-12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md:49",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Full-source dossier includes all residue maps, infinity and the SAME global representation; not independent local models."
+    },
+    {
+      "row_id": "S16",
+      "member_id": "CC-12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:49",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Full-source dossier includes all residue maps, infinity and the SAME global representation; not independent local models."
+    },
+    {
+      "row_id": "S16",
+      "member_id": "B22-08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:63",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Full-source dossier includes all residue maps, infinity and the SAME global representation; not independent local models."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "CT-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:5",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "CT-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:9",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "CT-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:13",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "CT-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:17",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "CT-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:25",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "CT-09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:37",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "CT-11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:45",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "CT-12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:49",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:153",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:157",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:161",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:163",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:165",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:167",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:169",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:171",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:173",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-T12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:175",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-S07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:105",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "G-S11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:113",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "U21-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:275",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "U21-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:277",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S17",
+      "member_id": "U21-15",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:289",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common-labelled-boundary/cocycle gap; parking is not impossibility of a new gluing construction."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "CT-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:29",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "CC-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:9",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "CC-03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:13",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "CC-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:17",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "CC-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:29",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "CC-08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:33",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "B21-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:215",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "U21-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:278",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "U21-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:279",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "U21-10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:284",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "U21-11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:285",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "G-C01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:183",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "G-C03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:187",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "G-C04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:189",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "G-C05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:191",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "G-C08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:197",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "G-C09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:199",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "G-C10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:201",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "G-C11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:203",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S18",
+      "member_id": "G-C12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:205",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 common words/connectors/overlap gap; section 5 does not supply the action or shared budgets."
+    },
+    {
+      "row_id": "S19",
+      "member_id": "CT-08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md:33",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Uniform proper tail flow at target/source infinity requires parameter-dependent tail bounds, not affine D_(K,r)."
+    },
+    {
+      "row_id": "S20",
+      "member_id": "CC-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:21",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Effective Nori divisor, intersections and source-conditioned neighbourhood index are global completion input."
+    },
+    {
+      "row_id": "S20",
+      "member_id": "CC-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:25",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Effective Nori divisor, intersections and source-conditioned neighbourhood index are global completion input."
+    },
+    {
+      "row_id": "S20",
+      "member_id": "B22-12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:150",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "Effective Nori divisor, intersections and source-conditioned neighbourhood index are global completion input."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "CC-09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:37",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "CC-10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md:41",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "EN-01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:5",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "EN-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:9",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "EN-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:17",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "EN-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:21",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "EN-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:25",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "EN-08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:33",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "EN-10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:41",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "EN-11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md:45",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "B22-10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:120",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "B21-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:260",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "G-S04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:99",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "G-S10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:111",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S21",
+      "member_id": "G-C02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:185",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing actual attaching/slopes/all-cell maps; no section-5 complete filling supplied."
+    },
+    {
+      "row_id": "S22",
+      "member_id": "AT-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:17",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact D-module, filtration, pairing or strict infinite chain is retained, not finitely many Hamiltonian iterates."
+    },
+    {
+      "row_id": "S22",
+      "member_id": "AT-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:21",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact D-module, filtration, pairing or strict infinite chain is retained, not finitely many Hamiltonian iterates."
+    },
+    {
+      "row_id": "S22",
+      "member_id": "G-M08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:137",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact D-module, filtration, pairing or strict infinite chain is retained, not finitely many Hamiltonian iterates."
+    },
+    {
+      "row_id": "S22",
+      "member_id": "G-M09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:139",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact D-module, filtration, pairing or strict infinite chain is retained, not finitely many Hamiltonian iterates."
+    },
+    {
+      "row_id": "S23",
+      "member_id": "AT-12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:49",
+      "classification": "NOT COVERED",
+      "criterion_clause": "D",
+      "reason": "An integral fixed-degree model and a return certificate to characteristic zero are explicit requirements."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "CV-04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:17",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "CV-08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:33",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "CV-09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:37",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "CV-12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:49",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "B22-06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:46",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "B22-07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:50",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "U21-02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:276",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "U21-08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md:282",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "G-R12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:55",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S24",
+      "member_id": "G-U03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:217",
+      "classification": "NOT COVERED",
+      "criterion_clause": "N",
+      "reason": "Coverage/control interfaces and already reviewed facts are not finite affine-prime exclusion claims."
+    },
+    {
+      "row_id": "S25",
+      "member_id": "G-R01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:33",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 carrier/module confusion at a CLOSED rank-zero point; section 5 does not realize that marked singular-point profile."
+    },
+    {
+      "row_id": "S25",
+      "member_id": "G-R06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:43",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 carrier/module confusion at a CLOSED rank-zero point; section 5 does not realize that marked singular-point profile."
+    },
+    {
+      "row_id": "S25",
+      "member_id": "G-R09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:49",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 carrier/module confusion at a CLOSED rank-zero point; section 5 does not realize that marked singular-point profile."
+    },
+    {
+      "row_id": "S25",
+      "member_id": "G-R11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:53",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 carrier/module confusion at a CLOSED rank-zero point; section 5 does not realize that marked singular-point profile."
+    },
+    {
+      "row_id": "S26",
+      "member_id": "G-R02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:35",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 false/unproduced parity, Newton and cyclic-cover premises; no independent matching section-5 profile certified."
+    },
+    {
+      "row_id": "S26",
+      "member_id": "G-I03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:67",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 false/unproduced parity, Newton and cyclic-cover premises; no independent matching section-5 profile certified."
+    },
+    {
+      "row_id": "S26",
+      "member_id": "G-I07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:75",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 false/unproduced parity, Newton and cyclic-cover premises; no independent matching section-5 profile certified."
+    },
+    {
+      "row_id": "S26",
+      "member_id": "G-I08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:77",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 false/unproduced parity, Newton and cyclic-cover premises; no independent matching section-5 profile certified."
+    },
+    {
+      "row_id": "S27",
+      "member_id": "G-R03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:37",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded rational both-poles unit-wedge control already refutes the local implication; section-5 mixed values do not match it."
+    },
+    {
+      "row_id": "S28",
+      "member_id": "G-R04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:39",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 unsupported deformation/proper-specialization bridge; section 5 supplies no such Keller family."
+    },
+    {
+      "row_id": "S28",
+      "member_id": "G-I01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:63",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 unsupported deformation/proper-specialization bridge; section 5 supplies no such Keller family."
+    },
+    {
+      "row_id": "S29",
+      "member_id": "G-R05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:41",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 unsupported preservation/nilpotence/exactness at a closed point; finite generic approximations do not establish them."
+    },
+    {
+      "row_id": "S29",
+      "member_id": "G-I10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:81",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 unsupported preservation/nilpotence/exactness at a closed point; finite generic approximations do not establish them."
+    },
+    {
+      "row_id": "S30",
+      "member_id": "G-I02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:65",
+      "classification": "NOT COVERED",
+      "criterion_clause": "I",
+      "reason": "G-I02 explicitly uses the value semigroup at the unique point at INFINITY of M and actual function membership; not affine D_(K,r)."
+    },
+    {
+      "row_id": "S31",
+      "member_id": "G-I06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:73",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact finite-map duality control with nonunit different; no additional section-5 reason needed."
+    },
+    {
+      "row_id": "S32",
+      "member_id": "G-I11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:83",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact arithmetic refutation: both semigroups contain coprime 6 and 7."
+    },
+    {
+      "row_id": "S33",
+      "member_id": "G-I12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:85",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 parking: e=2 reduction depends on failed/unproved semigroup/parity/residue assertions."
+    },
+    {
+      "row_id": "S34",
+      "member_id": "G-S01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:93",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 noncyclic singular-branch action/centrality failure; section 5 does not carry the tube representation."
+    },
+    {
+      "row_id": "S34",
+      "member_id": "G-S03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:97",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 noncyclic singular-branch action/centrality failure; section 5 does not carry the tube representation."
+    },
+    {
+      "row_id": "S34",
+      "member_id": "G-S09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:109",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 noncyclic singular-branch action/centrality failure; section 5 does not carry the tube representation."
+    },
+    {
+      "row_id": "S35",
+      "member_id": "G-S02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:95",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing log-etaleness, false monomial/action-linking premises; no section-5 action identification."
+    },
+    {
+      "row_id": "S35",
+      "member_id": "G-S08",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:107",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing log-etaleness, false monomial/action-linking premises; no section-5 action identification."
+    },
+    {
+      "row_id": "S35",
+      "member_id": "G-S12",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:115",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 missing log-etaleness, false monomial/action-linking premises; no section-5 action identification."
+    },
+    {
+      "row_id": "S36",
+      "member_id": "G-M01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:123",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact torsion connection counterexample; it is a module implication, not finite affine-prime data."
+    },
+    {
+      "row_id": "S37",
+      "member_id": "G-M02",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:125",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact time form has zero residue and pole reduction n; it concerns fibre pole ends, not section-5 finite images."
+    },
+    {
+      "row_id": "S37",
+      "member_id": "G-M03",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:127",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact time form has zero residue and pole reduction n; it concerns fibre pole ends, not section-5 finite images."
+    },
+    {
+      "row_id": "S37",
+      "member_id": "G-M04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:129",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact time form has zero residue and pole reduction n; it concerns fibre pole ends, not section-5 finite images."
+    },
+    {
+      "row_id": "S37",
+      "member_id": "G-U05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:221",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded exact time form has zero residue and pole reduction n; it concerns fibre pole ends, not section-5 finite images."
+    },
+    {
+      "row_id": "S38",
+      "member_id": "G-M07",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:135",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 distinction between a Jacobian ideal and a differential-operator image; exact polynomial mate remains additional input."
+    },
+    {
+      "row_id": "S39",
+      "member_id": "G-M10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:141",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 analytic growth/removability gap for periods on the base; not a finite affine-prime obstruction."
+    },
+    {
+      "row_id": "S40",
+      "member_id": "G-M11",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:143",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 unidentified modules over DIFFERENT base rings; no common finite section-5 carrier certified."
+    },
+    {
+      "row_id": "S41",
+      "member_id": "G-T04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:159",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 zero-writhe/interval inference is false; full braid words are additional global data."
+    },
+    {
+      "row_id": "S42",
+      "member_id": "G-U01",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:213",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded degree-five abstract action refutes the block implication; no polynomial source claimed for that action."
+    },
+    {
+      "row_id": "S42",
+      "member_id": "G-U06",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:223",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded degree-five abstract action refutes the block implication; no polynomial source claimed for that action."
+    },
+    {
+      "row_id": "S42",
+      "member_id": "G-U09",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:229",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded degree-five abstract action refutes the block implication; no polynomial source claimed for that action."
+    },
+    {
+      "row_id": "S43",
+      "member_id": "G-U04",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:219",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded matrix [[1,1],[1,2]] refutes bare determinant arithmetic; exact boundary lattice repair remains outside scope."
+    },
+    {
+      "row_id": "S44",
+      "member_id": "G-U10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:231",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 failure of the plane-polynomial carrier in the Galois closure."
+    },
+    {
+      "row_id": "S45",
+      "member_id": "AT-10",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md:41",
+      "classification": "NOT COVERED",
+      "criterion_clause": "X",
+      "reason": "Exact action on literal target generators and trace-zero transport defect retain actual global target-ring membership."
+    },
+    {
+      "row_id": "S46",
+      "member_id": "CV-05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md:21",
+      "classification": "NOT COVERED",
+      "criterion_clause": "C",
+      "reason": "Complete boundary/residue/degree data constrain PRIME COUNTS together; one-prime section-5 realization does not suffice."
+    },
+    {
+      "row_id": "S47",
+      "member_id": "G-I05",
+      "source": "research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md:71",
+      "classification": "ALREADY DEAD",
+      "criterion_clause": "A",
+      "reason": "Recorded K5 cofactor-unit inference absent at the exact affine line; section 5 does not certify that full ratio/compactification."
+    }
+  ],
+  "counts": {
+    "ALREADY DEAD": 67,
+    "NOT COVERED": 40,
+    "KILLED": 0,
+    "CONDITIONAL": 0
+  },
+  "expanded_counts": {
+    "ALREADY DEAD": 170,
+    "NOT COVERED": 92,
+    "KILLED": 0,
+    "CONDITIONAL": 0
+  },
+  "archived_member_counts": {
+    "NOT COVERED": 71,
+    "ALREADY DEAD": 131
+  },
+  "coverage": {
+    "PLAN_section3": 10,
+    "live_formulations": 36,
+    "archived_groups": 47,
+    "archived_formulations": 202,
+    "early_rejection": 9,
+    "Stafford": 5
+  },
+  "consistency_gate": {
+    "verdict": "VERIFIED PASS",
+    "classification": "NOT COVERED",
+    "reviewed_scopes": [
+      "nonproper equivalence",
+      "nonproper norm budget",
+      "target-infinity gap",
+      "mixed cofactor row",
+      "balanced exclusion",
+      "weighted descent sections 3-6"
+    ]
+  }
+}

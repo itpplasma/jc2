@@ -1,0 +1,2144 @@
+{
+  "status": "VERIFIED exact calibration and source-coverage checks",
+  "checks": [
+    {
+      "name": "consistency_gate",
+      "status": "VERIFIED",
+      "scope": "Six reviewed scopes retain exact/global input; this checks the recorded verdict, not their theorem proofs."
+    },
+    {
+      "name": "all_archived_ids_once",
+      "status": "VERIFIED",
+      "scope": "Exact coverage of all 202 archived formulations."
+    },
+    {
+      "name": "coverage_S01",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S02",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S03",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S04",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S05",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S06",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S07",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S08",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S09",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S10",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S11",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S12",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S13",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S14",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S15",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S16",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S17",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S18",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S19",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S20",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S21",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S22",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S23",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S24",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S25",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S26",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S27",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S28",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S29",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S30",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S31",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S32",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S33",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S34",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S35",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S36",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S37",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S38",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S39",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S40",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S41",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S42",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S43",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S44",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S45",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S46",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_S47",
+      "status": "VERIFIED",
+      "scope": "Original group membership is preserved; direct snapshot locations are separately recorded."
+    },
+    {
+      "name": "coverage_P",
+      "status": "VERIFIED",
+      "scope": "Coverage of the supplied table/formulation namespace."
+    },
+    {
+      "name": "coverage_L",
+      "status": "VERIFIED",
+      "scope": "Coverage of the supplied table/formulation namespace."
+    },
+    {
+      "name": "coverage_E",
+      "status": "VERIFIED",
+      "scope": "Coverage of the supplied table/formulation namespace."
+    },
+    {
+      "name": "coverage_GS",
+      "status": "VERIFIED",
+      "scope": "Coverage of the supplied table/formulation namespace."
+    },
+    {
+      "name": "kill_list_exact",
+      "status": "VERIFIED",
+      "scope": "Every KILLED row must appear in kills.json."
+    },
+    {
+      "name": "conditional_list_exact",
+      "status": "VERIFIED",
+      "scope": "Every CONDITIONAL row must appear in kills.json."
+    },
+    {
+      "name": "no_unchecked_kills",
+      "status": "VERIFIED",
+      "scope": "No supplied full proposal was certified to meet the finite-only criterion; no row-level contradiction evaluator is claimed."
+    },
+    {
+      "name": "input_PLAN.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_docs/target.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_docs/agent/mathematical-contract.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_docs/agent/rules.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_docs/early-rejection-20261005.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_docs/generalized-stafford-intake-20261021.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/sources.json",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/screen.json",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/checks.json",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/freeze.json",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/01-CI-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/10-README.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/13-review-luna-20260921-review.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/04-AT-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/00-CR-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/11-CI-04b-joint-pole-sections-02-result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/15-R1-embedding-E-in-Y-02-result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/09-unorthodox-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/08-README.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/14-review-luna-20260921-ci04b-scope-followup.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/07-grok-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/06-EN-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/05-CV-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/12-review-luna-repair-20260921-review.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/03-CC-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/inputs/02-CT-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/local-realization-nogo-20261021/result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/target-infinity-source-gap-20261007/result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/experiments/source-first/weighted-pole-descent-20261007/result.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_docs/unorthodox-ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_docs/height-action-ideas-20261004.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_docs/breakthrough-methods-20261004.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/coord-20260922/unconventional/ideas.md",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/jobs/UFC/astra-idea-bank-20260926/worker-1/ideas.jsonl",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/jobs/UFC/astra-idea-bank-20260926/worker-2/ideas.jsonl",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/jobs/UFC/astra-idea-bank-20260926/worker-3/ideas.jsonl",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/jobs/VALUATIVE_DYNAMICS/astra-idea-bank-20260926/worker-1/ideas.jsonl",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/jobs/OPEN_SURFACE/astra-idea-bank-20260926/worker-1/ideas.jsonl",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/jobs/W16/astra-idea-bank-20260926/worker-2/ideas.jsonl",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "input_research/jobs/W16_REFILL/astra-idea-bank-20260926/worker-3/ideas.jsonl",
+      "status": "VERIFIED",
+      "scope": "Original read bytes preserved in owned snapshots; not mathematical evidence by hash."
+    },
+    {
+      "name": "valid_1_1_1_0",
+      "status": "VERIFIED",
+      "scope": "Section-5 admissible parameters, no e>1 assumption."
+    },
+    {
+      "name": "B0_1_1_1_0",
+      "status": "VERIFIED",
+      "scope": "Nonzero constant coefficient for the same source pair."
+    },
+    {
+      "name": "source_J_1_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "pivot_1_1_1_0_2_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_1_1_0_2_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_1_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "pivot_1_1_1_0_4_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_1_1_0_4_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_1_1_0_4_3",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_1_1_0_4_4",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_1_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "valid_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Section-5 admissible parameters, no e>1 assumption."
+    },
+    {
+      "name": "B0_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Nonzero constant coefficient for the same source pair."
+    },
+    {
+      "name": "source_J_1_2_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_2_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_2_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_2_1_0_0",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_2_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_2_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "pivot_1_2_1_0_2_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_2_1_0_2_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_1_2_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_2_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_2_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_2_1_0_2",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_2_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_2_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "pivot_1_2_1_0_4_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_2_1_0_4_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_2_1_0_4_3",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_2_1_0_4_4",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_1_2_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_2_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_2_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_2_1_0_4",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_2_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_2_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "valid_1_1_2_1",
+      "status": "VERIFIED",
+      "scope": "Section-5 admissible parameters, no e>1 assumption."
+    },
+    {
+      "name": "B0_1_1_2_1",
+      "status": "VERIFIED",
+      "scope": "Nonzero constant coefficient for the same source pair."
+    },
+    {
+      "name": "source_J_1_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "pivot_1_1_2_1_2_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_1_2_1_2_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_1_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "pivot_1_1_2_1_4_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_1_2_1_4_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_1_2_1_4_3",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_1_2_1_4_4",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_1_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "valid_1_2_2_1",
+      "status": "VERIFIED",
+      "scope": "Section-5 admissible parameters, no e>1 assumption."
+    },
+    {
+      "name": "B0_1_2_2_1",
+      "status": "VERIFIED",
+      "scope": "Nonzero constant coefficient for the same source pair."
+    },
+    {
+      "name": "source_J_1_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "pivot_1_2_2_1_2_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_2_2_1_2_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_1_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "pivot_1_2_2_1_4_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_2_2_1_4_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_2_2_1_4_3",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_1_2_2_1_4_4",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_1_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_1_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_1_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_1_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "g_chart_1_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Independent exact rational valuation chart for M=1; same polynomial source."
+    },
+    {
+      "name": "normal_index_1_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Direct Laurent valuation of actual outputs, including e=1."
+    },
+    {
+      "name": "valid_2_1_1_0",
+      "status": "VERIFIED",
+      "scope": "Section-5 admissible parameters, no e>1 assumption."
+    },
+    {
+      "name": "B0_2_1_1_0",
+      "status": "VERIFIED",
+      "scope": "Nonzero constant coefficient for the same source pair."
+    },
+    {
+      "name": "source_J_2_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_2_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_2_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_2_1_1_0_0",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "pivot_2_1_1_0_2_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_1_1_0_2_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_2_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_2_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_2_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_2_1_1_0_2",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "pivot_2_1_1_0_4_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_1_1_0_4_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_1_1_0_4_3",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_1_1_0_4_4",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_2_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_2_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_2_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_2_1_1_0_4",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "valid_2_1_2_1",
+      "status": "VERIFIED",
+      "scope": "Section-5 admissible parameters, no e>1 assumption."
+    },
+    {
+      "name": "B0_2_1_2_1",
+      "status": "VERIFIED",
+      "scope": "Nonzero constant coefficient for the same source pair."
+    },
+    {
+      "name": "source_J_2_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_2_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_2_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_2_1_2_1_0",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "pivot_2_1_2_1_2_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_1_2_1_2_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_2_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_2_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_2_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_2_1_2_1_2",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "pivot_2_1_2_1_4_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_1_2_1_4_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_1_2_1_4_3",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_1_2_1_4_4",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_2_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_2_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_2_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_2_1_2_1_4",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "valid_2_3_1_0",
+      "status": "VERIFIED",
+      "scope": "Section-5 admissible parameters, no e>1 assumption."
+    },
+    {
+      "name": "B0_2_3_1_0",
+      "status": "VERIFIED",
+      "scope": "Nonzero constant coefficient for the same source pair."
+    },
+    {
+      "name": "source_J_2_3_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_2_3_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_2_3_1_0_0",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_2_3_1_0_0",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "pivot_2_3_1_0_2_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_3_1_0_2_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_2_3_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_2_3_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_2_3_1_0_2",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_2_3_1_0_2",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "pivot_2_3_1_0_4_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_3_1_0_4_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_3_1_0_4_3",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_2_3_1_0_4_4",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_2_3_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_2_3_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_2_3_1_0_4",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_2_3_1_0_4",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "valid_3_2_2_1",
+      "status": "VERIFIED",
+      "scope": "Section-5 admissible parameters, no e>1 assumption."
+    },
+    {
+      "name": "B0_3_2_2_1",
+      "status": "VERIFIED",
+      "scope": "Nonzero constant coefficient for the same source pair."
+    },
+    {
+      "name": "source_J_3_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_3_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_3_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_3_2_2_1_0",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "pivot_3_2_2_1_2_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_3_2_2_1_2_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_3_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_3_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_3_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_3_2_2_1_2",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "pivot_3_2_2_1_4_1",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_3_2_2_1_4_2",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_3_2_2_1_4_3",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "pivot_3_2_2_1_4_4",
+      "status": "VERIFIED",
+      "scope": "Exact recurrence pivot; universal nonvanishing follows from positive b,n,M."
+    },
+    {
+      "name": "source_J_3_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Direct determinant of BOTH complete polynomial outputs on C[s,y], not a synthetic source."
+    },
+    {
+      "name": "keller_order_3_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Exact nonzero polynomial defect has valuation at least (N+1)nM; finite order never means exact Keller."
+    },
+    {
+      "name": "nonconstant_J_3_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "Every constructed whole-plane map is non-Keller."
+    },
+    {
+      "name": "source_values_3_2_2_1_4",
+      "status": "VERIFIED",
+      "scope": "For the marked binomial valuation, v(h0)=b and F(U) is a unit; e=b, residue degree one by the proof in result.md."
+    },
+    {
+      "name": "rational_exact_mate",
+      "status": "VERIFIED",
+      "scope": "Rational marked germ has J=1 exactly, but does not give two polynomial outputs."
+    },
+    {
+      "name": "rational_mate_rejected",
+      "status": "VERIFIED",
+      "scope": "Q=1/s is NOT in C[s,y]; never merge this chart with a different polynomial control."
+    },
+    {
+      "name": "balanced_defect_K1_r0_N2",
+      "status": "VERIFIED",
+      "scope": "Section 5.3, nonzero defect retained as an exact polynomial."
+    },
+    {
+      "name": "balanced_H_chart_K1_r0_N2",
+      "status": "VERIFIED",
+      "scope": "Balanced (-1,1), normal index e=1, generic line image."
+    },
+    {
+      "name": "finite_source_jet_K1_r0_N2_0_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_hamiltonian_K1_r0_N2_0",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "balanced_defect_K1_r1_N4",
+      "status": "VERIFIED",
+      "scope": "Section 5.3, nonzero defect retained as an exact polynomial."
+    },
+    {
+      "name": "balanced_H_chart_K1_r1_N4",
+      "status": "VERIFIED",
+      "scope": "Balanced (-1,1), normal index e=1, generic line image."
+    },
+    {
+      "name": "finite_source_jet_K1_r1_N4_0_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K1_r1_N4_0_1",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K1_r1_N4_1_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_hamiltonian_K1_r1_N4_0",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "finite_hamiltonian_K1_r1_N4_1",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "balanced_defect_K1_r2_N6",
+      "status": "VERIFIED",
+      "scope": "Section 5.3, nonzero defect retained as an exact polynomial."
+    },
+    {
+      "name": "balanced_H_chart_K1_r2_N6",
+      "status": "VERIFIED",
+      "scope": "Balanced (-1,1), normal index e=1, generic line image."
+    },
+    {
+      "name": "finite_source_jet_K1_r2_N6_0_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K1_r2_N6_0_1",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K1_r2_N6_0_2",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K1_r2_N6_1_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K1_r2_N6_1_1",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K1_r2_N6_2_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_hamiltonian_K1_r2_N6_0",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "finite_hamiltonian_K1_r2_N6_1",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "finite_hamiltonian_K1_r2_N6_2",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "balanced_defect_K3_r0_N4",
+      "status": "VERIFIED",
+      "scope": "Section 5.3, nonzero defect retained as an exact polynomial."
+    },
+    {
+      "name": "balanced_H_chart_K3_r0_N4",
+      "status": "VERIFIED",
+      "scope": "Balanced (-1,1), normal index e=1, generic line image."
+    },
+    {
+      "name": "finite_source_jet_K3_r0_N4_0_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_hamiltonian_K3_r0_N4_0",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "balanced_defect_K3_r1_N6",
+      "status": "VERIFIED",
+      "scope": "Section 5.3, nonzero defect retained as an exact polynomial."
+    },
+    {
+      "name": "balanced_H_chart_K3_r1_N6",
+      "status": "VERIFIED",
+      "scope": "Balanced (-1,1), normal index e=1, generic line image."
+    },
+    {
+      "name": "finite_source_jet_K3_r1_N6_0_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K3_r1_N6_0_1",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K3_r1_N6_1_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_hamiltonian_K3_r1_N6_0",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "finite_hamiltonian_K3_r1_N6_1",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "balanced_defect_K3_r2_N8",
+      "status": "VERIFIED",
+      "scope": "Section 5.3, nonzero defect retained as an exact polynomial."
+    },
+    {
+      "name": "balanced_H_chart_K3_r2_N8",
+      "status": "VERIFIED",
+      "scope": "Balanced (-1,1), normal index e=1, generic line image."
+    },
+    {
+      "name": "finite_source_jet_K3_r2_N8_0_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K3_r2_N8_0_1",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K3_r2_N8_0_2",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K3_r2_N8_1_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K3_r2_N8_1_1",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_source_jet_K3_r2_N8_2_0",
+      "status": "VERIFIED",
+      "scope": "Finite ORIGINAL source derivatives agree below K with the marked rational exact-mate datum; no all-order identity inferred."
+    },
+    {
+      "name": "finite_hamiltonian_K3_r2_N8_0",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "finite_hamiltonian_K3_r2_N8_1",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "finite_hamiltonian_K3_r2_N8_2",
+      "status": "VERIFIED",
+      "scope": "With g=z, J(g,-)=partial_t in this exact chart; a finite number of iterates is compatible."
+    },
+    {
+      "name": "negative_raw_J",
+      "status": "VERIFIED",
+      "scope": "Uncorrected pair is polynomial but non-Keller."
+    },
+    {
+      "name": "negative_raw_residue",
+      "status": "VERIFIED",
+      "scope": "Reject raw pair for prescribed boundary J=1; do not silently rescale one datum."
+    },
+    {
+      "name": "wrong_output_mutation_rejected",
+      "status": "VERIFIED",
+      "scope": "Deliberately mutated second output destroys dominance and the Keller-order datum."
+    },
+    {
+      "name": "wrong_constant_mutation_rejected",
+      "status": "VERIFIED",
+      "scope": "Doubling the second output changes the Jacobian residue to 2; finite-order acceptance must reject it."
+    },
+    {
+      "name": "auto_J_2_2",
+      "status": "VERIFIED",
+      "scope": "Exact polynomial Keller positive control; has no affine missing prime."
+    },
+    {
+      "name": "auto_inverse_x_2_2",
+      "status": "VERIFIED",
+      "scope": "First inverse composition."
+    },
+    {
+      "name": "auto_inverse_y_2_2",
+      "status": "VERIFIED",
+      "scope": "Second inverse composition."
+    },
+    {
+      "name": "auto_forward_P_2_2",
+      "status": "VERIFIED",
+      "scope": "Third inverse composition."
+    },
+    {
+      "name": "auto_forward_Q_2_2",
+      "status": "VERIFIED",
+      "scope": "Fourth inverse composition."
+    },
+    {
+      "name": "auto_J_3_4",
+      "status": "VERIFIED",
+      "scope": "Exact polynomial Keller positive control; has no affine missing prime."
+    },
+    {
+      "name": "auto_inverse_x_3_4",
+      "status": "VERIFIED",
+      "scope": "First inverse composition."
+    },
+    {
+      "name": "auto_inverse_y_3_4",
+      "status": "VERIFIED",
+      "scope": "Second inverse composition."
+    },
+    {
+      "name": "auto_forward_P_3_4",
+      "status": "VERIFIED",
+      "scope": "Third inverse composition."
+    },
+    {
+      "name": "auto_forward_Q_3_4",
+      "status": "VERIFIED",
+      "scope": "Fourth inverse composition."
+    },
+    {
+      "name": "auto_J_5_2",
+      "status": "VERIFIED",
+      "scope": "Exact polynomial Keller positive control; has no affine missing prime."
+    },
+    {
+      "name": "auto_inverse_x_5_2",
+      "status": "VERIFIED",
+      "scope": "First inverse composition."
+    },
+    {
+      "name": "auto_inverse_y_5_2",
+      "status": "VERIFIED",
+      "scope": "Second inverse composition."
+    },
+    {
+      "name": "auto_forward_P_5_2",
+      "status": "VERIFIED",
+      "scope": "Third inverse composition."
+    },
+    {
+      "name": "auto_forward_Q_5_2",
+      "status": "VERIFIED",
+      "scope": "Fourth inverse composition."
+    }
+  ],
+  "family_samples": [
+    {
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "ell": 0,
+      "N": 0,
+      "e": 1,
+      "source_values": [
+        -1,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 1,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "ell": 0,
+      "N": 2,
+      "e": 1,
+      "source_values": [
+        -1,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 3,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "ell": 0,
+      "N": 4,
+      "e": 1,
+      "source_values": [
+        -1,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 5,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 2,
+      "n": 1,
+      "ell": 0,
+      "N": 0,
+      "e": 2,
+      "source_values": [
+        -1,
+        2
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 1,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 2,
+      "n": 1,
+      "ell": 0,
+      "N": 2,
+      "e": 2,
+      "source_values": [
+        -1,
+        2
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 3,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 2,
+      "n": 1,
+      "ell": 0,
+      "N": 4,
+      "e": 2,
+      "source_values": [
+        -1,
+        2
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 5,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 1,
+      "n": 2,
+      "ell": 1,
+      "N": 0,
+      "e": 2,
+      "source_values": [
+        -1,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 1,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 1,
+      "n": 2,
+      "ell": 1,
+      "N": 2,
+      "e": 2,
+      "source_values": [
+        -1,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 3,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 1,
+      "n": 2,
+      "ell": 1,
+      "N": 4,
+      "e": 2,
+      "source_values": [
+        -1,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 5,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 2,
+      "n": 2,
+      "ell": 1,
+      "N": 0,
+      "e": 3,
+      "source_values": [
+        -1,
+        2
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 1,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 2,
+      "n": 2,
+      "ell": 1,
+      "N": 2,
+      "e": 3,
+      "source_values": [
+        -1,
+        2
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 3,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 1,
+      "a": 2,
+      "n": 2,
+      "ell": 1,
+      "N": 4,
+      "e": 3,
+      "source_values": [
+        -1,
+        2
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 5,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 2,
+      "a": 1,
+      "n": 1,
+      "ell": 0,
+      "N": 0,
+      "e": 1,
+      "source_values": [
+        -2,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 1,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 2,
+      "a": 1,
+      "n": 1,
+      "ell": 0,
+      "N": 2,
+      "e": 1,
+      "source_values": [
+        -2,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 3,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 2,
+      "a": 1,
+      "n": 1,
+      "ell": 0,
+      "N": 4,
+      "e": 1,
+      "source_values": [
+        -2,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 5,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 2,
+      "a": 1,
+      "n": 2,
+      "ell": 1,
+      "N": 0,
+      "e": 3,
+      "source_values": [
+        -2,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 1,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 2,
+      "a": 1,
+      "n": 2,
+      "ell": 1,
+      "N": 2,
+      "e": 3,
+      "source_values": [
+        -2,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 3,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 2,
+      "a": 1,
+      "n": 2,
+      "ell": 1,
+      "N": 4,
+      "e": 3,
+      "source_values": [
+        -2,
+        1
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 5,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "ell": 0,
+      "N": 0,
+      "e": 3,
+      "source_values": [
+        -2,
+        3
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 1,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "ell": 0,
+      "N": 2,
+      "e": 3,
+      "source_values": [
+        -2,
+        3
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 3,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "ell": 0,
+      "N": 4,
+      "e": 3,
+      "source_values": [
+        -2,
+        3
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 5,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "ell": 1,
+      "N": 0,
+      "e": 5,
+      "source_values": [
+        -3,
+        2
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 1,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "ell": 1,
+      "N": 2,
+      "e": 5,
+      "source_values": [
+        -3,
+        2
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 3,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    },
+    {
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "ell": 1,
+      "N": 4,
+      "e": 5,
+      "source_values": [
+        -3,
+        2
+      ],
+      "residue_degree": 1,
+      "boundary_image": "H_N=0",
+      "defect_u_order": 5,
+      "claim_status": "VERIFIED exact sample; normalization marking proved in result.md"
+    }
+  ],
+  "killed_row_checks": [],
+  "conditional_rows": [],
+  "scope_limit": "No KILLED rows certified. Finite parameter samples are not a universal theorem or independent theorem review."
+}

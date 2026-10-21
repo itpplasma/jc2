@@ -70,6 +70,16 @@ completed from the stated input alone. Reopen only with a changed premise.
 | Gaussian energy, moments, compactness, density; frame/Rees commutators | detectors without a source producer | parked | [early rejection](docs/early-rejection-20261005.md) |
 | Idea reservoirs: 36 live-bank formulations and 202 archived (168 BP23/external proposals, 19 ledger, 15 U21; 47 groups) | zero admissions | author-only screens | [live rescreen](research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md), [archived rescreen](research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md) |
 
+No-go kill audit ([classification](research/experiments/source-first/nogo-kill-classification-20261021/result.md),
+author-only, 350 exact checks): of 107 items (PLAN rows, 36 live formulations,
+47 archived groups covering 202 IDs, early-rejection and Stafford entries), the
+local-realization no-go kills NO additional idea: 67 were already dead for
+recorded reasons and 40 use exact or global input (exact germs or mates,
+literal-ring descent, degree bounds, infinity data, coupled places) that the
+section-5 families do not reach. All reviewed theorems pass the consistency gate.
+The repository's open ideas are therefore not finite-local; the gap is the
+global input itself.
+
 ## 4. The shared gap
 
 Every surviving route stops at the same implication. At a mixed-sign missing
