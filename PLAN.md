@@ -303,9 +303,13 @@ step 4 is not admitted before step 3 exits.
    ([mu=5 packet](research/experiments/source-first/mu5-one-pole-obstruction-20261022/result.md),
    author-only); they fail only the plane: their source U has chi(U)=0, and
    Orevkov's identity mu = chi(source) + affine boundary cost gives cost
-   h+(5-h)=5 > mu-1=4. Uniform candidate (hypothesis): an unremovable one-pole
-   infinity chart forces affine missing-boundary cost >= mu, which Orevkov's
-   identity forbids on C^2 for every mu. mu has no
+   h+(5-h)=5 > mu-1=4. The uniform candidate "an unremovable one-pole chart
+   forces affine boundary cost >= mu" is PARKED: the controls' cost=mu follows
+   from chi(U)=0 alone, independently of their chart, and an exact
+   perturbation keeps the row while changing the boundary
+   ([boundary-cost packet](research/experiments/source-first/one-pole-boundary-cost-20261022/result.md),
+   author-only). Reopen only with a complete-pair specialization lemma forcing
+   affine descendants with sum e_i + sum(d_z-e_i) >= mu. mu has no
    degree-free bound (4<=mu<=(d-5)/2), so the ladder alone cannot finish JC2;
    the aim is an exclusion mechanism that is uniform in mu.
 4. **Only then producers.** A producer is a source-forced proof of the missing

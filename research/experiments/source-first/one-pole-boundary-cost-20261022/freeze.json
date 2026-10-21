@@ -1,0 +1,29 @@
+{
+  "base_revision": "787e51bff9103d47937c71783d19290714d5c21e",
+  "files": {
+    "result.md": "abe81fd4d19f112e4f8858166004a454b465d0a74ff8ed5ee7bd62946fb95cea",
+    "check.py": "2ba4db8ebe0cdf3cad5f4174f158071eed399ff67c4142bd509ee7418595ada5",
+    "checks.json": "e21d3be53d64109da42b9b95bae79eec49bf34ee460448e8689cb0fb02141010",
+    "handoff.md": "9b98ccaae347c895d2cb8d9fd3446378e85389c77b8a3ff6d47a46c2070321b3"
+  },
+  "inputs": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+    "docs/restriction-library.md": "ea7deeddd08f79aa546cef6aed221d21ff06840f4429e03f9ff55969bfaca34f",
+    "docs/proof-graph.yaml": "5cf0a1929ad22bdfa11d5584f34d548bd2e701de4e259d388d6c3c41b4772027",
+    "docs/literature-statements.yaml": "616b4eb798fbcff1c1b617ba25ba341e2f3c80c49ecba42b1d2c0a46cbdfd4f3",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "literature/external/zoladek-2008.txt": "a055a1b1ae3f9722ddb56da6a85ec5ece3efc5b0cb9702f30cad811887e77b78",
+    "research/experiments/source-first/mu5-one-pole-obstruction-20261022/result.md": "273a9d4cc8e95d56028c3f3f41d70ce58b52d0cad7c1dabe98e027d7fc9e5415",
+    "research/experiments/source-first/zoladek-one-pole-repair-20261022/result.md": "cdf7c5bcec80515b152e6eb844f2ec359f48b33f7f06b7a6480a5d8cb544154c"
+  },
+  "archive": {
+    "c63b7036:docs/proof-graph.yaml": "0c8de1b8eb02dd96272d3a63caa409a7f8d2bb04cef6791d7926afd7aaee4645",
+    "c63b7036:research/autonomous-20260923/r4-orevkov-l52-adapter-low/proof.md": "3a728e01923758c4388c21cb2f2780fea219f4d05feff0b605f5ac1157173c62",
+    "c63b7036:research/autonomous-20260923/r4-orevkov-l52-adapter-low/sources/jc86.txt": "63ccad55a888cdc3d29a15cd8f6cc5c22a40915e4462532b33f47d4d8f75a663",
+    "c63b7036:research/autonomous-20260923/r4-orevkov-l52-adapter-low/sources/jc86.pdf": "f80d4a7d7e04987ce7dece58f33cff20ea9210183ca3ffd4488f39a2147532db"
+  },
+  "read_scope": "Orevkov archived primary PDF pp.6-7, text Lemma 2.1 and adapter; Zoladek text sections 2,3,5,6",
+  "independent_review": false
+}
