@@ -6,7 +6,7 @@ Run with the repository's SymPy environment.
 """
 import sympy as sp
 
-t,u,x,y,A,B,C,D,E=sp.symbols("t u x y A B C D E")
+t,u,x,y,A,B,C,D,E,Z=sp.symbols("t u x y A B C D E Z")
 
 def jac(f,g,a,b):
     return sp.diff(f,a)*sp.diff(g,b)-sp.diff(f,b)*sp.diff(g,a)
@@ -32,16 +32,19 @@ for d in (2,3,4,5):
     w=x**2*y
     T=w-1
     z=x*T**d
-    p=z*(z-1)
-    q=z*(z-1)*(z-2)
+    p0=Z*(Z-1)
+    q0=Z*(Z-1)*(Z-2)
+    p=p0.subs(Z,z)
+    q=q0.subs(Z,z)
     left=sp.factor(jac(p,q+T**(d+1),x,y))
-    right=(d+1)*z**2*sp.diff(p,z)
+    right=(d+1)*z**2*sp.diff(p0,Z).subs(Z,z)
     assert sp.simplify(left-right)==0
-    assert sp.expand(p).subs(z,0)==0
-    assert sp.diff(p,z).subs(z,0)==-1
-    assert sp.diff(q,z).subs(z,0)==2
-    assert sp.diff(p,z).subs(z,1)==1
-    assert sp.diff(q,z).subs(z,1)==-1
+    assert p0.subs(Z,0)==p0.subs(Z,1)==0
+    assert q0.subs(Z,0)==q0.subs(Z,1)==0
+    assert sp.diff(p0,Z).subs(Z,0)==-1
+    assert sp.diff(q0,Z).subs(Z,0)==2
+    assert sp.diff(p0,Z).subs(Z,1)==1
+    assert sp.diff(q0,Z).subs(Z,1)==-1
     print(f"PASS d={d}: ordinary-node control J=(d+1)*z^2*(2z-1)")
 
 print("All sharp-stratum algebraic controls passed. Independent proof review pending.")
