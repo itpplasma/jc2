@@ -180,6 +180,13 @@ now cover the broader requested intake. Five reusable tools are accepted at
 exact library scope; the matrix is retrieval evidence. No Keller profile is
 excluded by this intake and no automatic successor is selected.
 
+The [generalized-Stafford intake](docs/generalized-stafford-intake-20261021.md)
+records that Stafford certificates exist inside the image algebra of every
+Keller pair, so they cannot produce surjectivity, and that Stafford source
+selection avoids finitely many scalars whereas boundary elimination must hit
+prescribed ones. Its proposed falsifier tests compatibility of cancellation
+parameters across missing divisors. No profile is excluded.
+
 Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
 `--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve
 ownership separately. Capacity is a ceiling, not a target. Seven leads and 49

@@ -1,0 +1,57 @@
+# Generalized-Stafford intake (21 October 2026)
+
+Intake from [Generalized Stafford](https://github.com/itpplasma/generalized-stafford).
+These are transfer facts and one proposed falsifier. They exclude no Keller
+profile and select no successor route.
+
+## 1. Stafford certificates cannot detect noninvertibility (verified)
+
+Let F=(P,Q) with det JF=1. Put
+
+    D_P = Q_y d_x - Q_x d_y,       D_Q = -P_y d_x + P_x d_y.
+
+Then [D_P,P]=[D_Q,Q]=1 and [D_P,Q]=[D_Q,P]=0, so
+
+    1 = P(-D_P) + D_P P
+
+is an anchored two-term Stafford certificate inside the image algebra
+B = C<P,Q,D_P,D_Q>, isomorphic to A_2. It exists for every Keller pair,
+including a hypothetical counterexample. More generally the full Stafford
+package holds abstractly in B. Any argument that uses only Stafford
+identities inside the image is therefore exactly refuted as a surjectivity
+producer; the missing information is the inclusion B in A_2.
+
+Likewise the generic vacuum defect M_t = Delta_t^(mu-1) of
+[the Keller-lift analysis](keller-lift-and-operator-boundary.md) is
+holonomic, hence cyclic for every mu. Cyclicity cannot separate mu=1 from
+mu>1; the relevant quantity is multiplicity relative to the marked vacuum.
+
+## 2. Opposite kinds of source selection (verified contrast)
+
+Stafford source selection combines h_lambda = f + lambda g and needs a
+generating property that fails for only finitely many lambda: an open,
+generic condition, so one scalar meets finitely many constraints.
+
+Boundary elimination at a missing divisor E with equal pole orders needs
+alpha_E + lambda beta_E = 0, a single, closed condition whose solution may
+lie outside C. Two divisors require alpha_E1/beta_E1 = alpha_E2/beta_E2 in C.
+Generic sources preserve every offending pole. Stafford compression thus
+transfers only as simultaneous cancellation of prescribed local
+obstructions with the marked polynomial source retained, not as
+avoidance.
+
+## 3. Candidate tool and first falsifier (hypothesis)
+
+The transferable Stafford ingredient is the fixed-anchor gluing technique
+([fixed-anchor gluing](https://github.com/itpplasma/generalized-stafford/blob/main/docs/fixed-anchor-gluing.md)):
+corrections are made while the original anchor stays fixed, with exact
+colon identities. Any plane theorem built from it must use a genuinely
+two-dimensional step, since Keller maps fail to be invertible in dimension
+three.
+
+First falsifier: for the surviving mixed-sign boundary configurations,
+compute the leading principal parts at all missing divisors and test whether
+the constant-Jacobian identity forces compatible cancellation parameters,
+realized by one polynomial source transformation. Incompatibility on an
+exact configuration parks this transfer; compatibility is a new restriction
+candidate needing review.
