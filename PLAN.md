@@ -108,6 +108,13 @@ Final round (21 Oct, author-only):
   section 2). Hypothesis: with the archived Orevkov 5.2 adapter (ell=e gives a
   smooth image branch) the local fibre length over gamma(0) must differ from e.
 
+Log BMY ([packet](research/experiments/source-first/adjacent-pole-sum-bmy-20261021/result.md),
+author-only; primary PDFs moved to `literature/`): unweighted logarithmic BMY is
+proportional on the actual cover (K+B pulls back exactly; square and Euler
+number both scale by mu), so it bounds neither the adjacent pole sum nor Theta.
+Parked. Open: fractional-boundary (orbifold) versions, where retained sheets
+over S_F, which the meridian fixes, break proportionality.
+
 No-go kill audit ([classification](research/experiments/source-first/nogo-kill-classification-20261021/result.md),
 author-only, 350 exact checks): of 107 items (PLAN rows, 36 live formulations,
 47 archived groups covering 202 IDs, early-rejection and Stafford entries), the

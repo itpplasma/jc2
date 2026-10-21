@@ -1,0 +1,35 @@
+{
+  "read_base": "d049f3e744e17f74bf5d9bbdcf51e023feeeb16d",
+  "observed_head": "92041799c9c0187cd2b2717a67204052fff36579",
+  "status": "OPEN; author reconstruction; counterexample class unchanged",
+  "arithmetic": "SymPy exact rational arithmetic over Q; no finite search",
+  "exact_checks": 72,
+  "mutations_rejected": 6,
+  "archive_revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "sha256": {
+    "archive-audit.json": "4665117a1de88df4c984050ae635b979ad37e8fabaa94bd0ba993d237af6a426",
+    "archive_audit.py": "fd15a7bf62b3d84e8c42fffee4270f165da172756ee77f8bf30f489b9fe83686",
+    "check.py": "60a0d6c6f8a19029b75b5217f149a5f5e112e3daa5a04a64cf6da8b502fbc244",
+    "checks.json": "5217b13404a259e6ecf2d8eb07031ec0bf095df24743edf43bfbf67f76519273",
+    "freeze.py": "f81b41c830c1718a385464b67523bd3ac3fb703b94ba302f9e45a068dc46b266",
+    "literature.md": "961bbe0f914b9f438284c7eb7515f736886471579c69c8b6d3e559a021a0181a",
+    "result.md": "e23d07c1bdbd2eacd653b13edf4da858352eb46e1dc879fdb834f97dda04b57a"
+  },
+  "hash_scope": "All local files except this manifest and the handoff that quotes its hash. Input hashes are in archive-audit.json.",
+  "verification_limits": [
+    "No independent review",
+    "No hypothetical Keller source constructed",
+    "Primary read depth and RECALLED references in literature.md",
+    "Inherited Theta values and fixed-model JSON provenance explicitly identified"
+  ],
+  "third_party_sources_moved": {
+    "note": "Third-party sources are kept outside Git: PDFs in literature/ (kuramoto-1981-plurigenera.pdf, langer-2000-math0012180v1.pdf), text extracts and the access page in literature/external/bmy/. Their hashes are omitted here.",
+    "files": [
+      "kuramoto-1981-plurigenera.pdf",
+      "kuramoto-1981-plurigenera.txt",
+      "langer-math0012180v1.pdf",
+      "langer-math0012180v1.txt",
+      "miyanishi-sugie-access.html"
+    ]
+  }
+}

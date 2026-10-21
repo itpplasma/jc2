@@ -1,0 +1,317 @@
+{
+  "status": "VERIFIED retrieval only; not a novelty or theorem acceptance oracle",
+  "read_base": "d049f3e744e17f74bf5d9bbdcf51e023feeeb16d",
+  "archive_revision": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+  "claim": "No new exclusion. Existing BMY packets explicitly credited; graphs need not index every archived packet.",
+  "graphs": [
+    {
+      "version": "live",
+      "sha256": "5cf0a1929ad22bdfa11d5584f34d548bd2e701de4e259d388d6c3c41b4772027",
+      "matches": []
+    },
+    {
+      "version": "c63b7036",
+      "sha256": "0c8de1b8eb02dd96272d3a63caa409a7f8d2bb04cef6791d7926afd7aaee4645",
+      "matches": [
+        {
+          "id": "C_20260921_GENERATING_CORE_EULER",
+          "status": "INDEPENDENT-PASS-WITH-SCOPE",
+          "statement": "Under actual ordinary marked braid-core, own-centralizer and joint-generation hypotheses, every transitive source cover of degree greater than one satisfying the stated normalization/boundary interfaces has Euler characteristic at most zero.",
+          "boundary": "Actual core/local/peripheral hypotheses must be constructed; arbitrary abstract braid subgroups or moved-support disjointness alone do not supply them.",
+          "review": "research/frontier-global-20260920/C/150-luna-review-generating-core-euler.md",
+          "files": [
+            "research/frontier-global-20260920/C/149-generating-core-source-euler.md",
+            "research/frontier-global-20260920/C/150-luna-review-generating-core-euler.md",
+            "research/frontier-global-20260920/C/151-luna-review-separated-core-generation.md"
+          ]
+        },
+        {
+          "id": "C_20260921_DISJOINT_QUADRATIC_NODAL_ADAPTER",
+          "status": "INDEPENDENT-PASS-WITH-SCOPE",
+          "statement": "Two affine-disjoint nodal polynomial curves with one common target coordinate of parameter degree two and odd second-coordinate degrees at least three have equal degree and are carried by an explicit polynomial target automorphism to the two fibres y^2-T_r(x)=+/-1.",
+          "boundary": "This geometric adapter alone is not a source exclusion. Additional components, affine intersections, nonordinary singularities and curves without the common quadratic parameter coordinate are outside its scope. No Suzuki theorem is used.",
+          "review": "research/frontier-global-20260920/C/192-luna-review-disjoint-quadratic-adapter.md",
+          "files": [
+            "research/frontier-global-20260920/C/191-disjoint-quadratic-nodal-adapter.md",
+            "research/frontier-global-20260920/C/192-luna-review-disjoint-quadratic-adapter.md"
+          ]
+        },
+        {
+          "id": "R19_EULER_ARITHMETIC",
+          "status": "AUTHOR-PROOF",
+          "statement": "From Chau 1999 Theorem C, r(chi_Q - N) = s(chi_P - N) with N the geometric degree, so coprimality gives chi_P = N + r t and chi_Q = N + s t for a single integer t, with t != 0 for a counterexample; Chau 1999 Theorem 4.6 forces at least four punctures on a generic Q-fibre, hence chi_Q <= -2 and t < 0.",
+          "boundary": "The symmetric statement for P-fibres was reported for Q; the P-version is recorded as conditional. Euler characteristics are not determined by (g,r,s) alone.",
+          "review": "pending",
+          "files": [
+            "research/literature/02-fibre-and-euler-constraints.md",
+            "research/literature/check_statements.py"
+          ]
+        },
+        {
+          "id": "R30_RETAINED_COMPANION_HURWITZ_RECORD",
+          "status": "INDEPENDENT-PASS-WITH-SCOPE",
+          "statement": "For an actual polynomial Keller source, the retained companion over a nonproper target curve is etale on the affine source; its closure normalization has degree mu-m_i, finite ramification only at missing boundary points, and branchwise point corrections b_j(t) that feed a componentwise tame Hurwitz identity.",
+          "boundary": "The packet does not construct complete branch labels from an arbitrary hypothetical Keller source, prove a surviving global incompatibility, or close the source-uniform missing-divisor problem. The quoted Suzuki input is not reproved here.",
+          "review": "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/188-retained-companion-hurwitz-luna-review.md",
+          "files": [
+            "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/188-retained-companion-hurwitz.md",
+            "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/check_retained_companion_hurwitz.py",
+            "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/retained-companion-hurwitz-receipt.json",
+            "research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/188-retained-companion-hurwitz-luna-review.md"
+          ]
+        },
+        {
+          "id": "UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS",
+          "status": "SCOPE-REPAIR",
+          "statement": "For a Keller map with complete nonproper set S_F and monodromy rho of the finite etale cover of its complement, the following are necessary. rho is transitive; every meridian image fixes a retained sheet; the first Betti number of the covering subgroup equals the number of retained orbits of the pushed-off surface groups of the components; the covering subgroup is normally generated by the meridian lifts at retained sheets; its abelianization is torsion-free; and on the compact model obtained by removing a tubular neighbourhood of S_F from a large ball, the covering boundary has torsion-free first homology of rank 2c minus the Euler characteristic of the preimage curve, c its component count.",
+          "boundary": "Necessary conditions only, finite to check for a given complement presentation and degree; a permutation survivor is not a polynomial candidate. The quasi-homogeneous case fails the Betti-number condition and the abelian case fails the fixed-sheet condition; the uniform statement for arbitrary admissible S_F is OPEN and is the MONO lane's target after the Orevkov and Chau imports.",
+          "review": "research/unblock-round-20260920/03-luna-review-monodromy-aggregate.md",
+          "files": [
+            "research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md"
+          ]
+        },
+        {
+          "id": "UNBLOCK_20260920_LINE_COMPONENTS_CARRY_NO_ESCAPE",
+          "status": "INDEPENDENT-PASS-WITH-SCOPE",
+          "statement": "If a component C of a fibre P = c of a Keller pair is isomorphic to A^1, then Q|_C has degree one, C has exactly one puncture, that puncture is a pole of Q, and E_C = 0 (Theorem A; Abhyankar-Moh-Suzuki used with its hypothesis verified). If the fibre is a disjoint union of n lines then E(c) = 0 and either mu = n or the line {u = c} is a component of S_F with mu >= n + 1 (Theorem B). Corollary C: no fibre of a counterexample is a disjoint union of lines; with the escape identity, all escape of every fibre sits on components with chi(C) <= 0, and in Kaliman form a fibre isomorphic to A^1 forces mu = 1.",
+          "boundary": "Two Opus adversarial verdicts CONFIRMED (mathematics; replication), judged stronger than claimed; not Luna reviews. Theorem B(iv) and Corollary C use CHAU04-T1 at its recorded scope. INV-D-6 gives a five-line proof of the one-puncture statement from the two Keller facts. Novelty relative to Chau 2012 (constant genus) unresolved.",
+          "review": "research/unblock-round-20260920/02-luna-review-a1-fibre-rigidity.md",
+          "files": [
+            "research/unblock-round-20260920/packets/P-INV-B-fibres-1.md",
+            "research/unblock-round-20260920/verifier-reports/V-INV-B-fibres-1-mathematics.md",
+            "research/unblock-round-20260920/verifier-reports/V-INV-B-fibres-1-replication.md",
+            "research/unblock-round-20260920/packets/P-INV-D-construction-6.md",
+            "research/unblock-round-20260920/02-luna-review-a1-fibre-rigidity.md"
+          ]
+        },
+        {
+          "id": "B0_20260920_GENERIC_CONTACT_SATURATION",
+          "status": "INDEPENDENT-PASS-WITH-SCOPE",
+          "statement": "A generic legal centre avoids the horizontal branch and exceptional tame loci, so every finite contact has I=1 and the boundary ledger is exact: B=sum m_alpha*d_alpha, R_fin=sum kappa_alpha*d_alpha, and n_fin=sum F_alpha*d_alpha. Conditionally on the Suzuki--Gavrilov packet, lambda_0(T)=0.",
+          "boundary": "The identities are compatible with all reviewed lower budgets. The Suzuki--Gavrilov interpretation retains its separate review gate.",
+          "review": "research/frontier-parallel-20260920/B0/47-luna-review-contact-capacity.md",
+          "files": [
+            "research/frontier-parallel-20260920/B0/34-suzuki-gavrilov-weighted-contact-budget.md",
+            "research/frontier-parallel-20260920/B0/36-generic-centre-exact-contact-boundary.md",
+            "research/frontier-parallel-20260920/B0/47-luna-review-contact-capacity.md"
+          ]
+        },
+        {
+          "id": "C_20260923_R7_TUBE_LONGITUDE_CONTROL",
+          "status": "INDEPENDENT-PASS-WITH-SCOPE",
+          "statement": "A connector lying in an oriented normal tube is acquired when its generic fibre meridian and the full local complement groups at every encircled puncture are already acquired in the prescribed based frame. Tube membership and a retained sheet alone do not imply acquisition.",
+          "boundary": "The control has nonconstant Jacobian and an etale open of Euler characteristic zero; it is not Keller data. No theorem yet makes the required local-group acquisition automatic for actual R7 supports.",
+          "review": "research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md",
+          "files": [
+            "research/autonomous-20260923/r7-connector-producer-low/proof.md",
+            "research/autonomous-20260923/r7-connector-producer-low/check.py",
+            "research/autonomous-20260923/r7-connector-producer-low/freeze.json",
+            "research/autonomous-20260923/r7-connector-producer-low/review-luna/review.md"
+          ]
+        },
+        {
+          "id": "C_20260921_RETAINED_DECK_JOINT_BOUNDARY_EULER",
+          "status": "AUTHOR-PROOF",
+          "statement": "Under the actual retained/local-source adapter, the retained deck group order divides source Euler characteristic. For a simply connected compact core with connected boundary and an actual disjoint Seifert decomposition, chi(W)-1 bounds the joint graph/base/cone homology ranks.",
+          "boundary": "Explicit source/core and gluing hypotheses remain required. Synthetic finite controls are not independent theorem review or a Keller source. Trivial deck group and planar tree boundaries do not imply mu=1.",
+          "review": "pending",
+          "files": [
+            "research/frontier-parallel-20260921/T123/04-deck-symmetry-and-joint-boundary-obstruction.md",
+            "research/frontier-parallel-20260921/T123/check_t123_deck.py",
+            "research/frontier-parallel-20260921/T123/higher-singularities/01-local-branch-budget.md"
+          ]
+        },
+        {
+          "id": "C_20260920_REDUCIBLE_REGULAR_PERFECT_EULER",
+          "status": "AUTHOR-PROOF",
+          "statement": "For a complete nonproper divisor with A1 component normalizations and regular normal perfect complement monodromy, retained degrees lie in [1,floor(mu/5)] on nontrivial-meridian components and [1,mu-1] on trivial-meridian components. The incidence-weighted lower bound L and every assignment upper bound U_sigma of C/38 bracket the source Euler characteristic one; L>=2 or U_sigma<=0 excludes the source.",
+          "boundary": "The local-retention adapter C/31 and this extension await independent review. Individual component meridians need not be nontrivial; the bound does not force a universally excluding incidence pattern.",
+          "review": "pending",
+          "files": [
+            "research/frontier-global-20260920/C/38-reducible-regular-perfect-euler.md"
+          ]
+        },
+        {
+          "id": "C_20260920_FULL_VECTOR_BURAU_EULER_EXCLUSION",
+          "status": "AUTHOR-PROOF",
+          "statement": "Every reduced Burau B4 action transitive on all nonzero vectors of F_q^3, for any prime power q and nonzero parameter, is excluded from actual canonical-quartic Keller monodromy. For q>=3 the fixed hyperplane count gives source Euler characteristic at least q^2(q-3)+2>=2; q=2 has involutory meridians and is excluded by C/22.",
+          "boundary": "Fresh independent review of C/31 and this argument is pending. Proper vector orbits are not full-vector actions. The higher-braid geometric adapter is not supplied; no universal half-twist or C theorem follows.",
+          "review": "pending",
+          "files": [
+            "research/frontier-global-20260920/C/35-full-vector-burau-euler-exclusion.md",
+            "research/unblock-round-20260920/torsion/09-burau-survivor-and-euler-bound.md"
+          ]
+        },
+        {
+          "id": "C_20260923_R6_SPECIAL_410_A17_E5_EXCLUSION",
+          "status": "INDEPENDENT-PASS-WITH-SCOPE",
+          "statement": "Exclude the actual plane Keller source with complete irreducible degree-(4,10) nonproper divisor, intrinsic I=1, special first odd end exponent j=3 (cable C_(2,17)(T(2,5))), normal index e=5 and covering degree mu=10 at the literal smooth one-prime residue-one marked-cap contract.",
+          "boundary": "The independent review covers the self-contained symbolic proof and actual source/cap admission. The author checker was committed later and was run by the coordinator, but was not independently reviewed. This parent packet alone closes only e=5; the later reviewed all-index j=3/a2=17 extension is separate. Other (4,10) ends, I>=2, other R6 cells and unrestricted JC2 remain open.",
+          "review": "research/connector-20260923/r6-c25-a17-e5/review-luna/review.md",
+          "files": [
+            "research/connector-20260923/r6-c25-a17-e5/proof.md",
+            "research/connector-20260923/r6-c25-a17-e5/check_c25_e5.py",
+            "research/connector-20260923/r6-c25-a17-e5/checks.json",
+            "research/connector-20260923/r6-c25-a17-e5/review-luna/review.md"
+          ]
+        },
+        {
+          "id": "C_20260923_ROW8C_SHORT_STUB_COORDINATE_E1_BOUND",
+          "status": "INDEPENDENT-PASS-WITH-SCOPE",
+          "statement": "On a full boundary-blowup completion of the original affine plane, a short chain M(-1)-E1(-1)-E2 with M a leaf and E1 of full boundary valence two makes the pencil |M+E1| restrict to a global polynomial coordinate f on X=A2, regardless of all other boundary branches. If the original affine volume form has order two along M, there is a complementary global coordinate u such that every S in C[f,u] of u-degree r and E1 pole at most p has total degree at most p+4r.",
+          "boundary": "This is conditional on the actual algebraic short stub, which cable-cover data do not yet produce. It does not identify the N valuation, supply full bb2/NQ markings, or prove inversion. The optional model checker calibrates the valuation but is not proof evidence. The surface pencil and A1 embedding theorem do not transfer to the three-dimensional control. Proof SHA256 2ebc63f5c03263bb6d67061e6530a548a206321e791f99658433023cd840273f.",
+          "review": "research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md",
+          "files": [
+            "research/autonomous-20260923/row8c-actual-chart-admission-low/short-stub-coordinate.md",
+            "research/autonomous-20260923/row8c-actual-chart-admission-low/check_short_stub_model.py",
+            "research/autonomous-20260923/row8c-actual-chart-admission-low/review-luna-short-stub/review.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "archived_packets": [
+    {
+      "revision": "c63b7036",
+      "path": "research/coord-20260922/w4r1-bmy-target-slack-oracle/proof.md",
+      "sha256": "65e857777e7e3f667a69ae6cc69f0f64a968b8d0b825d4a963ac15663cddd3f2",
+      "read": "whole proof.md retrieved and read; no theorem promotion",
+      "relevant_lines": [
+        {
+          "line": 10,
+          "text": "| Where the plane enters | Not yet: only the target (r,s)-curve side was touched. chi(source)=1 plays no role here per the task's framing. |"
+        },
+        {
+          "line": 11,
+          "text": "| First gap | (1) The explicit weighted-blow-up / toric resolution graph for the (s-r,s) branch-vs-L_inf tangency, with certified Zariski decomposition (P nef, N neg-definite, P.N_j=0) of T_a for (3,4) and (3,5) at a in {1/2,2/3,3/4,4/5} \u2014 NOT done; this is the actual checkpoint deliverable that is missing. (2) Independent GAP cross-check of |G_p| for A_2, A_4, A_6 and the (3,4)/(3,5) cusps at each allowed m \u2014 NOT done. |"
+        },
+        {
+          "line": 31,
+          "text": "that was NOT completed this round (see First gap)."
+        }
+      ]
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/coord-20260922/w4r1-keller-orbifold-bmy/proof.md",
+      "sha256": "fe3df1ee23c6bd2b47f59872c09bdb64a838ef5acbc5ff2337cb8dc126549c13",
+      "read": "whole proof.md retrieved and read; no theorem promotion",
+      "relevant_lines": [
+        {
+          "line": 8,
+          "text": "- Status: (i)-(iii), (**), Zbar_i^2 formula AUTHOR-PROOF; BMY = Langer 2003 Thm 0.1, QUOTED-CHECKED only from the arXiv abstract/intro page (math/0012180), full paper not read. Identities EXACT-COMPUTATION-SCOPED (check_bmy_bookkeeping.py, sha256 24ea2f3bf6df..., \"ALL OK\")."
+        },
+        {
+          "line": 12,
+          "text": "- Controls: PP (C* x C): (iii) holds with chi=0 (line 3.3); (**) vacuous, T_a never Q-effective (A^2\\Gamma = C*xC), fails at the BMY hypothesis (sect. 4). Fold cusp (chi=0): (iii) exact (-3 e_loc); fails at lc along Z (sect. 5). RK D_4: Omega != C^2 and S_G reducible with Gamma~ = C*; (iii) needs chi(source)=1 and the one-place-at-infinity toric step (sect. 3.4) both fail. C3 control: (**) uses c_1^2 <= 3c_2 on a SURFACE and toric local covers of a curve complement (sect. 3-4); no 3-dimensional "
+        },
+        {
+          "line": 13,
+          "text": "- First gap: evaluate (**) on B_4 (3,4), L5 (3,5) and the one-component d>=2 profile: needs T_1^2, sL(a), e_loc and J_x (local-cover data) plus the lc check at Z-points over the cusps. Sign of T_1^2 - 3e(A^2\\Gamma) decides whether (**) can bound mu-d at all."
+        },
+        {
+          "line": 33,
+          "text": "3.3 (iii) Euler. e_orb(C^2, a Sigma) = e(C^2\\Sigma) + (1-a) e(Sigma \\ Sing) + sum_{x \u2208 Sing Sigma} e_loc(x;a). Here e(C^2\\Sigma) = mu e(A^2\\Gamma) (finite etale), e(Sigma) = chi(source) - mu e(A^2\\Gamma), Sing Sigma = n_p points over each p, each germ \u2245 (Gamma,p). Subtracting mu e_orb_tgt(a):"
+        },
+        {
+          "line": 34,
+          "text": "  e_orb_src - mu e_orb_tgt = -(1-a)(mu - chi(source)) + sum_p (mu-n_p)((1-a) - e_loc(p;a)).   (iii) [task correct for chi = 1]"
+        },
+        {
+          "line": 38,
+          "text": "3.4 Where the plane enters: chi(source) = 1 in (iii) and in Theorem Sigma; Theorem A (Z_i unibranch, disjoint, A^1-normalized) in 3.1-3.2; one place at infinity of Gamma (Theorem A + polynomial curve) for the single toric point q_inf. RK D_4 fails 3.4: Gamma~ = C* has two places at infinity and chi(Omega) != 1."
+        },
+        {
+          "line": 52,
+          "text": "Fold cusp W(z,w) = (z^3+wz, w), X = C^2, Z = {w = -3z^2} (smooth, m=2, e=1), Gamma = {4w^3+27u^2=0}, mu=3, d=1, chi(source)=0. Exact: W^*(4w^3+27u^2) = (w+3z^2)^2 (4w+3z^2), so Sigmabar = {4w+3z^2=0}; resultant in z is -9z^2, so J_0 = 2 at the single escape point 0 over the cusp (n_0 = 0). (iii) with chi=0: -(1-a)3 + 3((1-a) - e_loc) = -3 e_loc; direct count: e(source\\Sigma) = 0, e(Sigma = C*) = 0 so e_orb_src = 0, e_orb_tgt = e_loc(cusp) (e(A^2\\Gamma) = 0, e(Gamma\\0) = 0): difference -3 e_loc. "
+        }
+      ]
+    },
+    {
+      "revision": "c63b7036",
+      "path": "research/coord-20260922/w4r2-bmy-interpolated-local-cost/proof.md",
+      "sha256": "8904996ef81335458c8d60b3f4c96bf4006baf6dc6f1d4424278109e0e7b0764",
+      "read": "whole proof.md retrieved and read; no theorem promotion",
+      "relevant_lines": [
+        {
+          "line": 5,
+          "text": "- (b) Interpolated inequality (sect. 2): 0 <= d sL(a) + sum_i m_i e_i sL(b_i) + sum_x Lhat_x. Here Lhat_x = 3[e_orb(x) - (m_i r_x/r_p) e(p;b_i) - (d_x - m_i r_x/r_p) e(p;a)] + m_i (b_i-a)^2 (Z_i.Sigma)_x. chi(source) cancels identically, so the plane is invisible to this bookkeeping."
+        },
+        {
+          "line": 6,
+          "text": "- (c) Cost-1 fold point (m=2, d_x=3, S_3): Lhat_x = (b-a)^2 >= 0 EXACTLY on the whole target-lc window a <= b <= 5/6. So at cost 1 the interpolation adds SLACK, not a constraint: dichotomy branch (ii)."
+        },
+        {
+          "line": 7,
+          "text": "- Status: (a) REFUTED, with an exact germ and two lc computations. (b) AUTHOR-PROOF modulo Langer 2003 Thm 0.1, and e_orb(x) = 1/|G_x| at orbifold points (QUOTED-UNCHECKED). (c) EXACT-COMPUTATION-SCOPED at standard coefficients (9 source + 5 target orbifold groups, sympy coset enumeration, with GAP agreeing in orders.g). Cover oracle: |G(q,k)| = q |G_tgt|. check_interpolated_bmy.py prints ALL OK."
+        },
+        {
+          "line": 10,
+          "text": "- Controls: fold cusp W satisfies every hypothesis at (a,b) = (2/3,3/4) and obeys the inequality (Lhat = 1/144). It does not fail at any line, because the inequality excludes nothing, and chi(source) never enters (sect. 3). PP fails (H1): T_a is never Q-effective. RK D_4 fails the sect. 2.1 inputs (Z unibranch disjoint A^1, single toric q_inf). C3: the inequality is c_1^2 <= 3c_2 on a surface, with no 3-fold analogue. Briancon: no mate. Henon: mu = 1, Z is empty, so the inequality reads 0 <= sL("
+        },
+        {
+          "line": 11,
+          "text": "- First gap: compute Lhat_x at a cost >= 2 point. The (3,4) point of B_4/L5 has target lct 7/12, so its standard-coefficient window is only b = a = 1/2, where Lhat = 0 identically. A real-coefficient local e_orb (Langer) is needed, and it is unread."
+        },
+        {
+          "line": 41,
+          "text": "Theorem Sigma in chi-form says sum_p [mu - n_p - r_p(mu-d)] = d - chi(source). Together with e(Sigma) = chi(source) - mu e(A^2\\Gamma) this gives e(Sigma\u00b0) = d(1-R) for every chi (symbolic check (2)). The curve terms of 2.3 cancel for every chi. So (***) is the same statement for every finite normal cover with the same data (Gamma, d, {m_i, e_i}, local germs), including chi = 0 maps such as the fold cusp. Where does chi(source) = 1 enter then? Only through (B)/Theorem L: which local germs and whi"
+        },
+        {
+          "line": 43,
+          "text": "## 4. The cost-1 model point: Lhat_x = (b-a)^2 exactly"
+        },
+        {
+          "line": 62,
+          "text": "- Structural reason to expect (ii) in general, not proved. Lhat_x vanishes at b = a (orbifold cover), and on the fold it is a nonnegative quadratic. If Lhat_x >= 0 held for every admissible germ, then (***) would follow from target BMY alone and would be vacuous. Since chi(source) is invisible (sect. 3), (***) could only become useful through a germ with Lhat_x < 0 that is forced by (B)."
+        }
+      ]
+    }
+  ],
+  "read_inputs": [
+    {
+      "path": "docs/target.md",
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    {
+      "path": "docs/agent/mathematical-contract.md",
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    {
+      "path": "docs/agent/rules.md",
+      "sha256": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "55125877d18681ef555673f0e628c0722da4e0fcd2a7b8ff0c4ae824b0a33602"
+    },
+    {
+      "path": "docs/obstructions.md",
+      "sha256": "d41ae1ec5449fb467724b7f1532f74f58bf7755281d01b6211c5051fdf67fa3c"
+    },
+    {
+      "path": "docs/literature-statements.yaml",
+      "sha256": "616b4eb798fbcff1c1b617ba25ba341e2f3c80c49ecba42b1d2c0a46cbdfd4f3"
+    },
+    {
+      "path": "research/experiments/source-first/parshin-infinity-ledger-20261021/result.md",
+      "sha256": "648e2275bd1c45e36f73e05dfd00a4a8101c93d956fd3ce49a726a7147d5e537"
+    },
+    {
+      "path": "research/experiments/source-first/parshin-infinity-ledger-20261021/G0-sheared.json",
+      "sha256": "d5abafa950ddbb62d7b52fb422b6dffd507933bcc07eeffb0ef2ceba0ded2450"
+    },
+    {
+      "path": "research/experiments/source-first/parshin-infinity-ledger-20261021/polar-degree-eight.json",
+      "sha256": "865f7a40d834e8343f7bfdcd32678694c703042d293826d15d8f2a62746b0906"
+    },
+    {
+      "path": "research/experiments/cross-library/polar-unit-realizability-20261007/result.md",
+      "sha256": "69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859"
+    },
+    {
+      "path": "docs/control-normalization.md",
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5"
+    }
+  ]
+}
