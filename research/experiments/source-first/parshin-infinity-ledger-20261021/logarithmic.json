@@ -1,0 +1,2292 @@
+{
+  "checks": 797,
+  "models": [
+    {
+      "name": "G0-sheared",
+      "zero_divisor_intersections": {
+        "L": {
+          "x": "1",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B1": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B2": {
+          "x": "0",
+          "y": "1",
+          "P": "0",
+          "Q": "1"
+        },
+        "B3": {
+          "x": "0",
+          "y": "0",
+          "P": "1",
+          "Q": "0"
+        },
+        "B4": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B5": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B6": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B7": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B8": {
+          "x": "0",
+          "y": "0",
+          "P": "2",
+          "Q": "0"
+        },
+        "B9": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B10": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        }
+      },
+      "boundary_log_flags": [
+        {
+          "components": [
+            "B2",
+            "B1"
+          ],
+          "residue_along_first_component": {
+            "x,y": "1",
+            "x,P": "1",
+            "x,Q": "1",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "2"
+          },
+          "residue_along_second_component": {
+            "x,y": "-1",
+            "x,P": "-1",
+            "x,Q": "-1",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-2"
+          }
+        },
+        {
+          "components": [
+            "B3",
+            "B2"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "1",
+            "x,Q": "0",
+            "y,P": "-1",
+            "y,Q": "0",
+            "P,Q": "1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-1",
+            "x,Q": "0",
+            "y,P": "1",
+            "y,Q": "0",
+            "P,Q": "-1"
+          }
+        },
+        {
+          "components": [
+            "B4",
+            "B1"
+          ],
+          "residue_along_first_component": {
+            "x,y": "-1",
+            "x,P": "-1",
+            "x,Q": "-1",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-2"
+          },
+          "residue_along_second_component": {
+            "x,y": "1",
+            "x,P": "1",
+            "x,Q": "1",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "2"
+          }
+        },
+        {
+          "components": [
+            "B4",
+            "L"
+          ],
+          "residue_along_first_component": {
+            "x,y": "1",
+            "x,P": "5",
+            "x,Q": "1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "-1",
+            "x,P": "-5",
+            "x,Q": "-1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B5",
+            "B4"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "4",
+            "x,Q": "0",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-2"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-4",
+            "x,Q": "0",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "2"
+          }
+        },
+        {
+          "components": [
+            "B6",
+            "B5"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "4",
+            "x,Q": "0",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-2"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-4",
+            "x,Q": "0",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "2"
+          }
+        },
+        {
+          "components": [
+            "B7",
+            "B6"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B9",
+            "B8"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "-4",
+            "x,Q": "0",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "2"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "4",
+            "x,Q": "0",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-2"
+          }
+        },
+        {
+          "components": [
+            "B9",
+            "B6"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "4",
+            "x,Q": "0",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-2"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-4",
+            "x,Q": "0",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "2"
+          }
+        },
+        {
+          "components": [
+            "B10",
+            "B6"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        }
+      ],
+      "scope": "all six source-marked pairs on boundary flags; aggregate affine-zero contributions included",
+      "self_intersection_producer": "v_C(f) C^2+sum_neighbors v_D(f)+Z_f.C=0; neighbor valuations remain uncontrolled"
+    },
+    {
+      "name": "polar-degree-eight",
+      "zero_divisor_intersections": {
+        "L": {
+          "x": "1",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B1": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B2": {
+          "x": "0",
+          "y": "1",
+          "P": "0",
+          "Q": "2"
+        },
+        "B3": {
+          "x": "0",
+          "y": "0",
+          "P": "1",
+          "Q": "0"
+        },
+        "B4": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B5": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B6": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B7": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B8": {
+          "x": "0",
+          "y": "0",
+          "P": "2",
+          "Q": "0"
+        },
+        "B9": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B10": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B11": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B12": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B13": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B14": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B15": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B16": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B17": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B18": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B19": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B20": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B21": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B22": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "1"
+        }
+      },
+      "boundary_log_flags": [
+        {
+          "components": [
+            "B3",
+            "B2"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "1",
+            "x,Q": "0",
+            "y,P": "-1",
+            "y,Q": "0",
+            "P,Q": "1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-1",
+            "x,Q": "0",
+            "y,P": "1",
+            "y,Q": "0",
+            "P,Q": "-1"
+          }
+        },
+        {
+          "components": [
+            "B4",
+            "B2"
+          ],
+          "residue_along_first_component": {
+            "x,y": "-1",
+            "x,P": "-1",
+            "x,Q": "-2",
+            "y,P": "2",
+            "y,Q": "1",
+            "P,Q": "-3"
+          },
+          "residue_along_second_component": {
+            "x,y": "1",
+            "x,P": "1",
+            "x,Q": "2",
+            "y,P": "-2",
+            "y,Q": "-1",
+            "P,Q": "3"
+          }
+        },
+        {
+          "components": [
+            "B4",
+            "B1"
+          ],
+          "residue_along_first_component": {
+            "x,y": "1",
+            "x,P": "1",
+            "x,Q": "2",
+            "y,P": "-2",
+            "y,Q": "-1",
+            "P,Q": "3"
+          },
+          "residue_along_second_component": {
+            "x,y": "-1",
+            "x,P": "-1",
+            "x,Q": "-2",
+            "y,P": "2",
+            "y,Q": "1",
+            "P,Q": "-3"
+          }
+        },
+        {
+          "components": [
+            "B5",
+            "B1"
+          ],
+          "residue_along_first_component": {
+            "x,y": "-1",
+            "x,P": "-1",
+            "x,Q": "-2",
+            "y,P": "2",
+            "y,Q": "1",
+            "P,Q": "-3"
+          },
+          "residue_along_second_component": {
+            "x,y": "1",
+            "x,P": "1",
+            "x,Q": "2",
+            "y,P": "-2",
+            "y,Q": "-1",
+            "P,Q": "3"
+          }
+        },
+        {
+          "components": [
+            "B5",
+            "L"
+          ],
+          "residue_along_first_component": {
+            "x,y": "1",
+            "x,P": "5",
+            "x,Q": "4",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "-1",
+            "x,P": "-5",
+            "x,Q": "-4",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B7",
+            "B6"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "4",
+            "x,Q": "0",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-8"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-4",
+            "x,Q": "0",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "8"
+          }
+        },
+        {
+          "components": [
+            "B9",
+            "B8"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "-4",
+            "x,Q": "0",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "8"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "4",
+            "x,Q": "0",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-8"
+          }
+        },
+        {
+          "components": [
+            "B9",
+            "B7"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "4",
+            "x,Q": "0",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-8"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-4",
+            "x,Q": "0",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "8"
+          }
+        },
+        {
+          "components": [
+            "B10",
+            "B6"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "-4",
+            "x,Q": "0",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "8"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "4",
+            "x,Q": "0",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-8"
+          }
+        },
+        {
+          "components": [
+            "B10",
+            "B5"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "4",
+            "x,Q": "0",
+            "y,P": "2",
+            "y,Q": "0",
+            "P,Q": "-8"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-4",
+            "x,Q": "0",
+            "y,P": "-2",
+            "y,Q": "0",
+            "P,Q": "8"
+          }
+        },
+        {
+          "components": [
+            "B11",
+            "B10"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B12",
+            "B11"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B13",
+            "B12"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B14",
+            "B13"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B15",
+            "B14"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B16",
+            "B15"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B17",
+            "B16"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B18",
+            "B17"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B19",
+            "B5"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "2",
+            "y,P": "0",
+            "y,Q": "1",
+            "P,Q": "5"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "-2",
+            "y,P": "0",
+            "y,Q": "-1",
+            "P,Q": "-5"
+          }
+        },
+        {
+          "components": [
+            "B20",
+            "B19"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "2",
+            "y,P": "0",
+            "y,Q": "1",
+            "P,Q": "5"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "-2",
+            "y,P": "0",
+            "y,Q": "-1",
+            "P,Q": "-5"
+          }
+        },
+        {
+          "components": [
+            "B21",
+            "B20"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "2",
+            "y,P": "0",
+            "y,Q": "1",
+            "P,Q": "5"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "-2",
+            "y,P": "0",
+            "y,Q": "-1",
+            "P,Q": "-5"
+          }
+        },
+        {
+          "components": [
+            "B22",
+            "B21"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "2",
+            "y,P": "0",
+            "y,Q": "1",
+            "P,Q": "5"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "-2",
+            "y,P": "0",
+            "y,Q": "-1",
+            "P,Q": "-5"
+          }
+        }
+      ],
+      "scope": "all six source-marked pairs on boundary flags; aggregate affine-zero contributions included",
+      "self_intersection_producer": "v_C(f) C^2+sum_neighbors v_D(f)+Z_f.C=0; neighbor valuations remain uncontrolled"
+    },
+    {
+      "name": "automorphism-2-2",
+      "zero_divisor_intersections": {
+        "L": {
+          "x": "1",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B1": {
+          "x": "0",
+          "y": "1",
+          "P": "0",
+          "Q": "0"
+        },
+        "B2": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B3": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B4": {
+          "x": "0",
+          "y": "0",
+          "P": "1",
+          "Q": "0"
+        },
+        "B5": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B6": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B7": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B8": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "1"
+        }
+      },
+      "boundary_log_flags": [
+        {
+          "components": [
+            "B2",
+            "B1"
+          ],
+          "residue_along_first_component": {
+            "x,y": "-1",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "1",
+            "y,Q": "2",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "1",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "-1",
+            "y,Q": "-2",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B2",
+            "L"
+          ],
+          "residue_along_first_component": {
+            "x,y": "1",
+            "x,P": "2",
+            "x,Q": "4",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "-1",
+            "x,P": "-2",
+            "x,Q": "-4",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B3",
+            "B2"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "2",
+            "x,Q": "4",
+            "y,P": "1",
+            "y,Q": "2",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-2",
+            "x,Q": "-4",
+            "y,P": "-1",
+            "y,Q": "-2",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B5",
+            "B4"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "-2",
+            "x,Q": "0",
+            "y,P": "-1",
+            "y,Q": "0",
+            "P,Q": "1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "2",
+            "x,Q": "0",
+            "y,P": "1",
+            "y,Q": "0",
+            "P,Q": "-1"
+          }
+        },
+        {
+          "components": [
+            "B5",
+            "B3"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "2",
+            "x,Q": "4",
+            "y,P": "1",
+            "y,Q": "2",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-2",
+            "x,Q": "-4",
+            "y,P": "-1",
+            "y,Q": "-2",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B6",
+            "B5"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "4",
+            "y,P": "0",
+            "y,Q": "2",
+            "P,Q": "1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "-4",
+            "y,P": "0",
+            "y,Q": "-2",
+            "P,Q": "-1"
+          }
+        },
+        {
+          "components": [
+            "B7",
+            "B6"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B8",
+            "B6"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "4",
+            "y,P": "0",
+            "y,Q": "2",
+            "P,Q": "1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "-4",
+            "y,P": "0",
+            "y,Q": "-2",
+            "P,Q": "-1"
+          }
+        }
+      ],
+      "scope": "all six source-marked pairs on boundary flags; aggregate affine-zero contributions included",
+      "self_intersection_producer": "v_C(f) C^2+sum_neighbors v_D(f)+Z_f.C=0; neighbor valuations remain uncontrolled"
+    },
+    {
+      "name": "triangular-5",
+      "zero_divisor_intersections": {
+        "L": {
+          "x": "1",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B1": {
+          "x": "0",
+          "y": "1",
+          "P": "0",
+          "Q": "1"
+        },
+        "B2": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B3": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B4": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B5": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B6": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B7": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B8": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B9": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B10": {
+          "x": "0",
+          "y": "0",
+          "P": "0",
+          "Q": "0"
+        },
+        "B11": {
+          "x": "0",
+          "y": "0",
+          "P": "1",
+          "Q": "0"
+        }
+      },
+      "boundary_log_flags": [
+        {
+          "components": [
+            "B2",
+            "L"
+          ],
+          "residue_along_first_component": {
+            "x,y": "1",
+            "x,P": "5",
+            "x,Q": "1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "-1",
+            "x,P": "-5",
+            "x,Q": "-1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B3",
+            "B2"
+          ],
+          "residue_along_first_component": {
+            "x,y": "1",
+            "x,P": "5",
+            "x,Q": "1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "-1",
+            "x,P": "-5",
+            "x,Q": "-1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B4",
+            "B3"
+          ],
+          "residue_along_first_component": {
+            "x,y": "1",
+            "x,P": "5",
+            "x,Q": "1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "-1",
+            "x,P": "-5",
+            "x,Q": "-1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B5",
+            "B4"
+          ],
+          "residue_along_first_component": {
+            "x,y": "1",
+            "x,P": "5",
+            "x,Q": "1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "-1",
+            "x,P": "-5",
+            "x,Q": "-1",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B5",
+            "B1"
+          ],
+          "residue_along_first_component": {
+            "x,y": "-1",
+            "x,P": "0",
+            "x,Q": "-1",
+            "y,P": "1",
+            "y,Q": "0",
+            "P,Q": "-1"
+          },
+          "residue_along_second_component": {
+            "x,y": "1",
+            "x,P": "0",
+            "x,Q": "1",
+            "y,P": "-1",
+            "y,Q": "0",
+            "P,Q": "1"
+          }
+        },
+        {
+          "components": [
+            "B6",
+            "B5"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "5",
+            "x,Q": "0",
+            "y,P": "1",
+            "y,Q": "0",
+            "P,Q": "-1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-5",
+            "x,Q": "0",
+            "y,P": "-1",
+            "y,Q": "0",
+            "P,Q": "1"
+          }
+        },
+        {
+          "components": [
+            "B7",
+            "B6"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "5",
+            "x,Q": "0",
+            "y,P": "1",
+            "y,Q": "0",
+            "P,Q": "-1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-5",
+            "x,Q": "0",
+            "y,P": "-1",
+            "y,Q": "0",
+            "P,Q": "1"
+          }
+        },
+        {
+          "components": [
+            "B8",
+            "B7"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "5",
+            "x,Q": "0",
+            "y,P": "1",
+            "y,Q": "0",
+            "P,Q": "-1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-5",
+            "x,Q": "0",
+            "y,P": "-1",
+            "y,Q": "0",
+            "P,Q": "1"
+          }
+        },
+        {
+          "components": [
+            "B9",
+            "B8"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "5",
+            "x,Q": "0",
+            "y,P": "1",
+            "y,Q": "0",
+            "P,Q": "-1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-5",
+            "x,Q": "0",
+            "y,P": "-1",
+            "y,Q": "0",
+            "P,Q": "1"
+          }
+        },
+        {
+          "components": [
+            "B10",
+            "B9"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "0",
+            "x,Q": "0",
+            "y,P": "0",
+            "y,Q": "0",
+            "P,Q": "0"
+          }
+        },
+        {
+          "components": [
+            "B11",
+            "B9"
+          ],
+          "residue_along_first_component": {
+            "x,y": "0",
+            "x,P": "5",
+            "x,Q": "0",
+            "y,P": "1",
+            "y,Q": "0",
+            "P,Q": "-1"
+          },
+          "residue_along_second_component": {
+            "x,y": "0",
+            "x,P": "-5",
+            "x,Q": "0",
+            "y,P": "-1",
+            "y,Q": "0",
+            "P,Q": "1"
+          }
+        }
+      ],
+      "scope": "all six source-marked pairs on boundary flags; aggregate affine-zero contributions included",
+      "self_intersection_producer": "v_C(f) C^2+sum_neighbors v_D(f)+Z_f.C=0; neighbor valuations remain uncontrolled"
+    }
+  ],
+  "check_names": [
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no strict affine zero at boundary node",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "no strict affine zero at boundary node",
+    "no strict affine zero at boundary node",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no strict affine zero at boundary node",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared L div x intersection",
+    "G0-sheared L div y intersection",
+    "G0-sheared L div P intersection",
+    "G0-sheared L div Q intersection",
+    "G0-sheared L log x,y curve reciprocity",
+    "G0-sheared L log x,P curve reciprocity",
+    "G0-sheared L log x,Q curve reciprocity",
+    "G0-sheared L log y,P curve reciprocity",
+    "G0-sheared L log y,Q curve reciprocity",
+    "G0-sheared L log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B1 div x intersection",
+    "G0-sheared B1 div y intersection",
+    "G0-sheared B1 div P intersection",
+    "G0-sheared B1 div Q intersection",
+    "G0-sheared B1 log x,y curve reciprocity",
+    "G0-sheared B1 log x,P curve reciprocity",
+    "G0-sheared B1 log x,Q curve reciprocity",
+    "G0-sheared B1 log y,P curve reciprocity",
+    "G0-sheared B1 log y,Q curve reciprocity",
+    "G0-sheared B1 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B2 div x intersection",
+    "G0-sheared B2 div y intersection",
+    "G0-sheared B2 div P intersection",
+    "G0-sheared B2 div Q intersection",
+    "G0-sheared B2 log x,y curve reciprocity",
+    "G0-sheared B2 log x,P curve reciprocity",
+    "G0-sheared B2 log x,Q curve reciprocity",
+    "G0-sheared B2 log y,P curve reciprocity",
+    "G0-sheared B2 log y,Q curve reciprocity",
+    "G0-sheared B2 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B3 div x intersection",
+    "G0-sheared B3 div y intersection",
+    "G0-sheared B3 div P intersection",
+    "G0-sheared B3 div Q intersection",
+    "G0-sheared B3 log x,y curve reciprocity",
+    "G0-sheared B3 log x,P curve reciprocity",
+    "G0-sheared B3 log x,Q curve reciprocity",
+    "G0-sheared B3 log y,P curve reciprocity",
+    "G0-sheared B3 log y,Q curve reciprocity",
+    "G0-sheared B3 log P,Q curve reciprocity",
+    "mixed E disjoint strict x=0",
+    "E x self-intersection identity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B4 div x intersection",
+    "G0-sheared B4 div y intersection",
+    "G0-sheared B4 div P intersection",
+    "G0-sheared B4 div Q intersection",
+    "G0-sheared B4 log x,y curve reciprocity",
+    "G0-sheared B4 log x,P curve reciprocity",
+    "G0-sheared B4 log x,Q curve reciprocity",
+    "G0-sheared B4 log y,P curve reciprocity",
+    "G0-sheared B4 log y,Q curve reciprocity",
+    "G0-sheared B4 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B5 div x intersection",
+    "G0-sheared B5 div y intersection",
+    "G0-sheared B5 div P intersection",
+    "G0-sheared B5 div Q intersection",
+    "G0-sheared B5 log x,y curve reciprocity",
+    "G0-sheared B5 log x,P curve reciprocity",
+    "G0-sheared B5 log x,Q curve reciprocity",
+    "G0-sheared B5 log y,P curve reciprocity",
+    "G0-sheared B5 log y,Q curve reciprocity",
+    "G0-sheared B5 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B6 div x intersection",
+    "G0-sheared B6 div y intersection",
+    "G0-sheared B6 div P intersection",
+    "G0-sheared B6 div Q intersection",
+    "G0-sheared B6 log x,y curve reciprocity",
+    "G0-sheared B6 log x,P curve reciprocity",
+    "G0-sheared B6 log x,Q curve reciprocity",
+    "G0-sheared B6 log y,P curve reciprocity",
+    "G0-sheared B6 log y,Q curve reciprocity",
+    "G0-sheared B6 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B7 div x intersection",
+    "G0-sheared B7 div y intersection",
+    "G0-sheared B7 div P intersection",
+    "G0-sheared B7 div Q intersection",
+    "G0-sheared B7 log x,y curve reciprocity",
+    "G0-sheared B7 log x,P curve reciprocity",
+    "G0-sheared B7 log x,Q curve reciprocity",
+    "G0-sheared B7 log y,P curve reciprocity",
+    "G0-sheared B7 log y,Q curve reciprocity",
+    "G0-sheared B7 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B8 div x intersection",
+    "G0-sheared B8 div y intersection",
+    "G0-sheared B8 div P intersection",
+    "G0-sheared B8 div Q intersection",
+    "G0-sheared B8 log x,y curve reciprocity",
+    "G0-sheared B8 log x,P curve reciprocity",
+    "G0-sheared B8 log x,Q curve reciprocity",
+    "G0-sheared B8 log y,P curve reciprocity",
+    "G0-sheared B8 log y,Q curve reciprocity",
+    "G0-sheared B8 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B9 div x intersection",
+    "G0-sheared B9 div y intersection",
+    "G0-sheared B9 div P intersection",
+    "G0-sheared B9 div Q intersection",
+    "G0-sheared B9 log x,y curve reciprocity",
+    "G0-sheared B9 log x,P curve reciprocity",
+    "G0-sheared B9 log x,Q curve reciprocity",
+    "G0-sheared B9 log y,P curve reciprocity",
+    "G0-sheared B9 log y,Q curve reciprocity",
+    "G0-sheared B9 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "G0-sheared B10 div x intersection",
+    "G0-sheared B10 div y intersection",
+    "G0-sheared B10 div P intersection",
+    "G0-sheared B10 div Q intersection",
+    "G0-sheared B10 log x,y curve reciprocity",
+    "G0-sheared B10 log x,P curve reciprocity",
+    "G0-sheared B10 log x,Q curve reciprocity",
+    "G0-sheared B10 log y,P curve reciprocity",
+    "G0-sheared B10 log y,Q curve reciprocity",
+    "G0-sheared B10 log P,Q curve reciprocity",
+    "boundary-only x equation deliberately rejected",
+    "boundary-only y equation deliberately rejected",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "no strict affine zero at boundary node",
+    "no strict affine zero at boundary node",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no strict affine zero at boundary node",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no strict affine zero at boundary node",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight L div x intersection",
+    "polar-degree-eight L div y intersection",
+    "polar-degree-eight L div P intersection",
+    "polar-degree-eight L div Q intersection",
+    "polar-degree-eight L log x,y curve reciprocity",
+    "polar-degree-eight L log x,P curve reciprocity",
+    "polar-degree-eight L log x,Q curve reciprocity",
+    "polar-degree-eight L log y,P curve reciprocity",
+    "polar-degree-eight L log y,Q curve reciprocity",
+    "polar-degree-eight L log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B1 div x intersection",
+    "polar-degree-eight B1 div y intersection",
+    "polar-degree-eight B1 div P intersection",
+    "polar-degree-eight B1 div Q intersection",
+    "polar-degree-eight B1 log x,y curve reciprocity",
+    "polar-degree-eight B1 log x,P curve reciprocity",
+    "polar-degree-eight B1 log x,Q curve reciprocity",
+    "polar-degree-eight B1 log y,P curve reciprocity",
+    "polar-degree-eight B1 log y,Q curve reciprocity",
+    "polar-degree-eight B1 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B2 div x intersection",
+    "polar-degree-eight B2 div y intersection",
+    "polar-degree-eight B2 div P intersection",
+    "polar-degree-eight B2 div Q intersection",
+    "polar-degree-eight B2 log x,y curve reciprocity",
+    "polar-degree-eight B2 log x,P curve reciprocity",
+    "polar-degree-eight B2 log x,Q curve reciprocity",
+    "polar-degree-eight B2 log y,P curve reciprocity",
+    "polar-degree-eight B2 log y,Q curve reciprocity",
+    "polar-degree-eight B2 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B3 div x intersection",
+    "polar-degree-eight B3 div y intersection",
+    "polar-degree-eight B3 div P intersection",
+    "polar-degree-eight B3 div Q intersection",
+    "polar-degree-eight B3 log x,y curve reciprocity",
+    "polar-degree-eight B3 log x,P curve reciprocity",
+    "polar-degree-eight B3 log x,Q curve reciprocity",
+    "polar-degree-eight B3 log y,P curve reciprocity",
+    "polar-degree-eight B3 log y,Q curve reciprocity",
+    "polar-degree-eight B3 log P,Q curve reciprocity",
+    "mixed E disjoint strict x=0",
+    "E x self-intersection identity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B4 div x intersection",
+    "polar-degree-eight B4 div y intersection",
+    "polar-degree-eight B4 div P intersection",
+    "polar-degree-eight B4 div Q intersection",
+    "polar-degree-eight B4 log x,y curve reciprocity",
+    "polar-degree-eight B4 log x,P curve reciprocity",
+    "polar-degree-eight B4 log x,Q curve reciprocity",
+    "polar-degree-eight B4 log y,P curve reciprocity",
+    "polar-degree-eight B4 log y,Q curve reciprocity",
+    "polar-degree-eight B4 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B5 div x intersection",
+    "polar-degree-eight B5 div y intersection",
+    "polar-degree-eight B5 div P intersection",
+    "polar-degree-eight B5 div Q intersection",
+    "polar-degree-eight B5 log x,y curve reciprocity",
+    "polar-degree-eight B5 log x,P curve reciprocity",
+    "polar-degree-eight B5 log x,Q curve reciprocity",
+    "polar-degree-eight B5 log y,P curve reciprocity",
+    "polar-degree-eight B5 log y,Q curve reciprocity",
+    "polar-degree-eight B5 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B6 div x intersection",
+    "polar-degree-eight B6 div y intersection",
+    "polar-degree-eight B6 div P intersection",
+    "polar-degree-eight B6 div Q intersection",
+    "polar-degree-eight B6 log x,y curve reciprocity",
+    "polar-degree-eight B6 log x,P curve reciprocity",
+    "polar-degree-eight B6 log x,Q curve reciprocity",
+    "polar-degree-eight B6 log y,P curve reciprocity",
+    "polar-degree-eight B6 log y,Q curve reciprocity",
+    "polar-degree-eight B6 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B7 div x intersection",
+    "polar-degree-eight B7 div y intersection",
+    "polar-degree-eight B7 div P intersection",
+    "polar-degree-eight B7 div Q intersection",
+    "polar-degree-eight B7 log x,y curve reciprocity",
+    "polar-degree-eight B7 log x,P curve reciprocity",
+    "polar-degree-eight B7 log x,Q curve reciprocity",
+    "polar-degree-eight B7 log y,P curve reciprocity",
+    "polar-degree-eight B7 log y,Q curve reciprocity",
+    "polar-degree-eight B7 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B8 div x intersection",
+    "polar-degree-eight B8 div y intersection",
+    "polar-degree-eight B8 div P intersection",
+    "polar-degree-eight B8 div Q intersection",
+    "polar-degree-eight B8 log x,y curve reciprocity",
+    "polar-degree-eight B8 log x,P curve reciprocity",
+    "polar-degree-eight B8 log x,Q curve reciprocity",
+    "polar-degree-eight B8 log y,P curve reciprocity",
+    "polar-degree-eight B8 log y,Q curve reciprocity",
+    "polar-degree-eight B8 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B9 div x intersection",
+    "polar-degree-eight B9 div y intersection",
+    "polar-degree-eight B9 div P intersection",
+    "polar-degree-eight B9 div Q intersection",
+    "polar-degree-eight B9 log x,y curve reciprocity",
+    "polar-degree-eight B9 log x,P curve reciprocity",
+    "polar-degree-eight B9 log x,Q curve reciprocity",
+    "polar-degree-eight B9 log y,P curve reciprocity",
+    "polar-degree-eight B9 log y,Q curve reciprocity",
+    "polar-degree-eight B9 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B10 div x intersection",
+    "polar-degree-eight B10 div y intersection",
+    "polar-degree-eight B10 div P intersection",
+    "polar-degree-eight B10 div Q intersection",
+    "polar-degree-eight B10 log x,y curve reciprocity",
+    "polar-degree-eight B10 log x,P curve reciprocity",
+    "polar-degree-eight B10 log x,Q curve reciprocity",
+    "polar-degree-eight B10 log y,P curve reciprocity",
+    "polar-degree-eight B10 log y,Q curve reciprocity",
+    "polar-degree-eight B10 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B11 div x intersection",
+    "polar-degree-eight B11 div y intersection",
+    "polar-degree-eight B11 div P intersection",
+    "polar-degree-eight B11 div Q intersection",
+    "polar-degree-eight B11 log x,y curve reciprocity",
+    "polar-degree-eight B11 log x,P curve reciprocity",
+    "polar-degree-eight B11 log x,Q curve reciprocity",
+    "polar-degree-eight B11 log y,P curve reciprocity",
+    "polar-degree-eight B11 log y,Q curve reciprocity",
+    "polar-degree-eight B11 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B12 div x intersection",
+    "polar-degree-eight B12 div y intersection",
+    "polar-degree-eight B12 div P intersection",
+    "polar-degree-eight B12 div Q intersection",
+    "polar-degree-eight B12 log x,y curve reciprocity",
+    "polar-degree-eight B12 log x,P curve reciprocity",
+    "polar-degree-eight B12 log x,Q curve reciprocity",
+    "polar-degree-eight B12 log y,P curve reciprocity",
+    "polar-degree-eight B12 log y,Q curve reciprocity",
+    "polar-degree-eight B12 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B13 div x intersection",
+    "polar-degree-eight B13 div y intersection",
+    "polar-degree-eight B13 div P intersection",
+    "polar-degree-eight B13 div Q intersection",
+    "polar-degree-eight B13 log x,y curve reciprocity",
+    "polar-degree-eight B13 log x,P curve reciprocity",
+    "polar-degree-eight B13 log x,Q curve reciprocity",
+    "polar-degree-eight B13 log y,P curve reciprocity",
+    "polar-degree-eight B13 log y,Q curve reciprocity",
+    "polar-degree-eight B13 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B14 div x intersection",
+    "polar-degree-eight B14 div y intersection",
+    "polar-degree-eight B14 div P intersection",
+    "polar-degree-eight B14 div Q intersection",
+    "polar-degree-eight B14 log x,y curve reciprocity",
+    "polar-degree-eight B14 log x,P curve reciprocity",
+    "polar-degree-eight B14 log x,Q curve reciprocity",
+    "polar-degree-eight B14 log y,P curve reciprocity",
+    "polar-degree-eight B14 log y,Q curve reciprocity",
+    "polar-degree-eight B14 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B15 div x intersection",
+    "polar-degree-eight B15 div y intersection",
+    "polar-degree-eight B15 div P intersection",
+    "polar-degree-eight B15 div Q intersection",
+    "polar-degree-eight B15 log x,y curve reciprocity",
+    "polar-degree-eight B15 log x,P curve reciprocity",
+    "polar-degree-eight B15 log x,Q curve reciprocity",
+    "polar-degree-eight B15 log y,P curve reciprocity",
+    "polar-degree-eight B15 log y,Q curve reciprocity",
+    "polar-degree-eight B15 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B16 div x intersection",
+    "polar-degree-eight B16 div y intersection",
+    "polar-degree-eight B16 div P intersection",
+    "polar-degree-eight B16 div Q intersection",
+    "polar-degree-eight B16 log x,y curve reciprocity",
+    "polar-degree-eight B16 log x,P curve reciprocity",
+    "polar-degree-eight B16 log x,Q curve reciprocity",
+    "polar-degree-eight B16 log y,P curve reciprocity",
+    "polar-degree-eight B16 log y,Q curve reciprocity",
+    "polar-degree-eight B16 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B17 div x intersection",
+    "polar-degree-eight B17 div y intersection",
+    "polar-degree-eight B17 div P intersection",
+    "polar-degree-eight B17 div Q intersection",
+    "polar-degree-eight B17 log x,y curve reciprocity",
+    "polar-degree-eight B17 log x,P curve reciprocity",
+    "polar-degree-eight B17 log x,Q curve reciprocity",
+    "polar-degree-eight B17 log y,P curve reciprocity",
+    "polar-degree-eight B17 log y,Q curve reciprocity",
+    "polar-degree-eight B17 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B18 div x intersection",
+    "polar-degree-eight B18 div y intersection",
+    "polar-degree-eight B18 div P intersection",
+    "polar-degree-eight B18 div Q intersection",
+    "polar-degree-eight B18 log x,y curve reciprocity",
+    "polar-degree-eight B18 log x,P curve reciprocity",
+    "polar-degree-eight B18 log x,Q curve reciprocity",
+    "polar-degree-eight B18 log y,P curve reciprocity",
+    "polar-degree-eight B18 log y,Q curve reciprocity",
+    "polar-degree-eight B18 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B19 div x intersection",
+    "polar-degree-eight B19 div y intersection",
+    "polar-degree-eight B19 div P intersection",
+    "polar-degree-eight B19 div Q intersection",
+    "polar-degree-eight B19 log x,y curve reciprocity",
+    "polar-degree-eight B19 log x,P curve reciprocity",
+    "polar-degree-eight B19 log x,Q curve reciprocity",
+    "polar-degree-eight B19 log y,P curve reciprocity",
+    "polar-degree-eight B19 log y,Q curve reciprocity",
+    "polar-degree-eight B19 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B20 div x intersection",
+    "polar-degree-eight B20 div y intersection",
+    "polar-degree-eight B20 div P intersection",
+    "polar-degree-eight B20 div Q intersection",
+    "polar-degree-eight B20 log x,y curve reciprocity",
+    "polar-degree-eight B20 log x,P curve reciprocity",
+    "polar-degree-eight B20 log x,Q curve reciprocity",
+    "polar-degree-eight B20 log y,P curve reciprocity",
+    "polar-degree-eight B20 log y,Q curve reciprocity",
+    "polar-degree-eight B20 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B21 div x intersection",
+    "polar-degree-eight B21 div y intersection",
+    "polar-degree-eight B21 div P intersection",
+    "polar-degree-eight B21 div Q intersection",
+    "polar-degree-eight B21 log x,y curve reciprocity",
+    "polar-degree-eight B21 log x,P curve reciprocity",
+    "polar-degree-eight B21 log x,Q curve reciprocity",
+    "polar-degree-eight B21 log y,P curve reciprocity",
+    "polar-degree-eight B21 log y,Q curve reciprocity",
+    "polar-degree-eight B21 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "polar-degree-eight B22 div x intersection",
+    "polar-degree-eight B22 div y intersection",
+    "polar-degree-eight B22 div P intersection",
+    "polar-degree-eight B22 div Q intersection",
+    "polar-degree-eight B22 log x,y curve reciprocity",
+    "polar-degree-eight B22 log x,P curve reciprocity",
+    "polar-degree-eight B22 log x,Q curve reciprocity",
+    "polar-degree-eight B22 log y,P curve reciprocity",
+    "polar-degree-eight B22 log y,Q curve reciprocity",
+    "polar-degree-eight B22 log P,Q curve reciprocity",
+    "boundary-only x equation deliberately rejected",
+    "boundary-only y equation deliberately rejected",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "automorphism-2-2 L div x intersection",
+    "automorphism-2-2 L div y intersection",
+    "automorphism-2-2 L div P intersection",
+    "automorphism-2-2 L div Q intersection",
+    "automorphism-2-2 L log x,y curve reciprocity",
+    "automorphism-2-2 L log x,P curve reciprocity",
+    "automorphism-2-2 L log x,Q curve reciprocity",
+    "automorphism-2-2 L log y,P curve reciprocity",
+    "automorphism-2-2 L log y,Q curve reciprocity",
+    "automorphism-2-2 L log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "automorphism-2-2 B1 div x intersection",
+    "automorphism-2-2 B1 div y intersection",
+    "automorphism-2-2 B1 div P intersection",
+    "automorphism-2-2 B1 div Q intersection",
+    "automorphism-2-2 B1 log x,y curve reciprocity",
+    "automorphism-2-2 B1 log x,P curve reciprocity",
+    "automorphism-2-2 B1 log x,Q curve reciprocity",
+    "automorphism-2-2 B1 log y,P curve reciprocity",
+    "automorphism-2-2 B1 log y,Q curve reciprocity",
+    "automorphism-2-2 B1 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "automorphism-2-2 B2 div x intersection",
+    "automorphism-2-2 B2 div y intersection",
+    "automorphism-2-2 B2 div P intersection",
+    "automorphism-2-2 B2 div Q intersection",
+    "automorphism-2-2 B2 log x,y curve reciprocity",
+    "automorphism-2-2 B2 log x,P curve reciprocity",
+    "automorphism-2-2 B2 log x,Q curve reciprocity",
+    "automorphism-2-2 B2 log y,P curve reciprocity",
+    "automorphism-2-2 B2 log y,Q curve reciprocity",
+    "automorphism-2-2 B2 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "automorphism-2-2 B3 div x intersection",
+    "automorphism-2-2 B3 div y intersection",
+    "automorphism-2-2 B3 div P intersection",
+    "automorphism-2-2 B3 div Q intersection",
+    "automorphism-2-2 B3 log x,y curve reciprocity",
+    "automorphism-2-2 B3 log x,P curve reciprocity",
+    "automorphism-2-2 B3 log x,Q curve reciprocity",
+    "automorphism-2-2 B3 log y,P curve reciprocity",
+    "automorphism-2-2 B3 log y,Q curve reciprocity",
+    "automorphism-2-2 B3 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "automorphism-2-2 B4 div x intersection",
+    "automorphism-2-2 B4 div y intersection",
+    "automorphism-2-2 B4 div P intersection",
+    "automorphism-2-2 B4 div Q intersection",
+    "automorphism-2-2 B4 log x,y curve reciprocity",
+    "automorphism-2-2 B4 log x,P curve reciprocity",
+    "automorphism-2-2 B4 log x,Q curve reciprocity",
+    "automorphism-2-2 B4 log y,P curve reciprocity",
+    "automorphism-2-2 B4 log y,Q curve reciprocity",
+    "automorphism-2-2 B4 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "automorphism-2-2 B5 div x intersection",
+    "automorphism-2-2 B5 div y intersection",
+    "automorphism-2-2 B5 div P intersection",
+    "automorphism-2-2 B5 div Q intersection",
+    "automorphism-2-2 B5 log x,y curve reciprocity",
+    "automorphism-2-2 B5 log x,P curve reciprocity",
+    "automorphism-2-2 B5 log x,Q curve reciprocity",
+    "automorphism-2-2 B5 log y,P curve reciprocity",
+    "automorphism-2-2 B5 log y,Q curve reciprocity",
+    "automorphism-2-2 B5 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "automorphism-2-2 B6 div x intersection",
+    "automorphism-2-2 B6 div y intersection",
+    "automorphism-2-2 B6 div P intersection",
+    "automorphism-2-2 B6 div Q intersection",
+    "automorphism-2-2 B6 log x,y curve reciprocity",
+    "automorphism-2-2 B6 log x,P curve reciprocity",
+    "automorphism-2-2 B6 log x,Q curve reciprocity",
+    "automorphism-2-2 B6 log y,P curve reciprocity",
+    "automorphism-2-2 B6 log y,Q curve reciprocity",
+    "automorphism-2-2 B6 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "automorphism-2-2 B7 div x intersection",
+    "automorphism-2-2 B7 div y intersection",
+    "automorphism-2-2 B7 div P intersection",
+    "automorphism-2-2 B7 div Q intersection",
+    "automorphism-2-2 B7 log x,y curve reciprocity",
+    "automorphism-2-2 B7 log x,P curve reciprocity",
+    "automorphism-2-2 B7 log x,Q curve reciprocity",
+    "automorphism-2-2 B7 log y,P curve reciprocity",
+    "automorphism-2-2 B7 log y,Q curve reciprocity",
+    "automorphism-2-2 B7 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "automorphism-2-2 B8 div x intersection",
+    "automorphism-2-2 B8 div y intersection",
+    "automorphism-2-2 B8 div P intersection",
+    "automorphism-2-2 B8 div Q intersection",
+    "automorphism-2-2 B8 log x,y curve reciprocity",
+    "automorphism-2-2 B8 log x,P curve reciprocity",
+    "automorphism-2-2 B8 log x,Q curve reciprocity",
+    "automorphism-2-2 B8 log y,P curve reciprocity",
+    "automorphism-2-2 B8 log y,Q curve reciprocity",
+    "automorphism-2-2 B8 log P,Q curve reciprocity",
+    "boundary-only x equation deliberately rejected",
+    "boundary-only y equation deliberately rejected",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "no common dicritical node in these controls",
+    "dicritical restriction degree one",
+    "no common dicritical node in these controls",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 L div x intersection",
+    "triangular-5 L div y intersection",
+    "triangular-5 L div P intersection",
+    "triangular-5 L div Q intersection",
+    "triangular-5 L log x,y curve reciprocity",
+    "triangular-5 L log x,P curve reciprocity",
+    "triangular-5 L log x,Q curve reciprocity",
+    "triangular-5 L log y,P curve reciprocity",
+    "triangular-5 L log y,Q curve reciprocity",
+    "triangular-5 L log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B1 div x intersection",
+    "triangular-5 B1 div y intersection",
+    "triangular-5 B1 div P intersection",
+    "triangular-5 B1 div Q intersection",
+    "triangular-5 B1 log x,y curve reciprocity",
+    "triangular-5 B1 log x,P curve reciprocity",
+    "triangular-5 B1 log x,Q curve reciprocity",
+    "triangular-5 B1 log y,P curve reciprocity",
+    "triangular-5 B1 log y,Q curve reciprocity",
+    "triangular-5 B1 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B2 div x intersection",
+    "triangular-5 B2 div y intersection",
+    "triangular-5 B2 div P intersection",
+    "triangular-5 B2 div Q intersection",
+    "triangular-5 B2 log x,y curve reciprocity",
+    "triangular-5 B2 log x,P curve reciprocity",
+    "triangular-5 B2 log x,Q curve reciprocity",
+    "triangular-5 B2 log y,P curve reciprocity",
+    "triangular-5 B2 log y,Q curve reciprocity",
+    "triangular-5 B2 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B3 div x intersection",
+    "triangular-5 B3 div y intersection",
+    "triangular-5 B3 div P intersection",
+    "triangular-5 B3 div Q intersection",
+    "triangular-5 B3 log x,y curve reciprocity",
+    "triangular-5 B3 log x,P curve reciprocity",
+    "triangular-5 B3 log x,Q curve reciprocity",
+    "triangular-5 B3 log y,P curve reciprocity",
+    "triangular-5 B3 log y,Q curve reciprocity",
+    "triangular-5 B3 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B4 div x intersection",
+    "triangular-5 B4 div y intersection",
+    "triangular-5 B4 div P intersection",
+    "triangular-5 B4 div Q intersection",
+    "triangular-5 B4 log x,y curve reciprocity",
+    "triangular-5 B4 log x,P curve reciprocity",
+    "triangular-5 B4 log x,Q curve reciprocity",
+    "triangular-5 B4 log y,P curve reciprocity",
+    "triangular-5 B4 log y,Q curve reciprocity",
+    "triangular-5 B4 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B5 div x intersection",
+    "triangular-5 B5 div y intersection",
+    "triangular-5 B5 div P intersection",
+    "triangular-5 B5 div Q intersection",
+    "triangular-5 B5 log x,y curve reciprocity",
+    "triangular-5 B5 log x,P curve reciprocity",
+    "triangular-5 B5 log x,Q curve reciprocity",
+    "triangular-5 B5 log y,P curve reciprocity",
+    "triangular-5 B5 log y,Q curve reciprocity",
+    "triangular-5 B5 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B6 div x intersection",
+    "triangular-5 B6 div y intersection",
+    "triangular-5 B6 div P intersection",
+    "triangular-5 B6 div Q intersection",
+    "triangular-5 B6 log x,y curve reciprocity",
+    "triangular-5 B6 log x,P curve reciprocity",
+    "triangular-5 B6 log x,Q curve reciprocity",
+    "triangular-5 B6 log y,P curve reciprocity",
+    "triangular-5 B6 log y,Q curve reciprocity",
+    "triangular-5 B6 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B7 div x intersection",
+    "triangular-5 B7 div y intersection",
+    "triangular-5 B7 div P intersection",
+    "triangular-5 B7 div Q intersection",
+    "triangular-5 B7 log x,y curve reciprocity",
+    "triangular-5 B7 log x,P curve reciprocity",
+    "triangular-5 B7 log x,Q curve reciprocity",
+    "triangular-5 B7 log y,P curve reciprocity",
+    "triangular-5 B7 log y,Q curve reciprocity",
+    "triangular-5 B7 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B8 div x intersection",
+    "triangular-5 B8 div y intersection",
+    "triangular-5 B8 div P intersection",
+    "triangular-5 B8 div Q intersection",
+    "triangular-5 B8 log x,y curve reciprocity",
+    "triangular-5 B8 log x,P curve reciprocity",
+    "triangular-5 B8 log x,Q curve reciprocity",
+    "triangular-5 B8 log y,P curve reciprocity",
+    "triangular-5 B8 log y,Q curve reciprocity",
+    "triangular-5 B8 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B9 div x intersection",
+    "triangular-5 B9 div y intersection",
+    "triangular-5 B9 div P intersection",
+    "triangular-5 B9 div Q intersection",
+    "triangular-5 B9 log x,y curve reciprocity",
+    "triangular-5 B9 log x,P curve reciprocity",
+    "triangular-5 B9 log x,Q curve reciprocity",
+    "triangular-5 B9 log y,P curve reciprocity",
+    "triangular-5 B9 log y,Q curve reciprocity",
+    "triangular-5 B9 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B10 div x intersection",
+    "triangular-5 B10 div y intersection",
+    "triangular-5 B10 div P intersection",
+    "triangular-5 B10 div Q intersection",
+    "triangular-5 B10 log x,y curve reciprocity",
+    "triangular-5 B10 log x,P curve reciprocity",
+    "triangular-5 B10 log x,Q curve reciprocity",
+    "triangular-5 B10 log y,P curve reciprocity",
+    "triangular-5 B10 log y,Q curve reciprocity",
+    "triangular-5 B10 log P,Q curve reciprocity",
+    "effective affine zero intersection",
+    "effective affine zero intersection",
+    "triangular-5 B11 div x intersection",
+    "triangular-5 B11 div y intersection",
+    "triangular-5 B11 div P intersection",
+    "triangular-5 B11 div Q intersection",
+    "triangular-5 B11 log x,y curve reciprocity",
+    "triangular-5 B11 log x,P curve reciprocity",
+    "triangular-5 B11 log x,Q curve reciprocity",
+    "triangular-5 B11 log y,P curve reciprocity",
+    "triangular-5 B11 log y,Q curve reciprocity",
+    "triangular-5 B11 log P,Q curve reciprocity",
+    "boundary-only x equation deliberately rejected",
+    "boundary-only y equation deliberately rejected"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "read_base": "1e859988ad1ac5a1b9f508359e59d15786f1316d",
+  "final_head": "51bda350e19a8278446303b522003f79eaf6aed2",
+  "scope": "author-only exact QQ controls and complete written residue/index derivations; not independent review",
+  "commands": [
+    "/Users/ert/proj/jc2/.venv/bin/python research/experiments/source-first/parshin-infinity-ledger-20261021/check.py",
+    "/Users/ert/proj/jc2/.venv/bin/python research/experiments/source-first/parshin-infinity-ledger-20261021/logarithmic.py"
+  ],
+  "coefficient_field": "QQ, with the universal written arguments over C",
+  "variable_order": "(x,y) original source; (u,v) local charts, u transverse; (s,y) inverse-shear source; (t,z) residue chart",
+  "denominators": "rational function computations in QQ(u,v); homogeneous tuples cleared and divided by their full gcd",
+  "exceptional_cases": "dicritical CS is undefined; missing e=1 retained; no finite bound is universalized",
+  "files_sha256": {
+    "G0-sheared.json": "d5abafa950ddbb62d7b52fb422b6dffd507933bcc07eeffb0ef2ceba0ded2450",
+    "automorphism-2-2.json": "43e17ac2bbbeec703fee6198648cfdbabdccc7f507899c0f5273a136399ecee8",
+    "check.py": "5a5dbb56f547e46896ed47a5b5565a3277d4327cfb226589af2864943698d57a",
+    "checks.json": "43aa630d745f447e7c025808424e1d70b8da14721cd6fb152ca2f2ab8979bac4",
+    "freeze.py": "31cd2967ab2293244ddf75d407563202b175ebedeb47ebdbb40912a8b5646f1c",
+    "logarithmic.json": "22fad0f9d16e756b47d15e415b932861f61b173b90dedd93e64543373988a186",
+    "logarithmic.py": "02f489bad9ef27c5db8701b98f89379fe610090ba2bd1752b4233af62b10d178",
+    "polar-degree-eight.json": "865f7a40d834e8343f7bfdcd32678694c703042d293826d15d8f2a62746b0906",
+    "result.md": "648e2275bd1c45e36f73e05dfd00a4a8101c93d956fd3ce49a726a7147d5e537",
+    "triangular-5.json": "8735a9ed173a00486dfdd9c810d3ac64e86ed64e1d6a296c66c5a5c6c2f82048"
+  },
+  "read_sources": {
+    "PLAN.md": {
+      "base_sha256": "34e3639edbea49ea0866eba460c3d33272eba016eaa86a976fc1e22429b62f69",
+      "present_at_base": true,
+      "final_snapshot_sha256": "bda0708398c6e3145d3ff0ff12fe40cc971c9ded0c1fbcdf5146cc5502e386a4",
+      "unchanged": false
+    },
+    "docs/target.md": {
+      "base_sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "present_at_base": true,
+      "final_snapshot_sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "unchanged": true
+    },
+    "docs/agent/mathematical-contract.md": {
+      "base_sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "present_at_base": true,
+      "final_snapshot_sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "unchanged": true
+    },
+    "docs/agent/rules.md": {
+      "base_sha256": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+      "present_at_base": true,
+      "final_snapshot_sha256": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+      "unchanged": true
+    },
+    "docs/agent/repo-safety.md": {
+      "base_sha256": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0",
+      "present_at_base": true,
+      "final_snapshot_sha256": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0",
+      "unchanged": true
+    },
+    "docs/obstructions.md": {
+      "base_sha256": "d41ae1ec5449fb467724b7f1532f74f58bf7755281d01b6211c5051fdf67fa3c",
+      "present_at_base": true,
+      "final_snapshot_sha256": "d41ae1ec5449fb467724b7f1532f74f58bf7755281d01b6211c5051fdf67fa3c",
+      "unchanged": true
+    },
+    "docs/discovery-queue.json": {
+      "base_sha256": "c49fa991ba6b1d0baf8acc49db1b1db081b929cc85f41d1c67cfcdef34ffb3b9",
+      "present_at_base": true,
+      "final_snapshot_sha256": "7e7c87102c6151c51abac311b1f89051888802982ce3ee9a98aefc8a85c9f7bd",
+      "unchanged": false
+    },
+    "docs/global-mechanism-ideas-20261021.md": {
+      "base_sha256": "7c39e33e791616c347db5135c29ec0d2b99018d3a26e596280466dc8ea352515",
+      "present_at_base": true,
+      "final_snapshot_sha256": "4fada945a9eb0fb98af8fba3cc824c6d65926a3ce1a04c90cf2706e26c41b738",
+      "unchanged": false
+    },
+    "docs/control-normalization.md": {
+      "base_sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "present_at_base": true,
+      "final_snapshot_sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "unchanged": true
+    },
+    "research/coord-20260926/idea-bank/B0.jsonl": {
+      "base_sha256": "3bde45ac642edc223101c73b44d8cf35d787c51835a6eee170cd62a72be059c9",
+      "present_at_base": true,
+      "final_snapshot_sha256": "3bde45ac642edc223101c73b44d8cf35d787c51835a6eee170cd62a72be059c9",
+      "unchanged": true
+    },
+    "research/experiments/source-first/reciprocity-ledger-20261021/result.md": {
+      "base_sha256": "64018e48c6c7336490a2fdbeb56aed2ade10cfd0f4193e40bd1957d28ea29bef",
+      "present_at_base": true,
+      "final_snapshot_sha256": "64018e48c6c7336490a2fdbeb56aed2ade10cfd0f4193e40bd1957d28ea29bef",
+      "unchanged": true
+    },
+    "research/experiments/source-first/boundary-defect-transport-20261021/result.md": {
+      "base_sha256": "07d17c399aada6752416f40e70085d6302be6b7343e90853b8cd8d86b476b437",
+      "present_at_base": true,
+      "final_snapshot_sha256": "07d17c399aada6752416f40e70085d6302be6b7343e90853b8cd8d86b476b437",
+      "unchanged": true
+    },
+    "research/experiments/cross-library/polar-unit-realizability-20261007/result.md": {
+      "base_sha256": "69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859",
+      "present_at_base": true,
+      "final_snapshot_sha256": "69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859",
+      "unchanged": true
+    },
+    "research/experiments/cross-library/parshin-polynomial-residue-no-go-20261021/result.md": {
+      "base_sha256": null,
+      "present_at_base": false,
+      "final_snapshot_sha256": "fc18e0c8b1e421eca5510da2b8389049355e066be09936b5b87972921abda7c8",
+      "unchanged": false
+    }
+  },
+  "excluded_manifest_files": [
+    "freeze.json",
+    "handoff.md"
+  ],
+  "exclusion_reason": "handoff records freeze.json hash; including it would create a circular digest"
+}

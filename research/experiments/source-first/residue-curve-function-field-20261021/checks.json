@@ -1,0 +1,911 @@
+{
+  "status": "VERIFIED",
+  "count": 123,
+  "families": [
+    {
+      "M": 2,
+      "a": 4,
+      "d": 2,
+      "e": 3,
+      "p": 2,
+      "q": 3,
+      "f": 1,
+      "depth": 2,
+      "defect_order": 3,
+      "image": "singular cusp"
+    },
+    {
+      "M": 3,
+      "a": 6,
+      "d": 3,
+      "e": 4,
+      "p": 2,
+      "q": 5,
+      "f": 1,
+      "depth": 2,
+      "defect_order": 3,
+      "image": "singular cusp"
+    },
+    {
+      "M": 4,
+      "a": 6,
+      "d": 2,
+      "e": 3,
+      "p": 2,
+      "q": 3,
+      "f": 1,
+      "depth": 2,
+      "defect_order": 3,
+      "image": "singular cusp"
+    },
+    {
+      "M": 2,
+      "a": 3,
+      "d": 1,
+      "e": 2,
+      "p": 2,
+      "q": 1,
+      "f": 1,
+      "depth": 2,
+      "defect_order": 3,
+      "image": "smooth"
+    },
+    {
+      "M": 1,
+      "a": 2,
+      "d": 1,
+      "e": 2,
+      "p": 2,
+      "q": 1,
+      "f": 1,
+      "depth": 2,
+      "defect_order": 3,
+      "image": "smooth"
+    },
+    {
+      "M": 2,
+      "a": 6,
+      "d": 2,
+      "e": 5,
+      "p": 4,
+      "q": 14,
+      "f": 2,
+      "depth": 2,
+      "defect_order": 3,
+      "image": "singular cusp"
+    }
+  ],
+  "checks": [
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial normalization",
+      "M": 2,
+      "a": 4,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full sharp source wedge",
+      "M": 2,
+      "a": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "birational inverse chart",
+      "M": 2,
+      "a": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "complete binomial cancellation identity",
+      "M": 2,
+      "a": 4,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "volume correction at requested order",
+      "M": 2,
+      "a": 4,
+      "p": 2,
+      "depth": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative residue powers are actual polynomials",
+      "M": 2,
+      "a": 4,
+      "p": 2,
+      "j": 2,
+      "margin": 0
+    },
+    {
+      "status": "VERIFIED",
+      "name": "both outputs literal source polynomials",
+      "M": 2,
+      "a": 4,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization P error",
+      "M": 2,
+      "a": 4,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization Q error",
+      "M": 2,
+      "a": 4,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialized Keller order",
+      "M": 2,
+      "a": 4,
+      "p": 2,
+      "order": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual image normal equation index",
+      "M": 2,
+      "a": 4,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "irreducible monomial image equation",
+      "M": 2,
+      "a": 4,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "non-Keller modification preserves depth",
+      "M": 2,
+      "a": 4,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated sign rejected",
+      "M": 2,
+      "a": 4,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated omitted last binomial term rejected",
+      "M": 2,
+      "a": 4,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial normalization",
+      "M": 3,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full sharp source wedge",
+      "M": 3,
+      "a": 6
+    },
+    {
+      "status": "VERIFIED",
+      "name": "birational inverse chart",
+      "M": 3,
+      "a": 6
+    },
+    {
+      "status": "VERIFIED",
+      "name": "complete binomial cancellation identity",
+      "M": 3,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "volume correction at requested order",
+      "M": 3,
+      "a": 6,
+      "p": 2,
+      "depth": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative residue powers are actual polynomials",
+      "M": 3,
+      "a": 6,
+      "p": 2,
+      "j": 3,
+      "margin": 0
+    },
+    {
+      "status": "VERIFIED",
+      "name": "both outputs literal source polynomials",
+      "M": 3,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization P error",
+      "M": 3,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization Q error",
+      "M": 3,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialized Keller order",
+      "M": 3,
+      "a": 6,
+      "p": 2,
+      "order": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual image normal equation index",
+      "M": 3,
+      "a": 6,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "irreducible monomial image equation",
+      "M": 3,
+      "a": 6,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "non-Keller modification preserves depth",
+      "M": 3,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated sign rejected",
+      "M": 3,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated omitted last binomial term rejected",
+      "M": 3,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial normalization",
+      "M": 4,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full sharp source wedge",
+      "M": 4,
+      "a": 6
+    },
+    {
+      "status": "VERIFIED",
+      "name": "birational inverse chart",
+      "M": 4,
+      "a": 6
+    },
+    {
+      "status": "VERIFIED",
+      "name": "complete binomial cancellation identity",
+      "M": 4,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "volume correction at requested order",
+      "M": 4,
+      "a": 6,
+      "p": 2,
+      "depth": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative residue powers are actual polynomials",
+      "M": 4,
+      "a": 6,
+      "p": 2,
+      "j": 2,
+      "margin": 0
+    },
+    {
+      "status": "VERIFIED",
+      "name": "both outputs literal source polynomials",
+      "M": 4,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization P error",
+      "M": 4,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization Q error",
+      "M": 4,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialized Keller order",
+      "M": 4,
+      "a": 6,
+      "p": 2,
+      "order": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual image normal equation index",
+      "M": 4,
+      "a": 6,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "irreducible monomial image equation",
+      "M": 4,
+      "a": 6,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "non-Keller modification preserves depth",
+      "M": 4,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated sign rejected",
+      "M": 4,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated omitted last binomial term rejected",
+      "M": 4,
+      "a": 6,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial normalization",
+      "M": 2,
+      "a": 3,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full sharp source wedge",
+      "M": 2,
+      "a": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "birational inverse chart",
+      "M": 2,
+      "a": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "complete binomial cancellation identity",
+      "M": 2,
+      "a": 3,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "volume correction at requested order",
+      "M": 2,
+      "a": 3,
+      "p": 2,
+      "depth": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative residue powers are actual polynomials",
+      "M": 2,
+      "a": 3,
+      "p": 2,
+      "j": 1,
+      "margin": 0
+    },
+    {
+      "status": "VERIFIED",
+      "name": "both outputs literal source polynomials",
+      "M": 2,
+      "a": 3,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization P error",
+      "M": 2,
+      "a": 3,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization Q error",
+      "M": 2,
+      "a": 3,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialized Keller order",
+      "M": 2,
+      "a": 3,
+      "p": 2,
+      "order": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual image normal equation index",
+      "M": 2,
+      "a": 3,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "irreducible monomial image equation",
+      "M": 2,
+      "a": 3,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "non-Keller modification preserves depth",
+      "M": 2,
+      "a": 3,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated sign rejected",
+      "M": 2,
+      "a": 3,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated omitted last binomial term rejected",
+      "M": 2,
+      "a": 3,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial normalization",
+      "M": 1,
+      "a": 2,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full sharp source wedge",
+      "M": 1,
+      "a": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "birational inverse chart",
+      "M": 1,
+      "a": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "complete binomial cancellation identity",
+      "M": 1,
+      "a": 2,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "volume correction at requested order",
+      "M": 1,
+      "a": 2,
+      "p": 2,
+      "depth": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative residue powers are actual polynomials",
+      "M": 1,
+      "a": 2,
+      "p": 2,
+      "j": 1,
+      "margin": 0
+    },
+    {
+      "status": "VERIFIED",
+      "name": "both outputs literal source polynomials",
+      "M": 1,
+      "a": 2,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization P error",
+      "M": 1,
+      "a": 2,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization Q error",
+      "M": 1,
+      "a": 2,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialized Keller order",
+      "M": 1,
+      "a": 2,
+      "p": 2,
+      "order": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual image normal equation index",
+      "M": 1,
+      "a": 2,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "irreducible monomial image equation",
+      "M": 1,
+      "a": 2,
+      "p": 2,
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "non-Keller modification preserves depth",
+      "M": 1,
+      "a": 2,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated sign rejected",
+      "M": 1,
+      "a": 2,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated omitted last binomial term rejected",
+      "M": 1,
+      "a": 2,
+      "p": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonzero binomial normalization",
+      "M": 2,
+      "a": 6,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full sharp source wedge",
+      "M": 2,
+      "a": 6
+    },
+    {
+      "status": "VERIFIED",
+      "name": "birational inverse chart",
+      "M": 2,
+      "a": 6
+    },
+    {
+      "status": "VERIFIED",
+      "name": "complete binomial cancellation identity",
+      "M": 2,
+      "a": 6,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "volume correction at requested order",
+      "M": 2,
+      "a": 6,
+      "p": 4,
+      "depth": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative residue powers are actual polynomials",
+      "M": 2,
+      "a": 6,
+      "p": 4,
+      "j": 4,
+      "margin": 0
+    },
+    {
+      "status": "VERIFIED",
+      "name": "both outputs literal source polynomials",
+      "M": 2,
+      "a": 6,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization P error",
+      "M": 2,
+      "a": 6,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialization Q error",
+      "M": 2,
+      "a": 6,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "polynomialized Keller order",
+      "M": 2,
+      "a": 6,
+      "p": 4,
+      "order": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual image normal equation index",
+      "M": 2,
+      "a": 6,
+      "p": 4,
+      "f": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "irreducible monomial image equation",
+      "M": 2,
+      "a": 6,
+      "p": 4,
+      "f": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "non-Keller modification preserves depth",
+      "M": 2,
+      "a": 6,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated sign rejected",
+      "M": 2,
+      "a": 6,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated omitted last binomial term rejected",
+      "M": 2,
+      "a": 6,
+      "p": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "direct original-source differentiation oracle"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "direct source oracle rejects sign mutation"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "cusp transverse coefficient second layer"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual gradient factor balances residue differential"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "deliberately replacing cusp gradient by a unit rejected"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "prior sharp coprime and balanced family retained",
+      "a": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "prior sharp family index",
+      "a": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "prior sharp coprime and balanced family retained",
+      "a": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "prior sharp family index",
+      "a": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "balanced noncoprime first layer pole mismatch"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Theorem A family retained",
+      "M": 2,
+      "a": 4,
+      "e": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Theorem A outside rejected sharp case",
+      "M": 2,
+      "a": 4,
+      "e": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Theorem A family retained",
+      "M": 2,
+      "a": 2,
+      "e": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Theorem A outside rejected sharp case",
+      "M": 2,
+      "a": 2,
+      "e": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Theorem A family retained",
+      "M": 4,
+      "a": 2,
+      "e": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Theorem A outside rejected sharp case",
+      "M": 4,
+      "a": 2,
+      "e": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Theorem A family retained",
+      "M": 6,
+      "a": 4,
+      "e": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Theorem A outside rejected sharp case",
+      "M": 6,
+      "a": 4,
+      "e": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "genuine automorphism Jacobian",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism four inverse identities no missing prime",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "genuine automorphism Jacobian",
+      "m": 3,
+      "k": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism four inverse identities no missing prime",
+      "m": 3,
+      "k": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "genuine automorphism Jacobian",
+      "m": 5,
+      "k": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism four inverse identities no missing prime",
+      "m": 5,
+      "k": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonconstant Jacobian residue negative control"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "three-variable original polynomial Keller identity"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "three-variable actual normalization chart"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "three-variable full source volume order one e two"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "three-variable pair theta nonconstant residue two parameters"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Riemann Hurwitz cover ledger",
+      "f": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Riemann Hurwitz cover ledger",
+      "f": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Riemann Hurwitz cover ledger",
+      "f": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Riemann Hurwitz cover ledger",
+      "f": 5
+    }
+  ],
+  "limits": "Author exact checks only; universal proofs in result.md; no independent review."
+}

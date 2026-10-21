@@ -70,12 +70,12 @@
     {
       "id": "parshin-residue-ledger",
       "kind": "explore",
-      "state": "ready",
+      "state": "parked",
       "after": [
         "reciprocity-ledger"
       ],
       "question": "On one compactification of Spec A over P^2 with all affine missing primes E and all curves W over target infinity, do Parshin's two-dimensional reciprocity laws for non-exact logarithmic forms dlog f^dlog h (f,h defining boundary curves, x,y marks retained) or higher tame symbols give a relation between E-data and W-data at the points where E meets W that a surviving mixed-sign profile violates? Target the slack located by reciprocity-ledger-20261021: the infinity compensation Theta=2Delta_inf-r of the level-curve pencil, i.e. flags at points where boundary curves meet the source line at infinity.",
-      "next_step": "Polynomial forms g dx^dy are exact and have zero residue at every flag (PR #37, research/experiments/cross-library/parshin-polynomial-residue-no-go-20261021); use only non-exact logarithmic forms or tame symbols. After the reciprocity ledger: write both laws exactly; include the Euler-Jacobi residue at infinity as a column; verify on the G0 a=1 and degree-eight polar-unit controls; check the three-variable Keller map, which the law must not exclude. First reduce log-form residues to the principal-divisor identities (div f).D=0 for f in {x,y,P,Q} in ONE compactification, and test whether the x,y equations bound boundary self-intersections or Theta beyond the single-pencil relation in docs/obstructions.md.",
+      "next_step": "Parked: reduces to principal-divisor identities; adjacent pole sum uncontrolled (parshin-infinity-ledger-20261021). Reopen only with a source-forced bound on sum_(D adjacent E) v_D(x).",
       "stop_when": "A reviewed restriction removing a nonempty profile class, an exact located balancing term, or the laws reduce to the transport/Riemann-Hurwitz identity, in which case park. Strategy is hypothesis, not evidence.",
       "context": [
         "PLAN.md",
@@ -92,9 +92,9 @@
     {
       "id": "residue-curve-function-field",
       "kind": "explore",
-      "state": "ready",
+      "state": "done",
       "question": "At a mixed-sign affine missing prime E of a hypothetical Keller pair, do the leading-order identities, written in the residue function field k(E) through the weight-zero residue theta, together with Riemann-Hurwitz or Mason-Stothers on the compact curve E-bar, exclude the open case e=a-M+1 (gcd(M,a)>1) or profiles with residue degree f>1 that Theorem A does not realize?",
-      "next_step": "Start from Theorem B's mechanism (research/experiments/source-first/unconditional-realization-20261021/result.md section 3); test any claimed restriction against Theorem A's realizing families, which it must not exclude, and against the three-variable map.",
+      "next_step": "Done: sharp layer realized non-Keller; smooth-image exclusion claimed, author-only, archive novelty unchecked (residue-curve-function-field-20261021).",
       "stop_when": "A reviewed restriction removing a nonempty profile class; a realizing non-Keller family for the open case; or a precisely located obstruction.",
       "context": [
         "PLAN.md",

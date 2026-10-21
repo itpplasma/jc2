@@ -1,0 +1,777 @@
+{
+  "name": "automorphism-2-2",
+  "P": "x + y**2",
+  "Q": "y + (x + y**2)**2",
+  "J": "1",
+  "comparison_pencil": {
+    "H": "P-Q",
+    "level": "-2",
+    "degree": 4,
+    "Delta_infinity": 3,
+    "r": "1",
+    "Theta": "5"
+  },
+  "centers": [
+    {
+      "new": "B1",
+      "on": "L",
+      "other": null,
+      "parameter": "0",
+      "chart": "birth",
+      "X": "1/u",
+      "Y": "v/u",
+      "curve_multiplicity": 2,
+      "delta_increment": 1
+    },
+    {
+      "new": "B2",
+      "on": "B1",
+      "other": "L",
+      "parameter": "0",
+      "chart": "reciprocal",
+      "X": "1/(u*v)",
+      "Y": "1/v",
+      "curve_multiplicity": 2,
+      "delta_increment": 1
+    },
+    {
+      "new": "B3",
+      "on": "B2",
+      "other": null,
+      "parameter": "-1",
+      "chart": "birth",
+      "X": "1/(u**2*v)",
+      "Y": "1/(u*v)",
+      "curve_multiplicity": 2,
+      "delta_increment": 1
+    },
+    {
+      "new": "B4",
+      "on": "B3",
+      "other": null,
+      "parameter": "0",
+      "chart": "birth",
+      "X": "1/(u**3*v - u**2)",
+      "Y": "1/(u**2*v - u)",
+      "curve_multiplicity": 1,
+      "delta_increment": 0
+    },
+    {
+      "new": "B5",
+      "on": "B4",
+      "other": "B3",
+      "parameter": "0",
+      "chart": "reciprocal",
+      "X": "1/(u**4*v**3 - u**2*v**2)",
+      "Y": "1/(u**3*v**2 - u*v)",
+      "curve_multiplicity": 1,
+      "delta_increment": 0
+    },
+    {
+      "new": "B6",
+      "on": "B5",
+      "other": null,
+      "parameter": "1",
+      "chart": "birth",
+      "X": "1/(u**7*v**3 - u**4*v**2)",
+      "Y": "1/(u**5*v**2 - u**2*v)",
+      "curve_multiplicity": 1,
+      "delta_increment": 0
+    },
+    {
+      "new": "B7",
+      "on": "B6",
+      "other": null,
+      "parameter": "-1",
+      "chart": "birth",
+      "X": "1/(u**10*v**3 + 3*u**9*v**2 + 3*u**8*v + u**7 - u**6*v**2 - 2*u**5*v - u**4)",
+      "Y": "1/(u**7*v**2 + 2*u**6*v + u**5 - u**3*v - u**2)",
+      "curve_multiplicity": 1,
+      "delta_increment": 0
+    },
+    {
+      "new": "B8",
+      "on": "B6",
+      "other": null,
+      "parameter": "0",
+      "chart": "birth",
+      "X": "1/(u**10*v**3 + 3*u**9*v**2 + 3*u**8*v + u**7 - u**6*v**2 - 2*u**5*v - u**4)",
+      "Y": "1/(u**7*v**2 + 2*u**6*v + u**5 - u**3*v - u**2)",
+      "curve_multiplicity": 0,
+      "delta_increment": 0
+    }
+  ],
+  "components": [
+    {
+      "component": "L",
+      "kind": "infinity-contracted",
+      "self_intersection": "-1",
+      "v_x": -1,
+      "v_y": -1,
+      "k": -3,
+      "j": 0,
+      "tangency": 5,
+      "target": [
+        "0",
+        "1",
+        "0"
+      ],
+      "P": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 2,
+        "leading": "v**(-2)",
+        "raw_differential_order": -3
+      },
+      "Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 4,
+        "leading": "v**(-4)",
+        "raw_differential_order": -5
+      },
+      "H=P-Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 4,
+        "leading": "-1/v**4",
+        "raw_differential_order": -5
+      },
+      "total_CS_sums": {
+        "P": "-1",
+        "Q": "-1"
+      },
+      "extra_CS": {
+        "P": [],
+        "Q": []
+      },
+      "dicritical_tangency_totals": {
+        "P": "0",
+        "Q": "0"
+      },
+      "extra_tangencies": {}
+    },
+    {
+      "component": "B1",
+      "kind": "infinity-contracted",
+      "self_intersection": -2,
+      "v_x": -1,
+      "v_y": 0,
+      "k": -2,
+      "j": 0,
+      "tangency": 3,
+      "target": [
+        "0",
+        "1",
+        "0"
+      ],
+      "P": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "1",
+        "raw_differential_order": -2
+      },
+      "Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 2,
+        "leading": "1",
+        "raw_differential_order": -3
+      },
+      "H=P-Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 2,
+        "leading": "-1",
+        "raw_differential_order": -3
+      },
+      "total_CS_sums": {
+        "P": "-2",
+        "Q": "-2"
+      },
+      "extra_CS": {
+        "P": [],
+        "Q": []
+      },
+      "dicritical_tangency_totals": {
+        "P": "0",
+        "Q": "0"
+      },
+      "extra_tangencies": {}
+    },
+    {
+      "component": "B2",
+      "kind": "infinity-contracted",
+      "self_intersection": -2,
+      "v_x": -2,
+      "v_y": -1,
+      "k": -4,
+      "j": 0,
+      "tangency": 4,
+      "target": [
+        "0",
+        "1",
+        "0"
+      ],
+      "P": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 2,
+        "leading": "v**2/(v + 1)",
+        "raw_differential_order": -3
+      },
+      "Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 4,
+        "leading": "v**4/(v**2 + 2*v + 1)",
+        "raw_differential_order": -5
+      },
+      "H=P-Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 4,
+        "leading": "-v**4/(v**2 + 2*v + 1)",
+        "raw_differential_order": -5
+      },
+      "total_CS_sums": {
+        "P": "-2",
+        "Q": "-2"
+      },
+      "extra_CS": {
+        "P": [],
+        "Q": []
+      },
+      "dicritical_tangency_totals": {
+        "P": "0",
+        "Q": "0"
+      },
+      "extra_tangencies": {}
+    },
+    {
+      "component": "B3",
+      "kind": "infinity-contracted",
+      "self_intersection": -3,
+      "v_x": -2,
+      "v_y": -1,
+      "k": -3,
+      "j": 0,
+      "tangency": 2,
+      "target": [
+        "0",
+        "1",
+        "0"
+      ],
+      "P": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "1/v",
+        "raw_differential_order": -2
+      },
+      "Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 2,
+        "leading": "v**(-2)",
+        "raw_differential_order": -3
+      },
+      "H=P-Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 2,
+        "leading": "-1/v**2",
+        "raw_differential_order": -3
+      },
+      "total_CS_sums": {
+        "P": "-3",
+        "Q": "-3"
+      },
+      "extra_CS": {
+        "P": [],
+        "Q": []
+      },
+      "dicritical_tangency_totals": {
+        "P": "0",
+        "Q": "0"
+      },
+      "extra_tangencies": {}
+    },
+    {
+      "component": "B4",
+      "kind": "infinity-contracted",
+      "self_intersection": -2,
+      "v_x": -2,
+      "v_y": -1,
+      "k": -2,
+      "j": 0,
+      "tangency": 0,
+      "target": [
+        "0",
+        "-1",
+        "0"
+      ],
+      "P": {
+        "type": "dicritical",
+        "restriction": "v",
+        "raw_differential_order": 0
+      },
+      "Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "-1",
+        "raw_differential_order": -2
+      },
+      "H=P-Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "1",
+        "raw_differential_order": -2
+      },
+      "total_CS_sums": {
+        "P": "0",
+        "Q": "-2"
+      },
+      "extra_CS": {
+        "Q": []
+      },
+      "dicritical_tangency_totals": {
+        "P": "0",
+        "Q": "0"
+      },
+      "extra_tangencies": {
+        "P": []
+      }
+    },
+    {
+      "component": "B5",
+      "kind": "infinity-contracted",
+      "self_intersection": -2,
+      "v_x": -4,
+      "v_y": -2,
+      "k": -4,
+      "j": 0,
+      "tangency": 1,
+      "target": [
+        "0",
+        "-1",
+        "0"
+      ],
+      "P": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "v",
+        "raw_differential_order": -2
+      },
+      "Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 2,
+        "leading": "-v**2/(v - 1)",
+        "raw_differential_order": -3
+      },
+      "H=P-Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 2,
+        "leading": "v**2/(v - 1)",
+        "raw_differential_order": -3
+      },
+      "total_CS_sums": {
+        "P": "-2",
+        "Q": "-2"
+      },
+      "extra_CS": {
+        "P": [],
+        "Q": []
+      },
+      "dicritical_tangency_totals": {
+        "P": "0",
+        "Q": "0"
+      },
+      "extra_tangencies": {}
+    },
+    {
+      "component": "B6",
+      "kind": "W",
+      "self_intersection": -3,
+      "v_x": -4,
+      "v_y": -2,
+      "k": -3,
+      "j": 0,
+      "tangency": 1,
+      "target": [
+        "1",
+        "-v",
+        "0"
+      ],
+      "P": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "1",
+        "raw_differential_order": -2
+      },
+      "Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "-1/v",
+        "raw_differential_order": -2
+      },
+      "H=P-Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "1/(v + 1)",
+        "raw_differential_order": -2
+      },
+      "total_CS_sums": {
+        "P": "-3",
+        "Q": "-3"
+      },
+      "extra_CS": {
+        "P": [],
+        "Q": []
+      },
+      "dicritical_tangency_totals": {
+        "P": "0",
+        "Q": "0"
+      },
+      "extra_tangencies": {}
+    },
+    {
+      "component": "B7",
+      "kind": "infinity-contracted",
+      "self_intersection": -1,
+      "v_x": -4,
+      "v_y": -2,
+      "k": -2,
+      "j": 0,
+      "tangency": 2,
+      "target": [
+        "1",
+        "1",
+        "0"
+      ],
+      "P": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "1",
+        "raw_differential_order": -2
+      },
+      "Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "1",
+        "raw_differential_order": -2
+      },
+      "H=P-Q": {
+        "type": "dicritical",
+        "restriction": "v - 1",
+        "raw_differential_order": 0
+      },
+      "total_CS_sums": {
+        "P": "-1",
+        "Q": "-1"
+      },
+      "extra_CS": {
+        "P": [],
+        "Q": []
+      },
+      "dicritical_tangency_totals": {
+        "P": "0",
+        "Q": "0"
+      },
+      "extra_tangencies": {}
+    },
+    {
+      "component": "B8",
+      "kind": "infinity-contracted",
+      "self_intersection": -1,
+      "v_x": -4,
+      "v_y": -2,
+      "k": -2,
+      "j": 0,
+      "tangency": 0,
+      "target": [
+        "1",
+        "0",
+        "0"
+      ],
+      "P": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "1",
+        "raw_differential_order": -2
+      },
+      "Q": {
+        "type": "dicritical",
+        "restriction": "-v",
+        "raw_differential_order": 0
+      },
+      "H=P-Q": {
+        "type": "invariant",
+        "value": "infinity",
+        "multiplicity": 1,
+        "leading": "1",
+        "raw_differential_order": -2
+      },
+      "total_CS_sums": {
+        "P": "-1",
+        "Q": "0"
+      },
+      "extra_CS": {
+        "P": []
+      },
+      "dicritical_tangency_totals": {
+        "P": "0",
+        "Q": "0"
+      },
+      "extra_tangencies": {
+        "Q": []
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "components": [
+        "B2",
+        "B1"
+      ],
+      "X": "1/(u**2*v)",
+      "Y": "1/u",
+      "indices": {
+        "P": [
+          "-1/2",
+          "-2"
+        ],
+        "Q": [
+          "-1/2",
+          "-2"
+        ]
+      },
+      "polynomial_two_form_flag_residue": "0 (all i,j>=0, by exact primitive)",
+      "dicritical_tangencies": {
+        "P": [
+          null,
+          null
+        ],
+        "Q": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "components": [
+        "B2",
+        "L"
+      ],
+      "X": "1/(u**2*v)",
+      "Y": "1/(u*v)",
+      "indices": {
+        "P": [
+          "-1",
+          "-1"
+        ],
+        "Q": [
+          "-1",
+          "-1"
+        ]
+      },
+      "polynomial_two_form_flag_residue": "0 (all i,j>=0, by exact primitive)",
+      "dicritical_tangencies": {
+        "P": [
+          null,
+          null
+        ],
+        "Q": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "components": [
+        "B3",
+        "B2"
+      ],
+      "X": "1/(u**3*v**2 - u**2*v**2)",
+      "Y": "1/(u**2*v - u*v)",
+      "indices": {
+        "P": [
+          "-2",
+          "-1/2"
+        ],
+        "Q": [
+          "-2",
+          "-1/2"
+        ]
+      },
+      "polynomial_two_form_flag_residue": "0 (all i,j>=0, by exact primitive)",
+      "dicritical_tangencies": {
+        "P": [
+          null,
+          null
+        ],
+        "Q": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "components": [
+        "B5",
+        "B4"
+      ],
+      "X": "1/(u**7*v**4 - u**4*v**2)",
+      "Y": "1/(u**5*v**3 - u**2*v)",
+      "indices": {
+        "P": [
+          "0",
+          "None"
+        ],
+        "Q": [
+          "-1/2",
+          "-2"
+        ]
+      },
+      "polynomial_two_form_flag_residue": "0 (all i,j>=0, by exact primitive)",
+      "dicritical_tangencies": {
+        "P": [
+          null,
+          0
+        ],
+        "Q": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "components": [
+        "B5",
+        "B3"
+      ],
+      "X": "1/(u**7*v**3 - u**4*v**2)",
+      "Y": "1/(u**5*v**2 - u**2*v)",
+      "indices": {
+        "P": [
+          "-1",
+          "-1"
+        ],
+        "Q": [
+          "-1",
+          "-1"
+        ]
+      },
+      "polynomial_two_form_flag_residue": "0 (all i,j>=0, by exact primitive)",
+      "dicritical_tangencies": {
+        "P": [
+          null,
+          null
+        ],
+        "Q": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "components": [
+        "B6",
+        "B5"
+      ],
+      "X": "1/(u**10*v**7 + 3*u**9*v**7 + 3*u**8*v**7 + u**7*v**7 - u**6*v**4 - 2*u**5*v**4 - u**4*v**4)",
+      "Y": "1/(u**7*v**5 + 2*u**6*v**5 + u**5*v**5 - u**3*v**2 - u**2*v**2)",
+      "indices": {
+        "P": [
+          "-1",
+          "-1"
+        ],
+        "Q": [
+          "-2",
+          "-1/2"
+        ]
+      },
+      "polynomial_two_form_flag_residue": "0 (all i,j>=0, by exact primitive)",
+      "dicritical_tangencies": {
+        "P": [
+          null,
+          null
+        ],
+        "Q": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "components": [
+        "B7",
+        "B6"
+      ],
+      "X": "1/(u**13*v**10 - 3*u**12*v**10 + 3*u**11*v**10 + 3*u**11*v**9 - u**10*v**10 - 6*u**10*v**9 + 3*u**9*v**9 + 3*u**9*v**8 - 3*u**8*v**8 - u**8*v**6 + u**7*v**7 + 2*u**7*v**6 - u**6*v**6 - 2*u**6*v**5 + 2*u**5*v**5 - u**4*v**4)",
+      "Y": "1/(u**9*v**7 - 2*u**8*v**7 + u**7*v**7 + 2*u**7*v**6 - 2*u**6*v**6 + u**5*v**5 - u**4*v**3 + u**3*v**3 - u**2*v**2)",
+      "indices": {
+        "P": [
+          "-1",
+          "-1"
+        ],
+        "Q": [
+          "-1",
+          "-1"
+        ]
+      },
+      "polynomial_two_form_flag_residue": "0 (all i,j>=0, by exact primitive)",
+      "dicritical_tangencies": {
+        "P": [
+          null,
+          null
+        ],
+        "Q": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "components": [
+        "B8",
+        "B6"
+      ],
+      "X": "1/(u**13*v**10 + 3*u**11*v**9 + 3*u**9*v**8 - u**8*v**6 + u**7*v**7 - 2*u**6*v**5 - u**4*v**4)",
+      "Y": "1/(u**9*v**7 + 2*u**7*v**6 + u**5*v**5 - u**4*v**3 - u**2*v**2)",
+      "indices": {
+        "P": [
+          "-1",
+          "-1"
+        ],
+        "Q": [
+          "None",
+          "0"
+        ]
+      },
+      "polynomial_two_form_flag_residue": "0 (all i,j>=0, by exact primitive)",
+      "dicritical_tangencies": {
+        "P": [
+          null,
+          null
+        ],
+        "Q": [
+          0,
+          null
+        ]
+      }
+    }
+  ]
+}

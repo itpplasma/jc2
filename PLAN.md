@@ -91,6 +91,21 @@ level curves at infinity. This is the same object that the earlier
 Camacho-Sad relation ([obstructions](docs/obstructions.md), "missing datum")
 needed: the resolved boundary of the source plane at infinity.
 
+Final round (21 Oct, author-only):
+- [Parshin/foliation ledger](research/experiments/source-first/parshin-infinity-ledger-20261021/result.md):
+  parked. Marked logarithmic residues reduce to principal-divisor identities;
+  at a mixed E they give `M E^2 = sum of v_D(x) over adjacent D`, and that
+  adjacent pole sum is uncontrolled. Coupled Camacho-Sad differences take both
+  signs even on a genuine automorphism. Theta on controls: G0 9, polar 6,
+  automorphisms 5 and 11; no new bound.
+- [Residue-curve function field](research/experiments/source-first/residue-curve-function-field-20261021/result.md):
+  non-Keller cusp families realize every sharp profile e=a-M+1 with a>M,
+  including gcd(M,a)>1, to any finite order. Claimed restriction for any
+  polynomial map with J(E)=kappa: at the sharp layer with gcd(M,a)>1 and a>M the
+  boundary image is singular at a source-determined point (so line images are
+  excluded); novelty against archived reviewed image-germ results
+  (C_20260923 Orevkov 5.2 adapter, cyclic-fold germ) NOT checked; no review.
+
 No-go kill audit ([classification](research/experiments/source-first/nogo-kill-classification-20261021/result.md),
 author-only, 350 exact checks): of 107 items (PLAN rows, 36 live formulations,
 47 archived groups covering 202 IDs, early-rejection and Stafford entries), the
