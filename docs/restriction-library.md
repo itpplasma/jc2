@@ -405,3 +405,7 @@ Graph-recorded or consolidator-judged refinements; full mapping in inventory.jso
 - Kaliman irreducible-fibre WLOG (B9) cannot be combined with simultaneous RNS/degree-minimal normalization (C63:R18/R19 Kaliman nodes; R19_KALIMAN_TRANSFER_FALSIFIER).
 - CHAU99-THMA (B17) is an equivalence for all pairs; the per-pair reading in its our_notation is scope unclear. BCW82-PTSINF is SECONDARY.
 - No direct contradiction between two accepted nodes was found; all tensions above are status/scope mismatches or recorded corrections.
+
+## Pointers to closed or unmerged work
+
+- PR #39 (closed 22 Oct, branch `research/sharp-index-normalization-ramification-20261021` kept): at the sharp layer with C=(a-M)/d=1, the dicritical residue map has zero differential at u=0. For f=1 this equals the selected-branch singularity already on main (marked-singularity-fibre-length-20261021) and archived R30_Y2_MAXIMAL_CYCLIC_INDEX_BOUND; the f>1 residue-map statement is author-only and unreviewed.
