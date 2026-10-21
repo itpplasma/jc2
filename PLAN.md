@@ -43,6 +43,7 @@ No missing prime is assumed ramified (e=1 is retained).
 | Balanced affine missing primes excluded: v_E(X)=-M forbids v_E(Y)=M | every E, every polynomial source frame | reviewed | [balanced exclusion](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md), [review](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md) |
 | e_E<=M_E(deg G-3) for a varying output G; with two poles M>n: n divides M, 2M/gcd(M,n)<=deg G; finite lawful source descent ends in a mixed-sign frame (v_E X<0<v_E Y) | **E-dependent** source frame; no simultaneous frame for all E | reviewed (§§3-6; §6a pending) | [weighted pole descent](research/experiments/source-first/weighted-pole-descent-20261007/result.md), [review](research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md) |
 | At an affine missing prime of ANY polynomial map with J(E)=kappa!=0, in a frame with v(x)=-M<0<v(y)=a: e>a-M (volume count plus monomial-valuation equality exclusion). For Keller pairs this removes mixed profiles with a>M, 1<=e<=a-M | per polynomial frame in which E is mixed | independent PASS-WITH-SCOPE ([review](research/experiments/source-first/unconditional-realization-20261021/review-sol-20261021/review.md)); NOT new for Keller pairs: the archived reviewed node R30_NATIVE_TR_KELLER_UNIT_COORDINATE_RESTRICTION (20 Sep, c63b7036) already forces this via the same support-minimum argument. Theorem B is its extension to any polynomial map with J(E)=kappa. Frame-invariant form: e >= sup over mixed frames of (a-M+1); mixed-to-mixed source automorphisms preserve (-M,a) up to swap | [Theorem B](research/experiments/source-first/unconditional-realization-20261021/result.md) |
+| Sharp noncoprime mixed layer: if gcd(M,a)>1, a>M, e=a-M+1 at an affine missing prime of any polynomial map with J(E)=kappa, then t=x^b y^m-c is a polynomial uniformizer and the image curve is singular at the marked point gamma(0)=(res P,res Q)(z=0); line or smooth-at-gamma(0) images are excluded | per mixed frame; marked point fixed by the source | two independent derivations ([PR #38](research/experiments/source-first/noncoprime-sharp-index-singularity-20261021/result.md), [residue-curve packet](research/experiments/source-first/residue-curve-function-field-20261021/result.md) section 2) and controller reconstruction; no equivalent found in live or archived graph; literature priority unchecked | non-Keller cusp families realize every sharp numerical profile, so only the smooth-marked-point class is removed |
 | (d-1)(d-2-mu)>=(d-2)(eta-1)+C, hence mu<=d-3 | generic common frame | author-only, review pending; its numerical conclusion is already implied by the reviewed mu<=d-4, so only its correction terms C could add information | [global slack](research/experiments/source-first/global-degree-field-slack-20261007/result.md) |
 
 Census (author-only): with the reviewed inputs and the GGHV filter, only
@@ -103,8 +104,9 @@ Final round (21 Oct, author-only):
   including gcd(M,a)>1, to any finite order. Claimed restriction for any
   polynomial map with J(E)=kappa: at the sharp layer with gcd(M,a)>1 and a>M the
   boundary image is singular at a source-determined point (so line images are
-  excluded); novelty against archived reviewed image-germ results
-  (C_20260923 Orevkov 5.2 adapter, cyclic-fold germ) NOT checked; no review.
+  excluded); now independently reconstructed and merged as PR #38 (row in
+  section 2). Hypothesis: with the archived Orevkov 5.2 adapter (ell=e gives a
+  smooth image branch) the local fibre length over gamma(0) must differ from e.
 
 No-go kill audit ([classification](research/experiments/source-first/nogo-kill-classification-20261021/result.md),
 author-only, 350 exact checks): of 107 items (PLAN rows, 36 live formulations,
