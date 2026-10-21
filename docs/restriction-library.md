@@ -409,3 +409,4 @@ Graph-recorded or consolidator-judged refinements; full mapping in inventory.jso
 ## Pointers to closed or unmerged work
 
 - PR #39 (closed 22 Oct, branch `research/sharp-index-normalization-ramification-20261021` kept): at the sharp layer with C=(a-M)/d=1, the dicritical residue map has zero differential at u=0. For f=1 this equals the selected-branch singularity already on main (marked-singularity-fibre-length-20261021) and archived R30_Y2_MAXIMAL_CYCLIC_INDEX_BOUND; the f>1 residue-map statement is author-only and unreviewed.
+- Zoladek 2008 Thm 6.12 (mu<=5 invertible): one-pole scope gap found 22 Oct (zoladek-612-audit-20261021/full-text-20261022); Heitmann 1990 Prop. 1.10 does not repair it (zoladek-one-pole-repair-20261022). mu>=6 is NOT an accepted restriction.

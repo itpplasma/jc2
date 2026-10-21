@@ -1,0 +1,35 @@
+{
+  "read_base_revision": "45f449f9d8132cbdf5debaeb76c99956172a2455",
+  "head_at_freeze": "45f449f9d8132cbdf5debaeb76c99956172a2455",
+  "status": "AUTHOR-ONLY; no mu=5 exclusion",
+  "verdict": "NOT REPAIRABLE BY THESE TOOLS (first gap)",
+  "exact_checks": 69,
+  "scripts_sha256": {
+    "check.py": "44009b7e5bf9c253bd37edde15efafe53608bd37d8a8e84eb986dfe4f6953473",
+    "freeze.py": "bb3059725f723396813996cf997840ef414f68689f089e3851ae341ba6ddf181"
+  },
+  "artifacts_sha256": {
+    "result.md": "cdf7c5bcec80515b152e6eb844f2ec359f48b33f7f06b7a6480a5d8cb544154c",
+    "handoff.md": "f1bc71daaff2f5758cf55565c1b774d062988bceee1c3d65d5e24514fa22b2d1",
+    "check.py": "44009b7e5bf9c253bd37edde15efafe53608bd37d8a8e84eb986dfe4f6953473",
+    "freeze.py": "bb3059725f723396813996cf997840ef414f68689f089e3851ae341ba6ddf181",
+    "checks.json": "7ac3df8efeff1b6ec872a97dbf9ba0269970257a7fa49e3640fe60befa8b1e7c"
+  },
+  "inputs_sha256": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+    "docs/restriction-library.md": "d4e6357e277b21a54f9cb5cae6b6f242a52eebc587e135630a55d968d1141a80",
+    "docs/proof-graph.yaml": "5cf0a1929ad22bdfa11d5584f34d548bd2e701de4e259d388d6c3c41b4772027",
+    "docs/literature-statements.yaml": "616b4eb798fbcff1c1b617ba25ba341e2f3c80c49ecba42b1d2c0a46cbdfd4f3",
+    "literature/heitmann-1990-jacobian-conjecture-two-variables-jpaa64.pdf": "b39aba0262435faf3379711ff9604898d50e6fa6f4d6f0e31b510622c1fd9314",
+    "literature/external/heitmann-1990.txt": "39551a68448d79b0d354b2f0a0149bfdb0c24d5809e4e489089054220d16dd1d",
+    "literature/zoladek-2008-newton-puiseux-jacobian-topology47.pdf": "e41d7646e855c8bd42d7a50b2895bf4aef0879328af939e329ef71aae64e1c85",
+    "literature/external/zoladek-2008.txt": "a055a1b1ae3f9722ddb56da6a85ec5ece3efc5b0cb9702f30cad811887e77b78",
+    "research/experiments/source-first/zoladek-612-audit-20261021/full-text-20261022/result.md": "aa806fd406a1bd4656d3844cb3e2379da75869809c7b3a574b095466e0c1151d",
+    "research/experiments/source-first/target-infinity-source-gap-20261007/result.md": "d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b"
+  },
+  "archive_graph_sha256": "0c8de1b8eb02dd96272d3a63caa409a7f8d2bb04cef6791d7926afd7aaee4645",
+  "quote_checked": "Heitmann Proposition 1.10, pp.42-43, all four parts including exception",
+  "self_hash": "Not stored; avoids a recursive manifest hash."
+}

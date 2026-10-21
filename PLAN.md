@@ -291,7 +291,14 @@ step 4 is not admitted before step 3 exits.
    retained sheets and act by e-cycles on missing ones, Orevkov's local-degree
    identity sum<=mu-1, some e>=2). mu=4 is already excluded (Domrina 2000,
    AUDIT-DOM00-T1); mu=5 is claimed by Zoladek 2008 Thm 6.12, but the
-   full-text audit found a one-pole gap, so mu=5 is the first open rung. mu has no
+   full-text audit found a one-pole gap, so mu=5 is the first open rung.
+   Heitmann 1990 Prop. 1.10 does not repair it (its |v(w)|=1 clause keeps the
+   one-factor form); at Zoladek's predecessor budgets the nonzero-limit
+   one-pole rows are (h,s,kappa,mu_D,deg c) = (2,1,3,1,2), (2,2,2,2,1),
+   (3,1,4,1,3), (3,3,2,3,1) plus a zero-limit family
+   ([repair attempt](research/experiments/source-first/zoladek-one-pole-repair-20261022/result.md),
+   author-only). Closing mu=5 needs a polynomiality obstruction at the first
+   unremovable one-pole chart. mu has no
    degree-free bound (4<=mu<=(d-5)/2), so the ladder alone cannot finish JC2;
    the aim is an exclusion mechanism that is uniform in mu.
 4. **Only then producers.** A producer is a source-forced proof of the missing
