@@ -16,7 +16,7 @@ Before claiming a new restriction: search this file, then both graphs by keyword
 
 ## What a hypothetical counterexample must satisfy (every-counterexample rows only)
 
-1. mu>=5: mu not 1 (BCW), 2, 3 (Orevkov), 4 (Domrina 2000). mu>=6 (Zoladek) NOT established (B1-B4).
+1. mu>=5: mu not 1 (BCW), 2, 3 (Orevkov), 4 (Domrina 2000). mu>=6 (Zoladek 6.12) NOT established: full-text audit 22 Oct found a one-pole scope gap (B1-B4; zoladek-612-audit-20261021/full-text-20261022).
 2. g>=16, g not prime, g not 2p (Heitmann, ABH94, GGV17, Moskowicz) (B5-B6).
 3. max(deg P,deg Q)>=125 or (deg P,deg Q)=(72,108); (72,108) excluded only conditionally on GGHV22 Prop 4.3 exhaustive + Helali transcription (B7).
 4. d>=2mu+5 and mu<=floor((d-2-r*tau*ceil(3/tau))/2); mu<=(1-1/K)deg P deg Q with Chau multiplicity M'<=K-1 (A2, A3).

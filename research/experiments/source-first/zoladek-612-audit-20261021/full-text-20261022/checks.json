@@ -1,0 +1,401 @@
+{
+  "status": "VERIFIED",
+  "checks": 72,
+  "cases": [
+    {
+      "case": 1,
+      "Jacobian": "3*b**3",
+      "ctilde": "(32*b**3*z + 48*b**2*z**2 + 24*b*z**3 + 4*z**4)/(9*b**4 + 36*b**3*z + 48*b**2*z**2 + 24*b*z**3 + 4*z**4)",
+      "degree": 4,
+      "finite_special_fibre": 1,
+      "local_order_at_infinity": 3
+    },
+    {
+      "case": 2,
+      "Jacobian": "-12*b**2",
+      "ctilde": "(81*b**4 + 108*b**3*z + 54*b**2*z**2 + 12*b*z**3 + z**4)/(64*b**3*z + 48*b**2*z**2 + 12*b*z**3 + z**4)",
+      "degree": 4,
+      "finite_special_fibre": 2,
+      "local_order_at_infinity": 2
+    },
+    {
+      "case": 3,
+      "Jacobian": "-20*b**2",
+      "ctilde": "(1024*b**5 + 1280*b**4*z + 640*b**3*z**2 + 160*b**2*z**3 + 20*b*z**4 + z**5)/(625*b**4*z + 500*b**3*z**2 + 150*b**2*z**3 + 20*b*z**4 + z**5)",
+      "degree": 5,
+      "finite_special_fibre": 3,
+      "local_order_at_infinity": 2
+    },
+    {
+      "case": 4,
+      "Jacobian": "-15*b**3",
+      "ctilde": "(128*b**5 + 320*b**4*z + 320*b**3*z**2 + 160*b**2*z**3 + 40*b*z**4 + 4*z**5)/(225*b**4*z + 300*b**3*z**2 + 160*b**2*z**3 + 40*b*z**4 + 4*z**5)",
+      "degree": 5,
+      "finite_special_fibre": 2,
+      "local_order_at_infinity": 3
+    }
+  ],
+  "tests": [
+    {
+      "name": "case 1: leading Jacobian constant nonzero",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 1: descends to z=u^3",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 1: map degree",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 1: finite special-value solutions counted with multiplicity",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 1: local order at infinity",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 1: Proposition 6.10 contribution",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 2: leading Jacobian constant nonzero",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 2: descends to z=u^3",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 2: map degree",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 2: finite special-value solutions counted with multiplicity",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 2: local order at infinity",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 2: Proposition 6.10 contribution",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 3: leading Jacobian constant nonzero",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 3: descends to z=u^4",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 3: map degree",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 3: finite special-value solutions counted with multiplicity",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 3: local order at infinity",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 3: Proposition 6.10 contribution",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 4: leading Jacobian constant nonzero",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 4: descends to z=u^2",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 4: map degree",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 4: finite special-value solutions counted with multiplicity",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 4: local order at infinity",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "case 4: Proposition 6.10 contribution",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "Case 3 index with cumulative denominator",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "printed Case 3 index 3 rejected",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "regular predecessor deficit",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "regular predecessor pole order",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "root deficit exceeds one for h>=2",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "only noninteger special alpha branch",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "regular alpha primitive",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "special Case 4 primitive",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "special Case 4 degree is 3",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "special Case 4 next budget is 2",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "mutated primitive rejected",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "A.5 counterexample derivative",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "A.5 counterexample lower limit",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "A.5 counterexample is rational Darboux",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "A.5 asserted R not polynomial",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "one-pole zero-constant primitive",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "one-pole primitive has degree -1",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "one-pole primitive tends to zero",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "integer kappa=3 primitive",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "integer kappa primitive degree 2",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "integer kappa primitive nonzero at infinity",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "integer kappa data match h=2,s=1,k=1,eta=1,mu=1",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "one-pole coefficient Jacobian exactly one",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "one-pole nonconstant exponent",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "one-pole gamma positive and kappa integer",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "one-pole index from primitive denominator",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "A.5 valid two-pole control",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "logarithmic negative control",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "mutated A.5 primitive rejected",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 2,3: J=1",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 2,3: inverse source x",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 2,3: inverse source y",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 2,3: inverse target f",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 2,3: inverse target g",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 2,3: mutation rejected",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 3,2: J=1",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 3,2: inverse source x",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 3,2: inverse source y",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 3,2: inverse target f",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 3,2: inverse target g",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 3,2: mutation rejected",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 5,4: J=1",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 5,4: inverse source x",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 5,4: inverse source y",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 5,4: inverse target f",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 5,4: inverse target g",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "automorphism 5,4: mutation rejected",
+      "status": "VERIFIED",
+      "detail": null
+    },
+    {
+      "name": "degree-five non-Keller control rejected",
+      "status": "VERIFIED",
+      "detail": null
+    }
+  ],
+  "limits": "Appendix/local coefficient counterexamples are not Keller sources; no finite search proves a Keller exclusion."
+}

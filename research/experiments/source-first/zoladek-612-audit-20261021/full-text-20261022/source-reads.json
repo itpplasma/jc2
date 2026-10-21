@@ -1,0 +1,14 @@
+{
+  "domrina-1999": {
+    "url": "https://link.springer.com/content/pdf/10.1007/BF02675082.pdf",
+    "final_url": "https://link.springer.com/content/pdf/10.1007/BF02675082.pdf?error=cookies_not_supported&code=1901cdb4-52ea-46b1-ba52-799138dca1b4",
+    "bytes": 316609,
+    "sha256": "fd73196e85aefd93764fb3994c78bd8d763da03820e3beff623e698e90cfd43a",
+    "text_pages": "386-389"
+  },
+  "ggv-2017": {
+    "url": "https://ri.conicet.gov.ar/bitstream/handle/11336/38635/CONICET_Digital_Nro.5361919d-1a91-4d1e-bf2a-cd79712aa9a2_A.pdf?isAllowed=n&sequence=2",
+    "failure": "<urlopen error timed out>",
+    "failure_location": "read_sources.py: source-fetch/extract try block"
+  }
+}
