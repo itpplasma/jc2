@@ -1,4 +1,4 @@
-# A ramification requirement for the first sharp noncoprime layer
+# A ramification requirement for the first sharp noncoprime residue map
 
 21 October 2026. Author derivation, not an independent review or a settled literature-novelty claim. Compared before writing against current JC2 `PLAN.md` (including 21 Oct R30 duplicate warning), `residue-curve-function-field-20261021/result.md` §§1–4, `noncoprime-sharp-index-singularity-20261021/result.md`, and `parshin-infinity-ledger-20261021/result.md`. Current PLAN records marked **singularity**, but does not state the **nonimmersed normalization branch** conclusion proved here. Historical archive and external literature novelty require further audit.
 
