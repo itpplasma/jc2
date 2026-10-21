@@ -160,6 +160,22 @@ contributions are balanced by Jacobian zeros; a Keller map has none, so a
 missing prime must be balanced elsewhere or cannot exist. Which term would carry
 that balance is not known.
 
+Kill test, sharpened: a candidate law must not merely separate Keller maps from
+the non-Keller controls (J=kappa already does that); it must FAIL for the
+three-variable Keller map, which has constant Jacobian, missing boundary and
+satisfies every dimension-uniform identity, including generic-line Hurwitz.
+
+Global mechanisms from other fields (strategy; status of prior use in brackets):
+
+| Mechanism | JC2 reading | Plane-specific? |
+|---|---|---|
+| Monodromy / Riemann existence | `C^2\F^-1(S_F) -> C^2\S_F` is a connected degree-mu etale cover; a meridian of S_F fixes retained sheets and has cycles of length e_E on missing ones, and meridians generate pi1, so some e_E>=2 (census input) | braid relations of S_F only through a plane section; Zariski-Lefschetz makes them dimension-reducible |
+| Open-surface theory: log Bogomolov-Miyaoka-Yau, Kawamata, Lin-Zaidenberg, Abhyankar-Moh | S_F is a union of polynomial curves (Jelonek), each rational with one place at infinity; the etale cover above preserves log Kodaira dimension | yes: surface-only Chern inequality [target-side orbifold BMY stalled before the plane entered: `research/coord-20260922/w4r1-bmy-target-slack-oracle/`] |
+| Plane-curve genus and places at infinity of level curves aP+bQ=c | the slack `L_local-chi(C)` of the transport packet | yes (plane curves of degree d) [running: reciprocity ledger] |
+| Fibres of P (Suzuki formula, rational generic fibre implies invertible) | all topology change of P is at infinity | yes [Kaliman-direction work, archived] |
+| Arithmetic local-global (mod p bijectivity, Chebotarev) | invertibility as a statement over almost all primes | no: dimension-uniform, fails the three-variable test |
+| Anomaly inflow (physics) | a boundary defect must be cancelled by a bulk term; Keller maps have no bulk (no Jacobian zeros) | analogy only; it is the ledger picture |
+
 ## 6. Systematic plan
 
 Each step has an entry condition, an exit and a stop. Steps run in order;
