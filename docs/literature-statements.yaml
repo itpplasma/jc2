@@ -463,7 +463,7 @@ statements:
   read: primary-text
   status: QUOTED-CHECKED
   statement: "Both transcribed characteristic-zero systems of GGHV22 Proposition 4.3 are excluded by exact certificates; conditional on exhaustive GGHV22 Prop. 4.3 and faithful transcription, no (72,108) Keller counterexample exists, so max(deg P,deg Q) >= 125."
-  review: "Independent external replay and transcription check by wstrinz/plane-jacobian-72-108 d2/HELALI_ADJUDICATION.md (25 Jul 2026, blob 3b586183), verdict SUBSUMES, same GGHV dependency. Recorded internally in archived R26 (18 Sep 2026, c63b7036:research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md) and re-read in research/experiments/source-first/degree-72-108-attack-20261021/. Certificates not replayed here."
+  review: "Independent external replay and transcription check by wstrinz/plane-jacobian-72-108 d2/HELALI_ADJUDICATION.md (25 Jul 2026, blob 3b586183), verdict SUBSUMES, same GGHV dependency. Recorded internally in archived R26 (18 Sep 2026, c63b7036:research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md) and re-read in research/experiments/source-first/degree-72-108-attack-20261021/. All certificates replayed here (71.7 s, exact; research/experiments/cross-library/helali-72-108-intake-20261021/); GGHV22 Prop. 4.3 itself not reproved."
   our_notation: "With GGHV22-125: every hypothetical counterexample has max(deg P,deg Q) >= 125, conditional on GGHV22 Prop. 4.3."
   uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
 

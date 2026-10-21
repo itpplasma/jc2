@@ -1,0 +1,272 @@
+{
+  "status": "VERIFIED",
+  "checks": 72,
+  "labels": [
+    "auto_2_2_J",
+    "auto_2_2_left_x",
+    "auto_2_2_left_y",
+    "auto_2_2_right_P",
+    "auto_2_2_right_Q",
+    "auto_2_2_mutated_inverse",
+    "auto_3_2_J",
+    "auto_3_2_left_x",
+    "auto_3_2_left_y",
+    "auto_3_2_right_P",
+    "auto_3_2_right_Q",
+    "auto_3_2_mutated_inverse",
+    "auto_2_5_J",
+    "auto_2_5_left_x",
+    "auto_2_5_left_y",
+    "auto_2_5_right_P",
+    "auto_2_5_right_Q",
+    "auto_2_5_mutated_inverse",
+    "auto_7_3_J",
+    "auto_7_3_left_x",
+    "auto_7_3_left_y",
+    "auto_7_3_right_P",
+    "auto_7_3_right_Q",
+    "auto_7_3_mutated_inverse",
+    "balanced_nonKeller_defect",
+    "balanced_nonKeller_not_constant",
+    "balanced_target_transverse",
+    "3D_constant_determinant",
+    "3D_collision_0",
+    "3D_collision_1",
+    "3D_collision_2",
+    "3D_mutated_point",
+    "n2_firstblock_survives",
+    "n2_derivative",
+    "n2_passport_branch_polynomial",
+    "nonKeller_same_upper_degrees",
+    "nonKeller_Wronskian_defect",
+    "nonKeller_reject_rhs",
+    "small_full_pair_Jx2",
+    "small_pair_not_Keller",
+    "torus_Jminus1",
+    "torus_not_polynomial_chart",
+    "torus_rhs",
+    "normalization_det14",
+    "paper_case1_missing_term",
+    "family_counts_2",
+    "family_counts_8",
+    "family_counts_10",
+    "A_nonzero_roots_simple",
+    "A_squarefree_over_K",
+    "signs_opposite_nonzero",
+    "q0_exhaustive_double_square",
+    "branch1_u1_eliminated",
+    "branch1_S_nonzero",
+    "branch1_square_identity",
+    "branch1_four_vanish",
+    "branch1_two_redundant",
+    "branch2_u1_eliminated",
+    "branch2_S_nonzero",
+    "branch2_square_identity",
+    "branch2_four_vanish",
+    "branch2_two_redundant",
+    "case2_exact_certificate.pkl_nontrivial",
+    "case2_exact_certificate.pkl_mutation_nonzero_product",
+    "h0_branch1_exact_certificate.pkl_nontrivial",
+    "h0_branch1_exact_certificate.pkl_mutation_nonzero_product",
+    "h0_exact_certificate.pkl_nontrivial",
+    "h0_exact_certificate.pkl_mutation_nonzero_product",
+    "hard_uses_only_first4",
+    "unsafe_division_mutation",
+    "raw_coefficient_counts_75_125",
+    "raw_coefficient_counts_84_126"
+  ],
+  "cores": {
+    "case2_exact_certificate.pkl": {
+      "generator_indices": [
+        0,
+        1,
+        7,
+        9
+      ],
+      "active_multiplier_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "generator_terms": [
+        8,
+        8,
+        14,
+        14
+      ],
+      "multiplier_terms": [
+        23,
+        20,
+        14,
+        11
+      ]
+    },
+    "h0_branch1_exact_certificate.pkl": {
+      "generator_indices": null,
+      "active_multiplier_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "generator_terms": [
+        5,
+        9,
+        9,
+        11,
+        11,
+        11,
+        10
+      ],
+      "multiplier_terms": [
+        11,
+        6,
+        6,
+        6,
+        6,
+        6,
+        0
+      ]
+    },
+    "h0_exact_certificate.pkl": {
+      "generator_indices": null,
+      "active_multiplier_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "generator_terms": [
+        5,
+        9,
+        9,
+        11,
+        11,
+        11,
+        10
+      ],
+      "multiplier_terms": [
+        11,
+        6,
+        6,
+        6,
+        6,
+        6,
+        0
+      ]
+    }
+  },
+  "hard_multiplier_supports": {
+    "1": 100,
+    "2": 99,
+    "3": 93,
+    "4": 93
+  },
+  "branches": [
+    {
+      "branch": 1,
+      "lambda_value": "(13/9)",
+      "labels": [
+        0,
+        0,
+        -1,
+        -1,
+        -2,
+        -2,
+        -2,
+        -2,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3
+      ]
+    },
+    {
+      "branch": 2,
+      "lambda_value": "(-13/9)",
+      "labels": [
+        0,
+        0,
+        -1,
+        -1,
+        -2,
+        -2,
+        -2,
+        -2,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3
+      ]
+    }
+  ],
+  "illustrative_support_sizes": [
+    {
+      "n": 2,
+      "m": 3,
+      "case2": [
+        7,
+        11
+      ],
+      "case1": [
+        10,
+        17
+      ],
+      "firstblock_A_variables": 0,
+      "D_pivots": 2
+    },
+    {
+      "n": 8,
+      "m": 12,
+      "case2": [
+        25,
+        47
+      ],
+      "case1": [
+        61,
+        125
+      ],
+      "firstblock_A_variables": 6,
+      "D_pivots": 11
+    },
+    {
+      "n": 10,
+      "m": 15,
+      "case2": [
+        31,
+        59
+      ],
+      "case1": [
+        86,
+        179
+      ],
+      "firstblock_A_variables": 8,
+      "D_pivots": 14
+    }
+  ],
+  "raw_coefficient_sizes": [
+    {
+      "degrees": [
+        75,
+        125
+      ],
+      "slots": 10927,
+      "jacobian_equations": 19900
+    },
+    {
+      "degrees": [
+        84,
+        126
+      ],
+      "slots": 11783,
+      "jacobian_equations": 21945
+    }
+  ]
+}

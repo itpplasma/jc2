@@ -1,0 +1,20 @@
+{
+  "command": [
+    "Singular",
+    "-q",
+    "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/firstblock-recheck.sing"
+  ],
+  "python": "/Users/ert/proj/jc2/.venv/bin/python",
+  "wall_seconds": 2.481,
+  "exit_code": 0,
+  "wall_budget_seconds": 300.0,
+  "limit_bytes": 17179869184,
+  "peak_aggregate_rss_bytes": 448069632,
+  "stop_reason": null,
+  "log": "firstblock.log",
+  "rlimits": [
+    "CPU"
+  ],
+  "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+  "sampling_seconds": 0.1
+}

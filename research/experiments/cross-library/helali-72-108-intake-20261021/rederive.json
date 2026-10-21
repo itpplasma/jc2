@@ -1,0 +1,23 @@
+{
+  "status": "VERIFIED",
+  "fresh_checkpoint_sha256": "2dcf13d924530cdc9a8728e943efdc73d003ce1c187d5cec273f6f701e0240ba",
+  "regenerated_firstblock_input_sha256": "90fb933bf4ae75accddecb69993957db8e289b44c1ae2285dc91b9130f30c062",
+  "lex_basis_exactly_equal": true,
+  "firstblock_dimension": 0,
+  "firstblock_degree": 35,
+  "degree5_irreducible": true,
+  "case2_core_equations": {
+    "0": [
+      "J1_compatibility[0]"
+    ],
+    "1": [
+      "J1_compatibility[1]"
+    ],
+    "7": [
+      "J0_t_degree[2]"
+    ],
+    "9": [
+      "J0_t_degree[4]"
+    ]
+  }
+}

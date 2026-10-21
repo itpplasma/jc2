@@ -1,0 +1,298 @@
+{
+  "status": "VERIFIED",
+  "read_base_revision": "e6bbf5c92eb199f07f03d2bde1db24b6f5be99de",
+  "observed_head_at_freeze": "93bb1817d8cf7468697f32bf5d5d5ab4103c3605",
+  "external_repository": "https://github.com/bilLkarkariy/jc2-72-108-exact-certificates",
+  "external_revision": "c530fe44e5f53b17840110931803e7c7c5a24cde",
+  "release_zip_sha256": "232204bdb598cc2ea0368e154c8573e18bbfdc69fa631c8878de4b884b38bb18",
+  "local_pdf_sha256": "86e942f2f85b4dc88d49dbc34af695435dd2ee53ea03160b96dbe5187107d300",
+  "adjudication_git_blob": "3b586183be872059551b7ae57b6aed5fcd0829e4",
+  "algorithms_source": "https://arxiv.org/pdf/1708.07936v1",
+  "python": "/Users/ert/proj/jc2/.venv/bin/python",
+  "dependencies": {
+    "gmpy2": "2.3.2",
+    "python-flint": "0.9.0"
+  },
+  "owned_files_sha256": {
+    ".gitignore": "429a7ff8e3befe5ac528bb832881840115d63940883b125526b582eedcdcb7a9",
+    "adjudication.md": "f7868399708254b2ee614fa5e78d2e22d0edc13d3b221a48051e52ffa1fd024e",
+    "anatomy.md": "46f732bfc7edbe21cca00c9972d1e54e5be3e8e347a304f942d54c3a17cba0ac",
+    "check.py": "4dfeae86a20364fbd6e6694d37fc68f2d6f1f34106040c409fdb7ec2dbe5dca6",
+    "checks.json": "6bdf382bde5d5918d0cab35646701f46b35def4e1de39fdbf78d954d687a7538",
+    "controls-70-outcome.json": "46cbed86ab97dc9a40de737ad3f762ffa7b15765afe115206a411ef43353d9d8",
+    "controls-70.log": "de29e7db40f71044fa40ffa6401f0fd7904b677748854d592757bbcb46de63eb",
+    "controls-72-initial-outcome.json": "09c193b1db1a31959c9b252b62bd011f65e10a870a51d600c0c78aacaef94df4",
+    "controls-72-initial.log": "1f7980c9fe566c8c6d5300b7bde7f7b7b77988c77a7ef5b9e5040fd449fe3cc2",
+    "controls-failed1-outcome.json": "05cfeaa32fe59b3f5768200cce8f6d41e99682469e4267ae477cb59ce2a16f45",
+    "controls-failed1.log": "ba7b4e711a4b696e74664e3e2793ef7b059b2927b3c19971921ebf03a6d6fd30",
+    "controls-outcome.json": "cc6b1fb2ab60d7cb72548bf656681a88113ac530944c39d5cad3aca62f38fc1c",
+    "controls.log": "1f7980c9fe566c8c6d5300b7bde7f7b7b77988c77a7ef5b9e5040fd449fe3cc2",
+    "firstblock-outcome.json": "dc9c4a7d7599190ee36f8ba700f25dd8a791ad5870f50156b2327d653260f9bd",
+    "firstblock-recheck.sing": "2a11b048565ffc8290b6b8c4af74dfd4554a67e649f6ab91938504e1a1b8842b",
+    "firstblock.log": "0b86e555e9f67688afbb8a84e5e1a67f6084180f58800142be1c39f9d4e81c57",
+    "ggHv-algorithms-v1.pdf": "e04e3bfd88c62346c467ec7c32f5bb236cdcb2ee4796525408c0c8d68632fcdb",
+    "ggHv-algorithms-v1.txt": "69eee19a3de046e0031e442b16f87b211095510b95d54b454817071f3815b4b1",
+    "guard-smoke-outcome.json": "2d8d3c13b154111bdb4cda89d434bffeeddc6d9fb0d3b8537d617a3bbe71d743",
+    "guard-smoke.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "incidents.md": "82693b5a56436dc6aecd42674bec677272a876c71f03755b01b6db1fa578b42b",
+    "paper.txt": "1eddb88dec1565b4917be1bb8e6c28f2a16cb22e27c9dfb935a6b9e5b618cd2d",
+    "prepare-outcome.json": "092c878f7fd7bd1e39caa226b4ae4b76cb43bb5f8b8eddbbd91a5606f54b994a",
+    "prepare.log": "d5170ee8068565df1daceadd41f6bf93ccf9c68adaf234fc88a812e2bbde0f99",
+    "prepare.py": "7f434f591792bc2670e678ed6a2d3c81d06cb1d25b55feea89a9252aad7bd9b7",
+    "rederive-initial-outcome.json": "61d3b9eabdd9e42aaee1886ebf691aa9e99b5dce969c0931ef8fc982ffce087d",
+    "rederive-initial.log": "d7fc6162ac12c1b75a5af2fc60913ce15abf47b2209eee0ea50eda09f29be83a",
+    "rederive-outcome.json": "fdd228ce53758fb4490994c28785403f24a5fe2e993f0fe5d78898debd9b440f",
+    "rederive.json": "d4cfac077cc76bd1c4f7602f97d2ae727427a013da5fa596a8321169c74c8da9",
+    "rederive.log": "f95b086927e42a2366c0558d202a5ad95d22a8eb2d217659606d4130d7a11d61",
+    "rederive.py": "dd3663779db234dcd27f40d7cb6fc21931654c6b97b87da3b327142a41ade202",
+    "replay-outcome.json": "97f99fd63471b84f3737a333dae728a2c07df4aa4f7fc25ff3f330ef4b4ca1c5",
+    "replay.log": "5d325e5e343e6ccc6bb2229c80f59eeae1787e5f1d271adf32bdfacbc160d55b",
+    "result.md": "1e2241464dbad34389fd5a5d06b23e0363a38c0e69ed06bea4549d39c4152c63",
+    "run_bounded.py": "073843bb55b4a2f7709b4f88837d1e6ee406fecb6f3bf6b03eb37c354bd56d1c",
+    "transfer.md": "d1d014b03d6a3e1d80b5ee989dae76e7291cfb971a23aca45d0b9a965d6ff611"
+  },
+  "replay_scripts_and_core_inputs_sha256": {
+    "EXACT_SHA256SUMS.txt": "ec2e3e60092ad6f77f047b91d25b6ff8c88cbd74c13d27b1e0ba9ed05fa223c1",
+    "RECONSTRUCTED_CERTIFICATES.sha256": "e719197bd10b1aaa48d5b03e759ae2eea08b7bd7287a90684955eca1e656ee9a",
+    "build_crt_cache.py": "76875a40c9f733b2dbc1a4bda28744d33af43b447faaf8f1a67bcbe51c28e513",
+    "build_degree5.py": "b139b2e6959b198034800d8bdff6f249f29fa15fc8d413dd9cab449c9fe4db33",
+    "build_degree5_branch2.py": "05588c8962090338a97ee4714aa1a1452642e3eaf9807caa024f5f8f7d4dc60f",
+    "build_expanded_matrix.py": "8d9e109cf278c4dd4665e24a69696b76e7954131321c6ba3a587020d7d8f053e",
+    "build_firstblock_exact.py": "30efc6aa12faceec3df9417aff6fc0bf38644f7f6a748cfbc4d80caa64a483a1",
+    "build_rank71.py": "2dfc46ca274feb2872b97357ef872a9e60a7e19e9a0718fffa951458daacfa03",
+    "build_syz71.py": "499318e8baf0642acab84ea23a9aeaa777c50f6cc9e5b1542f9226cd2f12ff04",
+    "case1_cascade_analysis.py": "cbd0938c23e27f0de3686c075589c4c66587b19737ddefccb650ec72c1468c49",
+    "case1_cascade_machine.py": "a5f94562a9209a08abf0a9b2c0860badea9f89be8fcbb91985725c4a53ebc494",
+    "case1_cascade_w.py": "579da47213c642231761718dca47270ba1101665d0925f0f60f3124dde5c0d15",
+    "case1_checkpoint.pkl": "2dcf13d924530cdc9a8728e943efdc73d003ce1c187d5cec273f6f701e0240ba",
+    "case1_descent_checkpoint.py": "a309d7c6ae3e599157baf6711d6b72beca984ef7aee5c5bba5ed0df312b789f2",
+    "case2_exact_certificate.pkl": "cfbc3c39d7a28013671144f43ef76f0498542eaf6d562dd624bba3311194e4aa",
+    "case2_exact_generate.py": "8d9e075a63d4a60460267aa30a36757e0e1174d59524d0b149e80c0943b2c801",
+    "compare_basis.py": "457976f0beb8acae2eba2d6c4931796e5abfad66df3d2ccb47feee15c4f34d62",
+    "degree5_core.py": "90bc904196e98052cc40fe22f92ef596db8a6954233e3b52fe28cf195d090aa9",
+    "derive_hne0.py": "8320fbdb5e0d1870c98fc1afd2206e01df695f5b84840e3d2fc0decf885d441b",
+    "derive_hne0_branch2.py": "fa8c55786b5c19294d026945d6482d39075e38710d82a387d6e6c52457275598",
+    "exact_core.py": "3ba2d44e52a8028044dd73a9394449f6a26c638aebed6cc9f09288e49d77ff82",
+    "firstblock_Q_exact.out": "2e965d03b39d87531228943cd634de4438d3311fb7a0660dd6dc43a768ae05cb",
+    "firstblock_Q_exact.sing": "90fb933bf4ae75accddecb69993957db8e289b44c1ae2285dc91b9130f30c062",
+    "firstblock_data.py": "4c89bce0498de4353236db2930aa36fef03c24a6a1eef267a08dbbe26a67747e",
+    "h0_branch1_exact_certificate.pkl": "664de005e99bc6a0e61ba479ba64ed57ddbfa9c5399b955cbb12237ac70f8186",
+    "h0_exact_certificate.pkl": "d7844c2f8edea62be4e3a7fe8a160dc4b7b70efd1262993ec6d2ed7e78722a1a",
+    "hard/h_certificate_exact.txt": "0e48ffab32469ef8405a6945b16cf1521ddeb3c592ae4e5051968110a4dc656a",
+    "hard/reconstruct_h_certificate.py": "377c3c26bfbe72bc7fa941fddce890abdaa6d6753cb5b4290c7c90ba91da2dd5",
+    "hard/verify_certificate_gmpy2.py": "6c951b8b5505ee08671cfd335facd1039ff03936708c03be47ec5d6701625e86",
+    "holdout_test.py": "9e5f6e05e8c5a0100b2de6221f5c5413c6e754df4e2789a4e3ab43f12a043165",
+    "reconstruct_case2_certificate.py": "c8fb648d10b6a65d7e84245f2a9ea44b21726a97e311465f009a45a8ed3f496e",
+    "reconstruct_fast.py": "74ede9596e91ca113e4f7934ba1cec7e77c8f27c495305fe013d5889d00fd331",
+    "reconstruct_h0_certificates.py": "02ec9fec2d9661273c645a6dbd47a124e450bba5a0358bc1d3f310ed069c3d06",
+    "rr_parallel.py": "401fa082b20847e3fbcc45cc0e17f77c6f78c718dc6cfb9fcd3486cc32a7d49a",
+    "select_minor_p71.py": "f4f0c1c56f9793c826b878d0e60cb524542e29e02c60261211e0dc562b0f6373",
+    "verify_all.sh": "f40bacfa84d915b375b4158109d5120b2d964a8d8012be770750d310abfb5837",
+    "verify_case1_reduction.py": "517d87cb68444eb478a04572ca98f2eeddc7994a3fce7aca8577c7c6459010e0",
+    "verify_exact_frontier.sh": "79b1aeee33526903722b5db9891c36984a957120754df307747fb7f66b3c3614",
+    "verify_firstblock_exact.py": "4f76ed186d1f90a1813928ee512782d69b11e396d5bf8838cdf660f4e7c4c4c6",
+    "verify_fixed_minor_p71.py": "7d61c8c64f2026e50c9811669a3b1964c9892b6b9b3c04cf59a0cc301537ca56",
+    "verify_hne0_branch_symmetry.py": "57448efcf5a5216918cd14d1f434da5947eb04ed4785edc5ffc0c49680cc0691",
+    "verify_laurent_reduction.py": "a954cb2ba7468d6e91de736e3403124032faf4b3999d969e1b7ab54a180b31d7",
+    "verify_serialized_certificates.py": "acdcb4822cd0ea8b95683faa114c0f42e1905b5f9e20f024f1e6d54f5d4562ab"
+  },
+  "outcomes": {
+    "controls-70-outcome.json": {
+      "command": [
+        "/Users/ert/proj/jc2/.venv/bin/python",
+        "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/check.py"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 3.253,
+      "exit_code": 0,
+      "wall_budget_seconds": 300.0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 119816192,
+      "stop_reason": null,
+      "log": "controls.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    },
+    "controls-72-initial-outcome.json": {
+      "command": [
+        "/Users/ert/proj/jc2/.venv/bin/python",
+        "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/check.py"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 2.893,
+      "exit_code": 0,
+      "wall_budget_seconds": 300.0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 122896384,
+      "stop_reason": null,
+      "log": "controls.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    },
+    "controls-failed1-outcome.json": {
+      "command": [
+        "/Users/ert/proj/jc2/.venv/bin/python",
+        "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/check.py"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 2.181,
+      "exit_code": 1,
+      "wall_budget_seconds": 300.0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 93503488,
+      "stop_reason": null,
+      "log": "controls.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    },
+    "controls-outcome.json": {
+      "command": [
+        "/Users/ert/proj/jc2/.venv/bin/python",
+        "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/check.py"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 3.51,
+      "exit_code": 0,
+      "wall_budget_seconds": 300.0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 122830848,
+      "stop_reason": null,
+      "log": "controls.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    },
+    "firstblock-outcome.json": {
+      "command": [
+        "Singular",
+        "-q",
+        "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/firstblock-recheck.sing"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 2.481,
+      "exit_code": 0,
+      "wall_budget_seconds": 300.0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 448069632,
+      "stop_reason": null,
+      "log": "firstblock.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    },
+    "guard-smoke-outcome.json": {
+      "command": [
+        "/usr/bin/true"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 0.133,
+      "exit_code": 0,
+      "wall_budget_seconds": 5.0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 0,
+      "stop_reason": null,
+      "log": "guard-smoke.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    },
+    "prepare-outcome.json": {
+      "command": [
+        "/Users/ert/proj/jc2/.venv/bin/python",
+        "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/prepare.py"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 0.399,
+      "exit_code": 0,
+      "wall_budget_seconds": 120.0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 116047872,
+      "stop_reason": null,
+      "log": "prepare.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    },
+    "rederive-initial-outcome.json": {
+      "command": [
+        "/Users/ert/proj/jc2/.venv/bin/python",
+        "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/rederive.py"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 25.034,
+      "exit_code": 0,
+      "wall_budget_seconds": 300.0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 226623488,
+      "stop_reason": null,
+      "log": "rederive.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    },
+    "rederive-outcome.json": {
+      "command": [
+        "/Users/ert/proj/jc2/.venv/bin/python",
+        "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/rederive.py"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 25.972,
+      "exit_code": 0,
+      "wall_budget_seconds": 300.0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 228524032,
+      "stop_reason": null,
+      "log": "rederive.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    },
+    "replay-outcome.json": {
+      "command": [
+        "/bin/bash",
+        "verify_all.sh"
+      ],
+      "python": "/Users/ert/proj/jc2/.venv/bin/python",
+      "wall_seconds": 71.657,
+      "exit_code": 0,
+      "limit_bytes": 17179869184,
+      "peak_aggregate_rss_bytes": 293961728,
+      "stop_reason": null,
+      "log": "replay.log",
+      "rlimits": [
+        "CPU"
+      ],
+      "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+      "sampling_seconds": 0.1
+    }
+  },
+  "total_recorded_wall_seconds": 137.513,
+  "memory_limit_bytes": 17179869184,
+  "memory_enforcement": "process-group RSS watchdog at 90% of 16 GiB, 0.1 s sampling; native AS/DATA/RSS setrlimit rejected",
+  "excluded_from_self_manifest": [
+    "freeze.json",
+    "handoff.md"
+  ],
+  "ignored_runtime": "runtime/; reconstruct with prepare.py"
+}

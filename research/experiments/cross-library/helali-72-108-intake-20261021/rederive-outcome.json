@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/Users/ert/proj/jc2/.venv/bin/python",
+    "/Users/ert/proj/jc2/research/experiments/cross-library/helali-72-108-intake-20261021/rederive.py"
+  ],
+  "python": "/Users/ert/proj/jc2/.venv/bin/python",
+  "wall_seconds": 25.972,
+  "exit_code": 0,
+  "wall_budget_seconds": 300.0,
+  "limit_bytes": 17179869184,
+  "peak_aggregate_rss_bytes": 228524032,
+  "stop_reason": null,
+  "log": "rederive.log",
+  "rlimits": [
+    "CPU"
+  ],
+  "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+  "sampling_seconds": 0.1
+}

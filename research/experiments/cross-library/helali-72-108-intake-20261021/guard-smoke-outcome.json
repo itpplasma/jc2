@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/usr/bin/true"
+  ],
+  "python": "/Users/ert/proj/jc2/.venv/bin/python",
+  "wall_seconds": 0.133,
+  "exit_code": 0,
+  "wall_budget_seconds": 5.0,
+  "limit_bytes": 17179869184,
+  "peak_aggregate_rss_bytes": 0,
+  "stop_reason": null,
+  "log": "guard-smoke.log",
+  "rlimits": [
+    "CPU"
+  ],
+  "memory_enforcement": "aggregate process-group RSS watchdog at 90% of 16 GiB; macOS rejects AS/DATA/RSS setrlimit",
+  "sampling_seconds": 0.1
+}

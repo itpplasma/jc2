@@ -209,6 +209,14 @@ both GGHV22 Prop. 4.3 systems, so the census `(72,108)` class is empty and every
 hypothetical counterexample has `max(deg P,deg Q)>=125`, conditional on that
 proposition. No literature list exists above 125; degree-frontier casework is
 therefore not a route to JC2 and is not reopened here.
+The [Helali intake](research/experiments/cross-library/helali-72-108-intake-20261021/result.md)
+replays all certificates here and explains the method: after GGHV's Laurent
+reduction to `[P0,Q0]=x^2` on a fixed polygon, `t=xy^2, z=1/y` splits the bracket
+into layer ODEs; the top layer `2AD'-3A'D=t^2` has finitely many normalized
+solutions for every `(2k,3k)` (a three-branch-value Belyi-type passport, proved
+for all k), and lower-layer compatibility is a unit ideal only by explicit
+certificate. The finiteness lemma transfers; the inconsistency does not, and
+the transformed pair carries no missing-prime data.
 
 Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
 `--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve
