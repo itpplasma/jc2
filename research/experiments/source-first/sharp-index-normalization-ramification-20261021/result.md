@@ -1,6 +1,6 @@
 # A ramification requirement for the first sharp noncoprime residue map
 
-21 October 2026. Author derivation, not an independent review or a settled literature-novelty claim. Compared before writing against current JC2 `PLAN.md` (including 21 Oct R30 duplicate warning), `residue-curve-function-field-20261021/result.md` §§1–4, `noncoprime-sharp-index-singularity-20261021/result.md`, and `parshin-infinity-ledger-20261021/result.md`. Current PLAN records marked **singularity**, but does not state the **nonimmersed normalization branch** conclusion proved here. Historical archive and external literature novelty require further audit.
+21 October 2026. Author derivation, not an independent review or a settled literature-novelty claim. Compared before writing against current JC2 `PLAN.md` (including 21 Oct R30 duplicate warning), `residue-curve-function-field-20261021/result.md` §§1–4, `noncoprime-sharp-index-singularity-20261021/result.md`, and `parshin-infinity-ledger-20261021/result.md`. Current PLAN records marked **singularity**, but does not state the **nonimmersed residue-map parametrization** conclusion proved here. Historical archive and external literature novelty require further audit.
 
 ## Result and win gate
 
@@ -18,9 +18,9 @@ By the existing sharp-index toric chart, set `b=a/d, m=M/d`, choose `c∈C*`, `t
 p_0'(0)=q_0'(0)=0.
 ```
 
-Thus not only is the target image singular at `γ(0)`, but the normalization map `γ:Ebar=P1_u → Γbar` itself is ramified/nonimmersive at `u=0`. It excludes a **marked ordinary node with an immersed branch** at the distinguished source point, which is not excluded by the prior marked-singularity criterion.
+Thus not only is the target image singular at `γ(0)`, but the **dicritical residue map** `γ:Ebar=P1_u → Γbar` has zero differential at `u=0`. If its tangential degree `f=1`, this is the normalization parametrization and excludes an **ordinary node at the marked point**. For `f>1`, the zero derivative may instead come from ramification of `Ebar → Γbar^ν`, so a nodal image is not excluded without controlling the tangential covering.
 
-**BEFORE/AFTER:** Previously, sharp `d>1,a-M=d` profiles with the image singular at `γ(0)` were allowed, even if the chosen normalization branch was immersed (e.g. the two branches of an ordinary node). This result conditionally excludes the immersed marked branch class. Non-Keller cusp hosts from the existing residue-curve packet have `γ'(0)=0` and survive. It neither proves an exact Keller counterexample nor resolves unrestricted JC2, and it is not a first-principles independent reconstruction of the original full-normalization chart.
+**BEFORE/AFTER:** Previously, sharp `d>1,a-M=d` profiles with the image singular at `γ(0)` were allowed, even if the chosen residue map was immersed (e.g. the two branches of an ordinary node). This result conditionally excludes the immersed marked branch class. Non-Keller cusp hosts from the existing residue-curve packet have `γ'(0)=0` and survive. It neither proves an exact Keller counterexample nor resolves unrestricted JC2, and it is not a first-principles independent reconstruction of the original full-normalization chart.
 
 ## Proof: a one-pole deficit at the first sharp layer
 
@@ -72,11 +72,11 @@ This is a **degree-free** argument within the sharply fixed `a-M=d` stratum; it 
 J_(x,y)(P,Q)=(d+1) z^2 p'(z),
 ```
 so the Jacobian residue vanishes at z=0 rather than being a nonzero constant. The exact `check.py` verifies this family. The image is indeed a missing prime of the new full normalization by the finite-normalization DVR argument already used in `unconditional-realization-20261021`: residues generate a transcendental curve field, `v(x)<0`, and the map is dominant.
-- A smooth target image is already excluded by the older result at **all** `a-M>0,d>1` sharp layers. The new content here is the **normalization derivative**, at `a-M=d` only. Do not promote as a universal exclusion of nodes at larger `C` or across multiple E.
+- A smooth target image is already excluded by the older result at **all** `a-M>0,d>1` sharp layers. The new content here is the **residue-map derivative**, at `a-M=d` only. It can be identified with the normalization derivative only when the tangential degree is one. Do not promote as a universal exclusion of nodes at larger `C` or across multiple E.
 - This is not a theorem that any source with `e=d+1` is impossible; cuspidal profiles survive the condition, and actual Keller realization remains entirely open.
 
 ## Next question
 
-Can the coefficient-cone filtration be used to show `γ'(0)=0` for all `C=(a-M)/d>1`, or impose a lower bound on the **ramification order** of `γ` as a function of `C,d`? Unlike a new global reciprocity ledger, this would eliminate explicitly classified *marked nodal* or low-contact boundary strata. First test all `C=2` controls and prior archived restrictions before attempting a universal theorem.
+Can the coefficient-cone filtration be used to show `γ'(0)=0` for all `C=(a-M)/d>1`, or impose a lower bound on the **ramification order** of `γ` as a function of `C,d`? Unlike a new global reciprocity ledger, this could eliminate explicitly classified *unramified marked nodal preimages* or low-contact boundary strata. First test all `C=2` controls and prior archived restrictions before attempting a universal theorem.
 
 **Status:** author proof; independent reconstruction required. Literature novelty and precise compatibility with archived graph node R30 and Orevkov-style local fibre-length theorems have not been established.
