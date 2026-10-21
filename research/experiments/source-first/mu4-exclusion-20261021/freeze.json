@@ -1,0 +1,37 @@
+{
+  "read_base": "3d36234b3e951ed398cc4c7fac2bf6577b51497f",
+  "status": "MU4 ALREADY KNOWN; imported theorem scope; no new exclusion or promotion",
+  "python": "3.14.6",
+  "sympy": "1.14.0",
+  "commands": [
+    "/Users/ert/proj/jc2/.venv/bin/python research/experiments/source-first/mu4-exclusion-20261021/check.py",
+    "/Users/ert/proj/jc2/.venv/bin/python research/experiments/source-first/mu4-exclusion-20261021/archive_audit.py",
+    "/Users/ert/proj/jc2/.venv/bin/python research/experiments/source-first/mu4-exclusion-20261021/source_audit.py"
+  ],
+  "results": {
+    "exact_checks": 36,
+    "source_locator_checks": 9,
+    "archived_packets": 4
+  },
+  "hashes": {
+    "archive-audit.json": "b671bafc979a1274e7927393d49430a480c9658284e1bd2157f03050a908e201",
+    "archive_audit.py": "563da3b760a06bc99ad4095e19c9ea8a95578fbb467efbb168d5fbd0699bfa71",
+    "check.py": "3bed85c21d425dceb0c08459121aa3945a1b238d95e279764b20cfb093065df5",
+    "checks.json": "3e752a04e2d21c7a4f99d963f06fc442744763b6cadedbbf507e2ad017d10278",
+    "result.md": "d7ac1f694bb26e6add4cca668c3fbc40ae80105d86dd1a64098616541e203035",
+    "retrieval-notes.md": "417fa3dd55efbbeaf0c596289ce2b23a4bcac37787aa40951ade86f654d11549",
+    "source-audit.json": "22f223fc39b64dae5a90a8a3237634fd6aa17eee07c5717629f2e0463c72d115",
+    "source_audit.py": "09819923aeb8b2ba2e671bccc0ae3655acec5f959a361b668dd51b734b27e036"
+  },
+  "primary_pdf_sha256_not_saved": "fd73196e85aefd93764fb3994c78bd8d763da03820e3beff623e698e90cfd43a",
+  "nonclaims": [
+    "No new Keller theorem",
+    "No full-proof reconstruction of Domrina",
+    "No theorem-body audit of Zoladek 6.12",
+    "No finite full boundary enumeration"
+  ],
+  "excluded_from_manifest": [
+    "freeze.json (self-reference)",
+    "handoff.md (contains manifest hash)"
+  ]
+}

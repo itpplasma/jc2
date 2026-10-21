@@ -1,0 +1,197 @@
+{
+  "status": "VERIFIED archival equivalence search; no novelty claimed",
+  "pattern": "domrina|four.sheet|five.sheet|zoladek|zo\u0142\u0105dek|AUDIT-DOM00|6\\.12",
+  "live_graph_sha256": "5cf0a1929ad22bdfa11d5584f34d548bd2e701de4e259d388d6c3c41b4772027",
+  "live_graph_matches": [],
+  "archived_graph_sha256": "0c8de1b8eb02dd96272d3a63caa409a7f8d2bb04cef6791d7926afd7aaee4645",
+  "archived_graph_matches": [
+    {
+      "line": 4195,
+      "text": "    Q_delta=Q_0+delta(s^3-2s), a group-valued four-sheet hub and two endpoint"
+    },
+    {
+      "line": 4859,
+      "text": "  result: The construction works for every N and every finite sheet degree and upgrades C/211 section 5.1 from a single five-sheet C4 failure to a uniform exact-presentation obstruction. Bounded regression includes noninvolutory higher-sheet controls."
+    },
+    {
+      "line": 11402,
+      "text": "  result: \"The automorphism record has Gamma=H=<a> and trivial filling. For F_N=(x^2,y^2+x), literal branch pullback, Gamma=<a,b | (ab)^2=(ba)^2>, degree-four sheet action, derived Schreier relators, H_fill=1 and corrected source/target infinity words all pass.\""
+    },
+    {
+      "line": 16656,
+      "text": "    y=0 and y=x^2-1, a connected five-sheet finite analytic normal"
+    },
+    {
+      "line": 19079,
+      "text": "    has one missing curve and two distinct four-sheet cusp-orbit germs"
+    }
+  ],
+  "packets": [
+    {
+      "commit": "c63b7036",
+      "path": "research/coord-20260922/r3-r6-lit-domrina-oka/review-opus/review.md",
+      "sha256": "047b0a2856430837b7e7369fd720658262ccc8e4f7360ffd6e5403a90958b541",
+      "matches": [
+        {
+          "line": 1,
+          "text": "# Review: Domrina-Orevkov four-sheeted maps; Oka-Sakamoto product theorem (review-opus)"
+        },
+        {
+          "line": 5,
+          "text": "- Item 1 bibliography: CONFIRMED on mathnet.ru (mzm1464, im273) and Crossref (10.1007/bf02675082 is Math. Notes 65:3 (1999) 386-389, Domrina, \"The general case\"; I did not read its content)."
+        },
+        {
+          "line": 6,
+          "text": "- Item 1 novelty: FALSE. Part II is already `AUDIT-DOM00-T1` (QUOTED-CHECKED, theorem page, docs/literature-statements.yaml, commit b216028c). strategy-review-20260920 line 121 already reads \"Orevkov and Domrina exclude geometric degrees 2,3,4\". The gap was only the table row in docs/literature.md."
+        },
+        {
+          "line": 7,
+          "text": "- Item 1 applicability: PASS. Domrina 2000 needs only a polynomial self-map of C^2 with Jacobian a nonzero constant and 4 sheets. For a Keller pair, sheets = mu = deg(X -> A^2), so no adapter is needed."
+        },
+        {
+          "line": 12,
+          "text": "- Consumer effect: the X1 corollary (irreducible E=1 forces mu=4, AP, unreviewed) is closed by the existing import AUDIT-DOM00-T1 (QC theorem page, 33-page proof not audited). That was already available before this task."
+        },
+        {
+          "line": 16,
+          "text": "Part I (Mat. Zametki 64:6 (1998) 847-862 = Math. Notes 64:6, 732-744), title \"... I. The case of an irreducible ramification curve\". Abstract on mathnet.ru, re-fetched: no four-sheeted polynomial map with nonzero constant Jacobian has, after resolving the indeterminacy at infinity, exactly one added curve whose image is neither a point nor at infinity. That added curve is a dicritical. Its image is the nonproper set S_F, so one dicritical gives an irreducible S_F. Several dicriticals can still map onto one irreducible S_F. So the class \"irreducible ramification curve\" in the title is the authors' own name for it; it is not the same as irreducible S_F in the repo's sense. The repo's DO98-T1 wording (\"exactly ONE dicritical component\") is the accurate one."
+        },
+        {
+          "line": 18,
+          "text": "Part II (Izv. Math. 64:1 (2000) 1-33, DOI 10.1070/im2000v064n01abeh000273, sole author Domrina). Abstract re-fetched: there are no four-sheeted polynomial maps of C^2 into itself with Jacobian a nonzero constant. The abstract has no subclass restriction, and it agrees with the repo's AUDIT-DOM00-T1 row (primary theorem page read earlier; proof not audited). I did not read the full text either. Status stays QUOTED-CHECKED (theorem page) and is not upgraded."
+        },
+        {
+          "line": 47,
+          "text": "1. Remove the \"previously unlogged / MAJOR find\" wording. Instead, add the missing docs/literature.md row for Domrina 2000 (and the 1999 note, bibliographic), cross-referenced to AUDIT-DOM00-T1."
+        }
+      ]
+    },
+    {
+      "commit": "c63b7036",
+      "path": "research/coord-20260922/w3r1-l1-lit-oka-domrina/notes.md",
+      "sha256": "78ba99f1b434d05bc32a15700b1865632e028a936ba9f41657fbc5d0e0072b84",
+      "matches": [
+        {
+          "line": 1,
+          "text": "# Oka-Sakamoto 1978 and Domrina 2000: full-text verdicts"
+        },
+        {
+          "line": 10,
+          "text": "- ITEM 2 (Domrina 2000, Izv. Math. 64:1, 1-33, Part II \"the general case\"): theorem statement QUOTED-CHECKED"
+        },
+        {
+          "line": 16,
+          "text": "- Consumer: closes excess-one's open route \"irreducible E=1 forces m=2, mu=4\" IF Domrina's proof (not"
+        },
+        {
+          "line": 81,
+          "text": "## 2. Domrina 2000: theorem statement and scope, p.1 of 10"
+        },
+        {
+          "line": 85,
+          "text": "`literature/domrina-2000-four-sheeted-general.pdf` (git-ignored, 10 pp). helpy_pdf text extraction of page 1 only (budget; pp.2-10 NOT READ)."
+        },
+        {
+          "line": 97,
+          "text": "with mu=4. Domrina states explicitly that Part I ([4] = Domrina-Orevkov) handled the \"one dicritical"
+        },
+        {
+          "line": 101,
+          "text": "(r3-r6-lit-domrina-oka/notes.md), now confirmed at the level of the theorem's own statement rather than"
+        },
+        {
+          "line": 114,
+          "text": "  z^3+wz-u for generic (u,w)) is 3, not 4. Excluded by DEGREE: Domrina's theorem is stated only for"
+        },
+        {
+          "line": 120,
+          "text": "  (which would give topological degree m in z, and even m=4 would not put this map inside Domrina's"
+        },
+        {
+          "line": 125,
+          "text": "- Domrina pp.2-33 (the case-by-case body) NOT READ; the theorem's scope is trusted only through the"
+        }
+      ]
+    },
+    {
+      "commit": "c63b7036",
+      "path": "research/literature/bgv-2026-endomorphisms-dossier.md",
+      "sha256": "6954c6b43b303a01b1474be8aec7cd4fb5cd2baec5675601f241c26bc58d49ca",
+      "matches": [
+        {
+          "line": 23,
+          "text": "  22, 25, 26 (Notation 26.12--Cor 26.14), 27, 29, 30 (Theorem 30.1 (1)--(3),"
+        },
+        {
+          "line": 329,
+          "text": "**BGV-R26.13 (Notation 26.12, Remark 26.13, Corollary 26.14, p. 121),"
+        },
+        {
+          "line": 333,
+          "text": "D_2 = {(m,q) in (N* \\ {1})^2 | m <= q^2}. From [Z], Thm. 6.12 we get that"
+        },
+        {
+          "line": 340,
+          "text": "`mu not in {2,3,4,5}` is attributed to Zoladek [Z] Thm 6.12 (registry has"
+        },
+        {
+          "line": 341,
+          "text": "Zoladek 2008 as chart technology only, not this theorem); the moduli"
+        },
+        {
+          "line": 347,
+          "text": "established.) SECONDARY for the Zoladek/Moskowicz content."
+        },
+        {
+          "line": 355,
+          "text": "theorem). Redundant with Zoladek for the programme. NEW."
+        }
+      ]
+    },
+    {
+      "commit": "c63b7036",
+      "path": "research/general-pq-carry-20260911/prior-art-chart-endgame-20260914.md",
+      "sha256": "4fc93b4443cb3a9b3b54b725811ce8f65306ced709717348d94937a079ceadf4",
+      "matches": [
+        {
+          "line": 22,
+          "text": "| 2 | Zoladek, Topology 47 (2008) | Claims JC for `gcd<=16` and topological degree `<=5`; GGV state the proof **rests on a flawed argument**, so `B>=16` stands. Coverage of this corner **NOT VERIFIED** (paywalled everywhere). |"
+        },
+        {
+          "line": 89,
+          "text": "## 2. Zoladek, Topology 47 (2008)"
+        },
+        {
+          "line": 91,
+          "text": "H. Zoladek, *An application of Newton-Puiseux charts to the Jacobian problem*, **Topology 47 (2008),"
+        },
+        {
+          "line": 167,
+          "text": "Appelgate-Onishi, Heitmann, Cassou-Nogues, Gwozdziewicz-Ploski or Domrina-Orevkov; nearest relatives"
+        },
+        {
+          "line": 169,
+          "text": "528). **Domrina-Orevkov**, Math. Notes 64:6 (1998) 732-744, DOI 10.4213/mzm1464, Thm 1 (no"
+        },
+        {
+          "line": 170,
+          "text": "four-sheeted locally invertible polynomial map with one dicritical component; splice diagrams) -"
+        },
+        {
+          "line": 171,
+          "text": "**does not apply**; Domrina II, Izv. Math. 64:1 (2000), **NOT VERIFIED**. **Moh, Crelle 340 (1983),"
+        },
+        {
+          "line": 203,
+          "text": "2025); no plane-JC arXiv output in the window from Zoladek, Campbell, Adjamagbo, Cassou-Nogues,"
+        },
+        {
+          "line": 237,
+          "text": "possibly overlapping published work. Zoladek's paper, Moh's Crelle \u00a76 and the Posch artifact were"
+        }
+      ]
+    }
+  ],
+  "equivalent_degree_four_exclusion": "AUDIT-DOM00-T1; archived Domrina review explicitly rejects rediscovery as new",
+  "degree_five_prior_art": "BGV dossier already attributes mu not in {2,3,4,5} to Zoladek Theorem 6.12"
+}

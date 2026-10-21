@@ -10,9 +10,9 @@
     {
       "id": "mu-ladder",
       "kind": "explore",
-      "state": "active",
-      "question": "Is geometric degree mu=4 impossible for a plane Keller map (general case beyond DO98-T1), and does the exclusion mechanism extend uniformly in mu?",
-      "next_step": "Running: literature check for the general mu=4 paper, then finite enumeration of mu=4 boundary configurations under monodromy, Orevkov's identity and the reviewed local restrictions, then per-configuration attack; report the mu=5 option list and whether the killing ingredient is independent of mu.",
+      "state": "ready",
+      "question": "mu<=4 is excluded in the literature (Orevkov 1987, Domrina 2000). Does Zoladek 2008 Theorem 6.12 validly exclude mu=5 (read the theorem body, hypotheses and dependencies, distinguishing the criticized 4.10/4.12 argument), and what is the finite option list and killing mechanism at mu=6, with attention to whether it is uniform in mu?",
+      "next_step": "Audit Zoladek 6.12 at the primary source first; then enumerate mu=6 (or mu=5 if 6.12 fails) under monodromy, Orevkov's identity and the reviewed local restrictions.",
       "stop_when": "mu=4 known or excluded with review, or reduced to an explicit list with first gaps; a uniform-in-mu mechanism is the real target.",
       "context": [
         "PLAN.md",

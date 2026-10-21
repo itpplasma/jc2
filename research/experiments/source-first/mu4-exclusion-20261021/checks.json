@@ -1,0 +1,384 @@
+{
+  "status": "VERIFIED finite combinatorics and exact controls only",
+  "checks": [
+    "shears m=2,k=3: J=1",
+    "shears m=2,k=3: left-x",
+    "shears m=2,k=3: left-y",
+    "shears m=2,k=3: right-r",
+    "shears m=2,k=3: right-s",
+    "mutation m=2,k=3: non-Keller detected",
+    "shears m=3,k=2: J=1",
+    "shears m=3,k=2: left-x",
+    "shears m=3,k=2: left-y",
+    "shears m=3,k=2: right-r",
+    "shears m=3,k=2: right-s",
+    "mutation m=3,k=2: non-Keller detected",
+    "shears m=5,k=4: J=1",
+    "shears m=5,k=4: left-x",
+    "shears m=5,k=4: left-y",
+    "shears m=5,k=4: right-r",
+    "shears m=5,k=4: right-s",
+    "mutation m=5,k=4: non-Keller detected",
+    "power map n=4: exact Eisenstein coefficient conditions",
+    "power map n=4: nonconstant Jacobian",
+    "power map n=4: distinct nontrivial collision",
+    "power map n=5: exact Eisenstein coefficient conditions",
+    "power map n=5: nonconstant Jacobian",
+    "power map n=5: distinct nontrivial collision",
+    "mu4 has three coarse marked meridian signatures",
+    "mu5 has seven coarse marked meridian signatures",
+    "missing unramified sheets retained in census",
+    "no retained sheet mutation is rejected",
+    "all-unramified mutation cannot be the ramified witness",
+    "mu5 has four nonidentity fixed-sheet cycle types",
+    "S4 subgroup lattice independently exhausted",
+    "S5 subgroup lattice independently exhausted",
+    "S4: five transitive conjugacy classes",
+    "S5: five transitive conjugacy classes",
+    "S5: exactly four classes pass fixed normal generation",
+    "regular V4 mutation has no nonidentity fixed-sheet element"
+  ],
+  "control_maps": [
+    {
+      "m": 2,
+      "k": 3,
+      "mu": 1,
+      "polynomial_degree": 6,
+      "mutated_J": "1 - 2*y"
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "mu": 1,
+      "polynomial_degree": 6,
+      "mutated_J": "1 - 3*y**2"
+    },
+    {
+      "m": 5,
+      "k": 4,
+      "mu": 1,
+      "polynomial_degree": 20,
+      "mutated_J": "1 - 5*y**4"
+    }
+  ],
+  "marked_meridian_signatures": {
+    "4": [
+      {
+        "missing_cycles": [
+          2
+        ],
+        "retained_fixed": 2
+      },
+      {
+        "missing_cycles": [
+          1,
+          2
+        ],
+        "retained_fixed": 1
+      },
+      {
+        "missing_cycles": [
+          3
+        ],
+        "retained_fixed": 1
+      }
+    ],
+    "5": [
+      {
+        "missing_cycles": [
+          2
+        ],
+        "retained_fixed": 3
+      },
+      {
+        "missing_cycles": [
+          1,
+          2
+        ],
+        "retained_fixed": 2
+      },
+      {
+        "missing_cycles": [
+          3
+        ],
+        "retained_fixed": 2
+      },
+      {
+        "missing_cycles": [
+          1,
+          1,
+          2
+        ],
+        "retained_fixed": 1
+      },
+      {
+        "missing_cycles": [
+          1,
+          3
+        ],
+        "retained_fixed": 1
+      },
+      {
+        "missing_cycles": [
+          2,
+          2
+        ],
+        "retained_fixed": 1
+      },
+      {
+        "missing_cycles": [
+          4
+        ],
+        "retained_fixed": 1
+      }
+    ]
+  },
+  "mu5_nonidentity_cycle_types": [
+    [
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      1
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "groups": {
+    "4": {
+      "subgroups": 30,
+      "transitive_subgroups": 9,
+      "transitive_classes": [
+        {
+          "order": 4,
+          "conjugates": 1,
+          "fixed_generated_order": 1,
+          "survives_fixed_normal_generation": false,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "order": 4,
+          "conjugates": 3,
+          "fixed_generated_order": 1,
+          "survives_fixed_normal_generation": false,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "order": 8,
+          "conjugates": 3,
+          "fixed_generated_order": 4,
+          "survives_fixed_normal_generation": false,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "order": 12,
+          "conjugates": 1,
+          "fixed_generated_order": 12,
+          "survives_fixed_normal_generation": true,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "order": 24,
+          "conjugates": 1,
+          "fixed_generated_order": 24,
+          "survives_fixed_normal_generation": true,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "5": {
+      "subgroups": 156,
+      "transitive_subgroups": 20,
+      "transitive_classes": [
+        {
+          "order": 5,
+          "conjugates": 6,
+          "fixed_generated_order": 1,
+          "survives_fixed_normal_generation": false,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "order": 10,
+          "conjugates": 6,
+          "fixed_generated_order": 10,
+          "survives_fixed_normal_generation": true,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "order": 20,
+          "conjugates": 6,
+          "fixed_generated_order": 20,
+          "survives_fixed_normal_generation": true,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "order": 60,
+          "conjugates": 1,
+          "fixed_generated_order": 60,
+          "survives_fixed_normal_generation": true,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              3,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "order": 120,
+          "conjugates": 1,
+          "fixed_generated_order": 120,
+          "survives_fixed_normal_generation": true,
+          "fixed_cycle_types": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              3,
+              1,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "nonclaims": [
+    "No boundary realization",
+    "No new Keller exclusion",
+    "No finite bound on pole data or target singularities"
+  ]
+}
