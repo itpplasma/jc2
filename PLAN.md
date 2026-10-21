@@ -174,6 +174,10 @@ Global mechanisms from other fields (strategy; status of prior use in brackets):
 | Plane-curve genus and places at infinity of level curves aP+bQ=c | the slack `L_local-chi(C)` of the transport packet | yes (plane curves of degree d) [running: reciprocity ledger] |
 | Fibres of P (Suzuki formula, rational generic fibre implies invertible) | all topology change of P is at infinity | yes [Kaliman-direction work, archived] |
 | Arithmetic local-global (mod p bijectivity, Chebotarev) | invertibility as a statement over almost all primes | no: dimension-uniform, fails the three-variable test |
+| Residue theorem on level curves C | for dQ restricted to C it is exactly Riemann-Hurwitz, i.e. the transport identity | no: dimension-uniform |
+| Two-variable Grothendieck residues (Euler-Jacobi on P^2) | `sum over the mu preimages of h/J` equals minus the residues at infinity; exact, but infinity terms are uncontrolled because Keller tops are dependent | partly; killed as a proof, usable as a ledger column [unconventional ideas #11] |
+| Parshin reciprocity (two-dimensional residues on a surface) | on a compactification of Spec A: for each boundary curve, residues over its points sum to zero; for each point, residues over the curves through it sum to zero. With forms g dx^dy, g in C[x,y], all residues sit on boundary flags, so E-data and W-data are coupled exactly where E meets W | surface-level law; new to the repo; candidate ledger formalism |
+| Maximum principle, plurisubharmonic exhaustions, volume | volume and energy arguments reduce to the unit-determinant volume identity | no new input so far [Gaussian packets, early rejection] |
 | Anomaly inflow (physics) | a boundary defect must be cancelled by a bulk term; Keller maps have no bulk (no Jacobian zeros) | analogy only; it is the ledger picture |
 
 ## 6. Systematic plan
