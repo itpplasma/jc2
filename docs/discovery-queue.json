@@ -89,6 +89,22 @@
       "workers": 1
     },
     {
+      "id": "residue-curve-function-field",
+      "kind": "explore",
+      "state": "ready",
+      "question": "At a mixed-sign affine missing prime E of a hypothetical Keller pair, do the leading-order identities, written in the residue function field k(E) through the weight-zero residue theta, together with Riemann-Hurwitz or Mason-Stothers on the compact curve E-bar, exclude the open case e=a-M+1 (gcd(M,a)>1) or profiles with residue degree f>1 that Theorem A does not realize?",
+      "next_step": "Start from Theorem B's mechanism (research/experiments/source-first/unconditional-realization-20261021/result.md section 3); test any claimed restriction against Theorem A's realizing families, which it must not exclude, and against the three-variable map.",
+      "stop_when": "A reviewed restriction removing a nonempty profile class; a realizing non-Keller family for the open case; or a precisely located obstruction.",
+      "context": [
+        "PLAN.md",
+        "docs/global-mechanism-ideas-20261021.md",
+        "research/experiments/source-first/unconditional-realization-20261021/result.md",
+        "research/experiments/source-first/local-realization-nogo-20261021/result.md"
+      ],
+      "output": "research/experiments/source-first/residue-curve-function-field",
+      "workers": 1
+    },
+    {
       "id": "source-first",
       "kind": "explore",
       "state": "parked",
