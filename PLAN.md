@@ -4,230 +4,203 @@ reserve: []
 execution:
   board: docs/discovery-queue.json
 ---
-# Current research, not a predetermined proof
+# JC2 plan: current state, shared gap, next steps
 
-Resolve `docs/target.md`. Current questions are in `docs/discovery-queue.json`;
-no consumer, route or notation owns the theorem. Start with an unavoidable
-feature of a hypothetical noninvertible Keller source and prove something that
-strictly shrinks that class. Do not start from the last packet's natural sequel.
+## 1. Target and rules
 
-A mathematical checkpoint is a forward win only if it completes JC2, gives an
-exact counterexample, excludes a nonempty class of hypothetical counterexamples,
-or kills a serious bridge cheaply. Conditional inverse criteria and equivalent
-reformulations are library endpoints unless a new source-forced producer is
-proved in the same line of work.
+The goal is [`docs/target.md`](docs/target.md): for every P,Q in C[x,y] with
+J(P,Q)=kappa in C*, prove the four polynomial inverse identities, or exhibit an
+exact noninvertible pair. Notation (R, S, L, K, mu, the full normalization A)
+follows the target and [the mathematical contract](docs/agent/mathematical-contract.md).
+Working rules, the win/publication/full-conjunction gates and early rejection are
+in `CLAUDE.md`, [`docs/agent/rules.md`](docs/agent/rules.md) and
+[`docs/early-rejection-20261005.md`](docs/early-rejection-20261005.md); they are
+not restated here. Current work items live in
+[`docs/discovery-queue.json`](docs/discovery-queue.json); recorded claims, scopes
+and reviews live in [`docs/proof-graph.yaml`](docs/proof-graph.yaml). This plan
+is a dashboard; it accepts no mathematics. JC2 is OPEN.
 
-Apply `docs/agent/rules.md` BEFORE a long proof or fan-out: retrieve the nearest
-failure, audit redundant premises and quantifiers, and run the cheapest exact
-falsifier. Stop a refuted arrow immediately. Park a repeated unsupported bridge
-without inventing a successor representation. Reopen only for concrete new input;
-parking is a work decision, not proof that a method or JC2 is impossible.
+Status labels below: **reviewed** = independent PASS recorded in the proof
+graph, at the stated scope; **author-only** = exact checks by the author, no
+independent review; **literature-conditional** = imported at QUOTED-CHECKED
+scope, with the stated external dependency.
 
-The Gaussian moment, derivative, energy, density and unbounded-degree compactness
-packets are now reusable evidence, not a self-renewing execution programme.
-`docs/early-rejection-20261005.md` records their exact scope and reopening tests.
-Neither the fixed-map energy question nor a bounded-degree theorem was refuted.
-Raw polynomial frames and Rees algebras are not the replacement architecture.
-The current frame/Rees screen is completed work, not an accepted JC2 theorem.
+## 2. Established restrictions on a hypothetical counterexample
 
-## Concurrent current evidence: global degree-field slack
+Throughout: one hypothetical noninvertible Keller pair, S=C[x,y], both outputs,
+the same kappa, the full normalization A; d=max(deg P,deg Q) in one common
+source frame; E an affine missing prime of A, W a prime over target infinity.
+No missing prime is assumed ramified (e=1 is retained).
 
-`research/experiments/source-first/global-degree-field-slack-20261007/result.md`
-combines the actual-source infinity degree identity, the generic-line Euler
-identity, and the local polynomial-mate gap. Its author proof gives
-`(d-1)(d-2-mu) >= (d-2)(eta-1)+C`, with explicit positive boundary corrections,
-and therefore `mu <= d-3` for every hypothetical noninvertible Keller map.
-Profiles with larger infinity excess or local corrections lose further units.
-This strictly shrinks the surviving class but does not prove JC2.
+| Restriction | Scope / frame | Status | Source |
+|---|---|---|---|
+| mu>1 forces at least one affine missing prime (r>=1); conversely no missing prime gives a finite etale cover of A2, so mu=1. JC2 for this map is "A has no missing prime". | every source frame | reviewed | [nonproper §1](research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md) |
+| mu>=4 (geometric degree 2, 3 impossible; mu=1 is invertibility) | geometric degree, not polynomial degree | literature-conditional (BCW82-T21, AUDIT-OREV87-T11) | [literature-statements](docs/literature-statements.yaml) |
+| max(deg P,deg Q)>=125 | degree pair, any mu | literature-conditional on GGHV22 Prop. 4.3 and faithful transcription; Helali certificates replayed here (author-only replay) | GGHV22-125, HELALI26-72-108 in [literature-statements](docs/literature-statements.yaml); [Helali intake](research/experiments/cross-library/helali-72-108-intake-20261021/result.md); [degree packet](research/experiments/source-first/degree-72-108-attack-20261021/result.md) |
+| d=mu+eta+S (norm budget); mu<=d-1-r*tau*ceil(3/tau), tau=d/gcd(deg P,deg Q); in particular mu<=d-4 | one common frame | reviewed | [nonproper budget](research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md), [review](research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md) |
+| m_W>=2e_W+2 at every W; eta>=mu+2; mu<=floor((d-2-r*tau*ceil(3/tau))/2), in particular d>=2mu+5 | every polynomial source frame; sum taken in the original frame | reviewed | [target-infinity gap](research/experiments/source-first/target-infinity-source-gap-20261007/result.md), [review](research/experiments/source-first/target-infinity-source-gap-20261007/review.md) |
+| At a positive-sum mixed W: forced row T=XY R(Z), deg R=(B-A)/D>0, u!=v, simple nonzero roots | **W-dependent** mixed frame | reviewed | [mixed cofactor cost](research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md), [review](research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md) |
+| Balanced affine missing primes excluded: v_E(X)=-M forbids v_E(Y)=M | every E, every polynomial source frame | reviewed | [balanced exclusion](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md), [review](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md) |
+| e_E<=M_E(deg G-3) for a varying output G; with two poles M>n: n divides M, 2M/gcd(M,n)<=deg G; finite lawful source descent ends in a mixed-sign frame (v_E X<0<v_E Y) | **E-dependent** source frame; no simultaneous frame for all E | reviewed (§§3-6; §6a pending) | [weighted pole descent](research/experiments/source-first/weighted-pole-descent-20261007/result.md), [review](research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md) |
+| (d-1)(d-2-mu)>=(d-2)(eta-1)+C, hence mu<=d-3 | generic common frame | author-only, review pending; its numerical conclusion is already implied by the reviewed mu<=d-4, so only its correction terms C could add information | [global slack](research/experiments/source-first/global-degree-field-slack-20261007/result.md) |
 
-Independent reconstruction is pending. A continuation must enlarge the right
-side of this slack inequality or add another same-source restriction on the
-profiles that satisfy it. Consumer-only criteria do not authorize a successor.
-The sibling minimal-source-multiplicity packet and its evidence remain intact.
-The weighted continuation below provides a stronger local restriction; its
-section 6a records the algebraic global handoff without accepting the sibling
-geometry or mixing incompatible E-dependent source frames.
+Census (author-only): with the reviewed inputs and the GGHV filter, only
+(72,108) with 4<=mu<=50 survived below degree 125
+([census](research/experiments/source-first/surviving-profile-census-20261021/result.md));
+the Helali row above empties that class at its conditional scope. Above 125 there
+is no published degree list. What survives is every unequal mixed-sign profile,
+positive-sum polynomial rows, and resonant negative-sum poles
+([negative-sum control](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md), reviewed).
 
-## Reviewed checkpoint: nonproper component degree budget
+## 3. Refuted or parked bridges
 
-The independently reconstructed
-`research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md`
-proves `mu<=d-1-r*tau*ceil(3/tau)`, where `tau=d/gcd(deg P,deg Q)` and r counts
-distinct nonproper target components. In particular `mu<=d-4`. Its norm identity
-`d=mu+eta+S` keeps all primes and proves `eta>=1` directly. Chau's actual-source
-parameter degrees yield each component degree in `tau*Z`, with covering degree
-retained; coordinate fibers and quadratic components are excluded separately.
-This checkpoint does not rely on the sibling pending Euler-characteristic
-argument. The frozen result keeps its original author label; its PASS is in
-`review.md` and the proof graph. JC2 remains open on smaller-mu/larger-d profiles.
-A next question must exclude some of these surviving profiles using actual
-source information, rather than polish a consumer.
+None of these excludes a Keller profile; each records why an argument cannot be
+completed from the stated input alone. Reopen only with a changed premise.
 
-## Reviewed checkpoint: target-infinity polynomial-source gap
+| Bridge | Outcome | Status | Source |
+|---|---|---|---|
+| Stafford certificates as a surjectivity producer | exist inside the image algebra B of every Keller pair; refuted | author-only (direct identity) | [Stafford intake §1](docs/generalized-stafford-intake-20261021.md) |
+| Cyclicity of the vacuum defect M_t | holonomic, so cyclic for every mu; cannot separate mu=1 | author-only | [Stafford intake §1](docs/generalized-stafford-intake-20261021.md) |
+| Generalized-Stafford fixed-anchor gluing via cancellation-parameter compatibility | the proposed falsifier has no common-frame target: no source automorphism makes both coordinates regular at a missing prime; v(X-F(Y))=v(X)<0 in a mixed frame | author-only; parked | [Stafford intake §3](docs/generalized-stafford-intake-20261021.md), [pole-ratio test](research/experiments/source-first/pole-ratio-compatibility-20261021/result.md) |
+| Polar identity G_X H_Y=kappa mod G_Y plus nonsingularity | realized by a non-Keller degree-eight pair with a mixed-sign index-one missing prime | reviewed | [polar unit realizability](research/experiments/cross-library/polar-unit-realizability-20261007/result.md) |
+| Second grading on the polar quotient | natural Hamiltonians do not act, even for two-shear automorphisms | reviewed | [second-grading screen](research/experiments/source-first/polar-second-grading-screen-20261007/result.md) |
+| Unsigned off-fibre critical budget | refuted on non-Keller hosts | reviewed (packet review.md; no graph node) | [off-fibre budget](research/experiments/cross-library/off-fibre-critical-budget-20261005/result.md) |
+| Positive Hamiltonian degree alone removes affine poles | negative-sum resonant pole survives | reviewed | [frontier](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md) |
+| Degree-frontier casework beyond 125 | no literature list, finite-only method; not a route to JC2 | parked (work decision) | [degree packet](research/experiments/source-first/degree-72-108-attack-20261021/result.md), [Helali transfer](research/experiments/cross-library/helali-72-108-intake-20261021/transfer.md) |
+| Gaussian energy, moments, compactness, density; frame/Rees commutators | detectors without a source producer | parked | [early rejection](docs/early-rejection-20261005.md) |
+| Idea reservoirs: 36 live-bank formulations and 202 archived (168 BP23/external proposals, 19 ledger, 15 U21; 47 groups) | zero admissions | author-only screens | [live rescreen](research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md), [archived rescreen](research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md) |
 
-`research/experiments/source-first/target-infinity-source-gap-20261007/result.md`
-now has independent PASS. For every target-infinity W in every original source
-frame, `m_W>=2e_W+2`, including e=1. A new adapter to the positive-weight
-cofactor row lowers actual source poles until a regular coordinate appears;
-its mixed noncancelling equality case contradicts the same Jacobian at the
-literal source origin. This does not classify the mixed-sign cofactor tower.
-The common-frame norm sum gives `eta>=mu+2 sum f_W>=mu+2`, and therefore
-`mu<=floor((d-2-r*tau*ceil(3/tau))/2)`, in particular `d>=2mu+5`.
-The noninvertibility assumption is essential: triangular degree-two and
-degree-three automorphisms violate the local conclusion. The proof retains
-all source transports and does not sum separately optimized degrees.
-Strict-cancellation mixed profiles and unrestricted JC2 remain open.
+## 4. The shared gap
 
-## Reviewed checkpoint: exact cost in the mixed tower
+Every surviving route stops at the same implication. At a mixed-sign missing
+prime E of A (one source coordinate has a pole, the other positive valuation),
+the SAME global polynomial outputs with the SAME constant Jacobian must force a
+relation that the local data do not already contain. Precisely:
 
-The [mixed cofactor packet](research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md)
-has independent PASS. At an actual target-infinity mixed frame, positive sum
-p-q permits a rational cofactor-row construction and complete pole removal.
-The actual polynomial identity forces `T=XY R(Z)`, with exact finite degree
-`deg R=(B-A)/D>0`. It also excludes u=v and imposes simple-root and multiplicity
-conditions. This is source-forced second-degree information, not a bare extra
-filtration. A,B describe the weighted top h; larger ordinary lower-weight parts
-are retained. The infinite weight space itself is not declared finite.
-Some exact row models survive. No source descent or inverse follows for them.
-A distinct zero-sum affine-prime question must derive its own row and pole test;
-the accepted positive-sum calculation does not cover it.
+- The local picture at E is realized by non-Keller controls. The degree-eight
+  polar-unit pair has the full polar identity and an actual mixed-sign
+  unramified missing prime ([polar unit](research/experiments/cross-library/polar-unit-realizability-20261007/result.md));
+  the family G0=s^a+s^(2a)y, H0=y has a missing line of index a and, after the
+  shear X=s+y^m at a=1, J(G,Y)=1 on the whole retained line Y=0
+  ([weighted §7](research/experiments/source-first/weighted-pole-descent-20261007/result.md)).
+  In both, the Jacobian defect lies away from E (for a=1 on the curve
+  1+2sY=0). Verified in those packets.
+- In a mixed frame with weights (p,-q), every XY Z^j, Z=X^qY^p, has the same
+  weight, so the cofactor space at fixed weight is infinite (weighted §7);
+  positive-weight finiteness does not transfer.
+- The reviewed descent frames depend on E, so local conclusions at different
+  places cannot be added in one frame ([pole-ratio test](research/experiments/source-first/pole-ratio-compatibility-20261021/result.md)).
+- JC2 is equivalent to "no missing prime" (section 2, first row). So the gap is
+  the whole problem localized, not a side case.
 
-## Reviewed checkpoint: balanced affine missing primes excluded
+Running jobs on exactly this gap (no accepted output yet):
 
-The [balanced-prime packet](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md)
-has independent PASS at every actual affine missing prime, in every polynomial
-source frame, including e=1: `v(X)=-M` and `v(Y)=M` cannot occur. All output
-weight cases are covered without assuming both residues vary. The zero-sum
-forced row and its changed pole comparison make a polynomial derivative equal
-a rational function with a nonzero simple pole. The explicit full degree-four
-non-Keller cusp control shows that generic boundary units do not replace the
-same constant global Jacobian.
+- `research/experiments/source-first/local-realization-nogo-20261021/`: whether
+  finite local data at one missing prime can distinguish Keller from non-Keller
+  sources. A partial author draft (result.md, not final, not reviewed) reports a
+  finite-order no-go for already polynomially realizable marked data and leaves
+  abstract formal-data polynomialization as hypothesis.
+- `research/experiments/source-first/boundary-defect-transport-20261021/`: no
+  output yet.
 
-The separate reviewed [negative-sum control](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md)
-has an uncanceled rational cofactor pole because `l*L0+m*D=0`. This rejects an
-extension based only on positive Hamiltonian degree. It constructs no Keller
-source and excludes no Keller profile by itself. The current frontier is new
-same-source information on surviving positive-sum polynomial rows and unequal
-mixed affine profiles, including resonant negative-sum poles. No estimate,
-quotient operation, or second filtration is automatically selected next.
+## 5. Diagnosis and vision (strategy, hypothesis; not evidence)
 
-## Current increment and stopping point: weighted pole descent
+Hypothesis: the gap is a local-global problem. Data at one place cannot see a
+global constraint; such constraints are usually expressed by reciprocity laws
+that sum over ALL places, including infinity: the residue theorem, Weil
+reciprocity, Riemann-Hurwitz, the Fuchs relation. Caution (Hasse principle):
+a balanced global law can still admit objects that do not exist, so any law
+proposed here must be checked to FAIL on the three-variable Keller control
+([control normalization](docs/control-normalization.md),
+[BP23 controls](docs/bp23-controls.md)), which a dimension-uniform argument
+cannot exclude.
 
-`research/experiments/source-first/weighted-pole-descent-20261007/result.md`
-contains an independently reconstructed continuation of the polynomial-mate gap. It proves the
-stronger fixed-frame bound `e_E <= M_E(deg G-3)` for a varying output at an
-actual missing prime. With two positive pole orders M>n it gives the sharper
-`e_E <= M_E(deg G-3)-n-1` and `2M/gcd(M,n) <= deg G`.
+Dimension two enters through curves: Riemann-Hurwitz, Mason-Stothers
+(function-field abc), Abhyankar-Moh, Ramanujam's characterization of the
+plane, logarithmic Kodaira dimension. Helali's top layer 2AD'-3A'D=t^2 is
+already such a curve statement: A^3/D^2 has three branch values, a Belyi-type
+(dessins) extremal problem of Davenport-Stothers type
+([Helali anatomy](research/experiments/cross-library/helali-72-108-intake-20261021/anatomy.md),
+[transfer](research/experiments/cross-library/helali-72-108-intake-20261021/transfer.md)).
+Prior art places the conjecture at infinity in the same way: Abhyankar's
+"lives at infinity" (BCW82-PTSINF, secondary), Orevkov's boundary budgets and
+Neumann-Norbury links at infinity ([literature notes](docs/literature.md)).
+Novelty is not claimed.
 
-An explicit adapter to the reviewed positive-weight cofactor lemma additionally
-forces `n | M`. The resulting genuine polynomial source shear lowers BOTH
-output degrees and the maximum pole order. A finite sequence, with all source
-and inverse transports retained, puts the chosen E into a mixed-sign frame:
-one coordinate has a pole and the other has positive valuation. This frame
-can depend on E; it is not asserted to adapt all missing primes simultaneously.
+Structural consequence. The reviewed descent uses E-dependent frames that
+cannot be summed. The next object is therefore ONE compactification of Spec A
+over P^2, carrying the full boundary (all affine missing primes and all curves
+over target infinity), with a ledger of contributions in one common frame:
 
-The original `coupled-mate-gap-20261007/result.md` remains intact. Its
-reconstruction here is AUTHOR SELF-CHECK, not independent review. The new
-bounds, actual-source adapter and finite descent now have an independent PASS
-at f98d308de, recorded in `independent-review-20261007.md`. Sections 3–6 are
-accepted at that scope. The separate global geometry and section 6a handoff
-retain their pending/conditional status.
+1. log Riemann-Hurwitz for dP^dQ=kappa dx^dy (ramification only along missing
+   primes, e=1 allowed);
+2. residues along every boundary component;
+3. Euler characteristic additivity 1=mu(1-chi(S_F))+chi(F^-1(S_F)), S_F the
+   nonproper set;
+4. Riemann-Hurwitz on the boundary curves and on the nonproper components.
 
-The original numerical/positive-weight continuation stops at the mixed-sign residual.
-There the cofactor space contains `XY*(X^q Y^p)^j` for arbitrarily large j,
-and the improved bound still allows positive e. Finite source-shear termination
-is not polynomial inverse termination. The later mixed cofactor cost and balanced
-exclusion above add scoped source input; they do not close the remaining residual. Do not add another derivative bound,
-root-removal cascade, or mixed-weight analogue without a new source producer.
+Expected shape (hypothesis): in the non-Keller controls the missing-prime
+contributions are balanced by Jacobian zeros; a Keller map has none, so a
+missing prime must be balanced elsewhere or cannot exist. Which term would carry
+that balance is not known.
 
-The proposed pivot is the complete retained polar curve of the SAME normalized
-pair, with every component and infinity branch and the actual polynomial mate.
-Start from `G_X H_Y = kappa mod G_Y`, but count neither this automatic identity
-nor a total unit-divisor degree as progress. A cheap quotient calibration rejects
-a nonsingular non-Keller control that looks etale along an entire retained line.
-The missing theorem is a global incompatibility forced by the mixed-sign escape;
-none is supplied. Section 7 states its control and stop conditions and distinguishes
-it from the already refuted unsigned off-fibre critical-budget repair.
+## 6. Systematic plan
 
-## OpenAI math intake and executed transfer
+Each step has an entry condition, an exit and a stop. Steps run in order;
+step 4 is not admitted before step 3 exits.
 
-The [source and method audit](docs/openai-math-methods-20261007.md) records the
-local clone, pinned primary references, formalization scopes and strategy
-inferences. Two packets passed fresh independent reconstruction:
+1. **Collect the running results.** Entry: the two jobs in section 4 finish.
+   Exit: each result labelled, reviewed if it will carry weight, and its
+   BEFORE/AFTER recorded. Stop: an OOM, timeout or missing file is reported as
+   such, never as emptiness.
+2. **Reciprocity ledger in one compactification.** Entry: step 1 closed. Write
+   every term of section 5 for one fixed compactification and frame. Exit: the
+   ledger is an exact identity on (i) the a=1 and degree-eight non-Keller
+   controls, (ii) genuine automorphisms of unrestricted degree, (iii) the
+   three-variable control's analogue, which it must NOT exclude. Stop: if the
+   ledger is only a restatement of known identities (Euler, volume, norm
+   budget) with no term sensitive to Jacobian zeros, record that and park.
+3. **Locate the violated curve law.** Entry: step 2 exits with a ledger exact
+   on controls. Identify a two-dimensional curve statement (Riemann-Hurwitz,
+   Mason-Stothers, Abhyankar-Moh type) that a mixed-sign missing prime with no
+   Jacobian zero violates, or locate the exact term that balances it.
+   Exit: a reviewed restriction removing a nonempty profile class, or a precise
+   statement of the balancing term. Stop: the term is realized by an exact
+   construction compatible with all reviewed restrictions.
+4. **Only then producers.** A producer is a source-forced proof of the missing
+   relation from step 3. At most one unsupported producer per attempt.
 
-- [Polar unit realizability](research/experiments/cross-library/polar-unit-realizability-20261007/result.md):
-  a non-Keller degree-eight pair has the complete polar unit identity and an
-  actual mixed-sign unramified missing prime on its full normalization.
-- [Second-grading screen](research/experiments/source-first/polar-second-grading-screen-20261007/result.md):
-  the natural Hamiltonians need not act on the polar quotient even for
-  arbitrary-degree two-shear automorphisms. The specified ordinary-degree
-  degeneration loses its domain; compatible weights do not supply LND closure.
+Win gate: progress means completing JC2, an exact counterexample, a new
+unconditional restriction removing a nonempty class, or a decisive bridge
+refutation. Publication gate: a detector, criterion or representation is not a
+packet unless the same work shrinks the surviving class or refutes a serious
+bridge. Resources: the acluster/scluster A/B/C campaigns stay stopped; collect
+existing results only.
 
-These reject serious weakened bridges and exclude no full Keller profiles.
-JC2 remains open. A second filtration can be reconsidered with a faithful
-operation and preserved relations, or a concrete new whole-source producer.
-Family-039 row interpolation is banked until actual branch/jet data and its
-row bounds are produced. No mandatory successor architecture follows.
-The preceding global degree/slack claims retain their pending reviews; the
-weighted-pole source bounds and descent have the separate scoped PASS above.
-The proof-design habits in `docs/agent/rules.md` now specify exact loss,
-the construction's job, coupled defects, separate closure, choice order,
-equality tests and common-failure diagnosis.
+## 7. Repository state
 
-The [full content-mining report](docs/openai-math-corpus-mining-20261007.md)
-and [reviewed mathematical interfaces](docs/openai-math-ingredients-20261007.md)
-now cover the broader requested intake. Five reusable tools are accepted at
-exact library scope; the matrix is retrieval evidence. No Keller profile is
-excluded by this intake and no automatic successor is selected.
+- History archive: branch `archive/main-before-text-only-20260926` (remote) is
+  slimmed to tip 90a90ecc; bulk payloads are gone, the c63b7036 history is
+  intact (an ancestor of the tip). The proof graph's `metadata.archive` and
+  `recent_archives` point there.
+- Python: `.venv` created with uv; use `.venv/bin/python` for repo scripts.
+- Literature PDFs are gitignored under `literature/`
+  (fetched by `scripts/fetch_literature.py`); records live in
+  [`docs/literature-statements.yaml`](docs/literature-statements.yaml) and
+  [`docs/literature.md`](docs/literature.md).
 
-The [generalized-Stafford intake](docs/generalized-stafford-intake-20261021.md)
-records that Stafford certificates exist inside the image algebra of every
-Keller pair, so they cannot produce surjectivity, and that Stafford source
-selection avoids finitely many scalars whereas boundary elimination must hit
-prescribed ones. Its proposed falsifier tests compatibility of cancellation
-parameters across missing divisors. No profile is excluded.
+## 8. Where things are
 
-## 21 Oct controller round: falsifier, census and idea rescreen
-
-Three author packets, exact checks only, no independent review; the surviving
-class is unchanged. The [pole-ratio compatibility test](research/experiments/source-first/pole-ratio-compatibility-20261021/result.md)
-is dropped: in a mixed frame `v(X-F(Y))=v(X)<0` for every polynomial F, and no
-source automorphism makes both coordinates regular at a missing prime. The
-[profile census](research/experiments/source-first/surviving-profile-census-20261021/result.md)
-uses the recorded GGHV22 degree filter: below degree 125 only `(72,108)`
-survives, with `4<=mu<=50` after the reviewed inputs; it lists minimal exact
-local rows but no simultaneous source realization (`census.json` regenerates
-from `check.py`, sha256 3632b49f...). The [idea rescreen](research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md)
-admits nothing from the live banks. The [archived-bank rescreen](research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md)
-covers all 84 BP23 and 84 external proposals plus 34 later entries (202
-formulations, 47 missing-implication groups) and also admits none.
-
-Correction (same day, [degree packet](research/experiments/source-first/degree-72-108-attack-20261021/result.md)):
-the census missed HELALI26-72-108, already recorded in the archived R26 note
-of 18 Sep. Its exact certificates, independently replayed externally, exclude
-both GGHV22 Prop. 4.3 systems, so the census `(72,108)` class is empty and every
-hypothetical counterexample has `max(deg P,deg Q)>=125`, conditional on that
-proposition. No literature list exists above 125; degree-frontier casework is
-therefore not a route to JC2 and is not reopened here.
-The [Helali intake](research/experiments/cross-library/helali-72-108-intake-20261021/result.md)
-replays all certificates here and explains the method: after GGHV's Laurent
-reduction to `[P0,Q0]=x^2` on a fixed polygon, `t=xy^2, z=1/y` splits the bracket
-into layer ODEs; the top layer `2AD'-3A'D=t^2` has finitely many normalized
-solutions for every `(2k,3k)` (a three-branch-value Belyi-type passport, proved
-for all k), and lower-layer compatibility is a unit ideal only by explicit
-certificate. The finiteness lemma transfers; the inconsistency does not, and
-the transformed pair carries no missing-prime data.
-
-Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
-`--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve
-ownership separately. Capacity is a ceiling, not a target. Seven leads and 49
-workers remain upper bounds, with variable teams and Sol as default. This plan
-launches no agents and stops no unobserved running work.
-
-Keep the full historical idea reservoir, scoped theorem library and pending
-reviews. Review when a claim will carry weight or its scientific value warrants
-it, not to empty a backlog. Method: `docs/agent/rules.md`; rationale:
-`docs/research-programme.md`. Acceptance stays in `docs/proof-graph.yaml` and
-original evidence. Done work, a passed test and a published packet are not
-mathematical acceptance. Legacy active/reserve fields remain empty to prevent
-old graph views being mistaken for execution instructions.
+- `.venv/bin/python scripts/proof_context.py status`: work items and blocks.
+- `.venv/bin/python scripts/proof_context.py job ID`: one question with its context.
+- `.venv/bin/python scripts/proof_context.py ideas 'terms'`: idea reservoir search
+  (ideas are not accepted facts).
+- `.venv/bin/python scripts/proof_context.py legacy-job ID`, `graph`, `validate`:
+  historical jobs, graph views and consistency.
+- Dispatch only proposes work; it launches nothing and needs a fresh runtime
+  observation. Sol is the default worker/reviewer profile; capacity is a
+  ceiling, not a target.
+- Evidence: packets under `research/experiments/{source-first,cross-library}/`,
+  each with result.md and, when reviewed, review.md; acceptance only in
+  `docs/proof-graph.yaml`. Method rationale:
+  [`docs/research-programme.md`](docs/research-programme.md).
