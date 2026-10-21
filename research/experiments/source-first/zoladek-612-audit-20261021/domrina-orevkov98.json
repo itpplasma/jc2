@@ -1,0 +1,5 @@
+{
+  "url": "https://www.math.univ-toulouse.fr/~orevkov/do.pdf",
+  "failure": "<urlopen error [Errno 54] Connection reset by peer>",
+  "failure_location": "retrieve.py:fetch/urlopen"
+}

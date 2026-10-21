@@ -1,0 +1,8 @@
+{
+  "url": "https://api.crossref.org/works/10.1016/j.top.2008.04.001",
+  "final_url": "https://api.crossref.org/works/10.1016/j.top.2008.04.001",
+  "status": 200,
+  "bytes": 10629,
+  "content_type": "application/json",
+  "sha256": "d0256ec6fcdcf0e18038728ff7f3b02cf6a129fa76750f17abc1a39d2495a719"
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://bibliotecadigital.exactas.uba.ar/collection/paper/document/paper_00218693_v471_n_p13_Valqui",
+  "failure": "<urlopen error timed out>",
+  "failure_location": "retrieve.py:fetch/urlopen"
+}

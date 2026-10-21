@@ -1,0 +1,5 @@
+{
+  "url": "https://www.mimuw.edu.pl/~zoladek/index.html",
+  "failure": "HTTP Error 403: Forbidden",
+  "failure_location": "retrieve.py:fetch/urlopen"
+}

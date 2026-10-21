@@ -1,0 +1,5 @@
+{
+  "url": "https://www.mathnet.ru/eng/person/107224",
+  "failure": "<urlopen error timed out>",
+  "failure_location": "retrieve.py:fetch/urlopen"
+}

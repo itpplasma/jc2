@@ -1,0 +1,104 @@
+[
+  {
+    "file": "docs/proof-graph.yaml",
+    "sha256": "5cf0a1929ad22bdfa11d5584f34d548bd2e701de4e259d388d6c3c41b4772027",
+    "hits": []
+  },
+  {
+    "file": "docs/literature-statements.yaml",
+    "sha256": "616b4eb798fbcff1c1b617ba25ba341e2f3c80c49ecba42b1d2c0a46cbdfd4f3",
+    "hits": [
+      {
+        "line": 1014,
+        "text": "- id: AUDIT-OREV87-L42"
+      },
+      {
+        "line": 1028,
+        "text": "- id: AUDIT-DOM00-T1"
+      }
+    ]
+  },
+  {
+    "file": "docs/literature.md",
+    "sha256": "7a3b21bcf39536c760355771a32da0667c68c77d41b0bb2cc39315a78e356fba",
+    "hits": [
+      {
+        "line": 86,
+        "text": "| Zoladek 2008 | Topology 47, 431-469, `10.1016/j.top.2008.04.001` | Newton-Puiseux charts applied to the Jacobian problem | Chart technology, not a closure |"
+      }
+    ]
+  },
+  {
+    "file": "c63b7036:docs/proof-graph.yaml",
+    "sha256": "0c8de1b8eb02dd96272d3a63caa409a7f8d2bb04cef6791d7926afd7aaee4645",
+    "hits": []
+  },
+  {
+    "file": "c63b7036:research/general-pq-carry-20260911/prior-art-chart-endgame-20260914.md",
+    "sha256": "4fc93b4443cb3a9b3b54b725811ce8f65306ced709717348d94937a079ceadf4",
+    "hits": [
+      {
+        "line": 22,
+        "text": "| 2 | Zoladek, Topology 47 (2008) | Claims JC for `gcd<=16` and topological degree `<=5`; GGV state the proof **rests on a flawed argument**, so `B>=16` stands. Coverage of this corner **NOT VERIFIED** (paywalled everywhere). |"
+      },
+      {
+        "line": 89,
+        "text": "## 2. Zoladek, Topology 47 (2008)"
+      },
+      {
+        "line": 91,
+        "text": "H. Zoladek, *An application of Newton-Puiseux charts to the Jacobian problem*, **Topology 47 (2008),"
+      },
+      {
+        "line": 100,
+        "text": "16`; `gcd = 2p` (his **Theorem 4.12** on **Lemma 4.10**, per GGV)."
+      },
+      {
+        "line": 113,
+        "text": "`helpy_library` and read sections 4.10-4.12.**"
+      },
+      {
+        "line": 203,
+        "text": "2025); no plane-JC arXiv output in the window from Zoladek, Campbell, Adjamagbo, Cassou-Nogues,"
+      },
+      {
+        "line": 237,
+        "text": "possibly overlapping published work. Zoladek's paper, Moh's Crelle \u00a76 and the Posch artifact were"
+      }
+    ]
+  },
+  {
+    "file": "c63b7036:research/literature/bgv-2026-endomorphisms-dossier.md",
+    "sha256": "6954c6b43b303a01b1474be8aec7cd4fb5cd2baec5675601f241c26bc58d49ca",
+    "hits": [
+      {
+        "line": 23,
+        "text": "  22, 25, 26 (Notation 26.12--Cor 26.14), 27, 29, 30 (Theorem 30.1 (1)--(3),"
+      },
+      {
+        "line": 329,
+        "text": "**BGV-R26.13 (Notation 26.12, Remark 26.13, Corollary 26.14, p. 121),"
+      },
+      {
+        "line": 333,
+        "text": "D_2 = {(m,q) in (N* \\ {1})^2 | m <= q^2}. From [Z], Thm. 6.12 we get that"
+      },
+      {
+        "line": 340,
+        "text": "`mu not in {2,3,4,5}` is attributed to Zoladek [Z] Thm 6.12 (registry has"
+      },
+      {
+        "line": 341,
+        "text": "Zoladek 2008 as chart technology only, not this theorem); the moduli"
+      },
+      {
+        "line": 347,
+        "text": "established.) SECONDARY for the Zoladek/Moskowicz content."
+      },
+      {
+        "line": 355,
+        "text": "theorem). Redundant with Zoladek for the programme. NEW."
+      }
+    ]
+  }
+]

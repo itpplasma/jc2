@@ -1,0 +1,8 @@
+{
+  "url": "https://api.elsevier.com/content/article/PII:S0040938308000207?httpAccept=text/xml",
+  "final_url": "https://api.elsevier.com/content/article/PII:S0040938308000207?httpAccept=text/xml",
+  "status": 200,
+  "bytes": 1927,
+  "content_type": "text/xml;charset=UTF-8",
+  "sha256": "cd3fba9594c5ae444c11e85a858e161215cd95c726ec14689398617e08e3265f"
+}

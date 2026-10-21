@@ -1,0 +1,139 @@
+{
+  "openalex": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.top.2008.04.001",
+    "final_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.top.2008.04.001",
+    "status": 200,
+    "bytes": 11559,
+    "content_type": "application/json",
+    "sha256": "8a34a667c0074881ca9da30569bc088d604b4ef400933a066cc567b81c251c8f",
+    "locations": [
+      {
+        "id": "doi:10.1016/j.top.2008.04.001",
+        "doi": "https://doi.org/10.1016/j.top.2008.04.001",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.top.2008.04.001",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0040938308000207/pdf",
+        "source": {
+          "id": "https://openalex.org/S143014084",
+          "display_name": "Topology",
+          "issn_l": "0040-9383",
+          "issn": [
+            "0040-9383",
+            "1879-3215"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Topology",
+        "raw_type": "journal-article"
+      }
+    ]
+  },
+  "semantic": {
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.top.2008.04.001?fields=title,openAccessPdf,url,externalIds",
+    "final_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.top.2008.04.001?fields=title,openAccessPdf,url,externalIds",
+    "status": 200,
+    "bytes": 461,
+    "content_type": "application/json",
+    "sha256": "aec074bb92711a20f92a0cb9c1a266e445f5dd911dc2925e4aa5550dea934934",
+    "data": {
+      "paperId": "5a007de0e1265bee982aa9f33899b1f5d62615f5",
+      "externalIds": {
+        "MAG": "2397588035",
+        "DOI": "10.1016/J.TOP.2008.04.001",
+        "CorpusId": 124289458
+      },
+      "url": "https://www.semanticscholar.org/paper/5a007de0e1265bee982aa9f33899b1f5d62615f5",
+      "title": "An application of Newton\u2013Puiseux charts to the Jacobian problem",
+      "openAccessPdf": {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0040938308000207/pdf",
+        "status": "BRONZE",
+        "license": null
+      }
+    }
+  },
+  "crossref": {
+    "url": "https://api.crossref.org/works/10.1016/j.top.2008.04.001",
+    "final_url": "https://api.crossref.org/works/10.1016/j.top.2008.04.001",
+    "status": 200,
+    "bytes": 10629,
+    "content_type": "application/json",
+    "sha256": "d0256ec6fcdcf0e18038728ff7f3b02cf6a129fa76750f17abc1a39d2495a719",
+    "links": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0040938308000207?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0040938308000207?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "relations": {}
+  },
+  "author-old": {
+    "url": "https://www.mimuw.edu.pl/~henrykz/",
+    "failure": "HTTP Error 404: Not Found",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": "",
+    "hrefs": []
+  },
+  "author-users": {
+    "url": "https://users.mimuw.edu.pl/~zoladek/",
+    "failure": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": "",
+    "hrefs": []
+  },
+  "author-users2": {
+    "url": "https://www.mimuw.edu.pl/~henryk/",
+    "failure": "HTTP Error 404: Not Found",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": "",
+    "hrefs": []
+  },
+  "elsevier-pdf": {
+    "url": "https://api.elsevier.com/content/article/pii/S0040938308000207?httpAccept=application/pdf",
+    "failure": "HTTP Error 406: Not Acceptable",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": "",
+    "hrefs": []
+  },
+  "elsevier-plain": {
+    "url": "https://api.elsevier.com/content/article/pii/S0040938308000207?httpAccept=text/plain",
+    "failure": "HTTP Error 429: Too Many Requests",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": "",
+    "hrefs": []
+  },
+  "elsevier-main": {
+    "url": "https://pdf.sciencedirectassets.com/272116/1-s2.0-S0040938308X00047/1-s2.0-S0040938308000207/main.pdf",
+    "failure": "HTTP Error 403: Forbidden",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": "",
+    "hrefs": []
+  }
+}

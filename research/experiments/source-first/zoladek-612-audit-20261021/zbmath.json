@@ -1,0 +1,8 @@
+{
+  "url": "https://api.zbmath.org/v1/document/_search?search_string=doi%3A10.1016%2Fj.top.2008.04.001",
+  "final_url": "https://api.zbmath.org/v1/document/_search?search_string=doi%3A10.1016%2Fj.top.2008.04.001",
+  "status": 200,
+  "bytes": 2792,
+  "content_type": "application/json",
+  "sha256": "fc60d277622a894f9c3293bcf991b921bb905d2b427a40b22b58727f504bd1ab"
+}

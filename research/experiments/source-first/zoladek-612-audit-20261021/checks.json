@@ -1,0 +1,1101 @@
+{
+  "status": "VERIFIED exact finite projection and controls only",
+  "checks": [
+    "partition list equals exhaustive marked-permutation oracle",
+    "thirteen nontrivial marked signatures",
+    "six nontrivial unmarked cycle types",
+    "missing unramified sheets allowed",
+    "mutation: six-cycle has no retained fixed point",
+    "mutation: identity is not ramification witness",
+    "C6: independent closure agrees with SymPy",
+    "C6: transitive",
+    "S3: independent closure agrees with SymPy",
+    "S3: transitive",
+    "D6: independent closure agrees with SymPy",
+    "D6: transitive",
+    "A4: independent closure agrees with SymPy",
+    "A4: transitive",
+    "G18: independent closure agrees with SymPy",
+    "G18: transitive",
+    "A4 x C2: independent closure agrees with SymPy",
+    "A4 x C2: transitive",
+    "S4-: independent closure agrees with SymPy",
+    "S4-: transitive",
+    "S4+: independent closure agrees with SymPy",
+    "S4+: transitive",
+    "G36-: independent closure agrees with SymPy",
+    "G36-: transitive",
+    "G36+: independent closure agrees with SymPy",
+    "G36+: transitive",
+    "S4 x C2: independent closure agrees with SymPy",
+    "S4 x C2: transitive",
+    "PSL2(F5): independent closure agrees with SymPy",
+    "PSL2(F5): transitive",
+    "G72: independent closure agrees with SymPy",
+    "G72: transitive",
+    "PGL2(F5): independent closure agrees with SymPy",
+    "PGL2(F5): transitive",
+    "A6: independent closure agrees with SymPy",
+    "A6: transitive",
+    "S6: independent closure agrees with SymPy",
+    "S6: transitive",
+    "imported catalogue has sixteen entries",
+    "regular C6 negative control fails",
+    "positive control: fixed-sheet transpositions generate S6",
+    "positive shear 2,3: same-source J=1",
+    "positive shear 2,3: g(P,Q)",
+    "positive shear 2,3: h(P,Q)",
+    "positive shear 2,3: P(g,h)",
+    "positive shear 2,3: Q(g,h)",
+    "mutated shear 2,3: nonconstant Jacobian detected",
+    "positive shear 3,2: same-source J=1",
+    "positive shear 3,2: g(P,Q)",
+    "positive shear 3,2: h(P,Q)",
+    "positive shear 3,2: P(g,h)",
+    "positive shear 3,2: Q(g,h)",
+    "mutated shear 3,2: nonconstant Jacobian detected",
+    "positive shear 5,4: same-source J=1",
+    "positive shear 5,4: g(P,Q)",
+    "positive shear 5,4: h(P,Q)",
+    "positive shear 5,4: P(g,h)",
+    "positive shear 5,4: Q(g,h)",
+    "mutated shear 5,4: nonconstant Jacobian detected",
+    "negative six-sheet power map: J=6*x^5",
+    "negative six-sheet power map: Eisenstein coefficient conditions"
+  ],
+  "marked_signatures": [
+    {
+      "missing": [
+        2
+      ],
+      "retained": 4,
+      "cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        1,
+        2
+      ],
+      "retained": 3,
+      "cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        3
+      ],
+      "retained": 3,
+      "cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        1,
+        1,
+        2
+      ],
+      "retained": 2,
+      "cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        1,
+        3
+      ],
+      "retained": 2,
+      "cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        2,
+        2
+      ],
+      "retained": 2,
+      "cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        4
+      ],
+      "retained": 2,
+      "cycle_type": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "retained": 1,
+      "cycle_type": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        1,
+        1,
+        3
+      ],
+      "retained": 1,
+      "cycle_type": [
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        1,
+        2,
+        2
+      ],
+      "retained": 1,
+      "cycle_type": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        1,
+        4
+      ],
+      "retained": 1,
+      "cycle_type": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "missing": [
+        2,
+        3
+      ],
+      "retained": 1,
+      "cycle_type": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "missing": [
+        5
+      ],
+      "retained": 1,
+      "cycle_type": [
+        5,
+        1
+      ]
+    }
+  ],
+  "generic_local_degree_multisets_containing_a_ramified_one": [
+    [
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      4
+    ],
+    [
+      1,
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      3
+    ],
+    [
+      1,
+      2,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      5
+    ]
+  ],
+  "dictionary_warning": "Orevkov local degrees are not identified with e*f here.",
+  "groups": [
+    {
+      "name": "C6",
+      "order": 6,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ]
+      ],
+      "fixed_generated_order": 1,
+      "passes_fixed_generation": false,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "S3",
+      "order": 6,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          0,
+          4,
+          5,
+          3
+        ],
+        [
+          3,
+          5,
+          4,
+          0,
+          2,
+          1
+        ]
+      ],
+      "fixed_generated_order": 1,
+      "passes_fixed_generation": false,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "D6",
+      "order": 12,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "fixed_generated_order": 6,
+      "passes_fixed_generation": false,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "A4",
+      "order": 12,
+      "generators_zero_based": [
+        [
+          4,
+          3,
+          1,
+          2,
+          5,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          5,
+          3,
+          4
+        ]
+      ],
+      "fixed_generated_order": 4,
+      "passes_fixed_generation": false,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "G18",
+      "order": 18,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          0,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          3
+        ],
+        [
+          4,
+          5,
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "fixed_generated_order": 9,
+      "passes_fixed_generation": false,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "A4 x C2",
+      "order": 24,
+      "generators_zero_based": [
+        [
+          4,
+          3,
+          1,
+          2,
+          5,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          5,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          4,
+          3,
+          2,
+          5
+        ]
+      ],
+      "fixed_generated_order": 8,
+      "passes_fixed_generation": false,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "S4-",
+      "order": 24,
+      "generators_zero_based": [
+        [
+          0,
+          4,
+          2,
+          1,
+          5,
+          3
+        ],
+        [
+          4,
+          5,
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "fixed_generated_order": 24,
+      "passes_fixed_generation": true,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "S4+",
+      "order": 24,
+      "generators_zero_based": [
+        [
+          2,
+          0,
+          4,
+          5,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          0,
+          5,
+          4
+        ]
+      ],
+      "fixed_generated_order": 24,
+      "passes_fixed_generation": true,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "G36-",
+      "order": 36,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          0,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          5,
+          4,
+          3
+        ],
+        [
+          4,
+          5,
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "fixed_generated_order": 18,
+      "passes_fixed_generation": false,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "G36+",
+      "order": 36,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          0,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          3
+        ],
+        [
+          5,
+          4,
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      "fixed_generated_order": 18,
+      "passes_fixed_generation": false,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "S4 x C2",
+      "order": 48,
+      "generators_zero_based": [
+        [
+          0,
+          4,
+          2,
+          1,
+          5,
+          3
+        ],
+        [
+          4,
+          5,
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          2,
+          5,
+          1,
+          3
+        ]
+      ],
+      "fixed_generated_order": 48,
+      "passes_fixed_generation": true,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "PSL2(F5)",
+      "order": 60,
+      "generators_zero_based": [
+        [
+          4,
+          3,
+          1,
+          2,
+          5,
+          0
+        ],
+        [
+          4,
+          5,
+          2,
+          1,
+          3,
+          0
+        ]
+      ],
+      "fixed_generated_order": 60,
+      "passes_fixed_generation": true,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "G72",
+      "order": 72,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          0,
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          3,
+          5,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          0,
+          1,
+          2
+        ]
+      ],
+      "fixed_generated_order": 36,
+      "passes_fixed_generation": false,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "PGL2(F5)",
+      "order": 120,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          3,
+          4,
+          0,
+          5
+        ],
+        [
+          5,
+          2,
+          1,
+          4,
+          3,
+          0
+        ]
+      ],
+      "fixed_generated_order": 120,
+      "passes_fixed_generation": true,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "A6",
+      "order": 360,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          0,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1
+        ]
+      ],
+      "fixed_generated_order": 360,
+      "passes_fixed_generation": true,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "S6",
+      "order": 720,
+      "generators_zero_based": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "fixed_generated_order": 720,
+      "passes_fixed_generation": true,
+      "fixed_cycle_types": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    }
+  ],
+  "catalogue": "/Users/ert/proj/jc2/.venv/lib/python3.14/site-packages/sympy/combinatorics/galois.py",
+  "catalogue_sha256": "7297768876927629b9fb7f9caaf939f183fe02e4ba0af25e09d516a6239d2192",
+  "catalogue_scope": "Completeness is imported from SymPy's S6 catalogue; not independently classified here.",
+  "automorphism_controls": [
+    {
+      "m": 2,
+      "k": 3,
+      "mu": 1,
+      "max_polynomial_degree": 6,
+      "mutated_J": "1 - 2*y"
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "mu": 1,
+      "max_polynomial_degree": 6,
+      "mutated_J": "1 - 3*y**2"
+    },
+    {
+      "m": 5,
+      "k": 4,
+      "mu": 1,
+      "max_polynomial_degree": 20,
+      "mutated_J": "1 - 5*y**4"
+    }
+  ]
+}

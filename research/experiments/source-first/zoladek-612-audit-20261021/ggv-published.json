@@ -1,0 +1,5 @@
+{
+  "url": "https://ri.conicet.gov.ar/bitstream/handle/11336/38635/CONICET_Digital_Nro.5361919d-1a91-4d1e-bf2a-cd79712aa9a2_A.pdf?isAllowed=n&sequence=2",
+  "failure": "<urlopen error timed out>",
+  "failure_location": "retrieve.py:fetch/urlopen"
+}

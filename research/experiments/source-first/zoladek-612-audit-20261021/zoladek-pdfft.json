@@ -1,0 +1,5 @@
+{
+  "url": "https://www.sciencedirect.com/science/article/pii/S0040938308000207/pdfft?isDTMRedir=true&download=true",
+  "failure": "HTTP Error 403: Forbidden",
+  "failure_location": "retrieve.py:fetch/urlopen"
+}

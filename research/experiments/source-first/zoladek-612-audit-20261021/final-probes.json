@@ -1,0 +1,41 @@
+{
+  "author-jacob": {
+    "url": "https://www.mimuw.edu.pl/~zoladek/jacob.pdf",
+    "failure": "HTTP Error 403: Forbidden",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": ""
+  },
+  "author-jacobian": {
+    "url": "https://www.mimuw.edu.pl/~zoladek/jacobian.pdf",
+    "failure": "HTTP Error 403: Forbidden",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": ""
+  },
+  "author-newton": {
+    "url": "https://www.mimuw.edu.pl/~zoladek/newton.pdf",
+    "failure": "HTTP Error 403: Forbidden",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": ""
+  },
+  "author-jac": {
+    "url": "https://www.mimuw.edu.pl/~zoladek/jac.pdf",
+    "failure": "HTTP Error 403: Forbidden",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": ""
+  },
+  "archive-pdf": {
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.sciencedirect.com/science/article/pii/S0040938308000207/pdf&output=json&filter=mimetype:application/pdf&collapse=digest&filter=statuscode:200",
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=www.sciencedirect.com/science/article/pii/S0040938308000207/pdf&output=json&filter=mimetype:application/pdf&collapse=digest&filter=statuscode:200",
+    "status": 200,
+    "bytes": 3,
+    "content_type": "application/json",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "body_prefix": "[]\n"
+  },
+  "ggv-accepted": {
+    "url": "https://arxiv.org/pdf/1401.1784v4",
+    "failure": "HTTP Error 404: Not Found",
+    "failure_location": "retrieve.py:fetch/urlopen",
+    "body_prefix": ""
+  }
+}

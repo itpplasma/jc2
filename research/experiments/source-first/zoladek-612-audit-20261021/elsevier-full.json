@@ -1,0 +1,5 @@
+{
+  "url": "https://api.elsevier.com/content/article/pii/S0040938308000207?view=FULL&httpAccept=text/xml",
+  "failure": "HTTP Error 401: Unauthorized",
+  "failure_location": "retrieve.py:fetch/urlopen"
+}
