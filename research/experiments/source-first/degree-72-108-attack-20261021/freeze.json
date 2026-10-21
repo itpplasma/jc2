@@ -1,0 +1,29 @@
+{
+  "read_base": "6e8a7e5ecdbdf45956d9a2a689fa23077ff9eff3",
+  "status": "ALREADY-KNOWN; cited external conditional exclusion",
+  "external_revision": "c530fe44e5f53b17840110931803e7c7c5a24cde",
+  "files_sha256": {
+    "acquire.py": "31ccf5e37fe6367422c81ac4bb84a1feba6e6e230d9e98df04335fe4ca358a9a",
+    "check-output.json": "b8467f8f4ade9ce4446a79413745a89e873045411b7d830ceb24365c93a2e2af",
+    "check.py": "87c44e8c5616f843c145553401ef6a3011f96dd136b7fce53080aec8282226cd",
+    "freeze.py": "bfe021b1f0c8e30b2a5cdc4da6739c4795978cc2c4523fef3771739c8670787c",
+    "result.md": "4f4570132a2ce7c56d09fccb5b65a7437863039a14de8cba1f1711e13eb4da5b",
+    "sources/2204.14178v1.pdf": "ac18e80cc2391f204f73b908a6a6557eb1141d9fbb5ebdb9f6e0a22121db80bd",
+    "sources/2204.14178v1.txt": "bff734d957f53f7eca4b4385fe981cec600d24a5b73e58cb6dc07b64f0f6f8c8",
+    "sources/helali-adjudication-excerpt.md": "e5558fdd481936d2bafa4bd5b6876ee911884e753ab249acafce7b6806cab82b",
+    "sources/helali-c530fe4.pdf": "86e942f2f85b4dc88d49dbc34af695435dd2ee53ea03160b96dbe5187107d300",
+    "sources/helali-c530fe4.tex": "f0d017127babde4d9f87ef6c79d19111c9b90938d0e30383cca78161ace891f6",
+    "sources/helali-c530fe4.txt": "1eddb88dec1565b4917be1bb8e6c28f2a16cb22e27c9dfb935a6b9e5b618cd2d",
+    "sources/repo-r26-external-audit.md": "a8f6e48a62aa363d5e7a328479125513004a7773ae6c6b899e8fe6dd3886998b"
+  },
+  "inputs_sha256": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+    "PLAN.md": "17827cae3d9ce96b27da6efad04a66ecdfab1c04637cd8fde4a875b74734b745",
+    "docs/literature-statements.yaml": "43fd9af77b84ca438038cd295acc7dd7d4d4c6914665d0dd3d70f333a8dac543",
+    "research/experiments/source-first/surviving-profile-census-20261021/result.md": "a063074209321868a3cbe59d60c686396b86eabf28cc974762870f2b6b1f9e9a"
+  },
+  "excluded": "freeze.json excludes itself and handoff.md to avoid circular hashes",
+  "scope": "No full external certificate replay or independent theorem review"
+}

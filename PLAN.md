@@ -200,6 +200,14 @@ local rows but no simultaneous source realization (`census.json` regenerates
 from `check.py`, sha256 3632b49f...). The [idea rescreen](research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md)
 admits nothing from the live banks; archived BP23/Grok banks were not screened.
 
+Correction (same day, [degree packet](research/experiments/source-first/degree-72-108-attack-20261021/result.md)):
+the census missed HELALI26-72-108, already recorded in the archived R26 note
+of 18 Sep. Its exact certificates, independently replayed externally, exclude
+both GGHV22 Prop. 4.3 systems, so the census `(72,108)` class is empty and every
+hypothetical counterexample has `max(deg P,deg Q)>=125`, conditional on that
+proposition. No literature list exists above 125; degree-frontier casework is
+therefore not a route to JC2 and is not reopened here.
+
 Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
 `--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve
 ownership separately. Capacity is a ceiling, not a target. Seven leads and 49
