@@ -27,32 +27,40 @@ scope, with the stated external dependency.
 
 ## 2. Established restrictions on a hypothetical counterexample
 
-Throughout: one hypothetical noninvertible Keller pair, S=C[x,y], both outputs,
-the same kappa, the full normalization A; d=max(deg P,deg Q) in one common
-source frame; E an affine missing prime of A, W a prime over target infinity.
-No missing prime is assumed ramified (e=1 is retained).
+The full, deduplicated library of accepted restrictions from the live graph,
+the archived graph at c63b7036 and the literature ledger is
+[`docs/restriction-library.md`](docs/restriction-library.md) (192 rows, each
+citing its node or statement ID). **Search it and both graphs before claiming a
+new restriction**; three of the 21 Oct "discoveries" were already there.
+Summary of rows that bind every counterexample (library row IDs in brackets):
 
-| Restriction | Scope / frame | Status | Source |
+| Restriction | Scope | Status | Row |
 |---|---|---|---|
-| mu>1 forces at least one affine missing prime (r>=1); conversely no missing prime gives a finite etale cover of A2, so mu=1. JC2 for this map is "A has no missing prime". | every source frame | reviewed | [nonproper §1](research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md) |
-| mu>=5 (geometric degree 2, 3 impossible by Orevkov; 4 impossible by Domrina 2000 without the one-dicritical restriction; mu=1 is invertibility). Zoladek 2008 Thm 6.12 is reported (abstract; BGV160 p.15) to give mu>=6; theorem body not obtained ([audit](research/experiments/source-first/zoladek-612-audit-20261021/result.md): UNREADABLE); Valqui-Guccione-Guccione 2017 criticize its Lemma 4.10/Thm 4.12, dependency of 6.12 unknown | geometric degree, not polynomial degree | literature-conditional (BCW82-T21, AUDIT-OREV87-T11, AUDIT-DOM00-T1); mu>=6 SECONDARY ([mu-ladder packet](research/experiments/source-first/mu4-exclusion-20261021/result.md)) | [literature-statements](docs/literature-statements.yaml) |
-| max(deg P,deg Q)>=125 | degree pair, any mu | literature-conditional on GGHV22 Prop. 4.3 and faithful transcription; Helali certificates replayed here (author-only replay) | GGHV22-125, HELALI26-72-108 in [literature-statements](docs/literature-statements.yaml); [Helali intake](research/experiments/cross-library/helali-72-108-intake-20261021/result.md); [degree packet](research/experiments/source-first/degree-72-108-attack-20261021/result.md) |
-| d=mu+eta+S (norm budget); mu<=d-1-r*tau*ceil(3/tau), tau=d/gcd(deg P,deg Q); in particular mu<=d-4 | one common frame | reviewed | [nonproper budget](research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md), [review](research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md) |
-| m_W>=2e_W+2 at every W; eta>=mu+2; mu<=floor((d-2-r*tau*ceil(3/tau))/2), in particular d>=2mu+5 | every polynomial source frame; sum taken in the original frame | reviewed | [target-infinity gap](research/experiments/source-first/target-infinity-source-gap-20261007/result.md), [review](research/experiments/source-first/target-infinity-source-gap-20261007/review.md) |
-| At a positive-sum mixed W: forced row T=XY R(Z), deg R=(B-A)/D>0, u!=v, simple nonzero roots | **W-dependent** mixed frame | reviewed | [mixed cofactor cost](research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md), [review](research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md) |
-| Balanced affine missing primes excluded: v_E(X)=-M forbids v_E(Y)=M | every E, every polynomial source frame | reviewed | [balanced exclusion](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md), [review](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md) |
-| e_E<=M_E(deg G-3) for a varying output G; with two poles M>n: n divides M, 2M/gcd(M,n)<=deg G; finite lawful source descent ends in a mixed-sign frame (v_E X<0<v_E Y) | **E-dependent** source frame; no simultaneous frame for all E | reviewed (§§3-6; §6a pending) | [weighted pole descent](research/experiments/source-first/weighted-pole-descent-20261007/result.md), [review](research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md) |
-| At an affine missing prime of ANY polynomial map with J(E)=kappa!=0, in a frame with v(x)=-M<0<v(y)=a: e>a-M (volume count plus monomial-valuation equality exclusion). For Keller pairs this removes mixed profiles with a>M, 1<=e<=a-M | per polynomial frame in which E is mixed | independent PASS-WITH-SCOPE ([review](research/experiments/source-first/unconditional-realization-20261021/review-sol-20261021/review.md)); NOT new for Keller pairs: the archived reviewed node R30_NATIVE_TR_KELLER_UNIT_COORDINATE_RESTRICTION (20 Sep, c63b7036) already forces this via the same support-minimum argument. Theorem B is its extension to any polynomial map with J(E)=kappa. Frame-invariant form: e >= sup over mixed frames of (a-M+1); mixed-to-mixed source automorphisms preserve (-M,a) up to swap | [Theorem B](research/experiments/source-first/unconditional-realization-20261021/result.md) |
-| Sharp noncoprime mixed layer: if gcd(M,a)>1, a>M, e=a-M+1 at an affine missing prime of any polynomial map with J(E)=kappa, then t=x^b y^m-c is a polynomial uniformizer and the image curve is singular at the marked point gamma(0)=(res P,res Q)(z=0); line or smooth-at-gamma(0) images are excluded | per mixed frame; marked point fixed by the source | two independent derivations ([PR #38](research/experiments/source-first/noncoprime-sharp-index-singularity-20261021/result.md), [residue-curve packet](research/experiments/source-first/residue-curve-function-field-20261021/result.md) section 2) and controller reconstruction; no equivalent found in live or archived graph; literature priority unchecked | non-Keller cusp families realize every sharp numerical profile, so only the smooth-marked-point class is removed |
-| (d-1)(d-2-mu)>=(d-2)(eta-1)+C, hence mu<=d-3 | generic common frame | author-only, review pending; its numerical conclusion is already implied by the reviewed mu<=d-4, so only its correction terms C could add information | [global slack](research/experiments/source-first/global-degree-field-slack-20261007/result.md) |
+| mu>1 iff A has an affine missing prime | every frame | reviewed | A1 |
+| some missing prime has e>1; D_ram nonprincipal; Cl(Y) free on missing curves; constant units | every counterexample | pass | F1 |
+| mu>=5 (Orevkov 2,3; Domrina 4); mu>=6 (Zoladek 6.12) under full-text audit | geometric degree | literature | B1-B4 |
+| g=gcd(deg P,deg Q)>=16, g not prime, g!=2p | every counterexample | literature | B5-B6 |
+| max degree >=125 unless (72,108); (72,108) excluded conditionally (GGHV22 Prop 4.3 + Helali, replayed here) | degree pair | literature-conditional | B7 |
+| d>=2mu+5, m_W>=2e_W+2, mu<=floor((d-2-r*tau*ceil(3/tau))/2) | original frames | reviewed | A2 |
+| mu<=(1-1/K) deg P deg Q, Chau multiplicity M'<=K-1 | every counterexample | pass (Opus-only review) | A3 |
+| no output of u-degree 2 or 3 in any coordinate system | every coordinate system | pass | A4 |
+| balanced affine missing primes excluded | every E, every frame | reviewed | C1 |
+| mixed frame (-M,a): e>a-M (archived R30 unit-coordinate; Theorem B extends it) | per mixed frame | pass | C2 |
+| weighted pole descent e<=M(deg G-3), descent to mixed frames | E-dependent frame | reviewed | C3 |
+| sharp noncoprime layer: image singular at gamma(0) (PR #38); selected branch singular, A_(d-1) germ, ell>e (author-only) | per mixed frame | two derivations / author-only | C4, Cc10 |
+| positive-sum mixed W: cofactor T=XY R(Z) | W-dependent frame | reviewed | D1 |
+| R_U>=mu for every target coordinate; generic linear target fibre has genus >=1 | every coordinate | pass | C5, G1-G3 |
+| missing curves disjoint, unibranch, A1-normalized; never meet over the affine target | actual normalizer | pass (flags) | F2-F3 |
+| S_F complete reduced; components rational, A1-normalized, none isomorphic to C; one Chau ratio | every counterexample | pass + literature | E1, B14 |
+| S_F not quasi-homogeneous, not a disjoint union of >=2 components, not inside fibres of a coordinate | every counterexample | pass + literature | E12, B15 |
+| complement monodromy nonabelian; no proper Galois intermediate field; not nilpotent | every counterexample | pass | E2-E3 |
+| fibres: none a disjoint union of lines; P not simple; P,Q not both with rational generic fibres; generic Q-fibre has >=4 punctures; F injective on no line | every counterexample | pass + literature | G6-G7, B10-B16 |
+| no Newton edge of P of slope 1 | every Jacobian pair | literature | B8 |
+| carrier/profile exclusions and conditional results | named carriers / open premises | various | library sections A-G, conditional rows |
 
-Census (author-only): with the reviewed inputs and the GGHV filter, only
-(72,108) with 4<=mu<=50 survived below degree 125
-([census](research/experiments/source-first/surviving-profile-census-20261021/result.md));
-the Helali row above empties that class at its conditional scope. Above 125 there
-is no published degree list. What survives is every unequal mixed-sign profile,
-positive-sum polynomial rows, and resonant negative-sum poles
-([negative-sum control](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md), reviewed).
+Survivors (frontier): unequal mixed-sign E profiles, positive-sum W rows,
+resonant negative-sum poles, and every degree above 125 consistent with the
+rows above. Known errors and status tensions are listed in the library.
 
 ## 3. Refuted or parked bridges
 

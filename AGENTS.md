@@ -9,8 +9,11 @@ An existing route, favorite, lane or software model does not own the theorem.
 
 Read `PLAN.md`, then the selected question from
 `python3 scripts/proof_context.py job ID`. Read only its relevant evidence and
-`docs/agent/mathematical-contract.md` sections. Search the existing idea reservoir
-with `python3 scripts/proof_context.py ideas 'terms'`; ideas are not accepted facts.
+`docs/agent/mathematical-contract.md` sections. Before claiming any
+restriction, search `docs/restriction-library.md` and both proof graphs (live
+and `git show c63b7036:docs/proof-graph.yaml`). Search the existing idea
+reservoir with `python3 scripts/proof_context.py ideas 'terms'`; ideas are not
+accepted facts.
 A missing route or consumer ID does not prohibit an exploratory calculation.
 
 Before a long proof or fan-out, state the FIRST unproved implication, audit
