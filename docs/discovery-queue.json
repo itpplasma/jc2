@@ -10,9 +10,9 @@
     {
       "id": "local-realization-nogo",
       "kind": "explore",
-      "state": "active",
+      "state": "done",
       "question": "Can finite local data (valuations, principal parts, cofactor rows, polar jets) at one actual missing prime distinguish a polynomial Keller source from every non-Keller source with the same marked boundary data?",
-      "next_step": "Running. Collect result.md and checks; record BEFORE/AFTER; request a fresh independent review only if the no-go will carry weight in PLAN section 4.",
+      "next_step": "Done: finite-order no-go for polynomially realizable data (author-only); see PLAN section 4.",
       "stop_when": "Result labelled and either reviewed or recorded author-only. A no-go about finite data is not a theorem that local methods or JC2 fail.",
       "context": [
         "PLAN.md",

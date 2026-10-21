@@ -95,11 +95,14 @@ relation that the local data do not already contain. Precisely:
 
 Running jobs on exactly this gap (no accepted output yet):
 
-- `research/experiments/source-first/local-realization-nogo-20261021/`: whether
-  finite local data at one missing prime can distinguish Keller from non-Keller
-  sources. A partial author draft (result.md, not final, not reviewed) reports a
-  finite-order no-go for already polynomially realizable marked data and leaves
-  abstract formal-data polynomialization as hypothesis.
+- [Local realization no-go](research/experiments/source-first/local-realization-nogo-20261021/result.md)
+  (author-only; construction checked by the controller): for a hypothetical
+  Keller pair with missing prime E over the boundary curve f=0, the non-Keller
+  map `(P+P f(P,Q)^N, Q)` keeps the same completed DVR, residue map and index at
+  E and agrees with (P,Q) to order N there. Every finite-order observation at a
+  missing prime is therefore shared by a non-Keller map; exact local data (J=kappa
+  on a nonempty open set) is already the global hypothesis. Abstract
+  realization of data without a polynomial source stays open.
 - `research/experiments/source-first/boundary-defect-transport-20261021/`: no
   output yet.
 

@@ -1,0 +1,216 @@
+{
+  "coefficient_field": "Q",
+  "symbolic_checks": [
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 1,
+      "M": 1,
+      "n": 1,
+      "N": 0,
+      "e": 1,
+      "defect_U_order": 1,
+      "defect_valuation": 1
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 1,
+      "M": 1,
+      "n": 1,
+      "N": 1,
+      "e": 1,
+      "defect_U_order": 2,
+      "defect_valuation": 2
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 1,
+      "M": 1,
+      "n": 1,
+      "N": 4,
+      "e": 1,
+      "defect_U_order": 5,
+      "defect_valuation": 5
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 1,
+      "M": 1,
+      "n": 2,
+      "N": 3,
+      "e": 2,
+      "defect_U_order": 4,
+      "defect_valuation": 8
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 2,
+      "M": 1,
+      "n": 2,
+      "N": 3,
+      "e": 3,
+      "defect_U_order": 4,
+      "defect_valuation": 8
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 3,
+      "M": 1,
+      "n": 3,
+      "N": 2,
+      "e": 5,
+      "defect_U_order": 3,
+      "defect_valuation": 9
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 1,
+      "M": 3,
+      "n": 1,
+      "N": 3,
+      "e": 1,
+      "defect_U_order": 4,
+      "defect_valuation": 12
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 2,
+      "M": 3,
+      "n": 1,
+      "N": 3,
+      "e": 2,
+      "defect_U_order": 4,
+      "defect_valuation": 12
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 3,
+      "M": 2,
+      "n": 2,
+      "N": 2,
+      "e": 5,
+      "defect_U_order": 3,
+      "defect_valuation": 12
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 2,
+      "M": 3,
+      "n": 3,
+      "N": 2,
+      "e": 8,
+      "defect_U_order": 3,
+      "defect_valuation": 27
+    },
+    {
+      "label": "general_family",
+      "status": "VERIFIED",
+      "a": 1,
+      "M": 2,
+      "n": 3,
+      "N": 2,
+      "e": 5,
+      "defect_U_order": 3,
+      "defect_valuation": 18
+    },
+    {
+      "label": "closed_geometric_family",
+      "status": "VERIFIED",
+      "N": 0,
+      "J_defect_order": 1
+    },
+    {
+      "label": "closed_geometric_family",
+      "status": "VERIFIED",
+      "N": 1,
+      "J_defect_order": 2
+    },
+    {
+      "label": "closed_geometric_family",
+      "status": "VERIFIED",
+      "N": 3,
+      "J_defect_order": 4
+    },
+    {
+      "label": "closed_geometric_family",
+      "status": "VERIFIED",
+      "N": 6,
+      "J_defect_order": 7
+    },
+    {
+      "label": "negative_mate_y_and_nonpolynomial_reference",
+      "status": "VERIFIED"
+    },
+    {
+      "label": "monic_full_normalizer_family",
+      "status": "VERIFIED",
+      "r": 1,
+      "J_defect_order": 1
+    },
+    {
+      "label": "monic_full_normalizer_family",
+      "status": "VERIFIED",
+      "r": 2,
+      "J_defect_order": 2
+    },
+    {
+      "label": "monic_full_normalizer_family",
+      "status": "VERIFIED",
+      "r": 3,
+      "J_defect_order": 3
+    },
+    {
+      "label": "monic_full_normalizer_family",
+      "status": "VERIFIED",
+      "r": 4,
+      "J_defect_order": 4
+    },
+    {
+      "label": "monic_full_normalizer_family",
+      "status": "VERIFIED",
+      "r": 5,
+      "J_defect_order": 5
+    },
+    {
+      "label": "monic_full_normalizer_family",
+      "status": "VERIFIED",
+      "r": 6,
+      "J_defect_order": 6
+    },
+    {
+      "label": "target_perturbation_chain_rule",
+      "status": "VERIFIED",
+      "cases": 8
+    },
+    {
+      "label": "automorphisms_no_missing_primes",
+      "status": "VERIFIED",
+      "cases": 3
+    },
+    {
+      "label": "polar_unit_calibration",
+      "status": "VERIFIED",
+      "boundary_J": -2,
+      "mutated_boundary_J": -3
+    },
+    {
+      "label": "three_variable_control",
+      "status": "VERIFIED",
+      "source_J": -2,
+      "collision_points": 3,
+      "boundary_equation": "3*C*T**2-4*T+B",
+      "x": "2/(3*C*T**2-4*T+B)"
+    }
+  ],
+  "scope": "Exact identities and bounded controls; universal arguments in result.md.",
+  "unexpected_failures": []
+}

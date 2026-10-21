@@ -1,0 +1,34 @@
+{
+  "base_revision": "d26d5ec4cb0b194738af9b0b58b77c49ef8e3187",
+  "head_at_freeze": "d26d5ec4cb0b194738af9b0b58b77c49ef8e3187",
+  "claim_status": "VERIFIED author proof and exact self-check; independent review pending",
+  "inputs": {
+    "PLAN.md": "bf32b2c5cfa64880e3ec9366cfa48269f611eb9dff0c1a21c572391397b00d91",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+    "docs/agent/repo-safety.md": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "research/experiments/cross-library/polar-unit-realizability-20261007/result.md": "69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859",
+    "research/experiments/source-first/weighted-pole-descent-20261007/result.md": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+    "research/experiments/source-first/frame-rees-screen-20261005/result.md": "01fd55859a82515acc4c9059807fd0135d609e6a369de52a0482d68dbf679f87",
+    "research/coord-20260922/unconventional/ideas.md": "7b4975e6475efe8b1da958220e8b5aebacc2203c0508a1dfe5f7f87061263c88"
+  },
+  "artifacts": {
+    "check.py": "8d5f2bdfd7bb4141912a0479bbe35b82a66e2bfa94f6dc925d63b16e38ff00fa",
+    "checks.json": "c7423dee293b734c93f2943368dd6e16198862ea725d5c70198ac88c8ebf92b0",
+    "result.md": "7e0ed0cde87fde32fd7889ffde6ba197506a5ad289c553ffa9bd992fe758210a"
+  },
+  "command": "MPLBACKEND=Agg /Users/ert/proj/jc2/.venv/bin/python research/experiments/source-first/local-realization-nogo-20261021/check.py",
+  "checks": {
+    "records": 26,
+    "unexpected_failures": []
+  },
+  "nonclaims": [
+    "Universal abstract local-data polynomialization",
+    "Exclusion of a Keller counterexample profile",
+    "No-go for full-germ or global-premise local proofs"
+  ],
+  "handoff_note": "handoff.md reports this manifest hash; it is excluded to avoid circular hashing.",
+  "input_hash_basis": "Tracked input contents at the read base revision; shared controller files may change concurrently."
+}
