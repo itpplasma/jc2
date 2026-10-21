@@ -1,0 +1,94 @@
+{
+  "read_base_revision": "51a3e9ba6a17e36e4298e8ab1b5230da1d2fa5c3",
+  "finalization_head": "71f49b52e3da9c7d9378ee24ff4641ded62f148a",
+  "verdict": "LOCAL OBSTRUCTION FOUND at profile type (2)",
+  "status": "VERIFIED author proof/self-check only; independent review pending",
+  "inputs_at_finalization": {
+    "PLAN.md": {
+      "sha256": "2bcb5f38afbf19e532dd4ed68f861fc03fd7f3eda1e532b6689d1c961985f4cd",
+      "same_as_read_base": false,
+      "read_base_blob_sha256": "5c0e6f06fa5128f91dc082dc11732a47cc0d4e62e21ecb185ae00eb641631ff6"
+    },
+    "docs/target.md": {
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab"
+    },
+    "docs/agent/mathematical-contract.md": {
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5"
+    },
+    "docs/agent/rules.md": {
+      "sha256": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8"
+    },
+    "docs/agent/repo-safety.md": {
+      "sha256": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0"
+    },
+    "research/experiments/source-first/local-realization-nogo-20261021/result.md": {
+      "sha256": "7e0ed0cde87fde32fd7889ffde6ba197506a5ad289c553ffa9bd992fe758210a",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "7e0ed0cde87fde32fd7889ffde6ba197506a5ad289c553ffa9bd992fe758210a"
+    },
+    "research/experiments/source-first/weighted-pole-descent-20261007/result.md": {
+      "sha256": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be"
+    },
+    "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md": {
+      "sha256": "79c8fa5bf5277b6a325c3b2ee487e52b3dac54fa4f1a189dad4ba5d37d30f844",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "79c8fa5bf5277b6a325c3b2ee487e52b3dac54fa4f1a189dad4ba5d37d30f844"
+    },
+    "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md": {
+      "sha256": "949d7600ca41ea08d91f19af44fd021ac675b585d715ce1825205373f32e0d1a",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "949d7600ca41ea08d91f19af44fd021ac675b585d715ce1825205373f32e0d1a"
+    },
+    "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md": {
+      "sha256": "d656087d3e38b04201e33f5f1e105b83683f2eed38f6c4c6863048ad6db416e8",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "d656087d3e38b04201e33f5f1e105b83683f2eed38f6c4c6863048ad6db416e8"
+    },
+    "research/experiments/source-first/target-infinity-source-gap-20261007/result.md": {
+      "sha256": "d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b",
+      "same_as_read_base": true,
+      "read_base_blob_sha256": "d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b"
+    }
+  },
+  "artifacts_sha256": {
+    "result.md": "cb569ea2cc452d4bcd8db3ddf27f8d475a76e1e75e04b9ec3ab41f21d8c42155",
+    "check.py": "3f0e94d8a920e682abfcd7d11b47c3347f73a45abdfc41fae5c5b96ad54e96c5",
+    "checks.json": "ac29602e727d68ffafb01e5451090a3e6617dab4adf5388b63500b13b4e8d5d1",
+    "check.log": "0623a6cab960b6442362f757f55c57fef035cf7c7a096788e3ce79a63143b5b3",
+    "handoff.md": "c21a3162f2251d1a9d3bf8161a470ae780906c04de6fc20c9952a1b00f4d4bc9"
+  },
+  "manifest_self_hash": "omitted to avoid recursion",
+  "rerun_command": "MPLBACKEND=Agg /Users/ert/proj/jc2/.venv/bin/python research/experiments/source-first/unconditional-realization-20261021/check.py",
+  "verification": {
+    "arithmetic": "exact rational SymPy",
+    "checks_passed": 109,
+    "python": "3.14.6",
+    "sympy": "1.14.0"
+  },
+  "scope": {
+    "realization": "all M,a>=1; e>=max(1,a-M+2); f=1; line image; every K",
+    "additional_realization": "M=1, e=a>=1",
+    "obstruction": "all polynomial maps at actual affine primes: v(J-kappa)>=1 => e>a-M",
+    "not_proved": [
+      "arbitrary prescribed finite data",
+      "all remaining indices",
+      "f>1",
+      "non-coordinate curves",
+      "simultaneous primes",
+      "W compatibility"
+    ]
+  },
+  "no_delegation": true,
+  "writes_confined_to_owned_directory": true,
+  "concurrent_change_reconciliation": "PLAN.md advanced during the run. Diff against the read base was inspected: additions are strategy/kill-audit prose; section 2 restrictions are unchanged. No shared file was modified by this worker."
+}

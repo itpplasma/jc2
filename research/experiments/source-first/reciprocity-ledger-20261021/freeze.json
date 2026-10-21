@@ -1,0 +1,116 @@
+{
+  "read_base": "51a3e9ba6a17e36e4298e8ab1b5230da1d2fa5c3",
+  "coefficient_field": "QQ",
+  "plane_variable_order": [
+    "x",
+    "y"
+  ],
+  "local_variable_order": [
+    "u",
+    "v"
+  ],
+  "artifacts": {
+    "check.py": "3118905ebbc692911eda5cd1ce02b4a22b6cc0dec61c51d675e4adeec89572f0",
+    "checks.json": "585b5525df555e9a604b0553941a1d0556bc1677421b373c1aa8536182254f60",
+    "handoff.md": "bb7b789f01493c926f9ffc2ce1c3bb300948b7fa5a02c58a72a18a92223e9f06",
+    "result.md": "64018e48c6c7336490a2fdbeb56aed2ade10cfd0f4193e40bd1957d28ea29bef"
+  },
+  "read_source_hashes": {
+    "PLAN.md": {
+      "sha256": "2bcb5f38afbf19e532dd4ed68f861fc03fd7f3eda1e532b6689d1c961985f4cd",
+      "read_base_sha256": "5c0e6f06fa5128f91dc082dc11732a47cc0d4e62e21ecb185ae00eb641631ff6",
+      "matches_read_base": false
+    },
+    "docs/target.md": {
+      "sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "read_base_sha256": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+      "matches_read_base": true
+    },
+    "docs/agent/mathematical-contract.md": {
+      "sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "read_base_sha256": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+      "matches_read_base": true
+    },
+    "docs/agent/rules.md": {
+      "sha256": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+      "read_base_sha256": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+      "matches_read_base": true
+    },
+    "docs/discovery-queue.json": {
+      "sha256": "4c5d2537ed07e13db2b71a4a35d3ed9d3f4ec01aa5780f68eb15de4f9eff9a6c",
+      "read_base_sha256": "aa1ee53356f92d5b09d59f3ab578370ed0c28acc30af5a3d0eeb1cc3cc168f65",
+      "matches_read_base": false
+    },
+    "docs/full-normalization-ruling.md": {
+      "sha256": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c",
+      "read_base_sha256": "323082eafa97b020b9c9b925abfe1af85a613449091459873466e913d05f7a7c",
+      "matches_read_base": true
+    },
+    "docs/plane-boundary-and-fibers.md": {
+      "sha256": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d",
+      "read_base_sha256": "4fc3e88112d05c9cdf11b7e5200691613541f8c5bbb6acf5697a91506565aa7d",
+      "matches_read_base": true
+    },
+    "docs/control-normalization.md": {
+      "sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "read_base_sha256": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+      "matches_read_base": true
+    },
+    "docs/irreducible-fiber-genus.md": {
+      "sha256": "4c4854f492f36873f92582c32bbdbc2fe9b915297ba71293c174a337b520220e",
+      "read_base_sha256": "4c4854f492f36873f92582c32bbdbc2fe9b915297ba71293c174a337b520220e",
+      "matches_read_base": true
+    },
+    "docs/literature-statements.yaml": {
+      "sha256": "616b4eb798fbcff1c1b617ba25ba341e2f3c80c49ecba42b1d2c0a46cbdfd4f3",
+      "read_base_sha256": "616b4eb798fbcff1c1b617ba25ba341e2f3c80c49ecba42b1d2c0a46cbdfd4f3",
+      "matches_read_base": true
+    },
+    "research/experiments/source-first/boundary-defect-transport-20261021/result.md": {
+      "sha256": "07d17c399aada6752416f40e70085d6302be6b7343e90853b8cd8d86b476b437",
+      "read_base_sha256": "07d17c399aada6752416f40e70085d6302be6b7343e90853b8cd8d86b476b437",
+      "matches_read_base": true
+    },
+    "research/experiments/source-first/global-degree-field-slack-20261007/result.md": {
+      "sha256": "fbd273f6c69698f1febe38961aca5ce9bb0a3873868f6b81580841f6bfbb5238",
+      "read_base_sha256": "fbd273f6c69698f1febe38961aca5ce9bb0a3873868f6b81580841f6bfbb5238",
+      "matches_read_base": true
+    },
+    "research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md": {
+      "sha256": "b3fb57166ef81649184ce26310bb0890cd9cfd0eaf2468cb0ee5021eef5786d9",
+      "read_base_sha256": "b3fb57166ef81649184ce26310bb0890cd9cfd0eaf2468cb0ee5021eef5786d9",
+      "matches_read_base": true
+    },
+    "research/experiments/source-first/target-infinity-source-gap-20261007/result.md": {
+      "sha256": "d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b",
+      "read_base_sha256": "d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b",
+      "matches_read_base": true
+    },
+    "research/experiments/source-first/weighted-pole-descent-20261007/result.md": {
+      "sha256": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+      "read_base_sha256": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+      "matches_read_base": true
+    },
+    "research/experiments/source-first/pole-ratio-compatibility-20261021/result.md": {
+      "sha256": "742a42f638f16ca70e5cd9f6f49958f0c6ad2f02511eb9a27149d14fba6be94e",
+      "read_base_sha256": "742a42f638f16ca70e5cd9f6f49958f0c6ad2f02511eb9a27149d14fba6be94e",
+      "matches_read_base": true
+    },
+    "research/experiments/source-first/local-realization-nogo-20261021/result.md": {
+      "sha256": "7e0ed0cde87fde32fd7889ffde6ba197506a5ad289c553ffa9bd992fe758210a",
+      "read_base_sha256": "7e0ed0cde87fde32fd7889ffde6ba197506a5ad289c553ffa9bd992fe758210a",
+      "matches_read_base": true
+    },
+    "research/experiments/cross-library/polar-unit-realizability-20261007/result.md": {
+      "sha256": "69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859",
+      "read_base_sha256": "69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859",
+      "matches_read_base": true
+    },
+    "research/experiments/cross-library/helali-72-108-intake-20261021/transfer.md": {
+      "sha256": "d1d014b03d6a3e1d80b5ee989dae76e7291cfb971a23aca45d0b9a965d6ff611",
+      "read_base_sha256": "d1d014b03d6a3e1d80b5ee989dae76e7291cfb971a23aca45d0b9a965d6ff611",
+      "matches_read_base": true
+    }
+  },
+  "exclusions": "freeze.json excludes its own hash; no recursive hash"
+}

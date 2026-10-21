@@ -41,13 +41,13 @@
     {
       "id": "reciprocity-ledger",
       "kind": "explore",
-      "state": "ready",
+      "state": "done",
       "after": [
         "local-realization-nogo",
         "boundary-defect-transport"
       ],
       "question": "In ONE compactification of Spec A over P^2 with the full boundary (all affine missing primes and all curves over target infinity) and one common frame, which sum-over-all-places identity (log Riemann-Hurwitz for dP^dQ=kappa dx^dy, boundary residues, 1=mu(1-chi(S_F))+chi(F^-1(S_F)), Riemann-Hurwitz on boundary and nonproper curves) contains a term that a mixed-sign missing prime without Jacobian zeros cannot balance? The generic-line identity chi(C)=mu-R_aff-B is already exact and dimension-uniform (boundary-defect-transport-20261021); the new term must use that C is one plane curve aP+bQ=c of degree d (genus-degree, punctures at infinity, Abhyankar-Moh/Zaidenberg-Lin type), which fails for space curves in dimension three.",
-      "next_step": "Write the ledger exactly; verify it on the a=1 G0 control and the degree-eight polar-unit control (defect must appear as Jacobian zeros), on unrestricted-degree automorphisms, and on the three-variable control analogue, which it must not exclude. Do not mix E-dependent descent frames.",
+      "next_step": "Done: exact plane ledger; slack is the infinity compensation Theta=2Delta_inf-r (author-only).",
       "stop_when": "A reviewed restriction removing a nonempty profile class; or the exact balancing term located; or the ledger reduces to known identities with no Jacobian-zero-sensitive term, in which case park. Producers only after this item exits. The strategy is hypothesis, not evidence.",
       "context": [
         "PLAN.md",
@@ -70,11 +70,11 @@
     {
       "id": "parshin-residue-ledger",
       "kind": "explore",
-      "state": "blocked",
+      "state": "ready",
       "after": [
         "reciprocity-ledger"
       ],
-      "question": "On one compactification of Spec A over P^2 with all affine missing primes E and all curves W over target infinity, do Parshin's two-dimensional reciprocity laws for the forms g dx^dy (g monomials in x,y, so all residues lie on boundary flags) give a relation between E-data and W-data at the points where E meets W that a surviving mixed-sign profile violates?",
+      "question": "On one compactification of Spec A over P^2 with all affine missing primes E and all curves W over target infinity, do Parshin's two-dimensional reciprocity laws for the forms g dx^dy (g monomials in x,y, so all residues lie on boundary flags) give a relation between E-data and W-data at the points where E meets W that a surviving mixed-sign profile violates? Target the slack located by reciprocity-ledger-20261021: the infinity compensation Theta=2Delta_inf-r of the level-curve pencil, i.e. flags at points where boundary curves meet the source line at infinity.",
       "next_step": "After the reciprocity ledger: write both laws exactly; include the Euler-Jacobi residue at infinity as a column; verify on the G0 a=1 and degree-eight polar-unit controls; check the three-variable Keller map, which the law must not exclude.",
       "stop_when": "A reviewed restriction removing a nonempty profile class, an exact located balancing term, or the laws reduce to the transport/Riemann-Hurwitz identity, in which case park. Strategy is hypothesis, not evidence.",
       "context": [

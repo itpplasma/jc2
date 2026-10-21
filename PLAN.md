@@ -42,6 +42,7 @@ No missing prime is assumed ramified (e=1 is retained).
 | At a positive-sum mixed W: forced row T=XY R(Z), deg R=(B-A)/D>0, u!=v, simple nonzero roots | **W-dependent** mixed frame | reviewed | [mixed cofactor cost](research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md), [review](research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md) |
 | Balanced affine missing primes excluded: v_E(X)=-M forbids v_E(Y)=M | every E, every polynomial source frame | reviewed | [balanced exclusion](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md), [review](research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md) |
 | e_E<=M_E(deg G-3) for a varying output G; with two poles M>n: n divides M, 2M/gcd(M,n)<=deg G; finite lawful source descent ends in a mixed-sign frame (v_E X<0<v_E Y) | **E-dependent** source frame; no simultaneous frame for all E | reviewed (§§3-6; §6a pending) | [weighted pole descent](research/experiments/source-first/weighted-pole-descent-20261007/result.md), [review](research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md) |
+| At an affine missing prime of ANY polynomial map with J(E)=kappa!=0, in a frame with v(x)=-M<0<v(y)=a: e>a-M (volume count plus monomial-valuation equality exclusion). For Keller pairs this removes mixed profiles with a>M, 1<=e<=a-M | per polynomial frame in which E is mixed | author-only; independent review running; checked by the controller | [Theorem B](research/experiments/source-first/unconditional-realization-20261021/result.md) |
 | (d-1)(d-2-mu)>=(d-2)(eta-1)+C, hence mu<=d-3 | generic common frame | author-only, review pending; its numerical conclusion is already implied by the reviewed mu<=d-4, so only its correction terms C could add information | [global slack](research/experiments/source-first/global-degree-field-slack-20261007/result.md) |
 
 Census (author-only): with the reviewed inputs and the GGHV filter, only
@@ -69,6 +70,21 @@ completed from the stated input alone. Reopen only with a changed premise.
 | Degree-frontier casework beyond 125 | no literature list, finite-only method; not a route to JC2 | parked (work decision) | [degree packet](research/experiments/source-first/degree-72-108-attack-20261021/result.md), [Helali transfer](research/experiments/cross-library/helali-72-108-intake-20261021/transfer.md) |
 | Gaussian energy, moments, compactness, density; frame/Rees commutators | detectors without a source producer | parked | [early rejection](docs/early-rejection-20261005.md) |
 | Idea reservoirs: 36 live-bank formulations and 202 archived (168 BP23/external proposals, 19 ledger, 15 U21; 47 groups) | zero admissions | author-only screens | [live rescreen](research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md), [archived rescreen](research/experiments/source-first/archived-idea-banks-rescreen-20261021/result.md) |
+
+Unconditional realization ([Theorem A](research/experiments/source-first/unconditional-realization-20261021/result.md),
+author-only): actual non-Keller maps realize every mixed pair (-M,a), including
+gcd(M,a)>1, every e>=max(1,a-M+2), line image, f=1, any finite Keller order.
+So finite-data arguments at those profiles are refuted unconditionally; the
+gap e=a-M+1 with gcd>1, f>1, non-line images, several primes and W remain open.
+
+Reciprocity ledger ([packet](research/experiments/source-first/reciprocity-ledger-20261021/result.md),
+author-only): in one plane pencil, `chi(C)=2-(d-1)(d-2)+2Delta_inf-r=mu-R_aff-B`
+holds exactly; plane adjunction fails for the three-variable map, so this is
+plane-specific, but it gives no new restriction. The slack is the infinity
+compensation `Theta=2Delta_inf-r`: singularity deltas and branches of the
+level curves at infinity. This is the same object that the earlier
+Camacho-Sad relation ([obstructions](docs/obstructions.md), "missing datum")
+needed: the resolved boundary of the source plane at infinity.
 
 No-go kill audit ([classification](research/experiments/source-first/nogo-kill-classification-20261021/result.md),
 author-only, 350 exact checks): of 107 items (PLAN rows, 36 live formulations,

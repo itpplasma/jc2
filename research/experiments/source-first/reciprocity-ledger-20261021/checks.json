@@ -1,0 +1,926 @@
+{
+  "status": "VERIFIED author exact checks; no independent review",
+  "python": "3.14.6",
+  "sympy": "1.14.0",
+  "checks": 217,
+  "labels": [
+    "G0 full J",
+    "G0 rational complete function field",
+    "G0 two simple retained critical points",
+    "G0 critical points avoid deleted poles",
+    "G0 sheared m=2 generic curve degree",
+    "G0 sheared m=2 independent infinity delta agrees with genus",
+    "G0 sheared m=2 infinity cover degree",
+    "G0 sheared m=2 all source infinity branches retained",
+    "G0 sheared m=2 common-frame norm degree",
+    "G0 sheared m=2 Hurwitz with retained ramification",
+    "G0 sheared m=2 plane ledger",
+    "G0 sheared m=2 polar monicity",
+    "G0 sheared m=2 affine polar intersection multiplicity",
+    "G0 sheared m=2 total infinity polar",
+    "G0 full J",
+    "G0 rational complete function field",
+    "G0 two simple retained critical points",
+    "G0 critical points avoid deleted poles",
+    "G0 sheared m=3 generic curve degree",
+    "G0 sheared m=3 independent infinity delta agrees with genus",
+    "G0 sheared m=3 infinity cover degree",
+    "G0 sheared m=3 all source infinity branches retained",
+    "G0 sheared m=3 common-frame norm degree",
+    "G0 sheared m=3 Hurwitz with retained ramification",
+    "G0 sheared m=3 plane ledger",
+    "G0 sheared m=3 polar monicity",
+    "G0 sheared m=3 affine polar intersection multiplicity",
+    "G0 sheared m=3 total infinity polar",
+    "G0 full J",
+    "G0 rational complete function field",
+    "G0 two simple retained critical points",
+    "G0 critical points avoid deleted poles",
+    "G0 sheared m=4 generic curve degree",
+    "G0 sheared m=4 independent infinity delta agrees with genus",
+    "G0 sheared m=4 infinity cover degree",
+    "G0 sheared m=4 all source infinity branches retained",
+    "G0 sheared m=4 common-frame norm degree",
+    "G0 sheared m=4 Hurwitz with retained ramification",
+    "G0 sheared m=4 plane ledger",
+    "G0 sheared m=4 polar monicity",
+    "G0 sheared m=4 affine polar intersection multiplicity",
+    "G0 sheared m=4 total infinity polar",
+    "polar full nonconstant J",
+    "polar genus-two double cover",
+    "polar five finite and one infinite branch points",
+    "polar retained critical degree",
+    "polar distinct critical coordinates",
+    "polar resultant y^2 artifact removed",
+    "polar y=0 has no critical point",
+    "polar critical coordinates not double-cover branch points",
+    "polar unique simple common root per critical y",
+    "polar-unit sheared generic curve degree",
+    "polar-unit sheared independent infinity delta agrees with genus",
+    "polar-unit sheared infinity cover degree",
+    "polar-unit sheared all source infinity branches retained",
+    "polar-unit sheared common-frame norm degree",
+    "polar-unit sheared Hurwitz with retained ramification",
+    "polar-unit sheared plane ledger",
+    "polar-unit sheared polar monicity",
+    "polar-unit sheared affine polar intersection multiplicity",
+    "polar-unit sheared total infinity polar",
+    "G0 inverse-shear then linear generic curve degree",
+    "G0 inverse-shear then linear independent infinity delta agrees with genus",
+    "G0 inverse-shear then linear infinity cover degree",
+    "G0 inverse-shear then linear all source infinity branches retained",
+    "G0 inverse-shear then linear common-frame norm degree",
+    "G0 inverse-shear then linear Hurwitz with retained ramification",
+    "G0 inverse-shear then linear plane ledger",
+    "G0 inverse-shear then linear polar monicity",
+    "G0 inverse-shear then linear affine polar intersection multiplicity",
+    "G0 inverse-shear then linear total infinity polar",
+    "polar-unit inverse-shear then linear generic curve degree",
+    "polar-unit inverse-shear then linear independent infinity delta agrees with genus",
+    "polar-unit inverse-shear then linear infinity cover degree",
+    "polar-unit inverse-shear then linear all source infinity branches retained",
+    "polar-unit inverse-shear then linear common-frame norm degree",
+    "polar-unit inverse-shear then linear Hurwitz with retained ramification",
+    "polar-unit inverse-shear then linear plane ledger",
+    "polar-unit inverse-shear then linear polar monicity",
+    "polar-unit inverse-shear then linear affine polar intersection multiplicity",
+    "polar-unit inverse-shear then linear total infinity polar",
+    "automorphism Jacobian",
+    "automorphism left x",
+    "automorphism left y",
+    "automorphism right P",
+    "automorphism right Q",
+    "automorphism m=2 k=2 generic curve degree",
+    "automorphism m=2 k=2 independent infinity delta agrees with genus",
+    "automorphism m=2 k=2 infinity cover degree",
+    "automorphism m=2 k=2 all source infinity branches retained",
+    "automorphism m=2 k=2 common-frame norm degree",
+    "automorphism m=2 k=2 Hurwitz with retained ramification",
+    "automorphism m=2 k=2 plane ledger",
+    "automorphism m=2 k=2 polar monicity",
+    "automorphism m=2 k=2 affine polar intersection multiplicity",
+    "automorphism m=2 k=2 total infinity polar",
+    "automorphism Jacobian",
+    "automorphism left x",
+    "automorphism left y",
+    "automorphism right P",
+    "automorphism right Q",
+    "automorphism m=2 k=3 generic curve degree",
+    "automorphism m=2 k=3 independent infinity delta agrees with genus",
+    "automorphism m=2 k=3 infinity cover degree",
+    "automorphism m=2 k=3 all source infinity branches retained",
+    "automorphism m=2 k=3 common-frame norm degree",
+    "automorphism m=2 k=3 Hurwitz with retained ramification",
+    "automorphism m=2 k=3 plane ledger",
+    "automorphism m=2 k=3 polar monicity",
+    "automorphism m=2 k=3 affine polar intersection multiplicity",
+    "automorphism m=2 k=3 total infinity polar",
+    "automorphism Jacobian",
+    "automorphism left x",
+    "automorphism left y",
+    "automorphism right P",
+    "automorphism right Q",
+    "automorphism m=3 k=2 generic curve degree",
+    "automorphism m=3 k=2 independent infinity delta agrees with genus",
+    "automorphism m=3 k=2 infinity cover degree",
+    "automorphism m=3 k=2 all source infinity branches retained",
+    "automorphism m=3 k=2 common-frame norm degree",
+    "automorphism m=3 k=2 Hurwitz with retained ramification",
+    "automorphism m=3 k=2 plane ledger",
+    "automorphism m=3 k=2 polar monicity",
+    "automorphism m=3 k=2 affine polar intersection multiplicity",
+    "automorphism m=3 k=2 total infinity polar",
+    "automorphism Jacobian",
+    "automorphism left x",
+    "automorphism left y",
+    "automorphism right P",
+    "automorphism right Q",
+    "automorphism m=3 k=4 generic curve degree",
+    "automorphism m=3 k=4 independent infinity delta agrees with genus",
+    "automorphism m=3 k=4 infinity cover degree",
+    "automorphism m=3 k=4 all source infinity branches retained",
+    "automorphism m=3 k=4 common-frame norm degree",
+    "automorphism m=3 k=4 Hurwitz with retained ramification",
+    "automorphism m=3 k=4 plane ledger",
+    "automorphism m=3 k=4 polar monicity",
+    "automorphism m=3 k=4 affine polar intersection multiplicity",
+    "automorphism m=3 k=4 total infinity polar",
+    "proper mutation J",
+    "proper mutation n=2 generic curve degree",
+    "proper mutation n=2 independent infinity delta agrees with genus",
+    "proper mutation n=2 infinity cover degree",
+    "proper mutation n=2 all source infinity branches retained",
+    "proper mutation n=2 common-frame norm degree",
+    "proper mutation n=2 Hurwitz with retained ramification",
+    "proper mutation n=2 plane ledger",
+    "proper mutation n=2 polar monicity",
+    "proper mutation n=2 affine polar intersection multiplicity",
+    "proper mutation n=2 total infinity polar",
+    "proper mutation J",
+    "proper mutation n=3 generic curve degree",
+    "proper mutation n=3 independent infinity delta agrees with genus",
+    "proper mutation n=3 infinity cover degree",
+    "proper mutation n=3 all source infinity branches retained",
+    "proper mutation n=3 common-frame norm degree",
+    "proper mutation n=3 Hurwitz with retained ramification",
+    "proper mutation n=3 plane ledger",
+    "proper mutation n=3 polar monicity",
+    "proper mutation n=3 affine polar intersection multiplicity",
+    "proper mutation n=3 total infinity polar",
+    "proper mutation J",
+    "proper mutation n=5 generic curve degree",
+    "proper mutation n=5 independent infinity delta agrees with genus",
+    "proper mutation n=5 infinity cover degree",
+    "proper mutation n=5 all source infinity branches retained",
+    "proper mutation n=5 common-frame norm degree",
+    "proper mutation n=5 Hurwitz with retained ramification",
+    "proper mutation n=5 plane ledger",
+    "proper mutation n=5 polar monicity",
+    "proper mutation n=5 affine polar intersection multiplicity",
+    "proper mutation n=5 total infinity polar",
+    "dropping R_aff rejected",
+    "mutating delta by one rejected",
+    "one point is not one place",
+    "dropping R_aff rejected",
+    "mutating delta by one rejected",
+    "one point is not one place",
+    "dropping R_aff rejected",
+    "mutating delta by one rejected",
+    "one point is not one place",
+    "dropping R_aff rejected",
+    "mutating delta by one rejected",
+    "dropping R_aff rejected",
+    "mutating delta by one rejected",
+    "dropping R_aff rejected",
+    "mutating delta by one rejected",
+    "mutating delta by one rejected",
+    "mutating delta by one rejected",
+    "mutating delta by one rejected",
+    "mutating delta by one rejected",
+    "dropping R_aff rejected",
+    "mutating delta by one rejected",
+    "dropping R_aff rejected",
+    "mutating delta by one rejected",
+    "dropping R_aff rejected",
+    "mutating delta by one rejected",
+    "3D original Keller J",
+    "3D all original outputs on same curve",
+    "3D all original outputs on same curve",
+    "3D all original outputs on same curve",
+    "3D three target infinity punctures",
+    "3D four finite missing punctures",
+    "3D puncture sets disjoint",
+    "3D ramification only at missing punctures",
+    "3D retained t=infinity x",
+    "3D retained t=infinity y",
+    "3D retained t=infinity z",
+    "3D dimension-uniform Euler ledger",
+    "3D z denominator pole order four",
+    "3D z poles not canceled",
+    "3D actual space-curve degree by generic linear poles",
+    "old slack rearrangement",
+    "old exact residual L_local+D",
+    "plane substitution into topology slack"
+  ],
+  "plane_controls": [
+    {
+      "name": "G0 sheared m=2",
+      "d": 5,
+      "mu": 2,
+      "R_aff": 2,
+      "B": 1,
+      "S": 1,
+      "eta": 2,
+      "N": 1,
+      "n": 2,
+      "r": 3,
+      "genus": 0,
+      "delta_inf": 6,
+      "chi": -1,
+      "theta": 9,
+      "affine_polar": 6,
+      "E": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "W": [
+        [
+          1,
+          2,
+          2
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 3,
+          "delta_increment": 3,
+          "tangent": "u*v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "(u - v)**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/v=1",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/v=1/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "-3*u**2 + v**2"
+        }
+      ]
+    },
+    {
+      "name": "G0 sheared m=3",
+      "d": 7,
+      "mu": 2,
+      "R_aff": 2,
+      "B": 1,
+      "S": 1,
+      "eta": 4,
+      "N": 1,
+      "n": 2,
+      "r": 3,
+      "genus": 0,
+      "delta_inf": 15,
+      "chi": -1,
+      "theta": 27,
+      "affine_polar": 8,
+      "E": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "W": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 5,
+          "delta_increment": 10,
+          "tangent": "u*v**4"
+        },
+        {
+          "address": "[1:0:0]/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "u**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "(u - v)**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=1",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=1/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=1/v=0/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "-3*u**2 + v**2"
+        }
+      ]
+    },
+    {
+      "name": "G0 sheared m=4",
+      "d": 9,
+      "mu": 2,
+      "R_aff": 2,
+      "B": 1,
+      "S": 1,
+      "eta": 6,
+      "N": 1,
+      "n": 2,
+      "r": 3,
+      "genus": 0,
+      "delta_inf": 28,
+      "chi": -1,
+      "theta": 53,
+      "affine_polar": 10,
+      "E": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "W": [
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 7,
+          "delta_increment": 21,
+          "tangent": "u*v**6"
+        },
+        {
+          "address": "[1:0:0]/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "u**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "u**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/vertical",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "(u - v)**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/vertical/v=1",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/vertical/v=1/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/vertical/v=1/v=0/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/vertical/v=1/v=0/v=0/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "-3*u**2 + v**2"
+        }
+      ]
+    },
+    {
+      "name": "polar-unit sheared",
+      "d": 5,
+      "mu": 8,
+      "R_aff": 11,
+      "B": 1,
+      "S": 1,
+      "eta": -4,
+      "N": 1,
+      "n": 1,
+      "r": 2,
+      "genus": 2,
+      "delta_inf": 4,
+      "chi": -4,
+      "theta": 6,
+      "affine_polar": 9,
+      "E": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "W": [
+        [
+          8,
+          1,
+          4
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 3,
+          "delta_increment": 3,
+          "tangent": "2*u*v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "2*(u - v)**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/v=1",
+          "multiplicity": 1,
+          "delta_increment": 0
+        }
+      ]
+    },
+    {
+      "name": "G0 inverse-shear then linear",
+      "d": 3,
+      "mu": 2,
+      "R_aff": 2,
+      "B": 1,
+      "S": 1,
+      "eta": 0,
+      "N": 1,
+      "n": 2,
+      "r": 3,
+      "genus": 0,
+      "delta_inf": 1,
+      "chi": -1,
+      "theta": -1,
+      "affine_polar": 4,
+      "E": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "W": [
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:-1:0]",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "-u**2 + 3*v**2"
+        },
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 1,
+          "delta_increment": 0
+        }
+      ]
+    },
+    {
+      "name": "polar-unit inverse-shear then linear",
+      "d": 4,
+      "mu": 8,
+      "R_aff": 11,
+      "B": 1,
+      "S": 1,
+      "eta": -5,
+      "N": 1,
+      "n": 1,
+      "r": 2,
+      "genus": 2,
+      "delta_inf": 1,
+      "chi": -4,
+      "theta": 0,
+      "affine_polar": 8,
+      "E": [
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "W": [
+        [
+          8,
+          1,
+          3
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "2*u*v"
+        }
+      ]
+    },
+    {
+      "name": "automorphism m=2 k=2",
+      "d": 4,
+      "mu": 1,
+      "R_aff": 0,
+      "B": 0,
+      "S": 0,
+      "eta": 3,
+      "N": 0,
+      "n": 1,
+      "r": 1,
+      "genus": 0,
+      "delta_inf": 3,
+      "chi": 1,
+      "theta": 5,
+      "affine_polar": 3,
+      "E": [],
+      "W": [
+        [
+          1,
+          1,
+          4
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "(u + v)**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/v=-1",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/v=-1/v=0",
+          "multiplicity": 1,
+          "delta_increment": 0
+        }
+      ]
+    },
+    {
+      "name": "automorphism m=2 k=3",
+      "d": 6,
+      "mu": 1,
+      "R_aff": 0,
+      "B": 0,
+      "S": 0,
+      "eta": 5,
+      "N": 0,
+      "n": 1,
+      "r": 1,
+      "genus": 0,
+      "delta_inf": 10,
+      "chi": 1,
+      "theta": 19,
+      "affine_polar": 5,
+      "E": [],
+      "W": [
+        [
+          1,
+          1,
+          6
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 3,
+          "delta_increment": 3,
+          "tangent": "v**3"
+        },
+        {
+          "address": "[1:0:0]/v=0",
+          "multiplicity": 3,
+          "delta_increment": 3,
+          "tangent": "(u + v)**3"
+        },
+        {
+          "address": "[1:0:0]/v=0/v=-1",
+          "multiplicity": 3,
+          "delta_increment": 3,
+          "tangent": "v**3"
+        },
+        {
+          "address": "[1:0:0]/v=0/v=-1/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "-u**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/v=-1/v=0/vertical",
+          "multiplicity": 1,
+          "delta_increment": 0
+        }
+      ]
+    },
+    {
+      "name": "automorphism m=3 k=2",
+      "d": 6,
+      "mu": 1,
+      "R_aff": 0,
+      "B": 0,
+      "S": 0,
+      "eta": 5,
+      "N": 0,
+      "n": 1,
+      "r": 1,
+      "genus": 0,
+      "delta_inf": 10,
+      "chi": 1,
+      "theta": 19,
+      "affine_polar": 5,
+      "E": [],
+      "W": [
+        [
+          1,
+          1,
+          6
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 4,
+          "delta_increment": 6,
+          "tangent": "v**4"
+        },
+        {
+          "address": "[1:0:0]/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "u**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "(u + v)**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=-1",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=-1/v=0",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=-1/v=0/v=0",
+          "multiplicity": 1,
+          "delta_increment": 0
+        }
+      ]
+    },
+    {
+      "name": "automorphism m=3 k=4",
+      "d": 12,
+      "mu": 1,
+      "R_aff": 0,
+      "B": 0,
+      "S": 0,
+      "eta": 11,
+      "N": 0,
+      "n": 1,
+      "r": 1,
+      "genus": 0,
+      "delta_inf": 55,
+      "chi": 1,
+      "theta": 109,
+      "affine_polar": 11,
+      "E": [],
+      "W": [
+        [
+          1,
+          1,
+          12
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:0:0]",
+          "multiplicity": 8,
+          "delta_increment": 28,
+          "tangent": "v**8"
+        },
+        {
+          "address": "[1:0:0]/v=0",
+          "multiplicity": 4,
+          "delta_increment": 6,
+          "tangent": "u**4"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical",
+          "multiplicity": 4,
+          "delta_increment": 6,
+          "tangent": "(u + v)**4"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=-1",
+          "multiplicity": 4,
+          "delta_increment": 6,
+          "tangent": "v**4"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=-1/v=0",
+          "multiplicity": 4,
+          "delta_increment": 6,
+          "tangent": "v**4"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=-1/v=0/v=0",
+          "multiplicity": 3,
+          "delta_increment": 3,
+          "tangent": "-u**3"
+        },
+        {
+          "address": "[1:0:0]/v=0/vertical/v=-1/v=0/v=0/vertical",
+          "multiplicity": 1,
+          "delta_increment": 0
+        }
+      ]
+    },
+    {
+      "name": "proper mutation n=2",
+      "d": 2,
+      "mu": 2,
+      "R_aff": 1,
+      "B": 0,
+      "S": 0,
+      "eta": 0,
+      "N": 0,
+      "n": 1,
+      "r": 1,
+      "genus": 0,
+      "delta_inf": 0,
+      "chi": 1,
+      "theta": -1,
+      "affine_polar": 1,
+      "E": [],
+      "W": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:-1:0]",
+          "multiplicity": 1,
+          "delta_increment": 0
+        }
+      ]
+    },
+    {
+      "name": "proper mutation n=3",
+      "d": 3,
+      "mu": 3,
+      "R_aff": 2,
+      "B": 0,
+      "S": 0,
+      "eta": 0,
+      "N": 0,
+      "n": 1,
+      "r": 1,
+      "genus": 0,
+      "delta_inf": 1,
+      "chi": 1,
+      "theta": 1,
+      "affine_polar": 2,
+      "E": [],
+      "W": [
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:-1:0]",
+          "multiplicity": 2,
+          "delta_increment": 1,
+          "tangent": "v**2"
+        },
+        {
+          "address": "[1:-1:0]/v=0",
+          "multiplicity": 1,
+          "delta_increment": 0
+        }
+      ]
+    },
+    {
+      "name": "proper mutation n=5",
+      "d": 5,
+      "mu": 5,
+      "R_aff": 4,
+      "B": 0,
+      "S": 0,
+      "eta": 0,
+      "N": 0,
+      "n": 1,
+      "r": 1,
+      "genus": 0,
+      "delta_inf": 6,
+      "chi": 1,
+      "theta": 11,
+      "affine_polar": 4,
+      "E": [],
+      "W": [
+        [
+          5,
+          1,
+          5
+        ]
+      ],
+      "resolution": [
+        {
+          "address": "[1:-1:0]",
+          "multiplicity": 4,
+          "delta_increment": 6,
+          "tangent": "v**4"
+        },
+        {
+          "address": "[1:-1:0]/v=0",
+          "multiplicity": 1,
+          "delta_increment": 0
+        }
+      ]
+    }
+  ],
+  "dimension_three": {
+    "mu": 3,
+    "genus": 0,
+    "punctures": 7,
+    "B": 8,
+    "R_aff": 0,
+    "chi": -5,
+    "curve_degree": 16
+  }
+}

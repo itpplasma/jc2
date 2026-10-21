@@ -1,0 +1,1008 @@
+{
+  "status": "VERIFIED",
+  "arithmetic": "exact SymPy over Q",
+  "script_sha256": "3f0e94d8a920e682abfcd7d11b47c3347f73a45abdfc41fae5c5b96ad54e96c5",
+  "realizations": [
+    {
+      "M": 1,
+      "a": 3,
+      "e": 4,
+      "depth": 2,
+      "n": 1,
+      "gcd": 1,
+      "defect_order": 2
+    },
+    {
+      "M": 2,
+      "a": 4,
+      "e": 4,
+      "depth": 2,
+      "n": 1,
+      "gcd": 2,
+      "defect_order": 2
+    },
+    {
+      "M": 2,
+      "a": 2,
+      "e": 2,
+      "depth": 2,
+      "n": 1,
+      "gcd": 2,
+      "defect_order": 2
+    },
+    {
+      "M": 4,
+      "a": 2,
+      "e": 1,
+      "depth": 2,
+      "n": 2,
+      "gcd": 2,
+      "defect_order": 2
+    },
+    {
+      "M": 6,
+      "a": 4,
+      "e": 1,
+      "depth": 2,
+      "n": 2,
+      "gcd": 2,
+      "defect_order": 2
+    },
+    {
+      "M": 3,
+      "a": 6,
+      "e": 5,
+      "depth": 3,
+      "n": 1,
+      "gcd": 3,
+      "defect_order": 3
+    }
+  ],
+  "checks": [
+    {
+      "status": "VERIFIED",
+      "name": "p is an actual source polynomial",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational chart inverse",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full source volume identity",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational residue coordinate identity",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit inversion approximation",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "source differentiation agrees with chart chain rule",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Q is an actual source polynomial",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "final P is a source polynomial",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Jacobian approximation before perturbation",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonconstant final Jacobian with requested order",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "index and residue parameter",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated output sign rejected",
+      "parameters": [
+        1,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "p is an actual source polynomial",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational chart inverse",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full source volume identity",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational residue coordinate identity",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit inversion approximation",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "source differentiation agrees with chart chain rule",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Q is an actual source polynomial",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "final P is a source polynomial",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Jacobian approximation before perturbation",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonconstant final Jacobian with requested order",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "index and residue parameter",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated output sign rejected",
+      "parameters": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "p is an actual source polynomial",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational chart inverse",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full source volume identity",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational residue coordinate identity",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit inversion approximation",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "source differentiation agrees with chart chain rule",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Q is an actual source polynomial",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "final P is a source polynomial",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Jacobian approximation before perturbation",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonconstant final Jacobian with requested order",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "index and residue parameter",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated output sign rejected",
+      "parameters": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "p is an actual source polynomial",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational chart inverse",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full source volume identity",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational residue coordinate identity",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit inversion approximation",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "source differentiation agrees with chart chain rule",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Q is an actual source polynomial",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "final P is a source polynomial",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Jacobian approximation before perturbation",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonconstant final Jacobian with requested order",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "index and residue parameter",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated output sign rejected",
+      "parameters": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "p is an actual source polynomial",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational chart inverse",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full source volume identity",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational residue coordinate identity",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit inversion approximation",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "source differentiation agrees with chart chain rule",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Q is an actual source polynomial",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "final P is a source polynomial",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Jacobian approximation before perturbation",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonconstant final Jacobian with requested order",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ],
+      "actual_order": "2"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "index and residue parameter",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated output sign rejected",
+      "parameters": [
+        6,
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "p is an actual source polynomial",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational chart inverse",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "full source volume identity",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "rational residue coordinate identity",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "unit inversion approximation",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ],
+      "actual_order": "3"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "source differentiation agrees with chart chain rule",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Q is an actual source polynomial",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "final P is a source polynomial",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "Jacobian approximation before perturbation",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ],
+      "actual_order": "3"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "nonconstant final Jacobian with requested order",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ],
+      "actual_order": "3"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "index and residue parameter",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated output sign rejected",
+      "parameters": [
+        3,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "status": "VERIFIED",
+      "name": "sharp positive-sum coprime identity",
+      "a": 3,
+      "depth": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "sharp chart residue",
+      "a": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "sharp normal index e=a-M+1",
+      "a": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "sharp defect order",
+      "a": 3,
+      "depth": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "deliberately truncated correction rejected at larger depth",
+      "a": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "sharp positive-sum coprime identity",
+      "a": 1,
+      "depth": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "sharp chart residue",
+      "a": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "sharp normal index e=a-M+1",
+      "a": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "sharp defect order",
+      "a": 1,
+      "depth": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "deliberately truncated correction rejected at larger depth",
+      "a": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "raw volume equality calibration",
+      "M": 1,
+      "a": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "all tested equality brackets have positive theta power",
+      "M": 1,
+      "a": 3,
+      "tested_monomials": 52
+    },
+    {
+      "status": "VERIFIED",
+      "name": "raw volume equality calibration",
+      "M": 2,
+      "a": 5
+    },
+    {
+      "status": "VERIFIED",
+      "name": "all tested equality brackets have positive theta power",
+      "M": 2,
+      "a": 5,
+      "tested_monomials": 50
+    },
+    {
+      "status": "VERIFIED",
+      "name": "raw volume equality calibration",
+      "M": 2,
+      "a": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "raw volume equality calibration",
+      "M": 3,
+      "a": 7
+    },
+    {
+      "status": "VERIFIED",
+      "name": "all tested equality brackets have positive theta power",
+      "M": 3,
+      "a": 7,
+      "tested_monomials": 49
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative map source Jacobian"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "dropping nonconstant boundary image fails prime admission"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "negative true missing-prime map"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "actual missing-prime negative control rejected"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "mutated independent normal index contradicts volume",
+      "M": 1,
+      "a": 3,
+      "fake_e": 1
+    },
+    {
+      "status": "VERIFIED",
+      "name": "e=1 positive-sum negative control has Jacobian pole"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "e=a-M equality negative control has nonconstant residue"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "equality control fails even depth one"
+    },
+    {
+      "status": "VERIFIED",
+      "name": "genuine polynomial automorphism",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism two target inverse identities",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism two source inverse identities",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism excluded by actual boundary premise",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "status": "VERIFIED",
+      "name": "genuine polynomial automorphism",
+      "m": 3,
+      "k": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism two target inverse identities",
+      "m": 3,
+      "k": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism two source inverse identities",
+      "m": 3,
+      "k": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism excluded by actual boundary premise",
+      "m": 3,
+      "k": 4
+    },
+    {
+      "status": "VERIFIED",
+      "name": "genuine polynomial automorphism",
+      "m": 7,
+      "k": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism two target inverse identities",
+      "m": 7,
+      "k": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism two source inverse identities",
+      "m": 7,
+      "k": 3
+    },
+    {
+      "status": "VERIFIED",
+      "name": "automorphism excluded by actual boundary premise",
+      "m": 7,
+      "k": 3
+    }
+  ],
+  "limits": "Finite calibration only; universal proofs are in result.md."
+}
