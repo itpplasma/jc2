@@ -1,0 +1,81 @@
+{
+  "read_base": "99051f12edcdfd4173782f9a3c349bbb71d68738",
+  "mode": "selective reservoir re-screen; no proof attempt",
+  "status": "VERIFIED control replay; zero admission cards; surviving class unchanged",
+  "python": "3.14.6",
+  "sympy": "1.14.0",
+  "interpreter": "./.venv/bin/python",
+  "coefficient_field": "Q inside C",
+  "checks": 51,
+  "artifact_sha256": {
+    "result.md": "aacdb5dee4bdb1cba7194aca788bc5b1d36cd2083faa1517cebaf05f5a84c7b8",
+    "check.py": "46cb7ce17f36d72eb76128d6cd95887e800131e34d8d42124ae8747a70acb3a5",
+    "checks.json": "2a35f616a570d315ad724ea6445aa717499a6690ea7d83e8fe77d643ae7997bf"
+  },
+  "input_sha256": {
+    "PLAN.md": "b7dcf12ea433e775dd4b2aa074565528e318789f8a5742e03227ab241e4bf250",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+    "docs/agent/repo-safety.md": "1ffc3a99c09ff435123c0182b3baf10e6104cf319f24633e3655f9aedc3d38f0",
+    "docs/proof-graph.yaml": "c89c2da040a1727060baacf791341423c455b0fab562d71f89eef690000d1e21",
+    "docs/unorthodox-ideas.md": "365f4040950f7d27c3f4b90614a23b3c158f378e01950d66146d8cf8a3e57d6e",
+    "docs/height-action-ideas-20261004.md": "a96c74d09b4304c857265320db77c82f53934e254dde538b23ca5e825565f403",
+    "docs/breakthrough-methods-20261004.md": "27ee3be5f3b1f6a144a84df674ed0fe908c3194fec2a02d878ddff0364c9c352",
+    "docs/early-rejection-20261005.md": "4396f37781f7be357a3bb46222e6a7157e7acf54d8e9f9619ecb2d9779dcae55",
+    "docs/generalized-stafford-intake-20261021.md": "3e4d032f597e74d819497b3244f80e9ce7c1f5a29c250a0b77364294671211e7",
+    "docs/bp23-controls.md": "a171f28ef04021830a989d12f4b044d2279cb6e336d52d7a553a9b8e51d456aa",
+    "docs/control-normalization.md": "6f1d395498899927dd7a4ebea6fa3343e53e38d31cb2f975c287bfaffd6c14e5",
+    "research/coord-20260922/unconventional/ideas.md": "7b4975e6475efe8b1da958220e8b5aebacc2203c0508a1dfe5f7f87061263c88",
+    "research/coord-20260926/historical-cleanup/README.md": "64cb971feb0f37af9e7f780e305f4d470179cb94bbb8b0e2797c3595bc47d4c4",
+    "research/a1-20260922/surface-scope-crosswalk/README.md": "61ac761f2e27a520838b038aaee1f5cbc03a333f5905ea17e520e8ccb74d798e",
+    "research/a1-20260922/surface-scope-crosswalk/review-luna-20260922/review.md": "70e31b39ff2777e0eff3986e67c4b04b942d90bbfe204dfd0c857092a9a71db4",
+    "research/a1-20260922/retained-pole-first-integrals/review-luna-20260922/review.md": "cf3aa29f0f419494924aeeee43100aab0b36851e630ea2fa61a64faa5f94257b",
+    "research/autonomous-20260922/rational-deformation/review-luna/review.md": "836c0fd04e2b6a66bf79efc5a77a53379b5cd457b682c02592c93fe91a39c1a3",
+    "research/autonomous-20260922/danielewski-bracket/review-luna/review.md": "c3b18180ec098e4d5894d3c3bc9208a983278e4b8b20a324c413775f597307f4",
+    "research/jobs/UFC/global-differentials/log-lattice/result.md": "6343985f7625e2ab2ddb2594fbb4afb649812baae4dc70146a835d733852a636",
+    "research/experiments/source-first/frame-rees-screen-20261005/result.md": "01fd55859a82515acc4c9059807fd0135d609e6a369de52a0482d68dbf679f87",
+    "research/experiments/source-first/polar-second-grading-screen-20261007/result.md": "43fb18647bd27f595602452a1f9a8c2869466eb5be1cffdda1f90313cf78a9aa",
+    "research/experiments/source-first/polar-second-grading-screen-20261007/review.md": "f10eb02a2d2c3716cca51b4161e9248eb3918fc48d96eb6550d8a001ad6b6679",
+    "research/experiments/cross-library/polar-unit-realizability-20261007/result.md": "69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859",
+    "research/experiments/cross-library/polar-unit-realizability-20261007/review.md": "15c98a49ff5a6e2558dc2bfebce6599e4b0f67059a8497bed615b79f9208ec39",
+    "research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md": "d6e6b0a2cabf815bafcfeefe355b0491afc95b8c339cf1e87255282b0064ccad",
+    "research/experiments/source-first/target-infinity-source-gap-20261007/review.md": "d5b3e73dff690b726909ff365b4f60040b14914af82bdad9a711be4d694beacf",
+    "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md": "949d7600ca41ea08d91f19af44fd021ac675b585d715ce1825205373f32e0d1a",
+    "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md": "d656087d3e38b04201e33f5f1e105b83683f2eed38f6c4c6863048ad6db416e8",
+    "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md": "034dcd611215b7bf501baf834de778f8db1b62e9d9758c0c1d79b7ef4ab0f5a0",
+    "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md": "3ca330f82930ee650cfee6a272b930ca95cc1e8c77c5fbb87c722e42f38f564b",
+    "research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md": "9211ca9a850636e64a87c0071bc6a32803b5f04d41b9724feaa29c82339f7572",
+    "research/jobs/COVERING_GLOBAL/astra-idea-bank-20260926/worker-5/ideas.jsonl": "1a225b440ec233c252a0aa3b926df8f14b5b76498c9e5600d4d7b48a0d1409d9",
+    "research/jobs/OPEN_SURFACE/astra-idea-bank-20260926/worker-1/ideas.jsonl": "258a5ed50752cb43d939b025a3c0142c160466aae3a1288358756b4bf5e76c45",
+    "research/jobs/ROW8C_GEOMETRY/astra-idea-bank-20260926/worker-2/ideas.jsonl": "69dd960e918877f2eb64fa1e58ebf2958a189de9b346adb77c7177710f8703e4",
+    "research/jobs/UFC/astra-idea-bank-20260926/worker-1/ideas.jsonl": "3dd326b10f3f2a40636bdc91de77a5efce8366e6bc2031854de140f3a4046ea3",
+    "research/jobs/UFC/astra-idea-bank-20260926/worker-2/ideas.jsonl": "6307c40c81678ecc8b9229f80297534a06461d7ee12665f401ff29c1d15cdae0",
+    "research/jobs/UFC/astra-idea-bank-20260926/worker-3/ideas.jsonl": "1a73e12d58d408c4d3949db85eaf0a91f9e217d6a47ce03e3e67382b8bd64069",
+    "research/jobs/UFC/astra-idea-bank-20260926/worker-4/ideas.jsonl": "c43c8027c5f119a0f2e8a4e24862177ccc4bf4e84a492e087e7acde5058b3b4d",
+    "research/jobs/VALUATIVE_DYNAMICS/astra-idea-bank-20260926/worker-1/ideas.jsonl": "726b88dcc9d11a511ca7e8cdfbd7d521fc4b166733ef52ea2abe2de317060f07",
+    "research/jobs/W16/astra-idea-bank-20260926/worker-2/ideas.jsonl": "eb39713300fe17db15fd0195fe8190bd2411a34618c30bd95d8269533aff14bc",
+    "research/jobs/W16_REFILL/astra-idea-bank-20260926/worker-2/ideas.jsonl": "429b17740f2483533a5932df5cf625b622e8018fec6bd005e2cf574cf9f5f9c9",
+    "research/jobs/W16_REFILL/astra-idea-bank-20260926/worker-3/ideas.jsonl": "d26e1ee4e90e5cc866909d6c53276a524c4c8d0c5c12526c5b962cf572c127dc"
+  },
+  "hash_boundary": "freeze.json and handoff.md excluded to avoid circular digests; freeze digest in handoff",
+  "coverage": {
+    "available_jsonl_files": 11,
+    "records_skimmed": 105,
+    "screen_table_rows": 36,
+    "unavailable": [
+      "research/big-picture-20260921/BP23-2cfa527e",
+      "research/external-intake/grok-ideas-20260921"
+    ],
+    "missing_git_objects": [
+      "b775757ade3146f55419d91afece47b21883e3cf",
+      "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7"
+    ]
+  },
+  "non_claims": [
+    "No independent re-review of imported theorems",
+    "No exhaustive disposition of missing banks",
+    "No new Keller profile exclusion",
+    "No finite search interpreted universally"
+  ]
+}

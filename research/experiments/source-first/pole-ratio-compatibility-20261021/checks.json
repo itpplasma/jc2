@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "exact identities and applicability checks; no general compatibility claim",
+  "field": "Q, Q(z)",
+  "sympy": "1.14.0",
+  "checks": [
+    "G boundary chart",
+    "H boundary normal derivative",
+    "boundary Jacobian",
+    "source volume",
+    "balanced mixed source orders (-1,+1), not unequal weights",
+    "degree-eight integral relation",
+    "constant leading coefficient in integral relation",
+    "nonconstant Jacobian",
+    "abstract negative-sum row",
+    "uncanceled abstract row denominator",
+    "deliberately mutated row fails",
+    "auto 2,3 Jacobian",
+    "auto 2,3 left x",
+    "auto 2,3 left y",
+    "auto 2,3 right P",
+    "auto 2,3 right Q",
+    "auto 3,4 Jacobian",
+    "auto 3,4 left x",
+    "auto 3,4 left y",
+    "auto 3,4 right P",
+    "auto 3,4 right Q",
+    "shared shear clears leading terms at both elementary places",
+    "mutated second ratio rejects simultaneous constant shear",
+    "mixed shear examples preserve polar leading term"
+  ]
+}

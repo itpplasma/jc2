@@ -1,0 +1,24 @@
+{
+  "read_base": "99051f12edcdfd4173782f9a3c349bbb71d68738",
+  "verdict": "VACUOUS-OR-IMPRECISE",
+  "files_sha256": {
+    "check.py": "92b5fd87782f98dfe907540a31a11fd97d30a2e34a2ffe041edbf9c30301292d",
+    "checks.json": "5a454a9e3631bf3ab83d4a94358770fb8c3361e230ce6980b9c9adb1402ba503",
+    "result.md": "742a42f638f16ca70e5cd9f6f49958f0c6ad2f02511eb9a27149d14fba6be94e"
+  },
+  "inputs_sha256": {
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+    "docs/generalized-stafford-intake-20261021.md": "3e4d032f597e74d819497b3244f80e9ce7c1f5a29c250a0b77364294671211e7",
+    "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md": "949d7600ca41ea08d91f19af44fd021ac675b585d715ce1825205373f32e0d1a",
+    "research/experiments/source-first/weighted-pole-descent-20261007/result.md": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+    "research/experiments/cross-library/polar-unit-realizability-20261007/result.md": "69dc8ac433db463a3012d65e2a74037cdef39546219cfe31ee973367c2174859",
+    "research/experiments/cross-library/polar-unit-realizability-20261007/verify.py": "5c6064692343b22b6356e14fffc25e206ecf0995ba9e2d0d1aca8502ec188bed",
+    "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md": "3ca330f82930ee650cfee6a272b930ca95cc1e8c77c5fbb87c722e42f38f564b",
+    "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/negative-sum-control.py": "4cb1f28930b3a2d31e65fc9a0d59485281ee97eaca21687509dfc1982d49aaad"
+  },
+  "command": ".venv/bin/python research/experiments/source-first/pole-ratio-compatibility-20261021/check.py",
+  "arithmetic": "Q and Q(z)",
+  "scope": "Identity and applicability checks; no general compatibility detector; no independent review"
+}

@@ -187,6 +187,19 @@ selection avoids finitely many scalars whereas boundary elimination must hit
 prescribed ones. Its proposed falsifier tests compatibility of cancellation
 parameters across missing divisors. No profile is excluded.
 
+## 21 Oct controller round: falsifier, census and idea rescreen
+
+Three author packets, exact checks only, no independent review; the surviving
+class is unchanged. The [pole-ratio compatibility test](research/experiments/source-first/pole-ratio-compatibility-20261021/result.md)
+is dropped: in a mixed frame `v(X-F(Y))=v(X)<0` for every polynomial F, and no
+source automorphism makes both coordinates regular at a missing prime. The
+[profile census](research/experiments/source-first/surviving-profile-census-20261021/result.md)
+uses the recorded GGHV22 degree filter: below degree 125 only `(72,108)`
+survives, with `4<=mu<=50` after the reviewed inputs; it lists minimal exact
+local rows but no simultaneous source realization (`census.json` regenerates
+from `check.py`, sha256 3632b49f...). The [idea rescreen](research/experiments/source-first/idea-reservoir-rescreen-20261021/result.md)
+admits nothing from the live banks; archived BP23/Grok banks were not screened.
+
 Use `python3 scripts/proof_context.py status` for work and blocks. Dispatch with
 `--runtime /path/to/fresh-runtime.json` makes proposals only; observe and reserve
 ownership separately. Capacity is a ceiling, not a target. Seven leads and 49

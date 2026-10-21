@@ -1,0 +1,263 @@
+{
+  "status": "VERIFIED",
+  "coefficient_field": "Q (inside C)",
+  "checks": [
+    {
+      "name": "C3 constant determinant",
+      "status": "VERIFIED",
+      "scope": "three-variable polynomial control only"
+    },
+    {
+      "name": "C3 collision 0",
+      "status": "VERIFIED",
+      "scope": "three distinct source points, same exact image"
+    },
+    {
+      "name": "C3 collision 1",
+      "status": "VERIFIED",
+      "scope": "three distinct source points, same exact image"
+    },
+    {
+      "name": "C3 collision 2",
+      "status": "VERIFIED",
+      "scope": "three distinct source points, same exact image"
+    },
+    {
+      "name": "C3 mutation loses fixed determinant",
+      "status": "VERIFIED",
+      "scope": "deliberate mutation must be rejected"
+    },
+    {
+      "name": "two-shear J m=2,k=3",
+      "status": "VERIFIED",
+      "scope": "genuine plane polynomial automorphism"
+    },
+    {
+      "name": "two-shear inverse x m=2,k=3",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "two-shear inverse y m=2,k=3",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "two-shear forward p m=2,k=3",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "two-shear forward q m=2,k=3",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "polar quotient action fails m=2,k=3",
+      "status": "VERIFIED",
+      "scope": "negative control for universal Hamiltonian quotient action"
+    },
+    {
+      "name": "two-shear J m=3,k=2",
+      "status": "VERIFIED",
+      "scope": "genuine plane polynomial automorphism"
+    },
+    {
+      "name": "two-shear inverse x m=3,k=2",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "two-shear inverse y m=3,k=2",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "two-shear forward p m=3,k=2",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "two-shear forward q m=3,k=2",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "polar quotient action fails m=3,k=2",
+      "status": "VERIFIED",
+      "scope": "negative control for universal Hamiltonian quotient action"
+    },
+    {
+      "name": "two-shear J m=5,k=2",
+      "status": "VERIFIED",
+      "scope": "genuine plane polynomial automorphism"
+    },
+    {
+      "name": "two-shear inverse x m=5,k=2",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "two-shear inverse y m=5,k=2",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "two-shear forward p m=5,k=2",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "two-shear forward q m=5,k=2",
+      "status": "VERIFIED",
+      "scope": "four inverse compositions"
+    },
+    {
+      "name": "polar quotient action fails m=5,k=2",
+      "status": "VERIFIED",
+      "scope": "negative control for universal Hamiltonian quotient action"
+    },
+    {
+      "name": "moving-cover drift automorphism",
+      "status": "VERIFIED",
+      "scope": "fixed monic y-frame genuine automorphism"
+    },
+    {
+      "name": "moving-cover drift coefficient obstruction",
+      "status": "VERIFIED",
+      "scope": "shifted separated quartic would have shift zero then constant y^2 coefficient"
+    },
+    {
+      "name": "RK exact Jacobian one",
+      "status": "VERIFIED",
+      "scope": "rational etale control; not global polynomial membership"
+    },
+    {
+      "name": "RK denominator is genuine",
+      "status": "VERIFIED",
+      "scope": "fails polynomial extension on the same plane"
+    },
+    {
+      "name": "RK mutation doubles Jacobian",
+      "status": "VERIFIED",
+      "scope": "mutated pair fails the same J=1 identity"
+    },
+    {
+      "name": "RK radicand norm",
+      "status": "VERIFIED",
+      "scope": "put u^2=target first coordinate; D4 control receipt"
+    },
+    {
+      "name": "F decoder rational J=1",
+      "status": "VERIFIED",
+      "scope": "q rational: not a polynomial Keller pair"
+    },
+    {
+      "name": "F surface equation",
+      "status": "VERIFIED",
+      "scope": "exact source embedding of surface ring"
+    },
+    {
+      "name": "F bracket P,v",
+      "status": "VERIFIED",
+      "scope": "reviewed surface Poisson structure"
+    },
+    {
+      "name": "F bracket P,W",
+      "status": "VERIFIED",
+      "scope": "reviewed surface Poisson structure"
+    },
+    {
+      "name": "F bracket v,W",
+      "status": "VERIFIED",
+      "scope": "reviewed surface Poisson structure"
+    },
+    {
+      "name": "F wrong-W mutation rejected",
+      "status": "VERIFIED",
+      "scope": "wrong sign violates the surface relation"
+    },
+    {
+      "name": "surface chart polynomial offset=0",
+      "status": "VERIFIED",
+      "scope": "two distinct genuine plane charts"
+    },
+    {
+      "name": "surface chart symplectic offset=0",
+      "status": "VERIFIED",
+      "scope": "pullback of dP wedge dv/P^2"
+    },
+    {
+      "name": "surface chart polynomial offset=-4/27",
+      "status": "VERIFIED",
+      "scope": "two distinct genuine plane charts"
+    },
+    {
+      "name": "surface chart symplectic offset=-4/27",
+      "status": "VERIFIED",
+      "scope": "pullback of dP wedge dv/P^2"
+    },
+    {
+      "name": "opposite chart unequal mixed orders",
+      "status": "VERIFIED",
+      "scope": "source valuations (1,-2), conditional missing-prime adapter"
+    },
+    {
+      "name": "opposite chart source wedge order zero",
+      "status": "VERIFIED",
+      "scope": "leading chart gives e=1 compatibility, not an actual Keller witness"
+    },
+    {
+      "name": "surface a=0 mutation singular",
+      "status": "VERIFIED",
+      "scope": "excluded degenerate parameter"
+    },
+    {
+      "name": "positive-sum surviving row 2,1,3",
+      "status": "VERIFIED",
+      "scope": "abstract polynomial cofactor row, not a full source"
+    },
+    {
+      "name": "positive-sum surviving row 2,1,5",
+      "status": "VERIFIED",
+      "scope": "abstract polynomial cofactor row, not a full source"
+    },
+    {
+      "name": "positive-sum surviving row 4,1,3",
+      "status": "VERIFIED",
+      "scope": "abstract polynomial cofactor row, not a full source"
+    },
+    {
+      "name": "negative-sum resonance row",
+      "status": "VERIFIED",
+      "scope": "rational row with uncancelled pole, not a Keller map"
+    },
+    {
+      "name": "negative-sum denominator remains",
+      "status": "VERIFIED",
+      "scope": "positive Hamiltonian weight does not itself remove poles"
+    },
+    {
+      "name": "row mutation rejected",
+      "status": "VERIFIED",
+      "scope": "deliberately changed cofactor fails its defining equation"
+    },
+    {
+      "name": "whole-polar unit identity",
+      "status": "VERIFIED",
+      "scope": "whole plane, polynomial mate, nonconstant global Jacobian"
+    },
+    {
+      "name": "whole-polar control is non-Keller",
+      "status": "VERIFIED",
+      "scope": "retains precisely the absent constant-J premise"
+    },
+    {
+      "name": "old H=y fails full polar scheme",
+      "status": "VERIFIED",
+      "scope": "negative calibration: merely one retained line is insufficient"
+    }
+  ],
+  "count": 51,
+  "non_claim": "Controls only; no search, no new Keller exclusion, no universal inference from samples."
+}

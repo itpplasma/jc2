@@ -1,0 +1,43 @@
+{
+  "read_base": "99051f12edcdfd4173782f9a3c349bbb71d68738",
+  "status": "AUTHOR VERIFIED SCOPED CENSUS; not independently reviewed",
+  "owned_files": {
+    "result.md": "a063074209321868a3cbe59d60c686396b86eabf28cc974762870f2b6b1f9e9a",
+    "check.py": "7b337c974bfc1b7a03971d64a51430c2205d8bd0a241a8eb2f96cb9bf02966d5",
+    "checks.json": "21aaef936fb3efe34a1a57f84846ba6a669314d868c0f8167f095b044f72db60",
+    "census.json": "3632b49f4b5323f32ddb34a4d621e24e9bc8b74e002eae1665a46538953b7e10",
+    "handoff.md": "a741df975a3c2705554290a70f249beab47cfbb6e7ba6d23e7f78ca0373bd964"
+  },
+  "read_inputs": {
+    "PLAN.md": "b7dcf12ea433e775dd4b2aa074565528e318789f8a5742e03227ab241e4bf250",
+    "docs/target.md": "046d40ba65c8de058c3b7ae94ad42e2cd50832f05aa188f58bbde9930abda8ab",
+    "docs/agent/mathematical-contract.md": "9f8763521fc9b63e69872a41cae1b9d6d173d558d346fc1b86c6afcb14fb9fe5",
+    "docs/agent/rules.md": "4c060038b8bddbb72f1ea70e820fa4827a2ddf0e435bdcd09100709a7bcc8ac8",
+    "docs/literature-statements.yaml": "43fd9af77b84ca438038cd295acc7dd7d4d4c6914665d0dd3d70f333a8dac543",
+    "docs/literature.md": "084d6b07f49916af2b4a77daab5faddb0022fb4ae92e82ff35fecc7156b94fbe",
+    "docs/source-degree-ratio.md": "b47f66a614731324b42f43185b64641bb5eb12dfeb51508e8e7cb431bc6e042a",
+    "docs/target-coordinate-minimum.md": "ed4f1e0af049f84f765e68798c118f61aa104af2d6e686426c2a56221b9284ac",
+    "docs/state-of-art-and-novelty.md": "7a1ea0274bcf76391c0057bb8594f80b25ea67ad28d4aef54ede130f337389fd",
+    "docs/r12-16-fable-terminal-review.md": "3c8bb5141bf9f7c69a5f243886e95fc4b1b2f26a12ae5b8d80d19af28a57d5e6",
+    "docs/ramification-controls-normalization-singularities.md": "f016540a579a5f77da5c629f83fcbd74ccb7df92529a8444f1e01ec9c4082384",
+    "research/experiments/source-first/nonproper-degree-field-budget-20261007/result.md": "b3fb57166ef81649184ce26310bb0890cd9cfd0eaf2468cb0ee5021eef5786d9",
+    "research/experiments/source-first/nonproper-degree-field-budget-20261007/review.md": "d6e6b0a2cabf815bafcfeefe355b0491afc95b8c339cf1e87255282b0064ccad",
+    "research/experiments/source-first/target-infinity-source-gap-20261007/result.md": "d31438248d6ba1826b780c30a10114188e5e1ba8690bf5b1dd0701d6997d944b",
+    "research/experiments/source-first/target-infinity-source-gap-20261007/review.md": "d5b3e73dff690b726909ff365b4f60040b14914af82bdad9a711be4d694beacf",
+    "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md": "949d7600ca41ea08d91f19af44fd021ac675b585d715ce1825205373f32e0d1a",
+    "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/review.md": "d656087d3e38b04201e33f5f1e105b83683f2eed38f6c4c6863048ad6db416e8",
+    "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/result.md": "79c8fa5bf5277b6a325c3b2ee487e52b3dac54fa4f1a189dad4ba5d37d30f844",
+    "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/review.md": "034dcd611215b7bf501baf834de778f8db1b62e9d9758c0c1d79b7ef4ab0f5a0",
+    "research/experiments/source-first/weighted-pole-descent-20261007/result.md": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+    "research/experiments/source-first/weighted-pole-descent-20261007/independent-review-20261007.md": "9211ca9a850636e64a87c0071bc6a32803b5f04d41b9724feaa29c82339f7572",
+    "research/experiments/source-first/balanced-missing-prime-exclusion-20261007/frontier.md": "3ca330f82930ee650cfee6a272b930ca95cc1e8c77c5fbb87c722e42f38f564b"
+  },
+  "command": ".venv/bin/python research/experiments/source-first/surviving-profile-census-20261021/check.py",
+  "coefficient_field": "Q for exact controls; C for parameterized mathematical profiles",
+  "variable_order": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "scope": "Scalar cutoff124; local single-root M<=12,e<=6,top degree<=12; all positive integer exceptions retained as described in result.md."
+}
