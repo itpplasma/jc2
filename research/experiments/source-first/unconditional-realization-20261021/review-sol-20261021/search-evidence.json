@@ -1,0 +1,200 @@
+{
+  "status": "VERIFIED search scope, not a literature-wide novelty proof",
+  "archive_inputs": [
+    {
+      "file": "archive-packet00.md",
+      "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/r30-general-polar-rules/frontier-tr-keller-20260920/00-unit-coordinate-missing-prime.md",
+      "sha256": "844ee990fc277d5b89345d6a67d8c30f2303ed39288f9761bc410fc1d1111da4",
+      "line_range": "all"
+    },
+    {
+      "file": "archive-review00.md",
+      "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/r30-general-polar-rules/frontier-tr-keller-20260920/00-unit-coordinate-missing-prime-luna-review.md",
+      "sha256": "6a5b7cd85fdbe4ae76a8da8121f77ad56760cdb7a2574558a6982de17d833072",
+      "line_range": "all"
+    },
+    {
+      "file": "archive-dictionary-excerpt.md",
+      "commit": "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7",
+      "path": "research/boundary-valuation-20260910/dictionary/report.md",
+      "sha256": "ce17ec09dad38bbbd782a2ee4c748b2845952e5a453066a86a54afe36effd26f",
+      "line_range": [
+        53,
+        113
+      ]
+    }
+  ],
+  "searches": [
+    {
+      "pattern": "a-M",
+      "exit": 0,
+      "matching_files": 9,
+      "selected_files": [
+        "research/lane-depth/ROW8C_GEOMETRY/strategy-refresh-20260925/children/critical-level-fibration/result.md",
+        "research/experiments/source-first/unconditional-realization-20261021/handoff.md",
+        "research/experiments/source-first/unconditional-realization-20261021/result.md",
+        "research/experiments/source-first/mixed-cofactor-polynomial-cost-20261007/result.md",
+        "research/experiments/source-first/surviving-profile-census-20261021/result.md",
+        "research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/review-luna/review.md",
+        "research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md",
+        "research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md",
+        "research/coord-20260922/dig/autonomous-a1-route.md"
+      ]
+    },
+    {
+      "pattern": "e>",
+      "exit": 0,
+      "matching_files": 269,
+      "selected_files": [
+        "docs/target-coordinate-minimum.md",
+        "docs/parallel-inversion-assignment.md",
+        "docs/jc2-assembly.md",
+        "docs/obstructions.md",
+        "docs/cubic-ramification-and-residue-cover-bound.md",
+        "docs/source-degree-ratio.md",
+        "docs/jc2-universal-bridge-joint-routing.md",
+        "docs/paper-frontier-checkpoint.md",
+        "research/autonomous-20260922/odd-surface-polar-low/freshreview-astra/review.md",
+        "research/autonomous-20260922/odd-surface-polar-low/report.md",
+        "docs/finite-boundary-carrier.md",
+        "research/autonomous-20260922/a1-literal-integrality-low/escalation.md",
+        "research/experiments/cross-library/helali-72-108-intake-20261021/result.md",
+        "research/experiments/cross-library/helali-72-108-intake-20261021/transfer.md",
+        "research/autonomous-20260922/singular-chart/review-luna/review.md",
+        "research/autonomous-20260922/danielewski-all-degree-time-obstruction/proof.md",
+        "research/autonomous-20260922/a1-approximate-root-descent-low/result.md",
+        "research/autonomous-20260922/full-canonical-joint-max/proof.md",
+        "research/autonomous-20260922/global-boundary/proof.md",
+        "research/experiments/source-first/reciprocity-ledger-20261021/result.md"
+      ]
+    },
+    {
+      "pattern": "e_E",
+      "exit": 0,
+      "matching_files": 35,
+      "selected_files": [
+        "docs/ramification-controls-normalization-singularities.md",
+        "research/lane-depth/COVERING_GLOBAL/source-geometry-imports/two-output-geometry/result.md",
+        "docs/r12-16-fable-terminal-review.md",
+        "docs/plane-boundary-and-fibers.md",
+        "docs/global-mechanism-ideas-20261021.md",
+        "docs/agent/rules.md",
+        "research/lane-depth/ROW8C_GEOMETRY/m7-global-incidence/branch-correspondence/continuation-20260924.md",
+        "research/lane-depth/ROW8C_GEOMETRY/m7-offline-residual/exceptional-contribution/result.md",
+        "research/autonomous-20260924/r7-cubic-pair-omega-transport-low/review-astra/review.md",
+        "research/experiments/source-first/reciprocity-ledger-20261021/result.md",
+        "research/experiments/source-first/full-normalizer-moment-control-20261004/result.md",
+        "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/result.md",
+        "research/experiments/source-first/minimal-source-multiplicity-20261007/result.md",
+        "research/experiments/source-first/log-information-screen-20261005/result.md",
+        "research/experiments/source-first/gaussian-moment-integrality-20261004/review.md",
+        "research/experiments/source-first/gaussian-moment-integrality-20261004/result.md",
+        "research/experiments/source-first/surviving-profile-census-20261021/result.md",
+        "research/coord-20260922/bm3-r6c-414-orbit-representatives/proof.md",
+        "research/experiments/source-first/boundary-defect-transport-20261021/result.md",
+        "research/coord-20260924/row8c-actual-adapter/review-luna-low/prompt.md"
+      ]
+    },
+    {
+      "pattern": "v(dx",
+      "exit": 0,
+      "matching_files": 16,
+      "selected_files": [
+        "research/experiments/source-first/marked-hamiltonian-degree-bound-20261005/review.md",
+        "research/jobs/W16_REFILL/global-source-budget/all-prime-degree-upper-bound/result.md",
+        "research/experiments/source-first/weighted-pole-descent-20261007/result.md",
+        "research/experiments/source-first/unconditional-realization-20261021/result.md",
+        "research/coord-20260922/bb1-r6b-edge-relation/proof.md",
+        "research/coord-20260922/degree-realizability/review-sonnet/review.md",
+        "research/jobs/VALUATIVE_DYNAMICS/valuation-action/valuation-controls/controls-20261001.md",
+        "research/coord-20260922/degree-realizability/proof.md",
+        "research/coord-20260922/drop-sites-target/proof.md",
+        "research/jobs/W16_REFILL/boundary-prime-count/single-prime-norm-divisor/astra-xhigh-20260926T013522Z/review-astra-xhigh/review.md",
+        "research/jobs/W16_REFILL/boundary-prime-count/single-prime-norm-divisor/astra-xhigh-20260926T013522Z/result.md",
+        "research/coord-20260922/dig/frontier-2009-2020.md",
+        "research/jobs/W16_REFILL/boundary-prime-count/single-prime-chart-class/astra-xhigh-20260926T013522Z/review-astra-xhigh/review.md",
+        "research/jobs/B0/sol-global-boundary-20261002/sol-20261002-positive-synthesis.md",
+        "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-corner-obstruction-20261002/x-review.md",
+        "research/jobs/B0/rns-polynomial-extension/coefficient-coupling/source-constraints-20261002/graded-field.md"
+      ]
+    },
+    {
+      "pattern": "volume",
+      "exit": 0,
+      "matching_files": 252,
+      "selected_files": [
+        "docs/reviews/fable-review-db989-20260919.md",
+        "docs/global-mechanism-ideas-20261021.md",
+        "docs/agent/rules.md",
+        "docs/paper-producer-obstructions.md",
+        "docs/literature.md",
+        "docs/bp23-controls.md",
+        "docs/research-reset-20261004.md",
+        "research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/review-astra/review.md",
+        "research/autonomous-20260922/connection-lattice-producer-max/local-compact-orbit-low/proof.md",
+        "research/autonomous-20260922/big-picture-strategy/round-2.md",
+        "research/coord-20260926/low-first-integration/b0/review.md",
+        "research/autonomous-20260922/rational-three-polar-model/obstruction.md",
+        "research/autonomous-20260922/big-picture-strategy/round-3.md",
+        "research/coord-20260926/replenishment/idea-selection-native.md",
+        "research/autonomous-20260922/big-picture-strategy/round-4.md",
+        "research/coord-20260926/replenishment/idea-selection-global.md",
+        "research/coord-20260926/replenishment/controller-strategy.md",
+        "research/autonomous-20260922/higher-genus-two-direction-low/checkpoint.md",
+        "research/autonomous-20260922/two-polar-source-sections/review-conic-astra/review.md",
+        "research/coord-20260926/replenishment/cluster-surveys-global.md"
+      ]
+    },
+    {
+      "archive_pattern": "a-M",
+      "exit": 0,
+      "matching_files": 6,
+      "selected_files": [
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:docs/literature-provenance-crosswalk-20260915.yaml",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/coord-20260922/dig/autonomous-a1-route.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/coord-20260922/w9r3-rk-product-fibre-cap-census/review-opus/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/coord-20260924/strategy-execution/G10-actual-source-polar-sign/review-luna/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/coord-20260924/strategy-execution/G10b-boundary-gradient-adapter/review-luna/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/general-pq-carry-20260911/r14/x2-plane-construction/01-seed-and-affine-fibres.md"
+      ]
+    },
+    {
+      "archive_pattern": "monomial valuation",
+      "exit": 0,
+      "matching_files": 49,
+      "selected_files": [
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:docs/history/PLAN-before-compact-rewrite-20260924.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:docs/literature-statements.yaml",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:docs/proof-graph.yaml",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:docs/route-ledger.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260922/three-contracted-fibres/max-proof.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-admission-max/proof.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-admission-max/review-luna/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-e1-face-low/proof.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-h19-first-survivor-low/review-luna/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-h8-h9-low/proof.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-h8-h9-low/review-luna/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-joint-mate-low/review-luna/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-line-injectivity-floor-low/proof.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-line-injectivity-floor-low/review-luna/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-nq-e1-transport-h19-low/proof.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/autonomous-20260923/row8c-quadratic-critical-low/review-luna/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/boundary-valuation-20260910/dictionary/report.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/connector-20260923/nq-e1-chart-transport/proof.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/connector-20260923/nq-e1-chart-transport/review-luna/review.md",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/coord-20260922/bb3-r8c-keller-leading-forms/proof.md"
+      ]
+    },
+    {
+      "archive_pattern": "nonvanishing initial forms",
+      "exit": 0,
+      "matching_files": 2,
+      "selected_files": [
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:docs/proof-graph.yaml",
+        "c63b7036a0d3ce3ff2b20e36649fd5b22a43c7d7:research/coord-20260924/strategy-round/synthesis/plots/sources/docs__proof-graph.yaml"
+      ]
+    }
+  ]
+}

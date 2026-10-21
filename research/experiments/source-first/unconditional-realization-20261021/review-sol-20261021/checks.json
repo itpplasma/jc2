@@ -1,0 +1,2998 @@
+{
+  "status": "VERIFIED",
+  "arithmetic": "SymPy exact over Q",
+  "seed": 20261021,
+  "count": 394,
+  "checks": [
+    {
+      "name": "negative actual-prime normal index",
+      "status": "VERIFIED",
+      "e": 1,
+      "M": 1,
+      "a": 3
+    },
+    {
+      "name": "negative actual-prime Jacobian",
+      "status": "VERIFIED",
+      "e": 1
+    },
+    {
+      "name": "nonconstant or polar Jacobian rejected",
+      "status": "VERIFIED",
+      "e": 1
+    },
+    {
+      "name": "normal-index mutation rejected",
+      "status": "VERIFIED",
+      "e": 1
+    },
+    {
+      "name": "negative actual-prime normal index",
+      "status": "VERIFIED",
+      "e": 2,
+      "M": 1,
+      "a": 3
+    },
+    {
+      "name": "negative actual-prime Jacobian",
+      "status": "VERIFIED",
+      "e": 2
+    },
+    {
+      "name": "nonconstant or polar Jacobian rejected",
+      "status": "VERIFIED",
+      "e": 2
+    },
+    {
+      "name": "normal-index mutation rejected",
+      "status": "VERIFIED",
+      "e": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 2,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 2,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 1
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 2
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 3
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 2,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 3,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "e": 5,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 2
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 3
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 3,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 4,
+      "e": 6,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 1
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 1
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 1
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 1
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 2
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 2
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 2
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 2
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 1,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random equality residue is nonconstant",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 4,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 5,
+      "f": 3
+    },
+    {
+      "name": "random polynomial map actual image/index",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 3
+    },
+    {
+      "name": "random full chain rule",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 3
+    },
+    {
+      "name": "random separable f>1 volume order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 3
+    },
+    {
+      "name": "random forbidden-index screen",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 5,
+      "e": 7,
+      "f": 3
+    },
+    {
+      "name": "cuspidal image actual normal index",
+      "status": "VERIFIED",
+      "f": 1,
+      "e": 1
+    },
+    {
+      "name": "cuspidal image separable volume",
+      "status": "VERIFIED",
+      "f": 1,
+      "e": 1
+    },
+    {
+      "name": "target differential change is a generic unit",
+      "status": "VERIFIED",
+      "f": 1,
+      "e": 1
+    },
+    {
+      "name": "cuspidal image actual normal index",
+      "status": "VERIFIED",
+      "f": 1,
+      "e": 2
+    },
+    {
+      "name": "cuspidal image separable volume",
+      "status": "VERIFIED",
+      "f": 1,
+      "e": 2
+    },
+    {
+      "name": "target differential change is a generic unit",
+      "status": "VERIFIED",
+      "f": 1,
+      "e": 2
+    },
+    {
+      "name": "cuspidal image actual normal index",
+      "status": "VERIFIED",
+      "f": 1,
+      "e": 3
+    },
+    {
+      "name": "cuspidal image separable volume",
+      "status": "VERIFIED",
+      "f": 1,
+      "e": 3
+    },
+    {
+      "name": "target differential change is a generic unit",
+      "status": "VERIFIED",
+      "f": 1,
+      "e": 3
+    },
+    {
+      "name": "cuspidal image actual normal index",
+      "status": "VERIFIED",
+      "f": 2,
+      "e": 1
+    },
+    {
+      "name": "cuspidal image separable volume",
+      "status": "VERIFIED",
+      "f": 2,
+      "e": 1
+    },
+    {
+      "name": "target differential change is a generic unit",
+      "status": "VERIFIED",
+      "f": 2,
+      "e": 1
+    },
+    {
+      "name": "cuspidal image actual normal index",
+      "status": "VERIFIED",
+      "f": 2,
+      "e": 2
+    },
+    {
+      "name": "cuspidal image separable volume",
+      "status": "VERIFIED",
+      "f": 2,
+      "e": 2
+    },
+    {
+      "name": "target differential change is a generic unit",
+      "status": "VERIFIED",
+      "f": 2,
+      "e": 2
+    },
+    {
+      "name": "cuspidal image actual normal index",
+      "status": "VERIFIED",
+      "f": 2,
+      "e": 3
+    },
+    {
+      "name": "cuspidal image separable volume",
+      "status": "VERIFIED",
+      "f": 2,
+      "e": 3
+    },
+    {
+      "name": "target differential change is a generic unit",
+      "status": "VERIFIED",
+      "f": 2,
+      "e": 3
+    },
+    {
+      "name": "cuspidal image actual normal index",
+      "status": "VERIFIED",
+      "f": 3,
+      "e": 1
+    },
+    {
+      "name": "cuspidal image separable volume",
+      "status": "VERIFIED",
+      "f": 3,
+      "e": 1
+    },
+    {
+      "name": "target differential change is a generic unit",
+      "status": "VERIFIED",
+      "f": 3,
+      "e": 1
+    },
+    {
+      "name": "cuspidal image actual normal index",
+      "status": "VERIFIED",
+      "f": 3,
+      "e": 2
+    },
+    {
+      "name": "cuspidal image separable volume",
+      "status": "VERIFIED",
+      "f": 3,
+      "e": 2
+    },
+    {
+      "name": "target differential change is a generic unit",
+      "status": "VERIFIED",
+      "f": 3,
+      "e": 2
+    },
+    {
+      "name": "cuspidal image actual normal index",
+      "status": "VERIFIED",
+      "f": 3,
+      "e": 3
+    },
+    {
+      "name": "cuspidal image separable volume",
+      "status": "VERIFIED",
+      "f": 3,
+      "e": 3
+    },
+    {
+      "name": "target differential change is a generic unit",
+      "status": "VERIFIED",
+      "f": 3,
+      "e": 3
+    },
+    {
+      "name": "weighted equality ansatz exact bracket",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "weighted equality ansatz cannot have nonzero constant residue",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "earlier section-5 normalized actual-prime orders",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 0,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 0,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 0,
+      "e": 1
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 0,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 1,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 1,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 1,
+      "e": 1
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 1,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 3,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 3,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 3,
+      "e": 1
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 3,
+      "e": 1
+    },
+    {
+      "name": "earlier truncation mutation rejected",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 1,
+      "n": 1,
+      "N": 3,
+      "e": 1
+    },
+    {
+      "name": "earlier section-5 normalized actual-prime orders",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier truncation mutation rejected",
+      "status": "VERIFIED",
+      "M": 1,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 normalized actual-prime orders",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier truncation mutation rejected",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 normalized actual-prime orders",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 0,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 0,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 0,
+      "e": 7
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 0,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 1,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 1,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 1,
+      "e": 7
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 1,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 3,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 3,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 3,
+      "e": 7
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 3,
+      "e": 7
+    },
+    {
+      "name": "earlier truncation mutation rejected",
+      "status": "VERIFIED",
+      "M": 2,
+      "a": 5,
+      "n": 2,
+      "N": 3,
+      "e": 7
+    },
+    {
+      "name": "earlier section-5 normalized actual-prime orders",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 0,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 0,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 0,
+      "e": 5
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 0,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 1,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 1,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 1,
+      "e": 5
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 1,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 3,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 3,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 3,
+      "e": 5
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 3,
+      "e": 5
+    },
+    {
+      "name": "earlier truncation mutation rejected",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 2,
+      "n": 2,
+      "N": 3,
+      "e": 5
+    },
+    {
+      "name": "earlier section-5 normalized actual-prime orders",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 0,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 0,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 0,
+      "e": 11
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 0,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 1,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 1,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 1,
+      "e": 11
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 1,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 3,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 3,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 3,
+      "e": 11
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 3,
+      "e": 11
+    },
+    {
+      "name": "earlier truncation mutation rejected",
+      "status": "VERIFIED",
+      "M": 3,
+      "a": 5,
+      "n": 3,
+      "N": 3,
+      "e": 11
+    },
+    {
+      "name": "earlier section-5 normalized actual-prime orders",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 0,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 1,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 full polynomial identity",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 finite Keller order",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier section-5 strict bound",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier sign mutation rejected",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "earlier truncation mutation rejected",
+      "status": "VERIFIED",
+      "M": 4,
+      "a": 3,
+      "n": 1,
+      "N": 3,
+      "e": 3
+    },
+    {
+      "name": "noncoprime normalized rational chart",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "noncoprime actual mixed values",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "noncoprime positive actual prime",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "noncoprime positive Jacobian residue",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "noncoprime positive full Jacobian",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "noncoprime equality has vanished leading wedge",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "raw gcd mutation rejected",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 0
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 0
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 1
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 1
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 2
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 2
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 3
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 3
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 4
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 4
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 5
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 5
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 6
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 6
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 7
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 7
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 2
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 8
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 8
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 9
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 9
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 2,
+      "k": 3
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 10
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 10
+    },
+    {
+      "name": "genuine automorphism Jacobian",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "genuine automorphism four inverse identities",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "automorphism lacks affine missing-prime premise",
+      "status": "VERIFIED",
+      "m": 3,
+      "k": 3
+    },
+    {
+      "name": "lawful mixed-preserving frame values",
+      "status": "VERIFIED",
+      "j": 11
+    },
+    {
+      "name": "nontriangular frame leaves mixed locus",
+      "status": "VERIFIED",
+      "j": 11
+    }
+  ],
+  "script_sha256": "40db8dc3fcda3642b2b065dcb72eb6a1f5f36c3dab2732f094eb5ebdfe2725d0"
+}
