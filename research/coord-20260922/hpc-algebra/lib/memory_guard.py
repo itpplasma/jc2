@@ -9,11 +9,15 @@ import time
 
 def processes():
     result = {}
-    for path in Path('/proc').glob('[0-9]*/stat'):
+    # Enumerate /proc once; reading a PID's stat can race with process exit.
+    # A glob that traverses PID directories can raise before the read guard.
+    for entry in Path('/proc').iterdir():
+        if not entry.name.isdigit():
+            continue
         try:
-            fields = path.read_text().rsplit(')', 1)[1].split()
+            fields = (entry / 'stat').read_text().rsplit(')', 1)[1].split()
             # stat fields 4, 22 and 24: parent PID, start ticks and resident pages.
-            result[int(path.parent.name)] = (int(fields[1]), int(fields[19]), int(fields[21]), fields[0])
+            result[int(entry.name)] = (int(fields[1]), int(fields[19]), int(fields[21]), fields[0])
         except (OSError, ValueError, IndexError):
             continue
     return result
