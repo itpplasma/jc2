@@ -2,7 +2,7 @@
 # CR_CORE does not schedule memory; reserve <=8 GiB per allocated CPU as well.
 if [[ -n ${SLURM_JOB_ID:-} && ${JC2_MEMORY_ROOT:-} != "$BASHPID" ]]; then
   jc2_mem_mib=${SLURM_MEM_PER_NODE:-0}
-  jc2_cpus=${SLURM_CPUS_PER_TASK:-1}
+  jc2_cpus=${SLURM_CPUS_PER_TASK:-0}
   if [[ ! $jc2_mem_mib =~ ^[1-9][0-9]*$ || ! $jc2_cpus =~ ^[1-9][0-9]*$ ]]; then
     echo 'JC2_RESOURCE_ERROR: explicit positive --mem and --cpus-per-task required' >&2
     return 64

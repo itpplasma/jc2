@@ -12,7 +12,11 @@ LIMITS = ROOT / 'resource_limits.sh'
 
 class MemoryLimits(unittest.TestCase):
     def run_shell(self, command, memory='100', cpus='1'):
-        env = dict(os.environ, SLURM_JOB_ID='test', SLURM_CPUS_PER_TASK=cpus)
+        env = dict(os.environ, SLURM_JOB_ID='test')
+        if cpus is None:
+            env.pop('SLURM_CPUS_PER_TASK', None)
+        else:
+            env['SLURM_CPUS_PER_TASK'] = cpus
         env.pop('JC2_MEMORY_ROOT', None)
         env.pop('SLURM_MEM_PER_NODE', None)
         if memory is not None:
@@ -22,6 +26,11 @@ class MemoryLimits(unittest.TestCase):
 
     def test_unrequested_memory_cannot_launch_work(self):
         result = self.run_shell('echo WORK_STARTED', memory=None)
+        self.assertEqual(result.returncode, 64)
+        self.assertNotIn('WORK_STARTED', result.stdout)
+
+    def test_missing_cpu_reservation_cannot_launch_work(self):
+        result = self.run_shell('echo WORK_STARTED', cpus=None)
         self.assertEqual(result.returncode, 64)
         self.assertNotIn('WORK_STARTED', result.stdout)
 
