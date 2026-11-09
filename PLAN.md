@@ -243,6 +243,19 @@ Kill test, sharpened: a candidate law must not merely separate Keller maps from
 the non-Keller controls (J=kappa already does that); it must FAIL for the
 three-variable Keller map, which has constant Jacobian, missing boundary and
 satisfies every dimension-uniform identity, including generic-line Hurwitz.
+It must also FAIL on Orevkov's index-one non-flat immersion (degree 21,
+deg P,Q would be 600,90). Its resolved boundary has the graph, canonical
+class and output orders of a flat compactification, and it passes the
+discrepancy, boundary-residue, level-curve Hurwitz, index/genus-drop and
+degree-budget rows. Only rows that read v(x),v(y) at the dicritical fail:
+C1 and B8 if alpha2!=0, Theorem B if alpha2=alpha3=0. The case
+alpha2=0!=alpha3, a sharp profile (3,6,4), is not decided by those rows
+(C4/Cc10 pending); all three positions are excluded by a pole-degree
+argument on the genus-one level curves of Orevkov's rho, section 8 of the
+[flatness control](research/experiments/cross-library/orevkov-flatness-control-20261109/result.md)
+(author-only). The underlying test, pole degree of an output on the level
+curves of an auxiliary polynomial against their gonality, consumes flatness
+and is untried on the mu=5 one-pole rows.
 
 Global mechanisms from other fields (strategy; status of prior use in brackets; full inventory with literature to verify in [global mechanism ideas](docs/global-mechanism-ideas-20261021.md)):
 

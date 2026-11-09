@@ -167,3 +167,47 @@ The public summaries suggest identifying a precise deficit, building an object t
 
 See [the source and method audit](openai-math-methods-20261007.md), the statement
 ledger and `literature-provenance-crosswalk-20260915.yaml`.
+
+## Working practice: one near-example to the end (9 Nov 2026)
+
+Status: a note on how to work, not mathematics and not a mandatory route.
+Sources: Tao, "Solving mathematical problems" (terrytao.wordpress.com,
+career advice; read 9 Nov 2026). Polya, Poincare/Hadamard, Grothendieck,
+Thurston, Wiles and Hamming are recalled from memory and were not re-read.
+
+What the accounts agree on:
+
+1. The decisive idea is not produced first. It appears after long work on
+   smaller cases that are understood completely.
+2. The problem is changed far more often than attacked directly: a special
+   case, a stronger or weaker statement, an analogue, the converse.
+3. Concrete examples are worked until their behaviour can be predicted.
+4. Partial progress and recorded failures are the material, not a by-product.
+5. The time scale is months to years.
+
+One session's evidence, in both directions (9 Nov 2026). About a dozen
+general mechanisms were generated and screened within hours (compactified
+intersection theory, adjoint systems, Hodge bundles, Fourier transform of the
+direct-image module, valuative tree, a cubic-form reformulation). Each was
+already in the archive or reduced to an identity true for every map of that
+shape. The same session then stayed on one object that almost exists,
+Orevkov's index-one non-flat immersion, until the reason it cannot be
+polynomial was short: an auxiliary polynomial with genus-one level curves on
+which an output would have a single simple pole
+([packet](../research/experiments/cross-library/orevkov-flatness-control-20261109/result.md),
+section 8, author-only). That yields a reusable test; the screening yielded
+none.
+
+Practice derived from this:
+
+- Prefer one fully worked near-example to a survey of mechanisms. The
+  available near-examples are the three-variable Keller map
+  ([control normalization](control-normalization.md)), Orevkov's immersion,
+  and the non-Keller plane controls of PLAN section 4.
+- Ask of each: what exactly stops it from being a plane counterexample, and
+  is the stopping reason short? A long known proof of impossibility is an
+  invitation to find the short one.
+- A short reason found on an example is a candidate mechanism. Test it next
+  on a case with a known answer before stating it in general.
+- Screening many ideas quickly is useful for rejecting them, as the gates in
+  `agent/rules.md` require. It should not be mistaken for the search itself.
