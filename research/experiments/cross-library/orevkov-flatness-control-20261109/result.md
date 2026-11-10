@@ -212,12 +212,16 @@ other file mentions (+1)-pairs or non-flat immersions.
 
 ## 8. A short proof of Proposition 4.1 by an elliptic pencil (added 2026-11-09)
 
-Author-only, no independent review. Exact checks: `genus.mpl`, output
-`genus.log` (Maple `algcurves`).
+Independent review of this section only: `review-section8.md` (PASS, no
+proof-graph node). Author's exact checks: `genus.mpl`, output `genus.log`
+(Maple `algcurves`).
 
 **Claim.** No polynomial pair realizes Orevkov's boundary data, for every
-position alpha2, alpha3. This recovers his Proposition 4.1 without Lemma 4.2
-and settles the position (3,6,4) left open in section 3.
+position alpha2, alpha3. This recovers his Proposition 4.1 without Lemma 4.2.
+It covers every position, including alpha2=0!=alpha3 (profile (3,6,4)), by an
+argument outside the repository rows. Whether C4/Cc10 remove that position
+stays open (section 7). Independent review: `review-section8.md`, PASS with
+these two wording repairs applied.
 
 **Proof.** Suppose P,Q in C[x,y] realize the data in the frame of section 3,
 and let rho=sigma^2 tau^3 as in section 4.2 of the paper.
@@ -235,7 +239,8 @@ and let rho=sigma^2 tau^3 as in section 4.2 of the paper.
    on a curve of genus one with at most one simple pole is constant.
 3. Hence Q is constant on the generic level curve of rho, so J(rho,Q)=0 and,
    the generic fibre of rho being irreducible, Q lies in C[rho]. Then Q is
-   regular on E17, contrary to its simple pole there (equivalently, deg Q=90
+   regular on E17, contrary to its simple pole there (alternatively, using P
+   and the Jacobian, deg Q=90
    and J(P,Q) constant would force Q linear in rho, of degree 30).
 
 Only the orders of Q on D~ and E17 and the divisor of rho are used. The

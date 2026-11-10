@@ -253,7 +253,8 @@ alpha2=0!=alpha3, a sharp profile (3,6,4), is not decided by those rows
 (C4/Cc10 pending); all three positions are excluded by a pole-degree
 argument on the genus-one level curves of Orevkov's rho, section 8 of the
 [flatness control](research/experiments/cross-library/orevkov-flatness-control-20261109/result.md)
-(author-only). The underlying test, pole degree of an output on the level
+(section 8 reviewed in the packet, PASS, no graph node; the rest author-only).
+The underlying test, pole degree of an output on the level
 curves of an auxiliary polynomial against their gonality, consumes flatness
 and is untried on the mu=5 one-pole rows.
 

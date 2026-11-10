@@ -1,0 +1,12 @@
+// Reviewer cross-check of the genus with Singular normal.lib (independent of Maple)
+LIB "normal.lib";
+ring r = 0,(x,y),dp;
+proc run(poly a2, poly a3, poly c)
+{
+  poly uu = x^2*y-a2*x-a3; poly tau = x*uu-1;
+  poly sig = uu^3-2*x*y*uu+y+2*a2*uu+a3*x*y-a2*a3;
+  poly f = sig^2*tau^3-c;
+  print("alpha2="+string(a2)+" alpha3="+string(a3)+" c="+string(c)+" genus="+string(genus(ideal(f))));
+}
+run(2,5,3/7); run(0,5,3/7); run(0,0,3/7); run(-3,1/2,-2); run(-1,1,3/7); run(-4,2,-2);
+quit;
