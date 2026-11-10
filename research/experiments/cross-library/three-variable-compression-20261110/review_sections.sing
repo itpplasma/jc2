@@ -1,0 +1,27 @@
+// Reviewer: independent Euler characteristic of plane sections V={al*a+be*b+ga*c=de} of the
+// three-variable map, by the (x,y)-projection: V = graph over {Ac!=0} plus one A^1 over each
+// point of {Ac=0, Bc=de} (when that set is finite). chi(V) = 1 - chi({Ac=0}) + #points.
+LIB "primdec.lib";
+ring r=0,(x,y,z),dp;
+poly h=1+x*y;
+poly A=h^3*z+y^2*h*(4+3*x*y);
+poly B=y+3*x*h^2*z+3*x*y^2*(4+3*x*y);
+poly C=2*x-3*x^2*y-x^3*z;
+matrix M[3][3]=diff(A,x),diff(A,y),diff(A,z),diff(B,x),diff(B,y),diff(B,z),diff(C,x),diff(C,y),diff(C,z);
+"J =", det(M);
+proc sec(int al,int be,int ga,int de)
+{
+  poly H=al*A+be*B+ga*C;
+  poly Ac=diff(H,z);
+  poly Bc=subst(H,z,0);
+  ideal I=Ac,Bc-de,z;
+  ideal G=std(I);
+  "plane",al,be,ga,de,": dim{Ac=0,Bc=de} =",dim(G),", distinct points =",vdim(std(radical(I)));
+  "   factors of Ac:"; factorize(Ac);
+}
+sec(9,-7,-12,1);
+sec(1,2,3,5);
+sec(2,-1,1,3);
+sec(0,1,0,1);
+sec(0,1,0,0);
+quit;

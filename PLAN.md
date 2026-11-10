@@ -255,8 +255,25 @@ argument on the genus-one level curves of Orevkov's rho, section 8 of the
 [flatness control](research/experiments/cross-library/orevkov-flatness-control-20261109/result.md)
 (section 8 reviewed in the packet, PASS, no graph node; the rest author-only).
 The underlying test, pole degree of an output on the level
-curves of an auxiliary polynomial against their gonality, consumes flatness
-and is untried on the mu=5 one-pole rows.
+curves of an auxiliary polynomial against their gonality, consumes flatness.
+It does not apply to the mu=5 one-pole rows (no boundary tree, no auxiliary
+polynomial). On Orevkov's one-dicritical family
+([packet](research/experiments/cross-library/orevkov-family-pole-count-20261110/result.md),
+author-only) it is silent on Moh's (48,64) case and its series
+(8(3R-1),16R), where the pencil is rational, and it excludes the whole series
+(30(7R-1),30R), R>=2, which contains Orevkov's example and shares his
+elliptic pencil; 211 of the 227 solutions with N<=60 are outside the tree
+builder and not evaluated.
+
+Three-variable control, mechanism
+([packet](research/experiments/cross-library/three-variable-compression-20261110/result.md),
+packet review with repairs applied, no graph node): the map is the universal simple root of binary cubics, with a
+pencil of surfaces mapped isomorphically into planes. A plane Keller map with
+a field generator of degree one in (P,Q) does not exist (Pic and Euler
+characteristic of the plane plus Riemann-Hurwitz for the direction map
+P^1 -> P^1), and in any dimension the nondegenerate class (independent
+coefficients) forces mu=3, n=3. This adds no exclusion beyond the library
+(it also follows from B13 with Abhyankar-Moh); no recorded survivor changes.
 
 Global mechanisms from other fields (strategy; status of prior use in brackets; full inventory with literature to verify in [global mechanism ideas](docs/global-mechanism-ideas-20261021.md)):
 
