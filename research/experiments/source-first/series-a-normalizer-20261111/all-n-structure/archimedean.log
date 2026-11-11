@@ -1,0 +1,12 @@
+d=1 + ( 1 sol.): Re g_1 in [0.8660, 0.8660], max|Im g_1| 0.000, min|g_1| 0.8660; Re U'(0) in [-5.5981, -5.5981], max|Im U'(0)| 0.0000; smallest zero of U: |r_1| in [0.1786, 0.1786]
+d=1 - ( 1 sol.): Re g_1 in [-0.8660, -0.8660], max|Im g_1| 0.000, min|g_1| 0.8660; Re U'(0) in [-0.4019, -0.4019], max|Im U'(0)| 0.0000; smallest zero of U: |r_1| in [2.4880, 2.4880]
+d=2 + ( 1 sol.): Re g_1 in [1.1530, 1.1530], max|Im g_1| 0.000, min|g_1| 1.1530; Re U'(0) in [-6.4590, -6.4590], max|Im U'(0)| 0.0000; smallest zero of U: |r_1| in [0.1732, 0.1732]; min |r_2|/|r_1| = 8.43
+d=2 - ( 1 sol.): Re g_1 in [-0.8673, -0.8673], max|Im g_1| 0.000, min|g_1| 0.8673; Re U'(0) in [-0.3981, -0.3981], max|Im U'(0)| 0.0000; smallest zero of U: |r_1| in [2.5541, 2.5541]; min |r_2|/|r_1| = 59.44
+d=3 + ( 2 sol.): Re g_1 in [1.0809, 1.4787], max|Im g_1| 0.000, min|g_1| 1.0809; Re U'(0) in [-7.4361, -6.2428], max|Im U'(0)| 0.0000; smallest zero of U: |r_1| in [0.1686, 0.1741]; min |r_2|/|r_1| = 5.58
+d=3 - ( 2 sol.): Re g_1 in [-0.8688, -0.8668], max|Im g_1| 0.000, min|g_1| 0.8668; Re U'(0) in [-0.3995, -0.3935], max|Im U'(0)| 0.0000; smallest zero of U: |r_1| in [2.5300, 2.6384]; min |r_2|/|r_1| = 29.82
+d=4 + ( 5 sol.): Re g_1 in [1.0329, 1.7919], max|Im g_1| 0.053, min|g_1| 1.0329; Re U'(0) in [-8.3757, -6.0988], max|Im U'(0)| 0.1605; smallest zero of U: |r_1| in [0.1654, 0.1750]; min |r_2|/|r_1| = 4.13
+d=4 - ( 5 sol.): Re g_1 in [-0.8703, -0.8666], max|Im g_1| 0.000, min|g_1| 0.8666; Re U'(0) in [-0.4001, -0.3891], max|Im U'(0)| 0.0001; smallest zero of U: |r_1| in [2.5180, 2.7263]; min |r_2|/|r_1| = 18.74
+d=5 + (14 sol.): Re g_1 in [1.0013, 2.0836], max|Im g_1| 0.100, min|g_1| 1.0013; Re U'(0) in [-9.2507, -6.0039], max|Im U'(0)| 0.3013; smallest zero of U: |r_1| in [0.1631, 0.1756]; min |r_2|/|r_1| = 3.32
+d=5 - (14 sol.): Re g_1 in [-0.8717, -0.8665], max|Im g_1| 0.000, min|g_1| 0.8665; Re U'(0) in [-0.4006, -0.3849], max|Im U'(0)| 0.0003; smallest zero of U: |r_1| in [2.5110, 2.8134]; min |r_2|/|r_1| = 13.44
+d=6 + (42 sol.): Re g_1 in [0.9795, 2.3535], max|Im g_1| 0.143, min|g_1| 0.9795; Re U'(0) in [-10.0604, -5.9385], max|Im U'(0)| 0.4287; smallest zero of U: |r_1| in [0.1616, 0.1760]; min |r_2|/|r_1| = 2.81
+d=6 - (42 sol.): Re g_1 in [-0.8730, -0.8664], max|Im g_1| 0.000, min|g_1| 0.8664; Re U'(0) in [-0.4008, -0.3811], max|Im U'(0)| 0.0005; smallest zero of U: |r_1| in [2.5065, 2.8983]; min |r_2|/|r_1| = 10.44

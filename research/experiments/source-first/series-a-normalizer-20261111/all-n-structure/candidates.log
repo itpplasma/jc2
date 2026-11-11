@@ -1,0 +1,18 @@
+(A) Bethe test, entries "conditions/unknowns:log10(s_min/s_max)"; a common Wronskian would give about -200
+d=4 sign +: U 20/9:-2, K 20/9:-2, S 20/9:-2, U+K 20/9:-2, V 15/7:-1, g/r 15/7:-2, W/r 15/7:-2, u(tau) 20/9:-1, z(tau) 20/9:-2, tau*u 25/11:-2, (tau-1)z 25/11:-2
+d=4 sign -: U 20/9:-7, K 20/9:-7, S 20/9:-7, U+K 20/9:-3, V 15/7:-2, g/r 15/7:-2, W/r 15/7:-2, u(tau) 20/9:-5, z(tau) 20/9:-7, tau*u 25/11:-5, (tau-1)z 25/11:-10
+d=5 sign +: U 70/11:-3, K 70/11:-3, S 70/11:-2, U+K 70/11:-3, V 56/9:-2, g/r 56/9:-2, W/r 56/9:-2, u(tau) 70/11:-1, z(tau) 70/11:-2, tau*u 84/13:-1, (tau-1)z 84/13:-3
+d=5 sign -: U 70/11:-8, K 70/11:-8, S 70/11:-9, U+K 70/11:-4, V 56/9:-2, g/r 56/9:-2, W/r 56/9:-2, u(tau) 70/11:-6, z(tau) 70/11:-8, tau*u 84/13:-6, (tau-1)z 84/13:-11
+(B) number of distinct critical values (generic value: degree - 1)
+d=3: smallest number of distinct critical values over all solutions: {'U': 2, 'K': 2, 'H=rU': 3, 'UW': 5, 'S^2-1-4r': 5} (degrees: U,K 3; H 4; UW, S^2-1-4r 6)
+d=4: smallest number of distinct critical values over all solutions: {'U': 3, 'K': 3, 'H=rU': 4, 'UW': 7, 'S^2-1-4r': 7} (degrees: U,K 4; H 5; UW, S^2-1-4r 8)
+d=5: smallest number of distinct critical values over all solutions: {'U': 4, 'K': 4, 'H=rU': 5, 'UW': 9, 'S^2-1-4r': 9} (degrees: U,K 5; H 6; UW, S^2-1-4r 10)
+positive control: 5 planes of a Wronski fibre (Gr(2,5)), both basis polynomials: 35/9:-240
+(C) d=4 sign +: 50 equations, 20 unknowns; log10 of the 4 smallest singular values / largest: [-241.0, -3.1, -2.6, -2.4]
+(C) d=4 sign -: 50 equations, 20 unknowns; log10 of the 4 smallest singular values / largest: [-241.5, -7.5, -6.8, -5.2]
+(C) d=5 sign +: 168 equations, 22 unknowns; log10 of the 4 smallest singular values / largest: [-240.9, -2.9, -2.5, -2.3]
+(C) d=5 sign -: 168 equations, 22 unknowns; log10 of the 4 smallest singular values / largest: [-241.3, -7.1, -6.6, -5.0]
+
+real	0m11,853s
+user	0m11,203s
+sys	0m0,350s

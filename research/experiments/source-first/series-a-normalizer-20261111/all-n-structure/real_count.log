@@ -1,0 +1,6 @@
+d=1: real solutions 2 (sign +: 1 of 1, sign -: 1 of 1); 2*binom(d-1, floor((d-1)/2)) = 2; smallest max|Im coeff| among non-real: -
+d=2: real solutions 2 (sign +: 1 of 1, sign -: 1 of 1); 2*binom(d-1, floor((d-1)/2)) = 2; smallest max|Im coeff| among non-real: -
+d=3: real solutions 4 (sign +: 2 of 2, sign -: 2 of 2); 2*binom(d-1, floor((d-1)/2)) = 4; smallest max|Im coeff| among non-real: -
+d=4: real solutions 6 (sign +: 3 of 5, sign -: 3 of 5); 2*binom(d-1, floor((d-1)/2)) = 6; smallest max|Im coeff| among non-real: 1.36e-04
+d=5: real solutions 12 (sign +: 6 of 14, sign -: 6 of 14); 2*binom(d-1, floor((d-1)/2)) = 12; smallest max|Im coeff| among non-real: 1.36e-04
+d=6: real solutions 20 (sign +: 10 of 42, sign -: 10 of 42); 2*binom(d-1, floor((d-1)/2)) = 20; smallest max|Im coeff| among non-real: 1.21e-05

@@ -341,7 +341,19 @@ index, the largest coefficient of U - 1 has absolute value at least 2, and U
 has an odd number of zeros in the open unit disc. Conjecture C for odd
 degree follows if that number is always 1; a Keller solution needs at least
 three (author-only). Reduction modulo 2 at one radius cannot decide this:
-from degree 15 on it admits a configuration with three zeros.
+from degree 15 on it admits a configuration with three zeros. Valuations
+alone (tropical bookkeeping) cannot settle the general case either: the
+patterns a counterexample needs survive at degree 9 and at n=4, which exact
+computation excludes; and modulo 2 the leading parts degenerate because
+U = 1 + r beta^2 solves them in characteristic 2 (same note, section 7b).
+No explicit description of the solutions exists of the recursive kind
+([structure note](research/experiments/source-first/series-a-normalizer-20261111/all-n-structure/attempt.md),
+author-only, computer-assisted for degree 4, 5): the solutions of each sign
+class have full symmetric Galois group, so no solvable construction builds
+them from lower degrees. Their counts, real counts and Galois groups match
+fibres of the Wronski map of 2-planes of polynomials (numerology only), and
+over C the values of U'(0) lie in two clusters on either side of -3
+(degree <= 6).
 This is not a law of the kind sought in this section: it removes a class
 and gives a concrete next target, it does not explain the gap.
 

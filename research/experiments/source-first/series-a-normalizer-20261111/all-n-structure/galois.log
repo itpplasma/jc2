@@ -1,0 +1,26 @@
+d=3: m = Catalan(d-1) = 2; w has degree 4, factor degrees over Q [4]; rho^2 = 2(d+1)/3 mod w exactly over Q: True
+   200 primes used; rho^2 = 2(d+1)/3 modulo all of them: True; halves of equal size m: True
+   primes with the same cycle type on both halves: 87; with different signs on the two halves: 113
+   both halves (pooled): 2 distinct types; (T) m-cycle: True; (J) Jordan types: []; (O) odd types: [[2]]; transposition: True; (m-1)-cycle: False
+   conclusion: each half is one orbit, image group S_2; the subgroup fixing the sign field acts on the two halves as S_2 x S_2 (Goursat: signs differ for some Frobenius)
+d=4: all solutions: 70; w_4 divides their eliminant exactly once: True
+d=4: m = Catalan(d-1) = 5; w has degree 10, factor degrees over Q [10]; rho^2 = 2(d+1)/3 mod w exactly over Q: True
+   200 primes used; rho^2 = 2(d+1)/3 modulo all of them: True; halves of equal size m: True
+   primes with the same cycle type on both halves: 49; with different signs on the two halves: 96
+   both halves (pooled): 7 distinct types; (T) m-cycle: True; (J) Jordan types: []; (O) odd types: [[4, 1], [2, 1, 1, 1]]; transposition: True; (m-1)-cycle: True
+   conclusion: Galois group of the sign field on each half = S_5; the subgroup fixing the sign field acts on the two halves as S_5 x S_5 (Goursat: signs differ for some Frobenius)
+d=5: m = Catalan(d-1) = 14; w has degree 28, factor degrees over Q [14, 14]; rho^2 = 2(d+1)/3 mod w exactly over Q: True
+   200 primes used; rho^2 = 2(d+1)/3 modulo all of them: True; halves of equal size m: True
+   primes with the same cycle type on both halves: 7; with different signs on the two halves: 101
+   half rho = +2: 56 distinct types; (T) m-cycle: True; (J) Jordan types: [[11, 3], [11, 2, 1], [11, 1, 1, 1]]; (O) odd types: [[5, 4, 3, 1, 1], [14]]; transposition: False; (m-1)-cycle: True
+   half rho = -2: 60 distinct types; (T) m-cycle: True; (J) Jordan types: [[11, 2, 1], [11, 3], [11, 1, 1, 1]]; (O) odd types: [[12, 1, 1], [10, 3, 1]]; transposition: False; (m-1)-cycle: True
+   conclusion: Galois group of the sign field on each half = S_14; the subgroup fixing the sign field acts on the two halves as S_14 x S_14 (Goursat: signs differ for some Frobenius)
+d=6: m = Catalan(d-1) = 42; w has degree 84, factor degrees over Q [84]
+   200 primes used; rho^2 = 2(d+1)/3 modulo all of them: True; halves of equal size m: True
+   primes with the same cycle type on both halves: 0; with different signs on the two halves: 93
+   both halves (pooled): 316 distinct types; (T) m-cycle: True; (J) Jordan types: [[23, 10, 5, 2, 1, 1], [23, 18, 1], [37, 2, 2, 1]]; (O) odd types: [[19, 19, 4], [26, 7, 6, 2, 1]]; transposition: False; (m-1)-cycle: True
+   conclusion: Galois group of the sign field on each half = S_42; the subgroup fixing the sign field acts on the two halves as S_42 x S_42 (Goursat: signs differ for some Frobenius)
+
+real	0m6,040s
+user	0m5,659s
+sys	0m0,274s
