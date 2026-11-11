@@ -343,6 +343,68 @@ papers:
   sha256: cb23bde917710f73321f4342b88dba8135aeb84b4c553f57df7d5532de73c01d
   scope_report: docs/openai-math-ingredients-20261007.md
 
+- key: ggv-2013-differential-equation-1310.8249v3
+  arxiv: "1310.8249"
+  cite: Valqui, Guccione, Guccione, Pro Mathematica 27 (2013) 83-98; arXiv:1310.8249v3
+  url: https://arxiv.org/pdf/1310.8249v3
+  access: free (arXiv)
+  why: reduction of the minimal-gcd-16 normal form to one Abel equation in one variable; the published low-degree computations (GGV13-T2)
+  priority: 1
+- key: gghv-2017-algorithms-1708.07936v1
+  arxiv: "1708.07936"
+  cite: Guccione, Guccione, Horruitiner, Valqui, arXiv:1708.07936v1 (2017)
+  url: https://arxiv.org/pdf/1708.07936v1
+  access: free (arXiv)
+  why: families of possible degree pairs by corner (F1, F9-F11) and the list of pairs with maximal degree at most 150 (GGHV17A-FAMILIES)
+  priority: 2
+- key: gghv-2017-intersection-numbers-1708.09367v1
+  arxiv: "1708.09367"
+  cite: Guccione, Guccione, Horruitiner, Valqui, arXiv:1708.09367v1 (2017), superseded by v2
+  url: https://arxiv.org/pdf/1708.09367v1
+  access: free (arXiv)
+  why: withdrawn claim that whole families are discarded by intersection numbers; kept to document the withdrawal
+  priority: 3
+- key: gghv-2018-intersection-numbers-v2
+  arxiv: "1708.09367"
+  cite: Guccione, Guccione, Horruitiner, Valqui, Pro Mathematica 30 (2019) 51-89; arXiv:1708.09367v2
+  url: https://arxiv.org/pdf/1708.09367v2
+  access: free (arXiv)
+  why: corrected version; states that the infinite families cannot be discarded by the intersection-number method
+  priority: 3
+- key: rodriguez-diaz-2024-wright-conjecture
+  arxiv: "2403.02219"
+  cite: Rodriguez Diaz, arXiv:2403.02219v2 (2024), preprint
+  url: https://arxiv.org/pdf/2403.02219v2
+  access: free (arXiv)
+  why: normalization missing one prime is a Danilov-Gizatullin surface of index 3; quotes Wright's theorem and conjecture (RODRIGUEZ24-T35, WRIGHT97-T33)
+  priority: 1
+- key: flenner-kaliman-zaidenberg-2009
+  doi: 10.4171/lem/55-3-4
+  arxiv: "0808.0459"
+  cite: Flenner, Kaliman, Zaidenberg, Enseign. Math. 55 (2009) 275-283
+  url: https://arxiv.org/pdf/0808.0459
+  access: free (arXiv)
+  why: Danilov-Gizatullin isomorphism theorem for complements of ample sections (FKZ09-T11)
+  priority: 2
+- key: cassou-nogues-2001
+  cite: Cassou-Nogues, Ann. Polon. Math. 76 (2001) 21-31
+  url: https://www.impan.pl/shop/en/publication/transaction/download/product/85201
+  access: free (publisher PDF)
+  why: generators of the ring of polynomials regular on a simple-pole chart; the full normalization for one missing prime with a simple coordinate pole (CASSOU01-T1)
+  priority: 1
+- key: orevkov-2001-jci-e
+  cite: Orevkov, Proc. Steklov Inst. Math. 235 (2001) 173-201; author-hosted jci-e.pdf
+  url: https://www.math.univ-toulouse.fr/~orevkov/jci-e.pdf
+  access: free (author-hosted)
+  why: one-dicritical family of numerical solutions (section 2.4) and the non-flat immersion used as a control
+  priority: 1
+- key: wright-1997-affine-surfaces
+  cite: Wright, Illinois J. Math. 41 (1997) 589-605
+  url: https://projecteuclid.org/journals/illinois-journal-of-mathematics
+  access: not obtained (publisher refuses automated access; journal landing page only)
+  why: primary source of the ring of an affine A^1-bundle over P^1, the conjecture that it contains no Keller pair, and the proof for a1 != 0 (WRIGHT97-T33, read only as quoted)
+  priority: 1
+
 repositories:
 - key: openai-math-20261007
   url: https://github.com/openai/math

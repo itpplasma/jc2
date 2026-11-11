@@ -1299,3 +1299,70 @@ statements:
   scope_report: docs/openai-math-ingredients-20261007.md
   independent_review: research/experiments/cross-library/openai-math-ingredients-20261007/review.md
   uses: []
+- id: GGV17-T812
+  paper: ggv-2017-shape
+  cite: "Guccione, Guccione, Valqui, J. Algebra 471 (2017) 13-74; read as arXiv:1401.1784v3: Theorem 8.12 p. 64, Proposition 8.11 p. 63, Corollary 7.13 p. 47, Remark 8.13"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "If the minimal gcd B of the degrees over all counterexamples is 16, there are j >= 1, constants mu0 != 0, mu1, mu2, mu3 and P6, Q6 in K[x,y], cubic and quadratic in x, of y-degrees 3j+1 and 2j+1, with [P6,Q6] = x^4 y + mu0 + mu1 x + mu2 x^2 + mu3 x^3. The (1,-1)-leading forms are x^3 y + mu3 x^2 and x^2 y + mu3 x, and the only edge of positive direction is (j,1)."
+  our_notation: "(x,y) is the chart (v,r) of research/experiments/source-first/series-a-normalizer-20261111; for mu3 = mu1 = 0 the condition is its (K) after scaling; the degrees are 16(3j+1, 2j+1), series A with j = n = (R-1)/2. P6, Q6 lie in Wright's ring W(mu3, mu2) (scope notes, section 6)."
+  uses: []
+  caveats: "Stated for the standard minimal pair of Corollary 7.13; the proof was not re-audited. Read by the literature-check agent of the packet."
+
+- id: GGV13-T2
+  paper: ggv-2013-differential-equation-1310.8249v3
+  cite: "Valqui, Guccione, Guccione, Pro Mathematica 27 (2013) 83-98; arXiv:1310.8249v3: Theorem 2 p. 2, equations (3.8), (3.9) pp. 6-7, sections 3.1-3.5 pp. 7-9"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "B = 16 if and only if there are A, q1 in K[y] and constants mu0 != 0, mu1, mu2, mu3 with A(0) = -mu3^2/4, A'(0) = mu2, mu3 A''(0) = -6 mu1 - 2 mu3 q1''(0) and 6 (A - q1^2/4 + mu3 q1/4 - mu2 y/6)^2 = 4 y A A' + 6 (mu3 q1/4 - mu2 y/6)^2 - mu2 y q1^2 + 3 mu1 y^2 q1 - 6 mu0 y^3. Reported without details: computer solutions for deg q1 = 2, 3, 4 all have mu0 = 0, deg q1 = 5 was not solved; mu1 = mu2 = 0 implies mu0 = 0 in every degree. Conjecture: every solution has mu1 = mu2 = 0, which would give B > 16."
+  our_notation: "For mu3 = mu1 = 0, mu2 = 1, mu0 = -1: A = r U, q1 = 2 r beta and the equation is (III) of series-a-normalizer-20261111; deg q1 = n+1. For mu3 != 0 the orders y^2, y^3 of the equation give mu0 mu3 + mu1 mu2 = 0 (resonance.log there), which the paper does not state."
+  uses: []
+  caveats: "No certificates for the computed cases. Solutions without the conditions at y = 0 exist with mu0 != 0 (section 3.1)."
+
+- id: WRIGHT97-T33
+  paper: wright-1997-affine-surfaces
+  cite: "Wright, Illinois J. Math. 41 (1997) 589-605, Theorems 3.1, 3.3 and Conjecture 3.2; quoted in Rodriguez Diaz, arXiv:2403.02219v2, pp. 5-6, and Cassou-Nogues, Ann. Polon. Math. 76 (2001), p. 28"
+  read: secondary
+  status: SECONDARY
+  statement: "An affine A^1-bundle over P^1 has coordinate ring C[t0..tm], t0 = y, t1 = xy, t_i = x^i y + a1 x^(i-1) + ... + a_(i-1) x, with the plane Spec C[x,y] the complement of one fibre. Conjecture: no pair in such a ring has constant nonzero Jacobian. Theorem 3.3: this holds when a1 != 0."
+  our_notation: "m = 3, a1 = 0, a2 = -1 is the full normalization A of series-a-normalizer-20261111 (one missing prime of index 2 with a simple coordinate pole). a1 != 0 is the balanced position, restriction-library row C1; a one-line residue proof is in the scope notes of that packet, section 6."
+  uses: []
+  caveats: "Primary source not read (publisher refuses automated access)."
+
+- id: CASSOU01-T1
+  paper: cassou-nogues-2001
+  cite: "Cassou-Nogues, Ann. Polon. Math. 76 (2001) 21-31, Theorem 1, p. 22"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "Determination of the polynomials P with P(1/v^n, A1 v^n + ... + A_(m-1) v^(n(m-1)) + v^(nm-k) w) in C[v,w]; for n = 1, m = 3, k = 0, (A1,A2) = (0,1) the ring is C[y, xy, x^2 y, x^3 y - x]."
+  our_notation: "Proposition 1 of series-a-normalizer-20261111."
+  uses: []
+
+- id: RODRIGUEZ24-T35
+  paper: rodriguez-diaz-2024-wright-conjecture
+  cite: "Rodriguez Diaz, arXiv:2403.02219v2 (preprint), Theorem 3.5, Propositions 3.6, 3.10, p. 6"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "If the normalization of a Keller map misses one prime, it is smooth, an A^1-bundle over P^1 and a Danilov-Gizatullin surface of index 3, with ring C[y, xy, x^2 y, x^3 y + a x], a != 0; this is called the simplest unknown case of Wright's conjecture."
+  our_notation: "Question (Q-A) of the scope notes of series-a-normalizer-20261111."
+  uses: []
+  caveats: "Preprint. The argument counts the ramification divisor with multiplicity one and takes the fibre at infinity as reduced, so it covers index 2 with a simple coordinate pole (inference of the literature-check agent); for index e the same computation gives index e + 1."
+
+- id: GGHV17A-FAMILIES
+  paper: gghv-2017-algorithms-1708.07936v1
+  cite: "Guccione, Guccione, Horruitiner, Valqui, arXiv:1708.07936v1, families pp. 25-26, list of pairs with maximal degree at most 150 pp. 27-28"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "Possible degree pairs are organised by corners and families; corner (4,12): F1 with ratios (2j+3, 3j+4); corner (7,21): F9 (j+2, 2j+3), F10 (5j+7, 3j+4), F11 (j+2, 3j+5). The list of pairs with maximal degree at most 150 has 34 entries, among them F1 (3,4) and (5,7), F9 (2,3) and (3,5), F11 (2,5)."
+  our_notation: "F1 is series A (degrees (8(3R-1), 16R)); F11 exchanged is 28(3m-1, m), type (1;(6,2)) of the scope notes of series-a-normalizer-20261111, with (140,56) in the list; F10 exchanged is 28(4,7), 28(7,12), ..., type (1;(3,5))."
+  uses: []
+  caveats: "Necessary conditions from Newton polygons, not exclusions. GGV 2016 discards two further families of the corner (7,21); the first version of arXiv:1708.09367, which discarded whole families, was withdrawn in its second version."
+
+- id: FKZ09-T11
+  paper: flenner-kaliman-zaidenberg-2009
+  cite: "Flenner, Kaliman, Zaidenberg, Enseign. Math. 55 (2009) 275-283; arXiv:0808.0459v1, Theorem 1.1"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "The isomorphism type of the complement of an ample section S in a Hirzebruch surface depends only on S^2 (Danilov-Gizatullin)."
+  our_notation: "The normalizer of series-a-normalizer-20261111 is the surface with S^2 = 3. The theorem identifies surfaces, not the pair of surface and removed fibre: for index 3 the positions a1 != 0 and a1 = 0 differ."
+  uses: []

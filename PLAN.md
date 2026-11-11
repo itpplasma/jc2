@@ -29,7 +29,7 @@ scope, with the stated external dependency.
 
 The full, deduplicated library of accepted restrictions from the live graph,
 the archived graph at c63b7036 and the literature ledger is
-[`docs/restriction-library.md`](docs/restriction-library.md) (192 rows, each
+[`docs/restriction-library.md`](docs/restriction-library.md) (each row
 citing its node or statement ID). **Search it and both graphs before claiming a
 new restriction**; three of the 21 Oct "discoveries" were already there.
 Summary of rows that bind every counterexample (library row IDs in brackets):
@@ -275,6 +275,68 @@ P^1 -> P^1), and in any dimension the nondegenerate class (independent
 coefficients) forces mu=3, n=3. This adds no exclusion beyond the library
 (it also follows from B13 with Abhyankar-Moh); no recorded survivor changes.
 
+One missing prime with a simple coordinate pole
+([packet](research/experiments/source-first/series-a-normalizer-20261111/result.md),
+sections 1-7 independently reviewed for ramification index e=2, repairs
+applied, no graph node;
+[scope notes](research/experiments/source-first/series-a-normalizer-20261111/scope-notes.md)
+author-only; [literature check](research/experiments/source-first/series-a-normalizer-20261111/literature-check.md)).
+Notation of this paragraph: R odd >= 3 indexes Moh's series (not the ring
+R of the target), n=(R-1)/2, and mu0..mu3 are the constants of Guccione,
+Guccione, Valqui (GGV), not the geometric degree.
+If A has one missing prime of index e=2 along which a source coordinate has
+a simple pole, the full normalization is an affine A^1-bundle over P^1 with
+the missing curve as one fibre, with ring `A = C[y, xy, x^2 y, x^3 y - x]`
+(for general index the same holds, author-only). This is Wright's ring with
+a1=0 (Wright 1997, read as quoted; the repository had its generators from
+Cassou-Nogues in `research/a1-20260922/cassou-ring-scope/`), and "A
+contains no Keller pair" is the simplest open case of Wright's conjecture.
+67 of the 227 solutions of Orevkov's one-dicritical equations with N<=60
+(author-only census; 53 degree pairs) would have this normalizer. On Moh's
+series (degrees (8(3R-1), 16R), Heitmann's corner (12,4)) one elementary
+automorphism of the surface makes the pair cubic and quadratic along an
+A^1-fibration (fibre degrees from the author-only pole-count packet; GGV
+2017, Theorem 8.12 gives the same normal form if the minimum of
+gcd(deg P, deg Q) over all counterexamples is 16), and the Keller condition
+becomes two equations for three polynomials in one variable; GGV 2013 have
+this equation and report its cases n<=3 without certificates. Not found in
+the literature searched: the link between the surface and the normal form;
+a residue functional on the surface that gives the case of row C1 with one
+missing prime, simple pole and e=2 in one line, and the relation
+mu0 mu3 + mu1 mu2 = 0 on GGV's parameters (also read off their equation at
+low order, author-only), which leaves two kinds of normal form, mu3=0 and
+mu3!=0. Excluded: pairs in A that are cubic and quadratic along that
+fibration with 2 deg_r P != 3 deg_r Q, for n<=3 (reviewed; exact Groebner
+bases) and n<=7 (author-only; reduction modulo p of the weighted-homogeneous
+conditions, logs in
+[higher-n](research/experiments/source-first/series-a-normalizer-20261111/higher-n/)).
+No survivor of section 2 changes: n<=3 was known, and the link of n>=4 to
+actual counterexamples is the unreviewed entry hypothesis or GGV's theorem.
+Open: the first kind for all n and the second kind beyond n=3 (reported by
+GGV for n<=3, recomputed here for n<=2); by GGV 2013, Theorem 2, these
+together are equivalent to "no counterexample has minimal degree gcd 16".
+For the first kind the open statement has been narrowed
+([geometric note](research/experiments/source-first/series-a-normalizer-20261111/all-n-geometric/attempt.md),
+author-only): every such pair is a symmetric family of nodal cubics followed
+by a shear, the symmetric families exist for every degree as finite maps
+from the same surface (so they are controls for any argument that uses only
+that structure), and a Keller pair needs one further condition whose first
+order is U'(0) = -3. Conjecture C: no polynomial solution of the symmetric
+equation 3(K^2 - K - r) = 2U(rU - r)', U(0) = K(0) = 1, has U'(0) = -3.
+It implies the first kind for all n; it holds for degree <= 7 (exactly over
+Q for degree <= 5, by a modular computation that lifts for 6 and 7). The
+obstruction is 2-adic
+([algebraic note](research/experiments/source-first/series-a-normalizer-20261111/all-n-algebraic/attempt.md),
+author-only): in characteristic 2 the equation is K^2 + K = r, which has no
+polynomial solution, so every solution has coefficients that are not
+integral at 2; on every computed solution U'(0) has 2-adic valuation -1
+(odd degree) or 1/2 (even degree), never 0. So Conjecture C for odd degree
+would follow from one valuation statement: U'(0) is not a 2-adic unit. The
+first-order reduction modulo 2 is consistent; a proof needs the higher
+2-adic orders.
+This is not a law of the kind sought in this section: it removes a class
+and gives a concrete next target, it does not explain the gap.
+
 Global mechanisms from other fields (strategy; status of prior use in brackets; full inventory with literature to verify in [global mechanism ideas](docs/global-mechanism-ideas-20261021.md)):
 
 | Mechanism | JC2 reading | Plane-specific? |
@@ -343,6 +405,19 @@ step 4 is not admitted before step 3 exits.
    affine descendants with sum e_i + sum(d_z-e_i) >= mu. mu has no
    degree-free bound (4<=mu<=(d-5)/2), so the ladder alone cannot finish JC2;
    the aim is an exclusion mechanism that is uniform in mu.
+   Parallel concrete route, Wright's ring: decide whether
+   `C[y, xy, x^2 y, x^3 y - x]` contains a Keller pair (queue item
+   `wright-ring-index3`; ramification index e=2, Danilov-Gizatullin index 3).
+   Sub-questions in order: (a) the two-equation system of the series A packet
+   for all n (leads: scope notes, section 7); (b) the second kind of GGV's
+   normal form (mu3 != 0) beyond n=3; (c) the other families in this ring,
+   which appear to be organized by one chart type each (scope notes,
+   section 4, hypothesis; the first is the family F11 of Guccione, Guccione,
+   Horruitiner, Valqui with (140,56)); (d) a descent that brings an arbitrary
+   pair in the ring to such a chart. By GGV 2013, Theorem 2, (a) and (b)
+   together are equivalent to the minimal degree gcd exceeding 16, which
+   their conjecture mu1 = mu2 = 0 would imply. A solution of any of these
+   systems is a counterexample to JC2 and must be checked as such.
 4. **Only then producers.** A producer is a source-forced proof of the missing
    relation from step 3. At most one unsupported producer per attempt.
 
