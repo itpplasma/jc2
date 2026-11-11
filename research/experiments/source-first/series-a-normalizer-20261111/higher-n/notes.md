@@ -1,7 +1,10 @@
 # Series A reduced system: no solution for n <= 7, and the structure behind it
 
 2026-11-11. Supplement to [`../result.md`](../result.md), sections 6-7.
-Author-only; independent review not run.
+Independent review: [`review-notes.md`](review-notes.md), verdict PASS, with
+n = 4, 5, 6 reproduced independently at another prime (for n = 4, 5 also by
+the matrix of Proposition 2 directly, without a Groebner basis); its two
+wording corrections are applied below.
 
 The system asks for polynomials U, V, beta in C[r] with beta(0) = 0 and
 
@@ -111,10 +114,10 @@ and that the slice lam = 0 has only the zero solution. The homogeneous ideal
 itself (`singular_hom.log`) has a quotient of dimension 12, 68, 372, 2009 for
 n = 1..4 over Q and mod 65521, and 10719 for n = 5 mod 65521.
 
-msolve and Maple were given each variable as a power of a new variable so
-that their unweighted order acts as the weighted one. The polynomial ring is
-free over the subring of these powers, so the unit ideal is detected
-correctly.
+msolve and Maple were given variables replaced by powers of new variables
+(in `decide_charts.py` the powers 1, ..., n-m for the free b_i and 1 for lam,
+not the weights of Lemma 1). The polynomial ring is free over the subring of
+these powers, so whether 1 lies in the ideal does not change.
 
 ## 2. Logs
 
@@ -136,6 +139,10 @@ and over F_p (Singular and msolve), with exactly the two solutions +-beta_0.
 (B) For n = 1 the constants 3 and 6 of (II) are made unknowns c_1, c_2. With
 b_1 c_1 != 0 the mutated system has a solution exactly for
 (c_1, c_2) = (-121/3, -88/3), and none when c_2 = 6 and only c_1 is free.
+These controls do not run the chart pipeline that the verdict uses; the
+review added a planted weighted-homogeneous control for n = 4, 5, 6, for which
+chart 1 is a proper ideal and the matrix of Proposition 2 loses rank by
+exactly 1.
 
 ## 4. Structure of the conditions
 

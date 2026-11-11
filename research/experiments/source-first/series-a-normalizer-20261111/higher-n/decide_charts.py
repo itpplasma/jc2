@@ -5,8 +5,8 @@
 # GF(p)[b_(m+1), ..., b_n, lam] is the unit ideal.  If all n charts give the unit ideal and
 # u_k(0, lam) = c_k lam^k has c_k != 0 mod p for some k, the conditions have only the zero solution
 # over the algebraic closure of GF(p), which implies: no solution over C.
-# The variables are written as x^w (w = halved weight) so that msolve's degrevlex order acts as the
-# weighted order; this changes neither the ideal membership of 1 nor the rigor.
+# The free variables are written as powers x^e of new variables (function sub below); the ring is free over
+# the subring of these powers, so this changes neither the ideal membership of 1 nor the rigor.
 import sys, os, re, time, subprocess
 from sage.all import GF, PolynomialRing, TermOrder
 from common import series_u

@@ -307,8 +307,8 @@ mu0 mu3 + mu1 mu2 = 0 on GGV's parameters (also read off their equation at
 low order, author-only), which leaves two kinds of normal form, mu3=0 and
 mu3!=0. Excluded: pairs in A that are cubic and quadratic along that
 fibration with 2 deg_r P != 3 deg_r Q, for n<=3 (reviewed; exact Groebner
-bases) and n<=7 (author-only; reduction modulo p of the weighted-homogeneous
-conditions, logs in
+bases) and n<=7 (reviewed, PASS; reduction modulo p of the weighted-homogeneous
+conditions with a lifting argument, n<=6 reproduced independently; logs in
 [higher-n](research/experiments/source-first/series-a-normalizer-20261111/higher-n/)).
 No survivor of section 2 changes: n<=3 was known, and the link of n>=4 to
 actual counterexamples is the unreviewed entry hypothesis or GGV's theorem.

@@ -1,0 +1,5 @@
+n=1: u_k(b,0) == 4[r^2 beta^3 (r beta)']_k mod 8 for all condition indices: True; min 2-adic valuation of coefficients of u_k(b,0): [99, 99, 3]
+n=2: u_k(b,0) == 4[r^2 beta^3 (r beta)']_k mod 8 for all condition indices: True; min 2-adic valuation of coefficients of u_k(b,0): [3, 2, 2, 2, 2]
+n=3: u_k(b,0) == 4[r^2 beta^3 (r beta)']_k mod 8 for all condition indices: True; min 2-adic valuation of coefficients of u_k(b,0): [2, 2, 2, 2, 2, 2, 4]
+n=4: u_k(b,0) == 4[r^2 beta^3 (r beta)']_k mod 8 for all condition indices: True; min 2-adic valuation of coefficients of u_k(b,0): [2, 2, 2, 2, 4, 2, 2, 2, 2]
+n=5: u_k(b,0) == 4[r^2 beta^3 (r beta)']_k mod 8 for all condition indices: True; min 2-adic valuation of coefficients of u_k(b,0): [2, 2, 4, 2, 2, 2, 2, 2, 2, 2, 3]

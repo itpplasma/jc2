@@ -1,0 +1,25 @@
+n=5 p=1000003 (variables as powers b_i^(2i+1), lam^2) b=0: c_(2n+2) mod p nonzero: True
+n=5 p=1000003 chart m=1 (5 variables): unit (0.5s)
+n=5 p=1000003 chart m=2 (4 variables): unit (0.1s)
+n=5 p=1000003 chart m=3 (3 variables): unit (0.0s)
+n=5 p=1000003 chart m=4 (2 variables): unit (0.0s)
+n=5 p=1000003 chart m=5 (1 variables): unit (0.0s)
+n=5 p=1000003 all tested charts unit: True (total 0.7s)
+wall 2.30 s, maxrss 240480 kB
+n=6 p=1000003 (variables as powers b_i^(2i+1), lam^2) b=0: c_(2n+2) mod p nonzero: True
+n=6 p=1000003 chart m=1 (6 variables): unit (23.0s)
+n=6 p=1000003 chart m=2 (5 variables): unit (0.4s)
+n=6 p=1000003 chart m=3 (4 variables): unit (0.0s)
+n=6 p=1000003 chart m=4 (3 variables): unit (0.0s)
+n=6 p=1000003 chart m=5 (2 variables): unit (0.0s)
+n=6 p=1000003 chart m=6 (1 variables): unit (0.0s)
+n=6 p=1000003 all tested charts unit: True (total 23.5s)
+wall 25.69 s, maxrss 238900 kB
+n=6 p=1000003 PLANTED CONTROL (variables as powers b_i^(2i+1), lam^2) b=0: c_(2n+2) mod p nonzero: True
+n=6 p=1000003 chart m=1 (6 variables): proper (6 basis lines) (23.3s)
+n=6 p=1000003 all tested charts unit: False (total 23.3s)
+wall 25.04 s, maxrss 239688 kB
+n=5 p=1000003 PLANTED CONTROL (variables as powers b_i^(2i+1), lam^2) b=0: c_(2n+2) mod p nonzero: True
+n=5 p=1000003 chart m=1 (5 variables): proper (5 basis lines) (0.4s)
+n=5 p=1000003 all tested charts unit: False (total 0.4s)
+wall 1.64 s, maxrss 238152 kB

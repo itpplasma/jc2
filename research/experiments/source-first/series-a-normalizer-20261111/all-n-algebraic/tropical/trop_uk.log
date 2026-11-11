@@ -1,0 +1,11 @@
+d=3 mode=unit: INFEASIBLE (tropically empty)  (0.0s)
+d=5 mode=unit: INFEASIBLE (tropically empty)  (0.4s)
+d=7 mode=unit: FEASIBLE  (2.7s)
+   a=[0.0, -0.0, 1.0, -0.0, 0.25, 0.5, 1.75]
+   b=[0.0, 0.5, -1.25, 1.0, -0.75, 2.5, -0.25]
+d=3 mode=keller: INFEASIBLE (tropically empty)  (0.0s)
+d=5 mode=keller: INFEASIBLE (tropically empty)  (0.1s)
+d=7 mode=keller: INFEASIBLE (tropically empty)  (1.2s)
+d=9 mode=keller: FEASIBLE  (3.1s)
+   a=[0.0, 0.0, -1.0, -2.0, -3.0, -5.0, -4.0, -5.0, -7.0]
+   b=[0.0, 0.0, -4.0, -1.0, -3.0, -4.0, 40.0, -4.0, -8.0]

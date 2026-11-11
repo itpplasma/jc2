@@ -1,0 +1,13 @@
+n=1 over QQ: E(U) = O(r^7): True; u_k weighted homogeneous of weight 2k: True; primes in denominators: [5, 7, 11] (8n+3 = 11) [0.0s]
+n=2 over QQ: E(U) = O(r^11): True; u_k weighted homogeneous of weight 2k: True; primes in denominators: [3, 5, 7, 11, 13, 17, 19] (8n+3 = 19) [0.0s]
+n=3 over QQ: E(U) = O(r^15): True; u_k weighted homogeneous of weight 2k: True; primes in denominators: [3, 5, 7, 11, 13, 17, 19, 23] (8n+3 = 27) [0.1s]
+n=4 over QQ: E(U) = O(r^19): True; u_k weighted homogeneous of weight 2k: True; primes in denominators: [3, 5, 7, 11, 13, 17, 19, 23, 29, 31] (8n+3 = 35) [0.4s]
+n=5 over QQ: E(U) = O(r^23): True; u_k weighted homogeneous of weight 2k: True; primes in denominators: [3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43] (8n+3 = 43) [2.6s]
+n=1: u_4, u_5, u_6 at lam=1 agree with the closed forms in notes.md section 4: [True, True, True]
+n=1 b=0: c_(2n+2) lam^(2n+2) = -783/35*lam^4; numerator factors -1 * 3^3 * 29
+n=2 b=0: c_(2n+2) lam^(2n+2) = -115362/385*lam^6; numerator factors -1 * 2 * 3^2 * 13 * 17 * 29
+n=3 b=0: c_(2n+2) lam^(2n+2) = -619820433/125125*lam^8; numerator factors -1 * 3^2 * 68868937
+n=4 b=0: c_(2n+2) lam^(2n+2) = -25853315540022/282907625*lam^10; numerator factors -1 * 2 * 3^4 * 123731 * 1289801
+n=5 b=0: c_(2n+2) lam^(2n+2) = -410745610889194986/227740638125*lam^12; numerator factors -1 * 2 * 3^3 * 7606400201651759
+n=6 b=0: c_(2n+2) lam^(2n+2) = -2333695151914497763068/62628675484375*lam^14; numerator factors -1 * 2^2 * 3 * 61 * 566537 * 5627360844977
+n=7 b=0: c_(2n+2) lam^(2n+2) = -28511630200256914587035781/35829295893015625*lam^16; numerator factors -1 * 3^3 * 79 * 9857 * 1356083517994946801

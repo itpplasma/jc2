@@ -1,0 +1,16 @@
+n=5 p=1000003: conditions generated (0.0s)
+n=5 p=1000003 w=68: 1859 rows x 1879 columns, rank 1735, full column rank: False (2.7s)
+n=5 p=1000003 w=70: 2232 rows x 2109 columns, rank 2051, full column rank: False (3.4s)
+n=5 p=1000003 w=72: 2664 rows x 2363 columns, rank 2363, full column rank: True (4.8s)
+n=5 p=1000003 w=74: 3161 rows x 2639 columns, rank 2639, full column rank: True (6.4s)
+
+real	0m18,977s
+user	0m17,600s
+sys	0m0,409s
+n=5 p=1000003 PLANTED CONTROL: conditions generated (0.0s)
+n=5 p=1000003 w=72: 2664 rows x 2363 columns, rank 2362, full column rank: False (4.7s)
+n=5 p=1000003 w=74: 3161 rows x 2639 columns, rank 2638, full column rank: False (6.8s)
+
+real	0m12,738s
+user	0m11,980s
+sys	0m0,306s

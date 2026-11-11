@@ -1,0 +1,10 @@
+n=7 p=1000003 (variables as powers b_i^(2i+1), lam^2) b=0: c_(2n+2) mod p nonzero: True
+n=7 p=1000003 chart m=1 (7 variables): FAILED rc=124 (120.1s)
+n=7 p=1000003 chart m=2 (6 variables): unit (6.4s)
+n=7 p=1000003 chart m=3 (5 variables): unit (0.3s)
+n=7 p=1000003 chart m=4 (4 variables): unit (0.1s)
+n=7 p=1000003 chart m=5 (3 variables): unit (0.1s)
+n=7 p=1000003 chart m=6 (2 variables): unit (0.0s)
+n=7 p=1000003 chart m=7 (1 variables): unit (0.1s)
+n=7 p=1000003 all tested charts unit: False (total 127.0s)
+wall 130.29 s, maxrss 362268 kB

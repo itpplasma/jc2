@@ -52,7 +52,8 @@ relation mu0 mu3 + mu1 mu2 = 0 on GGV's parameters.
 3. The system has no solution for n = 1, 2, 3 (exact Groebner bases over Q,
    each under 10 s), and none for n = 4, ..., 7 by Groebner bases over a
    prime field with a lifting argument
-   ([higher-n/notes.md](higher-n/notes.md), author-only). For
+   ([higher-n/notes.md](higher-n/notes.md); independent review PASS, n <= 6
+   reproduced at another prime). For
    all n it is OPEN; by GGV 2013, Theorem 2, it is, together with the same
    statement for the second kind of normal form (scope notes, section 6),
    equivalent to: the minimum of gcd(deg P, deg Q) over all counterexamples
@@ -65,14 +66,18 @@ relation mu0 mu3 + mu1 mu2 = 0 on GGV's parameters.
 **BEFORE/AFTER.** For n <= 3 unchanged: R = 3 is Moh 1983, R = 5 is inside
 the GGHV22 degree list, and GGV 2013 report all three cases as computed
 (without details or certificates). What this packet adds for them is an
-independent exact computation with an independent review. The entry
+independent exact computation with an independent review. For
+n = 4, ..., 7 (R = 9, ..., 15, degrees up to (352, 240)) the exclusion is
+new (separate review PASS); it removes these members of series A under the
+entry hypothesis below, and the first kind of normal form with
+deg q1 = n + 1 <= 8 in GGV's problem. The entry
 hypothesis (one missing prime, v(x) = -1, fibre degrees (3,2)) is taken from
 the author-only tree builder of the pole-count packet, for every R including
 R = 3; GGV 2017, Theorem 8.12 gives the same normal form, without that
 hypothesis, for some counterexample if the minimum of gcd(deg P, deg Q)
 over all counterexamples is 16. Unconditional content, after
 review: A contains no pair with constant nonzero Jacobian that has degrees
-3 and 2 in v, 2 deg_r P != 3 deg_r Q and deg_r Q <= 7; for deg_r P <= 4,
+3 and 2 in v, 2 deg_r P != 3 deg_r Q and deg_r Q <= 15; for deg_r P <= 4,
 deg_r Q <= 3 the condition 2 deg_r P != 3 deg_r Q can be dropped.
 
 Notation: (x,y) a polynomial frame, J(P,Q) = kappa in C*, A the full

@@ -1,0 +1,17 @@
+n=1 over QQ: note conditions u_k(b,lam) == reviewer conditions: True
+n=2 over QQ: note conditions u_k(b,lam) == reviewer conditions: True
+n=3 over QQ: note conditions u_k(b,lam) == reviewer conditions: True
+n=4 over QQ: note conditions u_k(b,lam) == reviewer conditions: True
+n=5 over QQ: note conditions u_k(b,lam) == reviewer conditions: True
+n=6 over QQ: note conditions u_k(b,lam) == reviewer conditions: True
+n=7 over GF(1073741827): note conditions == reviewer conditions: True
+n=7 over GF(2147483629): note conditions == reviewer conditions: True
+n=4 m=1: note chart file = reviewer chart with x -> x^[1, 2, 3, 1]: True
+n=4 m=2: note chart file = reviewer chart with x -> x^[1, 2, 1]: True
+n=4 m=3: note chart file = reviewer chart with x -> x^[1, 1]: True
+n=4 m=4: note chart file = reviewer chart with x -> x^[1]: True
+n=5 m=1: note chart file = reviewer chart with x -> x^[1, 2, 3, 4, 1]: True
+n=5 m=2: note chart file = reviewer chart with x -> x^[1, 2, 3, 1]: True
+n=5 m=3: note chart file = reviewer chart with x -> x^[1, 2, 1]: True
+n=5 m=4: note chart file = reviewer chart with x -> x^[1, 1]: True
+n=5 m=5: note chart file = reviewer chart with x -> x^[1]: True

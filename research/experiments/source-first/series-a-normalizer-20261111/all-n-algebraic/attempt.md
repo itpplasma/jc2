@@ -407,6 +407,44 @@ differs from `t + t^2 + t^4 + ...` equals the number of zeros of U plus the
 number of zeros of W in the open unit disc (`W(0) = 0` counts). The
 hypothesis fails for two solutions of degree 4, where `||K - 1||_1 = 2`.
 
+## 7b. Valuations alone do not suffice (negative results)
+
+Added by the coordinating task; computed, not reviewed. Scripts and logs in
+[`tropical/`](tropical/).
+
+1. *Tropical test of (III) in the coefficients of U and K.* Require that in
+   every coefficient equation (E_m), m = 1..2d, the minimum of the 2-adic
+   valuations of its terms is attained at least twice (all coefficients
+   nonzero, valuations in [-40, 40]; `trop_uk.py`). With `v(u_1) = v(k_1) = 0`
+   this has no solution for d = 3, 5, and has one for d = 7. With in addition
+   `v(u_2) = v(k_2) = 0`, as for a Keller solution, it has none for
+   d = 3, 5, 7, and has one for d = 9.
+2. *Tropical test of the Keller system in the coefficients b_i of beta*
+   (`trop_beta.py`): the conditions u_k(b, 1) = 0, 2n+2 <= k <= 4n+2, with the
+   constraint of Theorem B (some `|b_i| > sqrt 2`), on every stratum of
+   vanishing coefficients b_1..b_(n-1). No solution for n = 1, 2, 3; for
+   n = 4 there are solutions on two strata, one of them unbounded.
+3. *The leading parts in characteristic 2 are degenerate.* With lam = 0 (the
+   weighted leading parts of `../higher-n/notes.md`, Lemma 1), every condition
+   u_k(b, 0), 2n+2 <= k <= 4n+2, is divisible by 4 for all b. The reason is
+   that in characteristic 2 the leading-part system has the solution
+   U = 1 + r beta^2 for every beta. More precisely (proof by one Newton step,
+   checked for n <= 5 in `top_mod8.py`):
+
+       U = 1 + g + 4 (1 + g)(r beta)(r beta)'  mod 8,   g = r beta^2,
+
+   so u_k(b, 0) = 4 [r^2 beta^3 (r beta)']_k mod 8 for the condition indices.
+   For odd beta, (r beta)' vanishes mod 2 and the expansion continues at the
+   next power of 2. So a characteristic-2 form of Proposition 2 of the
+   higher-n note (only the trivial zero of the leading parts mod 2) fails
+   for every n.
+
+Since n = 4 (d = 9) is excluded by exact computation, the solutions found in
+items 1 and 2 at d = 9 and n = 4 are not realised. Bookkeeping of
+valuations, with or without Theorem B, therefore cannot prove the all-n
+statement. A proof along this route has to use the leading coefficients
+themselves (initial forms) and control the recursion of item 3.
+
 ## 8. Limits
 
 - Section 7a was added later by the coordinating task; it was reviewed once
