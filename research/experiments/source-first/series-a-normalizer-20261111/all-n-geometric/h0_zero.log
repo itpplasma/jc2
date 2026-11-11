@@ -1,0 +1,8 @@
+d=2 field=QQ: 2 unknowns, 3 equations, GB=['1'], unit ideal: True  (0.0s)
+d=3 field=QQ: 4 unknowns, 5 equations, GB=['1'], unit ideal: True  (0.0s)
+d=4 field=QQ: 6 unknowns, 7 equations, GB=['1'], unit ideal: True  (0.0s)
+d=5 field=QQ: 8 unknowns, 9 equations, GB=['1'], unit ideal: True  (0.1s)
+d=6 field=GF(1000003): 10 unknowns, 11 equations, GB=['1'], unit ideal: True  (0.1s)
+d=6 field=GF(2147483629): 10 unknowns, 11 equations, GB=['1'], unit ideal: True  (0.7s)
+d=7 field=GF(1000003): 12 unknowns, 13 equations, GB=['1'], unit ideal: True  (0.6s)
+d=7 field=GF(2147483629): 12 unknowns, 13 equations, GB=['1'], unit ideal: True  (10.2s)

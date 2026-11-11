@@ -1,0 +1,4 @@
+deg be <= 7, deg K <= 15: 16 solutions; lam=1 or outside (S1),(S2): 0
+  S1: 15   S2: 1
+  S2 example: be = 0b10000100, K = 0b10000000001
+example Kb^2+Kb+t = Ub*(part of Ub with exponents = 1 mod 4): True

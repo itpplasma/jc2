@@ -1,0 +1,18 @@
+Part 1: universal coefficient identities
+ v^4 coefficient zero: True
+ v^3 coefficient = a(1-3theta)B1 + 2b(theta-1)A2: True
+ v^3 equation, coefficients of r^0, r^1: a*b10 - 2*a20*b , -2*a*b11  (so B1(0)=0 forces A2(0)=0, and B1'(0)=0 always)
+ w^4 coefficient as derived by hand: True
+ w^3 coefficient as derived by hand: True
+ w^2 coefficient as derived by hand: True
+ w^1 coefficient as derived by hand: True
+ w^0 coefficient as derived by hand: True
+ w^0 equation = a b * defect(I): True
+ w^2 equation = a b * defect(II): True
+ shift: b r (v+beta)^2 + C0 has linear coefficient 2 b r beta: True
+ 3 r * defect(I) with V from (II) equals (III): True
+Part 2: random integer instances, v-chart, degrees n = 1..4
+ J_(r,v)(P,Q) - kappa j0 = a b (dI + dII (v+beta)^2) on 12 random instances, and
+ A3 = a r, B2 = b r, A2(0) = B1(0) = 0, A1(0) = a U(0): True
+Part 3: degree bookkeeping
+ leading-term system plus cancellation in B0: solutions (u, vv, n) = [{n: -1, u: c**2, vv: -c**2}, {n: -2/3, u: 3*c**2, vv: -c**2/3}]  (only n = -1 and n = -2/3: no cancellation for n >= 1, so deg B0 = 2 deg beta + 1)

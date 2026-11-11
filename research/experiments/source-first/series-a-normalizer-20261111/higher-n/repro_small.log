@@ -1,0 +1,3 @@
+n=1  A: affine elimination ideal over QQ unit=True (0.0s)   B: homogeneous quotient over QQ dim=0 vdim=12 (0.0s)   C: full system over QQ (6 unknowns, 8 eqs) unit=True (0.0s)
+n=2  A: affine elimination ideal over QQ unit=True (0.0s)   B: homogeneous quotient over QQ dim=0 vdim=68 (0.0s)   C: full system over QQ (11 unknowns, 14 eqs) unit=True (0.0s)
+n=3  A: affine elimination ideal over QQ unit=True (0.0s)   B: homogeneous quotient over QQ dim=0 vdim=372 (0.1s)   C: full system over QQ (16 unknowns, 20 eqs) unit=True (0.1s)

@@ -316,8 +316,101 @@ Not used here, reported by the coordinating task and not checked by me: with a
 scaling parameter the conditions are weighted homogeneous; the eliminated equation
 is the one left open in Guccione-Guccione-Valqui, arXiv:1310.8249, section 3.4.
 
+## 7a. Outside the unit disc: one parity, and a lower bound
+
+Added by the coordinating task after the sections above. Independent review:
+[`review-7a.md`](review-7a.md), verdict REPAIR with no invalid step; its
+repairs are applied below, and the repaired text was not reviewed again.
+Notation of (AS): `k1 = K - 1`, `Y = U - 1`, `W = (1 + theta) Y`, d = deg U;
+`y, w, kappa1` are the Gauss norms of Y, W, k1 at radius rho. A dominant
+index of f at radius rho is a j with `|f_j| rho^j = ||f||_rho`. For rho in
+the value group `2^Q` choose lambda with `|lambda| = rho` and `c_f` with
+`|c_f| = ||f||_rho`; the reduction fb of `f(lambda t)/c_f` is a nonzero
+polynomial over k whose exponents are exactly the dominant indices of f, and
+the reduction of a product is the product of the reductions (F1, F5).
+
+**Proposition E.** Let (U, K) be a polynomial solution of (III) over C_2.
+For every real rho > 1:
+
+1. `kappa1^2 > rho`, y > 1, and `kappa1^2 = y w / 2`;
+2. all dominant indices of Y have the parity of d;
+3. if d is odd, `w <= y/2`, every even index j has
+   `|y_j| rho^j < w`, and `kappa1 <= y/2`; if d is even, `w = y` and
+   `kappa1 = y / sqrt 2`.
+
+Consequently `||U - 1||_1 >= 2` for d odd and `>= sqrt 2` for d even, and
+`||K - 1||_1 >= 1`.
+
+*Proof.* Fix rho > 1.
+
+(a) Part 1. The coefficient of r in (AS) is `k_1 - 1 = (4/3) u_1`. Suppose
+`kappa1^2 <= rho`. Then `|k_1| rho <= kappa1 <= sqrt rho`, so `|k_1| < 1`,
+`|k_1 - 1| = 1` and `|u_1| = 4`. Hence `y >= 4 rho`, `w >= |2 u_1| rho = 2 rho`,
+and the right side of (AS) has norm `y w / 2 >= 4 rho^2`, while the left side
+`k1^2 + k1 - r` has norm at most `max(kappa1^2, kappa1, rho) = rho`.
+Contradiction. So `kappa1^2 > rho > 1`; then `kappa1^2` exceeds kappa1 and
+rho, the left side has norm `kappa1^2`, and the right side has norm
+`max(1, y) w / 2 <= max(1, y) y / 2`. This forces y > 1 and
+`kappa1^2 = y w / 2`.
+
+(b) Parts 2 and 3 for rho in `2^Q`. By (a) the reduction of the left side is
+the square of the reduction of k1, a polynomial with even exponents only.
+So `Yb Wb` has even exponents only. Split `Yb = Yb_e + Yb_o` by parity of
+exponents. If `Yb_e != 0`, then w = y and `Wb = Yb_e` (the factor `1 + j` is
+odd for even j and even for odd j), so `Yb_e^2 + Yb_o Yb_e` has no odd
+exponent, hence `Yb_o = 0`. So at every such rho the dominant indices of Y
+have one parity. At a radius where the largest dominant index jumps, the old
+and the new index are both dominant (such a radius lies in `2^Q`), so the
+parity is constant on rho > 1; for large rho the dominant index is d. For d
+odd, `Yb = Yb_o`; split `Wb = Wb_o + Wb_e`; then `Yb_o Wb_e` has odd
+exponents only, so `Wb_e = 0`: the norm of W is attained on odd indices
+only, where `1 + j` is even. This gives `w <= y/2` and the strict inequality
+for even j, and `kappa1^2 = y w / 2 <= y^2/4`. For d even, w = y and
+`kappa1^2 = y^2 / 2`.
+
+(c) Parts 2 and 3 for rho outside `2^Q`. There Y and W each have a single
+dominant index (two dominant indices i < j would give
+`rho^(j-i) = |f_i / f_j|` in `2^Q`), and it is the same at all radii of a
+neighbourhood, which contains radii in `2^Q`; apply (b) there.
+
+(d) With part 1: `y > 2 sqrt rho` for d odd and `y > sqrt(2 rho)` for d
+even. The statements at radius 1 follow by continuity of Gauss norms. QED
+
+Check against section 6: d = 1, 3, 5 have `max |u_j| = 2`; d = 2 and eight
+solutions of d = 4 have `sqrt 2`, two solutions of d = 4 have `2^(3/2)`. The
+largest dominant index for rho > 1 runs through 1, 3 (d = 3); 1, 3, 5 for 16
+solutions of d = 5 and 1, 5 for the other 12; 2, 4 or 4 alone (d = 4). The
+reviewer checked parts 1-3 exactly on all solutions of degree <= 5
+(`review_7a_check.py`).
+
+**Corollary.** Let d be odd. The number of zeros of U in the open unit disc,
+counted with multiplicity, is odd: it is the smallest dominant index of Y at
+radius 1 (as `||Y||_1 >= 2 > 1`), and no even index is dominant there (part 3
+and continuity). If this number is 1, then `|U'(0)| = ||U - 1||_1 >= 2`, so
+`U'(0)` is not a 2-adic unit. (That a single zero in the open unit disc
+gives `|U'(0)| > 1` is elementary and needs neither (III) nor d odd;
+Proposition E adds the parity of the count and the bound 2.)
+
+So for odd d Conjecture C follows from: U has exactly one zero in the open
+unit disc (a form of (U2)). By Theorem C a Keller solution has at least
+three.
+
+**What this does not give.** Proposition E uses radii above 1 only and does
+not bound the number of zeros in the open unit disc. The reduction at radius
+1 does not either: the example of section 5 has three. The radii between the
+first zero circle and 1 are not analysed here. One identity for them: on the
+open unit disc `k1 + k1^2 - r = (k1 - X)(1 + k1 + X)` with X the power
+series solving `X + X^2 = r`, `X(0) = 0` (integer coefficients, odd exactly
+at the powers of 2). If `||K - 1||_1 = 1`, the second factor has no zero
+there, and so the index at which the reduction of k1 at radius 1 first
+differs from `t + t^2 + t^4 + ...` equals the number of zeros of U plus the
+number of zeros of W in the open unit disc (`W(0) = 0` counts). The
+hypothesis fails for two solutions of degree 4, where `||K - 1||_1 = 2`.
+
 ## 8. Limits
 
+- Section 7a was added later by the coordinating task; it was reviewed once
+  (`review-7a.md`), and its statements were tested on degree <= 5 only.
 - Theorems A, B, C and Proposition D are proved in the text; the computer checks
   cover the identities of section 1 and Proposition 4 in small degree only.
 - Sections 6 and 7 rest on the parallel task's data for d <= 5; (U1)-(U3) are

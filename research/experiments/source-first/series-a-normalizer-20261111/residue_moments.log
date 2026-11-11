@@ -1,0 +1,19 @@
+lam(1) 0  lam(r v) 1/6  lam(r v^2) 0  lam(r v^3+v) 1/2
+beta= b1*r  Jacobian +ab*j vanishes to order r^5: True  u1,u2= -3 -3
+   lam(P) = 0
+   lam(Q) = 0
+   lam(P*Q) = 0
+   lam(Q^2) = 0
+   lam(P^2) = 0
+   lam(P*Q^2) = 0
+   lam(P^2*Q) = 0
+   lam(P^3) = 0
+beta= b1*r + b2*r**2  Jacobian +ab*j vanishes to order r^5: True  u1,u2= -3 -3
+   lam(P) = 0
+   lam(Q) = 0
+   lam(P*Q) = 0
+   lam(Q^2) = 0
+   lam(P^2) = 0
+   lam(P*Q^2) = 0
+   lam(P^2*Q) = 0
+   lam(P^3) = 0

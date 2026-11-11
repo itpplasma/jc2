@@ -1,0 +1,33 @@
+d=1: 2 solutions of exact degree d (2*Catalan(d-1) = 2; C(2d,d) = 2); eliminant F_d of g_1: degree 2, factor degrees over QQ [2], squarefree True
+   F_d(0)/lc = (-1 * 3) / (2^2)   [trial division up to 10^6; the last factor of numerator and denominator may be composite]
+   2-adic valuations of the roots g_1 (valuation, count): [(-1, 2)];  3-adic: [(1/2, 2)]
+   2-adic valuations of U'(0) = -3 - 3 g_1: [(-1, 2)];  of K'(0) = -3 - 4 g_1: [(0, 2)]
+   F_d = 4*x^2 - 3
+   (0.0s)
+d=2: 2 solutions of exact degree d (2*Catalan(d-1) = 2; C(2d,d) = 6); eliminant F_d of g_1: degree 2, factor degrees over QQ [2], squarefree True
+   F_d(0)/lc = (-1) / (1)   [trial division up to 10^6; the last factor of numerator and denominator may be composite]
+   2-adic valuations of the roots g_1 (valuation, count): [(0, 2)];  3-adic: [(0, 2)]
+   2-adic valuations of U'(0) = -3 - 3 g_1: [(1/2, 2)];  of K'(0) = -3 - 4 g_1: [(0, 2)]
+   F_d = 7*x^2 - 2*x - 7
+   (0.0s)
+d=3: 4 solutions of exact degree d (2*Catalan(d-1) = 4; C(2d,d) = 20); eliminant F_d of g_1: degree 4, factor degrees over QQ [4], squarefree True
+   F_d(0)/lc = (3^2 * 29 * 5737) / (2^4 * 17^2 * 269)   [trial division up to 10^6; the last factor of numerator and denominator may be composite]
+   2-adic valuations of the roots g_1 (valuation, count): [(-1, 4)];  3-adic: [(1/2, 4)]
+   2-adic valuations of U'(0) = -3 - 3 g_1: [(-1, 4)];  of K'(0) = -3 - 4 g_1: [(0, 4)]
+   F_d = 1243856*x^4 - 1024896*x^3 - 2601120*x^2 + 1052928*x + 1497357
+   (0.0s)
+d=4: 10 solutions of exact degree d (2*Catalan(d-1) = 10; C(2d,d) = 70); eliminant F_d of g_1: degree 10, factor degrees over QQ [10], squarefree True
+   F_d(0)/lc = (-1 * 3^5 * 83 * 503818960624080989) / (7 * 127 * 811 * 21139 * 332483952289)   [trial division up to 10^6; the last factor of numerator and denominator may be composite]
+   2-adic valuations of the roots g_1 (valuation, count): [(0, 10)];  3-adic: [(1/2, 10)]
+   2-adic valuations of U'(0) = -3 - 3 g_1: [(1/2, 10)];  of K'(0) = -3 - 4 g_1: [(0, 10)]
+   (0.0s)
+d=5: 28 solutions of exact degree d (2*Catalan(d-1) = 28; C(2d,d) = 252); eliminant F_d of g_1: degree 28, factor degrees over QQ [14, 14], squarefree True
+   F_d(0)/lc = (3^6 * 541 * 1493 * 15394997377325411766830181683446279894973786316771033870624179) / (2^28 * 5 * 7^2 * 29 * 73 * 79 * 367 * 439 * 1033 * 41903 * 660281 * 17248842071536852549001480107057403)   [trial division up to 10^6; the last factor of numerator and denominator may be composite]
+   2-adic valuations of the roots g_1 (valuation, count): [(-1, 28)];  3-adic: [(3, 2), (1/2, 8), (0, 14), (-1, 4)]
+   2-adic valuations of U'(0) = -3 - 3 g_1: [(-1, 28)];  of K'(0) = -3 - 4 g_1: [(0, 28)]
+   (0.0s)
+d=6: 84 solutions of exact degree d (2*Catalan(d-1) = 84; C(2d,d) = 924); eliminant F_d of g_1: degree 84, factor degrees over QQ [84], squarefree True
+   F_d(0)/lc = (3^41 * 158243 * 209344880126536484423789021727405294399808631027317186885200332275675313824053540693278550356649923208029730262061508862532415925788562089714705368547346251322063050539393333905379614581764754513210099629915300169576202527037076866087475251301803100217499904631885824114119) / (13 * 19 * 29 * 479 * 1319 * 5591 * 16829 * 650179 * 1781412720887145130961082271446057495075096596928532293644081789437480101234022819289334426209374373111229295052397045752270606895073503283714230674522200874310282282834745204819504893108735963142250015104542014322331167628205620754096942944441532465452484123091126908149)   [trial division up to 10^6; the last factor of numerator and denominator may be composite]
+   2-adic valuations of the roots g_1 (valuation, count): [(0, 84)];  3-adic: [(1/2, 80), (1/4, 4)]
+   2-adic valuations of U'(0) = -3 - 3 g_1: [(3/4, 16), (1/2, 68)];  of K'(0) = -3 - 4 g_1: [(0, 84)]
+   (0.1s)

@@ -1,0 +1,39 @@
+== S1: the ring {f in C[x,y] : v_E(f) >= 0} for y = t^2 + w t^3, t = 1/x ==
+generators in the E-chart: [t^3*w + t^2, t^2*w + t, t*w + 1, w]
+degree <= 16: dim of valuation ring = 113, dim spanned by generator monomials = 113
+kernel of C[u] -> C[x,y] equals the ideal of 2x2 minors: True
+minor ideal prime: True  dimension: 2
+singular locus empty (unit ideal): True
+matrix never zero on the surface (u0=u1=0,u2=1,u2=0,u3=0 inconsistent): True
+dx^dy / dt^dw for general alpha: -tt
+translation check: True True True
+
+== S2: the chart (r, v) ==
+r polynomial: True  total degree: 16
+r = ((z-1)^2 - y)(x X - 1)^2: True   v = x/(x X - 1): True
+r = rho + 1 (rho copied from pencil_A.log, position (0,1)): True
+in the E-chart: r = (-t1 + w1)^2 * (-t1*w1 + w1^2 - 1) / 1 ;  v = 1/(-t1 + w1)
+x = v/j0: True    y = j0^2((1+r v^2)^2 - r): True
+round trip r(x(r,v),y(r,v)) = r, v(...) = v: True True
+dx^dy / dr^dv = r*v^4 + v^2 - 1   equals j0: True
+y  in C[r,rv,rv^2,X]: True
+xy in C[r,rv,rv^2,X]: True
+z = X^2 - r v^2, X = r v^3 + v: polynomial by definition
+w - t on the image: 1/v  (never zero)
+discriminant of j0 in v: (-16) * r * (4*r + 1)^2
+
+== Lemma 3: membership of f = sum f_ij r^i v^j, j <= 3, by regularity along E' ==
+conditions for regularity along E': [c_0_1 - c_1_3, c_0_2, c_0_3]
+equal to {f3(0)=f2(0)=0, f3'(0)=f1(0)}: True
+
+== S3: the curve Z(3,4): x = eps^3, y = eps^-12/(1 + theta eps^4) ==
+r on Z(3,4): order 0  leading coefficient -theta^3
+v on Z(3,4): order -1  leading coefficient -1/theta
+(theta^3 is the coordinate of Z(3,4): the parametrization is 3:1, eps -> omega eps, theta -> theta/omega)
+  Z(1,1): ord r = -1, ord v = 0
+  Z(2,3): ord r = 1, ord v = -1
+  Z(3,4): ord r = 0, ord v = -1
+  Z(4,5): ord r = -1, ord v = -1
+  Z(7,9): ord r = -1, ord v = -2
+  Z(10,13): ord r = -1, ord v = -3
+leading form of r at the line at infinity: x^12*y^4 ; v ~ x/(x^4 y): order of zero 4

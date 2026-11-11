@@ -1,0 +1,57 @@
+d = 1: 2 solutions (count certified by a Groebner basis)
+   2 solutions  v(u) = [-1]  v(k) = [0]
+      dominant index of Y for rho > 1: 1;  at rho = 1: [1];  max|u_j| = 2^(1)
+      zeros of U in |r| < 1: 1;  identity (first difference, zeros U, zeros W): (2, 1, 1)
+      log2 of (y, w, kappa1) at rho = 2^s: s=0: (1, 0, 0); s=1/8: (9/8, 1/8, 1/8); s=1/2: (3/2, 1/2, 1/2); s=1: (2, 1, 1); s=3: (4, 3, 3); s=12: (13, 12, 12)
+  valuations found with 2-adic precision 1024
+  same valuations from number fields (Mac Lane): True
+  table of section 6 reproduced: True
+d = 2: 2 solutions (count certified by a Groebner basis)
+   2 solutions  v(u) = [1/2, -1/2]  v(k) = [0, 0]
+      dominant index of Y for rho > 1: 2;  at rho = 1: [2];  max|u_j| = 2^(1/2)
+      zeros of U in |r| < 1: 2;  identity (first difference, zeros U, zeros W): (4, 2, 2)
+      log2 of (y, w, kappa1) at rho = 2^s: s=0: (1/2, 1/2, 0); s=1/8: (3/4, 3/4, 1/4); s=1/2: (3/2, 3/2, 1); s=1: (5/2, 5/2, 2); s=3: (13/2, 13/2, 6); s=12: (49/2, 49/2, 24)
+  valuations found with 2-adic precision 1024
+  same valuations from number fields (Mac Lane): True
+  table of section 6 reproduced: True
+d = 3: 4 solutions (count certified by a Groebner basis)
+   4 solutions  v(u) = [-1, 2, 0]  v(k) = [0, 1/2, 3/2]
+      dominant index of Y for rho > 1: 1 -> 3;  at rho = 1: [1];  max|u_j| = 2^(1)
+      zeros of U in |r| < 1: 1;  identity (first difference, zeros U, zeros W): (2, 1, 1)
+      log2 of (y, w, kappa1) at rho = 2^s: s=0: (1, 0, 0); s=1/8: (9/8, 1/8, 1/8); s=1/2: (3/2, 1/2, 1/2); s=1: (3, 1, 3/2); s=3: (9, 7, 15/2); s=12: (36, 34, 69/2)
+  valuations found with 2-adic precision 1024
+  same valuations from number fields (Mac Lane): True
+  table of section 6 reproduced: True
+d = 4: 10 solutions (count certified by a Groebner basis)
+   8 solutions  v(u) = [1/2, -1/2, 7/4, 1]  v(k) = [0, 0, 5/4, 3/2]
+      dominant index of Y for rho > 1: 2 -> 4;  at rho = 1: [2];  max|u_j| = 2^(1/2)
+      zeros of U in |r| < 1: 2;  identity (first difference, zeros U, zeros W): (4, 2, 2)
+      log2 of (y, w, kappa1) at rho = 2^s: s=0: (1/2, 1/2, 0); s=1/8: (3/4, 3/4, 1/4); s=1/2: (3/2, 3/2, 1); s=1: (3, 3, 5/2); s=3: (11, 11, 21/2); s=12: (47, 47, 93/2)
+   2 solutions  v(u) = [1/2, -1, 1, -3/2]  v(k) = [0, 1, 1/2, -1]
+      dominant index of Y for rho > 1: 4;  at rho = 1: [4];  max|u_j| = 2^(3/2)
+      zeros of U in |r| < 1: 4;  identity (first difference, zeros U, zeros W): hypothesis ||K-1||_1 = 1 not met
+      log2 of (y, w, kappa1) at rho = 2^s: s=0: (3/2, 3/2, 1); s=1/8: (2, 2, 3/2); s=1/2: (7/2, 7/2, 3); s=1: (11/2, 11/2, 5); s=3: (27/2, 27/2, 13); s=12: (99/2, 99/2, 49)
+  valuations found with 2-adic precision 1024
+  same valuations from number fields (Mac Lane): True
+  table of section 6 reproduced: True
+d = 5: 28 solutions (count from msolve, not certified)
+  16 solutions  v(u) = [-1, 1, -1/2, 2, 1/2]  v(k) = [0, 1/4, 1, 1, 3/2]
+      dominant index of Y for rho > 1: 1 -> 3 -> 5;  at rho = 1: [1];  max|u_j| = 2^(1)
+      zeros of U in |r| < 1: 1;  identity (first difference, zeros U, zeros W): (2, 1, 1)
+      log2 of (y, w, kappa1) at rho = 2^s: s=0: (1, 0, 0); s=1/8: (9/8, 1/8, 1/8); s=1/2: (2, 1, 1); s=1: (9/2, 7/2, 7/2); s=3: (29/2, 27/2, 27/2); s=12: (119/2, 117/2, 117/2)
+   8 solutions  v(u) = [-1, 21/2, 18, 57/2, 35]  v(k) = [0, 19/2, 37/2, 55/2, 36]
+      dominant index of Y for rho > 1: 1 -> 5;  at rho = 1: [1];  max|u_j| = 2^(1)
+      zeros of U in |r| < 1: 1;  identity (first difference, zeros U, zeros W): (2, 1, 1)
+      log2 of (y, w, kappa1) at rho = 2^s: s=0: (1, 0, 0); s=1/8: (9/8, 1/8, 1/8); s=1/2: (3/2, 1/2, 1/2); s=1: (2, 1, 1); s=3: (4, 3, 3); s=12: (25, 24, 24)
+   4 solutions  v(u) = [-1, 13/2, 10, 33/2, 19]  v(k) = [0, 11/2, 21/2, 31/2, 20]
+      dominant index of Y for rho > 1: 1 -> 5;  at rho = 1: [1];  max|u_j| = 2^(1)
+      zeros of U in |r| < 1: 1;  identity (first difference, zeros U, zeros W): (2, 1, 1)
+      log2 of (y, w, kappa1) at rho = 2^s: s=0: (1, 0, 0); s=1/8: (9/8, 1/8, 1/8); s=1/2: (3/2, 1/2, 1/2); s=1: (2, 1, 1); s=3: (4, 3, 3); s=12: (41, 40, 40)
+  valuations found with 2-adic precision 2048
+  table of section 6 reproduced: True
+d = 3, rho = sqrt 2: dominant indices of k1 [1, 2], log2 norm of k1^2 1, of the cross term 2 k_1 k_2 r^3 0
+negative control, d = 3 with v(u_2) = -3 (an even index dominant): 30 checks fail
+negative control, d = 3 with v(u_1) = 0 (U'(0) a unit, three zeros in the open disc): 6 checks fail
+negative control, d = 2 with v(k_2) = 1: 5 checks fail
+failures: 0
+time 5 s

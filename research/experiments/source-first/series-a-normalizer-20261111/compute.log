@@ -1,0 +1,7 @@
+n=1 (R=3): unknowns=8 equations=10  GB size=1  inconsistent=True  time=0.0s
+n=1 R=3 field=QQ: 3 conditions in 1 unknowns, max degree 4, GB=['1'], inconsistent=True, 0.0s
+n=2 (R=5): unknowns=13 equations=16  GB size=1  inconsistent=True  time=0.1s
+n=2 R=5 field=QQ: 5 conditions in 2 unknowns, max degree 6, GB=['1'], inconsistent=True, 0.0s
+n=3 (R=7): unknowns=18 equations=22  GB size=1  inconsistent=True  time=1.9s
+n=3 R=7 field=QQ: 7 conditions in 3 unknowns, max degree 8, GB=['1'], inconsistent=True, 7.0s
+R=3: 32 unknowns, 44 equations, unit ideal: True

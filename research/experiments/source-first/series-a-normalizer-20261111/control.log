@@ -1,0 +1,5 @@
+n=1 c=0: unit ideal=True 
+n=1 c=1: unit ideal=False  dim=0, solutions contain U=V=1,beta=0: True
+n=2 c=0: unit ideal=True 
+n=2 c=1: unit ideal=False  dim=0, solutions contain U=V=1,beta=0: True
+J(control) = -r*v^4 + 3*r*v^2 - v^2 + 1

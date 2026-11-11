@@ -3,6 +3,9 @@
 # docs/external-source-and-copyright-policy.md.
 # "why" states what this project needs from the paper, so a missing PDF has a
 # known cost. Bibliographic data is the verified data of docs/literature.md.
+# Choose short identifiers such as heitmann-1990. The secret scan of the
+# commit hook reads a long identifier with digits as a credential and blocks
+# the commit.
 
 papers:
 - key: ax-1969-injective-endomorphisms

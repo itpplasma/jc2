@@ -1,0 +1,4 @@
+Lambda vanishes on Jacobians of 6 random pairs in W(a1,a2): True
+Lambda(j) with (a1,a2)=(mu3,mu2): -mu0*mu3 - mu1*mu2
+Lambda(j), general (a1,a2): -a1*mu0 - a2*mu1 + w*(-a2 + mu2)
+Lambda(1) = -a1   (so J = const forces a1 = 0: Wright Theorem 3.3 / balanced exclusion)

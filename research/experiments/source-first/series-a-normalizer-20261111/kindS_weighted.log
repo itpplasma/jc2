@@ -1,0 +1,5 @@
+n=1: 4 conditions of weights 5..8 in ['mu2', 'mu1', 'a3'], weights [1, 2, 3]; std over QQ up to weight 8: basis: 5 elements, largest weight 8 | mu1^4 in I: 1;  mu1^3 in I: 0  (exit 0, 0s)
+n=2: 6 conditions of weights 7..12 in ['mu2', 'mu1', 'a3', 'c3'], weights [1, 2, 3, 3]; std over QQ up to weight 16: basis: 30 elements, largest weight 16 | mu1^8 in I: 1;  mu1^7 in I: 0  (exit 0, 0s)
+n=3: 8 conditions of weights 9..16 in ['mu2', 'mu1', 'a3', 'c3', 'c4'], weights [1, 2, 3, 3, 4]; std over QQ up to weight 28: basis: 169 elements, largest weight 25 | mu1^14 in I: 1;  mu1^13 in I: 0  (exit 0, 12s)
+n=4: 10 conditions of weights 11..20 in ['mu2', 'mu1', 'a3', 'c3', 'c4', 'c5'], weights [1, 2, 3, 3, 4, 5]; std over GF(1073741827), evidence only up to weight 42: basis: 854 elements, largest weight 35 | mu1^21 in I: 1;  mu1^20 in I: 0  (exit 0, 5s)
+n=4: 10 conditions of weights 11..20 in ['mu2', 'mu1', 'a3', 'c3', 'c4', 'c5'], weights [1, 2, 3, 3, 4, 5]; std over GF(2147483629), evidence only up to weight 42: basis: 854 elements, largest weight 35 | mu1^21 in I: 1;  mu1^20 in I: 0  (exit 0, 5s)

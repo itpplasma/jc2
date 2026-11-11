@@ -1,0 +1,8 @@
+d=2 GF(1073741827): 3 unknowns (incl. lam), 3 weighted-homogeneous equations; Groebner basis has 6 elements; dimension of the solution set: 0; length at the origin: 6 (binomial(2d,d) = 6)  (0.1s)
+d=3 GF(1073741827): 5 unknowns (incl. lam), 5 weighted-homogeneous equations; Groebner basis has 18 elements; dimension of the solution set: 0; length at the origin: 20 (binomial(2d,d) = 20)  (0.1s)
+d=4 GF(1073741827): 7 unknowns (incl. lam), 7 weighted-homogeneous equations; Groebner basis has 49 elements; dimension of the solution set: 0; length at the origin: 70 (binomial(2d,d) = 70)  (0.1s)
+d=5 GF(1073741827): 9 unknowns (incl. lam), 9 weighted-homogeneous equations; Groebner basis has 138 elements; dimension of the solution set: 0; length at the origin: 252 (binomial(2d,d) = 252)  (0.3s)
+d=6 GF(1073741827): 11 unknowns (incl. lam), 11 weighted-homogeneous equations; Groebner basis has 403 elements; dimension of the solution set: 0; length at the origin: 924 (binomial(2d,d) = 924)  (3.3s)
+d=7 GF(1073741827): 13 unknowns (incl. lam), 13 weighted-homogeneous equations; Groebner basis has 1223 elements; dimension of the solution set: 0; length at the origin: 3432 (binomial(2d,d) = 3432)  (93.1s)
+d=7 GF(2147483629): 13 unknowns (incl. lam), 13 weighted-homogeneous equations; Groebner basis has 1223 elements; dimension of the solution set: 0; length at the origin: 3432 (binomial(2d,d) = 3432)  (104.4s)
+d=8: not finished within 115 s

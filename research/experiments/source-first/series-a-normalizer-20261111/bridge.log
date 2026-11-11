@@ -1,0 +1,4 @@
+yt polynomial in x,y: True  denominator: mu0
+Jacobian of (xt,yt) minus j: 0
+packet case: xt = v/(r*v**4 + v**2 - 1)   yt = -(r*v**4 + v**2 - 1)**2*(r**2*v**4 + 2*r*v**2 - r + 1)
+w on E: -mu0/x - mu1 + x**2*(a1 - mu3) + x*(a2 - mu2)

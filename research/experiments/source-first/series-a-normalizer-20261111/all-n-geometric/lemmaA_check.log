@@ -1,0 +1,3 @@
+branch curve: degree 4  (p-degree 4, q-degree 4)
+sigma(F) divisible by j^2: True ; residual curve R has (r,w)-degree 6
+points tested: 198 ; values of LHS/RHS: {1}

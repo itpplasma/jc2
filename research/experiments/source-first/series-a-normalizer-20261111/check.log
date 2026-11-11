@@ -1,0 +1,14 @@
+rho+1 identity: True
+y polynomial in r,v: (r*v**4 + v**2 - 1)**2*(r**2*v**4 + 2*r*v**2 - r + 1)
+xy polynomial: v*(r*v**4 + v**2 - 1)*(r**2*v**4 + 2*r*v**2 - r + 1)
+dx^dy / dr^dv = r*v**4 + v**2 - 1
+r(x,y)-1-rho: 0
+roundtrip X: True
+J_xy(r,v) * j0: 1
+coefficients of w^k in J - kappa*j:
+0 = a*b*dI
+1 zero
+2 = a*b*dII
+3 zero
+4 zero
+A3(0),A2(0),B2(0),B1(0): [0, 0, 0, 0]  A3'(0)-A1(0): 0

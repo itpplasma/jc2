@@ -1,0 +1,7 @@
+y^0: 0
+y^1: 0
+y^2: -mu3*(a2*mu3 + 3*mu1)
+y^3: -2*(a2*mu2 - 3*mu0)
+a2 from order 2: [-3*mu1/mu3]
+order 3 after substituting a2: 6*(mu0*mu3 + mu1*mu2)/mu3
+third condition of (3.9) with this a2: 4*c2*mu3

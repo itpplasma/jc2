@@ -1,0 +1,6 @@
+box deg_r (P,Q) <= (1,1), j = r v^4 + (1) v^2 + (-1): 10 unknowns, 10 equations, unit ideal = True, 0.0s
+box deg_r (P,Q) <= (2,2), j = r v^4 + (1) v^2 + (-1): 17 unknowns, 20 equations, unit ideal = True, 0.0s
+box deg_r (P,Q) <= (3,2), j = r v^4 + (1) v^2 + (-1): 21 unknowns, 24 equations, unit ideal = True, 0.0s
+box deg_r (P,Q) <= (4,3), j = r v^4 + (1) v^2 + (-1): 28 unknowns, 35 equations, unit ideal = True, 0.2s
+box deg_r (P,Q) <= (4,3), j = r v^4 + (1) v^2 + (0): 28 unknowns, 35 equations, unit ideal = False, 0.2s
+   dimension of the solution set: 4

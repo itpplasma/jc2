@@ -1,0 +1,5 @@
+d=1 p=1000003 total=2 exact-degree=2 with h(0)=0: dim -1  (0.0s)
+d=2 p=1000003 total=6 exact-degree=2 with h(0)=0: dim -1  (0.0s)
+d=3 p=1000003 total=20 exact-degree=4 with h(0)=0: dim -1  (0.0s)
+d=4 p=1000003 total=70 exact-degree=10 with h(0)=0: dim -1  (0.0s)
+d=5 p=1000003 total=252 exact-degree=28 with h(0)=0: dim -1  (1.6s)

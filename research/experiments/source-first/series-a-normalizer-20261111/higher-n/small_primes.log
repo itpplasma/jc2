@@ -1,0 +1,3 @@
+n=1: full system modulo p: p=2: no solution; p=3: solutions (dimension 0); p=5: no solution; p=7: no solution; p=11: no solution; p=53: no solution; p=101: no solution
+n=2: full system modulo p: p=2: no solution; p=3: solutions (dimension 1); p=5: no solution; p=7: no solution; p=11: no solution; p=13: no solution; p=17: no solution; p=19: no solution; p=53: no solution; p=101: no solution
+n=3: full system modulo p: p=2: no solution; p=3: solutions (dimension 1); p=5: no solution; p=7: no solution; p=11: no solution; p=13: no solution; p=17: no solution; p=19: no solution; p=23: no solution; p=53: no solution; p=101: no solution

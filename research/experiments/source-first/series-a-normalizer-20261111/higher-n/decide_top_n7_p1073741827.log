@@ -1,0 +1,1 @@
+n=7 p=1073741827 top (lam=0, 7 variables): zero-dimensional: True, pure powers {'b7': 105, 'b6': 104, 'b5': 99, 'b4': 90, 'b3': 70, 'b2': 50, 'b1': 36}, vdim 14723, 5695 leading monomials (263.2s, 3.11 GB)

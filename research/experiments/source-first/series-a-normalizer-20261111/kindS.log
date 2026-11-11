@@ -1,0 +1,4 @@
+n=1: 4 conditions in 3 unknowns; solutions with mu1*mu2 != 0 exist: False  (0.0s)
+   all polynomial solutions: dim 1; mu-part of radical contains mu1: True, mu2: False
+n=2: 6 conditions in 4 unknowns; solutions with mu1*mu2 != 0 exist: False  (0.0s)
+   all polynomial solutions: dim 1; mu-part of radical contains mu1: True, mu2: False

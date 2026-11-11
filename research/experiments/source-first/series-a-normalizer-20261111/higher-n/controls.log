@@ -1,0 +1,12 @@
+control A n=2: planted beta0 = -2*r^2 + r; over QQ: unit ideal: False, dim 0, vdim 2; conditions vanish at +beta0: True, at -beta0: True
+             over GF(1073741827) (Singular): unit ideal: False
+             over GF(1073741827) (msolve):   unit ideal: False (2 basis elements)
+control A n=3: planted beta0 = -r^3 + r^2 + 2*r; over QQ: unit ideal: False, dim 0, vdim 2; conditions vanish at +beta0: True, at -beta0: True
+             over GF(1073741827) (Singular): unit ideal: False
+             over GF(1073741827) (msolve):   unit ideal: False (3 basis elements)
+control B n=1: with c1 = 3, c2 = 6 imposed: unit ideal: True
+               with c1, c2 free and b c1 != 0: unit ideal: False, dimension of the solution set: 0
+               number of solutions (t, b, c1, c2) with multiplicity: 2
+               eliminant in c1: 3*c1 + 121
+               eliminant in c2: 3*c2 + 88
+               with c2 = 6 and only c1 free, b c1 != 0: unit ideal: True

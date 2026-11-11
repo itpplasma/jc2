@@ -1,0 +1,24 @@
+d=1: prime 10009, 2 rational exact-degree solutions; using the first
+ (I) U V = 1 - h - r h^2: True   h(0) = 8126  V(0) = 1884
+ Jacobian = -j_h: True
+ equation for r over C[p,q] has degree 3d = 3 with constant leading coefficient != 0: True
+ critical curve j_h = 0: irreducible: True  geometric genus = 0  (3d-3 = 0 for odd d)
+ {j_h = J(j_h,Q) = 0}: length 5; critical points of Q on it: 2; cusps (rest): 3  (9d-6 = 3)
+ Euler check 2 = 3d - chi(E_h) - cusps with chi(E_h) = 2-2g-4: True
+ lengths of the fibres of F_-|E_h through 12 random points of E_h: [1]
+d=2: prime 10009, 2 rational exact-degree solutions; using the first
+ (I) U V = 1 - h - r h^2: True   h(0) = 3993  V(0) = 6017
+ Jacobian = -j_h: True
+ equation for r over C[p,q] has degree 3d = 6 with constant leading coefficient != 0: True
+ critical curve j_h = 0: irreducible: True  geometric genus = 4  (3d-3 = 3 for odd d)
+ {j_h = J(j_h,Q) = 0}: length 15; critical points of Q on it: 3; cusps (rest): 12  (9d-6 = 12)
+ Euler check 2 = 3d - chi(E_h) - cusps with chi(E_h) = 2-2g-2: True
+ lengths of the fibres of F_-|E_h through 14 random points of E_h: [1]
+d=3: prime 10009, 4 rational exact-degree solutions; using the first
+ (I) U V = 1 - h - r h^2: True   h(0) = 9777  V(0) = 233
+ Jacobian = -j_h: True
+ equation for r over C[p,q] has degree 3d = 9 with constant leading coefficient != 0: True
+ critical curve j_h = 0: irreducible: True  geometric genus = 6  (3d-3 = 6 for odd d)
+ {j_h = J(j_h,Q) = 0}: length 25; critical points of Q on it: 4; cusps (rest): 21  (9d-6 = 21)
+ Euler check 2 = 3d - chi(E_h) - cusps with chi(E_h) = 2-2g-4: True
+ lengths of the fibres of F_-|E_h through 12 random points of E_h: [1]

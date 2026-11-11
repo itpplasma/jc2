@@ -1,0 +1,20 @@
+n=1: u_4 = (9/35) * (4*b1^2 - 87)
+n=1: u_5 = (2/7) * (11*b1^2 - 276)
+n=1: u_6 = (6/385) * (28*b1^4 + 730*b1^2 - 19227)
+n=1: first 1 conditions (k=4..4): 2 solutions with multiplicity over QQ; characteristic polynomial of b_1^2: factor (degree, multiplicity) [(1, 2)]
+   norm of u_5 on these solutions: 2^-2 * 3^2 * 7^2
+   norm of u_6 on these solutions: 2^-2 * 3^4 * 11^-2 * 13^2 * 29^2
+   gcd of the numerators of these norms: 3^2
+n=1: primes 8n+3 < p < 3000 for which the full system has a solution mod p: []
+   (0.5s)
+n=2: first 2 conditions (k=6..7): 10 solutions with multiplicity over QQ; characteristic polynomial of b_1^2: factor (degree, multiplicity) [(5, 2)]
+   norm of u_8 on these solutions: 2^-8 * 3^32 * 5^-18 * 7^-6 * 31^2 * 53^-12 * 991^2 * 669971706400788742580221^2
+   norm of u_9 on these solutions: 2^-10 * 3^40 * 5^-16 * 7^-8 * 17^-10 * 19^2 * 31^2 * 53^-14 * 151^2 * 293^2 * 22133^2 * 986486549754528653317806497^2
+   norm of u_10 on these solutions: 2^-12 * 3^46 * 5^-12 * 7^-2 * 17^-10 * 19^-10 * 53^-16 * 8993511582276827^2 * 1086270551954582680442669819^2
+   gcd of the numerators of these norms: 3^32
+n=2: primes 8n+3 < p < 3000 for which the full system has a solution mod p: []
+   (0.5s)
+n=3: primes 8n+3 < p < 3000 for which the full system has a solution mod p: []
+   (0.7s)
+n=4: primes 8n+3 < p < 3000 for which the full system has a solution mod p: []
+   (7.5s)

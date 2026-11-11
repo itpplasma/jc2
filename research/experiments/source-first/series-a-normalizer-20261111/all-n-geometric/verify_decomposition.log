@@ -1,0 +1,5 @@
+(1) w^3 coeff = a r: True ; w^2 coeff = b r m: True ; w coeff = a U: True
+(2) J(Pm,Q) even formula: True ; J(Pp,Q) odd formula: True
+(3) odd part matches: True ; even part of quartic: True
+(4) III = 3*dI - U*dII : True
+(5) Jacobian of (Pm^2,Q) in (r,W): True

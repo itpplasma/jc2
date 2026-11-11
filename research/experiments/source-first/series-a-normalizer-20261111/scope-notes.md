@@ -8,7 +8,9 @@ Scripts and logs: `a1_census.py`, `a1_pattern.py`, `gamma_check.py`,
 `prop_case.sage` (all in `scope.log`); `explore_type162.sage`
 (`explore_type162.log`); `bridge_check.py` (`bridge.log`);
 `residue_functional.py` (`residue.log`); `ggv_resonance.py`
-(`resonance.log`); `kindS.sage` (`kindS.log`); `ggv_general.sage`
+(`resonance.log`); `kindS.sage` (`kindS.log`); `kindS_weighted.py`
+(`kindS_weighted.log`); `residue_moments.py` (`residue_moments.log`);
+`ggv_general.sage`
 (`ggv_general.log`, n = 1 only).
 
 Notation. (x,y) is a polynomial frame of the source plane, E the missing
@@ -254,10 +256,33 @@ Consequences for GGV's problem:
    counterexamples is 16 if and only if (3.8), (3.9) has a solution with
    mu0 != 0), "the minimal gcd exceeds 16" is equivalent to: no solution of
    kind T, that is of (I)-(II), for any n, and none of kind S. Kind S:
-   reported by GGV for n <= 3 without certificates; recomputed here for
-   n <= 2 with all polynomial solutions having mu1 = 0 (VERIFIED,
-   `kindS.sage`; a degenerate family with q1 constant and mu2 != 0, such as
-   P6 = x Q6, Q6 = x^2 y + mu3 x + mu2, has mu0 = mu1 = 0).
+   reported by GGV for n <= 3 without certificates; recomputed here exactly
+   over Q for n <= 3: mu1^4, mu1^8, mu1^14 lie in the ideal of the
+   conditions for n = 1, 2, 3, so every polynomial solution has mu1 = 0 and
+   hence mu0 = 0 (VERIFIED, `kindS_weighted.py`, which orders by the weights
+   of the scaling y -> t y; `kindS.sage` for n <= 2; a degenerate family
+   with q1 constant and mu2 != 0, such as P6 = x Q6,
+   Q6 = x^2 y + mu3 x + mu2, has mu0 = mu1 = 0). For n = 4, mu1^21 lies in
+   the ideal modulo two primes; this is evidence only, because membership
+   modulo p does not lift to Q, and over Q neither Singular's `std` up to
+   weight 42 nor `modStd` finished in 580 s.
+
+**Higher moments of the functional give nothing more (VERIFIED,
+`residue_moments.py`).** For a Keller pair every form
+phi(P,Q) dP^dQ with phi a polynomial is exact on the surface, so the class
+lambda(h) of h dx^dy in the second de Rham cohomology vanishes for all h in
+C[P,Q], not only for h = 1. In the chart (r,v) of the packet lambda is the
+residue along the complement of that chart and sees only the monomials
+r^a v^c with c >= 2a - 1; on the generators,
+lambda(r^a) = lambda(r v^2) = 0, lambda(r v) = 1/6, lambda(r v^3 + v) = 1/2
+(same values from the chart (x,y)). For the pair of Theorem 5,
+lambda(Q) = 0 identically and lambda(P) = (a/6)(U'(0) + 3), which is the
+first-order condition U'(0) = -3 of the geometric note. But lambda(h)
+depends only on finitely many Taylor coefficients at r = 0, and the system
+(I)-(II) has a power series solution at r = 0 for every beta; on it
+lambda(P^i Q^k) = 0 for all i + k <= 3 (exact, beta of degree 1 and 2). So
+these conditions are consequences of the equations at r = 0 and do not see
+that the solution must be a polynomial.
 
 ## 7. Leads for the all-n statement (not proofs)
 

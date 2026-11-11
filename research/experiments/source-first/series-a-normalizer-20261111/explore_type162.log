@@ -1,0 +1,3 @@
+m=2 (degrees (140,56), mu=12), with membership: 30 unknowns, 36 equations; unit ideal: True
+m=2 (degrees (140,56), mu=12), without membership: 30 unknowns, 33 equations; unit ideal: True
+control (planted pair, same supports): unit ideal: False (must be False)

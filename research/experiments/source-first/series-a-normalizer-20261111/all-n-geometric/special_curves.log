@@ -1,0 +1,6 @@
+(1) r = L e'^2: True ; v = x/e': True ; r v^2 = x^2 L: True
+(2) v = 1/eta: True ; r: True
+(3) Pm, Q polynomial near E': True True ; Pm|E' = a*t ; Q|E' = -b + c00
+    Jacobian, linear part: a*b*(eta*u1 + 2*eta*v0 + eta + t)
+    Q - C0(0) + b, lowest part: b*eta*(eta*v0 + eta + t)
+    Pm, linear part: a*(-eta*u1 + eta + t)

@@ -1,0 +1,12 @@
+d=1: 2 solutions; eliminant of g_1 has degree 2, factor degrees over QQ [(2, 1)]; squarefree: True
+   norm of g_1 = -1 * 2^-2 * 3
+   (0.0s)
+d=2: 6 solutions; eliminant of g_1 has degree 6, factor degrees over QQ [(2, 1), (2, 2)]; squarefree: False
+   norm of g_1 = -1 * 2^-4 * 3^2
+   (0.0s)
+d=3: 20 solutions; eliminant of g_1 has degree 20, factor degrees over QQ [(2, 2), (2, 6), (4, 1)]; squarefree: False
+   norm of g_1 = 2^-16 * 3^8 * 17^-2 * 29 * 269^-1 * 5737
+   (0.0s)
+d=4: 70 solutions; eliminant of g_1 has degree 70, factor degrees over QQ [(2, 6), (2, 20), (4, 2), (10, 1)]; squarefree: False
+   norm of g_1 = -1 * 2^-48 * 3^29 * 7^-1 * 17^-4 * 29^2 * 83 * 127^-1 * 269^-2 * 811^-1 * 5737^2 * 21139^-1 * 332483952289^-1 * 503818960624080989
+   (1.0s)

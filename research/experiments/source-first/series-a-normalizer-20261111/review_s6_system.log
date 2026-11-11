@@ -1,0 +1,25 @@
+packet system    n=1 V eliminated   5 unknowns  8 equations: unit ideal = True   0.0s
+packet system    n=1 full           8 unknowns 10 equations: unit ideal = True   0.0s
+packet system    n=2 V eliminated   8 unknowns 12 equations: unit ideal = True   0.0s
+packet system    n=2 full          13 unknowns 16 equations: unit ideal = True   0.0s
+packet system    n=3 V eliminated  11 unknowns 16 equations: unit ideal = True   0.5s
+packet system    n=3 full          18 unknowns 22 equations: unit ideal = True   0.9s
+control c0 = 0   n=1 V eliminated   5 unknowns  8 equations: unit ideal = False  0.0s
+control c0 = 0   n=1 full           8 unknowns 10 equations: unit ideal = False  0.0s
+control c0 = 0   n=2 V eliminated   8 unknowns 12 equations: unit ideal = False  0.0s
+control c0 = 0   n=2 full          13 unknowns 16 equations: unit ideal = False  0.0s
+control c0 = 0   n=3 V eliminated  11 unknowns 16 equations: unit ideal = False  0.0s
+control c0 = 0   n=3 full          18 unknowns 22 equations: unit ideal = False  0.0s
+planted control n=2: unit ideal = False, planted point lies on the variety = True
+n=1 equations (V eliminated):
+    u0 - 1
+    u0^2 - u0
+    -u1 - 3
+    -u1^2 - 2*u0*u2 - u2
+    -6*be1^2*u0 + 3*be1^2 - 4*u1*u2 - 4*u0*u3 - u3
+    -6*be1^2*u1 - 3*u2^2 - 6*u1*u3
+    -6*be1^2*u2 - 8*u2*u3
+    3*be1^4 - 6*be1^2*u3 - 5*u3^2
+n=1 after solving for u1, u2, u3: {U1: -3, U2: -3, U3: -3/5*B^2 - 36/5}
+n=1 remaining conditions in beta_1: [(36/5) * (Bv^2 - 87/4), (18/5) * (Bv^2 - 48), (24/5) * (Bv^4 - 54)]
+n=1 gcd of the remaining conditions: 1

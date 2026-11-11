@@ -1,0 +1,6 @@
+n=1: u_k weighted homogeneous of weight 2k (k=1..6): True; primes in denominators <= 8n+3: True (largest 11); defect of the truncated series as stated: True
+n=2: u_k weighted homogeneous of weight 2k (k=1..10): True; primes in denominators <= 8n+3: True (largest 19); defect of the truncated series as stated: True
+n=3: u_k weighted homogeneous of weight 2k (k=1..14): True; primes in denominators <= 8n+3: True (largest 23); defect of the truncated series as stated: True
+n=4: u_k weighted homogeneous of weight 2k (k=1..18): True; primes in denominators <= 8n+3: True (largest 31); defect of the truncated series as stated: True
+n=5: u_k weighted homogeneous of weight 2k (k=1..22): True; primes in denominators <= 8n+3: True (largest 43); defect of the truncated series as stated: True
+n=6: u_k weighted homogeneous of weight 2k (k=1..26): True; primes in denominators <= 8n+3: True (largest 47); defect of the truncated series as stated: True

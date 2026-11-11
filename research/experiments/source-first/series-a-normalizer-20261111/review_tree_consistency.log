@@ -1,0 +1,29 @@
+R=3, degrees (64,48): 15 boundary curves, polygon pole orders equal the builder on all: True
+   E0        self-int  -1  ord(r,v)=(-16,  4)  builder (p,q)=( 64, 48)  polygon (p,q)=( 64, 48)
+   E(-1,0)   self-int  -2  ord(r,v)=(-12,  3)  builder (p,q)=( 48, 36)  polygon (p,q)=( 48, 36)
+   E(-1,1)   self-int  -2  ord(r,v)=( -8,  2)  builder (p,q)=( 32, 24)  polygon (p,q)=( 32, 24)
+   Efree2    self-int  -2  ord(r,v)=( -4,  1)  builder (p,q)=( 16, 12)  polygon (p,q)=( 16, 12)
+   T(1,1)    self-int  -1  ord(r,v)=(  0,  0)  builder (p,q)=(  0,  0)  polygon (p,q)=(  0,  0)
+   E(0,-1)   self-int  -5  ord(r,v)=( -4,  1)  builder (p,q)=( 16, 12)  polygon (p,q)=( 16, 12)
+   E(1,-1)   self-int  -2  ord(r,v)=( -1,  1)  builder (p,q)=(  4,  3)  polygon (p,q)=(  4,  3)
+   E(1,-2)   self-int  -2  ord(r,v)=( -2,  1)  builder (p,q)=(  8,  6)  polygon (p,q)=(  8,  6)
+   E(1,-3)   self-int  -2  ord(r,v)=( -3,  1)  builder (p,q)=( 12,  9)  polygon (p,q)=( 12,  9)
+   E(1,-4)   self-int  -2  ord(r,v)=( -4,  1)  builder (p,q)=( 16, 12)  polygon (p,q)=( 16, 12)
+   Z(1,1)    self-int  -5  ord(r,v)=( -1,  0)  builder (p,q)=(  4,  3)  polygon (p,q)=(  4,  3)
+   Z(1,2)    self-int  -2  ord(r,v)=(  2, -1)  builder (p,q)=(  1,  0)  polygon (p,q)=(  1,  0)
+   Z(2,3)    self-int  -2  ord(r,v)=(  1, -1)  builder (p,q)=(  2,  1)  polygon (p,q)=(  2,  1)
+   Z(3,4)    self-int  -2  ord(r,v)=(  0, -1)  builder (p,q)=(  3,  2)  polygon (p,q)=(  3,  2)
+   Z(4,5)    self-int  -1  ord(r,v)=( -1, -1)  builder (p,q)=(  4,  3)  polygon (p,q)=(  4,  3)
+R=5, degrees (112,80): 16 boundary curves, polygon pole orders equal the builder on all: True
+R=7, degrees (160,112): 17 boundary curves, polygon pole orders equal the builder on all: True
+
+branches of the level curves (rule 3: k0 = 3, k1 = 2 on the last toric curve, one branch of Q = c on Z(1,2)):
+  Z(4,5): v/r^1 restricts to theta^-4; theta^4 is the coordinate, so the edge forms
+     r^(3n+1) p3(v/r^n) and r^(2n+1) p2(v/r^n) have 3 and 2 zeros on the curve
+  Z(7,9): v/r^2 restricts to (-1) * theta^-7; theta^7 is the coordinate, so the edge forms
+     r^(3n+1) p3(v/r^n) and r^(2n+1) p2(v/r^n) have 3 and 2 zeros on the curve
+  Z(10,13): v/r^3 restricts to theta^-10; theta^10 is the coordinate, so the edge forms
+     r^(3n+1) p3(v/r^n) and r^(2n+1) p2(v/r^n) have 3 and 2 zeros on the curve
+  Z(1,2): X = r v^3 + v has order -1 with leading coefficient 1, so P = a X + (order >= 0) has no zero;
+          s = r v^2 restricts to -theta - 2, so Q = b s + const + (order > 0) has one zero
+  E: w = 1/v, r = w^4 - w^2, so deg(P|E) = 4 deg A0 = 4(3n+1) and deg(Q|E) = 4 deg B0 = 4(2n+1)

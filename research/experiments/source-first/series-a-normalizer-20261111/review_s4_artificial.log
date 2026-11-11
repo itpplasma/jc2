@@ -1,0 +1,42 @@
+controls (the artificial problem has solutions): empty expected False
+case 1, deg_r (P,Q) = (1,1)                                                False  ok
+case 1, deg_r (P,Q) = (4,3) (slice a3_1 = b2_1 = a0_4 = 1, b1_1 = a2_1 = 0) False  ok
+case 2, (deg A3, deg B2) = (3,2) (slice a3_3 = a3_1 = b2_2 = 1, b1_2 = a2_2 = 0) False  ok
+case 1 predictions: empty expected True
+coefficient a2_3 outside the edges vanishes                                True   ok
+coefficient a2_4 outside the edges vanishes                                True   ok
+coefficient a1_4 outside the edges vanishes                                True   ok
+coefficient b1_3 outside the edges vanishes                                True   ok
+deg_r Q <= 2 forces a0_4 = 0                                               True   ok
+deg_r Q <= 2 forces a1_4 = 0                                               True   ok
+deg_r Q <= 2 forces a2_4 = 0                                               True   ok
+deg_r Q <= 2 forces a3_4 = 0                                               True   ok
+deg_r P <= 3 forces b0_3 = 0                                               True   ok
+deg_r P <= 3 forces b1_3 = 0                                               True   ok
+deg_r P <= 3 forces b2_3 = 0                                               True   ok
+deg_r P <= 3, deg_r Q <= 2 forces a0_3 = 0                                 True   ok
+deg_r P <= 3, deg_r Q <= 2 forces a1_3 = 0                                 True   ok
+deg_r P <= 3, deg_r Q <= 2 forces a2_3 = 0                                 True   ok
+deg_r P <= 3, deg_r Q <= 2 forces a3_3 = 0                                 True   ok
+deg_r P <= 3, deg_r Q <= 2 forces b0_2 = 0                                 True   ok
+deg_r P <= 3, deg_r Q <= 2 forces b1_2 = 0                                 True   ok
+deg_r P <= 3, deg_r Q <= 2 forces b2_2 = 0                                 True   ok
+deg_r P <= 2, deg_r Q <= 1 forces a0_2 = 0                                 True   ok
+deg_r P <= 2, deg_r Q <= 1 forces a1_2 = 0                                 True   ok
+deg_r P <= 2, deg_r Q <= 1 forces a2_2 = 0                                 True   ok
+deg_r P <= 2, deg_r Q <= 1 forces a3_2 = 0                                 True   ok
+deg_r P = 4 forces b0_3 != 0 (vertex of Q on the r-axis)                   True   ok
+deg_r Q = 3 forces a0_4 != 0 (vertex of P on the r-axis)                   True   ok
+case 2 predictions (on the slice): nilpotent modulo the ideal expected True
+a0_4 = 0, i.e. 2 deg_r P = 3 deg_r Q                                       True   ok
+a1_4 = 0, i.e. 2 deg_r P = 3 deg_r Q                                       True   ok
+a2_4 = 0, i.e. 2 deg_r P = 3 deg_r Q                                       True   ok
+b0_3 = 0, i.e. 2 deg_r P = 3 deg_r Q                                       True   ok
+b1_3 = 0, i.e. 2 deg_r P = 3 deg_r Q                                       True   ok
+no other degrees of A3, B2: empty expected True
+deg A3 = 4                                                                 True   ok
+deg B2 = 3                                                                 True   ok
+deg A3 = 2                                                                 True   ok
+deg A3 = 3 and deg B2 = 1                                                  True   ok
+deg A3 = 1 and deg B2 = 2                                                  True   ok
+number of tests not confirming the generalized proposition: 0

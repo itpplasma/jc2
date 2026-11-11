@@ -313,7 +313,8 @@ conditions, logs in
 No survivor of section 2 changes: n<=3 was known, and the link of n>=4 to
 actual counterexamples is the unreviewed entry hypothesis or GGV's theorem.
 Open: the first kind for all n and the second kind beyond n=3 (reported by
-GGV for n<=3, recomputed here for n<=2); by GGV 2013, Theorem 2, these
+GGV for n<=3, recomputed here exactly for n<=3; modulo two primes for n=4,
+which is evidence only); by GGV 2013, Theorem 2, these
 together are equivalent to "no counterexample has minimal degree gcd 16".
 For the first kind the open statement has been narrowed
 ([geometric note](research/experiments/source-first/series-a-normalizer-20261111/all-n-geometric/attempt.md),
@@ -329,11 +330,18 @@ obstruction is 2-adic
 ([algebraic note](research/experiments/source-first/series-a-normalizer-20261111/all-n-algebraic/attempt.md),
 author-only): in characteristic 2 the equation is K^2 + K = r, which has no
 polynomial solution, so every solution has coefficients that are not
-integral at 2; on every computed solution U'(0) has 2-adic valuation -1
-(odd degree) or 1/2 (even degree), never 0. So Conjecture C for odd degree
+integral at 2; on every computed solution (degree <= 6) U'(0) has 2-adic
+valuation -1 (odd degree) or 1/2 or 3/4 (even degree), never 0. So Conjecture C for odd degree
 would follow from one valuation statement: U'(0) is not a 2-adic unit. The
 first-order reduction modulo 2 is consistent; a proof needs the higher
 2-adic orders.
+Proved for odd degree (section 7a of the same note; reviewed, repairs
+applied): outside the 2-adic unit disc the dominant terms of U - 1 have odd
+index, the largest coefficient of U - 1 has absolute value at least 2, and U
+has an odd number of zeros in the open unit disc. Conjecture C for odd
+degree follows if that number is always 1; a Keller solution needs at least
+three (author-only). Reduction modulo 2 at one radius cannot decide this:
+from degree 15 on it admits a configuration with three zeros.
 This is not a law of the kind sought in this section: it removes a class
 and gives a concrete next target, it does not explain the gap.
 

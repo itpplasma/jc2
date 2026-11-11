@@ -1,0 +1,9 @@
+n=1 (maplef4, exact): 8 unknowns, 10 equations, Groebner basis = [1], 0.0s
+n=2 (maplef4, exact): 13 unknowns, 16 equations, Groebner basis = [1], 0.0s
+n=3 (maplef4, exact): 18 unknowns, 22 equations, Groebner basis = [1], 1.4s
+control (constant term of j0 removed), n=2: basis is the unit ideal: false
+n=1 series: u1=-3 u2=-3 u3=-3/5*B-36/5
+  u4=-783/35+36/35*B
+  u5=-552/7+22/7*B
+  u6=876/77*B-115362/385+24/55*B^2
+n=1: gcd(numer u4, numer u5, numer u6) = 1
