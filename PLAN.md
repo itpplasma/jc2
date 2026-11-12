@@ -330,8 +330,9 @@ obstruction is 2-adic
 ([algebraic note](research/experiments/source-first/series-a-normalizer-20261111/all-n-algebraic/attempt.md),
 author-only): in characteristic 2 the equation is K^2 + K = r, which has no
 polynomial solution, so every solution has coefficients that are not
-integral at 2; on every computed solution (degree <= 6) U'(0) has 2-adic
-valuation -1 (odd degree) or 1/2 or 3/4 (even degree), never 0. So Conjecture C for odd degree
+integral at 2; on every computed solution (degree <= 7) U'(0) has 2-adic
+valuation -1 (degree 1, 3, 5), -1 or -7/6 (degree 7, exact over Q, 264
+solutions), 1/2 or 3/4 (even degree), never 0. So Conjecture C for odd degree
 would follow from one valuation statement: U'(0) is not a 2-adic unit. The
 first-order reduction modulo 2 is consistent; a proof needs the higher
 2-adic orders.
@@ -356,6 +357,37 @@ over C the values of U'(0) lie in two clusters on either side of -3
 (degree <= 6).
 This is not a law of the kind sought in this section: it removes a class
 and gives a concrete next target, it does not explain the gap.
+Numerically, Conjecture C holds on every solution computed by homotopy
+continuation up to degree 13
+([homotopy notes](research/experiments/source-first/series-a-normalizer-20261111/homotopy/notes.md),
+author-only; complete for degree <= 10, while 3, 44 and 121 paths failed for
+degrees 11, 12 and 13): |U'(0) + 3| >= 2.59 and |g'(0)| > sqrt(3)/2 on all of
+them. The sharper Conjecture D, |g'(0)| > sqrt(3)/2, which implies C, is not
+proved; a deformation of the factor 2/3 in (III) to a parameter kappa shows
+that the analogous bound holds at every tested kappa > 1/2 and fails for
+kappa < 1/2
+([Conjecture D note](research/experiments/source-first/series-a-normalizer-20261111/conjecture-d/attempt.md),
+author-only).
+Correction to the second kind (mu3 != 0): GGV's printed initial condition
+(3.9) is wrong, and q1''(0) is a free parameter
+([second-branch packet](research/experiments/source-first/ggv-second-branch-20261111/result.md);
+this point passed proof review, the packet as a whole needs repairs). The
+earlier exact n<=3 and modular n=4 exclusions of that kind hold only on the
+slice q1''(0) = 0. With q1''(0) free: exact for n<=2, modulo primes for n=3
+and n=4 (evidence only).
+Conditional exclusion of (140, 56) under two boundary hypotheses (one
+missing prime of index 2 with a simple pole; GGHV's F11 corner data), and of
+the f1 = 0 case for three further members of its family
+([packet](research/experiments/source-first/family-140-56-20261111/result.md);
+reviews REPAIR, descent unreviewed as a proof). Triage of the GGHV survivors
+with maximal degree in [125, 150]
+([packet](research/experiments/cross-library/survivors-125-150-20261111/result.md);
+reviews REPAIR): no pair is excluded unconditionally.
+Refuted bridge: no law about one generic level curve can exclude a
+mixed-sign missing prime, because explicit non-Keller pairs have level
+curves with every single-curve datum of a Keller level curve
+([packet](research/experiments/source-first/plane-curve-law-20261111/result.md);
+reviews REPAIR).
 
 Global mechanisms from other fields (strategy; status of prior use in brackets; full inventory with literature to verify in [global mechanism ideas](docs/global-mechanism-ideas-20261021.md)):
 
