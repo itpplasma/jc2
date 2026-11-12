@@ -427,7 +427,28 @@ step 4 is not admitted before step 3 exits.
    Exit: a reviewed restriction removing a nonempty profile class, or a precise
    statement of the balancing term. Stop: the term is realized by an exact
    construction compatible with all reviewed restrictions.
-   Candidate formalisms in order: plane-curve genus (running), Parshin
+   Next, in order (decided 2026-11-12):
+   (i) a barrier suite that every candidate law must pass before a proof
+   attempt: x + x^p in characteristic p (needs characteristic 0), Pinchuk's
+   real map (needs a constant Jacobian, not a nonvanishing one), non-injective
+   holomorphic maps with Jacobian 1 (needs polynomial behaviour at infinity),
+   the pairs (h, T) with J = phi(h) of the
+   [plane-curve packet](research/experiments/source-first/plane-curve-law-20261111/result.md)
+   (needs more than one level curve), automorphisms of unrestricted degree
+   (must not be excluded) and the three-variable control;
+   (ii) the cheap falsifier left open there: an (h, T) control of genus >= 1
+   whose pencil has no critical points;
+   (iii) the weakest law that reads the pair rather than one level curve
+   (degree of the image curve of the missing prime; Keller along the missing
+   prime across all members of the pencil), run through (i) before any proof;
+   (iv) apply the pending review repairs to the GGV (3.9) correction and the
+   plane-curve refutation.
+   In parallel, as a sharp sub-result rather than a route to JC2: Conjecture D
+   (|g'(0)| > sqrt(3)/2) by continuation in kappa, which would settle the first
+   kind of GGV's normal form for all n. Finite exclusions ((140,56) for m >= 3,
+   survivors in [125,150], n = 5 of the second kind) are not prioritized.
+   Candidate formalisms in order: plane-curve genus (single-curve form
+   refuted, see (i)-(iii)), Parshin
    two-dimensional residues on a compactification of Spec A (queued), log BMY
    at the step where the source plane enters (after the Jelonek one-place
    statement is verified).
