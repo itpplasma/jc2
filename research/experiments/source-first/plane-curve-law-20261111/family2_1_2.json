@@ -1,0 +1,146 @@
+[
+ {
+  "m0": 1,
+  "K": 2,
+  "R": "u",
+  "genus": 1,
+  "r": 6,
+  "mu": 3,
+  "B": 9,
+  "places": [
+   {
+    "kind": "E",
+    "deg": 3,
+    "e": 3,
+    "ord_omega": 2,
+    "v_xy": [
+     -1,
+     3
+    ],
+    "m_xy": 1,
+    "v_XY": [
+     -1,
+     3
+    ],
+    "m_XY": 1,
+    "c_xy": 10,
+    "c_XY": 22
+   },
+   {
+    "kind": "W",
+    "deg": 1,
+    "e": 1,
+    "ord_omega": -2,
+    "v_xy": [
+     0,
+     -4
+    ],
+    "m_xy": 4,
+    "v_XY": [
+     -8,
+     -4
+    ],
+    "m_XY": 8,
+    "c_xy": 50,
+    "c_XY": 194
+   },
+   {
+    "kind": "W",
+    "deg": 2,
+    "e": 1,
+    "ord_omega": -2,
+    "v_xy": [
+     0,
+     -4
+    ],
+    "m_xy": 4,
+    "v_XY": [
+     -8,
+     -4
+    ],
+    "m_XY": 8,
+    "c_xy": 50,
+    "c_XY": 194
+   }
+  ],
+  "d_xy": 15,
+  "Delta_inf_xy": 90,
+  "d_XY": 27,
+  "Delta_inf_XY": 324,
+  "mW_ge_2eW_plus_2_XY": true,
+  "d_XY_ge_2mu_plus_5": true,
+  "seconds": 1.0
+ },
+ {
+  "m0": 2,
+  "K": 2,
+  "R": "-3/4*u^4 + u",
+  "genus": 1,
+  "r": 6,
+  "mu": 12,
+  "B": 18,
+  "places": [
+   {
+    "kind": "E",
+    "deg": 3,
+    "e": 6,
+    "ord_omega": 5,
+    "v_xy": [
+     -1,
+     6
+    ],
+    "m_xy": 1,
+    "v_XY": [
+     -1,
+     6
+    ],
+    "m_XY": 1,
+    "c_xy": 16,
+    "c_XY": 37
+   },
+   {
+    "kind": "W",
+    "deg": 1,
+    "e": 4,
+    "ord_omega": -5,
+    "v_xy": [
+     0,
+     -7
+    ],
+    "m_xy": 7,
+    "v_XY": [
+     -14,
+     -7
+    ],
+    "m_XY": 14,
+    "c_xy": 152,
+    "c_XY": 593
+   },
+   {
+    "kind": "W",
+    "deg": 2,
+    "e": 4,
+    "ord_omega": -5,
+    "v_xy": [
+     0,
+     -7
+    ],
+    "m_xy": 7,
+    "v_XY": [
+     -14,
+     -7
+    ],
+    "m_XY": 14,
+    "c_xy": 152,
+    "c_XY": 593
+   }
+  ],
+  "d_xy": 24,
+  "Delta_inf_xy": 252,
+  "d_XY": 45,
+  "Delta_inf_XY": 945,
+  "mW_ge_2eW_plus_2_XY": true,
+  "d_XY_ge_2mu_plus_5": true,
+  "seconds": 7.8
+ }
+]

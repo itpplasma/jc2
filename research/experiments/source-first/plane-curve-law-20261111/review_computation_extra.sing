@@ -1,0 +1,49 @@
+// Independent reviewer checks not run by the author (Singular).
+// (1) In the ledger frame a Keller pair has deg T <= d = deg H, so T|C is the restriction of a
+//     polynomial of degree <= d.  For Family II (m0 = 2) the control's T has degree 32 (frame x,y)
+//     and 60 (frame X,Y) > d.  Is T|C_t nevertheless the restriction of a polynomial of degree <= d?
+//     {h - t} is a Groebner basis of a principal ideal; for a degree-compatible order the normal
+//     form has the minimal degree of all representatives of T mod (h - t).
+// (2) Missing primes of the PAIR (h1,T1), not only of the generic member.  With u = (x^3-1)^2 y + 1,
+//     s = x u one has h1 = s^3 - u^3 and T1 = F(s,u) homogeneous; C[s,u] is finite over C[h1,T1]
+//     (F(zeta,1) = R(zeta) != 0), so C[s,u] is the full normalization.  Compute the image of
+//     C^2_{x,y} restricted to each of the lines {u = 0} and {s = zeta u}: if it is finite, the line
+//     is a missing prime.
+LIB "elim.lib";
+ring r = 0,(x,y),dp;
+poly R = x - 3/4*x4;
+poly w = (x3-1)^2*y + 1;
+poly h1 = w^3*(x3-1);
+poly T1 = R*w^4;
+int tt = 2;
+poly nf1 = reduce(T1, std(h1 - tt));
+"(1) frame (x,y): d =", deg(h1), " deg T1 =", deg(T1), " min degree of T1|C_t =", deg(nf1);
+map sh = r, x - y2, y;
+poly h2 = sh(h1); poly T2 = sh(T1);
+poly nf2 = reduce(T2, std(h2 - tt));
+"(1) frame (X,Y): d =", deg(h2), " deg T2 =", deg(T2), " min degree of T2|C_t =", deg(nf2);
+// sanity: the normal form is congruent to T and has no monomial divisible by the leading monomial
+"    leading monomial of h2:", leadmonom(h2), "  NF - T2 in (h2 - t):", reduce(nf2 - T2, std(h2 - tt)) == 0;
+
+ring q = (0,a),(x,y,s,u),dp;
+minpoly = a2 + a + 1;      // a = primitive cube root of unity
+poly w = (x3-1)^2*y + 1;
+ideal graph = s - x*w, u - w;
+// line {u = 0}
+ideal I0 = graph, u;
+ideal E0 = eliminate(I0, xy);
+"(2) image of C^2 meeting {u=0}:"; E0;
+// lines {s = zeta^k u}
+ideal I1 = graph, s - u;    ideal E1 = eliminate(I1, xy);
+ideal I2 = graph, s - a*u;  ideal E2 = eliminate(I2, xy);
+ideal I3 = graph, s - a2*u; ideal E3 = eliminate(I3, xy);
+"(2) image of C^2 meeting {s=u}, {s=a u}, {s=a^2 u} (a^2+a+1=0):"; E1; E2; E3;
+"    dimensions (0 = finite set of points, so the line is a missing prime):", dim(std(E0)) - 2, dim(std(E1)) - 2, dim(std(E2)) - 2, dim(std(E3)) - 2;
+// images in the target: h1 = s^3 - u^3 vanishes on s = zeta u; T1 = F(s,u) = u^4 F(zeta,1)
+ring t2 = 0,(s,u,H,T),dp;
+poly F = s*u^3 - 3/4*s^4;   // u^(3m0-2) R(s/u), m0 = 2
+ideal G1 = H - (s3 - u3), T - F, s - u;
+"(2) target image of {s=u}:"; eliminate(G1, su);
+ideal G0 = H - (s3 - u3), T - F, u;
+"(2) target image of {u=0} (Gamma_E):"; eliminate(G0, su);
+quit;

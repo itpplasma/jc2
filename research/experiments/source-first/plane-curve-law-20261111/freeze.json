@@ -1,0 +1,53 @@
+{
+ "base_commit": "51d06110ac8a956872fecc82f8f1b55aed28720b",
+ "files": {
+  "delta_inf.log": "c00b8b1f0cf244983618b95b10725f7eb4e1205932b667616bf9eb63d2a70c45",
+  "delta_inf.sing": "80c884aad4cd5797888c165e8cfa3e02b7b68f0aeba7012d46ba1b1e24968ebe",
+  "delta_inf2.log": "f37a19690fef84fdf6edb665eb236342bfafc63cd0a88f51b2d1da7fdc4f9cad",
+  "delta_inf2.sing": "2aa60c19be3d7a286229b4c902f0ddf7b859830ae9294c94657068297a410cb3",
+  "family2.log": "4ece2ef93cc52b4ab6bf8d4f7ad62734d101ca1a93168565dfb915d296eda6d8",
+  "family2.py": "fa6681735a3d25ee1e802dc47f131f06b867d8cd496ede9bc9c58e870e148878",
+  "family2_1_2.json": "31026f265c38de45e18424e2eab108cf20a284bc912be3e4ef1ee03ccea302ff",
+  "family2_jacobians.log": "c7c63a0c0a107e5371f4bcf2f094f9114deda12580479e937d90fef71a023262",
+  "family2_jacobians.py": "0c568b3d65b35af620bfe69944465577e4936ce10bad81a379ca5870d862cb68",
+  "fibre_check.json": "45e29c535b540bccb4413e2f9f7f6314962d4903da05bda830f062258f44949a",
+  "fibre_check.log": "d2821ef77c1dde84e7dfe7c031fa1a543ee70dc0ded23329608d07d2e4ffc980",
+  "fibre_check.py": "d4c1dfd99ff2bec7825fb1a89727d4294d7a89b81b2f67a65ab925062c40547f",
+  "fibre_check_44.json": "19708dc894fde8da4556aa469d29f72f03202d9f8c3b788defe1da1c293129d5",
+  "fibre_check_44.log": "7a7735f576d3b6adf07c34fc1f0074175a1e3952db3159ebb11f00d75db0af1d",
+  "one_pencil_controls.json": "365e4a17aac30e5112ac617a915ef4ceb35a2f18545ff34e0b32db1b4b41d70d",
+  "one_pencil_controls.log": "ad72a46236504159afdc211d4a3400596b6ab0fcf882da561a6c35078be7c71b",
+  "one_pencil_controls.py": "7af95f4746aa1c8423aad078a82bf750dffb679b816fb95161e2e8135495a7f9",
+  "result.md": "2a04902bc44cd1d9f01c1864ca3cd69fcbca38058f3b4496ea4f8d33170aefed",
+  "seed_search.log": "76c30050c61493311ac8b04fcfe1f3ca00b7441be57810dd0b15d80e9b535eb4",
+  "seed_search.py": "b5df5ab06b14e21b2d1d5b53e384828433573352ce47281ab6ab8a4e6892af9d",
+  "shear_variants.json": "020222e1b6ff03c460e7e8d5b64999e107555f0d0f227b1515ec013e21cefb59",
+  "shear_variants.log": "cdcf20d80cbba3badccbf4e02e2fdd527aa1b1af264c8cc78fc0ad492d14412e",
+  "shear_variants.py": "ea97ab55475cdaa5fff106b941d903d7bbce90c05c2c8e1014338ebebf4090b0",
+  "submersion_control.json": "8e1e94fa9c84fa34de3a558a707024ccbbb74d8dd5401c8f0e245bda69404fc1",
+  "submersion_control.log": "5172de716277757760bfff47d6ea37648687f598e4c391cbf6ebc5372e572b00",
+  "submersion_control.py": "29285fed0abe4d87bc615feeb1eb2c1857fe86b72e7a692788a4914824c5b4ec"
+ },
+ "read_sources_at_freeze": {
+  "PLAN.md": "406fc2ad9b05cfc20990c0b9b897a8a20088ca179b75b5a108199f7a6c54ab80",
+  "docs/restriction-library.md": "9ca573943c3e540de6645841aa1fa22a67271cda88d84a2c2d597ced3600bac6",
+  "research/experiments/source-first/reciprocity-ledger-20261021/result.md": "64018e48c6c7336490a2fdbeb56aed2ade10cfd0f4193e40bd1957d28ea29bef",
+  "research/experiments/source-first/unconditional-realization-20261021/result.md": "cb569ea2cc452d4bcd8db3ddf27f8d475a76e1e75e04b9ec3ab41f21d8c42155",
+  "research/experiments/source-first/weighted-pole-descent-20261007/result.md": "4b273344871cf94f650def73a11facf47c588924be6645ea63b879203e98e7be",
+  "research/coord-20260922/cr1-valuative-tree-jacobian/proof.md": "b607f6bfd0b14e88d01cd7b64579f0ff5b5cd28bd1ff9f1bba99f8172f7fffc4"
+ },
+ "rerun": [
+  "python3 family2.py 1 2 > family2.log",
+  "python3 family2_jacobians.py > family2_jacobians.log",
+  "Singular -q delta_inf2.sing > delta_inf2.log",
+  "python3 one_pencil_controls.py > one_pencil_controls.log",
+  "python3 fibre_check.py > fibre_check.log",
+  "python3 fibre_check.py 4,4 > fibre_check_44.log",
+  "python3 shear_variants.py > shear_variants.log",
+  "Singular -q delta_inf.sing > delta_inf.log",
+  "python3 submersion_control.py > submersion_control.log",
+  "python3 seed_search.py > seed_search.log"
+ ],
+ "tools": "python3 + sympy (exact QQ); SageMath 10.10 function fields over QQ; Singular (hnoether.lib delta, normal.lib genus)",
+ "limits": "each run under 2 minutes on the workstation; family2 m0=3 fibre check timed out and was not run"
+}

@@ -1,0 +1,23 @@
+// Independent check of plane adjunction at infinity with Singular (no function fields).
+// Control c=n=3, frame (x,y): the fibre h1 = 2 with h1 = (x^3 y + 1)^3 (x^3 - 1), degree 15.
+// Top form x^12 y^3: the closure meets the line at infinity only at [0:1:0] and [1:0:0].
+// Expected (from the function-field computation): Delta_inf = 90, g = (14*13)/2 - 90 = 1.
+LIB "hnoether.lib";
+LIB "normal.lib";
+// chart y = 1 at [0:1:0], local coordinates (x,z)
+ring ra = 0,(x,z),ds;
+poly fa = (x3+z4)^3*(x3-z3) - 2*z15;   // F(x,1,z), F = homogenization of h1 - 2
+int da = delta(fa);
+"delta at [0:1:0]:"; da;
+// chart x = 1 at [1:0:0], local coordinates (y,z)
+ring rb = 0,(y,z),ds;
+poly fb = (y+z4)^3*(1-z3) - 2*z15;      // F(1,y,z)
+int db = delta(fb);
+"delta at [1:0:0]:"; db;
+"Delta_inf:"; da+db;
+// geometric genus of the affine curve (normal.lib), global ring
+ring rg = 0,(x,y),dp;
+poly f = (x3*y+1)^3*(x3-1) - 2;
+"genus:"; genus(f);
+"p_a - Delta_inf:"; 14*13 div 2 - (da+db);
+quit;

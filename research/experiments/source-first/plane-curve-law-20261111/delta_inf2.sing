@@ -1,0 +1,19 @@
+// Independent Singular check for family II, m0 = 2, frame (x,y):
+// fibre h1 = 2 with h1 = ((x^3-1)^2 y + 1)^3 (x^3-1), degree 24, top form x^21 y^3.
+// Expected from the function-field computation: Delta_inf = 252, genus 1 = 253 - 252.
+LIB "hnoether.lib";
+LIB "normal.lib";
+ring ra = 0,(x,z),ds;                       // chart y = 1 at [0:1:0]
+poly fa = ((x3-z3)^2 + z7)^3*(x3-z3) - 2*z24;
+int da = delta(fa);
+"delta at [0:1:0]:"; da;
+ring rb = 0,(y,z),ds;                       // chart x = 1 at [1:0:0]
+poly fb = ((1-z3)^2*y + z7)^3*(1-z3) - 2*z24;
+int db = delta(fb);
+"delta at [1:0:0]:"; db;
+"Delta_inf:"; da+db;
+ring rg = 0,(x,y),dp;
+poly f = ((x3-1)^2*y+1)^3*(x3-1) - 2;
+"genus:"; genus(f);
+"p_a - Delta_inf:"; 23*22 div 2 - (da+db);
+quit;
