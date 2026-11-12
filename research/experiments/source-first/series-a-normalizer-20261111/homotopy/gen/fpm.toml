@@ -1,0 +1,19 @@
+name = "gen_series_a"
+version = "0.1.0"
+description = "Derives the coefficient equations of (III) with fortsym and writes ../src/generated/series_a_terms.f90"
+
+[build]
+auto-executables = true
+auto-tests = false
+
+[fortran]
+implicit-typing = false
+source-form = "free"
+
+[dependencies]
+fortsym = { git = "https://github.com/lazy-fortran/fortsym.git", rev = "dbaa8e319ac5343e8c12a7938ca6a233d672a682" }
+
+[[executable]]
+name = "gen_series_a"
+source-dir = "app"
+main = "gen_series_a.f90"

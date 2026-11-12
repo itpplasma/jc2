@@ -1,0 +1,15 @@
+name = "series_a_homotopy"
+version = "0.1.0"
+description = "All solutions of the series-A equation (III) by monodromy and parameter homotopy"
+
+[build]
+auto-executables = true
+auto-tests = true
+
+[fortran]
+implicit-typing = false
+source-form = "free"
+
+[dependencies]
+fortnum = { git = "https://github.com/lazy-fortran/fortnum.git", rev = "83bd9312a3159c5a98a323243d6b43d44781bd5a" }
+openmp = "*"

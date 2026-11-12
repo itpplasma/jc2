@@ -294,6 +294,14 @@ this series at some index `2^j`. In the data it leaves at j = 0 (d odd, via
 never later. For the Keller system `u_1 = k_1 = u_2 = k_2 = -3`, so it would have to
 leave at `j >= 2`.
 
+Added later (coordinating task): the exact parametrization for d = 7
+(msolve over Q on the cluster, 264 solutions, the same number as the complete
+homotopy computation in `../homotopy/`; log
+`../higher-n/structure_g_exact_d7_cluster.log`) gives v(U'(0)) = -1 on 216
+solutions and -7/6 on 48. So (U1) holds at d = 7, but the uniform value -1 for
+odd d, and with it (U2) in the form "one zero of smallest absolute value at
+|r| = 1/2", fails: the 2-adic picture at d = 7 has a second type of solution.
+
 ## 7. Is Conjecture C (no solution of (III) has g'(0) = 0) within reach?
 
 By the 2-adic route: it is reduced to (U1), a statement on one valuation, with clean
