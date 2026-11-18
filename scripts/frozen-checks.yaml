@@ -4276,6 +4276,99 @@ TARGET_INFINITY_SOURCE_GAP_20261007:
   provenance: independent-reconstruction-and-controller-replay
   result: PASS
 
+WRIGHT_DEGREE_EIGHT_AND_REAL_SIGN:
+  cap_seconds: 150
+  command:
+  - sage -python research/experiments/source-first/series-a-normalizer-20261111/degree-eight/check.py
+  cwd: .
+  date: '2026-11-18'
+  expect: All seven degree-eight charts are empty in characteristic 59
+  files:
+    research/experiments/source-first/series-a-normalizer-20261111/degree-eight/check.py: 1895ae1395716f276418e43d25828cbc852815a93238a0af8018c026b27b355d
+    research/experiments/source-first/series-a-normalizer-20261111/degree-eight/real-embeddings.md: ed96f5ed64293d450d5d70d27abdd9f26c7f60b78fee53e865eeb025ce60ca99
+    research/experiments/source-first/series-a-normalizer-20261111/degree-eight/result.md: 78adb1e2bdfcddd0b49ab70232f5890280e12c6233c7180a2933ca371d980edc
+    research/experiments/source-first/series-a-normalizer-20261111/degree-eight/review.md: d846723624f5113201ddba2897caff39df76302473d99d23e05f56a2ed28af55
+  provenance: gate-run
+  result: PASS
+  seconds: 64.04
+
+WRIGHT_QUADRATIC_COEFFICIENT_FINITENESS:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/series-a-normalizer-20261111/coefficient-finiteness/check.py
+  cwd: .
+  date: '2026-11-18'
+  expect: Verified the degree-one eliminant
+  files:
+    research/experiments/source-first/series-a-normalizer-20261111/coefficient-finiteness/check.py: 7b5a6f5ab38cc4e40cf1309c1a983f8c25d1ae76f50999b95a0030db5556a59c
+    research/experiments/source-first/series-a-normalizer-20261111/coefficient-finiteness/result.md: 39ce4fb4b1667793c911d50da867ee99ad2bc5816d16f670871f055b6ca1c1d7
+    research/experiments/source-first/series-a-normalizer-20261111/coefficient-finiteness/review.md: d4fe82a1ca84c0260e5f5a46583a2d204ddf02dab50b6b22042b0388cebbfa33
+  provenance: gate-run
+  result: PASS
+  seconds: 0.2
+
+WRIGHT_TRINOMIAL_MIDDLE_EQUATIONS:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/series-a-normalizer-20261111/trinomial/check.py
+  cwd: .
+  date: '2026-11-18'
+  expect: The limiting multiplier is positive
+  files:
+    research/experiments/source-first/series-a-normalizer-20261111/trinomial/check.py: b16f3d637955d77990fc212c889df94b4a01898b0e7940aa367b23a0b7b34efc
+    research/experiments/source-first/series-a-normalizer-20261111/trinomial/result.md: b6e4133fc25a97c77901eb175a3339e7e2f29eaeb35eb1fd7e7566e1263549c1
+    research/experiments/source-first/series-a-normalizer-20261111/trinomial/review.md: c58edfbb5bbd8caa842d1fcada03d364e5bd80c4348980517658d40048bdf076
+  provenance: gate-run
+  result: PASS
+  seconds: 0.21
+
+WRIGHT_QUADRATIC_SPARSE_SHEAR:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/source-first/series-a-normalizer-20261111/sparse-shear/check.py
+  cwd: .
+  date: '2026-11-18'
+  expect: The normalized top coefficients satisfy
+  files:
+    research/experiments/source-first/series-a-normalizer-20261111/higher-n/notes.md: 7079af7d5066737069019c701a8cc3309e1202d54d17759351f259c313f1fc95
+    research/experiments/source-first/series-a-normalizer-20261111/result.md: 5d7e57061a17d800aee8b7f3a1339271fd7ebb02b17d311e9d72ed8b428a3faa
+    research/experiments/source-first/series-a-normalizer-20261111/sparse-shear/check.py: 04b6002cac8056e20177e9b50d6ca09feefcae0bced87f428956796e5bcb767c
+    research/experiments/source-first/series-a-normalizer-20261111/sparse-shear/result.md: 10bcf09d760b692fc1778ed0e9c93289dffc0fdc0fd43d2bfec16f9bcdb1decd
+    research/experiments/source-first/series-a-normalizer-20261111/sparse-shear/review.md: ce04337797bc94a059cf4636a8f6a9f652a392a4f1139c390754ce50564d22e3
+  provenance: gate-run
+  result: PASS
+  seconds: 0.35
+
+FIRST_BINOMIAL_BRANCH_RAMIFICATION_20261118:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/cross-library/first-binomial-branch-20261118/check.py
+  cwd: .
+  date: '2026-11-18'
+  expect: Verified ramification, conjugate contacts and the five-sheet comparison
+  files:
+    research/experiments/cross-library/first-binomial-branch-20261118/check.py: 30455d795ab2f31467484076b650887f4b6cbbbac8ede16f1bbc127e5eb83219
+    research/experiments/cross-library/first-binomial-branch-20261118/result.md: 06b30ce1336bfdb4d4db03a4674b9edda5c249d79784850a2723f9f507601f6f
+    research/experiments/cross-library/first-binomial-branch-20261118/review.md: f1786eb1f10fd91b64aec86479cd890b70d2b94d15bbaa2f246fecbe230572d3
+  provenance: gate-run
+  result: PASS
+  seconds: 0.3
+
+FORCED_RAMIFIED_SOURCE_DIRECTION_20261117:
+  cap_seconds: 120
+  command:
+  - python3 research/experiments/cross-library/forced-ramified-direction-20261117/check.py
+  cwd: .
+  date: '2026-11-17'
+  expect: Verified the genus-two chart, the weighted degree comparison and both inverse compositions
+  files:
+    research/experiments/cross-library/forced-ramified-direction-20261117/check.py: 9518a462489e3be37c595adcbfb4845e9fe9e088ea17797b6a08d611f693e137
+    research/experiments/cross-library/forced-ramified-direction-20261117/result.md: 088e22b500fbd02853aa1cc5274b115232fff9e12bef3c50b7328df914aa2cbb
+    research/experiments/cross-library/forced-ramified-direction-20261117/review.md: 2b03f2560429dc61e21ecd6430322f139a2fe87503a797a3f425c4a72e700826
+  provenance: gate-run
+  result: PASS
+  seconds: 0.29
+
 MIXED_COFACTOR_POLYNOMIAL_COST_20261007:
   cap_seconds: 120
   command:

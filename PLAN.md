@@ -45,6 +45,7 @@ Summary of rows that bind every counterexample (library row IDs in brackets):
 | mu<=(1-1/K) deg P deg Q, Chau multiplicity M'<=K-1 | every counterexample | pass (Opus-only review) | A3 |
 | no output of u-degree 2 or 3 in any coordinate system | every coordinate system | pass | A4 |
 | balanced affine missing primes excluded | every E, every frame | reviewed | C1 |
+| one linear coordinate has poles only on affine missing curves with a>M and e>=a-M+1, and has at least one pole | every source frame minimizing deg P + deg Q | [reviewed](research/experiments/cross-library/forced-ramified-direction-20261117/review.md) | [C23](research/experiments/cross-library/forced-ramified-direction-20261117/result.md) |
 | mixed frame (-M,a): e>a-M (archived R30 unit-coordinate; Theorem B extends it) | per mixed frame | pass | C2 |
 | weighted pole descent e<=M(deg G-3), descent to mixed frames | E-dependent frame | reviewed | C3 |
 | sharp noncoprime layer: image singular at gamma(0) (PR #38); selected branch singular, A_(d-1) germ, ell>e (author-only) | per mixed frame | two derivations / author-only | C4, Cc10 |
@@ -58,9 +59,13 @@ Summary of rows that bind every counterexample (library row IDs in brackets):
 | no Newton edge of P of slope 1 | every Jacobian pair | literature | B8 |
 | carrier/profile exclusions and conditional results | named carriers / open premises | various | library sections A-G, conditional rows |
 
-Survivors (frontier): unequal mixed-sign E profiles, positive-sum W rows,
-resonant negative-sum poles, and every degree above 125 consistent with the
-rows above. Known errors and status tensions are listed in the library.
+Every surviving distribution in a minimizing frame contains an affine missing
+curve with a>M. If the (1,-2)-weighted tops in distinguished coordinates X,Y
+are powers of X(X²Y-1) up to constants, both outputs at five or six sheets
+belong to Wright's ring and the cluster X²Y→1 has index two.
+[Proof and other weights](research/experiments/cross-library/first-binomial-branch-20261118/result.md).
+Other resonant cofactor poles and the degree pairs
+consistent with the rows above remain open.
 
 ## 3. Refuted or parked bridges
 
@@ -310,8 +315,26 @@ fibration with 2 deg_r P != 3 deg_r Q, for n<=3 (reviewed; exact Groebner
 bases) and n<=7 (reviewed, PASS; reduction modulo p of the weighted-homogeneous
 conditions with a lifting argument, n<=6 reproduced independently; logs in
 [higher-n](research/experiments/source-first/series-a-normalizer-20261111/higher-n/)).
-No survivor of section 2 changes: n<=3 was known, and the link of n>=4 to
-actual counterexamples is the unreviewed entry hypothesis or GGV's theorem.
+For the quadratic output in the first normal form, every rational mate
+forces the cubic-mate equations. These exclude every one-term and two-term
+shear in all degrees and give a necessary condition on the exponents of
+longer shears. [Proof](research/experiments/source-first/series-a-normalizer-20261111/sparse-shear/result.md).
+In unbounded degrees, the slope −3 can satisfy every top
+coefficient equation and all equations below degree n/7 simultaneously.
+[Trinomial exclusion and remaining middle equations](research/experiments/source-first/series-a-normalizer-20261111/trinomial/result.md).
+For each shear degree the full equations permit only finitely many normalized
+shears, all with algebraic coefficients.
+[Coefficient finiteness](research/experiments/source-first/series-a-normalizer-20261111/coefficient-finiteness/result.md).
+Guccione, Guccione and Valqui report solving degrees 2, 3 and 4 of their
+polynomial $q_1$. On the branch studied here $q_1=2r\beta$, so these
+are shear degrees 1, 2 and 3. [Their calculation, §3.5](https://arxiv.org/pdf/1310.8249v3#page=9).
+The reversed coefficient equations extend the exclusion on this branch
+through shear degree eight for all complex coefficients. Degree nine is the
+first open case. Over totally real coefficient fields only degrees of the
+form 3m²−1 survive, beginning at eleven.
+[Degree eight](research/experiments/source-first/series-a-normalizer-20261111/degree-eight/result.md) · [Real embeddings](research/experiments/source-first/series-a-normalizer-20261111/degree-eight/real-embeddings.md).
+Transfer of these exclusions to counterexamples specified only by total
+degrees requires the entry hypothesis or GGV's theorem.
 Open: the first kind for all n and the second kind beyond n=3 (reported by
 GGV for n<=3, recomputed here exactly for n<=3; modulo two primes for n=4,
 which is evidence only); by GGV 2013, Theorem 2, these
@@ -383,11 +406,11 @@ reviews REPAIR, descent unreviewed as a proof). Triage of the GGHV survivors
 with maximal degree in [125, 150]
 ([packet](research/experiments/cross-library/survivors-125-150-20261111/result.md);
 reviews REPAIR): no pair is excluded unconditionally.
-Refuted bridge: no law about one generic level curve can exclude a
-mixed-sign missing prime, because explicit non-Keller pairs have level
-curves with every single-curve datum of a Keller level curve
-([packet](research/experiments/source-first/plane-curve-law-20261111/result.md);
-reviews REPAIR).
+An everywhere submersive polynomial h has genus-two fibres h=c for c nonzero,
+each with a degree-six unramified affine map given by a second polynomial T.
+The pair has a ramified missing curve and J(h,T)=-6h^3. These fibre data coexist
+with Jacobian zeros on h=0. [Earlier fibre examples](research/experiments/source-first/plane-curve-law-20261111/result.md)
+and [reviewed genus-two example](research/experiments/cross-library/forced-ramified-direction-20261117/result.md#a-positive-genus-submersion-for-comparison).
 
 Global mechanisms from other fields (strategy; status of prior use in brackets; full inventory with literature to verify in [global mechanism ideas](docs/global-mechanism-ideas-20261021.md)):
 
@@ -436,8 +459,8 @@ step 4 is not admitted before step 3 exits.
    [plane-curve packet](research/experiments/source-first/plane-curve-law-20261111/result.md)
    (needs more than one level curve), automorphisms of unrestricted degree
    (must not be excluded) and the three-variable control;
-   (ii) the cheap falsifier left open there: an (h, T) control of genus >= 1
-   whose pencil has no critical points;
+   (ii) the [genus-two submersion](research/experiments/cross-library/forced-ramified-direction-20261117/result.md#a-positive-genus-submersion-for-comparison)
+   supplies the requested positive-genus fibre test.
    (iii) the weakest law that reads the pair rather than one level curve
    (degree of the image curve of the missing prime; Keller along the missing
    prime across all members of the pencil), run through (i) before any proof;
@@ -447,8 +470,7 @@ step 4 is not admitted before step 3 exits.
    (|g'(0)| > sqrt(3)/2) by continuation in kappa, which would settle the first
    kind of GGV's normal form for all n. Finite exclusions ((140,56) for m >= 3,
    survivors in [125,150], n = 5 of the second kind) are not prioritized.
-   Candidate formalisms in order: plane-curve genus (single-curve form
-   refuted, see (i)-(iii)), Parshin
+   Candidate formalisms in order: plane-curve genus (fibre tests above), Parshin
    two-dimensional residues on a compactification of Spec A (queued), log BMY
    at the step where the source plane enters (after the Jelonek one-place
    statement is verified).

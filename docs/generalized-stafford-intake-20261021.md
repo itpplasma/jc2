@@ -61,3 +61,28 @@ mixed frame `v(X-F(Y))=v(X)<0` for every polynomial F, so the leading-ratio
 test has no cancellation parameter
 ([pole-ratio test](../research/experiments/source-first/pole-ratio-compatibility-20261021/result.md)).
 This transfer is parked.
+
+## 4. Two components of a fibre in Wright's ring
+
+Fix the first output $P$ and seek a rational $T$ with
+$P_xT_y-P_yT_x=1$. Corrections by a rational function of $P$ have the
+same principal part on every component of $P=c$. For $h=x(x^2y-1)$,
+the mate $1/(2x^2)$ has principal part $1/(2h^2)$ on $x=0$ and is
+regular on $x^2y=1$. Every rational mate differs from it by a function
+of $h$, since $\mathbb C(x,y)=\mathbb C(h)(x)$. The two components of
+$h=0$ therefore rule out a polynomial mate for $h$.
+
+Kaliman's target change keeps
+both outputs in Wright's ring and allows every affine fibre of $P$ to be
+irreducible. If the boundary has nonconstant image, $P$ can also be
+chosen nonconstant there. Under these hypotheses any rational solution
+gives a polynomial solution in Wright's ring.
+
+The Briançon double cover gives a smooth first output in this ring with
+every affine fibre irreducible, even in a six-sheet comparison pair with
+the prescribed binomial leading forms and transverse order two. Its
+generic-fibre differential has a single double pole on a genus-two curve
+and admits no rational primitive.
+Thus the proposed gluing test leaves rational existence open even when
+there is no pair of affine components to compare.
+[Proof and five-sheet calculation](../research/experiments/source-first/series-a-normalizer-20261111/fibre-gluing.md) · [Independent audit](../research/experiments/source-first/series-a-normalizer-20261111/fibre-gluing-review.md)
