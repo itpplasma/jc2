@@ -6,6 +6,8 @@ execution:
 ---
 # JC2 plan: current state, shared gap, next steps
 
+Programme status across all branches: [symplectic-rigidity-programme](https://gitlab.tugraz.at/plasma/proj/symplectic-rigidity-programme/-/blob/main/PLAN.md).
+
 ## 1. Target and rules
 
 The goal is [`docs/target.md`](docs/target.md): for every P,Q in C[x,y] with
