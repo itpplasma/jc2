@@ -6,7 +6,7 @@ execution:
 ---
 # JC2 plan: current state, shared gap, next steps
 
-Programme status across all branches: [symplectic-rigidity-programme](https://gitlab.tugraz.at/plasma/proj/symplectic-rigidity-programme/-/blob/main/PLAN.md).
+Programme status across all branches: [symplectic-rigidity-programme](https://github.com/itpplasma/symplectic-rigidity-programme/blob/main/PLAN.md).
 
 ## 1. Target and rules
 
