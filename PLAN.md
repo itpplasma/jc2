@@ -401,6 +401,12 @@ that the analogous bound holds at every tested kappa > 1/2 and fails for
 kappa < 1/2
 ([Conjecture D note](research/experiments/source-first/series-a-normalizer-20261111/conjecture-d/attempt.md),
 author-only).
+Replacing 2/3 by kappa and imposing g1 = 0 gives a finite Keller locus in kappa
+for each degree. For d <= 6 (112 values) it lies in |kappa - 1/4| < 1/4,
+i.e. Re(1/kappa) > 2, while (III) has Re(1/kappa) = 3/2
+([Keller locus](research/experiments/source-first/series-a-normalizer-20261111/kappa-keller-locus/result.md),
+computed, author-only). Conjecture E, Re(1/kappa) > 2 for every Keller
+solution, implies C. Its boundary passes through kappa = 1/2, where g1 = -1.
 Correction to the second kind (mu3 != 0): GGV's printed initial condition
 (3.9) is wrong, and q1''(0) is a free parameter
 ([second-branch packet](research/experiments/source-first/ggv-second-branch-20261111/result.md);
