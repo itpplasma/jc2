@@ -156,6 +156,14 @@ section-5 families do not reach. All reviewed theorems pass the consistency gate
 The repository's open ideas are therefore not finite-local; the gap is the
 global input itself.
 
+## Discriminant of the forced coordinate · 11 December
+
+Parked. The discriminant of the C23 forced coordinate over ℂ(P,Q) reproduces
+the genus formula and leaves the collision term free. Its by-product, that
+output degrees on every affine line are k_L (r,s) with r:s = deg P : deg Q,
+follows from the Jacobian identity alone and holds for automorphisms, so it
+removes no source. [Proof and automorphism test](research/experiments/cross-library/line-degree-ratio-20261211/result.md)
+
 ## 4. The shared gap
 
 Every surviving route stops at the same implication. At a mixed-sign missing
