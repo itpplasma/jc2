@@ -230,6 +230,9 @@ identify exactly where the nonconstant Jacobian changes its residue.
 
 ## 5. Poles of power sums
 
+**Status: REFUTED** — [lane-20261212-cartier-power-sum-obstruction.md](lane-20261212-cartier-power-sum-obstruction.md).
+Cartier commutes with field trace and Poincaré residue, but on any branch \(E\) with \(v_E(x)=-M<0\) and \(v_E(y)=a>0\), every regular polynomial \(G\in\mathbb C[x,y]\) of restriction degree \(r_E\) satisfies \(\deg_w(G)\ge(w_1 a+w_2 M)r_E\ge(w_1+w_2)r_E\) for all positive weights \((w_1,w_2)\) (proved via \(\widetilde G(T,Y)=T^{d_w}(G(T^{-w_1},YT^{-w_2})-c)\)). At every pole of the forced coordinate (\(a>M\ge1\)), \(\deg_w(g(P,Q))\ge(2w_1+w_2)r>(w_1+w_2)r\) (and \(d\ge 3r>2r\)), so no lift \(g\) can ever achieve the required Cartier ratio \((w_1+w_2)r>d_w\).
+
 **Gap.** Let \(P,Q\in\mathbb C[x,y]\) satisfy \(P_xQ_y-P_yQ_x=1\). Exclude a finite pole of the sum of \(x^k\) over a generic fibre \((P,Q)=(p,q)\), for every positive integer \(k\).
 
 **Claim.** Seek an obstruction from the cost of prescribing one residue
