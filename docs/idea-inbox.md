@@ -126,6 +126,10 @@ root polynomial on the pencil parameter.
 
 ## 3. Polynomial division on the space of source lines
 
+**Status: REFUTED (single-pivot residue test)** — [lane-20261212-source-line-euclidean.md](lane-20261212-source-line-euclidean.md).
+Confirmed the constant-remainder-degree conjecture for all automorphisms of \(\mathbb C^2\) (explicitly through deg-12 alternating shears and via Jung--van der Kulk).
+Refuted the single-pivot residue test on \(P=x+x^2 y\): polynomial row additions \(A(X,s,t)(p_X,p_s)\) kill the pole in \(JC\) at \(s=0\) (already at \(A=2t\)) and kill \(\operatorname{curl}(\text{row }2)\) to \(O(s^N)\) (explicit \(A_1,A_2\) for \(O(s),O(s^2)\), and exact polynomial solutions at \(t=1\) through \(O(s^4)\)). Any proof via this chain requires global polynomiality/degree bounds across all \(s\), not a local residue at one moving pivot.
+
 **Priority above 2. Claim to test.** On a generic slope \(t\) write
 \(p=P(X,tX+s), q=Q(X,tX+s)\), where \(s\) is the intercept. Run the
 Euclidean algorithm in \(X\) on \((p_X,p_s)\) over \(\mathbb C(t,s)\).
