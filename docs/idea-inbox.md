@@ -493,6 +493,9 @@ some (\delta>0) suffices. Check the exponent on the local model
 
 ## Blind2 B1
 
+**Status: WALL** — [lane-20261212-blind2-B1-B3.md](lane-20261212-blind2-B1-B3.md).
+\(M=A[s^{\pm1}]/(D-s)\) (\(s=t^{-1}\)) and \(E\) on \(M\) give twisted cohomology: \(\ker(E|_M)=0\) for every Keller pair (Gauss-Manin \(H^{-1}=\mathbb{C}[P]\)), so a counterexample has no horizontal class. \(\operatorname{coker}(E|_M)=0\) is equivalent to \(b_1\) of the generic \(P\)-fibre being zero, the known generic-fibre reformulation.
+
 **Claim (rank 1).** It suffices to kill the kernel of a transverse derivative on a polynomial quotient with a time parameter.
 
 **Mechanism.** Put A = C[x,y], E = −P_y ∂x + P_x ∂y and let t be an indeterminate. The planar determinant makes D,E commuting derivations dual to dP,dQ. Set M = A[t]/(1−tD)A[t] as a vector space. Then E acts on M. The class of f in A vanishes precisely when its unique formal preimage
@@ -505,6 +508,9 @@ terminates. In fact it suffices to kill the classes of x,y. In M one has [f] = t
 
 ## Blind2 B2
 
+**Status: REFUTED** — [lane-20261212-blind2-B1-B3.md](lane-20261212-blind2-B1-B3.md).
+The properness reduction is correct, but Orevkov's \(\mu=21\) index-one immersion has a dicritical \(E_6\) (\(m=0,d=60\)) and satisfies \(d_i\ge0\), \(r_i\ge0\) and, after resolving base points, every morphism condition of the test. Boundary numerics and pencils cannot exclude dicriticals.
+
 **Claim (rank 2).** A global intersection obstruction to a boundary component mapping onto an affine curve would imply completeness.
 
 **Mechanism.** Resolve the map (P,Q) between projective planes by blowing up the source boundary. Write F for the resulting morphism, B_i for the boundary curves, H for the target line at infinity and m_i for its pullback multiplicities. Write k_i for the orders of dx ∧ dy. Initially k = −3. A blowup adds 1 to the sum of the orders through its centre. Since dx ∧ dy = dP ∧ dQ, the ramification divisor has coefficients r_i = k_i + 3m_i. For each B_i the number
@@ -516,6 +522,9 @@ is nonnegative and vanishes exactly for contracted curves. A curve with m_i = 0 
 **Cheapest test.** Enumerate small blowup trees with no contracted boundary (−1)-curve. Impose r_i ≥ 0, d_i ≥ 0 and Σ m_i d_i equal to the mapping degree. For surviving trees check that two general line sections restrict to a base-point-free pencil of the prescribed degrees on the entire boundary, including compatibility at nodes.
 
 ## Blind2 B3
+
+**Status: WALL** — [lane-20261212-blind2-B1-B3.md](lane-20261212-blind2-B1-B3.md).
+The chord identities are correct, and constant direction on a component is impossible (period lemma, dimension-free). The target "direction constant" is therefore equivalent to injectivity. The rational Keller map \((x^2,y/(2x))\) on \(x\ne0\) has every local property used and a nonconstant direction.
 
 **Claim (rank 3).** Injectivity follows if a certain family of pairs of planar polynomials generates the unit ideal over the ring of chord parameters.
 
