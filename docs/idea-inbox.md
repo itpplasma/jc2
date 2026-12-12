@@ -323,3 +323,35 @@ flat subsystem still needs a monodromy argument for fixed vectors.
 cover with four branch values obtained by intersecting moving lines
 with a plane quartic. If either has full rank, the velocity law alone
 fails. Require an additional relation from the polynomial source.
+
+## 8. Distinct inverse points
+
+**Gap.** Let \(F\) be a polynomial self-map of the complex affine plane with
+constant Jacobian determinant one. Exclude two distinct points with
+the same image.
+
+**Claim.** On a component of the ordered distinct-pair surface
+\(F(z)=F(w)\), seek polynomial area-preserving source coordinates
+in which the displacement \(d=w-z\) is dominant and finite over
+a punctured neighborhood of zero.
+
+**Mechanism.** The midpoint \(m=(w+z)/2\) obeys
+\(d m_1\wedge d d_2+d d_1\wedge d m_2=0\) by equality of the two
+area forms. Thus over displacement space the midpoint is locally a
+rotated gradient. Finiteness off zero would extend the elementary
+symmetric functions of each midpoint coordinate across zero by
+Hartogs. Bounded roots then give a finite diagonal limit, forbidden
+by local invertibility.
+
+**First unproved implication.** Control divisorial escape of the midpoint
+over curves through zero. Under the shear \(y\mapsto y+x^N\) the second
+displacement gains
+\((m_1+d_1/2)^N-(m_1-d_1/2)^N\).
+Compare orders on every escaping divisor, including new ones produced
+by cancellation. Use the closed one-form to constrain the leading
+coefficient of \(m_2\) when the first midpoint coordinate has a pole.
+
+**Cheapest falsifier.** On the graph of the area-preserving rational
+translation \((x,y)\mapsto(x,y+1/x)\), apply two transverse shears.
+Check whether a curve of escaping midpoints through zero survives.
+This tests the shear argument without a common polynomial output.
