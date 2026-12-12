@@ -123,3 +123,63 @@ uses critical values on a fixed nonproper curve. Here the roots live
 on source lines and move with the target pencil. G8 gives exactness
 on an output fibre. It does not impose the affine dependence of the
 root polynomial on the pencil parameter.
+
+## 3. Polynomial division on the space of source lines
+
+**Priority above 2. Claim to test.** On a generic slope \(t\) write
+\(p=P(X,tX+s), q=Q(X,tX+s)\), where \(s\) is the intercept. Run the
+Euclidean algorithm in \(X\) on \((p_X,p_s)\) over \(\mathbb C(t,s)\).
+Conjecture that the degrees of the successive remainders stay constant
+at every finite intercept for a Keller pair. Even the first drop would
+suffice in a source frame minimizing the sum of the output degrees.
+
+**Reason for the target.** Put \(d=\deg P\) and let \(h(t),g(t)\) be
+the homogeneous parts of degrees \(d,d-1\) evaluated at \((1,t)\).
+The coefficient of \(X^{d-2}\) in \(p_s-h'p_X/(dh)\) is
+\[
+ s\left(h''-\frac{(d-1)(h')^2}{dh}\right)
+ +g'-\frac{(d-1)h'g}{dh}.
+\]
+If the top is not a power of one linear form, the slope of this affine
+function of \(s\) is nonzero for generic \(t\). Its zero forces a drop.
+In the [C23 frame](../research/experiments/cross-library/forced-ramified-direction-20261117/result.md)
+a pure power would have to be the forced direction to power \(d\).
+At a pole of that direction it would have strictly larger pole order
+than every lower term, impossible for an output regular there.
+
+**Mechanism.** Keep the two rows together during column operations.
+Use the derivation \(D=\partial_t-X\partial_s\). For the matrix \(J\)
+with rows \((p_X,p_s),(q_X,q_s)\), write \(E_{21}\) for the matrix
+unit with entry 1 at row 2, column 1. Then
+\[
+ DJ=JE_{21},\qquad \det J=\kappa,\qquad
+ \partial_s J_{i1}=\partial_X J_{i2}.
+\]
+For each accumulated column operation \(C\), transport the first
+equation to \(JC\) with connection
+\(C^{-1}(E_{21}C+DC)\). At a pole \(s=s_0(t)\) of a quotient,
+\(D(s-s_0)=-X-s_0'\) raises the pole order on differentiation.
+Track its principal part through the next pivot, including the second
+row fixed by the determinant and the two equality-of-mixed-derivative
+conditions. The endpoint after reduction has first row \((1,0)\)
+after normalization and second entry \(\kappa\) in the other row.
+
+**First gap.** Rule out cancellation of all moving poles in a complete
+chain with both rows exact. A polynomial product alone permits cancellation.
+Compute the transition between the generic chain and the shorter
+specialized chain at the first zero. Seek a nonzero residue in the
+second-row curl after imposing the first-row curl. Allow addition of
+an arbitrary polynomial multiple of the first row to the second before
+testing its curl.
+
+**Cheapest falsifier.** Use \(P=x+x^2y\). Its row admits the polynomial
+completion \((-4y^2,1-2xy)\) of determinant one. The second row fails
+the curl equation. Check whether a polynomial row addition kills the
+proposed residue at the moving pivot. If it does, discard the single-pivot
+test. Check the full degree sequence on alternating triangular automorphisms.
+
+**Library difference.** R19 retains a congruence on one polar curve.
+The [line-degree result](../research/experiments/cross-library/line-degree-ratio-20261211/result.md)
+tracks the two outputs themselves. This proposal tracks specialization
+of the entire gradient division chain with a second exact row. The
+finite-order controls in packet 1 do not have constant determinant.
