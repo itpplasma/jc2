@@ -66,6 +66,19 @@ discards these factors.
 
 ## 2. A moving critical-value equation for the inverse branches
 
+**Status: WALL** — [lane-20261212-moving-critical-values.md](lane-20261212-moving-critical-values.md).
+Verified exact identities \(H_t=Q(r,Y)\), \(Q_X(r,Y)=-\kappa/H_Y\),
+\(r_t=-H_Y H_{tt}/\kappa\), generic squarefreeness of \(P_X+tQ_X\) (from
+\(\gcd(P_X,Q_X)=1\)), and the frozen-principal-part corollary (bounded \(H\)
+forces \(r_t=O(Y^{-1-\alpha})\), so \(r_0(Y)\) is \(t\)-independent).
+Confirmed split clusters with unbounded \(H,H_t\) on \(F_1,F_3\).
+Wall: in generic linear coordinates, a missing prime \(E\) has linear
+translation \(r_0(Y)=c_E Y\) while target-infinity roots have a different slope
+\(c_W Y\ne c_E Y\) (by C23); the Packet 1 polynomial family realizes a split
+bounded-\((H,H_t)\) cluster with exact affine \(t\)-dependence and
+\(r_t=-H_Y H_{tt}/\kappa+O(Y^{-N/2})\) to arbitrary order \(N\). Closing the
+gap requires a global coupling between bounded and unbounded clusters.
+
 **Claim to test.** In generic linear source coordinates \(X,Y\), scale
 \(P\) to be monic of degree \(d\) in \(X\), and write \(\kappa\) for
 the resulting Jacobian. Seek to show that polynomial evolution in
