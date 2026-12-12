@@ -183,3 +183,38 @@ The [line-degree result](../research/experiments/cross-library/line-degree-ratio
 tracks the two outputs themselves. This proposal tracks specialization
 of the entire gradient division chain with a second exact row. The
 finite-order controls in packet 1 do not have constant determinant.
+
+## 4. Escaping inverse branches
+
+**Gap.** Let \(P,Q\in\mathbb C[X,Y]\) have Jacobian determinant one.
+Exclude a convergent Laurent series arc with \(Y=s^{-m}\), integer
+\(m>0\), and \(X=X(s)\) meromorphic at zero on which both outputs
+are bounded. A linear change of source coordinates of determinant one
+may be made before choosing the arc.
+
+**Claim to test.** After a generic source rotation, the coefficient of
+\(Y^{-1}\) in the inverse Bézout matrix below is polynomial in the
+target values. This would exclude escaping branches.
+
+**Mechanism.** For generic target \((p,q)\) set \(f=P-p,g=Q-q\),
+\(d=\max(\deg P,\deg Q)\), \(v(X)=(1,X,\ldots,X^{d-1})^T\).
+Define \(B(Y)\) by
+\[
+ v(X)^TBv(Z)=\frac{f(X)g(Z)-f(Z)g(X)}{X-Z}.
+\]
+At a simple isolated common root, with distinct fibre ordinates,
+\(Bv=0\) and \(v^TB_Yv=1\). Thus the residues of \(B^{-1}\)
+are unweighted matrices \(vv^T\). Their sum gives the coefficient at
+infinity. Replace \(d\) by larger degrees via triangular target
+changes to reach enough power sums for Newton's identities.
+Repeat in independent source directions.
+
+**First unproved implication.** Control the Laurent coefficient through
+symmetric elimination over \(\mathbb C[p,q]\). Track the affine
+dependence of the numerator on the two target shifts and try to show
+that a nonconstant leading determinant factor cancels from this
+coefficient of every cofactor ratio. The full determinant can lose degree.
+
+**Cheapest falsifier.** Use \((X,X^2Y+Y+X)\) after generic source
+rotation. Compute the first denominator surviving in the inverse and
+identify exactly where the nonconstant Jacobian changes its residue.
