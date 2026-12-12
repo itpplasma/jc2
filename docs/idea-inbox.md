@@ -490,3 +490,41 @@ no such moment bound.
 (T<|x|<2T). A uniform bound of order (T^{-2D-2-\delta}) for
 some (\delta>0) suffices. Check the exponent on the local model
 (x=t^{-1}, y=s t^{D+1}) before seeking a global estimate.
+
+## Blind2 B1
+
+**Claim (rank 1).** It suffices to kill the kernel of a transverse derivative on a polynomial quotient with a time parameter.
+
+**Mechanism.** Put A = C[x,y], E = −P_y ∂x + P_x ∂y and let t be an indeterminate. The planar determinant makes D,E commuting derivations dual to dP,dQ. Set M = A[t]/(1−tD)A[t] as a vector space. Then E acts on M. The class of f in A vanishes precisely when its unique formal preimage
+Σ_{j≥0} t^j D^j f
+terminates. In fact it suffices to kill the classes of x,y. In M one has [f] = t[Df], so t is invertible with inverse D. The two-term complex M → M with differential E computes degrees 1 and 2 of the polynomial differential form complex over C[t,t⁻¹] with differential d − t⁻¹ dP ∧, by eliminating the injective operator D−t⁻¹.
+
+**First unproved implication.** Does this planar complex force every nonzero M to contain a nonzero E-horizontal class and simultaneously exclude such classes? These are separate gaps. A connection on a punctured line need not have horizontal sections.
+
+**Cheapest test.** Test the exclusion first. A horizontal class is a pair f,g with Ef = (1−tD)g. Try to solve f = (1−tD)h, g = Eh by polynomial integration of the corresponding closed twisted one-form. At t-degree zero the first equation fixes h₀ = f₀. At the last degree the residual coefficient is killed by E, so check the remaining obstruction inside ker E.
+
+## Blind2 B2
+
+**Claim (rank 2).** A global intersection obstruction to a boundary component mapping onto an affine curve would imply completeness.
+
+**Mechanism.** Resolve the map (P,Q) between projective planes by blowing up the source boundary. Write F for the resulting morphism, B_i for the boundary curves, H for the target line at infinity and m_i for its pullback multiplicities. Write k_i for the orders of dx ∧ dy. Initially k = −3. A blowup adds 1 to the sum of the orders through its centre. Since dx ∧ dy = dP ∧ dQ, the ramification divisor has coefficients r_i = k_i + 3m_i. For each B_i the number
+d_i = Σ_j m_j (B_j · B_i)
+is nonnegative and vanishes exactly for contracted curves. A curve with m_i = 0 and d_i > 0 maps onto a curve meeting the affine plane. Excluding all such curves gives properness since a contracted boundary component over an affine point would have to meet a noncontracted boundary curve over the affine plane along the path to infinity. A proper étale cover of C² is trivial.
+
+**First unproved implication.** Can the full boundary intersection matrix and the simultaneous pullbacks of two general target lines exclude m_i = 0, d_i > 0? The numerical conditions above alone may admit spurious trees.
+
+**Cheapest test.** Enumerate small blowup trees with no contracted boundary (−1)-curve. Impose r_i ≥ 0, d_i ≥ 0 and Σ m_i d_i equal to the mapping degree. For surviving trees check that two general line sections restrict to a base-point-free pencil of the prescribed degrees on the entire boundary, including compatibility at nodes.
+
+## Blind2 B3
+
+**Claim (rank 3).** Injectivity follows if a certain family of pairs of planar polynomials generates the unit ideal over the ring of chord parameters.
+
+**Mechanism.** In the chart of nonvertical chords write the endpoints as (x,y) and (x+s,y+us). For F = P,Q put
+C_F = (F(x+s,y+us)−F(x,y))/s.
+At s = 0 the combination Q_y C_P − P_y C_Q equals 1. At every common zero with s ≠ 0, differentiation in s,u gives
+det ∂(C_P,C_Q)/∂(s,u) = 1/s.
+Thus the common zero surface is étale over the first endpoint. Interchanging endpoints gives a second étale projection and a free involution sending s to −s. The vertical chart completes the direction space to a projective line. Emptiness in both charts gives injectivity and hence a polynomial inverse by the injective endomorphism theorem.
+
+**First unproved implication.** Can endpoint interchange and gluing over the direction line force the surface to be empty? The two projections alone give no properness. A specific target is to show that the direction map on each component is constant.
+
+**Cheapest test.** For a fixed direction, straighten it to horizontal and differentiate the equal-image equations along the surface. Constancy would give equality of the second rows of the inverse Jacobian matrices at the endpoints, hence equality of (P_x,Q_x) there. Test this identity in the chord quotient. If direction is constant, the differential of endpoint interchange in local endpoint coordinates is triangular with diagonal 1, so the displacement depends locally only on y. For fixed generic y this gives a nonzero translation period of both polynomials in x, impossible in characteristic zero.
