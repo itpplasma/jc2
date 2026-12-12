@@ -367,6 +367,9 @@ This tests the shear argument without a common polynomial output.
 
 ## Blind B1
 
+**Status: WALL (overlaps `W16_RESULTANT_DIRECT_MONICITY_NOGO`)** — [lane-20261212-blind-B1-B4.md](lane-20261212-blind-B1-B4.md).
+The branch ODE \(dQ/dX=-1/P_Y\) with \(a=2>1\) and finite \(Q\)-limit is realized to arbitrary finite order in \(1/x\) by the `PLAN.md` §4 controls \(P=x+x^2y, Q=-y(1+\cdots+U^N)\); constant leading \(X\)-coefficient of \(H\) is equivalent to integrality of \(X\) over \(\mathbb{C}[P,Q]\).
+
 **Rank 1. Claim.** A bound on the loss of degree in a resultant would
 give all traces at once.
 
@@ -397,6 +400,9 @@ to the leading product for generic (u).
 
 ## Blind B2
 
+**Status: WALL (overlaps `C2`, `PLAN.md` §4)** — [lane-20261212-blind-B1-B4.md](lane-20261212-blind-B1-B4.md).
+The \(h=0\) cheapest test is refuted in two lines (\(w(x^\alpha y^\beta)\le0\) forces \(y\mid J(P,Q)\)), while positive \(t\)-powers in \(h(t)\) cannot be sheared away and land directly on `C2` (\(e>a-m\)) and the `PLAN.md` §4 local-realization wall.
+
 **Rank 2. Claim.** A pole of (x) requires a very late first varying
 coefficient in the inverse expansion.
 
@@ -424,6 +430,9 @@ leading determinant cancels.
 
 ## Blind B3
 
+**Status: DUPLICATE (`F10`, `G1-G3`, `G7`, `PLAN.md` §4)** — [lane-20261212-blind-B1-B4.md](lane-20261212-blind-B1-B4.md).
+The Hurwitz count \(\sum(e_i-1)=2g-2+d+r\) is recorded in `F10`/`G1-G3`/`boundary-defect-transport`; \(g=0\) generic fibers are already excluded (`G1-G3`), and excluding ramified finite punctures on \(g\ge1\) fibers is the open global gap.
+
 **Rank 3. Claim.** A global bound on the topology of a generic fiber
 would exclude missing sheets.
 
@@ -450,6 +459,9 @@ coordinate ring can contain (1/(z-b)) on that fiber while extending
 the family over special values of (u).
 
 ## Blind B4
+
+**Status: DUPLICATE / WALL (`early-rejection-20261005.md`)** — [lane-20261212-blind-B1-B4.md](lane-20261212-blind-B1-B4.md).
+On \(x=t^{-m}, y=h(t)+st^{m+e}\), the \(y\)-slice area on \(T<|x|<2T\) is \(\asymp T^{-2-2e/m}\) (sharp \(T^{-2D-2}\) at \(m=1,e=D\)), so the \(L^{2D}\) moment / \(O(T^{-2D-2-\delta})\) area bound is a pure detector for \(e\le D\) without a source producer.
 
 **Rank 4. Claim.** Local integrability of the summed \(2D\)-th powers of absolute
 inverse coordinates on target balls suffices, where \(D=[L:K]\).
