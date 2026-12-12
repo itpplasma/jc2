@@ -262,3 +262,34 @@ where one source variable has a pole and the other tends to zero.
 Check first whether the existing pole orders already force
 \(2r\le d\) for all lifts. Verify trace and residue compatibility
 before using reduction modulo primes.
+
+## 6. Residues at small degree ratios
+
+**Gap.** Let \(F=(P,Q)\) be a polynomial map of the complex affine plane with unit Jacobian. Suppose the field trace of \(f\,dx\wedge dy\), for a source polynomial \(f\), has a simple pole on an affine curve with polynomial normalization \(s\mapsto(p(s),q(s))\) and residue \(h(s)\,ds\ne0\). Exclude this even when every target polynomial restricts to degree at most half its degree after composition with \(F\).
+
+**Claim.** Test simultaneous invariant quotients instead of a single
+degree inequality. Work at a good prime \(\ell\), linearly over the
+prime field. Set \(d=\max(\deg P,\deg Q)\). On source polynomials
+of degree at most \(D\ge\max(d,\deg f)\) form the operators
+\[
+ T_{ij}u=C_{x,y}(uP^iQ^j),\quad i+j<\ell,
+\]
+where \(C\) extracts Cartier coefficients on top forms. The degree
+bound is stable.
+
+**Mechanism.** The subspace with trace having at most a simple pole
+at the curve is stable. Its residue image must intertwine every
+\(T_{ij}\) with \(h\mapsto C_s(hp^iq^j)\) by trace and residue
+compatibility. Look for a word combination killing the source space
+but moving the initial residue. A single such relation suffices.
+
+**First unproved implication.** Separate the two representations by a
+common operator identity for arbitrarily large good primes. Start with
+the stable image of words of length at least \(n\), then compare the
+actions there. Account for semilinearity over extension fields.
+
+**Cheapest falsifier.** Use \(F=(x,y+x^d)\) and an artificial target
+line. Compute the algebra on the source by linear closure under the
+generators. If the line representation occurs as a subquotient,
+separation by identities fails for that test. Use a slope and frame
+satisfying the degree constraint when testing its necessity.
