@@ -1,0 +1,6 @@
+plan = "PLAN.md"
+plan_max_lines = 150
+records = ["docs/restriction-library.md", "docs/parked-bridges.md", "docs/proof-graph.yaml", "docs/idea-inbox.md"]
+record_max_chars = 1000
+notes = ["docs"]
+forbid = ["PLAN.history-*.md"]

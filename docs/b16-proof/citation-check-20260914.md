@@ -14,7 +14,7 @@ and checker citations against `docs/proof-graph.yaml`,
 | `docs/audits/b16-two-route-audit-20260914.md` | OK |
 | `PLAN.md` | OK |
 | All 25 individual note files cited (`bridge-lemma-b-greater-than-20.md`, `ggv-literal-chart-corner-theorem.md`, `ggv-family-literal-chart-opus-20260914.md`, `squarefree-cubic-leading-data-d4.md`, `h4-uniform-descent-support-opus-20260914.md`, `type-one-pole-exclusion-moving-chart.md`, `chart-polygon-consequences.md`, `uniform-chart-reduction-and-n5-witness.md`, `h2i-rcollapse-family-opus-20260914.md`, `h2i-rcollapse-family-astra-20260914.md`, `u2-universal-pole-lemma-gpt-6-astra-pro-20260914.md`, `s-coordinate-reduction.md`, `finite-moment-coordinates-all-m.md`, `h2ii-general-m-endgame-opus-20260914.md`, `h2ii-family-equality-endgame-opus-20260914.md`, `m3-weighted-collapse-and-pole-endgame.md`, `h2ii-family-uniform-fable-20260914.md`, `h2ii-family-resj-astra-20260914.md`, `h2ii-family-res-certificates-sonnet-20260914.md`, `ggv-b16-ode-opus-20260914.md`, `r3-resj-uniform-astra-20260914.md`, `ggv-ode-all-d-astra-20260914.md`, `u4-ode-dense-termination-astra-20260914.md`, `r3-resj-uniform-astra-c1-20260914.md`, `all-polar-window-and-effective-root.md`) | OK (25/25 exist under `research/general-pq-carry-20260911/`) |
-| `formal/h2ii-family/certificates/{res4.ms,res5.ms,res4_msolve_gb.txt,res5_msolve_gb.txt}` (implied by section 7 item 1) | OK |
+| `research/h2ii-family/certificates/{res4.ms,res5.ms,res4_msolve_gb.txt,res5_msolve_gb.txt}` (implied by section 7 item 1) | OK |
 | `itpplasma/jc2-formal` / `B16/README.md` / Lean modules | Not checked (explicitly a different, external repository; out of scope for this worktree) |
 
 Result: **25/25 local file citations OK**, 0 MISSING.

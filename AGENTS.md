@@ -73,6 +73,17 @@ Methods: `docs/agent/rules.md`. Research rationale and historical mechanisms:
 `docs/research-programme.md` and `docs/breakthrough-methods-20261004.md`.
 Historical strategy notes remain evidence of past choices, not current mandates.
 
+## Workflow, memory and repository split
+
+Workflow and roles follow the `math-frontier` skill (pinned in `PLAN.md`): a
+whole-proof candidate here first, audited at the end, then Lean in `jc2-formal`
+(published on Palomar when it passes), then the paper, then aligning paper and
+Lean. `PLAN.md` holds only the current state (at most 150 lines) and history
+stays in git. Query the proof graph, restriction library, parked bridges and
+idea inbox with `~/code/prompts/skills/math-frontier/scripts/frontier.py ideas
+QUERY` or `dup FILE` instead of reading them whole. No Lean and no manuscript
+in this repository.
+
 ## Truth, review and execution
 
 An experiment can be shared before its theorem is accepted. A decisive claim
