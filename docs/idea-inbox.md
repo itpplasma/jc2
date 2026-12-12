@@ -265,6 +265,9 @@ before using reduction modulo primes.
 
 ## 6. Residues at small degree ratios
 
+**Status: WALL** — [lane-20261212-cartier-operator-algebra.md](lane-20261212-cartier-operator-algebra.md).
+Over \(\mathbb F_5\), the automorphism \((x,y+x^d)\) (\(d=2,3\)) separates from the vertical line \((1,s)\) (e.g. \(T_{0,4}^2=0\) while \(S_{0,4}^2(1)=1\)), but the actual missing-curve map \((x,x^2 y+y+x)\) with its missing line \((2,s)\) (\(2^2+1\equiv0\)) has **no** separating word combination of any length at \(D=3,4\) (`separating=False`). Any separating operator identity must explicitly use \(J(P,Q)=1\), not just Cartier compatibility and \(2r\le d\).
+
 **Gap.** Let \(F=(P,Q)\) be a polynomial map of the complex affine plane with unit Jacobian. Suppose the field trace of \(f\,dx\wedge dy\), for a source polynomial \(f\), has a simple pole on an affine curve with polynomial normalization \(s\mapsto(p(s),q(s))\) and residue \(h(s)\,ds\ne0\). Exclude this even when every target polynomial restricts to degree at most half its degree after composition with \(F\).
 
 **Claim.** Test simultaneous invariant quotients instead of a single
@@ -296,6 +299,9 @@ satisfying the degree constraint when testing its necessity.
 
 ## 7. Inverse sheets over a line
 
+**Status: REFUTED** — [lane-20261212-quartic-deformation-pairing.md](lane-20261212-quartic-deformation-pairing.md).
+On the genus-\(1\) double cover from intersecting \(p+tq=c\) with the Fermat quartic \(p^4+q^4=1\), exact evaluation at \((t,c)=(1,1)\) gives \(M_c=-6/7\ne0\) and \(M_t=3/7\ne0\); both pairings have full rank \(1\) with zero common kernel. The velocity law \(b_t=-bb_c\) alone fails.
+
 **Gap.** Let \(P,Q\) be complex plane polynomials with \(dP\wedge dQ=dx\wedge dy\).
 On the compactification of a general fibre \(P=c\), exclude a puncture
 at which \(Q\) has finite value and is ramified.
@@ -325,6 +331,9 @@ with a plane quartic. If either has full rank, the velocity law alone
 fails. Require an additional relation from the polynomial source.
 
 ## 8. Distinct inverse points
+
+**Status: REFUTED** — [lane-20261212-distinct-pair-shear-obstruction.md](lane-20261212-distinct-pair-shear-obstruction.md).
+On the graph of \((x,y)\mapsto(x,y+1/x)\), after two transverse shears \(\sigma_1(x,y)=(x+y^2,y)\) and \(\sigma_2(X,Y)=(X,Y+X^N)\) (\(N\ge2\)), the curve \(x=1/t\), \(y=c\,t^{N-2}\) (\(t\to0\)) sends \((d_1,d_2)\to(0,2Nc)\) (the entire line \(d_1=0\) through \(0\)) while \(m_1\sim t^{-1}, m_2\sim t^{-N}\to\infty\). Transverse shears plus the closed \(1\)-form do not eliminate divisorial midpoint escape through \(d=0\).
 
 **Gap.** Let \(F\) be a polynomial self-map of the complex affine plane with
 constant Jacobian determinant one. Exclude two distinct points with
