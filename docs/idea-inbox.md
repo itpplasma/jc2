@@ -417,7 +417,7 @@ bounded along the expansion and at least one varying on the divisor.
 
 **Cheapest test.** For (m=1) subtract the nonpositive powers in (h)
 by a polynomial shear of (y). If the remainder of (h) vanishes,
-a polynomial bounded on the branch can still vary through cancellation.
+a polynomial bounded on the branch can still vary via \(x^{1+e}y\) in the new coordinates.
 Test the determinant on the highest weight parts with weights
 (1,-(1+e)), starting with (e=1). Retain lower parts whenever the
 leading determinant cancels.
@@ -451,8 +451,8 @@ the family over special values of (u).
 
 ## Blind B4
 
-**Rank 4. Claim.** Local square integrability of the summed squared
-inverse coordinates on target balls suffices.
+**Rank 4. Claim.** Local integrability of the summed \(2D\)-th powers of absolute
+inverse coordinates on target balls suffices, where \(D=[L:K]\).
 
 **Mechanism.** Put (F=(P,Q)) and let (B) be a bounded target ball.
 Real volume is preserved locally since the real Jacobian is one.
