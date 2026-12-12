@@ -190,6 +190,11 @@ finite-order controls in packet 1 do not have constant determinant.
 
 ## 4. Escaping inverse branches
 
+**Status: WALL** — [lane-20261212-inverse-bezout-trace.md](lane-20261212-inverse-bezout-trace.md).
+Verified \(v(X_i)^T B_Y(Y_i)v(X_i)=J(P,Q)(X_i,Y_i)\) and the exact residue identity \([Y^{-1}](B(Y)^{-1})_{a,b}=\sum_i X_i^{a+b}/J(X_i,Y_i)\) (which equals \(\operatorname{Tr}_{L/K}(X^{a+b})\) when \(J=1\), with \((0,0)\)-entry \(\mu\)).
+On the rotated cheapest falsifier \((X+Y,(X+Y)^2(X+2Y)+(X+2Y)+(X+Y))\), \(\det B_0=-(p^2+1)Y-(p^3+2p-q)\) and \([Y^{-1}](B_0^{-1})_{a,b}=(2p^3+3p-q)^{a+b}/(p^2+1)^{a+b+1}\): one factor of \((p^2+1)^{-1}\) is the nonconstant Jacobian \(J=p^2+1\) and the other \((p^2+1)^{-(a+b)}\) is the escaping-branch pole.
+Wall: for \(J=1\), cancellation of the leading \(Y\)-coefficient \(c_\mu(p,q)\) of \(\det B(Y)\) from the higher cofactor ratios is equivalent to \(\operatorname{Tr}_{L/K}(X^k)\in\mathbb C[p,q]\) (no escaping branches); symmetric elimination alone supplies no mechanism to force that cancellation.
+
 **Gap.** Let \(P,Q\in\mathbb C[X,Y]\) have Jacobian determinant one.
 Exclude a convergent Laurent series arc with \(Y=s^{-m}\), integer
 \(m>0\), and \(X=X(s)\) meromorphic at zero on which both outputs
