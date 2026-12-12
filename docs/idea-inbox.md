@@ -293,3 +293,33 @@ line. Compute the algebra on the source by linear closure under the
 generators. If the line representation occurs as a subquotient,
 separation by identities fails for that test. Use a slope and frame
 satisfying the degree constraint when testing its necessity.
+
+## 7. Inverse sheets over a line
+
+**Gap.** Let \(P,Q\) be complex plane polynomials with \(dP\wedge dQ=dx\wedge dy\).
+On the compactification of a general fibre \(P=c\), exclude a puncture
+at which \(Q\) has finite value and is ramified.
+
+**Claim.** Test the variation of the compact curves as both the slope
+and intercept of \(P+tQ=c\) move. Seek a fixed holomorphic differential
+on a generic pencil. Its periods would be invariant, in tension with
+the absence of holomorphic one-forms on a resolved rational surface.
+
+**Mechanism.** Use \(Q\) as the covering coordinate. At a finite
+ramification point \(z\) above \(b\), compute the two infinitesimal
+deformation pairings on holomorphic forms \(\omega,\eta\) by residues
+of \(\omega\eta/dQ\) weighted by the two velocities of \(b\).
+For a boundary image \((p(s),q(s))\), differentiation of
+\(p(s)+tq(s)=c\) gives \(b_t=-b b_c\). Infinity stays fixed.
+Thus the two matrices are compressions of the same local residue
+pairings with weights \(1,-b\).
+
+**First unproved implication.** Find a common kernel preserved by
+parallel transport of periods. Test derivatives of the kernel along
+both parameters before inferring flatness. A positive-dimensional
+flat subsystem still needs a monodromy argument for fixed vectors.
+
+**Cheapest falsifier.** Compute the two pairings on a genus-one double
+cover with four branch values obtained by intersecting moving lines
+with a plane quartic. If either has full rank, the velocity law alone
+fails. Require an additional relation from the polynomial source.
