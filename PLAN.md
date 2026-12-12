@@ -10,7 +10,7 @@ Updated 12 December 2026. This file holds only the current state and stays
 under 150 lines (`frontier.py check`). History is in git, accepted claims are
 in [`docs/proof-graph.yaml`](docs/proof-graph.yaml), restrictions in
 [`docs/restriction-library.md`](docs/restriction-library.md). Workflow and
-roles: [math-frontier](https://github.com/krystophny/prompts/blob/9ca2120b4c357af1cc6250fb1bc6923b0510c321/skills/math-frontier/SKILL.md)
+roles: [math-frontier](https://github.com/krystophny/prompts/blob/d52dff205c3f74818e718687c244203acc69ecd8/skills/math-frontier/SKILL.md)
 and [AGENTS.md](AGENTS.md). Query memory, do not read it whole:
 `frontier.py ideas QUERY`, `frontier.py dup FILE`.
 
