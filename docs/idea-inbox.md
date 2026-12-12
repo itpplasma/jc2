@@ -227,3 +227,35 @@ coefficient of every cofactor ratio. The full determinant can lose degree.
 **Cheapest falsifier.** Use \((X,X^2Y+Y+X)\) after generic source
 rotation. Compute the first denominator surviving in the inverse and
 identify exactly where the nonconstant Jacobian changes its residue.
+
+## 5. Poles of power sums
+
+**Gap.** Let \(P,Q\in\mathbb C[x,y]\) satisfy \(P_xQ_y-P_yQ_x=1\). Exclude a finite pole of the sum of \(x^k\) over a generic fibre \((P,Q)=(p,q)\), for every positive integer \(k\).
+
+**Claim.** Seek an obstruction from the cost of prescribing one residue
+coefficient. Multiply a hypothetical polar trace by a fixed target
+polynomial to leave a simple pole along one curve. On a polynomial
+parametrization with parameter \(s\), write its two-form residue
+as \(h(s)\,ds\).
+
+**Mechanism.** Reduce the finite data modulo a large prime \(\ell\).
+Cartier on two-forms selects source exponents congruent to
+\((-1,-1)\) modulo \(\ell\). Thus it kills
+\(x^k g(P,Q)\,dx\wedge dy\) if its coefficient has degree
+below \(2(\ell-1)\). Commute Cartier through field trace and residue.
+A nonzero coefficient at \(s^{\ell-1}\) in \(h(s)g|_\Gamma\)
+would contradict this vanishing. Include the fixed multiplier
+in the source cost. Allow positive weights in place of total degree.
+
+**First unproved implication.** Construct cheap lifts \(g\) for infinitely
+many good primes. Start with a target polynomial of source degree \(d\)
+and restriction degree \(r\) with \(2r>d\). Its powers and bounded
+degree corrections can hit the required leading exponent if the
+restriction degrees generate the integers and \(h\) is polynomial.
+The universal issue is the cost when every such ratio is small.
+
+**Cheapest falsifier.** Compute the weighted degree bound on a branch
+where one source variable has a pole and the other tends to zero.
+Check first whether the existing pole orders already force
+\(2r\le d\) for all lifts. Verify trace and residue compatibility
+before using reduction modulo primes.
