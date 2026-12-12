@@ -364,3 +364,117 @@ coefficient of \(m_2\) when the first midpoint coordinate has a pole.
 translation \((x,y)\mapsto(x,y+1/x)\), apply two transverse shears.
 Check whether a curve of escaping midpoints through zero survives.
 This tests the shear argument without a common polynomial output.
+
+## Blind B1
+
+**Rank 1. Claim.** A bound on the loss of degree in a resultant would
+give all traces at once.
+
+**Mechanism.** Write (u,v) for target coordinates. Shear the source
+by replacing the old (x) by (X+\lambda Y) and (y) by (Y).
+For generic (\lambda) both transformed polynomials have constant
+nonzero leading coefficients in (Y). Form
+\[
+ H=\operatorname{Res}_Y(P-u,Q-v).
+\]
+A constant nonzero leading coefficient in (X) makes (X) integral.
+Two distinct good shears recover the old (x) by linear combination.
+Integral conjugates have integral power sums, and the target polynomial
+ring is integrally closed.
+
+**First unproved implication.** The Jacobian identity forces the top
+surviving coefficient in (X) to be constant in (u,v).
+
+**Cheapest test.** On each formal root (Y_i(X,u)) of (P=u) at
+infinity compute
+\[
+ \frac{d}{dX}Q(X,Y_i)=-1/P_Y(X,Y_i).
+\]
+If (P_Y) grows like (X^a), a finite limit of (Q) requires
+(a>1) (the borderline would produce a logarithm). Test the largest
+exponent first. A finite limit contributes a factor depending on (v)
+to the leading product for generic (u).
+
+## Blind B2
+
+**Rank 2. Claim.** A pole of (x) requires a very late first varying
+coefficient in the inverse expansion.
+
+**Mechanism.** At a generic smooth point of a target divisor take local
+coordinates (s,w), with (w=0) the divisor. On a branch above it,
+let (e) be the vanishing order of (w) and (m>0) the pole order
+of (x). After locally extracting a unit root choose (t) with
+(x=t^{-m}). Since (du\wedge dv=dx\wedge dy),
+\[
+ e-1=-m-1+\operatorname{ord}_t(\partial_s y).
+\]
+Thus (y=h(t)+b(s)t^{m+e}+\cdots), where (h) is a constant
+Laurent polynomial with exponents below (m+e) and (b'\ne0).
+
+**First unproved implication.** No such truncation admits two polynomial
+functions with independent differentials of determinant one, both
+bounded along the expansion and at least one varying on the divisor.
+
+**Cheapest test.** For (m=1) subtract the nonpositive powers in (h)
+by a polynomial shear of (y). If the remainder of (h) vanishes,
+a polynomial bounded on the branch can still vary through cancellation.
+Test the determinant on the highest weight parts with weights
+(1,-(1+e)), starting with (e=1). Retain lower parts whenever the
+leading determinant cancels.
+
+## Blind B3
+
+**Rank 3. Claim.** A global bound on the topology of a generic fiber
+would exclude missing sheets.
+
+**Mechanism.** On a smooth connected generic fiber (P=u), compactify
+and let (g) be its genus, (d) the degree of (Q), and (r) the
+number of poles of (Q). The Jacobian makes (Q) unramified on the
+affine fiber. At punctures with finite value write (e_i) for local
+degrees. Counting ramification on the compact curve gives
+\[
+ \sum_i(e_i-1)=2g-2+d+r.
+\]
+Apply the count componentwise if needed. If all finite punctures are
+unramified, each component has (d=r=1) and genus zero.
+
+**First unproved implication.** Exclude ramified finite punctures for
+generic linear combinations of the two target coordinates, then exclude
+unramified omissions. For the latter, a degree-one component could
+still be a punctured affine line.
+
+**Cheapest test.** In the connected case with (g=0,r=1), a single
+finite puncture must have degree (d). In a coordinate (z) putting
+the pole at infinity this forces (Q=a(z-b)^d+c). Test if the affine
+coordinate ring can contain (1/(z-b)) on that fiber while extending
+the family over special values of (u).
+
+## Blind B4
+
+**Rank 4. Claim.** Local square integrability of the summed squared
+inverse coordinates on target balls suffices.
+
+**Mechanism.** Put (F=(P,Q)) and let (B) be a bounded target ball.
+Real volume is preserved locally since the real Jacobian is one.
+Outside a proper algebraic exceptional set, change of variables gives
+\[
+ \int_{F^{-1}(B)} |x|^2\,dV
+ =\int_B\sum_{F(p)=q}|x(p)|^2\,dV(q).
+\]
+For a pole of order (m) above a divisor of local degree (e),
+the transverse integral behaves as
+(\int_0^\epsilon r^{1-2m/e}\,dr).
+Thus the second moment alone detects only (m\ge e). Use instead
+the moment (2D), where (D=[L:K]\ge e), to detect every pole.
+Absence of divisorial poles puts all rational traces in the polynomial
+ring.
+
+**First unproved implication.** Bound the (2D)-th moment on every
+bounded ball. Finite volume follows from the sheet count but gives
+no such moment bound.
+
+**Cheapest test.** Slice by (x) and estimate the planar area of
+(\{y:(x,y)\in B'\}), where (B'=F^{-1}(B)), on dyadic annuli
+(T<|x|<2T). A uniform bound of order (T^{-2D-2-\delta}) for
+some (\delta>0) suffices. Check the exponent on the local model
+(x=t^{-1}, y=s t^{D+1}) before seeking a global estimate.
