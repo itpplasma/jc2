@@ -2,6 +2,16 @@
 
 ## 1. The tree of tangent directions on a degenerating source line
 
+**Status: REFUTED** — [lane-20261212-tangent-tree-obstruction.md](lane-20261212-tangent-tree-obstruction.md).
+At \((M,a,e)=(2,3,2)\) with all three cube-root conjugates \(s\mapsto\zeta_3 s\),
+explicit globally polynomial pairs \(P=u_N^2+s_N\), \(Q=u_N^3+\frac{3}{2}s_N u_N\)
+in \(\mathbb C[X,Y]\) (built from \(U_0=\frac13(X^3Y^2-1)X^2Y\) and \(S_1=XY\))
+are curl-free everywhere, glue across the entire tree, have limiting cusp
+\((u^2,u^3)\) with reduced tangent map \([2:3u]\) of degree \(1\), have
+\(\operatorname{ord}_s F_X=1=a-M\), and satisfy \(\det(F_X,F_Y)=-\frac12+O(s^N)\)
+to arbitrary finite order \(N\) (explicitly \(-\frac12+10s^2u^2+O(s^3)\) at \(N=2\)).
+No finite-order truncation inequality on the tangent tree can exclude \(e\le M\).
+
 **Claim to test.** At every pole of the [forced coordinate](../research/experiments/cross-library/forced-ramified-direction-20261117/result.md),
 choose source coordinates \(X,Y\) of orders \(-M,a\) with \(a>M\).
 Write \(e\) for the ramification index. Exclude \(e\le M\) by tracking
