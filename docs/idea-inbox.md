@@ -537,3 +537,259 @@ Thus the common zero surface is étale over the first endpoint. Interchanging en
 **First unproved implication.** Can endpoint interchange and gluing over the direction line force the surface to be empty? The two projections alone give no properness. A specific target is to show that the direction map on each component is constant.
 
 **Cheapest test.** For a fixed direction, straighten it to horizontal and differentiate the equal-image equations along the surface. Constancy would give equality of the second rows of the inverse Jacobian matrices at the endpoints, hence equality of (P_x,Q_x) there. Test this identity in the chord quotient. If direction is constant, the differential of endpoint interchange in local endpoint coordinates is triangular with diagonal 1, so the displacement depends locally only on y. For fixed generic y this gives a nonzero translation period of both polynomials in x, impossible in characteristic zero.
+
+## Blind3 B1
+
+**Status: PARKED (JC2 paused by Chris on 12 December 2026; not executed).**
+
+Round 3, blind Generator (one mechanism, seven exclusions), 12 December 2026.
+
+Mechanism: polynomial solvability of a shifted Euler derivation, tested by residues on inverse images of lines.
+
+I can reduce the conjecture to surjectivity of one explicit first-order linear operator on C[x,y]. The obstruction to surjectivity has a direct geometric interpretation. The missing step is proving that polynomial solvability follows from the Jacobian identity.
+
+1. The proposed claim
+
+Put A = C[x,y] and define the polynomial derivations
+
+    D_P = Q_y ∂_x − Q_x ∂_y,
+    D_Q = −P_y ∂_x + P_x ∂_y.
+
+The Jacobian identity gives
+
+    D_P P = 1,    D_P Q = 0,
+    D_Q P = 0,    D_Q Q = 1.
+
+For a point (a,b) ∈ C², define
+
+    E = (P − a)D_P + (Q − b)D_Q.
+
+My proposed claim is
+
+    (E + 2)A = A.                                  (1)
+
+For a polynomial automorphism this follows immediately by decomposing polynomials into homogeneous parts in P − a and Q − b.
+
+Conversely, I can prove that (1) for every centre (a,b) implies that (P,Q) is a polynomial automorphism.
+
+2. The two-dimensional Jacobian identity
+
+Write
+
+    E = U ∂_x + V ∂_y.
+
+Both D_P and D_Q have zero divergence, by equality of mixed partial derivatives. Hence
+
+    ∂_x U + ∂_y V
+      = D_P(P − a) + D_Q(Q − b)
+      = 2.                                         (2)
+
+Let ω = dx ∧ dy. Then
+
+    ω = dP ∧ dQ.                                    (3)
+
+Contraction with E gives the polynomial one-form
+
+    η = (P − a)dQ − (Q − b)dP.
+
+Direct differentiation yields
+
+    dη = 2ω,                                       (4)
+    df ∧ η = E(f)ω,                                (5)
+    d(fη) = (E(f) + 2f)ω.                           (6)
+
+Thus (1) is equivalent to
+
+    d(Aη) = Ω²_A.                                   (7)
+
+Every polynomial two-form has a polynomial primitive. Equation (7) requires a primitive in a particular rank-one submodule of the polynomial one-forms.
+
+The constant Jacobian is essential to this formulation. For a general polynomial local diffeomorphism with Jacobian H, the corresponding calculation gives dη = 2Hω, and the polynomial derivations dual to dP,dQ need not exist.
+
+3. Restriction to a line
+
+Fix a line through (a,b), written
+
+    Q − b = c(P − a).
+
+Its inverse image C is the affine curve
+
+    Q − b − c(P − a) = 0.
+
+The Jacobian identity makes C smooth. On C put
+
+    t = P − a.
+
+The differential dt is everywhere nonzero on C. Indeed, dP and dQ are independent everywhere, and the tangent direction to C satisfies dQ = c dP.
+
+Moreover,
+
+    E(Q − b − c(P − a))
+      = Q − b − c(P − a).
+
+Therefore E descends to the coordinate ring of C, where
+
+    E = t d/dt.
+
+If (1) holds, every regular function h on C admits a regular function g on C satisfying
+
+    t dg/dt + 2g = h.                               (8)
+
+Multiplication by t dt gives
+
+    d(t²g) = th dt.                                 (9)
+
+Consequently,
+
+    Res_z(th dt) = 0                               (10)
+
+for every point z on the smooth projective completion of every component of C and every regular function h on that component.
+
+This is an exactness condition for all polynomial right-hand sides. It does not depend on the genus of C.
+
+4. A missing finite point contradicts solvability
+
+Let C₀ be a connected component of C, and let z be a point of its smooth completion outside C₀.
+
+Suppose
+
+    t(z) = t₀ ∈ C \ {0}.                            (11)
+
+At least one of x,y has a pole at z. Otherwise the affine embedding would extend to a point of C₀, contradicting smoothness and the definition of the completion.
+
+Choose such a coordinate u. With a local parameter s at z, write
+
+    t − t₀ = αsᵉ + higher terms,
+    u = βs⁻ᵐ + higher terms,
+
+where e,m ≥ 1 and αβ ≠ 0.
+
+The polynomial function
+
+    h = uᵉ(t − t₀)ᵐ⁻¹
+
+is regular on the affine curve.
+
+At z its leading terms give
+
+    uᵉ = βᵉs⁻ᵐᵉ + higher terms,
+    (t − t₀)ᵐ⁻¹ = αᵐ⁻¹sᵉ⁽ᵐ⁻¹⁾ + higher terms,
+    dt = eαsᵉ⁻¹ ds + higher terms.
+
+The total exponent is
+
+    −me + e(m − 1) + e − 1 = −1.
+
+Hence
+
+    Res_z(th dt) = t₀ e αᵐ βᵉ ≠ 0.                  (12)
+
+This contradicts (10).
+
+Thus surjectivity of E + 2 excludes every missing finite point of t except possibly t = 0.
+
+The residue calculation uses the polynomial coordinate u to construct an exact global test function. The local calculation only detects the failure of a global polynomial differential equation.
+
+5. From solvability to a polynomial inverse
+
+Assume (1) for every centre.
+
+Take any nonvertical target line L. Choose two distinct centres on L and apply the preceding argument with each centre.
+
+Every finite value on L differs from at least one of these centres. Consequently, no component of the inverse image of L has a missing point over a finite value.
+
+On each component, the map to L therefore extends to a finite map of smooth projective curves whose entire inverse image of L is the original affine component.
+
+The affine map is finite and unramified. A connected finite unramified cover of the complex affine line has degree one, since the complex plane is simply connected.
+
+Each component therefore maps isomorphically to L.
+
+It remains to exclude several components. This can be done without a generic-fibre count.
+
+Fix a target point q. If two distinct source points p₁,p₂ map to q, consider every nonvertical line through q. Each line lifts uniquely from p₁ and from p₂, and the two lifts are disjoint.
+
+Over the complement of the vertical line through q, these lifts give disjoint holomorphic inverse branches. Their dependence on the line and the target point follows from local inversion and continuation along the line.
+
+In particular, each branch occupies a nonempty open subset of the source above that complement. Together the branches cover this inverse image, since every point there lies on a component mapping isomorphically to its line through q.
+
+But the complement of a complex algebraic curve in C² is connected. Thus there can be only one branch.
+
+Every target point is attained because a line through any point of the image maps onto the entire line, and two nonvertical lines suffice to reach any other target point.
+
+The map is therefore bijective. Its rational inverse, obtained from the degree-one extension of function fields, is regular everywhere by local inversion. Its coordinates are polynomials.
+
+This proves
+
+    C[P,Q] = C[x,y]
+
+conditional on (1).
+
+6. First implication I cannot prove
+
+The remaining question has a purely polynomial formulation.
+
+Given a polynomial one-form
+
+    α = A₁ dx + A₂ dy,
+
+can one find f,g ∈ C[x,y] such that
+
+    α = fη + dg?                                    (13)
+
+Every polynomial two-form is dα, and closed polynomial one-forms are exact. Thus (13) is equivalent to (7).
+
+There is a useful exact reduction of (13). Evaluate it on E. Since η(E) = 0, one obtains
+
+    E(g) = α(E).                                    (14)
+
+Conversely, if (14) has a polynomial solution, then α − dg annihilates E. The coefficients U,V of E are relatively prime: the invertible Jacobian matrix identifies their common zero set with the finite fibre over (a,b). The polynomial syzygies of U,V are therefore generated by (−V,U).
+
+It follows that α − dg is a polynomial multiple of η.
+
+Since α(E) ranges over the ideal (U,V), the missing assertion becomes
+
+    E(A) = (U,V) = (P − a,Q − b).                   (15)
+
+The last equality follows from the polynomial inverse of the Jacobian matrix.
+
+One inclusion in (15) is immediate. The reverse inclusion is the precise point where my argument stops.
+
+Formal solvability at every point of the central fibre follows from the ordinary Euler operator in local coordinates P − a,Q − b. That gives no polynomial solution of (14). The obstruction is global.
+
+7. Cheapest refutation test
+
+For the proposed mechanism, the cheapest exact test is to look for failure of
+
+    E(g) = (P − a)x
+
+or one of the analogous equations with y and Q − b.
+
+The restriction calculation supplies a certificate of failure whenever a suitable missing finite point is available. More generally, for a given polynomial h, a single nonzero residue
+
+    Res_z(th dt)
+
+certifies that (E + 2)g = h has no polynomial solution, regardless of the degree allowed for g.
+
+A bounded-degree linear-system failure alone would prove nothing.
+
+There is also a cheap test of any proposed algebraic proof of (15). Apply the same proof to
+
+    A' = C[s,s⁻¹,t],
+    P = s,
+    Q = t.
+
+Here the Jacobian identity, commuting coordinate derivations and polynomial differential identities all survive localization. At centre (0,0),
+
+    E = s∂_s + t∂_t,
+
+and
+
+    (E + 2)(sⁱtʲ) = (i + j + 2)sⁱtʲ.
+
+The element s⁻² is outside the image.
+
+Thus a proof using only the differential identities would already fail on this elementary example. The missing argument must exploit the global polynomial ring C[x,y].
+
+Unlike the sufficient condition in Problem A, the proposed solvability condition in Problem B is equivalent to the original conjecture when imposed at every centre. Refuting it within the stated hypotheses would itself give a counterexample to the two-dimensional Jacobian conjecture.
+
+I have not proved either missing implication.

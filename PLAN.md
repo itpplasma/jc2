@@ -131,6 +131,10 @@ Results on exactly this gap (21 Oct):
 
 ## 5. Next work
 
+**Paused (Chris, 12 December 2026).** Work concentrates on generalized-stafford.
+Do not resume JC2 without his request. The last packet, Blind3 B1, is filed
+unexecuted.
+
 New idea packets arrive in [docs/idea-inbox.md](docs/idea-inbox.md); work items
 in [docs/discovery-queue.json](docs/discovery-queue.json). The earlier
 diagnosis and step plan are in [docs/strategy.md](docs/strategy.md).
