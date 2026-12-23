@@ -55,7 +55,7 @@
       "kind": "explore",
       "state": "done",
       "question": "Can finite local data (valuations, principal parts, cofactor rows, polar jets) at one actual missing prime distinguish a polynomial Keller source from every non-Keller source with the same marked boundary data?",
-      "next_step": "Done: finite-order no-go for polynomially realizable data (author-only); see PLAN section 4.",
+      "next_step": "Done: finite-order no-go for polynomially realizable data (author-only); see research/experiments/source-first/local-realization-nogo-20261021/result.md.",
       "stop_when": "Result labelled and either reviewed or recorded author-only. A no-go about finite data is not a theorem that local methods or JC2 fail.",
       "context": [
         "PLAN.md",
@@ -153,7 +153,7 @@
       "kind": "explore",
       "state": "parked",
       "question": "Which new simultaneous Keller input excludes a strict unequal mixed profile surviving the reviewed global degree gap and exact cofactor restrictions?",
-      "next_step": "Superseded by reciprocity-ledger; see PLAN.md sections 4-6.",
+      "next_step": "Superseded by reciprocity-ledger.",
       "stop_when": "One source-forced exclusion, exact serious bridge refutation, checked construction or precisely located obstruction. Do not publish another consumer, coefficient equation or derivative bound without new Keller input excluding a surviving profile. Unequal mixed and negative-sum cases remain open; this is not a claim of impossibility or an automatic successor architecture.",
       "context": [
         "docs/target.md",
