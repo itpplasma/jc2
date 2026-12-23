@@ -1,0 +1,5 @@
+d=2: dim 0, length 1, radical = ideal of U=K=1+r: True  (0.0s)
+d=3: dim 0, length 2, radical = ideal of U=K=1+r: True  (0.0s)
+d=4: dim 0, length 3, radical = ideal of U=K=1+r: True  (0.0s)
+d=5: dim 0, length 8, radical = ideal of U=K=1+r: True  (0.1s)
+d=6: dim 0, length 20, radical = ideal of U=K=1+r: True  (69.6s)

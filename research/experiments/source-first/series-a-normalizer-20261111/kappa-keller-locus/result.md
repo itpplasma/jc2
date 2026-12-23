@@ -50,7 +50,8 @@ Re(1/kappa) > 2, equivalently |kappa - 1/4| < 1/4.
 **Open.** No proof of E. The approach of the extreme values to 1/2 is slow
 (Re(1/kappa) - 2 = 0.069 at d = 6), so the data do not exclude a crossing of
 the circle at large d. Crossing would require passing through kappa = 1/2,
-where no Keller solution exists, or through another point of the circle
+where the Keller set contains the degree-1 point with U'(0) = infinity (the only one for d <= 6)
+([new-routes Lemma 2](../new-routes-20261223/result.md)), or through another point of the circle
 Re(1/kappa) = 2. A proof needs to show that this circle carries no Keller
 solution in any degree. Combined with a continuity or count argument, this
 would exclude the whole region Re(1/kappa) <= 2, including kappa = 2/3.

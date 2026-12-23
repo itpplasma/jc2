@@ -1,0 +1,193 @@
+# NPREC=1500 sage alpha_u2.sage 3 <alpha list>
+alpha=3 (v_2(alpha)=0) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=1 (v_2(alpha)=0) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=5 (v_2(alpha)=0) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=7 (v_2(alpha)=0) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=-1 (v_2(alpha)=0) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=11 (v_2(alpha)=0) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=1/3 (v_2(alpha)=0) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=2 (v_2(alpha)=1) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=1/2 (v_2(alpha)=-1) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -3/2, zeros of U (v(r), mult) = [('3/2', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=4 (v_2(alpha)=2) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1/4, zeros of U (v(r), mult) = [('1/4', 1), ('-1/4', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=6 (v_2(alpha)=1) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-1/2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=12 (v_2(alpha)=2) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1/4, zeros of U (v(r), mult) = [('1/4', 1), ('-1/4', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=20 (v_2(alpha)=2) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1/4, zeros of U (v(r), mult) = [('1/4', 1), ('-1/4', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=28 (v_2(alpha)=2) d=3: 4 solutions
+     4 solutions: v(U'(0)) = -1/4, zeros of U (v(r), mult) = [('1/4', 1), ('-1/4', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=8 (v_2(alpha)=3) d=3: 3 solutions
+     1 solutions: v(U'(0)) = -3, zeros of U (v(r), mult) = [('4', 3)]
+     2 solutions: v(U'(0)) = 1, zeros of U (v(r), mult) = [('-2/3', 3)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+alpha=16 (v_2(alpha)=4) d=3: 4 solutions
+     4 solutions: v(U'(0)) = 2, zeros of U (v(r), mult) = [('-2', 3)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.0s)
+# NPREC=1500 sage alpha_u2.sage 5 <alpha list>
+alpha=3 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.7s)
+alpha=1 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.1s)
+alpha=5 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.7s)
+alpha=7 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.2s)
+alpha=-1 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.2s)
+alpha=11 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.9s)
+alpha=19 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.0s)
+alpha=1/3 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.8s)
+alpha=5/3 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.2s)
+alpha=9 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.0s)
+alpha=13 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.8s)
+alpha=15 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.1s)
+alpha=-5 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.9s)
+alpha=3/7 (v_2(alpha)=0) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.8s)
+alpha=2 (v_2(alpha)=1) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.2s)
+alpha=6/5 (v_2(alpha)=1) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.2s)
+alpha=1/2 (v_2(alpha)=-1) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -3/2, zeros of U (v(r), mult) = [('3/2', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -3/2, zeros of U (v(r), mult) = [('3/2', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -3/2, zeros of U (v(r), mult) = [('3/2', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.1s)
+alpha=1/8 (v_2(alpha)=-3) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -5/2, zeros of U (v(r), mult) = [('5/2', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -5/2, zeros of U (v(r), mult) = [('5/2', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -5/2, zeros of U (v(r), mult) = [('5/2', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.1s)
+alpha=3/32 (v_2(alpha)=-5) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -7/2, zeros of U (v(r), mult) = [('7/2', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -7/2, zeros of U (v(r), mult) = [('7/2', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -7/2, zeros of U (v(r), mult) = [('7/2', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.0s)
+alpha=1/1024 (v_2(alpha)=-10) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -6, zeros of U (v(r), mult) = [('6', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -6, zeros of U (v(r), mult) = [('6', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -6, zeros of U (v(r), mult) = [('6', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.5s)
+alpha=4 (v_2(alpha)=2) d=5: 28 solutions
+     2 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1', 4)]
+     2 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-3', 4)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-7', 4)]
+    12 solutions: v(U'(0)) = -1/4, zeros of U (v(r), mult) = [('1/4', 1), ('-1/4', 4)]
+     8 solutions: v(U'(0)) = -5, zeros of U (v(r), mult) = [('5', 1), ('-1/2', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.6s)
+alpha=12 (v_2(alpha)=2) d=5: 27 solutions
+     4 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-4', 4)]
+     8 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-8', 4)]
+     8 solutions: v(U'(0)) = -1/4, zeros of U (v(r), mult) = [('1/4', 1), ('-1/4', 4)]
+     4 solutions: v(U'(0)) = -1/4, zeros of U (v(r), mult) = [('1/4', 5)]
+     3 solutions: v(U'(0)) = 1, zeros of U (v(r), mult) = [('0', 5)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.6s)
+alpha=20 (v_2(alpha)=2) d=5: 28 solutions
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-1', 4)]
+     4 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-3', 4)]
+     8 solutions: v(U'(0)) = -1, zeros of U (v(r), mult) = [('1', 1), ('-7', 4)]
+    12 solutions: v(U'(0)) = -1/4, zeros of U (v(r), mult) = [('1/4', 1), ('-1/4', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.9s)
+alpha=28 (v_2(alpha)=2) d=5: 28 solutions
+     4 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-4', 4)]
+     8 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-8', 4)]
+     8 solutions: v(U'(0)) = -1/4, zeros of U (v(r), mult) = [('1/4', 1), ('-1/4', 4)]
+     8 solutions: v(U'(0)) = 0, zeros of U (v(r), mult) = [('0', 5)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.8s)
+alpha=6 (v_2(alpha)=1) d=5: 28 solutions
+    16 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-1/4', 2), ('-1/2', 2)]
+     4 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-5', 4)]
+     8 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-9', 4)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.0s)
+alpha=8 (v_2(alpha)=3) d=5: 28 solutions
+     8 solutions: v(U'(0)) = 1, zeros of U (v(r), mult) = [('-1', 1), ('-10', 4)]
+     4 solutions: v(U'(0)) = 1, zeros of U (v(r), mult) = [('-1', 1), ('-6', 4)]
+    12 solutions: v(U'(0)) = 1, zeros of U (v(r), mult) = [('-1/3', 3), ('-2/3', 2)]
+     4 solutions: v(U'(0)) = 3/4, zeros of U (v(r), mult) = [('1/12', 3), ('-1/4', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.9s)
+alpha=16 (v_2(alpha)=4) d=5: 28 solutions
+     8 solutions: v(U'(0)) = 2, zeros of U (v(r), mult) = [('-2', 1), ('-11', 4)]
+     4 solutions: v(U'(0)) = 2, zeros of U (v(r), mult) = [('-2', 1), ('-7', 4)]
+    16 solutions: v(U'(0)) = 2, zeros of U (v(r), mult) = [('-5/3', 3), ('-2', 2)]
+   2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (1.0s)

@@ -1,0 +1,11 @@
+# char_p_keller.sage 6 400
+d=2: primes 5 <= p <= 400 with a Keller solution of exact degree d over GF(p)-bar (p, dim, degree): [(7, 0, 1)]  (0.2s)
+d=3: primes 5 <= p <= 400 with a Keller solution of exact degree d over GF(p)-bar (p, dim, degree): [(29, 0, 1)]  (0.2s)
+d=4: primes 5 <= p <= 400 with a Keller solution of exact degree d over GF(p)-bar (p, dim, degree): [(83, 0, 1)]  (0.2s)
+d=5: primes 5 <= p <= 400 with a Keller solution of exact degree d over GF(p)-bar (p, dim, degree): []  (0.2s)
+d=6: primes 5 <= p <= 400 with a Keller solution of exact degree d over GF(p)-bar (p, dim, degree): []  (0.8s)
+# char_p_keller.sage 5 1600
+d=2: primes 5 <= p <= 1600 with a Keller solution of exact degree d over GF(p)-bar (p, dim, degree): [(7, 0, 1)]  (0.6s)
+d=3: primes 5 <= p <= 1600 with a Keller solution of exact degree d over GF(p)-bar (p, dim, degree): [(29, 0, 1)]  (0.5s)
+d=4: primes 5 <= p <= 1600 with a Keller solution of exact degree d over GF(p)-bar (p, dim, degree): [(83, 0, 1)]  (0.5s)
+d=5: primes 5 <= p <= 1600 with a Keller solution of exact degree d over GF(p)-bar (p, dim, degree): [(541, 0, 1), (1493, 0, 1)]  (0.8s)

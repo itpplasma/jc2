@@ -1,0 +1,10 @@
+char 2 check, kappa = w in F_4: K^2+K+r - w U (rU-r)' = 0
+kappa = omega, d=3: 8 solutions (both conjugates omega, omega^2 counted)
+     8 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-1/2', 2)]
+   v_2(kappa) = 0, v_2(kappa - 1) = 0; 2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (0.1s)
+char 2 check, kappa = w in F_4: K^2+K+r - w U (rU-r)' = 0
+kappa = omega, d=5: 56 solutions (both conjugates omega, omega^2 counted)
+    32 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-1/4', 2), ('-1/2', 2)]
+     8 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-5', 4)]
+    16 solutions: v(U'(0)) = -1/2, zeros of U (v(r), mult) = [('1/2', 1), ('-9', 4)]
+   v_2(kappa) = 0, v_2(kappa - 1) = 0; 2-adic residual of the equation, all orbits: v(E_m) - 2 min(0, v(u_j), v(k_j)) >= +Infinity  (3.0s)
