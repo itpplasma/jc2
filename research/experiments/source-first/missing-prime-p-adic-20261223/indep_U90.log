@@ -1,0 +1,4 @@
+U90 e=4 (M,N)=(9,0) p=5 K=4: kappa=4 unknowns=46 equations=65 (build 0.0s)
+   unit ideal (msolve): True  (0.0s)
+U90 e=4 (M,N)=(9,0) p=7 K=20: kappa=2 unknowns=243 equations=265 (build 0.1s)
+   unit ideal (msolve): True  (33.7s)

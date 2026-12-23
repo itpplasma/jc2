@@ -1,0 +1,7 @@
+e=2 n=1 K=Finite Field of size 2 kappa=1 params=12 constraints=5  unit ideal: True  dim: -1  (0.1s)
+e=2 n=1 K=Finite Field of size 3 kappa=1 params=10 constraints=13  unit ideal: False  dim: 2  (0.1s)
+e=2 n=1 K=Finite Field of size 5 kappa=1 params=8 constraints=13  unit ideal: False  dim: 1  (0.0s)
+e=2 n=1 K=Finite Field of size 7 kappa=1 params=7 constraints=11  unit ideal: True  dim: -1  (0.0s)
+e=2 n=1 K=Rational Field kappa=1 params=6 constraints=12  unit ideal: True  dim: -1  (0.1s)
+e=2 n=2 K=Finite Field of size 2 kappa=1 params=21 constraints=9  unit ideal: True  dim: -1  (0.0s)
+e=2 n=2 K=Finite Field of size 3 kappa=1 params=17 constraints=26  unit ideal: False  dim: 3  (20.1s)

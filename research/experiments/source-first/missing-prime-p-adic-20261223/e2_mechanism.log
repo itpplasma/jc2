@@ -1,0 +1,17 @@
+E_2:  rows (Z^0, Z^1, ...) of lhs - rhs:
+E_1:  rows (Z^0, Z^1, ...) of lhs - rhs:
+   Z^0: -gm1_1
+   Z^1: 2*gm1_1
+E_0:  rows (Z^0, Z^1, ...) of lhs - rhs:
+   Z^0: -gm2_1 - 1
+   Z^1: f0_1*gm1_1 - fm1_1 + 3*gm2_1 - 2*gm2_2
+   Z^2: -fm1_2 + 4*gm2_2
+E_-1:  rows (Z^0, Z^1, ...) of lhs - rhs:
+   Z^0: 0
+   Z^1: 2*f0_1*gm2_1 - 2*fm2_1 - 2*gm3_2
+   Z^2: fm1_2*gm1_1 + 2*f0_1*gm2_2 - 2*fm2_2 + 5*gm3_2
+E_-2:  rows (Z^0, Z^1, ...) of lhs - rhs:
+   Z^0: 0
+   Z^1: -fm2_1*gm1_1 + fm1_1*gm2_1 - 2*gm4_2
+   Z^2: 3*fm1_2*gm2_1 + 3*f0_1*gm3_2 - 3*fm3_2 + 6*gm4_2 - 3*gm4_3
+   Z^3: 2*fm1_2*gm2_2 - 3*fm3_3 + 7*gm4_3

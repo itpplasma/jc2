@@ -1,0 +1,6 @@
+T1 e=3 (M,N)=(4,0) p=5 K=9: kappa=4 unknowns=61 equations=58 (build 0.0s)
+   unit ideal (msolve): True  (0.2s)
+T1 e=3 (M,N)=(4,0) p=3 K=9: kappa=1 unknowns=61 equations=55 (build 0.0s)
+   unit ideal (msolve): False  (37.3s)
+T1 e=3 (M,N)=(4,0) p=7 K=9: kappa=4 unknowns=61 equations=60 (build 0.0s)
+   unit ideal (msolve): False  (178.4s)

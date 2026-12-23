@@ -1,0 +1,5 @@
+e=2 p=3 D=5: basis elements 14, unknowns 28, equations 31: NOT unit (pairs exist) (66.2s)
+e=2 p=2 D=5: basis elements 14, unknowns 28, equations 27: unit ideal (no pair) (0.0s)
+e=2 p=2 D=6: basis elements 19, unknowns 38, equations 33: unit ideal (no pair) (0.1s)
+e=2 p=3 D=6: basis elements 19, unknowns 38, equations 40: msolve timeout 240 s (240.2s)
+[exited with code 0]

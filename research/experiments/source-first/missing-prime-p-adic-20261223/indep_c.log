@@ -1,0 +1,10 @@
+W2 e=2 (M,N)=(1,0) p=2 K=4: kappa=1 unknowns=13 equations=8 (build 0.0s)
+   unit ideal (msolve): True  (0.1s)
+U72a0 e=4 (M,N)=(7,2) p=2 K=12: kappa=1 unknowns=150 equations=125 (build 0.1s)
+   unit ideal (msolve): True  (0.3s)
+U72ac e=4 (M,N)=(7,2) p=2 K=12: kappa=1 unknowns=151 equations=125 (build 0.1s)
+   unit ideal (msolve): True  (0.3s)
+U72ac e=4 (M,N)=(7,2) p=2 K=16: kappa=1 unknowns=202 equations=162 (build 0.1s)
+   unit ideal (msolve): True  (0.7s)
+U54ac e=4 (M,N)=(5,4) p=2 K=8: kappa=1 unknowns=102 equations=82 (build 0.0s)
+   msolve timeout 280 s

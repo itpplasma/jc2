@@ -1,0 +1,78 @@
+==== e = 2
+  basis of A_e up to degree 9 over Rational Field : dim 40 predicted 40 elements in A: True independent: True
+  basis of A_e up to degree 9 over Finite Field of size 2 : dim 40 predicted 40 elements in A: True independent: True
+  basis of A_e up to degree 9 over Finite Field of size 3 : dim 40 predicted 40 elements in A: True independent: True
+  D = w^e d/dz: D(w)=0 and D(z)=w^e: True  D(generators) in A: True  D-nilpotency orders on y, xy, ..., x^e y, w: [4, 3, 2, 1]
+  over Rational Field : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^4*b - a^2 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  over Finite Field of size 2 : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^4*b + a^2 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  over Finite Field of size 3 : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^4*b - a^2 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  over Finite Field of size 5 : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^4*b - a^2 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  weight formula J(a^m F, a^n G) = a^(m+n+e-1)(m F G' - n F' G): True
+==== e = 3
+  basis of A_e up to degree 10 over Rational Field : dim 51 predicted 51 elements in A: True independent: True
+  basis of A_e up to degree 10 over Finite Field of size 2 : dim 51 predicted 51 elements in A: True independent: True
+  basis of A_e up to degree 10 over Finite Field of size 3 : dim 51 predicted 51 elements in A: True independent: True
+  D = w^e d/dz: D(w)=0 and D(z)=w^e: True  D(generators) in A: True  D-nilpotency orders on y, xy, ..., x^e y, w: [5, 4, 3, 2, 1]
+  over Rational Field : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^9*b^2 - 2*a^6*b + a^3 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  over Finite Field of size 2 : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^9*b^2 + a^3 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  over Finite Field of size 3 : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^9*b^2 + a^6*b + a^3 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  over Finite Field of size 5 : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^9*b^2 - 2*a^6*b + a^3 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  weight formula J(a^m F, a^n G) = a^(m+n+e-1)(m F G' - n F' G): True
+==== e = 4
+  basis of A_e up to degree 11 over Rational Field : dim 62 predicted 62 elements in A: True independent: True
+  basis of A_e up to degree 11 over Finite Field of size 2 : dim 62 predicted 62 elements in A: True independent: True
+  basis of A_e up to degree 11 over Finite Field of size 3 : dim 62 predicted 62 elements in A: True independent: True
+  D = w^e d/dz: D(w)=0 and D(z)=w^e: True  D(generators) in A: True  D-nilpotency orders on y, xy, ..., x^e y, w: [6, 5, 4, 3, 2, 1]
+  over Rational Field : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^16*b^3 - 3*a^12*b^2 + 3*a^8*b - a^4 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  over Finite Field of size 2 : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^16*b^3 + a^12*b^2 + a^8*b + a^4 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  over Finite Field of size 3 : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^16*b^3 - a^4 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  over Finite Field of size 5 : inverse x = a/h: True  y = (b+(Z-1)^e) h^e: True
+    h = a^16*b^3 + 2*a^12*b^2 - 2*a^8*b - a^4 + 1
+    dx^dy / (h^(e-1) da^db) = 1
+    A = K[b, ab, ..., a^e b, a^(e+1) b - a] in the (a,b) chart (both inclusions): True
+    b = gamma^* y is a polynomial in x, y: True
+  weight formula J(a^m F, a^n G) = a^(m+n+e-1)(m F G' - n F' G): True

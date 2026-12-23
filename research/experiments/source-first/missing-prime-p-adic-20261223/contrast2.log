@@ -1,0 +1,33 @@
+   T2b p=2: K=60 not unit (params 219, constraints 0, 4.9s)
+T2b    e=3 (M,N)=(3,1) F_M=(Z-1)^3*Z G_N=-(Z-1) (mP,mQ)=(15,4) p=2 kappa=1: consistent (not unit) up to K=60 (params 219, constraints 0)
+-- end T2b e=3 p=2
+   T2b p=5: K=12 not unit (params 21, constraints 5, 11.4s)
+T2b    e=3 (M,N)=(3,1) F_M=(Z-1)^3*Z G_N=-(Z-1) (mP,mQ)=(15,4) p=5 kappa=1: msolve timeout at K=20; consistent up to K=12
+-- end T2b e=3 p=5
+   T2b p=7: K=12 not unit (params 19, constraints 3, 1.9s)
+T2b    e=3 (M,N)=(3,1) F_M=(Z-1)^3*Z G_N=-(Z-1) (mP,mQ)=(15,4) p=7 kappa=1: msolve timeout at K=20; consistent up to K=12
+-- end T2b e=3 p=7
+   U81b p=3: K=36 not unit (params 155, constraints 0, 19.6s)
+   U81b p=3: K=44 not unit (params 191, constraints 0, 96.5s)
+-- end U81b e=4 p=3
+   U81b p=5: K=20 not unit (params 53, constraints 23, 3.5s)
+   U81b p=5: K=28 not unit (params 80, constraints 43, 66.7s)
+-- end U81b e=4 p=5
+   U81b p=7: K=12 not unit (params 27, constraints 5, 0.4s)
+U81b   e=4 (M,N)=(8,1) F_M=(Z-1)^8*Z G_N=-(Z-1) (mP,mQ)=(44,5) p=7 kappa=1: msolve timeout at K=20; consistent up to K=12
+-- end U81b e=4 p=7
+   U63b p=5: K=8 not unit (params 35, constraints 3, 0.6s)
+U63b   e=4 (M,N)=(6,3) F_M=(Z-1)^6*Z G_N=-(Z-1)^3 (mP,mQ)=(34,15) p=5 kappa=3: msolve timeout at K=9; consistent up to K=8
+-- end U63b e=4 p=5
+   U63b p=7: K=8 not unit (params 33, constraints 2, 0.3s)
+U63b   e=4 (M,N)=(6,3) F_M=(Z-1)^6*Z G_N=-(Z-1)^3 (mP,mQ)=(34,15) p=7 kappa=3: msolve timeout at K=9; consistent up to K=8
+-- end U63b e=4 p=7
+   U72a0 p=3: K=8 not unit (params 36, constraints 8, 0.1s)
+U72a0  e=4 (M,N)=(7,2) F_M=(Z-1)^7 G_N=(Z-1)^2*Z (mP,mQ)=(35,14) p=3 kappa=1: msolve timeout at K=9; consistent up to K=8
+-- end U72a0 e=4 p=3
+   U72a0 p=5: K=7 not unit (params 28, constraints 4, 0.2s)
+U72a0  e=4 (M,N)=(7,2) F_M=(Z-1)^7 G_N=(Z-1)^2*Z (mP,mQ)=(35,14) p=5 kappa=2: msolve timeout at K=8; consistent up to K=7
+-- end U72a0 e=4 p=5
+   U90 p=7: K=12 not unit (params 28, constraints 17, 0.1s)
+U90    e=4 (M,N)=(9,0) F_M=(Z-1)^9 G_N=Z (mP,mQ)=(45,4) p=7 kappa=2: UNIT IDEAL at K=20 (params 48, constraints 31)
+-- end U90 e=4 p=7

@@ -1,0 +1,51 @@
+   W2 p=2: K=3 not unit (params 5, constraints 0, 0.0s)
+W2     e=2 (M,N)=(1,0) F_M=Z-1 G_N=Z (mP,mQ)=(3,2) p=2 kappa=1: UNIT IDEAL at K=4 (params 7, constraints 1)
+-- end W2 e=2 p=2
+   T1 p=3: K=28 not unit (params 83, constraints 42, 0.4s)
+T1     e=3 (M,N)=(4,0) F_M=(Z-1)^4 G_N=Z (mP,mQ)=(16,3) p=3 kappa=1: msolve timeout at K=36; consistent up to K=28
+-- end T1 e=3 p=3
+   T2b p=3: K=5 not unit (params 12, constraints 0, 0.0s)
+T2b    e=3 (M,N)=(3,1) F_M=(Z-1)^3*Z G_N=-(Z-1) (mP,mQ)=(15,4) p=3 kappa=1: UNIT IDEAL at K=6 (params 14, constraints 1)
+-- end T2b e=3 p=3
+   T3 p=3: K=10 not unit (params 32, constraints 12, 0.5s)
+T3     e=3 (M,N)=(2,2) F_M=(Z-1)^2 G_N=(Z-1)^2*Z (mP,mQ)=(8,11) p=3 kappa=2: msolve timeout at K=11; consistent up to K=10
+-- end T3 e=3 p=3
+   U90 p=2: K=20 not unit (params 106, constraints 6, 0.0s)
+U90    e=4 (M,N)=(9,0) F_M=(Z-1)^9 G_N=Z (mP,mQ)=(45,4) p=2 kappa=1: UNIT IDEAL at K=28 (params 158, constraints 10)
+-- end U90 e=4 p=2
+   U81b p=2: K=3 not unit (params 10, constraints 0, 0.0s)
+U81b   e=4 (M,N)=(8,1) F_M=(Z-1)^8*Z G_N=-(Z-1) (mP,mQ)=(44,5) p=2 kappa=1: UNIT IDEAL at K=4 (params 14, constraints 4)
+-- end U81b e=4 p=2
+   U63b p=2: K=7 not unit (params 41, constraints 2, 0.0s)
+U63b   e=4 (M,N)=(6,3) F_M=(Z-1)^6*Z G_N=-(Z-1)^3 (mP,mQ)=(34,15) p=2 kappa=1: UNIT IDEAL at K=8 (params 47, constraints 7)
+-- end U63b e=4 p=2
+   U72a0 p=2: K=11 not unit (params 68, constraints 20, 0.1s)
+U72a0  e=4 (M,N)=(7,2) F_M=(Z-1)^7 G_N=(Z-1)^2*Z (mP,mQ)=(35,14) p=2 kappa=1: UNIT IDEAL at K=12 (params 72, constraints 24)
+-- end U72a0 e=4 p=2
+   U72a1 p=2: K=11 not unit (params 68, constraints 20, 0.1s)
+U72a1  e=4 (M,N)=(7,2) F_M=(Z-1)^7 G_N=(Z-1)^2*(Z+1) (mP,mQ)=(35,14) p=2 kappa=1: UNIT IDEAL at K=12 (params 72, constraints 24)
+-- end U72a1 e=4 p=2
+   U54a0 p=2: K=9 not unit (params 60, constraints 13, 0.1s)
+U54a0  e=4 (M,N)=(5,4) F_M=(Z-1)^5 G_N=(Z-1)^4*Z (mP,mQ)=(25,24) p=2 kappa=1: msolve timeout at K=10; consistent up to K=9
+-- end U54a0 e=4 p=2
+   U54a1 p=2: K=9 not unit (params 60, constraints 13, 0.1s)
+U54a1  e=4 (M,N)=(5,4) F_M=(Z-1)^5 G_N=(Z-1)^4*(Z+1) (mP,mQ)=(25,24) p=2 kappa=1: msolve timeout at K=10; consistent up to K=9
+-- end U54a1 e=4 p=2
+   W2 p=3: K=12 not unit (params 18, constraints 3, 0.1s)
+W2     e=2 (M,N)=(1,0) F_M=Z-1 G_N=Z (mP,mQ)=(3,2) p=3 kappa=1: msolve timeout at K=20; consistent up to K=12
+-- end W2 e=2 p=3
+   W2 p=5: K=12 not unit (params 16, constraints 2, 0.0s)
+W2     e=2 (M,N)=(1,0) F_M=Z-1 G_N=Z (mP,mQ)=(3,2) p=5 kappa=1: msolve timeout at K=20; consistent up to K=12
+-- end W2 e=2 p=5
+   T1 p=5: K=8 not unit (params 15, constraints 7, 0.0s)
+T1     e=3 (M,N)=(4,0) F_M=(Z-1)^4 G_N=Z (mP,mQ)=(16,3) p=5 kappa=4: UNIT IDEAL at K=9 (params 21, constraints 11)
+-- end T1 e=3 p=5
+   T1 p=7: K=20 not unit (params 39, constraints 22, 4.0s)
+T1     e=3 (M,N)=(4,0) F_M=(Z-1)^4 G_N=Z (mP,mQ)=(16,3) p=7 kappa=4: msolve timeout at K=28; consistent up to K=20
+-- end T1 e=3 p=7
+   U90 p=3: K=12 not unit (params 51, constraints 0, 0.0s)
+U90    e=4 (M,N)=(9,0) F_M=(Z-1)^9 G_N=Z (mP,mQ)=(45,4) p=3 kappa=0: msolve timeout at K=20; consistent up to K=12
+-- end U90 e=4 p=3
+   U90 p=5: K=3 not unit (params 3, constraints 0, 0.0s)
+U90    e=4 (M,N)=(9,0) F_M=(Z-1)^9 G_N=Z (mP,mQ)=(45,4) p=5 kappa=4: UNIT IDEAL at K=4 (params 9, constraints 6)
+-- end U90 e=4 p=5

@@ -1,0 +1,43 @@
+W2 e=2 (M,N)=(1,0) p=2 K=4: kappa=1 unknowns=13 equations=8 (build 0.0s)
+   unit ideal (msolve): True  (0.0s)
+W2 e=2 (M,N)=(1,0) p=3 K=4: kappa=1 unknowns=13 equations=9 (build 0.0s)
+   unit ideal (msolve): False  (0.1s)
+W2 e=2 (M,N)=(1,0) p=0 K=4: kappa=1 unknowns=13 equations=10 (build 0.0s)
+   unit ideal (Singular): False  (0.0s)
+T2b e=3 (M,N)=(3,1) p=3 K=6: kappa=1 unknowns=42 equations=35 (build 0.0s)
+   unit ideal (msolve): True  (0.1s)
+T2b e=3 (M,N)=(3,1) p=5 K=6: kappa=1 unknowns=42 equations=37 (build 0.0s)
+Traceback (most recent call last):
+  File "/Users/ert/proj/jc2/research/experiments/source-first/missing-prime-p-adic-20261223/indep_top.sage.py", line 99, in <module>
+    subprocess.run(['msolve', '-g', '1', '-t', '4', '-f', fn + '.ms', '-o', fn + '.out'],
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=_sage_const_280 , check=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/sage-10.9-current/local/lib/python3.14/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/sage-10.9-current/local/lib/python3.14/subprocess.py", line 1220, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/sage-10.9-current/local/lib/python3.14/subprocess.py", line 2178, in _communicate
+    self.wait(timeout=self._remaining_time(endtime))
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/sage-10.9-current/local/lib/python3.14/subprocess.py", line 1278, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/var/tmp/sage-10.9-current/local/lib/python3.14/subprocess.py", line 2075, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['msolve', '-g', '1', '-t', '4', '-f', '/tmp/indep_T2b_5_6.ms', '-o', '/tmp/indep_T2b_5_6.out']' timed out after 280 seconds
+T2b e=3 (M,N)=(3,1) p=0 K=6: kappa=1 unknowns=42 equations=38 (build 0.0s)
+U81b e=4 (M,N)=(8,1) p=2 K=4: kappa=1 unknowns=47 equations=53 (build 0.0s)
+   unit ideal (msolve): True  (0.1s)
+U81b e=4 (M,N)=(8,1) p=3 K=4: kappa=1 unknowns=47 equations=60 (build 0.0s)
+   unit ideal (msolve): False  (0.1s)
+U81b e=4 (M,N)=(8,1) p=0 K=4: kappa=1 unknowns=47 equations=63 (build 0.0s)
+   unit ideal (Singular): False  (1.7s)
+U63b e=4 (M,N)=(6,3) p=2 K=8: kappa=1 unknowns=100 equations=84 (build 0.0s)
+   unit ideal (msolve): True  (0.1s)
+U72a0 e=4 (M,N)=(7,2) p=2 K=12: kappa=1 unknowns=150 equations=125 (build 0.1s)
+   unit ideal (msolve): True  (0.3s)
+U90 e=4 (M,N)=(9,0) p=2 K=28: kappa=1 unknowns=335 equations=284 (build 0.1s)
+   unit ideal (msolve): True  (2.2s)
