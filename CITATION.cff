@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If any result, proof or method from this repository contributes to your work, please cite it as below."
+title: "JC2: research notes on the Jacobian conjecture"
+type: dataset
+authors:
+  - family-names: Albert
+    given-names: Christopher
+    affiliation: Graz University of Technology
+  - family-names: Philipp
+    given-names: Maximilian
+    affiliation: Graz University of Technology
+repository-code: "https://github.com/itpplasma/jc2"
+license: CC-BY-4.0
+date-released: 2026-12-23
