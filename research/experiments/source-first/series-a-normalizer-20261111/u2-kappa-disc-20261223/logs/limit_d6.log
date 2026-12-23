@@ -1,0 +1,18 @@
+d = 6, kappa = 1/100000000: 84 starting points, 42 distinct solutions of (L) after Newton (0 did not converge)
+  refinement to 6000 digits: 7 s, max log10 residual -6019, min |mu(s) - mu(t)| = 4.45e-06
+  w: {"den_digits": 282, "gap_digits": 5729.335490438059, "imag_log10": -6014.662425916685, "name": "w", "ok": true, "degree": 42, "height_digits": 288, "seconds": 0.11872005462646484}
+  v1: {"den_digits": 405, "gap_digits": 5606.957314852593, "imag_log10": -6013.9151573987865, "name": "v1", "ok": true, "degree": 41, "height_digits": 411, "seconds": 0.16390085220336914}
+  v2: {"den_digits": 405, "gap_digits": 5606.5330979253295, "imag_log10": -6013.895765316202, "name": "v2", "ok": true, "degree": 41, "height_digits": 410, "seconds": 0.16351890563964844}
+  v3: {"den_digits": 547, "gap_digits": 5465.924809287052, "imag_log10": -6014.402739930176, "name": "v3", "ok": true, "degree": 41, "height_digits": 551, "seconds": 0.17445015907287598}
+  v4: {"den_digits": 686, "gap_digits": 5327.465761344779, "imag_log10": -6015.137148781804, "name": "v4", "ok": true, "degree": 41, "height_digits": 689, "seconds": 0.1778249740600586}
+  v5: {"den_digits": 829, "gap_digits": 5185.652946595904, "imag_log10": -6016.27039179359, "name": "v5", "ok": true, "degree": 41, "height_digits": 831, "seconds": 0.18395018577575684}
+  k2: {"den_digits": 282, "gap_digits": 5729.518546818749, "imag_log10": -6013.976510679881, "name": "k2", "ok": true, "degree": 41, "height_digits": 288, "seconds": 0.15375494956970215}
+  k3: {"den_digits": 421, "gap_digits": 5590.466848251157, "imag_log10": -6013.753581716074, "name": "k3", "ok": true, "degree": 41, "height_digits": 426, "seconds": 0.16189289093017578}
+  k4: {"den_digits": 566, "gap_digits": 5446.53065196699, "imag_log10": -6014.233585730271, "name": "k4", "ok": true, "degree": 41, "height_digits": 571, "seconds": 0.17006993293762207}
+  k5: {"den_digits": 704, "gap_digits": 5309.811141701221, "imag_log10": -6014.944965782009, "name": "k5", "ok": true, "degree": 41, "height_digits": 707, "seconds": 0.1778123378753662}
+  k6: {"den_digits": 848, "gap_digits": 5166.570906598251, "imag_log10": -6016.038340628164, "name": "k6", "ok": true, "degree": 41, "height_digits": 850, "seconds": 0.18626022338867188}
+  42 solutions of (L) in 5 orbits; total 10 s
+    16 solutions: v(mu) = 2, zeros of V (v(r), mult) = [('1', 1), ('-13/16', 4)], zeros of K = [('0', 2), ('-13/16', 4)], residual valuation >= +Infinity
+    12 solutions: v(mu) = 2, zeros of V (v(r), mult) = [('1', 1), ('-10/3', 4)], zeros of K = [('0', 2), ('-10/3', 4)], residual valuation >= +Infinity
+     8 solutions: v(mu) = 5/2, zeros of V (v(r), mult) = [('5/4', 1), ('-1/4', 2), ('-1/2', 2)], zeros of K = [('0', 2), ('-1/4', 2), ('-1/2', 2)], residual valuation >= +Infinity
+     6 solutions: v(mu) = 2, zeros of V (v(r), mult) = [('1', 1), ('-2', 4)], zeros of K = [('0', 2), ('-2', 4)], residual valuation >= +Infinity

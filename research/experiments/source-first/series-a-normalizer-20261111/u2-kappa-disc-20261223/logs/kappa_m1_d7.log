@@ -1,0 +1,42 @@
+d = 7, kappa = -1 (v_2 = 0): 264 solutions, 30000 digits; refinement 124 s; max log10 residual -30020, max log10 last correction -23745; min |u_1(s) - u_1(t)| = 7.86e-07; min |u_d| = 2.81e-21
+  w: {"den_digits": 1124, "gap_digits": 28859.712591520154, "imag_log10": -29983.03221634745, "name": "w", "ok": true, "degree": 264, "height_digits": 1131, "seconds": 8.83905291557312}
+  u2: {"den_digits": 2181, "gap_digits": 27804.565504576683, "imag_log10": -29983.410052362688, "name": "u2", "ok": true, "degree": 263, "height_digits": 2187, "seconds": 12.298181772232056}
+  u3: {"den_digits": 3238, "gap_digits": 26747.254431645317, "imag_log10": -29984.82396812421, "name": "u3", "ok": true, "degree": 263, "height_digits": 3244, "seconds": 12.812073945999146}
+  u4: {"den_digits": 4296, "gap_digits": 25690.818191775415, "imag_log10": -29986.11508783397, "name": "u4", "ok": true, "degree": 263, "height_digits": 4300, "seconds": 13.455870866775513}
+  u5: {"den_digits": 5354, "gap_digits": 24635.30052605756, "imag_log10": -29988.713555555947, "name": "u5", "ok": true, "degree": 263, "height_digits": 5356, "seconds": 14.126531839370728}
+  u6: {"den_digits": 6411, "gap_digits": 23578.760153745545, "imag_log10": -29989.688606221654, "name": "u6", "ok": true, "degree": 263, "height_digits": 6413, "seconds": 14.67170000076294}
+  u7: {"den_digits": 7470, "gap_digits": 22521.763067765718, "imag_log10": -29992.21120505895, "name": "u7", "ok": true, "degree": 263, "height_digits": 7470, "seconds": 15.358577013015747}
+  k2: {"den_digits": 2181, "gap_digits": 27802.707230175725, "imag_log10": -29983.170267542664, "name": "k2", "ok": true, "degree": 263, "height_digits": 2189, "seconds": 11.615787982940674}
+  k3: {"den_digits": 3237, "gap_digits": 26748.041807612368, "imag_log10": -29985.29121164033, "name": "k3", "ok": true, "degree": 263, "height_digits": 3243, "seconds": 12.73318600654602}
+  k4: {"den_digits": 4296, "gap_digits": 25690.29736459279, "imag_log10": -29987.032581856813, "name": "k4", "ok": true, "degree": 263, "height_digits": 4301, "seconds": 13.444571018218994}
+  k5: {"den_digits": 5354, "gap_digits": 24634.151340336706, "imag_log10": -29987.3289987178, "name": "k5", "ok": true, "degree": 263, "height_digits": 5357, "seconds": 14.186516046524048}
+  k6: {"den_digits": 6412, "gap_digits": 23578.05531540143, "imag_log10": -29989.845378052254, "name": "k6", "ok": true, "degree": 263, "height_digits": 6413, "seconds": 14.967535257339478}
+  k7: {"den_digits": 7470, "gap_digits": 22522.563987069734, "imag_log10": -29991.454147796176, "name": "k7", "ok": true, "degree": 263, "height_digits": 7470, "seconds": 15.3353271484375}
+  parametrization 33 s
+  w: degree 264, squarefree True, integer height 1156 digits
+  factorpadic 372 s, 12 factors
+  factor of degree 8 (sign both signs, half each): v(u_j) ['-1/2', '5/2', '1/2', '9/2', '5/2', '11/2', '5/2'] | v(k_j) ['0', '1/2', '3/2', '3/2', '5/2', '3', '4']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('-1/2', 6)]  K [('0', 1), ('-1/2', 3), ('-3/4', 2), ('-1', 1)]  S [('-5/8', 4), ('-3/4', 2), ('-1', 1)]   (U2) holds
+  factor of degree 16 (sign both signs, half each): v(u_j) ['-1/2', '5/2', '1/2', '11/2', '11/2', '10', '17/2'] | v(k_j) ['0', '1/2', '3/2', '7/2', '11/2', '15/2', '10']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('-1/2', 2), ('-2', 4)]  K [('0', 1), ('-1/2', 1), ('-1', 1), ('-2', 3), ('-5/2', 1)]  S [('-3/4', 2), ('-1', 1), ('-2', 3), ('-5/2', 1)]   (U2) holds
+  factor of degree 16 (sign both signs, half each): v(u_j) ['-1/2', '13/2', '19/2', '33/2', '39/2', '55/2', '59/2'] | v(k_j) ['0', '5', '45/4', '16', '20', '25', '31']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('-5', 6)]  K [('0', 1), ('-5', 5), ('-6', 1)]  S [('-1', 1), ('-5', 5), ('-6', 1)]   (U2) holds
+  factor of degree 16 (sign both signs, half each): v(u_j) ['-1/2', '13/2', '19/2', '33/2', '39/2', '55/2', '59/2'] | v(k_j) ['0', '5', '45/4', '16', '20', '25', '31']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('-5', 6)]  K [('0', 1), ('-5', 5), ('-6', 1)]  S [('-1', 1), ('-5', 5), ('-6', 1)]   (U2) holds
+  factor of degree 16 (sign both signs, half each): v(u_j) ['-1/2', '13/2', '19/2', '33/2', '39/2', '55/2', '59/2'] | v(k_j) ['0', '5', '45/4', '16', '20', '25', '31']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('-5', 6)]  K [('0', 1), ('-5', 5), ('-6', 1)]  S [('-1', 1), ('-5', 5), ('-6', 1)]   (U2) holds
+  factor of degree 16 (sign both signs, half each): v(u_j) ['-1/2', '13/2', '19/2', '33/2', '39/2', '55/2', '59/2'] | v(k_j) ['0', '5', '45/4', '16', '20', '25', '31']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('-5', 6)]  K [('0', 1), ('-5', 5), ('-6', 1)]  S [('-1', 1), ('-5', 5), ('-6', 1)]   (U2) holds
+  factor of degree 16 (sign both signs, half each): v(u_j) ['-1/2', '5/2', '1/2', '9/2', '7/2', '7', '9/2'] | v(k_j) ['0', '1/2', '3/2', '5/2', '7/2', '9/2', '6']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('-1/2', 2), ('-1', 4)]  K [('0', 1), ('-1/2', 1), ('-1', 4), ('-3/2', 1)]  S [('-3/4', 2), ('-1', 4), ('-3/2', 1)]   (U2) holds
+  factor of degree 16 (sign both signs, half each): v(u_j) ['-1/2', '5/2', '-1/2', '3', '1/2', '7/2', '1/2'] | v(k_j) ['0', '0', '1', '1/2', '3/2', '1', '2']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('0', 2), ('-1/4', 4)]  K [('0', 2), ('-1/4', 4), ('-1', 1)]  S [('-1/3', 6), ('-1', 1)]   (U2) holds
+  factor of degree 16 (sign both signs, half each): v(u_j) ['1/4', '1', '-3/4', '3/2', '-1/4', '3', '1/4'] | v(k_j) ['0', '0', '1', '0', '1/4', '1/2', '7/4']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/4', 3), ('-1/4', 4)]  K [('0', 4), ('-1/4', 2), ('-5/4', 1)]  S [('-1/4', 6), ('-5/4', 1)]   (U2) FAILS
+  factor of degree 40 (sign both signs, half each): v(u_j) ['-1/2', '5/2', '1/2', '57/10', '59/10', '53/5', '93/10'] | v(k_j) ['0', '1/2', '3/2', '37/10', '59/10', '81/10', '54/5']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('-1/2', 2), ('-11/5', 4)]  K [('0', 1), ('-1/2', 1), ('-1', 1), ('-11/5', 3), ('-27/10', 1)]  S [('-3/4', 2), ('-1', 1), ('-11/5', 3), ('-27/10', 1)]   (U2) holds
+  factor of degree 40 (sign both signs, half each): v(u_j) ['-1/2', '5/2', '1/2', '57/10', '59/10', '53/5', '93/10'] | v(k_j) ['0', '1/2', '3/2', '37/10', '59/10', '81/10', '54/5']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('1/2', 1), ('-1/2', 2), ('-11/5', 4)]  K [('0', 1), ('-1/2', 1), ('-1', 1), ('-11/5', 3), ('-27/10', 1)]  S [('-3/4', 2), ('-1', 1), ('-11/5', 3), ('-27/10', 1)]   (U2) holds
+  factor of degree 48 (sign both signs, half each): v(u_j) ['-7/12', '1', '-3/4', '3/2', '-1/4', '3', '1/4'] | v(k_j) ['0', '-1/6', '5/12', '0', '1/4', '1/2', '7/4']   [equation residual valuation >= +Infinity]
+      zeros (v(r), mult): U [('7/12', 1), ('1/12', 2), ('-1/4', 4)]  K [('1/12', 2), ('-1/12', 2), ('-1/4', 2), ('-5/4', 1)]  S [('-1/4', 6), ('-5/4', 1)]   (U2) holds
+SUMMARY d = 7 kappa = -1 v_2(kappa) = 0: 264 solutions in 12 orbits; (U2) fails on 16; min v_2 of the innermost zero of U = 1/4; min equation residual valuation +Infinity; total 574 s

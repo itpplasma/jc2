@@ -1,0 +1,24 @@
+d = 7, kappa = 1/100000000: 264 starting points, 132 distinct solutions of (L) after Newton (0 did not converge)
+  refinement to 10000 digits: 20 s, max log10 residual -10019, min |mu(s) - mu(t)| = 3.25e-06
+  w: {"den_digits": 994, "gap_digits": 9000.892151631871, "imag_log10": -9999.039706505151, "name": "w", "ok": true, "degree": 132, "height_digits": 994, "seconds": 0.942389965057373}
+  v1: {"den_digits": 1467, "gap_digits": 8526.958316373864, "imag_log10": -9998.155643283671, "name": "v1", "ok": true, "degree": 131, "height_digits": 1467, "seconds": 1.4165942668914795}
+  v2: {"den_digits": 1468, "gap_digits": 8527.212635838934, "imag_log10": -9998.466496505149, "name": "v2", "ok": true, "degree": 131, "height_digits": 1468, "seconds": 1.4162378311157227}
+  v3: {"den_digits": 1924, "gap_digits": 8071.412981551601, "imag_log10": -9998.917018358881, "name": "v3", "ok": true, "degree": 131, "height_digits": 1924, "seconds": 1.4711780548095703}
+  v4: {"den_digits": 2383, "gap_digits": 7613.602271291676, "imag_log10": -9999.593481897904, "name": "v4", "ok": true, "degree": 131, "height_digits": 2383, "seconds": 1.5559790134429932}
+  v5: {"den_digits": 2840, "gap_digits": 7157.819555806214, "imag_log10": -10000.558976112272, "name": "v5", "ok": true, "degree": 131, "height_digits": 2840, "seconds": 1.6084961891174316}
+  v6: {"den_digits": 3300, "gap_digits": 6699.373561900455, "imag_log10": -10001.900827743575, "name": "v6", "ok": true, "degree": 131, "height_digits": 3300, "seconds": 1.6382672786712646}
+  k2: {"den_digits": 993, "gap_digits": 9000.771977865401, "imag_log10": -9998.161602611186, "name": "k2", "ok": true, "degree": 131, "height_digits": 993, "seconds": 1.3406009674072266}
+  k3: {"den_digits": 1451, "gap_digits": 8544.36657562524, "imag_log10": -9998.327916975155, "name": "k3", "ok": true, "degree": 131, "height_digits": 1451, "seconds": 1.3967199325561523}
+  k4: {"den_digits": 1909, "gap_digits": 8086.619067572659, "imag_log10": -9998.754418064804, "name": "k4", "ok": true, "degree": 131, "height_digits": 1909, "seconds": 1.4479680061340332}
+  k5: {"den_digits": 2367, "gap_digits": 7629.679832719505, "imag_log10": -9999.391288027537, "name": "k5", "ok": true, "degree": 131, "height_digits": 2367, "seconds": 1.50645112991333}
+  k6: {"den_digits": 2825, "gap_digits": 7173.271229763536, "imag_log10": -10000.331161819995, "name": "k6", "ok": true, "degree": 131, "height_digits": 2825, "seconds": 1.5590229034423828}
+  k7: {"den_digits": 3283, "gap_digits": 6715.706668039042, "imag_log10": -10001.65799790648, "name": "k7", "ok": true, "degree": 131, "height_digits": 3283, "seconds": 1.5219252109527588}
+  132 solutions of (L) in 12 orbits; total 44 s
+    40 solutions: v(mu) = -1, zeros of V (v(r), mult) = [('-1/2', 2), ('-11/5', 4)], zeros of K = [('0', 1), ('-1/2', 1), ('-1', 1), ('-11/5', 3), ('-27/10', 1)], residual valuation >= +Infinity
+    32 solutions: v(mu) = -1, zeros of V (v(r), mult) = [('-5', 6)], zeros of K = [('0', 1), ('-5', 5), ('-6', 1)], residual valuation >= +Infinity
+    24 solutions: v(mu) = -4/3, zeros of V (v(r), mult) = [('1/6', 2), ('-1/6', 4)], zeros of K = [('1/6', 2), ('0', 2), ('-1/6', 2), ('-7/6', 1)], residual valuation >= +Infinity
+     8 solutions: v(mu) = -1, zeros of V (v(r), mult) = [('1/2', 2), ('0', 4)], zeros of K = [('1/4', 4), ('0', 2), ('-1', 1)], residual valuation >= +Infinity
+     8 solutions: v(mu) = -1, zeros of V (v(r), mult) = [('-1/2', 2), ('-2', 4)], zeros of K = [('0', 1), ('-1/2', 1), ('-1', 1), ('-2', 3), ('-5/2', 1)], residual valuation >= +Infinity
+     8 solutions: v(mu) = -1, zeros of V (v(r), mult) = [('-1/2', 2), ('-1', 4)], zeros of K = [('0', 1), ('-1/2', 1), ('-1', 4), ('-3/2', 1)], residual valuation >= +Infinity
+     8 solutions: v(mu) = -1, zeros of V (v(r), mult) = [('0', 2), ('-1/4', 4)], zeros of K = [('0', 2), ('-1/4', 4), ('-1', 1)], residual valuation >= +Infinity
+     4 solutions: v(mu) = -1, zeros of V (v(r), mult) = [('-1/2', 6)], zeros of K = [('0', 1), ('-1/2', 3), ('-3/4', 2), ('-1', 1)], residual valuation >= +Infinity

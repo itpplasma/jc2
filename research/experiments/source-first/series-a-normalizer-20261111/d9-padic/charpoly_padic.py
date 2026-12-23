@@ -9,7 +9,7 @@
 #
 # usage: sage -python charpoly_padic.py d sols.txt.gz digits outdir [nproc]
 import sys, os, gzip, json, time
-from multiprocessing import Pool
+from concurrent.futures import ProcessPoolExecutor   # a crashed worker raises instead of hanging
 from sage.all import (ComplexField, RealField, ComplexBallField, PolynomialRing, ZZ, QQ, pari, matrix,
                       vector, gcd, infinity)
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'all-n-structure'))
@@ -58,7 +58,7 @@ def refine(args):
     while True:
         C = ComplexField(prec)
         x = [C(z) for z in x]
-        steps = 1 if prec < bits else 2
+        steps = 1 if prec < bits else 3       # the third correction bounds the error of the second
         for _ in range(steps):
             u, k = unpack(x, d, C)
             dx = jacobian(u, k, d, C).solve_right(vector(C, equations(u, k, d)))
@@ -74,6 +74,14 @@ def refine(args):
 
 
 def charpoly(args):
+    """Worker wrapper: return plain data only, so no PARI object crosses the process boundary."""
+    try:
+        return charpoly_body(args)
+    except Exception as ex:
+        return dict(name=args[0], ok=False, reason='%s: %s' % (type(ex).__name__, str(ex)[:300]))
+
+
+def charpoly_body(args):
     """Product of (x - v) over all v, rational coefficients recovered with one common denominator."""
     name, vals, bits, digits, log10_eps = args
     t0 = time.time()
@@ -116,6 +124,7 @@ def main():
     d, path, digits, out = int(sys.argv[1]), sys.argv[2], int(sys.argv[3]), sys.argv[4]
     nproc = int(sys.argv[5]) if len(sys.argv) > 5 else 1
     os.makedirs(out, exist_ok=True)
+    pari.allocatemem(2 ** 30, 2 ** 35, silent=True)   # bestappr at 10^5 digits needs a large PARI stack
     bits = int(digits * 3.3220) + 64
     C53 = ComplexField(53)
     sols = []
@@ -123,15 +132,15 @@ def main():
         a = [float(s) for s in line.split()]
         sols.append([C53(a[2 * j], a[2 * j + 1]) for j in range(2 * d)])
     t0 = time.time()
-    with Pool(nproc) as pool:
-        ref = pool.map(refine, [(s, d, bits) for s in sols], chunksize=4)
+    with ProcessPoolExecutor(nproc) as pool:
+        ref = list(pool.map(refine, [(s, d, bits) for s in sols], chunksize=4))
     xs = [r[0] for r in ref]
     print('d = %d: %d solutions, %d digits; refinement %.0f s; max log10 residual %.0f, max log10 last '
           'correction %.0f' % (d, len(xs), digits, time.time() - t0, max(r[1] for r in ref),
                                max(r[2] for r in ref)), flush=True)
     funcs = [('g1', [x[0] - x[d] for x in xs])] + [('u%d' % j, [x[j - 1] for x in xs]) for j in range(1, d + 1)]
-    with Pool(min(nproc, len(funcs))) as pool:
-        res = pool.map(charpoly, [(n, v, bits, digits, max(r[2] for r in ref) + 1) for n, v in funcs], chunksize=1)
+    with ProcessPoolExecutor(min(nproc, len(funcs))) as pool:
+        res = list(pool.map(charpoly, [(n, v, bits, digits, max(r[2] for r in ref) + 1) for n, v in funcs]))
     summary = {}
     for r in res:
         with gzip.open(os.path.join(out, 'charpoly_d%d_%s_%d.txt.gz' % (d, r['name'], digits)), 'wt') as f:

@@ -1,0 +1,7 @@
+d = 7, kappa = 1 (v_2 = 0): 264 solutions, 40000 digits, refinement 70 s, ball error 10^-39833
+  q2: height 1986 digits, gap 38030 digits; v_2(q_j) over all solutions [('15/2', 64), ('7/2', 136), ('13/6', 48), ('1/2', 16)]; solutions with v_2(q_j) <= 0: 0
+  q3: height 2975 digits, gap 37042 digits; v_2(q_j) over all solutions [('11', 64), ('2', 120), ('1', 64), ('-3/2', 16)]; solutions with v_2(q_j) <= 0: 16
+  q4: height 3957 digits, gap 36061 digits; v_2(q_j) over all solutions [('37/2', 64), ('77/10', 80), ('15/2', 16), ('13/2', 24), ('5', 16), ('23/6', 48), ('1/2', 16)]; solutions with v_2(q_j) <= 0: 0
+  q5: height 4953 digits, gap 35066 digits; v_2(q_j) over all solutions [('22', 64), ('42/5', 80), ('8', 16), ('6', 16), ('5', 8), ('3', 16), ('8/3', 48), ('-3/2', 16)]; solutions with v_2(q_j) <= 0: 16
+  q6: height 5935 digits, gap 34085 digits; v_2(q_j) over all solutions [('61/2', 64), ('68/5', 80), ('13', 16), ('10', 16), ('17/2', 8), ('13/2', 64), ('3/2', 16)]; solutions with v_2(q_j) <= 0: 0
+  q7: height 6932 digits, gap 33089 digits; v_2(q_j) over all solutions [('33', 64), ('64/5', 80), ('12', 16), ('8', 16), ('6', 8), ('13/3', 48), ('4', 16), ('-3/2', 16)]; solutions with v_2(q_j) <= 0: 16

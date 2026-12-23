@@ -1,0 +1,13 @@
+d = 7, kappa = 1: 12 factors, factorpadic 316 s
+  orbit of size 8: zeros of U [('1/2', 1), ('-1/2', 6)]; v(E) >= 1419, v(det J) = 51/2, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 16: zeros of U [('1/2', 1), ('-1/2', 2), ('-2', 4)]; v(E) >= 2627/2, v(det J) = 63, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 16: zeros of U [('1/2', 1), ('-5', 6)]; v(E) >= 1123, v(det J) = 399/2, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 16: zeros of U [('1/2', 1), ('-5', 6)]; v(E) >= 1123, v(det J) = 399/2, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 16: zeros of U [('1/2', 1), ('-5', 6)]; v(E) >= 1122, v(det J) = 399/2, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 16: zeros of U [('1/2', 1), ('-5', 6)]; v(E) >= 1122, v(det J) = 399/2, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 16: zeros of U [('1/2', 1), ('-1/2', 2), ('-1', 4)]; v(E) >= 2717/2, v(det J) = 38, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 16: zeros of U [('1/2', 1), ('0', 2), ('-1/4', 4)]; v(E) >= 2775/2, v(det J) = 23/2, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 16: zeros of U [('1/4', 3), ('-1/4', 4)]; v(E) >= 2945/2, v(det J) = 9, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 40: zeros of U [('1/2', 1), ('-1/2', 2), ('-11/5', 4)]; v(E) >= 2349/2, v(det J) = 336/5, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 40: zeros of U [('1/2', 1), ('-1/2', 2), ('-11/5', 4)]; v(E) >= 2331/2, v(det J) = 336/5, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 20
+  orbit of size 48: zeros of U [('7/12', 1), ('1/12', 2), ('-1/4', 4)]; v(E) >= 2631/2, v(det J) = 9, Hensel after r = 2s: applies; control kappa (1 + 2^20): v(E) = 59/3
