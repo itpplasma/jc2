@@ -163,8 +163,8 @@ The [literature check](literature-check.md) shows that the main statements
 of the packet are published, in two bodies of work that do not cite each
 other.
 
-- Surface side. The ring of the packet is W(0,-1) (Wright 1997, read only
-  as quoted; Cassou-Nogues 2001, Theorem 1). Wright conjectures that no
+- Surface side. The ring of the packet is W(0,-1) (Wright 1997, read in
+  full in section 8; Cassou-Nogues 2001, Theorem 1). Wright conjectures that no
   ring of this kind contains a Keller pair and proves it for a1 != 0; for
   m = 3 that is the position alpha2 != 0 excluded by row C1 in section 1 of
   the packet. Rodriguez Diaz (2024, preprint) states that a normalization
@@ -322,3 +322,97 @@ Control to respect: for the constants (c1,c2) = (-121/3, -88/3) in place of
 (3,6) in (II) a solution with n = 1 exists (`higher-n/controls.log`), and
 its reduction modulo 2 is the same; the factor 2 on the right of (III)
 exists only for c2 = 2 c1, so a 2-adic proof has to use that form.
+
+## 8. Wright 1997 read in full, and the torus weight on A
+
+Added 2026-12-23. Source: D. Wright, Illinois J. Math. 41 (1997) 589-605,
+doi:10.1215/ijm/1256068982, now read in full (local copy in `literature/`).
+Script `wright_weight_check.py` (`wright_weight_check.log`).
+
+**What the paper proves.** Theorem 3.1 (p. 597) is the ring description
+quoted in the literature check. Conjecture 3.2 (pp. 599-600) and
+Theorem 3.3 (p. 600, the case a1 != 0) are as quoted. The m = 2 case is
+also Theorem 1.3 (Kumar, Murthy, Nori, unpublished, sketch pp. 592-593).
+The remark on p. 601 names m = 3, a1 = 0, the ring
+C[Y, XY, X^2 Y, X^3 Y + X] (the packet's A after (X,Y) = (-x,-y)), as the
+simplest unresolved case, and suggests the grading deg X = -1, deg Y = 2.
+Theorem 4.3 (p. 603): a JC2 counterexample gives a normal affine V
+containing the plane U, with F = V - U a rational curve with normalization
+A^1, F the set-theoretic fibre of a map V -> P^1, and a map V -> A^2 that is
+etale on U. With smooth integral closure, V is smooth and F = A^1. Whether
+F is a reduced fibre, which would make V an A^1-bundle, is left open there.
+
+**Both published proofs use one obstruction, and it vanishes for a1 = 0.**
+Let omega = dX ^ dY. A Keller pair gives kappa omega = d(p dq) with p dq
+regular on V, so omega is exact on V. Theorem 3.3 shows that omega is not
+exact when a1 != 0: on p. 601,
+
+    X dY = -a1 X'^-1 dX' + (a form regular along F),                  (8.1)
+
+so the primitive X dY has a simple pole along F, while a regular function
+h with X dY - p dq = dh cannot produce one. The sketch of Theorem 1.3 shows
+the same non-exactness by the grading. For the packet's ring (t = 1/x,
+w = x^3 y - x, y = t^3 w + t^2) one gets
+x dy = (3 t w + 2) dt + t^2 dw, regular on V, so omega = d(x dy) is exact
+and neither argument applies. What is left of this approach is
+x dy - p dq = dh with h in A, which holds for every candidate pair and
+excludes nothing by itself.
+
+**Torus weight.** In the packet's frame wt x = 1, wt y = -2, z = x^2 y,
+X = x(z - 1). The graded pieces are A_n = X^n C[z] for n >= 0 and
+A_-m = x^-m z^ceil(m/2) C[z] (packet, Proposition 1), and
+
+    J(x^a F(z), x^b G(z)) = x^(a+b+1) (a F G' - b F' G)               (8.2)
+
+(VERIFIED, script, for -3 <= a, b <= 3).
+
+**Lemma W (author-only, proof by hand, not reviewed).** Let P, Q in A have
+no constant term and J(P,Q) = kappa in C*. Let a, b (a', b') be the largest
+(smallest) weights occurring in P, Q. Then
+
+    a' < 0 < a,   b' < 0 < b,   a + b >= 0,   a' + b' <= -2,           (8.3)
+
+and there are W in A_d, W' in A_-d' with d = gcd(a,b), d' = gcd(a',b')
+and constants c_i with
+
+    P_a = c1 W^(a/d),  Q_b = c2 W^(b/d),  P_a' = c3 W'^(-a'/d'),  Q_b' = c4 W'^(-b'/d').   (8.4)
+
+Proof.
+1. No homogeneous pair with weight sum -1 has J = kappa. Up to exchanging
+   the two entries a >= 0 > b,
+   so b = -(a+1), F = (z-1)^a f, G = z^k g with k = ceil((a+1)/2) >= 1, and
+   J = a F G' + (a+1) F' G by (8.2). For a = 0, J = F' G vanishes at z = 0.
+   For a >= 2, F(1) = F'(1) = 0 and J vanishes at z = 1. For a = 1,
+   J = F G' + 2 F' G has degree deg F + deg G - 1 >= 1 with leading
+   coefficient (deg G + 2 deg F) lc(F) lc(G) != 0.
+2. The top weight of J(P,Q) is at most a + b + 1 and its weight-0 part is
+   kappa, so a + b + 1 >= 0. Equality would make J(P_a, Q_b) = kappa,
+   excluded by step 1. Hence J(P_a, Q_b) = 0. In the same way
+   a' + b' + 1 <= -1 and J(P_a', Q_b') = 0.
+3. J(x^a F, x^b G) = 0 means a F G' = b F' G. For a > 0 > b this gives
+   G^a F^-b constant, so F is constant, but (z-1)^a divides F. For a = 0,
+   b != 0 it gives F' = 0, but F = P_0 is nonzero without constant term.
+   So at the top both weights are positive or both are 0, and at the
+   bottom both are negative or both are 0.
+4. Top weights a = b = 0 put P, Q in the sum of the A_n with n <= 0, which
+   is C[y, xy, x^2 y], so J(P,Q) is divisible by y. Bottom weights both 0
+   put P, Q in C[z, X], so J(P,Q) is divisible by J(z, X) = -x^2 (z-1).
+   Both contradict J = kappa, which gives (8.3).
+5. For a, b > 0, a F G' = b F' G gives F^b = c G^a, so F = c1 H^(a/d),
+   G = c2 H^(b/d). Since (z-1)^a divides H^(a/d), (z-1)^d divides H and
+   W = x^d H lies in A_d. At the bottom z^ceil(-a'/2) divides H^(-a'/d'),
+   so H has order at least d'/2 at z = 0 and W' = x^-d' H lies in A_-d'.
+   QED
+
+If a divides b, Q - (c2/c1^(b/a)) P^(b/a) is a Keller pair whose top weight
+in the second entry is smaller. The bottom weight of P^(b/a) can lie below
+b', so it is not shown that such steps end in a pair whose top exponents
+a/d, b/d are both at least 2.
+
+What did not follow. Lemma W excludes no Keller pair: (8.3) and (8.4) are
+the usual leading-form statements of a Jacobian pair, now for a grading
+with polynomial coefficients in z. The first unproved implication is from
+(8.4) with coprime exponents >= 2 at both ends to a contradiction. It has
+to use the divisibility of A_n by (z-1)^n for n > 0, the only condition in
+the description of A that is not a support condition in the monomials of
+x and z.

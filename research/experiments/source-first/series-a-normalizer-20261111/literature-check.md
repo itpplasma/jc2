@@ -141,14 +141,16 @@ GGV's polynomials in y (not the packet's ring A).
 
 ## 2. Theorems on one dicritical (one missing curve)
 
-- VERIFIED (quoted). Wright 1997 (Illinois J. Math. 41, 589-605), quoted in
-  Rodriguez Diaz 2024, pp. 5-6, and Cassou-Nogues 2001, p. 28. Theorem 3.1:
+- VERIFIED (primary, read 2026-12-23). Wright 1997 (Illinois J. Math. 41,
+  589-605, doi:10.1215/ijm/1256068982), also quoted in Rodriguez Diaz 2024,
+  pp. 5-6, and Cassou-Nogues 2001, p. 28. Theorem 3.1 (p. 597):
   an affine surface V that is an A^1-bundle over P^1 has coordinate ring
   C[t0, ..., tm] with t0 = y, t1 = xy and
   t_i = x^i y + a1 x^(i-1) + ... + a_(i-1) x, where m >= 2 and the constants
   a_i are not all zero; the plane Spec C[x,y] is the complement of one
-  fibre. Conjecture 3.2: no pair in this ring has constant nonzero Jacobian.
-  Theorem 3.3: this holds when a1 != 0.
+  fibre. Conjecture 3.2 (pp. 599-600): no pair in this ring has constant
+  nonzero Jacobian. Theorem 3.3 (p. 600): this holds when a1 != 0. Theorem
+  4.3 and the reach of both proofs: scope notes, section 8.
 - INFERENCE. The packet's ring is m = 3, a1 = 0, a2 = -1. The position
   alpha2 != 0 that the packet excludes in its section 1 is Wright's proved
   case a1 != 0.
@@ -253,8 +255,9 @@ cassou-nogues-2001.pdf;
 orevkov-2001-jci-e.pdf (author-hosted file; published as Proc. Steklov Inst.
 Math. 235 (2001) 173-201).
 
-Not accessible: Wright 1997 and Peretz 1996 (Project Euclid refuses
-automated access); Zoladek 2008 full text. Not read: Danilov, Gizatullin
+Obtained later and read in full (2026-12-23): Wright 1997,
+wright-1997-affine-surfaces-ijm41.pdf. Not accessible: Peretz 1996 (Project
+Euclid refuses automated access); Zoladek 2008 full text. Not read: Danilov, Gizatullin
 1977; Cassou-Nogues, Russell 2007; Moh 1983.
 
 ## Follow-up: the solutions with degree gcd 28, 40, 52
