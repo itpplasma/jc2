@@ -143,7 +143,7 @@ version is the same research gap.
   pole cascade) is a candidate for that theorem, but no statement uniform
   in the corner data has been formulated, and formulating it is the next
   genuinely hard step after B>20.
-- Anything by brute-force elimination on the full chart systems: the
+- Anything by direct elimination on the full chart systems: the
   collapsed systems are the right objects; the full systems are not.
 
 ## 7. Immediate next actions (in order)

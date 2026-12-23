@@ -179,7 +179,7 @@ What the accounts agree on:
 
 1. The decisive idea is not produced first. It appears after long work on
    smaller cases that are understood completely.
-2. The problem is changed far more often than attacked directly: a special
+2. The problem is changed far more often than approached directly: a special
    case, a stronger or weaker statement, an analogue, the converse.
 3. Concrete examples are worked until their behaviour can be predicted.
 4. Partial progress and recorded failures are the material, not a by-product.

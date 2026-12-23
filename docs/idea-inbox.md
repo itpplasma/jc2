@@ -788,7 +788,7 @@ and
 
 The element s⁻² is outside the image.
 
-Thus a proof using only the differential identities would already fail on this elementary example. The missing argument must exploit the global polynomial ring C[x,y].
+Thus a proof using only the differential identities would already fail on this elementary example. The missing argument must use the global polynomial ring C[x,y].
 
 Unlike the sufficient condition in Problem A, the proposed solvability condition in Problem B is equivalent to the original conjecture when imposed at every centre. Refuting it within the stated hypotheses would itself give a counterexample to the two-dimensional Jacobian conjecture.
 

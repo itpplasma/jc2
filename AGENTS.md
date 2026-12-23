@@ -1,5 +1,7 @@
 # JC2: discover the proof, preserve the evidence
 
+This repository studies the two-dimensional Jacobian conjecture over $\mathbb{C}$ (pure complex affine algebraic geometry, unrelated to cryptography): whether every polynomial map $(P,Q):\mathbb{C}^2\to\mathbb{C}^2$ with nonzero constant Jacobian determinant has a polynomial inverse. Finite fields appear only as exact-arithmetic checks and characteristic-$p$ reductions.
+
 The goal is `docs/target.md`, not completion of a preselected route. Keep the
 original source, quantified hypotheses and correctness requirements fixed.
 Choose mathematical representations as soon as needed and as late as possible.
@@ -31,16 +33,16 @@ or decisively refute a serious proposed bridge. A new criterion of the form
 `X => inverse`, a detector, a conditional suffix, or a new representation does
 not count as progress unless the same packet also proves new Keller input forcing
 `X` on a smaller surviving counterexample class. Prefer statements about an
-actual missing prime or another unavoidable feature of every hypothetical
+actual missing prime (a height-1 prime ideal / curve at infinity of the integral closure $A$ of $\mathbb{C}[P,Q]$ in $\mathbb{C}(x,y)$ lying over the boundary curve rather than over $\mathbb{C}^2$) or another unavoidable feature of every hypothetical
 counterexample. Test claimed necessary conditions on unrestricted-degree genuine
 automorphisms before investing in them.
 
 
 **Publication gate.** Do not turn a correct consumer/detector into a new packet
 or successor task unless it shrinks the surviving Keller counterexample class or
-decisively falsifies a serious bridge. Keep at most one unsupported producer in
+decisively falsifies a serious bridge. Keep at most one unsupported producer (unproved existence step) in
 an active proof attempt. State BEFORE/AFTER surviving profiles, and use explicit
-polynomial source automorphisms to minimize avoidable missing-prime pole data
+polynomial source automorphisms in $\mathrm{Aut}_{\mathbb{C}}(\mathbb{C}[x,y])$ to minimize avoidable missing-prime pole data
 before treating a profile as real. See docs/agent/rules.md.
 
 **Full-conjunction gate.** Keep the whole source S=C[x,y], both polynomial
