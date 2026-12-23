@@ -16,7 +16,7 @@ and [AGENTS.md](AGENTS.md). Query memory, do not read it whole:
 
 ## 1. Target and rules
 
-The goal is the two-dimensional Jacobian conjecture over C ([`docs/target.md`](docs/target.md), pure complex affine algebraic geometry, unrelated to cryptography): for every P,Q in C[x,y] with J(P,Q)=kappa in C*, prove the four polynomial inverse identities, or exhibit an exact noninvertible pair. Notation (R, S, L, K, mu, the full normalization A)
+The goal is the two-dimensional Jacobian conjecture over C ([`docs/target.md`](docs/target.md)): for every P,Q in C[x,y] with J(P,Q)=kappa in C*, prove the four polynomial inverse identities, or exhibit an exact noninvertible pair. Notation (R, S, L, K, mu, the full normalization A)
 follows the target and [the mathematical contract](docs/agent/mathematical-contract.md).
 Working rules, the win/publication/full-conjunction gates and early rejection are
 in `CLAUDE.md`, [`docs/agent/rules.md`](docs/agent/rules.md) and
