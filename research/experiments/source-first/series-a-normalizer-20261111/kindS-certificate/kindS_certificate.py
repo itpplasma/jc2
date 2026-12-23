@@ -3,7 +3,8 @@
 # mu1^N = sum_k h_k f_k with h_k weighted homogeneous of weight 2N - k. This is linear algebra at the single
 # weight 2N: a matrix M (rows: monomials of weight 2N, columns: products m * f_k) and the target vector of
 # mu1^N. Modulo a prime p the script selects independent columns and rows, solves the square integer system
-# over QQ (Dixon lifting), and then verifies the polynomial identity exactly over QQ. The verified identity
+# over QQ (IML Dixon lifting, d * mu1^N = sum h_k f_k with integral h_k and d != 0), and then verifies the
+# polynomial identity exactly. The verified identity
 # proves mu1 = 0 on every solution, i.e. no Keller-relevant solution (mu1 != 0) of the second kind.
 # usage: sage -python kindS_certificate.py n N outdir [p]
 import sys, os, time, gzip, hashlib
@@ -56,23 +57,26 @@ def main():
     prow = Mc.transpose().pivots()
     sq = matrix(ZZ, r, r, {(a, b): ent[(i, piv[b])] for a, i in enumerate(prow) for b in range(r)
                            if (i, piv[b]) in ent}, sparse=False)
-    rhs = vector(ZZ, [1 if i == t else 0 for i in prow])
-    x = sq.solve_right(rhs)
-    print('exact solve of the %d x %d subsystem: max denominator digits %d (%.0f s)' % (
-        r, r, max(len(str(c.denominator())) for c in x), time.time() - t0), flush=True)
+    rhs = matrix(ZZ, r, 1, [1 if i == t else 0 for i in prow])
+    # IML Dixon lifting: sq * X = d * rhs with X integral.  Sage's generic solve_right goes through a
+    # rational echelon form, which exhausted 57 GiB at r = 7578 (job 4589104).
+    X, d = sq._solve_iml(rhs, right=True)
+    print('exact solve of the %d x %d subsystem: denominator %d digits, max numerator %d digits (%.0f s)' % (
+        r, r, len(str(abs(d))), max(len(str(abs(c))) for c in X.column(0)), time.time() - t0), flush=True)
     h = [S(0)] * len(fs)
-    for b, c in enumerate(x):
+    for b, c in enumerate(X.column(0)):
         if c:
             k, m = cols[piv[b]]
             h[k] += c * S.monomial(*m)
     lhs = sum(hk * f for hk, f in zip(h, fs))
     mu1 = S.gens_dict()['mu1']
-    ok = lhs == mu1 ** N
-    print('identity mu1^%d = sum h_k f_k verified exactly over QQ: %s (%.0f s)' % (N, ok, time.time() - t0), flush=True)
+    ok = d != 0 and lhs == d * mu1 ** N
+    print('identity d mu1^%d = sum h_k f_k verified exactly over ZZ: %s (%.0f s)' % (N, ok, time.time() - t0), flush=True)
     path = os.path.join(out, 'certificate_n%d_N%d.txt.gz' % (n, N))
     with gzip.open(path, 'wt') as fh:
         fh.write('# ring QQ[%s], weights %s; f_k = denominator-cleared conditions of kindS_weighted.py\n' % (
             ','.join(names), wts))
+        fh.write('d = %s\n' % d)
         for k, hk in enumerate(h):
             fh.write('h_%d = %s\n' % (k, hk))
     print('certificate %s sha256 %s' % (path, hashlib.sha256(open(path, 'rb').read()).hexdigest()), flush=True)
