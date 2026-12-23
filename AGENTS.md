@@ -2,6 +2,29 @@
 
 Two-dimensional Jacobian conjecture over $\mathbb{C}$ (affine algebraic geometry).
 
+## Purpose
+
+Academic research in pure mathematics at Graz University of Technology
+(Christopher Albert, Maximilian Philipp). The question is the Jacobian
+conjecture in two variables (MSC 14R15): is a polynomial map
+$F:\mathbb C^2\to\mathbb C^2$ with constant nonzero Jacobian determinant
+invertible? The work produces written proofs, exact computer-algebra
+certificates (Sage, Singular, GAP) and, after an audited proof, a Lean
+formalization and a journal paper. The repository is public under CC BY 4.0
+(text) and Apache-2.0 (code).
+
+Several working words have a purely mathematical meaning here:
+
+| Word | Meaning |
+| --- | --- |
+| attack | an attempted proof of one step |
+| oracle | an independent computation that checks a certificate |
+| falsifier | a search for a counterexample to a claim |
+| adversarial review | a referee-style check that looks for the first wrong step |
+| key-form | a normal form of a polynomial |
+| injection, bypass | an injective map; a proof step that avoids a lemma |
+| payload | the data of a proof certificate |
+
 The goal is `docs/target.md`, not completion of a preselected route. Keep the
 original source, quantified hypotheses and correctness requirements fixed.
 Choose mathematical representations as soon as needed and as late as possible.
