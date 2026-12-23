@@ -1,0 +1,19 @@
+JC2_RESOURCE_LIMIT cpus=8 requested_mib=65536 budget_mib=58982
+node17
+Thu Dec 24 00:16:28 CET 2026
+n = 3, N = 14: 8 conditions of weights [9, 10, 11, 12, 13, 14, 15, 16], matrix 807 x 1112, 66033 nonzeros (0 s)
+mod 8388593: rank 748, mu1^14 in I mod p: True (0 s)
+exact solve of the 748 x 748 subsystem: denominator 1176 digits, max numerator 1193 digits (3 s)
+identity d mu1^14 = sum h_k f_k verified exactly over ZZ: True (3 s)
+certificate out/certificate_n3_N14.txt.gz sha256 e74dafbf3a6a5df167333156c6ed569ba730a0d79603828da8b140e3f328eda7
+mem_guard: peak 199 MiB
+n = 4, N = 20: 10 conditions of weights [11, 12, 13, 14, 15, 16, 17, 18, 19, 20], matrix 6394 x 10018, 1612188 nonzeros (2 s)
+mod 8388593: rank 6147, mu1^20 in I mod p: False (53 s)
+mem_guard: peak 2630 MiB
+n = 4, N = 21: 10 conditions of weights [11, 12, 13, 14, 15, 16, 17, 18, 19, 20], matrix 7825 x 13351, 2181672 nonzeros (2 s)
+mod 8388593: rank 7578, mu1^21 in I mod p: True (103 s)
+exact solve of the 7578 x 7578 subsystem: denominator 16884 digits, max numerator 16926 digits (748 s)
+identity d mu1^21 = sum h_k f_k verified exactly over ZZ: True (751 s)
+certificate out/certificate_n4_N21.txt.gz sha256 e66ce90a955546e59252142d302f8f231d5610d7356167c620a0fe2e570bcf91
+mem_guard: peak 11390 MiB
+Thu Dec 24 00:30:31 CET 2026

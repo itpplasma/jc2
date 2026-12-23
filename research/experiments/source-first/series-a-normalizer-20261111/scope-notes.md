@@ -262,10 +262,10 @@ Consequences for GGV's problem:
    hence mu0 = 0 (VERIFIED, `kindS_weighted.py`, which orders by the weights
    of the scaling y -> t y; `kindS.sage` for n <= 2; a degenerate family
    with q1 constant and mu2 != 0, such as P6 = x Q6,
-   Q6 = x^2 y + mu3 x + mu2, has mu0 = mu1 = 0). For n = 4, mu1^21 lies in
-   the ideal modulo two primes; this is evidence only, because membership
-   modulo p does not lift to Q, and over Q neither Singular's `std` up to
-   weight 42 nor `modStd` finished in 580 s.
+   Q6 = x^2 y + mu3 x + mu2, has mu0 = mu1 = 0). For n = 4 (deg q1 = 5, where
+   GGV's computation did not finish), d mu1^21 = sum h_k f_k with an integer
+   d != 0 and integral h_k, checked exactly over Z, so again mu1 = mu0 = 0
+   (`kindS-certificate/result.md`, author-only, independent check pending).
 
 **Higher moments of the functional give nothing more (VERIFIED,
 `residue_moments.py`).** For a Keller pair every form
