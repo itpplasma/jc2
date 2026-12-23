@@ -17,11 +17,14 @@ On resumption, in this order:
    [`docs/discovery-queue.json`](docs/discovery-queue.json)). Prove Conjecture C of
    [all-n-geometric](research/experiments/source-first/series-a-normalizer-20261111/all-n-geometric/attempt.md).
    It excludes Keller pairs of the first kind of the quadratic normal form in
-   C[y, xy, x²y, x³y−x] and is verified up to degree 7. The open step is the
-   2-adic zero count of
-   [all-n-algebraic §7a](research/experiments/source-first/series-a-normalizer-20261111/all-n-algebraic/attempt.md):
-   exactly one zero in the open unit disc for every odd degree. Then the second
-   kind and the family (1;(6,2)), whose first degree pair is (140,56).
+   C[y, xy, x²y, x³y−x] and is verified up to degree 7. The open step is (U2) of
+   [all-n-algebraic](research/experiments/source-first/series-a-normalizer-20261111/all-n-algebraic/attempt.md):
+   for odd degree, U has a unique zero of smallest 2-adic absolute value.
+   The stronger form "exactly one zero in the open unit disc" (§7a) fails at
+   degree 7 on 64 of 264 solutions, while (U2) holds there
+   ([degree-7 count](research/experiments/source-first/series-a-normalizer-20261111/all-n-structure/n7-zero-count.md)).
+   Then the second kind and the family (1;(6,2)), whose first degree pair is
+   (140,56).
 2. **Shared gap** (`cross-library`). At a missing prime of the normalization
    where one source coordinate has a pole and the other positive valuation,
    show that the same global polynomial outputs with the same constant Jacobian
