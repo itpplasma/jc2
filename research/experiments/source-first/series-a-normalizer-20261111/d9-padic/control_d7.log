@@ -1,0 +1,9 @@
+(a) g_1: recovered polynomial == msolve eliminant: True (degree 264, 1122 digits)
+(b) u_1: multiset of v_2 agrees: True
+(b) u_2: multiset of v_2 agrees: True
+(b) u_3: multiset of v_2 agrees: True
+(b) u_4: multiset of v_2 agrees: True
+(b) u_5: multiset of v_2 agrees: True
+(b) u_6: multiset of v_2 agrees: True
+(b) u_7: multiset of v_2 agrees: True
+all controls pass: True

@@ -6,8 +6,10 @@
 # solutions in arb ball arithmetic, then recovery of the rational coefficients with one common denominator.
 # The test (T): min over solutions of v_2(u_j) > j * max over solutions of v_2(u_1) for j >= 2 implies
 # (U2) for every solution (v(u_j/u_1^j) > 0 for all j >= 2: the first Newton segment of U has length 1).
+# Mode `ratios` decides (U2) per solution instead: the polynomials of q_j = u_j / u_1^j, j = 2..d, whose
+# Newton polygons give the multiset of v_2(q_j(s)); (U2) fails exactly on solutions with some v_2(q_j) <= 0.
 #
-# usage: sage -python charpoly_padic.py d sols.txt.gz digits outdir [nproc]
+# usage: sage -python charpoly_padic.py d sols.txt.gz digits outdir [nproc [coords|ratios [parallel]]]
 import sys, os, gzip, json, time
 from concurrent.futures import ProcessPoolExecutor   # a crashed worker raises instead of hanging
 from sage.all import (ComplexField, RealField, ComplexBallField, PolynomialRing, ZZ, QQ, pari, matrix,
@@ -83,12 +85,16 @@ def charpoly(args):
 
 def charpoly_body(args):
     """Product of (x - v) over all v, rational coefficients recovered with one common denominator."""
-    name, vals, bits, digits, log10_eps = args
+    name, vals, bits, digits, log10_eps, den = args
     t0 = time.time()
     B = ComplexBallField(bits)
     R = PolynomialRing(B, 'x'); x = R.gen()
     eps = RealField(bits)(10) ** log10_eps          # error of each refined value (last Newton correction)
-    ps = [x - B(v).add_error(eps) for v in vals]
+    if den is None:
+        ps = [x - B(v).add_error(eps) for v in vals]
+    else:                                           # value v / w^j, error propagated by the ball arithmetic
+        ws, j = den
+        ps = [x - B(v).add_error(eps) / B(w).add_error(eps) ** j for v, w in zip(vals, ws)]
     while len(ps) > 1:
         ps = [ps[i] * ps[i + 1] if i + 1 < len(ps) else ps[i] for i in range(0, len(ps), 2)]
     cs = ps[0].list()
@@ -123,6 +129,8 @@ def charpoly_body(args):
 def main():
     d, path, digits, out = int(sys.argv[1]), sys.argv[2], int(sys.argv[3]), sys.argv[4]
     nproc = int(sys.argv[5]) if len(sys.argv) > 5 else 1
+    mode = sys.argv[6] if len(sys.argv) > 6 else 'coords'
+    par = int(sys.argv[7]) if len(sys.argv) > 7 else nproc     # concurrent polynomials (memory)
     os.makedirs(out, exist_ok=True)
     pari.allocatemem(2 ** 30, 2 ** 35, silent=True)   # bestappr at 10^5 digits needs a large PARI stack
     bits = int(digits * 3.3220) + 64
@@ -138,23 +146,37 @@ def main():
     print('d = %d: %d solutions, %d digits; refinement %.0f s; max log10 residual %.0f, max log10 last '
           'correction %.0f' % (d, len(xs), digits, time.time() - t0, max(r[1] for r in ref),
                                max(r[2] for r in ref)), flush=True)
-    funcs = [('g1', [x[0] - x[d] for x in xs])] + [('u%d' % j, [x[j - 1] for x in xs]) for j in range(1, d + 1)]
-    with ProcessPoolExecutor(min(nproc, len(funcs))) as pool:
-        res = list(pool.map(charpoly, [(n, v, bits, digits, max(r[2] for r in ref) + 1) for n, v in funcs]))
+    if mode == 'ratios':
+        u1 = [x[0] for x in xs]
+        funcs = [('q%d' % j, [x[j - 1] for x in xs], (u1, j)) for j in range(2, d + 1)]
+    else:
+        funcs = [('g1', [x[0] - x[d] for x in xs], None)] + \
+                [('u%d' % j, [x[j - 1] for x in xs], None) for j in range(1, d + 1)]
+    log10_eps = max(r[2] for r in ref) + 1
+    with ProcessPoolExecutor(min(par, len(funcs))) as pool:
+        res = list(pool.map(charpoly, [(n, v, bits, digits, log10_eps, w) for n, v, w in funcs]))
     summary = {}
     for r in res:
         with gzip.open(os.path.join(out, 'charpoly_d%d_%s_%d.txt.gz' % (d, r['name'], digits)), 'wt') as f:
             f.write('\n'.join(r.pop('coeffs', [])) + '\n')
         summary[r['name']] = r
         print(json.dumps(r), flush=True)
-    if all(r['ok'] for r in res):
+    if mode == 'ratios':
+        for r in res:
+            if r['ok']:
+                bad = sum(m for a, m in r['radii'] if QQ(a) <= 0)
+                print('%s: solutions with v_2(q_j) <= 0: %d of %d' % (r['name'], bad, len(xs)))
+        if all(r['ok'] for r in res):
+            nbad = sum(m for r in res for a, m in r['radii'] if QQ(a) <= 0)
+            print('(U2) %s' % ('holds for every solution' if nbad == 0 else 'FAILS (see the counts above)'))
+    elif all(r['ok'] for r in res):
         vmax1 = max(QQ(a) for a, _ in summary['u1']['radii'])
         print('max v(u_1) = %s' % vmax1)
         for j in range(2, d + 1):
             vmin = min(QQ(a) for a, _ in summary['u%d' % j]['radii']) if summary['u%d' % j]['radii'] else infinity
             print('j = %d: min v(u_j) = %s, j * max v(u_1) = %s, (T) %s' % (j, vmin, j * vmax1,
                                                                             'holds' if vmin > j * vmax1 else 'FAILS'))
-    with open(os.path.join(out, 'summary_d%d_%d.json' % (d, digits)), 'w') as f:
+    with open(os.path.join(out, 'summary_d%d_%d%s.json' % (d, digits, '_ratios' if mode == 'ratios' else '')), 'w') as f:
         json.dump(summary, f, indent=1)
 
 
