@@ -322,6 +322,10 @@ twice; (12,30) (3,2) 126; (12,36) (2,3) 144 four times. The last one:
   The first holds by definition; "the other two conditions follow from the
   requirement that q0'(y) and p0'(y) defined by (3.5) and (3.6) are
   polynomials".
+- INFERENCE (author and independent reviewer, `kindS-certificate/result.md`,
+  (3)-(7)). That requirement gives mu3 A''(0) = -6 mu1 without the q1''(0)
+  term, which is order y^2 of (3.8). So q1''(0) is free, and the printed
+  third condition, which forces q1''(0) = 0 when mu3 != 0, is not derived.
 - VERIFIED. GGV 2017, Proposition 8.11, p. 63: "(3) P6, Q6 in L", where
   L = K[x,y]; "(4) l_{1,-1}(P6) = x^3 y + mu3 x^2 and
   l_{1,-1}(Q6) = x^2 y + mu3 x" (leading forms for the weight (1,-1));

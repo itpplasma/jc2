@@ -6,7 +6,7 @@
 # over QQ (IML Dixon lifting, d * mu1^N = sum h_k f_k with integral h_k and d != 0), and then verifies the
 # polynomial identity exactly. The verified identity
 # proves mu1 = 0 on every solution, i.e. no Keller-relevant solution (mu1 != 0) of the second kind.
-# usage: sage -python kindS_certificate.py n N outdir [p]
+# usage: sage -python kindS_certificate.py n N outdir [p] [--free-c2]
 import sys, os, time, gzip, hashlib
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from kindS_weighted import conditions
@@ -24,11 +24,13 @@ def monos(wts, w, i=0):
 
 
 def main():
-    n, N, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
-    p = int(sys.argv[4]) if len(sys.argv) > 4 else previous_prime(2 ** 23)   # fast dense linear algebra mod p
+    free_c2 = '--free-c2' in sys.argv
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    n, N, out = int(args[0]), int(args[1]), args[2]
+    p = int(args[3]) if len(args) > 3 else previous_prime(2 ** 23)   # fast dense linear algebra mod p
     os.makedirs(out, exist_ok=True)
     t0 = time.time()
-    S, wts, names, conds = conditions(n)
+    S, wts, names, conds = conditions(n, free_c2=free_c2)
     fs = [f * f.denominator() for f in conds]                      # integer coefficients, same ideal
     wf = [sum(w * e for w, e in zip(wts, f.exponents()[0])) for f in fs]
     W = 2 * N
@@ -42,8 +44,8 @@ def main():
                 ent[(ridx[tuple(a + b for a, b in zip(e, m))], j)] = ZZ(c)
     target = tuple(N if nm == 'mu1' else 0 for nm in names)
     t = ridx[target]
-    print('n = %d, N = %d: %d conditions of weights %s, matrix %d x %d, %d nonzeros (%.0f s)' % (
-        n, N, len(fs), wf, len(rows), len(cols), len(ent), time.time() - t0), flush=True)
+    print('n = %d, N = %d%s: %d conditions of weights %s, matrix %d x %d, %d nonzeros (%.0f s)' % (
+        n, N, ', c2 free' if free_c2 else '', len(fs), wf, len(rows), len(cols), len(ent), time.time() - t0), flush=True)
     F = GF(p)
     Mp = matrix(F, len(rows), len(cols), {key: F(v) for key, v in ent.items()}, sparse=False)
     piv = Mp.pivots()
@@ -72,7 +74,7 @@ def main():
     mu1 = S.gens_dict()['mu1']
     ok = d != 0 and lhs == d * mu1 ** N
     print('identity d mu1^%d = sum h_k f_k verified exactly over ZZ: %s (%.0f s)' % (N, ok, time.time() - t0), flush=True)
-    path = os.path.join(out, 'certificate_n%d_N%d.txt.gz' % (n, N))
+    path = os.path.join(out, 'certificate_n%d_N%d%s.txt.gz' % (n, N, '_c2' if free_c2 else ''))
     with gzip.open(path, 'wt') as fh:
         fh.write('# ring QQ[%s], weights %s; f_k = denominator-cleared conditions of kindS_weighted.py\n' % (
             ','.join(names), wts))

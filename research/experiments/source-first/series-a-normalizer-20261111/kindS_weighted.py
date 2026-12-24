@@ -10,13 +10,16 @@
 import sys, subprocess, time
 from sage.all import QQ, PolynomialRing, TermOrder
 
-def conditions(n, base=QQ):
+def conditions(n, base=QQ, free_c2=False):
+    # free_c2: keep c2 = q1''(0)/2 as an unknown of weight 2. GGV's printed (3.9) forces c2 = 0, but its own
+    # derivation from (3.5), (3.6) gives mu3 A''(0) = -6 mu1 without the q1'' term (independent/review.md).
     N = 4 * n + 4
-    names = ['mu2', 'mu1', 'a3'] + ['c%d' % i for i in range(3, n + 2)]
-    wts = [1, 2, 3] + list(range(3, n + 2))
+    lo = ['mu2', 'mu1', 'c2', 'a3'] if free_c2 else ['mu2', 'mu1', 'a3']
+    names = lo + ['c%d' % i for i in range(3, n + 2)]
+    wts = ([1, 2, 2, 3] if free_c2 else [1, 2, 3]) + list(range(3, n + 2))
     S = PolynomialRing(base, names, order=TermOrder('wdegrevlex', wts)); g = S.gens_dict()
     mu2, mu1, a3 = g['mu2'], g['mu1'], g['a3']; mu3 = S(2); mu0 = -mu1 * mu2 / 2
-    q = [S(2), S(0), S(0)] + [g['c%d' % i] for i in range(3, n + 2)] + [S(0)] * (N + 2)
+    q = [S(2), S(0), g['c2'] if free_c2 else S(0)] + [g['c%d' % i] for i in range(3, n + 2)] + [S(0)] * (N + 2)
     a = [S(-1), mu2, -3 * mu1 / 2, a3]
     def conv(f, h, k): return sum(f[i] * h[k - i] for i in range(0, k + 1) if i < len(f) and k - i < len(h))
     def coeff_k(k, ak):

@@ -1,0 +1,18 @@
+=== sage -python verify_certificate.py 3 certificate_n3_N14.txt.gz --control=perturb
+negative control: coefficient of (11, 4, 0, 0, 0) in h_0 increased by 1
+  FAIL  sum_i h_i f_{2n+3+i} == d * mu1^14 exactly
+  residual has 26 terms
+FAIL
+exit 1
+=== sage -python verify_certificate.py 3 certificate_n3_N14.txt.gz --control=N-1
+negative control: N lowered to 13
+  FAIL  sum_i h_i f_{2n+3+i} == d * mu1^13 exactly
+  residual has 2 terms
+FAIL
+exit 1
+=== sage -python verify_certificate.py 3 certificate_n3_N14.txt.gz --control=flip
+  FAIL  orders 0..3 vanish identically (a3 free)
+  FAIL  sum_i h_i f_{2n+3+i} == d * mu1^14 exactly
+  residual has 775 terms
+FAIL
+exit 1

@@ -1,6 +1,8 @@
-# Second kind of GGV's normal form at deg q1 = 5: exact certificate
+# Second kind of GGV's normal form: exact certificates, and a missing unknown
 
-Status: author-only, independent reconstruction pending (`independent/`).
+Status: the n = 4 certificate passes an independent check
+(`independent/review.md`), but only on the slice q1''(0) = 0. With
+q1''(0) free, n <= 2 is exact, n = 3 is running, n = 4 is open.
 
 ## Question
 
@@ -9,54 +11,72 @@ minimal gcd(deg P, deg Q) over all counterexamples is 16 if and only if
 (3.8), (3.9) have a polynomial solution with mu0 != 0. GGV solved
 deg q1 = 2, 3, 4 and report that deg q1 = 5 did not finish (section 3.5).
 Kind T (mu3 = 0) is excluded for deg q1 = n + 1 <= 8 in `../higher-n/notes.md`
-(status and hypotheses there).
-Kind S (mu3 != 0) was exact over Q for n <= 3 only (`../scope-notes.md`,
-section 6).
+(status and hypotheses there). This note treats kind S (mu3 != 0).
 
 ## Model
 
-Kind S, normalized mu3 = 2, q1 = 2 + c3 y^3 + ... + c_{n+1} y^{n+1},
-deg A = 2n + 2. Order y^3 of (3.8) gives
+Normalize mu3 = 2 and write q1 = 2 + c2 y^2 + c3 y^3 + ... + c_{n+1} y^{n+1},
+deg A = 2n + 2. Orders y^2 and y^3 of (3.8) give, for every c2,
 
-    mu0 = -mu1 mu2 / 2,                                              (1)
+    a2 = -3 mu1 / 2,   mu0 = -mu1 mu2 / 2,                              (1)
 
-and the conditions are a_k = 0 for 2n + 3 <= k <= 4n + 4, with a_k
-weighted homogeneous of weight k for the weights mu2: 1, mu1: 2, a3: 3,
-c_i: i (`../kindS_weighted.py`). With f_k = a_k cleared of denominators,
+and the conditions are a_k = 0 for 2n + 3 <= k <= 4n + 4, weighted
+homogeneous of weight k for mu2: 1, mu1: 2, c2: 2, a3: 3, c_i: i. With f_k
+= a_k cleared of denominators,
 
-    d mu1^N = sum_k h_k f_k,   d in Z \ {0},   h_k in Z[mu2, mu1, a3, c3, ..., c_{n+1}]   (2)
+    d mu1^N = sum_k h_k f_k,   d in Z \ {0},   h_k integral               (2)
 
-gives mu1 = 0 on every complex solution, hence mu0 = 0 by (1).
+gives mu1 = mu0 = 0 on every complex solution.
 
-## Method
+## The unknown c2
 
-At the single weight 2N, (2) is a linear system for the coefficients of
-the h_k. Modulo p = 8388593 the script selects a nonsingular square
-subsystem, solves it exactly by IML Dixon lifting and checks (2) as a
-polynomial identity over Z (`kindS_certificate.py`).
+GGV's printed (3.9) reads mu3 A''(0) = -6 mu1 - 2 mu3 q1''(0). With (1) it
+forces c2 = 0, and the first certificates used that. GGV derive (3.9) from
+polynomiality of q0' and p0' in (3.5), (3.6), p. 7. With
+q1 = mu3 + y^2 F', p2 = mu3 + y F + (3/2) y^2 F', F = f1 y + ...,
+p1 = s0 + s1 y + ... (GGV p. 6), so that c2 = f1:
 
-## Results (sCluster job 4589182, `run_n4-4589182.log`)
+    q0' polynomial  <=>  s0 = mu2,                                        (3)
+    q0'(0) = (s1 + mu3 f1)/3,                                             (4)
+    p0' polynomial  <=>  -mu1 - mu3 s1 + 2 mu3 q0'(0) = 0
+                    <=>  mu1 = -mu3 s1/3 + 2 mu3^2 f1/3,                  (5)
+    A''(0)/2 = s1 - 2 mu3 f1     (from A = y p1 - q1 p2 + (3/4) q1^2),    (6)
+    mu3 A''(0) = 2 mu3 s1 - 4 mu3^2 f1 = -6 mu1     by (5), (6).          (7)
 
-| n | deg q1 | N | matrix | rank | d (digits) | (2) over Z | time | peak |
-|---|---|---|---|---|---|---|---|---|
-| 3 | 4 | 14 | 807 x 1112 | 748 | 1176 | holds | 3 s | 0.2 GiB |
-| 4 | 5 | 20 | 6394 x 10018 | 6147 | | not in the ideal mod p | 53 s | 2.6 GiB |
-| 4 | 5 | 21 | 7825 x 13351 | 7578 | 16884 | holds | 751 s | 11.1 GiB |
+So the derived condition has no q1''(0) term, and it repeats order y^2 of
+(3.8). The printed term also breaks the scaling
+(A, q1, mu3) -> (l^2 A, l q1, l mu3) under which (3.8) is covariant
+(`independent/review.md`). The reviewer found (7) independently, and the
+author checked (3)-(7) by hand. Hence c2 is a free unknown, and every kind-S
+computation with c2 = 0, here and in `../scope-notes.md`, section 6, covers
+only that slice. Whether GGV's own deg q1 <= 4 computations used the
+printed form is not stated.
 
-- n = 4: (2) holds with N = 21. Every solution of kind S with deg q1 = 5 has
-  mu1 = mu0 = 0. The certificate (58 MB gzip,
-  sha256 e66ce90a955546e59252142d302f8f231d5610d7356167c620a0fe2e570bcf91)
-  is on sCluster under `~/jc2run/kindS-cert/out/` and is not in Git.
-- N = 20 fails modulo p. This is evidence, not proof, that N = 21 is the
-  least exponent, and the result does not use it.
-- Together with kind T this covers deg q1 = 5, the first degree that GGV
-  did not finish, with the status of each part. The case mu3 = mu2 = 0
-  rests on the dictionary inference of `../scope-notes.md`, section 6,
-  item 2.
+## Results
+
+| n | deg q1 | c2 | N | matrix | d (digits) | (2) over Z | source |
+|---|---|---|---|---|---|---|---|
+| 3 | 4 | 0 | 14 | 807 x 1112 | 1176 | holds | job 4589182 |
+| 4 | 5 | 0 | 21 | 7825 x 13351 | 16884 | holds, independently checked | jobs 4589182, 4589198 |
+| 1 | 2 | free | 6 | 57 x 47 | 12 | holds | `c2_local.log` |
+| 2 | 3 | free | 12 | 865 x 1122 | 533 | holds | `c2_local.log` |
+| 3 | 4 | free | | | | running | job 4589200 |
+
+- c2 = 0, n = 4: 13 min and 11 GiB with IML Dixon lifting. The certificate
+  (58 MB gzip, sha256
+  e66ce90a955546e59252142d302f8f231d5610d7356167c620a0fe2e570bcf91) is on
+  sCluster under `~/jc2run/kindS-cert/out/`. `independent/verify_certificate.py`
+  regenerates the conditions from (3.8) as transcribed by the reviewer and
+  confirms (2) exactly (`independent/verify_n4-4589198.log`).
+- With c2 free the least exponent found modulo p is N = 6 and 12 for
+  n = 1 and 2, against 4 and 8 for c2 = 0. N = 11 fails modulo p for n = 2.
+- With c2 free, n = 4 at N = 21 already has 36953 rows, five times the
+  c2 = 0 matrix, and N is likely larger. The dense method used here does
+  not reach it.
 
 ## Open
 
-- Independent reconstruction of the conditions from (3.8), (3.9) and of
-  (2) at n = 4.
-- Kind S for n >= 5. The matrix at weight 2N grows about tenfold per step
-  in n.
+- Kind S with c2 free for n = 3 (job 4589200) and n = 4. For n = 4 the
+  computation needs a sparse exact solver or another argument.
+- An independent check of the c2-free conditions (the reviewer's script
+  fixes c2 = 0).

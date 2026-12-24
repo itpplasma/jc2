@@ -1317,7 +1317,7 @@ statements:
   statement: "B = 16 if and only if there are A, q1 in K[y] and constants mu0 != 0, mu1, mu2, mu3 with A(0) = -mu3^2/4, A'(0) = mu2, mu3 A''(0) = -6 mu1 - 2 mu3 q1''(0) and 6 (A - q1^2/4 + mu3 q1/4 - mu2 y/6)^2 = 4 y A A' + 6 (mu3 q1/4 - mu2 y/6)^2 - mu2 y q1^2 + 3 mu1 y^2 q1 - 6 mu0 y^3. Reported without details: computer solutions for deg q1 = 2, 3, 4 all have mu0 = 0, deg q1 = 5 was not solved; mu1 = mu2 = 0 implies mu0 = 0 in every degree. Conjecture: every solution has mu1 = mu2 = 0, which would give B > 16."
   our_notation: "For mu3 = mu1 = 0, mu2 = 1, mu0 = -1: A = r U, q1 = 2 r beta and the equation is (III) of series-a-normalizer-20261111; deg q1 = n+1. For mu3 != 0 the orders y^2, y^3 of the equation give mu0 mu3 + mu1 mu2 = 0 (resonance.log there), which the paper does not state."
   uses: []
-  caveats: "No certificates for the computed cases. Solutions without the conditions at y = 0 exist with mu0 != 0 (section 3.1)."
+  caveats: "No certificates for the computed cases. Solutions without the conditions at y = 0 exist with mu0 != 0 (section 3.1). The third condition is not what the stated derivation from (3.5), (3.6) gives: that gives mu3 A''(0) = -6 mu1, which is order y^2 of the equation, so q1''(0) is free, while the printed form forces q1''(0) = 0 for mu3 != 0 (series-a-normalizer-20261111/kindS-certificate/result.md, author and independent reviewer)."
 
 - id: WRIGHT97-T33
   paper: wright-1997-affine-surfaces

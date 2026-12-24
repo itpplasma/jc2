@@ -1,0 +1,49 @@
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9): A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1 - 2*mu3*q1''(0)
+n = 3 (deg q1 <= 4), conditions a_k = 0 for k = 9..16, N = 14, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = q1''(0) = 0, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 3, 3, 4]
+  k   terms  L_k
+  9   26     20480
+  10  36     286720
+  11  46     4587520
+  12  61     27525120
+  13  75     183500800
+  14  93     4037017600
+  15  115    96888422400
+  16  139    839699660800
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1) is a zero of every f_k
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3', 'c4']
+parsed after 0.1 s: 8 multipliers, 703 terms, d has 1176 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_7
+  h_0: 220 terms, weights [19]
+  h_1: 162 terms, weights [18]
+  h_2: 122 terms, weights [17]
+  h_3: 100 terms, weights [16]
+  h_4: 86 terms, weights [15]
+  h_5: 13 terms, weights [14]
+  h_6: 0 terms, weights []
+  h_7: 0 terms, weights []
+identity evaluated after 0.1 s
+  ok    sum_i h_i f_{2n+3+i} == d * mu1^14 exactly
+PASS
+Every complex solution of (3.8) and the printed (3.9) with q1(0) = mu3 != 0, q1'(0) = 0 and deg q1 <= 4 has mu1 = 0, hence mu0 = -mu1*mu2/mu3 = 0.
+exit 0

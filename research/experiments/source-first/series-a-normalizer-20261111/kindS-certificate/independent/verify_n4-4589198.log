@@ -1,0 +1,58 @@
+JC2_RESOURCE_LIMIT cpus=1 requested_mib=8192 budget_mib=7372
+node1
+Thu Dec 24 01:00:25 CET 2026
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9): A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1 - 2*mu3*q1''(0)
+n = 4 (deg q1 <= 5), conditions a_k = 0 for k = 11..20, N = 21, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = q1''(0) = 0, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 20 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 20) weighted homogeneous of weight k, weights [1, 2, 3, 3, 4, 5]
+  k   terms  L_k
+  11  59     4587520
+  12  79     27525120
+  13  101    183500800
+  14  129    4037017600
+  15  163    96888422400
+  16  202    839699660800
+  17  248    23511590502400
+  18  304    705347715072000
+  19  366    7523708960768000
+  20  440    255806104666112000
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1) is a zero of every f_k
+conditions done after 0.2 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3', 'c4', 'c5']
+parsed after 2.2 s: 10 multipliers, 7298 terms, d has 16884 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_9
+  h_0: 2210 terms, weights [31]
+  h_1: 1590 terms, weights [30]
+  h_2: 1176 terms, weights [29]
+  h_3: 903 terms, weights [28]
+  h_4: 721 terms, weights [27]
+  h_5: 601 terms, weights [26]
+  h_6: 87 terms, weights [25]
+  h_7: 8 terms, weights [24]
+  h_8: 2 terms, weights [23]
+  h_9: 0 terms, weights []
+identity evaluated after 3.3 s
+  ok    sum_i h_i f_{2n+3+i} == d * mu1^21 exactly
+PASS
+Every complex solution of (3.8) and the printed (3.9) with q1(0) = mu3 != 0, q1'(0) = 0 and deg q1 <= 5 has mu1 = 0, hence mu0 = -mu1*mu2/mu3 = 0.
+mem_guard: peak 216 MiB
+exit 0
+Thu Dec 24 01:00:35 CET 2026
