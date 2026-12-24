@@ -5,7 +5,7 @@
 # The script asks Singular for a standard basis G of the ideal I of the conditions up to weight 2N (for a
 # weighted homogeneous ideal this decides membership in weight <= 2N) and tests mu1^N in I, mu1^(N-1) in I.
 # mu1^N in I proves that mu1 = 0 on every polynomial solution.
-# usage: python3 kindS_weighted.py n N [std|modstd] [timeout_seconds] [characteristic]   (n = 1, 2, 3: N = 4, 8, 14)
+# usage: python3 kindS_weighted.py n N [std|modstd] [timeout_seconds] [characteristic] [--free-c2]   (n = 1, 2, 3: N = 4, 8, 14)
 # With a prime characteristic the result is evidence only: membership modulo p does not lift to QQ.
 import sys, subprocess, time
 from sage.all import QQ, PolynomialRing, TermOrder
@@ -38,11 +38,13 @@ def conditions(n, base=QQ, free_c2=False):
     return S, wts, names, [a[k] for k in range(2 * n + 3, N + 1)]
 
 if __name__ == '__main__':
-    n = int(sys.argv[1]); N = int(sys.argv[2])
-    modstd = len(sys.argv) > 3 and sys.argv[3] == 'modstd'
-    tmo = sys.argv[4] if len(sys.argv) > 4 else '110'
-    char = int(sys.argv[5]) if len(sys.argv) > 5 else 0
-    S, wts, names, conds = conditions(n)
+    free_c2 = '--free-c2' in sys.argv
+    argv = [a for a in sys.argv if not a.startswith('--')]
+    n = int(argv[1]); N = int(argv[2])
+    modstd = len(argv) > 3 and argv[3] == 'modstd'
+    tmo = argv[4] if len(argv) > 4 else '110'
+    char = int(argv[5]) if len(argv) > 5 else 0
+    S, wts, names, conds = conditions(n, free_c2=free_c2)
     for k, f in zip(range(2 * n + 3, 4 * n + 5), conds):       # weighted homogeneity
         assert {sum(w * e for w, e in zip(wts, m.exponents()[0])) for m in f.monomials()} == {k}
     prog = 'LIB "modstd.lib";\n' if modstd else ''
@@ -50,10 +52,11 @@ if __name__ == '__main__':
     prog += 'ideal I=\n' + ',\n'.join(str(f * f.denominator()) for f in conds) + ';\n'
     prog += 'ideal G=%s(I);\n' % ('modStd' if modstd else 'std')
     prog += 'printf("basis: %s elements, largest weight %s", size(G), deg(G[size(G)]));\n'
-    prog += 'printf("mu1^%d in I: %%s;  mu1^%d in I: %%s", reduce(mu1^%d,G)==0, reduce(mu1^%d,G)==0);\nquit;\n' % (N, N - 1, N, N - 1)
+    prog += 'printf("mu1^%d in I: %%s;  mu1^%d in I: %%s", reduce(mu1^%d,G)==0, reduce(mu1^%d,G)==0);\n' % (N, N - 1, N, N - 1)
+    prog += 'int k; for (k = 1; k <= %d; k++) { if (reduce(mu1^k,G)==0) { break; } } printf("least k <= %d with mu1^k in I: %%s", k);\nquit;\n' % (N, N)
     t0 = time.time()
     pr = subprocess.run(['timeout', tmo, 'Singular', '-q'], input=prog, capture_output=True, text=True)
     out = ' | '.join(l for l in pr.stdout.splitlines() if l.strip() and not l.startswith('//'))
-    print('n=%d: %d conditions of weights %d..%d in %s, weights %s; %s over %s%s: %s  (exit %d, %.0fs)' % (
-        n, len(conds), 2 * n + 3, 4 * n + 4, names, wts, 'modStd' if modstd else 'std', 'QQ' if char == 0 else 'GF(%d), evidence only' % char, '' if modstd else ' up to weight %d' % (2 * N),
+    print('n=%d%s: %d conditions of weights %d..%d in %s, weights %s; %s over %s%s: %s  (exit %d, %.0fs)' % (
+        n, ', c2 free' if free_c2 else '', len(conds), 2 * n + 3, 4 * n + 4, names, wts, 'modStd' if modstd else 'std', 'QQ' if char == 0 else 'GF(%d), evidence only' % char, '' if modstd else ' up to weight %d' % (2 * N),
         out if out else 'no result', pr.returncode, time.time() - t0))
