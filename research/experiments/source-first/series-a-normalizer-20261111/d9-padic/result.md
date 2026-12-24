@@ -1,6 +1,6 @@
 # 2-adic valuations of the degree-9 solutions of (III)
 
-2026-12-23. Author-only, not reviewed.
+2026-12-24. Author-only, not reviewed.
 
 ## Conclusion
 
@@ -12,9 +12,10 @@
   d = 9: 396 of the 2860 solutions have v_2(u_1) in
   {-4/7, -15/14, -8/7, -7/6}.
 - Test (T) fails at j = 3, so it cannot decide (U2) at d = 9.
-- Per solution, (1) holds for j = 2, 3 on all 2860 solutions:
-  min v_2(q_2) = 11/7, min v_2(q_3) = 1/2 (job 4589139). j = 4..9 is job
-  4589216.
+- (U2) holds on all 2860 solutions: (1) holds for j = 2..9 on every
+  solution, with the smallest value min v_2(q_3) = 1/2 (Table 2, jobs
+  4589139 and 4589216). The error radius of each solution is ten times its last
+  Newton correction, not a certified bound.
 
 ## Question and equation
 
@@ -83,9 +84,7 @@ multisets of v_2(q_j), j = 2..7, equal the exact orbit data, with no
 solution at v_2(q_j) <= 0 (local `ratio_d7.log`, and on the cluster in both
 jobs below).
 
-Job 4589139 (`run_d9_ratio.sbatch`, 340000 digits, refinement 2 h 16 min,
-residual 10^-340018, peak 182 GiB, `run_d9_ratio-4589139.log`,
-`summary_d9_340000_ratios.json`):
+Both jobs below use 340000 digits.
 
 Table 2: v_2(q_j) over all 2860 solutions (value: number of solutions).
 
@@ -93,11 +92,21 @@ Table 2: v_2(q_j) over all 2860 solutions (value: number of solutions).
 |---|---|---|
 | q_2 | 11/7: 56, 2: 52, 16/7: 28, 18/7: 168, 8/3: 144, 3: 800, 7/2: 32, 4: 640, 17/2: 176, 25/2: 128, 17: 4, 35/2: 64, 19: 32, 21: 24, 36: 96, 38: 128, 116/3: 288 | 0 |
 | q_3 | 1/2: 56, 1: 48, 2: 344, 16/7: 28, 5/2: 800, 3: 644, 13: 176, 21: 128, 30: 4, 31: 64, 34: 32, 38: 24, 68: 96, 72: 128, 220/3: 288 | 0 |
-| q_4..q_9 | PARI stack overflow (32 GiB) in `bestappr` | |
+| q_4 | 22/7: 56, 4: 52, 32/7: 28, 36/7: 168, 16/3: 144, 6: 800, 25/4: 32, 79/10: 640, 41/2: 168, 21: 8, 65/2: 96, 33: 32, 45: 4, 93/2: 64, 51: 32, 57: 24, 102: 96, 108: 128, 110: 288 | 0 |
+| q_5 | 29/14: 56, 3: 48, 32/7: 196, 14/3: 144, 11/2: 800, 6: 36, 39/5: 640, 24: 176, 40: 128, 57: 4, 59: 64, 65: 32, 73: 24, 133: 96, 141: 128, 431/3: 288 | 0 |
+| q_6 | 33/7: 56, 6: 52, 48/7: 28, 54/7: 168, 8: 176, 49/5: 160, 52/5: 640, 61/5: 640, 65/2: 24, 593/18: 144, 33: 8, 105/2: 96, 53: 32, 73: 4, 151/2: 64, 83: 32, 93: 24, 168: 96, 178: 128, 544/3: 288 | 0 |
+| q_7 | 7/2: 56, 5: 52, 6: 28, 7: 168, 22/3: 144, 8: 32, 93/10: 160, 113/10: 640, 63/5: 640, 37: 32, 341/9: 144, 61: 128, 86: 4, 89: 64, 98: 32, 110: 24, 200: 96, 212: 128, 216: 288 | 0 |
+| q_8 | 44/7: 56, 8: 52, 64/7: 28, 72/7: 168, 32/3: 144, 11: 32, 64/5: 160, 76/5: 640, 17: 640, 89/2: 32, 275/6: 144, 145/2: 128, 101: 4, 209/2: 64, 115: 32, 129: 24, 234: 96, 248: 128, 758/3: 288 | 0 |
+| q_9 | 71/14: 56, 7: 52, 58/7: 28, 67/7: 168, 10: 176, 123/10: 160, 151/10: 640, 87/5: 640, 48: 32, 448/9: 144, 80: 128, 112: 4, 116: 64, 128: 32, 144: 24, 264: 96, 280: 128, 856/3: 288 | 0 |
 
-`bestappr` on a real, and also on an exact fraction, with a denominator of
-130000 digits overflows a 16 GiB stack (reproduced locally). The recovery
-now uses rational reconstruction modulo Q^K for a 62-bit prime Q (half-gcd,
-0.04 s and small memory at that size). The d = 7 ratio control passes with
-it locally (`ratio_d7_rr.log`). Job 4589216 (`run_d9_ratio2.sbatch`) repeats both d = 7
-controls and computes q_4..q_9.
+q_2 and q_3 come from job 4589139 (`run_d9_ratio.sbatch`, refinement
+2 h 16 min, residual 10^-340018, peak 182 GiB, `run_d9_ratio-4589139.log`,
+`summary_d9_340000_ratios.json`). For q_4..q_9 `bestappr` overflowed a
+32 GiB PARI stack (also on an exact fraction with a denominator of 130000
+digits, reproduced locally). Their coefficients are recovered by rational
+reconstruction modulo Q^K for a 62-bit prime Q (half-gcd), with the same
+acceptance test. Job 4589216 (`run_d9_ratio2.sbatch`, refinement 2 h 11 min,
+residual 10^-340018, peak 177 GiB, `run_d9_ratio2-4589216.log`,
+`summary_d9_340000_ratios_q4q9.json`) first passed both d = 7 controls with
+this recovery on the same node. Every scaled coefficient L c_i, ball radius
+included, lies within 10^-212730 of its integer (smallest margin, q_9).

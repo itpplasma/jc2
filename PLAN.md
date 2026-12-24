@@ -22,7 +22,9 @@ On resumption, in this order:
    for odd degree, U has a unique zero of smallest 2-adic absolute value.
    The stronger form "exactly one zero in the open unit disc" (§7a) fails at
    degree 7 on 64 of 264 solutions, while (U2) holds there
-   ([degree-7 count](research/experiments/source-first/series-a-normalizer-20261111/all-n-structure/n7-zero-count.md)).
+   ([degree-7 count](research/experiments/source-first/series-a-normalizer-20261111/all-n-structure/n7-zero-count.md))
+   and, numerically, on all 2860 degree-9 solutions with nonzero coordinates
+   ([degree 9](research/experiments/source-first/series-a-normalizer-20261111/d9-padic/result.md)).
    Then the second kind and the family (1;(6,2)), whose first degree pair is
    (140,56).
 2. **Shared gap** (`cross-library`). At a missing prime of the normalization

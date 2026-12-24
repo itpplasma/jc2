@@ -1,0 +1,35 @@
+JC2_RESOURCE_LIMIT cpus=64 requested_mib=524288 budget_mib=471859
+node17
+Thu Dec 24 02:26:51 CET 2026
+equations and jacobian agree with (III) for d = 1..5
+mem_guard: peak 3 MiB
+mem_guard: peak 3256 MiB
+(a) g_1: recovered polynomial == msolve eliminant: True (degree 264, 1122 digits)
+(b) u_1: multiset of v_2 agrees: True
+(b) u_2: multiset of v_2 agrees: True
+(b) u_3: multiset of v_2 agrees: True
+(b) u_4: multiset of v_2 agrees: True
+(b) u_5: multiset of v_2 agrees: True
+(b) u_6: multiset of v_2 agrees: True
+(b) u_7: multiset of v_2 agrees: True
+all controls pass: True
+mem_guard: peak 11 MiB
+mem_guard: peak 3262 MiB
+q_2: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_3: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_4: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_5: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_6: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_7: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+all ratio controls pass: True
+mem_guard: peak 11 MiB
+Thu Dec 24 02:28:29 CET 2026
+mem_guard: peak 180721 MiB
+Thu Dec 24 05:19:38 CET 2026
+d = 9: 2860 solutions, 340000 digits; refinement 7854 s; max log10 residual -340018, max log10 last correction -340016
+q4: solutions with v_2(q_j) <= 0: 0 of 2860
+q5: solutions with v_2(q_j) <= 0: 0 of 2860
+q6: solutions with v_2(q_j) <= 0: 0 of 2860
+q7: solutions with v_2(q_j) <= 0: 0 of 2860
+q8: solutions with v_2(q_j) <= 0: 0 of 2860
+q9: solutions with v_2(q_j) <= 0: 0 of 2860
