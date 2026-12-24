@@ -1,0 +1,21 @@
+n = 2, c2^9 in I, c2 free: 6 conditions of weights [7, 8, 9, 10, 11, 12], matrix 346 x 272, 11686 nonzeros (0 s)
+mod 8388593: rank 260, c2^9 in I mod p: False (0 s)
+n = 2, c2^10 in I, c2 free: 6 conditions of weights [7, 8, 9, 10, 11, 12], matrix 480 x 462, 20496 nonzeros (0 s)
+mod 8388593: rank 411, c2^10 in I mod p: True (0 s)
+exact solve of the 411 x 411 subsystem: denominator 206 digits, max numerator 215 digits (0 s)
+identity d c2^10 = sum h_k f_k verified exactly over ZZ: True (0 s)
+certificate /tmp/kc/certificate_n2_N10_c2_c2.txt.gz sha256 c7ca0949bf7d516f7c2bc7d6df248704ef17f667b29dd61b44399e38c3966039
+n = 2, mu1^7 in I + (c2), c2 free: 6 conditions of weights [7, 8, 9, 10, 11, 12], matrix 57 x 42, 735 nonzeros (0 s)
+mod 8388593: rank 42, mu1^7 in I + (c2) mod p: False (0 s)
+n = 2, mu1^8 in I + (c2), c2 free: 6 conditions of weights [7, 8, 9, 10, 11, 12], matrix 78 x 76, 1384 nonzeros (0 s)
+mod 8388593: rank 63, mu1^8 in I + (c2) mod p: True (0 s)
+exact solve of the 63 x 63 subsystem: denominator 63 digits, max numerator 64 digits (0 s)
+identity d mu1^8 = sum h_k f_k verified exactly over ZZ: True (0 s)
+certificate /tmp/kc/certificate_n2_N8_c2_mu1_mod_c2.txt.gz sha256 de07a176ffda694e5e8688eeee13fbfba4be3e27329ea5044a630805a6e7cfc6
+n = 3, c2^14 in I, c2 free: 8 conditions of weights [9, 10, 11, 12, 13, 14, 15, 16], matrix 3175 x 3072, 426432 nonzeros (0 s)
+mod 8388593: rank 2762, c2^14 in I mod p: False (3 s)
+n = 3, c2^15 in I, c2 free: 8 conditions of weights [9, 10, 11, 12, 13, 14, 15, 16], matrix 4189 x 4640, 660306 nonzeros (1 s)
+mod 8388593: rank 3816, c2^15 in I mod p: True (7 s)
+exact solve of the 3816 x 3816 subsystem: denominator 4477 digits, max numerator 4500 digits (56 s)
+identity d c2^15 = sum h_k f_k verified exactly over ZZ: True (57 s)
+certificate /tmp/kc/certificate_n3_N15_c2_c2.txt.gz sha256 50e9a7a41c74d3db130adb14ba83cd8d42f95019cd8a059df413fe303808fb6b
