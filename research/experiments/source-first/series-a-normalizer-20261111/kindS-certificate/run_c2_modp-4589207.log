@@ -1,0 +1,8 @@
+JC2_RESOURCE_LIMIT cpus=16 requested_mib=122880 budget_mib=110592
+node17
+Thu Dec 24 01:33:05 CET 2026
+n=3, c2 free: 8 conditions of weights 9..16 in ['mu2', 'mu1', 'c2', 'a3', 'c3', 'c4'], weights [1, 2, 2, 3, 3, 4]; std over GF(2147483629), evidence only up to weight 40: basis: 895 elements, largest weight 32 | mu1^20 in I: 1;  mu1^19 in I: 1 | least k <= 20 with mu1^k in I: 19  (exit 0, 4s)
+mem_guard: peak 125 MiB
+n=4, c2 free: 10 conditions of weights 11..20 in ['mu2', 'mu1', 'c2', 'a3', 'c3', 'c4', 'c5'], weights [1, 2, 2, 3, 3, 4, 5]; std over GF(2147483629), evidence only up to weight 60: basis: 5361 elements, largest weight 42 | mu1^30 in I: 1;  mu1^29 in I: 1 | least k <= 30 with mu1^k in I: 27  (exit 0, 1097s)
+mem_guard: peak 667 MiB
+Thu Dec 24 01:51:37 CET 2026

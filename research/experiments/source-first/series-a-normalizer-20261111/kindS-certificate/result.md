@@ -76,11 +76,14 @@ printed form is not stated.
   (`run_c2-4589200.log`, certificate sha256
   0a854c60572cb0230da9fa0c88c005cb6688313ea42a50ecac545e474be46928 on
   sCluster).
-- With c2 free, n = 4 needs N of about 27 if the steps 6, 12, 19 continue,
-  that is about 130000 rows (36953 at N = 21). The dense method used here
-  does not reach it.
+- With c2 free, n = 4: modulo p = 2147483629, Singular's std up to
+  weight 60 (18 min, 0.7 GiB) puts mu1^27 in the ideal and not mu1^26, and
+  reproduces N = 19 for n = 3 (`run_c2_modp-4589207.log`, evidence only).
+  The Macaulay matrix at N = 27 has about 130000 rows, beyond the dense
+  method used here. Exact runs over Q with Singular (std with degree bound
+  54, and modStd, which verifies its result for weighted homogeneous input)
+  are jobs 4589212 and 4589213.
 
 ## Open
 
-- Kind S with c2 free for n = 4. It needs a sparse exact solver or another
-  argument.
+- Kind S with c2 free for n = 4 over Q (jobs 4589212, 4589213).
