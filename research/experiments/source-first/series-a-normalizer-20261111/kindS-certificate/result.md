@@ -1,8 +1,8 @@
 # Second kind of GGV's normal form: exact certificates, and a missing unknown
 
-Status: the n = 4 certificate passes an independent check
-(`independent/review.md`), but only on the slice q1''(0) = 0. With
-q1''(0) free, n <= 3 is exact and independently checked, n = 4 is open.
+Status: with q1''(0) free, n <= 3 is exact and independently checked. For
+n = 4 the second link of the chain (8)-(9) is exact and independently
+checked, and the first link c2^20 in I is job 4589246.
 
 ## Question
 
@@ -85,6 +85,43 @@ printed form is not stated.
   are jobs 4589212 and 4589213. modStd on 32 cores exceeded the 225 GiB
   budget after 23 min and was stopped by the guard, with no verdict.
 
+## Chain through c2
+
+A single certificate (2) for n = 4 with c2 free needs N = 27, a Macaulay
+matrix of 129831 x 255162. The chain
+
+    d1 c2^K in I,                                                         (8)
+    d2 mu1^N in I + (c2)                                                  (9)
+
+gives d2^K mu1^(NK) in I, because d2 mu1^N = i + c2 g with i in I. (9) is the
+c2 = 0 certificate of the table above: substituting c2 = 0 into the
+c2-free conditions gives exactly the c2 = 0 conditions for n = 1..4.
+
+Least k with v^k in I modulo p = 2147483629 (Singular std, Krull dimension
+of S/I is 1 for n = 3, 4, `run_nilp-4589239.log`, evidence only):
+
+| n | mu1 | c2 | c4 | c5 | mu2, a3, c3 |
+|---|---|---|---|---|---|
+| 3 | 19 (weight 38) | 15 (30) | 8 (32) | | not nilpotent up to weight 60 |
+| 4 | 27 (54) | 20 (40) | 10 (40) | 8 (40) | not nilpotent up to weight 60 |
+
+Exact certificates (8) (`kindS_certificate.py --target=c2`, `chain_local.log`):
+
+| n | K | matrix | rank | d1 (digits) | (8) over Z |
+|---|---|---|---|---|---|
+| 2 | 10 | 480 x 462 | 411 | 206 | holds, independently checked |
+| 3 | 15 | 4189 x 4640 | 3816 | 4477 | holds, independently checked |
+| 4 | 20 | 29128 x 33567 | | | job 4589246 |
+
+K = 9 (n = 2) and K = 14 (n = 3) fail modulo p. With (9) for N = 8, 14 this
+closes n = 2, 3 a second time. The independent verifier, extended to (8) and
+to the quotient by c2, confirms these files and the c2 = 0 certificate for
+n = 4 as (9), with all negative controls failing
+(`independent/review_chain.md`, `independent/verify_n4_chain-4589241.log`).
+The exact Singular std over Q (job 4589212) did not finish the n = 3 control
+within 3600 s and was cancelled after 4 h on n = 4.
+
 ## Open
 
-- Kind S with c2 free for n = 4 over Q (job 4589212).
+- (8) for n = 4, K = 20 (job 4589246), then its independent check
+  (`independent/verify_n4_chain.sbatch` with K = 20).

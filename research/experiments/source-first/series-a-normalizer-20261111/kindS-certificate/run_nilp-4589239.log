@@ -1,0 +1,44 @@
+JC2_RESOURCE_LIMIT cpus=2 requested_mib=16384 budget_mib=14745
+node1
+Thu Dec 24 05:28:45 CET 2026
+n = 3, c2 free, modulo 2147483629 (evidence only), chain ['c2']:
+I + (): 895 basis elements, largest weight 32, Krull dimension 1
+  mu2^k not in it for k <= 60
+  least k with mu1^k in it: 19 (weight 38)
+  least k with c2^k in it: 15 (weight 30)
+  a3^k not in it for k <= 20
+  c3^k not in it for k <= 20
+  least k with c4^k in it: 8 (weight 32)
+I + (c2): 170 basis elements, largest weight 25, Krull dimension 1
+  mu2^k not in it for k <= 60
+  least k with mu1^k in it: 14 (weight 28)
+  a3^k not in it for k <= 20
+  c3^k not in it for k <= 20
+  least k with c4^k in it: 6 (weight 24)
+exit 0, 4 s
+mem_guard: peak 124 MiB
+n = 4, c2 free, modulo 2147483629 (evidence only), chain ['c5', 'c2']:
+I + (): 5361 basis elements, largest weight 42, Krull dimension 1
+  mu2^k not in it for k <= 60
+  least k with mu1^k in it: 27 (weight 54)
+  least k with c2^k in it: 20 (weight 40)
+  a3^k not in it for k <= 20
+  c3^k not in it for k <= 20
+  least k with c4^k in it: 10 (weight 40)
+  least k with c5^k in it: 8 (weight 40)
+I + (c5): 1664 basis elements, largest weight 36, Krull dimension 1
+  mu2^k not in it for k <= 60
+  least k with mu1^k in it: 22 (weight 44)
+  least k with c2^k in it: 17 (weight 34)
+  a3^k not in it for k <= 20
+  c3^k not in it for k <= 20
+  least k with c4^k in it: 9 (weight 36)
+I + (c5,c2): 293 basis elements, largest weight 29, Krull dimension 1
+  mu2^k not in it for k <= 60
+  least k with mu1^k in it: 17 (weight 34)
+  a3^k not in it for k <= 20
+  c3^k not in it for k <= 20
+  least k with c4^k in it: 7 (weight 28)
+exit 0, 1048 s
+mem_guard: peak 663 MiB
+Thu Dec 24 05:46:29 CET 2026
