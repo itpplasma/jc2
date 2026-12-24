@@ -1,0 +1,1131 @@
+=== sage -python check_slice.py 1 2 3 4
+=== n = 1
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 8 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 8) weighted homogeneous of weight k, weights [1, 2, 2, 3]
+  k   terms  L_k
+  5   6      32
+  6   10     64
+  7   14     512
+  8   20     5120
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 8 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 8) weighted homogeneous of weight k, weights [1, 2, 2, 3]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  5   3      32
+  6   5      64
+  7   6      512
+  8   8      5120
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 0, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 8 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 8) weighted homogeneous of weight k, weights [1, 2, 3]
+  k   terms  L_k
+  5   3      32
+  6   5      64
+  7   6      512
+  8   8      5120
+  ok    same unknowns and weights after c2 = 0: ['mu2', 'mu1', 'a3'] [1, 2, 3]
+  ok    no condition vanishes at c2 = 0, weights [5, 6, 7, 8]
+  ok    k = 5: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 32, L^free = 32, f^free(c2 = 0) = 1 f^0)
+  ok    k = 6: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 64, L^free = 64, f^free(c2 = 0) = 1 f^0)
+  ok    k = 7: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 512, L^free = 512, f^free(c2 = 0) = 1 f^0)
+  ok    k = 8: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 5120, L^free = 5120, f^free(c2 = 0) = 1 f^0)
+=== n = 2
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  k   terms  L_k
+  7   21     512
+  8   31     5120
+  9   43     20480
+  10  59     286720
+  11  77     4587520
+  12  101    27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  7   10     512
+  8   14     5120
+  9   19     20480
+  10  24     286720
+  11  30     4587520
+  12  39     27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 0, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 3, 3]
+  k   terms  L_k
+  7   10     512
+  8   14     5120
+  9   19     20480
+  10  24     286720
+  11  30     4587520
+  12  39     27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    same unknowns and weights after c2 = 0: ['mu2', 'mu1', 'a3', 'c3'] [1, 2, 3, 3]
+  ok    no condition vanishes at c2 = 0, weights [7, 8, 9, 10, 11, 12]
+  ok    k = 7: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 512, L^free = 512, f^free(c2 = 0) = 1 f^0)
+  ok    k = 8: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 5120, L^free = 5120, f^free(c2 = 0) = 1 f^0)
+  ok    k = 9: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 20480, L^free = 20480, f^free(c2 = 0) = 1 f^0)
+  ok    k = 10: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 286720, L^free = 286720, f^free(c2 = 0) = 1 f^0)
+  ok    k = 11: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 4587520, L^free = 4587520, f^free(c2 = 0) = 1 f^0)
+  ok    k = 12: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 27525120, L^free = 27525120, f^free(c2 = 0) = 1 f^0)
+=== n = 3
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3, 4]
+  k   terms  L_k
+  9   55     20480
+  10  80     286720
+  11  106    4587520
+  12  145    27525120
+  13  185    183500800
+  14  242    4037017600
+  15  304    96888422400
+  16  385    839699660800
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3, 4]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  9   26     20480
+  10  36     286720
+  11  46     4587520
+  12  61     27525120
+  13  75     183500800
+  14  93     4037017600
+  15  115    96888422400
+  16  139    839699660800
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 0, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 3, 3, 4]
+  k   terms  L_k
+  9   26     20480
+  10  36     286720
+  11  46     4587520
+  12  61     27525120
+  13  75     183500800
+  14  93     4037017600
+  15  115    96888422400
+  16  139    839699660800
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    same unknowns and weights after c2 = 0: ['mu2', 'mu1', 'a3', 'c3', 'c4'] [1, 2, 3, 3, 4]
+  ok    no condition vanishes at c2 = 0, weights [9, 10, 11, 12, 13, 14, 15, 16]
+  ok    k = 9: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 20480, L^free = 20480, f^free(c2 = 0) = 1 f^0)
+  ok    k = 10: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 286720, L^free = 286720, f^free(c2 = 0) = 1 f^0)
+  ok    k = 11: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 4587520, L^free = 4587520, f^free(c2 = 0) = 1 f^0)
+  ok    k = 12: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 27525120, L^free = 27525120, f^free(c2 = 0) = 1 f^0)
+  ok    k = 13: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 183500800, L^free = 183500800, f^free(c2 = 0) = 1 f^0)
+  ok    k = 14: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 4037017600, L^free = 4037017600, f^free(c2 = 0) = 1 f^0)
+  ok    k = 15: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 96888422400, L^free = 96888422400, f^free(c2 = 0) = 1 f^0)
+  ok    k = 16: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 839699660800, L^free = 839699660800, f^free(c2 = 0) = 1 f^0)
+=== n = 4
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 20 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 20) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3, 4, 5]
+  k   terms  L_k
+  11  128    4587520
+  12  177    27525120
+  13  234    183500800
+  14  311    4037017600
+  15  402    96888422400
+  16  518    839699660800
+  17  655    23511590502400
+  18  827    705347715072000
+  19  1026   7523708960768000
+  20  1272   255806104666112000
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 20 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 20) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3, 4, 5]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  11  59     4587520
+  12  79     27525120
+  13  101    183500800
+  14  129    4037017600
+  15  163    96888422400
+  16  202    839699660800
+  17  248    23511590502400
+  18  304    705347715072000
+  19  366    7523708960768000
+  20  440    255806104666112000
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 0, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 20 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 20) weighted homogeneous of weight k, weights [1, 2, 3, 3, 4, 5]
+  k   terms  L_k
+  11  59     4587520
+  12  79     27525120
+  13  101    183500800
+  14  129    4037017600
+  15  163    96888422400
+  16  202    839699660800
+  17  248    23511590502400
+  18  304    705347715072000
+  19  366    7523708960768000
+  20  440    255806104666112000
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    same unknowns and weights after c2 = 0: ['mu2', 'mu1', 'a3', 'c3', 'c4', 'c5'] [1, 2, 3, 3, 4, 5]
+  ok    no condition vanishes at c2 = 0, weights [11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  ok    k = 11: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 4587520, L^free = 4587520, f^free(c2 = 0) = 1 f^0)
+  ok    k = 12: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 27525120, L^free = 27525120, f^free(c2 = 0) = 1 f^0)
+  ok    k = 13: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 183500800, L^free = 183500800, f^free(c2 = 0) = 1 f^0)
+  ok    k = 14: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 4037017600, L^free = 4037017600, f^free(c2 = 0) = 1 f^0)
+  ok    k = 15: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 96888422400, L^free = 96888422400, f^free(c2 = 0) = 1 f^0)
+  ok    k = 16: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 839699660800, L^free = 839699660800, f^free(c2 = 0) = 1 f^0)
+  ok    k = 17: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 23511590502400, L^free = 23511590502400, f^free(c2 = 0) = 1 f^0)
+  ok    k = 18: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 705347715072000, L^free = 705347715072000, f^free(c2 = 0) = 1 f^0)
+  ok    k = 19: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 7523708960768000, L^free = 7523708960768000, f^free(c2 = 0) = 1 f^0)
+  ok    k = 20: a_k^free(c2 = 0) == a_k^0, cleared f_k equal (L^0 = 255806104666112000, L^free = 255806104666112000, f^free(c2 = 0) = 1 f^0)
+PASS
+exit 0
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N10_c2_c2.txt.gz 10 --free-c2 --target=c2
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target c2^10, zero -, free c2 = True, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  k   terms  L_k
+  7   21     512
+  8   31     5120
+  9   43     20480
+  10  59     286720
+  11  77     4587520
+  12  101    27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target c2 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 332 terms, d has 206 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+  h_0: 112 terms, weights [13]
+  h_1: 71 terms, weights [12]
+  h_2: 52 terms, weights [11]
+  h_3: 44 terms, weights [10]
+  h_4: 33 terms, weights [9]
+  h_5: 20 terms, weights [8]
+identity evaluated after 0.1 s
+  ok    sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * c2^10 exactly
+PASS
+c2^10 lies in I + (0), I the ideal of the f_k with derived (3.9), deg q1 <= 3.
+exit 0
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N8_c2_mu1_mod_c2.txt.gz 8 --free-c2 --zero=c2
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target mu1^8, zero ['c2'], free c2 = True, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  7   10     512
+  8   14     5120
+  9   19     20480
+  10  24     286720
+  11  30     4587520
+  12  39     27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 60 terms, d has 63 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+  h_0: 21 terms, weights [9]
+  h_1: 15 terms, weights [8]
+  h_2: 12 terms, weights [7]
+  h_3: 11 terms, weights [6]
+  h_4: 1 terms, weights [5]
+  h_5: 0 terms, weights []
+identity evaluated after 0.1 s
+  ok    sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * mu1^8 exactly with c2 = 0
+PASS
+mu1^8 lies in I + (c2), I the ideal of the f_k with derived (3.9), deg q1 <= 3.
+exit 0
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N8_c2_mu1_mod_c2.txt.gz 8
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as printed: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1 - 2*mu3*q1''(0)
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target mu1^8, zero -, free c2 = False, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 0, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 3, 3]
+  k   terms  L_k
+  7   10     512
+  8   14     5120
+  9   19     20480
+  10  24     286720
+  11  30     4587520
+  12  39     27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 60 terms, d has 63 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+  h_0: 21 terms, weights [9]
+  h_1: 15 terms, weights [8]
+  h_2: 12 terms, weights [7]
+  h_3: 11 terms, weights [6]
+  h_4: 1 terms, weights [5]
+  h_5: 0 terms, weights []
+identity evaluated after 0.1 s
+  ok    sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * mu1^8 exactly
+PASS
+Every complex solution of (3.8) and the printed (3.9) with q1(0) = mu3 != 0, q1'(0) = 0 and deg q1 <= 3 has mu1 = 0, hence mu0 = -mu1*mu2/mu3 = 0.
+exit 0
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N8.txt.gz 8 --free-c2 --zero=c2
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target mu1^8, zero ['c2'], free c2 = True, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  7   10     512
+  8   14     5120
+  9   19     20480
+  10  24     286720
+  11  30     4587520
+  12  39     27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 60 terms, d has 63 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+  h_0: 21 terms, weights [9]
+  h_1: 15 terms, weights [8]
+  h_2: 12 terms, weights [7]
+  h_3: 11 terms, weights [6]
+  h_4: 1 terms, weights [5]
+  h_5: 0 terms, weights []
+identity evaluated after 0.1 s
+  ok    sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * mu1^8 exactly with c2 = 0
+PASS
+mu1^8 lies in I + (c2), I the ideal of the f_k with derived (3.9), deg q1 <= 3.
+exit 0
+=== sage -python verify_certificate.py 3 /tmp/kc/certificate_n3_N15_c2_c2.txt.gz 15 --free-c2 --target=c2
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 3 (deg q1 <= 4), conditions a_k = 0 for k = 9..16, target c2^15, zero -, free c2 = True, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3, 4]
+  k   terms  L_k
+  9   55     20480
+  10  80     286720
+  11  106    4587520
+  12  145    27525120
+  13  185    183500800
+  14  242    4037017600
+  15  304    96888422400
+  16  385    839699660800
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target c2 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3', 'c3', 'c4']
+  ok    certificate variable weights ['1', '2', '2', '3', '3', '4']
+  ok    certificate condition weights [9, 10, 11, 12, 13, 14, 15, 16] equal those of the nonzero f_k
+parsed after 0.3 s: 8 multipliers, 3338 terms, d has 4477 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_7, one per condition
+  h_0: 917 terms, weights [21]
+  h_1: 698 terms, weights [20]
+  h_2: 486 terms, weights [19]
+  h_3: 386 terms, weights [18]
+  h_4: 317 terms, weights [17]
+  h_5: 276 terms, weights [16]
+  h_6: 221 terms, weights [15]
+  h_7: 37 terms, weights [14]
+identity evaluated after 0.4 s
+  ok    sum_i h_i f_(weight [9, 10, 11, 12, 13, 14, 15, 16][i]) == d * c2^15 exactly
+PASS
+c2^15 lies in I + (0), I the ideal of the f_k with derived (3.9), deg q1 <= 4.
+exit 0
+time: 2.21 real         1.86 user         0.20 sys
+time: 339902464  maximum resident set size
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N10_c2_c2.txt.gz 10 --free-c2 --target=c2 --control=perturb
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target c2^10, zero -, free c2 = True, control = perturb
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  k   terms  L_k
+  7   21     512
+  8   31     5120
+  9   43     20480
+  10  59     286720
+  11  77     4587520
+  12  101    27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target c2 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 332 terms, d has 206 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+negative control: coefficient of (5, 4, 0, 0, 0) in h_0 increased by 1
+  h_0: 112 terms, weights [13]
+  h_1: 71 terms, weights [12]
+  h_2: 52 terms, weights [11]
+  h_3: 44 terms, weights [10]
+  h_4: 33 terms, weights [9]
+  h_5: 20 terms, weights [8]
+identity evaluated after 0.1 s
+  FAIL  sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * c2^10 exactly
+  residual has 21 terms
+FAIL
+exit 1
+time: 1.88 real         1.53 user         0.19 sys
+time: 264323072  maximum resident set size
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N8_c2_mu1_mod_c2.txt.gz 8 --free-c2 --zero=c2 --control=perturb
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target mu1^8, zero ['c2'], free c2 = True, control = perturb
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  7   10     512
+  8   14     5120
+  9   19     20480
+  10  24     286720
+  11  30     4587520
+  12  39     27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 60 terms, d has 63 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+negative control: coefficient of (5, 2, 0, 0) in h_0 increased by 1
+  h_0: 21 terms, weights [9]
+  h_1: 15 terms, weights [8]
+  h_2: 12 terms, weights [7]
+  h_3: 11 terms, weights [6]
+  h_4: 1 terms, weights [5]
+  h_5: 0 terms, weights []
+identity evaluated after 0.1 s
+  FAIL  sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * mu1^8 exactly with c2 = 0
+  residual has 10 terms
+FAIL
+exit 1
+time: 1.87 real         1.53 user         0.19 sys
+time: 264224768  maximum resident set size
+=== sage -python verify_certificate.py 3 /tmp/kc/certificate_n3_N15_c2_c2.txt.gz 15 --free-c2 --target=c2 --control=perturb
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 3 (deg q1 <= 4), conditions a_k = 0 for k = 9..16, target c2^15, zero -, free c2 = True, control = perturb
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3, 4]
+  k   terms  L_k
+  9   55     20480
+  10  80     286720
+  11  106    4587520
+  12  145    27525120
+  13  185    183500800
+  14  242    4037017600
+  15  304    96888422400
+  16  385    839699660800
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target c2 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3', 'c3', 'c4']
+  ok    certificate variable weights ['1', '2', '2', '3', '3', '4']
+  ok    certificate condition weights [9, 10, 11, 12, 13, 14, 15, 16] equal those of the nonzero f_k
+parsed after 0.3 s: 8 multipliers, 3338 terms, d has 4477 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_7, one per condition
+negative control: coefficient of (7, 7, 0, 0, 0, 0) in h_0 increased by 1
+  h_0: 917 terms, weights [21]
+  h_1: 698 terms, weights [20]
+  h_2: 486 terms, weights [19]
+  h_3: 386 terms, weights [18]
+  h_4: 317 terms, weights [17]
+  h_5: 276 terms, weights [16]
+  h_6: 221 terms, weights [15]
+  h_7: 37 terms, weights [14]
+identity evaluated after 0.4 s
+  FAIL  sum_i h_i f_(weight [9, 10, 11, 12, 13, 14, 15, 16][i]) == d * c2^15 exactly
+  residual has 55 terms
+FAIL
+exit 1
+time: 2.20 real         1.85 user         0.20 sys
+time: 339886080  maximum resident set size
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N10_c2_c2.txt.gz 10 --free-c2 --target=c2 --control=N-1
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target c2^10, zero -, free c2 = True, control = N-1
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  k   terms  L_k
+  7   21     512
+  8   31     5120
+  9   43     20480
+  10  59     286720
+  11  77     4587520
+  12  101    27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target c2 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 332 terms, d has 206 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+negative control: N lowered to 9
+  h_0: 112 terms, weights [13]
+  h_1: 71 terms, weights [12]
+  h_2: 52 terms, weights [11]
+  h_3: 44 terms, weights [10]
+  h_4: 33 terms, weights [9]
+  h_5: 20 terms, weights [8]
+identity evaluated after 0.1 s
+  FAIL  sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * c2^9 exactly
+  residual has 2 terms
+FAIL
+exit 1
+time: 1.89 real         1.55 user         0.19 sys
+time: 264339456  maximum resident set size
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N8_c2_mu1_mod_c2.txt.gz 8 --free-c2 --zero=c2 --control=N-1
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target mu1^8, zero ['c2'], free c2 = True, control = N-1
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  7   10     512
+  8   14     5120
+  9   19     20480
+  10  24     286720
+  11  30     4587520
+  12  39     27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 60 terms, d has 63 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+negative control: N lowered to 7
+  h_0: 21 terms, weights [9]
+  h_1: 15 terms, weights [8]
+  h_2: 12 terms, weights [7]
+  h_3: 11 terms, weights [6]
+  h_4: 1 terms, weights [5]
+  h_5: 0 terms, weights []
+identity evaluated after 0.1 s
+  FAIL  sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * mu1^7 exactly with c2 = 0
+  residual has 2 terms
+FAIL
+exit 1
+time: 1.89 real         1.54 user         0.19 sys
+time: 264093696  maximum resident set size
+=== sage -python verify_certificate.py 3 /tmp/kc/certificate_n3_N15_c2_c2.txt.gz 15 --free-c2 --target=c2 --control=N-1
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 3 (deg q1 <= 4), conditions a_k = 0 for k = 9..16, target c2^15, zero -, free c2 = True, control = N-1
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3, 4]
+  k   terms  L_k
+  9   55     20480
+  10  80     286720
+  11  106    4587520
+  12  145    27525120
+  13  185    183500800
+  14  242    4037017600
+  15  304    96888422400
+  16  385    839699660800
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target c2 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3', 'c3', 'c4']
+  ok    certificate variable weights ['1', '2', '2', '3', '3', '4']
+  ok    certificate condition weights [9, 10, 11, 12, 13, 14, 15, 16] equal those of the nonzero f_k
+parsed after 0.3 s: 8 multipliers, 3338 terms, d has 4477 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_7, one per condition
+negative control: N lowered to 14
+  h_0: 917 terms, weights [21]
+  h_1: 698 terms, weights [20]
+  h_2: 486 terms, weights [19]
+  h_3: 386 terms, weights [18]
+  h_4: 317 terms, weights [17]
+  h_5: 276 terms, weights [16]
+  h_6: 221 terms, weights [15]
+  h_7: 37 terms, weights [14]
+identity evaluated after 0.4 s
+  FAIL  sum_i h_i f_(weight [9, 10, 11, 12, 13, 14, 15, 16][i]) == d * c2^14 exactly
+  residual has 2 terms
+FAIL
+exit 1
+time: 2.22 real         1.86 user         0.20 sys
+time: 339804160  maximum resident set size
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N10_c2_c2.txt.gz 10 --free-c2 --target=c2 --control=flip
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target c2^10, zero -, free c2 = True, control = flip
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  FAIL  orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  k   terms  L_k
+  7   22     512
+  8   32     5120
+  9   44     61440
+  10  60     860160
+  11  78     13762560
+  12  102    247726080
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target c2 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 332 terms, d has 206 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+  h_0: 112 terms, weights [13]
+  h_1: 71 terms, weights [12]
+  h_2: 52 terms, weights [11]
+  h_3: 44 terms, weights [10]
+  h_4: 33 terms, weights [9]
+  h_5: 20 terms, weights [8]
+identity evaluated after 0.1 s
+  FAIL  sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * c2^10 exactly
+  residual has 430 terms
+FAIL
+exit 1
+time: 1.88 real         1.54 user         0.19 sys
+time: 263946240  maximum resident set size
+=== sage -python verify_certificate.py 2 /tmp/kc/certificate_n2_N8_c2_mu1_mod_c2.txt.gz 8 --free-c2 --zero=c2 --control=flip
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target mu1^8, zero ['c2'], free c2 = True, control = flip
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  FAIL  orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  7   11     512
+  8   15     5120
+  9   20     61440
+  10  25     860160
+  11  31     13762560
+  12  40     247726080
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '3', '3']
+  ok    certificate condition weights [7, 8, 9, 10, 11, 12] equal those of the nonzero f_k
+parsed after 0.1 s: 6 multipliers, 60 terms, d has 63 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+  h_0: 21 terms, weights [9]
+  h_1: 15 terms, weights [8]
+  h_2: 12 terms, weights [7]
+  h_3: 11 terms, weights [6]
+  h_4: 1 terms, weights [5]
+  h_5: 0 terms, weights []
+identity evaluated after 0.1 s
+  FAIL  sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * mu1^8 exactly with c2 = 0
+  residual has 73 terms
+FAIL
+exit 1
+time: 1.88 real         1.54 user         0.19 sys
+time: 264077312  maximum resident set size
+=== sage -python verify_certificate.py 3 /tmp/kc/certificate_n3_N15_c2_c2.txt.gz 15 --free-c2 --target=c2 --control=flip
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 3 (deg q1 <= 4), conditions a_k = 0 for k = 9..16, target c2^15, zero -, free c2 = True, control = flip
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  FAIL  orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3, 4]
+  k   terms  L_k
+  9   57     61440
+  10  82     860160
+  11  108    13762560
+  12  147    247726080
+  13  187    1651507200
+  14  244    36333158400
+  15  306    871995801600
+  16  387    22671890841600
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target c2 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3', 'c3', 'c4']
+  ok    certificate variable weights ['1', '2', '2', '3', '3', '4']
+  ok    certificate condition weights [9, 10, 11, 12, 13, 14, 15, 16] equal those of the nonzero f_k
+parsed after 0.3 s: 8 multipliers, 3338 terms, d has 4477 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_7, one per condition
+  h_0: 917 terms, weights [21]
+  h_1: 698 terms, weights [20]
+  h_2: 486 terms, weights [19]
+  h_3: 386 terms, weights [18]
+  h_4: 317 terms, weights [17]
+  h_5: 276 terms, weights [16]
+  h_6: 221 terms, weights [15]
+  h_7: 37 terms, weights [14]
+identity evaluated after 0.4 s
+  FAIL  sum_i h_i f_(weight [9, 10, 11, 12, 13, 14, 15, 16][i]) == d * c2^15 exactly
+  residual has 3963 terms
+FAIL
+exit 1
+time: 2.21 real         1.86 user         0.20 sys
+time: 340082688  maximum resident set size
+=== (B) for n = 3: the printed-(3.9) certificate mu1^14 checked against c2-free conditions at c2 = 0
+=== sage -python verify_certificate.py 3 /tmp/kindS-test/certificate_n3_N14.txt.gz 14 --free-c2 --zero=c2
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 3 (deg q1 <= 4), conditions a_k = 0 for k = 9..16, target mu1^14, zero ['c2'], free c2 = True, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3, 4]
+  substituting c2 = 0 in a_k, then clearing denominators
+  k   terms  L_k
+  9   26     20480
+  10  36     286720
+  11  46     4587520
+  12  61     27525120
+  13  75     183500800
+  14  93     4037017600
+  15  115    96888422400
+  16  139    839699660800
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3', 'c4']
+  ok    certificate variable weights ['1', '2', '3', '3', '4']
+parsed after 0.1 s: 8 multipliers, 703 terms, d has 1176 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_7, one per condition
+  h_0: 220 terms, weights [19]
+  h_1: 162 terms, weights [18]
+  h_2: 122 terms, weights [17]
+  h_3: 100 terms, weights [16]
+  h_4: 86 terms, weights [15]
+  h_5: 13 terms, weights [14]
+  h_6: 0 terms, weights []
+  h_7: 0 terms, weights []
+identity evaluated after 0.1 s
+  ok    sum_i h_i f_(weight [9, 10, 11, 12, 13, 14, 15, 16][i]) == d * mu1^14 exactly with c2 = 0
+PASS
+mu1^14 lies in I + (c2), I the ideal of the f_k with derived (3.9), deg q1 <= 4.
+exit 0
+=== regression: unchanged default modes
+=== sage -python verify_certificate.py 3 /tmp/kindS-test/certificate_n3_N14.txt.gz
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as printed: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1 - 2*mu3*q1''(0)
+n = 3 (deg q1 <= 4), conditions a_k = 0 for k = 9..16, target mu1^14, zero -, free c2 = False, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 0, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 16 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 16) weighted homogeneous of weight k, weights [1, 2, 3, 3, 4]
+  k   terms  L_k
+  9   26     20480
+  10  36     286720
+  11  46     4587520
+  12  61     27525120
+  13  75     183500800
+  14  93     4037017600
+  15  115    96888422400
+  16  139    839699660800
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'a3', 'c3', 'c4']
+  ok    certificate variable weights ['1', '2', '3', '3', '4']
+parsed after 0.1 s: 8 multipliers, 703 terms, d has 1176 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_7, one per condition
+  h_0: 220 terms, weights [19]
+  h_1: 162 terms, weights [18]
+  h_2: 122 terms, weights [17]
+  h_3: 100 terms, weights [16]
+  h_4: 86 terms, weights [15]
+  h_5: 13 terms, weights [14]
+  h_6: 0 terms, weights []
+  h_7: 0 terms, weights []
+identity evaluated after 0.1 s
+  ok    sum_i h_i f_(weight [9, 10, 11, 12, 13, 14, 15, 16][i]) == d * mu1^14 exactly
+PASS
+Every complex solution of (3.8) and the printed (3.9) with q1(0) = mu3 != 0, q1'(0) = 0 and deg q1 <= 4 has mu1 = 0, hence mu0 = -mu1*mu2/mu3 = 0.
+exit 0
+=== sage -python verify_certificate.py 1 /tmp/kindS-c2/certificate_n1_N6_c2.txt.gz 6 --free-c2
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 1 (deg q1 <= 2), conditions a_k = 0 for k = 5..8, target mu1^6, zero -, free c2 = True, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 8 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 8) weighted homogeneous of weight k, weights [1, 2, 2, 3]
+  k   terms  L_k
+  5   6      32
+  6   10     64
+  7   14     512
+  8   20     5120
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3']
+  ok    certificate variable weights ['1', '2', '2', '3']
+parsed after 0.1 s: 4 multipliers, 37 terms, d has 12 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_3, one per condition
+  h_0: 14 terms, weights [7]
+  h_1: 10 terms, weights [6]
+  h_2: 7 terms, weights [5]
+  h_3: 6 terms, weights [4]
+identity evaluated after 0.1 s
+  ok    sum_i h_i f_(weight [5, 6, 7, 8][i]) == d * mu1^6 exactly
+PASS
+Every complex solution of (3.8) and the derived (3.9) with q1(0) = mu3 != 0, q1'(0) = 0 and deg q1 <= 2 has mu1 = 0, hence mu0 = -mu1*mu2/mu3 = 0.
+exit 0
+=== sage -python verify_certificate.py 2 /tmp/kindS-c2/certificate_n2_N12_c2.txt.gz 12 --free-c2
+(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' + 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3
+(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1
+n = 2 (deg q1 <= 3), conditions a_k = 0 for k = 7..12, target mu1^12, zero -, free c2 = True, control = None
+Claim 1: (A, q1, mu3, mu2, mu1, mu0) -> (l^2 A(sy), l q1(sy), l mu3, l^2 s mu2, l^3 s^2 mu1, l^4 s^3 mu0)
+  ok    (3.8) scales by l^4 (generic deg A = 6, deg q1 = 3)
+Claims 2-3: orders y^0..y^3 of (3.8), general mu3, q1 = c0 + c1 y + ..., A = a0 + a1 y + ...
+  ok    order 0 at A(0) = -mu3^2/4: 3/8 (mu3 - c0)^2 (mu3^2 + c0^2)
+  ok    order 1 at q1(0) = mu3: 2 mu3^2 (mu2 - a1), free of c1
+  ok    order 2 at A'(0) = mu2: 3/4 mu3^2 c1^2 - mu3 (mu3 a2 + 3 mu1)
+  ok    order 2 at q1'(0) = 0: -mu3 (mu3 a2 + 3 mu1), and (3.9c) = 2 (mu3 a2 + 3 mu1) + 4 mu3 c2
+  ok    order 3 at a2 = -3 mu1/mu3: 6 (mu3 mu0 + mu1 mu2)/mu3, free of c2, a3, c3
+Info: (3.9c) rederived from the y-low coefficients of [P,Q] (p. 6 system, p. 6 normalization)
+  mu3 A''(0) + 6 mu1 in the ideal of the x^3y^2, x^2, x^2y, x coefficients of (1): True
+  printed mu3 A''(0) + 6 mu1 + 2 mu3 q1''(0) in that ideal: False
+Positive controls from the paper
+  ok    p. 9 solution A = -y^6/4 - mu3 y^3/2 - mu3^2/4, q1 = y^3 + mu3 solves (3.8)
+  ok    p. 7 example: [P,Q] = x^4 y + 2 x^3 + 2, its A = -1/4*y^6 - y^3 + 1 and q1 solve (3.8)
+Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = 2 c2, A(0) = -1, A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2
+  ok    orders 0..3 vanish identically (a3 free)
+  ok    for 4 <= k <= 12 order y^k is (k-3) mu3^2 a_k + (lower a_j), free of mu0
+  ok    a_k (4 <= k <= 12) weighted homogeneous of weight k, weights [1, 2, 2, 3, 3]
+  k   terms  L_k
+  7   21     512
+  8   31     5120
+  9   43     20480
+  10  59     286720
+  11  77     4587520
+  12  101    27525120
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
+  ok    target mu1 is an unknown outside the zero set
+conditions done after 0.1 s
+  ok    certificate variables ['mu2', 'mu1', 'c2', 'a3', 'c3']
+  ok    certificate variable weights ['1', '2', '2', '3', '3']
+parsed after 0.1 s: 6 multipliers, 716 terms, d has 533 digits
+  ok    d is a nonzero integer
+  ok    multipliers h_0..h_5, one per condition
+  h_0: 258 terms, weights [17]
+  h_1: 175 terms, weights [16]
+  h_2: 122 terms, weights [15]
+  h_3: 99 terms, weights [14]
+  h_4: 61 terms, weights [13]
+  h_5: 1 terms, weights [12]
+identity evaluated after 0.1 s
+  ok    sum_i h_i f_(weight [7, 8, 9, 10, 11, 12][i]) == d * mu1^12 exactly
+PASS
+Every complex solution of (3.8) and the derived (3.9) with q1(0) = mu3 != 0, q1'(0) = 0 and deg q1 <= 3 has mu1 = 0, hence mu0 = -mu1*mu2/mu3 = 0.
+exit 0

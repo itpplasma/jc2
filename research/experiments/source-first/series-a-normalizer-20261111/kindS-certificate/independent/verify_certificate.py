@@ -6,13 +6,17 @@ conditions (3.9) on p. 7, standing hypotheses q1(0) = mu3, q1'(0) = 0 on p. 6.
 The conditions f_k are regenerated here from (3.8) alone.
 
 Usage:
-    sage -python verify_certificate.py n certificate.txt.gz [N] [--free-c2] [--control=perturb|N-1|flip]
+    sage -python verify_certificate.py n certificate.txt.gz [N] [--free-c2] [--target=v] [--zero=z1,z2]
+                                       [--control=perturb|N-1|flip]
 
 n = deg(q1) - 1.  N defaults to 14 (n = 3) and 21 (n = 4), with --free-c2 to
-6 (n = 1), 12 (n = 2) and 19 (n = 3).
+6 (n = 1), 12 (n = 2) and 19 (n = 3).  It is required with --target or --zero.
 --free-c2 keeps c2 = q1''(0)/2 as an unknown of weight 2 and replaces the
 printed third condition of (3.9) by mu3*A''(0) = -6*mu1, which GGV's
 derivation gives and which is order y^2 of (3.8).
+--target=v checks d*v^N instead of d*mu1^N.
+--zero=z1,z2 sets z1, z2 to 0 in the solved conditions a_k and clears the
+denominators of the result, so a PASS proves v^N in I + (z1, z2).
 --control runs a negative control that must end in FAIL.
 """
 import gzip
@@ -126,8 +130,11 @@ def paper_checks():
           Af.denominator() == 1 and mu0 in QQ and eq38(A, y**3 + 2, 2, 0, 0, QQ(mu0), y) == 0)
 
 
-def conditions(n, flip=False, free_c2=False):
-    """a_k for k = 4..4n+4 as polynomials in mu2, mu1, [c2,] a3, c3..c_{n+1} (mu3 = 2)."""
+def conditions(n, flip=False, free_c2=False, zero=()):
+    """a_k for k = 4..4n+4 as polynomials in mu2, mu1, [c2,] a3, c3..c_{n+1} (mu3 = 2).
+
+    Returns the ring of the unknowns not in zero, their weights, f_k = L_k a_k|_{zero = 0} for the
+    nonzero ones among 2n+3 <= k <= 4n+4 (L_k the lcm of the coefficient denominators) and L_k."""
     K = 4 * n + 4
     cn = ['c%d' % i for i in range(n + 2)]
     an = ['a%d' % i for i in range(K + 1)]
@@ -141,6 +148,8 @@ def conditions(n, flip=False, free_c2=False):
 
     extra = ['c2'] if free_c2 else []
     unknowns = ['mu2', 'mu1'] + extra + ['a3'] + ['c%d' % i for i in range(3, n + 2)]
+    if not set(zero) <= set(unknowns):
+        sys.exit("zero set %s is not among the unknowns %s" % (list(zero), unknowns))
     weight = [1, 2] + [2] * len(extra) + [3] + list(range(3, n + 2))
     R = PolynomialRing(QQ, unknowns + ['t'])
     r = dict(zip(R.variable_names(), R.gens()))
@@ -179,19 +188,26 @@ def conditions(n, flip=False, free_c2=False):
         homog = homog and w <= {k} and alpha == 4 * (k - 3) and a[k].degree(r['t']) <= 0
     check("a_k (4 <= k <= %d) weighted homogeneous of weight k, weights %s" % (K, weight), homog)
 
-    RZ = PolynomialRing(ZZ, unknowns)
-    f = {}
+    keep = [i for i, v in enumerate(unknowns) if v not in zero]
+    RZ = PolynomialRing(ZZ, [unknowns[i] for i in keep])
+    f, L = {}, {}
+    if zero:
+        print("  substituting %s = 0 in a_k, then clearing denominators" % ', '.join(zero))
     print("  k   terms  L_k")
     for k in range(2 * n + 3, K + 1):
-        L = lcm([c.denominator() for c in a[k].coefficients()])
-        f[k] = RZ({tuple(ex)[:-1]: ZZ(c * L) for ex, c in a[k].dict().items()})
-        print("  %-3d %-6d %s" % (k, len(f[k].dict()), L))
-    if n >= 2:
-        pt = {RZ(v): 0 for v in unknowns}
+        ak = a[k].subs({r[z]: 0 for z in zero})
+        if ak == 0:
+            print("  %-3d vanishes" % k)
+            continue
+        L[k] = lcm([c.denominator() for c in ak.coefficients()])
+        f[k] = RZ({tuple(ex[i] for i in keep): ZZ(c * L[k]) for ex, c in ak.dict().items()})
+        print("  %-3d %-6d %s" % (k, len(f[k].dict()), L[k]))
+    if n >= 2 and 'a3' not in zero and 'c3' not in zero:
+        pt = {g: 0 for g in RZ.gens()}
         pt[RZ('a3')], pt[RZ('c3')] = -1, 1
         check("p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k",
               all(f[k].subs(pt) == 0 for k in f))
-    return RZ, unknowns, weight, f
+    return RZ, [unknowns[i] for i in keep], [weight[i] for i in keep], f, L
 
 
 TERM = re.compile(r'([+-]?)([^+-]+)')
@@ -223,26 +239,42 @@ def parse_poly(s, index):
 
 def main():
     args = [x for x in sys.argv[1:] if not x.startswith('--')]
-    control = next((x.split('=', 1)[1] for x in sys.argv[1:] if x.startswith('--control=')), None)
+    opt = dict(x[2:].split('=', 1) for x in sys.argv[1:] if x.startswith('--') and '=' in x)
+    control = opt.get('control')
+    target = opt.get('target', 'mu1')
+    zero = tuple(opt['zero'].split(',')) if opt.get('zero') else ()
     free_c2 = '--free-c2' in sys.argv[1:]
     n, path = int(args[0]), args[1]
-    N = int(args[2]) if len(args) > 2 else DEFAULT_N[n, free_c2]
+    if len(args) > 2:
+        N = int(args[2])
+    elif target == 'mu1' and not zero:
+        N = DEFAULT_N[n, free_c2]
+    else:
+        sys.exit("N is required with --target or --zero")
     t0 = time.time()
     print(EQUATION)
     print(CONDITIONS[free_c2])
-    print("n = %d (deg q1 <= %d), conditions a_k = 0 for k = %d..%d, N = %d, free c2 = %s, control = %s"
-          % (n, n + 1, 2 * n + 3, 4 * n + 4, N, free_c2, control))
+    print("n = %d (deg q1 <= %d), conditions a_k = 0 for k = %d..%d, target %s^%d, zero %s, free c2 = %s, control = %s"
+          % (n, n + 1, 2 * n + 3, 4 * n + 4, target, N, list(zero) or '-', free_c2, control))
     paper_checks()
-    RZ, unknowns, weight, f = conditions(n, flip=(control == 'flip'), free_c2=free_c2)
+    RZ, unknowns, weight, f, _ = conditions(n, flip=(control == 'flip'), free_c2=free_c2, zero=zero)
+    check("target %s is an unknown outside the zero set" % target, target in unknowns)
     print("conditions done after %.1f s" % (time.time() - t0))
 
     index = {v: i for i, v in enumerate(unknowns)}
-    d, h = None, {}
+    d, h, fweights = None, {}, sorted(f)
     with gzip.open(path, 'rt') as fh:
         for line in fh:
             if line.startswith('#'):
-                names = re.search(r'\[([^\]]*)\]', line).group(1).replace(' ', '').split(',')
+                groups = [x.replace(' ', '').split(',') for x in re.findall(r'\[([^\]]*)\]', line)]
+                names = groups[0]
                 check("certificate variables %s" % names, names == unknowns)
+                if len(groups) > 1:
+                    check("certificate variable weights %s" % groups[1], [int(x) for x in groups[1]] == weight)
+                if len(groups) > 2:
+                    fweights = [int(x) for x in groups[-1]]
+                    check("certificate condition weights %s equal those of the nonzero f_k" % fweights,
+                          fweights == sorted(f))
             elif line.startswith('d ='):
                 d = Integer(line.split('=', 1)[1].strip())
             elif line.startswith('h_'):
@@ -251,7 +283,7 @@ def main():
     print("parsed after %.1f s: %d multipliers, %d terms, d has %d digits"
           % (time.time() - t0, len(h), sum(len(x) for x in h.values()), len(str(abs(d)))))
     check("d is a nonzero integer", d is not None and d != 0)
-    check("multipliers h_0..h_%d" % (2 * n + 1), sorted(h) == list(range(2 * n + 2)))
+    check("multipliers h_0..h_%d, one per condition" % (len(fweights) - 1), sorted(h) == list(range(len(fweights))))
     if control == 'perturb':
         i = min(i for i in h if h[i])
         key = next(iter(h[i]))
@@ -266,18 +298,22 @@ def main():
         hi = RZ(h[i])
         w = {sum(wi * ei for wi, ei in zip(weight, ex)) for ex in h[i]}
         print("  h_%d: %d terms, weights %s" % (i, len(h[i]), sorted(w) if len(w) < 4 else (min(w), max(w))))
-        total += hi * f[2 * n + 3 + i]
-    mu1 = RZ('mu1')
-    diff = total - d * mu1**N
+        total += hi * f[fweights[i]]
+    v = RZ(target)
+    diff = total - d * v**N
     print("identity evaluated after %.1f s" % (time.time() - t0))
-    if not check("sum_i h_i f_{2n+3+i} == d * mu1^%d exactly" % N, diff == 0):
+    if not check("sum_i h_i f_(weight %s[i]) == d * %s^%d exactly%s"
+                 % (fweights, target, N, ' with %s = 0' % ', '.join(zero) if zero else ''), diff == 0):
         print("  residual has %d terms" % len(diff.dict()))
     ok = all(c for _, c in checks)
     print("PASS" if ok else "FAIL")
-    if ok:
+    if ok and target == 'mu1' and not zero:
         print("Every complex solution of (3.8) and the %s (3.9) with q1(0) = mu3 != 0, q1'(0) = 0 "
               "and deg q1 <= %d has mu1 = 0, hence mu0 = -mu1*mu2/mu3 = 0."
               % ('derived' if free_c2 else 'printed', n + 1))
+    elif ok:
+        print("%s^%d lies in I + (%s), I the ideal of the f_k with %s (3.9), deg q1 <= %d."
+              % (target, N, ', '.join(zero) or '0', 'derived' if free_c2 else 'printed', n + 1))
     return 0 if ok else 1
 
 
