@@ -1,0 +1,31 @@
+JC2_RESOURCE_LIMIT cpus=24 requested_mib=194560 budget_mib=175104
+node13
+Thu Dec 24 01:02:44 CET 2026
+n = 1, N = 6, c2 free: 4 conditions of weights [5, 6, 7, 8], matrix 57 x 47, 508 nonzeros (0 s)
+mod 8388593: rank 45, mu1^6 in I mod p: True (0 s)
+exact solve of the 45 x 45 subsystem: denominator 12 digits, max numerator 14 digits (0 s)
+identity d mu1^6 = sum h_k f_k verified exactly over ZZ: True (0 s)
+certificate out/certificate_n1_N6_c2.txt.gz sha256 cc173368091026a48daefecf0f121e51566977d4dd11a737d26e037f8bc50c0e
+mem_guard: peak 2 MiB
+n = 2, N = 12, c2 free: 6 conditions of weights [7, 8, 9, 10, 11, 12], matrix 865 x 1122, 52098 nonzeros (0 s)
+mod 8388593: rank 796, mu1^12 in I mod p: True (0 s)
+exact solve of the 796 x 796 subsystem: denominator 533 digits, max numerator 547 digits (2 s)
+identity d mu1^12 = sum h_k f_k verified exactly over ZZ: True (2 s)
+certificate out/certificate_n2_N12_c2.txt.gz sha256 f2b13bb553b210de765b4f01972a12cf0bef39ccd8d04b5139e70f61c48940f4
+mem_guard: peak 8 MiB
+n = 3, N = 16, c2 free: 8 conditions of weights [9, 10, 11, 12, 13, 14, 15, 16], matrix 5443 x 6792, 987436 nonzeros (1 s)
+mod 8388593: rank 5069, mu1^16 in I mod p: False (19 s)
+mem_guard: peak 1658 MiB
+n = 3, N = 17, c2 free: 8 conditions of weights [9, 10, 11, 12, 13, 14, 15, 16], matrix 6982 x 9682, 1433825 nonzeros (1 s)
+mod 8388593: rank 6609, mu1^17 in I mod p: False (43 s)
+mem_guard: peak 2722 MiB
+n = 3, N = 18, c2 free: 8 conditions of weights [9, 10, 11, 12, 13, 14, 15, 16], matrix 8852 x 13482, 2028486 nonzeros (2 s)
+mod 8388593: rank 8479, mu1^18 in I mod p: False (92 s)
+mem_guard: peak 4854 MiB
+n = 3, N = 19, c2 free: 8 conditions of weights [9, 10, 11, 12, 13, 14, 15, 16], matrix 11098 x 18392, 2806205 nonzeros (2 s)
+mod 8388593: rank 10724, mu1^19 in I mod p: True (200 s)
+exact solve of the 10724 x 10724 subsystem: denominator 15167 digits, max numerator 15220 digits (1129 s)
+identity d mu1^19 = sum h_k f_k verified exactly over ZZ: True (1135 s)
+certificate out/certificate_n3_N19_c2.txt.gz sha256 0a854c60572cb0230da9fa0c88c005cb6688313ea42a50ecac545e474be46928
+mem_guard: peak 20289 MiB
+Thu Dec 24 01:25:06 CET 2026

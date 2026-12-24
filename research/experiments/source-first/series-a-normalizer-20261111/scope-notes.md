@@ -268,8 +268,7 @@ Consequences for GGV's problem:
    again mu1 = mu0 = 0 (`kindS-certificate/result.md`). All of these
    computations set q1''(0) = 0, which GGV's printed (3.9) forces but its
    derivation from (3.5), (3.6) does not give (same note). With q1''(0)
-   free, n = 1, 2 are exact (mu1^6, mu1^12), n = 3 is running and n = 4 is
-   open.
+   free, n = 1, 2, 3 are exact (mu1^6, mu1^12, mu1^19) and n = 4 is open.
 
 **Higher moments of the functional give nothing more (VERIFIED,
 `residue_moments.py`).** For a Keller pair every form

@@ -2,7 +2,7 @@
 
 Status: the n = 4 certificate passes an independent check
 (`independent/review.md`), but only on the slice q1''(0) = 0. With
-q1''(0) free, n <= 2 is exact, n = 3 is running, n = 4 is open.
+q1''(0) free, n <= 3 is exact (author-only for the free c2), n = 4 is open.
 
 ## Question
 
@@ -60,7 +60,7 @@ printed form is not stated.
 | 4 | 5 | 0 | 21 | 7825 x 13351 | 16884 | holds, independently checked | jobs 4589182, 4589198 |
 | 1 | 2 | free | 6 | 57 x 47 | 12 | holds | `c2_local.log` |
 | 2 | 3 | free | 12 | 865 x 1122 | 533 | holds | `c2_local.log` |
-| 3 | 4 | free | | | | running | job 4589200 |
+| 3 | 4 | free | 19 | 11098 x 18392 | 15167 | holds | job 4589200 |
 
 - c2 = 0, n = 4: 13 min and 11 GiB with IML Dixon lifting. The certificate
   (58 MB gzip, sha256
@@ -68,15 +68,19 @@ printed form is not stated.
   sCluster under `~/jc2run/kindS-cert/out/`. `independent/verify_certificate.py`
   regenerates the conditions from (3.8) as transcribed by the reviewer and
   confirms (2) exactly (`independent/verify_n4-4589198.log`).
-- With c2 free the least exponent found modulo p is N = 6 and 12 for
-  n = 1 and 2, against 4 and 8 for c2 = 0. N = 11 fails modulo p for n = 2.
-- With c2 free, n = 4 at N = 21 already has 36953 rows, five times the
-  c2 = 0 matrix, and N is likely larger. The dense method used here does
-  not reach it.
+- With c2 free the least exponent found modulo p is N = 6, 12, 19 for
+  n = 1, 2, 3, against 4, 8, 14 for c2 = 0. N = 11 (n = 2) and
+  N = 16, 17, 18 (n = 3) fail modulo p. n = 3 took 19 min and 20 GiB
+  (`run_c2-4589200.log`, certificate sha256
+  0a854c60572cb0230da9fa0c88c005cb6688313ea42a50ecac545e474be46928 on
+  sCluster).
+- With c2 free, n = 4 needs N of about 27 if the steps 6, 12, 19 continue,
+  that is about 130000 rows (36953 at N = 21). The dense method used here
+  does not reach it.
 
 ## Open
 
-- Kind S with c2 free for n = 3 (job 4589200) and n = 4. For n = 4 the
-  computation needs a sparse exact solver or another argument.
+- Kind S with c2 free for n = 4. It needs a sparse exact solver or another
+  argument.
 - An independent check of the c2-free conditions (the reviewer's script
   fixes c2 = 0).
