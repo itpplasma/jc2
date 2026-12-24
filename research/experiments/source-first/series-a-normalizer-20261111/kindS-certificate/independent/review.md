@@ -2,9 +2,8 @@
 
 **Verdict.** Read as a statement about GGV's (3.8) with (3.9) as printed, under
 GGV's standing hypotheses q1(0) = mu3 and q1'(0) = 0 (p. 6), setup claims 1-7
-hold and the n = 3 certificate passes an exact check against conditions
-regenerated here from the paper. The n = 4 certificate still needs the run
-below. For using (S4) toward B > 16, the first wrong step is q1''(0) = 0 in
+hold and the n = 3 and n = 4 certificates pass an exact check against
+conditions regenerated here from the paper. For using (S4) toward B > 16, the first wrong step is q1''(0) = 0 in
 claim 2. It rests only on the printed third condition of (3.9), which GGV's own
 derivation does not produce. The derived condition follows from (3.8), so
 q1''(0) stays free and the certificate covers only the slice q1''(0) = 0.
@@ -22,7 +21,7 @@ q1 = sum c_i y^i, A = sum a_i y^i, E = LHS - RHS of (3.8), E_k = [y^k] E.
 | 4. deg A = 2n + 2, conditions a_k = 0 for 2n + 3 <= k <= 4n + 4 | VERIFIED | (6) |
 | 5. weights mu2: 1, mu1: 2, a3: 3, c_i: i | VERIFIED | the s-scaling of claim 1. Every a_k, 4 <= k <= 4n + 4, is weighted homogeneous of weight k (script). |
 | 6. f_k = L_k a_k | VERIFIED | regenerated, L_k in [verify_n3.log](verify_n3.log). The identity holds with them. |
-| 7. d mu1^N in (f_k) implies mu0 = 0 | VERIFIED for n = 3, n = 4 not yet run | mu1 = 0 on every complex zero, then mu0 = -mu1 mu2/mu3 = 0 by (4). Theorem 2 (p. 2) needs mu0 != 0. |
+| 7. d mu1^N in (f_k) implies mu0 = 0 | VERIFIED for n = 3 and n = 4 | mu1 = 0 on every complex zero, then mu0 = -mu1 mu2/mu3 = 0 by (4). Theorem 2 (p. 2) needs mu0 != 0. |
 
 ## Orders y^0 to y^3 and the degree of A
 
@@ -81,7 +80,7 @@ in 5 min).
 full output in [verify_n3.log](verify_n3.log):
 
 ```
-  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1) is a zero of every f_k
+  ok    p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k
 parsed after 0.1 s: 8 multipliers, 703 terms, d has 1176 digits
   ok    sum_i h_i f_{2n+3+i} == d * mu1^14 exactly
 PASS
@@ -96,13 +95,37 @@ used. Negative controls ([controls_n3.log](controls_n3.log)):
 | `N-1` | right side d mu1^13 | FAIL, residual 2 terms |
 | `flip` | sign of mu2 y q1^2 in (3.8) | FAIL at order 1 and in the identity, residual 775 terms |
 
-## n = 4 command
+## n = 4 run
+
+`verify_certificate.py 4 certificate_n4_N21.txt.gz 21` on sCluster (job
+4589198, [verify_n4-4589198.log](verify_n4-4589198.log)): all checks `ok`, the
+identity holds with d mu1^21, PASS, exit 0, peak memory 216 MiB. This proves
+(S4) for printed (3.9) only. A synthetic file of the same size (7426 terms,
+17 000-digit coefficients, 59 MB gzip) took 5.5 s locally.
+
+## Certificates with c2 free
+
+`--free-c2` keeps c2 = q1''(0)/2 as an unknown of weight 2, so the unknowns
+are mu2, mu1, c2, a3, c3, ..., c_{n+1} with weights 1, 2, 2, 3, 3, ..., n + 1.
+The third condition of (3.9) becomes mu3 A''(0) = -6 mu1, which is (3) at
+c1 = 0. The conditions are regenerated from (3.8) as before, with a2 = -3 mu1/2
+and mu0 = -mu1 mu2/2, which hold for every c2 by (3) and (4).
+
+| n | deg q1 | Conditions k | N | Terms in h | Result |
+| --- | --- | --- | --- | --- | --- |
+| 1 | <= 2 | 5..8 | 6 | 37 | PASS |
+| 2 | <= 3 | 7..12 | 12 | 716 | PASS |
+| 2, `--control=perturb` | | | 12 | | FAIL, residual 21 terms |
+| 2, `--control=N-1` | | | 11 | | FAIL, residual 2 terms |
+
+Full output in [verify_c2_local.log](verify_c2_local.log). A PASS for n
+proves: every complex solution of (3.8) and the derived (3.9) with
+q1(0) = mu3 != 0, q1'(0) = 0 and 1 <= deg q1 <= n + 1 has mu1 = 0 and so
+mu0 = 0. For n = 3:
 
 ```
-sage -python verify_certificate.py 4 certificate_n4_N21.txt.gz 21 > verify_n4.log 2>&1; echo "exit $?" >> verify_n4.log
+sage -python verify_certificate.py 3 certificate_n3_N19_c2.txt.gz 19 --free-c2 > verify_n3_c2.log 2>&1; echo "exit $?" >> verify_n3_c2.log
 ```
 
-PASS means exit 0 and the line `PASS`. A synthetic file of the same size
-(7426 terms, 17 000-digit coefficients, 59 MB gzip) took 5.5 s and 0.7 GB peak
-memory locally, so 1 CPU, 4 GB and 15 min suffice. A PASS proves (S4) for
-printed (3.9) only.
+PASS means exit 0 and the line `PASS`. The n = 4 run above had a file of
+similar size and needed 216 MiB.

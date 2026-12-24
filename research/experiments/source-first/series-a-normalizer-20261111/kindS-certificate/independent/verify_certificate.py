@@ -6,9 +6,13 @@ conditions (3.9) on p. 7, standing hypotheses q1(0) = mu3, q1'(0) = 0 on p. 6.
 The conditions f_k are regenerated here from (3.8) alone.
 
 Usage:
-    sage -python verify_certificate.py n certificate.txt.gz [N] [--control=perturb|N-1|flip]
+    sage -python verify_certificate.py n certificate.txt.gz [N] [--free-c2] [--control=perturb|N-1|flip]
 
-n = deg(q1) - 1.  N defaults to 14 (n = 3) and 21 (n = 4).
+n = deg(q1) - 1.  N defaults to 14 (n = 3) and 21 (n = 4), with --free-c2 to
+6 (n = 1), 12 (n = 2) and 19 (n = 3).
+--free-c2 keeps c2 = q1''(0)/2 as an unknown of weight 2 and replaces the
+printed third condition of (3.9) by mu3*A''(0) = -6*mu1, which GGV's
+derivation gives and which is order y^2 of (3.8).
 --control runs a negative control that must end in FAIL.
 """
 import gzip
@@ -20,8 +24,9 @@ from sage.all import QQ, ZZ, Integer, PolynomialRing, lcm
 
 EQUATION = ("(3.8): 6*(A - q1^2/4 + mu3/4*q1 - mu2/6*y)^2 = 4*y*A*A' "
             "+ 6*(mu3/4*q1 - mu2/6*y)^2 - mu2*y*q1^2 + 3*mu1*y^2*q1 - 6*mu0*y^3")
-CONDITIONS = "(3.9): A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1 - 2*mu3*q1''(0)"
-DEFAULT_N = {3: 14, 4: 21}
+CONDITIONS = {False: "(3.9) as printed: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1 - 2*mu3*q1''(0)",
+              True: "(3.9) as derived: A(0) = -mu3^2/4, A'(0) = mu2, mu3*A''(0) = -6*mu1"}
+DEFAULT_N = {(3, False): 14, (4, False): 21, (1, True): 6, (2, True): 12, (3, True): 19}
 
 checks = []
 
@@ -121,8 +126,8 @@ def paper_checks():
           Af.denominator() == 1 and mu0 in QQ and eq38(A, y**3 + 2, 2, 0, 0, QQ(mu0), y) == 0)
 
 
-def conditions(n, flip=False):
-    """a_k for k = 4..4n+4 as polynomials in mu2, mu1, a3, c3..c_{n+1} (mu3 = 2)."""
+def conditions(n, flip=False, free_c2=False):
+    """a_k for k = 4..4n+4 as polynomials in mu2, mu1, [c2,] a3, c3..c_{n+1} (mu3 = 2)."""
     K = 4 * n + 4
     cn = ['c%d' % i for i in range(n + 2)]
     an = ['a%d' % i for i in range(K + 1)]
@@ -134,14 +139,15 @@ def conditions(n, flip=False):
     E = eq38(A, q1, g['mu3'], g['mu2'], g['mu1'], g['mu0'], y, flip)
     e = [E.coefficient({y: k}) for k in range(K + 1)]
 
-    unknowns = ['mu2', 'mu1', 'a3'] + ['c%d' % i for i in range(3, n + 2)]
-    weight = [1, 2, 3] + list(range(3, n + 2))
+    extra = ['c2'] if free_c2 else []
+    unknowns = ['mu2', 'mu1'] + extra + ['a3'] + ['c%d' % i for i in range(3, n + 2)]
+    weight = [1, 2] + [2] * len(extra) + [3] + list(range(3, n + 2))
     R = PolynomialRing(QQ, unknowns + ['t'])
     r = dict(zip(R.variable_names(), R.gens()))
     val = {'mu3': R(2), 'mu2': r['mu2'], 'mu1': r['mu1'], 'mu0': -r['mu1'] * r['mu2'] / 2,
            'c0': R(2), 'c1': R(0), 'c2': R(0), 'a0': R(-1), 'a1': r['mu2'],
            'a2': -3 * r['mu1'] / 2, 'a3': r['a3'], 'y': R(0)}
-    for i in range(3, n + 2):
+    for i in range(3 - len(extra), n + 2):
         val['c%d' % i] = r['c%d' % i]
 
     def image(k):
@@ -150,8 +156,8 @@ def conditions(n, flip=False):
             im['a%d' % j] = val.get('a%d' % j, R(0)) if j < k else (r['t'] if j == k else R(0))
         return G.hom([im[v] for v in G.variable_names()], R)
 
-    print("Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = q1''(0) = 0, A(0) = -1, "
-          "A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2")
+    print("Claims 3-4: orders 0..3 at mu3 = 2, q1(0) = 2, q1'(0) = 0, q1''(0) = %s, A(0) = -1, "
+          "A'(0) = mu2, a2 = -3 mu1/2, mu0 = -mu1 mu2/2" % ('2 c2' if free_c2 else '0'))
     check("orders 0..3 vanish identically (a3 free)", all(image(4)(e[k]) == 0 for k in range(4)))
     sub0 = {g['c0']: g['mu3'], g['a0']: -g['mu3']**2 / 4}
     lin = True
@@ -180,10 +186,11 @@ def conditions(n, flip=False):
         L = lcm([c.denominator() for c in a[k].coefficients()])
         f[k] = RZ({tuple(ex)[:-1]: ZZ(c * L) for ex, c in a[k].dict().items()})
         print("  %-3d %-6d %s" % (k, len(f[k].dict()), L))
-    pt = {RZ(v): 0 for v in unknowns}
-    pt[RZ('a3')], pt[RZ('c3')] = -1, 1
-    check("p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1) is a zero of every f_k",
-          all(f[k].subs(pt) == 0 for k in f))
+    if n >= 2:
+        pt = {RZ(v): 0 for v in unknowns}
+        pt[RZ('a3')], pt[RZ('c3')] = -1, 1
+        check("p. 9 solution (mu2 = mu1 = 0, a3 = -1, c3 = 1, others 0) is a zero of every f_k",
+              all(f[k].subs(pt) == 0 for k in f))
     return RZ, unknowns, weight, f
 
 
@@ -217,15 +224,16 @@ def parse_poly(s, index):
 def main():
     args = [x for x in sys.argv[1:] if not x.startswith('--')]
     control = next((x.split('=', 1)[1] for x in sys.argv[1:] if x.startswith('--control=')), None)
+    free_c2 = '--free-c2' in sys.argv[1:]
     n, path = int(args[0]), args[1]
-    N = int(args[2]) if len(args) > 2 else DEFAULT_N[n]
+    N = int(args[2]) if len(args) > 2 else DEFAULT_N[n, free_c2]
     t0 = time.time()
     print(EQUATION)
-    print(CONDITIONS)
-    print("n = %d (deg q1 <= %d), conditions a_k = 0 for k = %d..%d, N = %d, control = %s"
-          % (n, n + 1, 2 * n + 3, 4 * n + 4, N, control))
+    print(CONDITIONS[free_c2])
+    print("n = %d (deg q1 <= %d), conditions a_k = 0 for k = %d..%d, N = %d, free c2 = %s, control = %s"
+          % (n, n + 1, 2 * n + 3, 4 * n + 4, N, free_c2, control))
     paper_checks()
-    RZ, unknowns, weight, f = conditions(n, flip=(control == 'flip'))
+    RZ, unknowns, weight, f = conditions(n, flip=(control == 'flip'), free_c2=free_c2)
     print("conditions done after %.1f s" % (time.time() - t0))
 
     index = {v: i for i, v in enumerate(unknowns)}
@@ -267,8 +275,9 @@ def main():
     ok = all(c for _, c in checks)
     print("PASS" if ok else "FAIL")
     if ok:
-        print("Every complex solution of (3.8) and the printed (3.9) with q1(0) = mu3 != 0, q1'(0) = 0 "
-              "and deg q1 <= %d has mu1 = 0, hence mu0 = -mu1*mu2/mu3 = 0." % (n + 1))
+        print("Every complex solution of (3.8) and the %s (3.9) with q1(0) = mu3 != 0, q1'(0) = 0 "
+              "and deg q1 <= %d has mu1 = 0, hence mu0 = -mu1*mu2/mu3 = 0."
+              % ('derived' if free_c2 else 'printed', n + 1))
     return 0 if ok else 1
 
 

@@ -2,7 +2,7 @@
 
 Status: the n = 4 certificate passes an independent check
 (`independent/review.md`), but only on the slice q1''(0) = 0. With
-q1''(0) free, n <= 3 is exact (author-only for the free c2), n = 4 is open.
+q1''(0) free, n <= 3 is exact and independently checked, n = 4 is open.
 
 ## Question
 
@@ -58,16 +58,18 @@ printed form is not stated.
 |---|---|---|---|---|---|---|---|
 | 3 | 4 | 0 | 14 | 807 x 1112 | 1176 | holds | job 4589182 |
 | 4 | 5 | 0 | 21 | 7825 x 13351 | 16884 | holds, independently checked | jobs 4589182, 4589198 |
-| 1 | 2 | free | 6 | 57 x 47 | 12 | holds | `c2_local.log` |
-| 2 | 3 | free | 12 | 865 x 1122 | 533 | holds | `c2_local.log` |
-| 3 | 4 | free | 19 | 11098 x 18392 | 15167 | holds | job 4589200 |
+| 1 | 2 | free | 6 | 57 x 47 | 12 | holds, independently checked | `c2_local.log` |
+| 2 | 3 | free | 12 | 865 x 1122 | 533 | holds, independently checked | `c2_local.log` |
+| 3 | 4 | free | 19 | 11098 x 18392 | 15167 | holds, independently checked | jobs 4589200, 4589205 |
 
 - c2 = 0, n = 4: 13 min and 11 GiB with IML Dixon lifting. The certificate
   (58 MB gzip, sha256
   e66ce90a955546e59252142d302f8f231d5610d7356167c620a0fe2e570bcf91) is on
   sCluster under `~/jc2run/kindS-cert/out/`. `independent/verify_certificate.py`
   regenerates the conditions from (3.8) as transcribed by the reviewer and
-  confirms (2) exactly (`independent/verify_n4-4589198.log`).
+  confirms (2) exactly (`independent/verify_n4-4589198.log`). With
+  `--free-c2` it does the same for c2 free (`independent/verify_c2_local.log`,
+  `independent/verify_n3c2-4589205.log`).
 - With c2 free the least exponent found modulo p is N = 6, 12, 19 for
   n = 1, 2, 3, against 4, 8, 14 for c2 = 0. N = 11 (n = 2) and
   N = 16, 17, 18 (n = 3) fail modulo p. n = 3 took 19 min and 20 GiB
@@ -82,5 +84,3 @@ printed form is not stated.
 
 - Kind S with c2 free for n = 4. It needs a sparse exact solver or another
   argument.
-- An independent check of the c2-free conditions (the reviewer's script
-  fixes c2 = 0).
