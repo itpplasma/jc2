@@ -82,8 +82,9 @@ printed form is not stated.
   The Macaulay matrix at N = 27 has about 130000 rows, beyond the dense
   method used here. Exact runs over Q with Singular (std with degree bound
   54, and modStd, which verifies its result for weighted homogeneous input)
-  are jobs 4589212 and 4589213.
+  are jobs 4589212 and 4589213. modStd on 32 cores exceeded the 225 GiB
+  budget after 23 min and was stopped by the guard, with no verdict.
 
 ## Open
 
-- Kind S with c2 free for n = 4 over Q (jobs 4589212, 4589213).
+- Kind S with c2 free for n = 4 over Q (job 4589212).
