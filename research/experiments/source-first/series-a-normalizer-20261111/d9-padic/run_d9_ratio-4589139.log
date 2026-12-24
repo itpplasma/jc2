@@ -1,0 +1,20 @@
+JC2_RESOURCE_LIMIT cpus=64 requested_mib=524288 budget_mib=471859
+node5
+Wed Dec 23 22:47:04 CET 2026
+equations and jacobian agree with (III) for d = 1..5
+mem_guard: peak 3 MiB
+mem_guard: peak 3255 MiB
+q_2: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_3: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_4: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_5: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_6: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_7: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+all ratio controls pass: True
+mem_guard: peak 9 MiB
+Wed Dec 23 22:47:53 CET 2026
+mem_guard: peak 182484 MiB
+Thu Dec 24 02:09:26 CET 2026
+d = 9: 2860 solutions, 340000 digits; refinement 8154 s; max log10 residual -340018, max log10 last correction -340016
+q2: solutions with v_2(q_j) <= 0: 0 of 2860
+q3: solutions with v_2(q_j) <= 0: 0 of 2860

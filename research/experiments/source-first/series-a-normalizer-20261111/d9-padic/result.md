@@ -11,8 +11,10 @@
 - The pattern "v_2(U'(0)) = -1 for odd d" (all-n-algebraic) fails at
   d = 9: 396 of the 2860 solutions have v_2(u_1) in
   {-4/7, -15/14, -8/7, -7/6}.
-- Test (T) fails at j = 3, so it cannot decide (U2) at d = 9. The
-  per-solution test is job 4589139 (below).
+- Test (T) fails at j = 3, so it cannot decide (U2) at d = 9.
+- Per solution, (1) holds for j = 2, 3 on all 2860 solutions:
+  min v_2(q_2) = 11/7, min v_2(q_3) = 1/2 (job 4589139). j = 4..9 is job
+  4589216.
 
 ## Question and equation
 
@@ -72,12 +74,30 @@ suggest that the 48 solutions with v_2(u_3) = -2 have v_2(u_1) = -1, where (1)
 holds for j = 3. The multisets do not pair the coordinates, so this is not
 shown.
 
-## Per-solution test (running)
+## Per-solution test
 
 `charpoly_padic.py ... ratios` recovers the polynomials of q_j, j = 2..d,
 with the error of q_j propagated by the ball arithmetic, and counts the
-solutions with v_2(q_j) <= 0. Control at d = 7 (`control_ratio_d7.py`,
-local run, `ratio_d7.log`): the multisets of v_2(q_j), j = 2..7, equal the
-exact orbit data, with no solution at v_2(q_j) <= 0. At d = 9 q_9 should
-have about 125000 digits, so the run uses 340000 digits:
-`run_d9_ratio.sbatch`, sCluster job 4589139.
+solutions with v_2(q_j) <= 0. Control at d = 7 (`control_ratio_d7.py`): the
+multisets of v_2(q_j), j = 2..7, equal the exact orbit data, with no
+solution at v_2(q_j) <= 0 (local `ratio_d7.log`, and on the cluster in both
+jobs below).
+
+Job 4589139 (`run_d9_ratio.sbatch`, 340000 digits, refinement 2 h 16 min,
+residual 10^-340018, peak 182 GiB, `run_d9_ratio-4589139.log`,
+`summary_d9_340000_ratios.json`):
+
+Table 2: v_2(q_j) over all 2860 solutions (value: number of solutions).
+
+| | values | v_2 <= 0 |
+|---|---|---|
+| q_2 | 11/7: 56, 2: 52, 16/7: 28, 18/7: 168, 8/3: 144, 3: 800, 7/2: 32, 4: 640, 17/2: 176, 25/2: 128, 17: 4, 35/2: 64, 19: 32, 21: 24, 36: 96, 38: 128, 116/3: 288 | 0 |
+| q_3 | 1/2: 56, 1: 48, 2: 344, 16/7: 28, 5/2: 800, 3: 644, 13: 176, 21: 128, 30: 4, 31: 64, 34: 32, 38: 24, 68: 96, 72: 128, 220/3: 288 | 0 |
+| q_4..q_9 | PARI stack overflow (32 GiB) in `bestappr` | |
+
+`bestappr` on a real, and also on an exact fraction, with a denominator of
+130000 digits overflows a 16 GiB stack (reproduced locally). The recovery
+now uses rational reconstruction modulo Q^K for a 62-bit prime Q (half-gcd,
+0.04 s and small memory at that size). The d = 7 ratio control passes with
+it locally (`ratio_d7_rr.log`). Job 4589216 (`run_d9_ratio2.sbatch`) repeats both d = 7
+controls and computes q_4..q_9.

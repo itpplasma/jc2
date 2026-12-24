@@ -9,13 +9,15 @@
 # Mode `ratios` decides (U2) per solution instead: the polynomials of q_j = u_j / u_1^j, j = 2..d, whose
 # Newton polygons give the multiset of v_2(q_j(s)); (U2) fails exactly on solutions with some v_2(q_j) <= 0.
 #
-# usage: sage -python charpoly_padic.py d sols.txt.gz digits outdir [nproc [coords|ratios [parallel]]]
+# usage: sage -python charpoly_padic.py d sols.txt.gz digits outdir [nproc [coords|ratios [parallel [jmin]]]]
 import sys, os, gzip, json, time
 from concurrent.futures import ProcessPoolExecutor   # a crashed worker raises instead of hanging
 from sage.all import (ComplexField, RealField, ComplexBallField, PolynomialRing, ZZ, QQ, pari, matrix,
                       vector, gcd, infinity)
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'all-n-structure'))
 from padic_clusters import newton_radii
+
+QPRIME = ZZ(2 ** 62 - 57)   # prime
 
 
 def equations(u, k, d):
@@ -109,7 +111,16 @@ def charpoly_body(args):
         y = L * c
         if abs(y - y.round()) < tol:
             continue
-        q = pari.bestappr(pari(y), pari(10) ** ((digits - margin) // 2))
+        # PARI's bestappr on a real or an exact fraction overflowed a 32 GiB stack for q4..q9 at d = 9 (job 4589139).
+        # The same best approximation follows from rational reconstruction (half-gcd, small memory): with
+        # N = Q^K and M = round(N frac(y)), the denominator b of y satisfies b M = small (mod N). Q is a 62-bit prime,
+        # so gcd(b, N) = 1 unless Q divides b, in which case no fraction is found and the run fails closed.
+        kabs = bits - (int(abs(y).log2()) + 1 if abs(y) >= 1 else 0) - 64    # bits of y after the binary point
+        N = QPRIME ** (kabs // 62)
+        M = ZZ((N * (y - y.floor())).round()) % N
+        q = pari.bestappr(pari.Mod(M, N))
+        if q.type() not in ('t_INT', 't_FRAC'):
+            return dict(name=name, ok=False, reason='no rational coefficient within precision')
         L *= ZZ(pari.denominator(q))
         if abs(L * c - (L * c).round()) >= tol:
             return dict(name=name, ok=False, reason='no rational coefficient within precision')
@@ -131,6 +142,7 @@ def main():
     nproc = int(sys.argv[5]) if len(sys.argv) > 5 else 1
     mode = sys.argv[6] if len(sys.argv) > 6 else 'coords'
     par = int(sys.argv[7]) if len(sys.argv) > 7 else nproc     # concurrent polynomials (memory)
+    jmin = int(sys.argv[8]) if len(sys.argv) > 8 else 2         # ratios mode: only q_j with j >= jmin
     os.makedirs(out, exist_ok=True)
     pari.allocatemem(2 ** 30, 2 ** 35, silent=True)   # bestappr at 10^5 digits needs a large PARI stack
     bits = int(digits * 3.3220) + 64
@@ -148,7 +160,7 @@ def main():
                                max(r[2] for r in ref)), flush=True)
     if mode == 'ratios':
         u1 = [x[0] for x in xs]
-        funcs = [('q%d' % j, [x[j - 1] for x in xs], (u1, j)) for j in range(2, d + 1)]
+        funcs = [('q%d' % j, [x[j - 1] for x in xs], (u1, j)) for j in range(jmin, d + 1)]
     else:
         funcs = [('g1', [x[0] - x[d] for x in xs], None)] + \
                 [('u%d' % j, [x[j - 1] for x in xs], None) for j in range(1, d + 1)]
@@ -166,7 +178,7 @@ def main():
             if r['ok']:
                 bad = sum(m for a, m in r['radii'] if QQ(a) <= 0)
                 print('%s: solutions with v_2(q_j) <= 0: %d of %d' % (r['name'], bad, len(xs)))
-        if all(r['ok'] for r in res):
+        if all(r['ok'] for r in res) and jmin == 2:
             nbad = sum(m for r in res for a, m in r['radii'] if QQ(a) <= 0)
             print('(U2) %s' % ('holds for every solution' if nbad == 0 else 'FAILS (see the counts above)'))
     elif all(r['ok'] for r in res):

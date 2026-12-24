@@ -1,0 +1,21 @@
+d = 7: 264 solutions, 20000 digits; refinement 119 s; max log10 residual -20013, max log10 last correction -20012
+{"name": "q2", "ok": true, "degree": 264, "max_digits": 2031, "integer_gap_digits": 17983.328628396215, "max_abs_imag": -20010.667931767486, "radii": [["8", 64], ["4", 136], ["8/3", 48], ["2", 16]], "seconds": 13.042925834655762}
+{"name": "q3", "ok": true, "degree": 264, "max_digits": 3033, "integer_gap_digits": 16982.542968993974, "max_abs_imag": -20019.99986163307, "radii": [["12", 64], ["3", 120], ["2", 64], ["1", 16]], "seconds": 13.420926809310913}
+{"name": "q4", "ok": true, "degree": 264, "max_digits": 4043, "integer_gap_digits": 15972.854739902998, "max_abs_imag": -20021.107071602717, "radii": [["20", 64], ["46/5", 80], ["9", 16], ["8", 24], ["15/2", 16], ["16/3", 48], ["4", 16]], "seconds": 13.474689960479736}
+{"name": "q5", "ok": true, "degree": 264, "max_digits": 5053, "integer_gap_digits": 14963.917949810311, "max_abs_imag": -20022.232010339325, "radii": [["24", 64], ["52/5", 80], ["10", 16], ["8", 16], ["7", 8], ["5", 16], ["14/3", 48], ["3", 16]], "seconds": 13.738896131515503}
+{"name": "q6", "ok": true, "degree": 264, "max_digits": 6063, "integer_gap_digits": 13955.318481079732, "max_abs_imag": -20023.612221581036, "radii": [["33", 64], ["161/10", 80], ["31/2", 16], ["25/2", 16], ["11", 8], ["9", 64], ["7", 16]], "seconds": 13.776536226272583}
+{"name": "q7", "ok": true, "degree": 264, "max_digits": 7076, "integer_gap_digits": 12944.397779864294, "max_abs_imag": -20024.272273519342, "radii": [["36", 64], ["79/5", 80], ["15", 16], ["11", 16], ["9", 8], ["22/3", 48], ["7", 16], ["5", 16]], "seconds": 13.65343427658081}
+q2: solutions with v_2(q_j) <= 0: 0 of 264
+q3: solutions with v_2(q_j) <= 0: 0 of 264
+q4: solutions with v_2(q_j) <= 0: 0 of 264
+q5: solutions with v_2(q_j) <= 0: 0 of 264
+q6: solutions with v_2(q_j) <= 0: 0 of 264
+q7: solutions with v_2(q_j) <= 0: 0 of 264
+(U2) holds for every solution
+q_2: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_3: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_4: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_5: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_6: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+q_7: multiset of v_2 agrees: True; exact solutions with v_2(q_j) <= 0: 0
+all ratio controls pass: True

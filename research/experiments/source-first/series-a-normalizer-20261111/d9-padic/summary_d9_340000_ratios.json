@@ -1,0 +1,182 @@
+{
+ "q2": {
+  "name": "q2",
+  "ok": true,
+  "degree": 2860,
+  "max_digits": 28472,
+  "integer_gap_digits": 311547.5267013597,
+  "max_abs_imag": -339902.95517547947,
+  "radii": [
+   [
+    "116/3",
+    288
+   ],
+   [
+    "38",
+    128
+   ],
+   [
+    "36",
+    96
+   ],
+   [
+    "21",
+    24
+   ],
+   [
+    "19",
+    32
+   ],
+   [
+    "35/2",
+    64
+   ],
+   [
+    "17",
+    4
+   ],
+   [
+    "25/2",
+    128
+   ],
+   [
+    "17/2",
+    176
+   ],
+   [
+    "4",
+    640
+   ],
+   [
+    "7/2",
+    32
+   ],
+   [
+    "3",
+    800
+   ],
+   [
+    "8/3",
+    144
+   ],
+   [
+    "18/7",
+    168
+   ],
+   [
+    "16/7",
+    28
+   ],
+   [
+    "2",
+    52
+   ],
+   [
+    "11/7",
+    56
+   ]
+  ],
+  "seconds": 2584.232580423355
+ },
+ "q3": {
+  "name": "q3",
+  "ok": true,
+  "degree": 2860,
+  "max_digits": 42513,
+  "integer_gap_digits": 297507.28127182426,
+  "max_abs_imag": -340005.108235147,
+  "radii": [
+   [
+    "220/3",
+    288
+   ],
+   [
+    "72",
+    128
+   ],
+   [
+    "68",
+    96
+   ],
+   [
+    "38",
+    24
+   ],
+   [
+    "34",
+    32
+   ],
+   [
+    "31",
+    64
+   ],
+   [
+    "30",
+    4
+   ],
+   [
+    "21",
+    128
+   ],
+   [
+    "13",
+    176
+   ],
+   [
+    "3",
+    644
+   ],
+   [
+    "5/2",
+    800
+   ],
+   [
+    "16/7",
+    28
+   ],
+   [
+    "2",
+    344
+   ],
+   [
+    "1",
+    48
+   ],
+   [
+    "1/2",
+    56
+   ]
+  ],
+  "seconds": 2734.4291291236877
+ },
+ "q4": {
+  "name": "q4",
+  "ok": false,
+  "reason": "PariError: the PARI stack overflows (current size: 34359738368; maximum size: 34359738368)\nYou can use pari.allocatemem() to change the stack size and try again"
+ },
+ "q5": {
+  "name": "q5",
+  "ok": false,
+  "reason": "PariError: the PARI stack overflows (current size: 34359738368; maximum size: 34359738368)\nYou can use pari.allocatemem() to change the stack size and try again"
+ },
+ "q6": {
+  "name": "q6",
+  "ok": false,
+  "reason": "PariError: the PARI stack overflows (current size: 34359738368; maximum size: 34359738368)\nYou can use pari.allocatemem() to change the stack size and try again"
+ },
+ "q7": {
+  "name": "q7",
+  "ok": false,
+  "reason": "PariError: the PARI stack overflows (current size: 34359738368; maximum size: 34359738368)\nYou can use pari.allocatemem() to change the stack size and try again"
+ },
+ "q8": {
+  "name": "q8",
+  "ok": false,
+  "reason": "PariError: the PARI stack overflows (current size: 34359738368; maximum size: 34359738368)\nYou can use pari.allocatemem() to change the stack size and try again"
+ },
+ "q9": {
+  "name": "q9",
+  "ok": false,
+  "reason": "PariError: the PARI stack overflows (current size: 34359738368; maximum size: 34359738368)\nYou can use pari.allocatemem() to change the stack size and try again"
+ }
+}
